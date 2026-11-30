@@ -505,6 +505,175 @@
    }
   },
   {
+   "id": "ar-clinicas-uba-marcapasos-externos-dic2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-11-30",
+   "ambito": "Nacional",
+   "organismo": "Hospital de Clínicas \"José de San Martín\" (Universidad de Buenos Aires)",
+   "titulo": "Cardiovascular: el Hospital de Clínicas (UBA) compra generadores de marcapasos externos bicamerales y otros insumos, con aperturas esta semana",
+   "resumen": "El Hospital de Clínicas \"José de San Martín\" de la Universidad de Buenos Aires publicó en su portal de contrataciones la Contratación Directa 147/2026 para adquirir tres generadores de marcapasos externo bicameral, con apertura el 3 de diciembre de 2026 a las 10:00. También tiene abiertas la Contratación Directa 159/2026 por insumos para el esterilizador de plasma de peróxido de hidrógeno por seis meses (apertura 1/12, 10:00) y la Contratación Directa 144/2026 por la compra trimestral de sets de drenaje ventricular externo para Neurocirugía (apertura 4/12, 10:00).",
+   "accion": "Proveedores de marcapasos y de equipamiento de estimulación cardíaca temporaria: descargar el pliego del portal de contrataciones del Hospital de Clínicas y cotizar antes del 3 de diciembre.",
+   "comentario": "El Clínicas compra con autonomía y por montos chicos mediante contrataciones directas que no siempre llegan al Boletín Oficial: seguir su portal propio permite entrar a un comprador universitario de alta complejidad.",
+   "fuente": {
+    "nombre": "Hospital de Clínicas (UBA) – Contrataciones",
+    "url": "https://contrataciones.hospitaldeclinicas.uba.ar/"
+   },
+   "licitaciones": [
+    {
+     "numero": "Contratación Directa 147/2026",
+     "objeto": "Tres generadores de marcapasos externo bicameral",
+     "apertura": "2026-12-03",
+     "hora": "10:00",
+     "lugar": "Hospital de Clínicas, Av. Córdoba 2351, CABA",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Three dual-chamber external pacemaker generators"
+      }
+     }
+    },
+    {
+     "numero": "Contratación Directa 159/2026",
+     "objeto": "Insumos para esterilizador de plasma de peróxido de hidrógeno (seis meses)",
+     "apertura": "2026-12-01",
+     "hora": "10:00",
+     "lugar": "Hospital de Clínicas, Av. Córdoba 2351, CABA",
+     "rubro": "dispositivos",
+     "trad": {
+      "en": {
+       "objeto": "Supplies for hydrogen peroxide plasma sterilizer (six months)"
+      }
+     }
+    },
+    {
+     "numero": "Contratación Directa 144/2026",
+     "objeto": "Sets de drenaje ventricular externo, compra trimestral (Neurocirugía)",
+     "apertura": "2026-12-04",
+     "hora": "10:00",
+     "lugar": "Hospital de Clínicas, Av. Córdoba 2351, CABA",
+     "rubro": "dispositivos",
+     "trad": {
+      "en": {
+       "objeto": "External ventricular drainage sets, quarterly purchase (Neurosurgery)"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "Cardiovascular: Hospital de Clínicas (UBA) buys dual-chamber external pacemaker generators and other supplies, with openings this week",
+     "resumen": "Hospital de Clínicas \"José de San Martín\" of the University of Buenos Aires published on its procurement portal Direct Contracting 147/2026 to purchase three dual-chamber external pacemaker generators, opening December 3, 2026 at 10:00. It also has open Direct Contracting 159/2026 for supplies for the hydrogen peroxide plasma sterilizer for six months (opening 12/1, 10:00) and Direct Contracting 144/2026 for the quarterly purchase of external ventricular drainage sets for Neurosurgery (opening 12/4, 10:00).",
+     "accion": "Pacemaker and temporary cardiac pacing equipment suppliers: download the terms from Hospital de Clínicas' procurement portal and bid before December 3.",
+     "comentario": "Clínicas buys autonomously and in small amounts through direct contracting that does not always reach the Official Gazette: following its own portal opens the door to a high-complexity university buyer."
+    }
+   }
+  },
+  {
+   "id": "ar-bo-hospitales-autonomos-30nov2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "dispositivos",
+   "fecha": "2026-11-30",
+   "ambito": "Nacional",
+   "organismo": "Hospitales nacionales (Boletín Oficial)",
+   "titulo": "Garrahan, hospitales navales y militares y el Churruca licitan ecógrafos, descartables, ropa de cirugía y antitumorales",
+   "resumen": "El Boletín Oficial del 30 de noviembre de 2026 publica, entre otros, estos llamados de hospitales nacionales: el Hospital Garrahan (SAMIC), Licitación Pública 107/2026 de medicamentos para pacientes crónicos (apertura 14/12, 9:00); el Hospital Naval Pedro Mallo, Licitación Pública 0378/2026 por dos ecógrafos (11/12, 10:00); el Hospital Naval Puerto Belgrano, Licitación Pública 0615/2026 de material descartable (3/12, 8:30) y 0571/2026 de ropa de cirugía (9/12, 8:30); el Hospital Militar Regional Córdoba, Licitación Pública 0925/2026 de insumos descartables de farmacia (10/12, 8:00); y el Complejo Médico Churruca-Visca de la Policía Federal, Licitación Pública 0089/2026 de medicamentos antitumorales (6/1/2027, 10:00). Salvo el Garrahan, que publica en su propio sitio, todos se tramitan por COMPR.AR.",
+   "accion": "Proveedores de equipamiento de imágenes, descartables, ropa quirúrgica y oncológicos: buscar cada número en COMPR.AR (o en garrahan.gov.ar/compras) y cotizar antes de cada apertura.",
+   "fuente": {
+    "nombre": "Boletín Oficial de la República Argentina – Tercera sección (30/11/2026)",
+    "url": "https://s3.arsat.com.ar/cdn-bo-001/pdf-del-dia/tercera.pdf"
+   },
+   "licitaciones": [
+    {
+     "numero": "Licitación Pública 107/2026",
+     "objeto": "Medicamentos autorizados para pacientes crónicos (Hospital Garrahan)",
+     "apertura": "2026-12-14",
+     "hora": "09:00",
+     "lugar": "Garrahan, Combate de los Pozos 1881, CABA",
+     "rubro": "medicamentos",
+     "trad": {
+      "en": {
+       "objeto": "Authorized medicines for chronic patients (Hospital Garrahan)"
+      }
+     }
+    },
+    {
+     "numero": "Licitación Pública 0378/2026",
+     "objeto": "Dos ecógrafos para División Imágenes (Hospital Naval Pedro Mallo)",
+     "apertura": "2026-12-11",
+     "hora": "10:00",
+     "lugar": "COMPR.AR",
+     "rubro": "dispositivos",
+     "trad": {
+      "en": {
+       "objeto": "Two ultrasound scanners for the Imaging Division (Hospital Naval Pedro Mallo)"
+      }
+     }
+    },
+    {
+     "numero": "Licitación Pública 0615/2026",
+     "objeto": "Material descartable y de residuos (Hospital Naval Puerto Belgrano)",
+     "apertura": "2026-12-03",
+     "hora": "08:30",
+     "lugar": "COMPR.AR",
+     "rubro": "dispositivos",
+     "trad": {
+      "en": {
+       "objeto": "Disposable and waste material (Hospital Naval Puerto Belgrano)"
+      }
+     }
+    },
+    {
+     "numero": "Licitación Pública 0571/2026",
+     "objeto": "Insumos de ropa de cirugía (Hospital Naval Puerto Belgrano)",
+     "apertura": "2026-12-09",
+     "hora": "08:30",
+     "lugar": "COMPR.AR",
+     "rubro": "dispositivos",
+     "trad": {
+      "en": {
+       "objeto": "Surgical clothing supplies (Hospital Naval Puerto Belgrano)"
+      }
+     }
+    },
+    {
+     "numero": "Licitación Pública 0925/2026",
+     "objeto": "Insumos descartables de farmacia (Hospital Militar Regional Córdoba)",
+     "apertura": "2026-12-10",
+     "hora": "08:00",
+     "lugar": "COMPR.AR",
+     "rubro": "dispositivos",
+     "trad": {
+      "en": {
+       "objeto": "Pharmacy disposable supplies (Hospital Militar Regional Córdoba)"
+      }
+     }
+    },
+    {
+     "numero": "Licitación Pública 0089/2026 (PFA)",
+     "objeto": "Medicamentos antitumorales (Complejo Médico Churruca-Visca, Policía Federal)",
+     "apertura": "2027-01-06",
+     "hora": "10:00",
+     "lugar": "COMPR.AR",
+     "rubro": "oncologia",
+     "trad": {
+      "en": {
+       "objeto": "Antitumor medicines (Churruca-Visca Medical Complex, Federal Police)"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "Garrahan, navy and army hospitals and the Churruca tender for ultrasound scanners, disposables, surgical clothing and antitumor drugs",
+     "resumen": "The Official Gazette of November 30, 2026 publishes, among others, these calls from national hospitals: Hospital Garrahan (SAMIC), Public Tender 107/2026 for medicines for chronic patients (opening 12/14, 9:00); Hospital Naval Pedro Mallo, Public Tender 0378/2026 for two ultrasound scanners (12/11, 10:00); Hospital Naval Puerto Belgrano, Public Tender 0615/2026 for disposable material (12/3, 8:30) and 0571/2026 for surgical clothing (12/9, 8:30); Hospital Militar Regional Córdoba, Public Tender 0925/2026 for pharmacy disposable supplies (12/10, 8:00); and the Federal Police's Churruca-Visca Medical Complex, Public Tender 0089/2026 for antitumor medicines (1/6/2027, 10:00). Except Garrahan, which publishes on its own website, all are processed through COMPR.AR.",
+     "accion": "Imaging equipment, disposables, surgical clothing and oncology suppliers: look up each number on COMPR.AR (or garrahan.gov.ar/compras) and bid before each opening."
+    }
+   }
+  },
+  {
    "id": "ips-salta-med21870-stent-coronario-liberador-drogas",
    "nivel": "amarillo",
    "tipo": "licitacion",
