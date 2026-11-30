@@ -1,6 +1,54 @@
 {
- "actualizado": "2026-11-27",
+ "actualizado": "2026-11-30",
  "noticias": [
+  {
+   "id": "br-anvisa-alert-5401-celer-troponina-i-recall",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-11-26",
+   "ambito": "federal",
+   "organismo": "ANVISA (Tecnovigilância)",
+   "titulo": "ANVISA alert 5401: a lot of the Celer Finecare quantitative troponin I test gives falsely elevated results in whole blood",
+   "resumen": "ANVISA Tecnovigilância alert No. 5401 (published November 26, 2026) covers the Celer Finecare Troponina I Quantitativa in vitro diagnostic test (Class III, registration 80537410033, kits of 25 tests), registered by Celer Biotecnologia S/A (Belo Horizonte, MG) and manufactured by Guangzhou Wondfo Biotech Co., Ltd. (China). Lot F2031320BAD-I was found to give elevated troponin I results in whole blood collected in EDTA tubes that do not match comparative evaluations; complaints arrived from different sites on November 23, 24 and 25, 2026. Serum and plasma samples are not confirmed as affected, and the investigation (Field Action Code 001/2026) is ongoing. Distribution covers Alagoas, Bahia, Goiás, Minas Gerais, Pará, Paraná, Rio de Janeiro, Rondônia, Santa Catarina and São Paulo.",
+   "accion": "Emergency departments, chest-pain units and cath labs using the Celer Finecare quantitative troponin I point-of-care test should check stock for lot F2031320BAD-I, stop using and selling every unit of that lot regardless of sample type, segregate remaining units, and confirm any borderline/elevated point-of-care result with a laboratory-based troponin assay until the investigation closes.",
+   "comentario": "An unreliable point-of-care troponin result directly affects rule-in/rule-out triage for acute coronary syndrome in emergency and chest-pain settings; cardiology device/IVD distributors should proactively flag the affected lot to ER and cath-lab accounts and offer a validated alternative assay while Celer's investigation remains open.",
+   "fuente": {
+    "nombre": "Legismap (réplica del boletín de Tecnovigilância de ANVISA)",
+    "url": "https://legismap.com.br/conteudos/artigos-e-noticias/alertas-anvisa-em-26-11-2026"
+   },
+   "trad": {
+    "es": {
+     "titulo": "Alerta ANVISA 5401: un lote del test cuantitativo de troponina I Celer Finecare da resultados falsamente elevados en sangre entera",
+     "resumen": "La alerta de Tecnovigilância de ANVISA N.° 5401 (publicada el 26 de noviembre de 2026) cubre el test diagnóstico in vitro Celer Finecare Troponina I Cuantitativa (Clase III, registro 80537410033, kits de 25 pruebas), registrado por Celer Biotecnologia S/A (Belo Horizonte, MG) y fabricado por Guangzhou Wondfo Biotech Co., Ltd. (China). Se detectó que el lote F2031320BAD-I da resultados elevados de troponina I en sangre entera recolectada en tubos con EDTA que no coinciden con evaluaciones comparativas; se recibieron reclamos de distintos centros el 23, 24 y 25 de noviembre de 2026. No se confirmó afectación en muestras de suero o plasma, y la investigación (código de acción de campo 001/2026) sigue en curso. La distribución abarca Alagoas, Bahía, Goiás, Minas Gerais, Pará, Paraná, Río de Janeiro, Rondônia, Santa Catarina y San Pablo.",
+     "accion": "Los servicios de urgencias, unidades de dolor torácico y laboratorios de hemodinamia que usan el test point-of-care cuantitativo de troponina I Celer Finecare deberían revisar su stock del lote F2031320BAD-I, dejar de usar y vender de inmediato todas las unidades de ese lote sin importar el tipo de muestra, segregar las unidades restantes y confirmar con un ensayo de troponina de laboratorio cualquier resultado límite o elevado obtenido en el punto de atención hasta que cierre la investigación.",
+     "comentario": "Un resultado de troponina point-of-care poco confiable afecta directamente el triage de descarte/confirmación de síndrome coronario agudo en guardias y unidades de dolor torácico; los distribuidores de dispositivos/IVD de cardiología deberían alertar proactivamente a sus cuentas de guardia y hemodinamia sobre el lote afectado y ofrecer un ensayo alternativo validado mientras la investigación de Celer siga abierta."
+    }
+   }
+  },
+  {
+   "id": "br-anvisa-alert-5400-baxter-vantive-prismax-touchscreen",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "dispositivos",
+   "fecha": "2026-11-26",
+   "ambito": "federal",
+   "organismo": "ANVISA (Tecnovigilância)",
+   "titulo": "ANVISA alert 5400: Baxter/Vantive PrisMax hemodialysis machines may freeze their touchscreen or trigger false scale alarms",
+   "resumen": "ANVISA Tecnovigilância alert No. 5400 (published November 26, 2026) covers the PrisMax hemodialysis machine (Class III, registration 80145240450, models 955701, 955728 and 955558), registered by Baxter Hospitalar Ltda, distributed by Vantive Health Brasil Ltda and manufactured by Gambro Dasco S.p.A. (Italy). The manufacturer identified on October 30, 2026 that the unit's touchscreen can stop responding and that scale-related \"call for service\" alarms can appear incorrectly, either of which may interrupt dialysis therapy. Field correction FAV-2026-011 will fit affected units with an updated main board and/or improved scale assemblies; operators may keep using the affected machines per the operator manual while the correction is scheduled. Distribution covers Bahia, Ceará, Distrito Federal, Goiás, Mato Grosso, Minas Gerais, Paraíba, Paraná, Pernambuco, Rio de Janeiro, Santa Catarina and São Paulo.",
+   "accion": "Dialysis centers and ICUs running PrisMax units should confirm with Baxter/Vantive whether their serial numbers are on the affected list, watch for touchscreen freezes or spurious scale alarms during sessions, and schedule the field correction (main board/scale assembly update) rather than waiting for a failure mid-session.",
+   "fuente": {
+    "nombre": "Legismap (réplica del boletín de Tecnovigilância de ANVISA)",
+    "url": "https://legismap.com.br/conteudos/artigos-e-noticias/alertas-anvisa-em-26-11-2026"
+   },
+   "trad": {
+    "es": {
+     "titulo": "Alerta ANVISA 5400: las máquinas de hemodiálisis PrisMax de Baxter/Vantive pueden congelar su pantalla táctil o disparar alarmas de balanza falsas",
+     "resumen": "La alerta de Tecnovigilância de ANVISA N.° 5400 (publicada el 26 de noviembre de 2026) cubre la máquina de hemodiálisis PrisMax (Clase III, registro 80145240450, modelos 955701, 955728 y 955558), registrada por Baxter Hospitalar Ltda, distribuida por Vantive Health Brasil Ltda y fabricada por Gambro Dasco S.p.A. (Italia). El fabricante identificó el 30 de octubre de 2026 que la pantalla táctil del equipo puede dejar de responder y que pueden aparecer incorrectamente alarmas de 'llamar a servicio' relacionadas con la balanza, cualquiera de las cuales puede interrumpir la terapia de diálisis. La corrección de campo FAV-2026-011 instalará en las unidades afectadas una placa principal actualizada y/o conjuntos de balanza mejorados; los operadores pueden seguir usando los equipos afectados según el manual mientras se programa la corrección. La distribución abarca Bahía, Ceará, Distrito Federal, Goiás, Mato Grosso, Minas Gerais, Paraíba, Paraná, Pernambuco, Río de Janeiro, Santa Catarina y San Pablo.",
+     "accion": "Los centros de diálisis y las UCI que operan equipos PrisMax deberían confirmar con Baxter/Vantive si sus números de serie están en la lista de afectados, estar atentos a congelamientos de pantalla o alarmas de balanza falsas durante las sesiones, y programar la corrección de campo (actualización de placa principal/balanza) en lugar de esperar a una falla durante una sesión en curso."
+    }
+   }
+  },
   {
    "id": "br-ms-dlog-carfilzomibe-pregao90127-26nov2026",
    "nivel": "amarillo",

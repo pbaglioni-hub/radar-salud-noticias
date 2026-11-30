@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-26",
+ "actualizado": "2026-11-30",
  "adjudicaciones": [
   {
    "id": "es-hurc-edwards-valvula-pulmonar-transcateter-nov2026",
@@ -338,6 +338,126 @@
    }
   },
   {
+   "id": "es-adj-hcsc-biomed-valvulas-cardiacas-dic2025",
+   "fecha": "2026-05-08",
+   "ambito": "Comunidad de Madrid",
+   "organismo": "Hospital Clínico San Carlos (Servicio Madrileño de Salud) – Servicio de Cirugía Cardíaca",
+   "procedimiento": "Expediente PA 2022-0-022 (tercera prórroga) – procedimiento abierto, Directiva 2014/24/UE",
+   "objeto": "Prótesis valvulares mecánicas bivalva: aórtica intraanular, aórtica supraanular y mitral de valvas planas (lotes 1, 2 y 14)",
+   "rubro": "cardiovascular",
+   "proveedor": "BIOMED, S.A.",
+   "monto": 87120,
+   "moneda": "EUR",
+   "detalle": "Tercera prórroga del acuerdo de suministro de prótesis valvulares cardíacas del Hospital Clínico San Carlos (aviso TED 315696-2026). Biomed se adjudicó 3 lotes: válvula mecánica aórtica bivalva intraanular (lote 1, 13.200 EUR), aórtica bivalva supraanular (lote 2, 21.120 EUR) y mitral bivalva de valvas planas (lote 14, 52.800 EUR), todos sin IVA. Contratos firmados el 02/12/2025. La fuente no indica cantidades por lote.",
+   "vence": null,
+   "fuente": {
+    "nombre": "Tenders Electronic Daily (TED) – Diario Oficial de la UE",
+    "url": "https://ted.europa.eu/en/notice/315696-2026/pdf"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Mechanical bivalve heart valve prostheses: intra-annular aortic, supra-annular aortic, and flat-leaflet mitral (lots 1, 2 and 14)",
+     "detalle": "Third extension of Hospital Clínico San Carlos's heart valve prosthesis supply agreement (TED notice 315696-2026). Biomed was awarded 3 lots: intra-annular bivalve mechanical aortic valve (lot 1, EUR 13,200), supra-annular bivalve aortic valve (lot 2, EUR 21,120) and flat-leaflet bivalve mitral valve (lot 14, EUR 52,800), all excluding VAT. Contracts signed on 12/02/2025. The source does not state quantities per lot."
+    }
+   }
+  },
+  {
+   "id": "es-adj-hcsc-incardio-valvulas-cardiacas-dic2025",
+   "fecha": "2026-05-08",
+   "ambito": "Comunidad de Madrid",
+   "organismo": "Hospital Clínico San Carlos (Servicio Madrileño de Salud) – Servicio de Cirugía Cardíaca",
+   "procedimiento": "Expediente PA 2022-0-022 (tercera prórroga) – procedimiento abierto, Directiva 2014/24/UE",
+   "objeto": "Válvula aórtica mecánica bivalva de bajo perfil (supraanular), válvula aórtica de pericardio bovino compatible con RM, válvula mitral de pericardio porcino y conducto valvulado aórtico con prótesis bivalva (lotes 3, 9, 18 y 19)",
+   "rubro": "cardiovascular",
+   "proveedor": "INCARDIO, S.L.",
+   "monto": 289280,
+   "moneda": "EUR",
+   "detalle": "Incardio se adjudicó 4 lotes del mismo expediente (aviso TED 315696-2026): válvula aórtica mecánica bivalva de bajo perfil, valvas planas, supraanular (lote 3, 42.240 EUR), válvula aórtica de pericardio bovino compatible con resonancia magnética (lote 9, 153.600 EUR), válvula mitral biológica de pericardio porcino (lote 18, 51.200 EUR) y conducto valvulado aórtico con prótesis bivalva de valvas planas (lote 19, 42.240 EUR), sin IVA. Contratos firmados el 03/12/2025.",
+   "vence": null,
+   "fuente": {
+    "nombre": "Tenders Electronic Daily (TED) – Diario Oficial de la UE",
+    "url": "https://ted.europa.eu/en/notice/315696-2026/pdf"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Low-profile supra-annular bivalve mechanical aortic valve, MRI-compatible bovine pericardial aortic valve, porcine pericardial mitral valve, and valved aortic conduit with bivalve prosthesis (lots 3, 9, 18 and 19)",
+     "detalle": "Incardio was awarded 4 lots of the same file (TED notice 315696-2026): low-profile supra-annular flat-leaflet bivalve mechanical aortic valve (lot 3, EUR 42,240), MRI-compatible bovine pericardial aortic valve (lot 9, EUR 153,600), biological porcine pericardial mitral valve (lot 18, EUR 51,200) and valved aortic conduit with flat-leaflet bivalve prosthesis (lot 19, EUR 42,240), excluding VAT. Contracts signed on 12/03/2025."
+    }
+   }
+  },
+  {
+   "id": "es-adj-hcsc-jotec-valvulas-cardiacas-dic2025",
+   "fecha": "2026-05-08",
+   "ambito": "Comunidad de Madrid",
+   "organismo": "Hospital Clínico San Carlos (Servicio Madrileño de Salud) – Servicio de Cirugía Cardíaca",
+   "procedimiento": "Expediente PA 2022-0-022 (tercera prórroga) – procedimiento abierto, Directiva 2014/24/UE",
+   "objeto": "Válvula aórtica mecánica bivalva de alto perfil (supraanular) y válvula mitral mecánica de valvas planas para anillos calcificados (lotes 4 y 15)",
+   "rubro": "cardiovascular",
+   "proveedor": "JOTEC CARDIOVASCULAR, S.L.",
+   "monto": 184820,
+   "moneda": "EUR",
+   "detalle": "Jotec Cardiovascular se adjudicó el lote 4 (válvula aórtica mecánica bivalva de alto perfil, valvas planas, supraanular, 52.820 EUR, contrato firmado 19/12/2025) y, según la sección de resultados del aviso TED 315696-2026, el lote 15 (válvula mitral mecánica de valvas planas para anillos calcificados, 132.000 EUR, contrato firmado 03/12/2025); el total verifica exactamente contra el importe global del aviso (1.094.617 EUR) solo con esta atribución del lote 15, aunque la sección de 'información del contrato' del mismo aviso menciona por error a otro adjudicatario para ese lote.",
+   "vence": null,
+   "fuente": {
+    "nombre": "Tenders Electronic Daily (TED) – Diario Oficial de la UE",
+    "url": "https://ted.europa.eu/en/notice/315696-2026/pdf"
+   },
+   "trad": {
+    "en": {
+     "objeto": "High-profile supra-annular bivalve mechanical aortic valve and flat-leaflet mechanical mitral valve for calcified annuli (lots 4 and 15)",
+     "detalle": "Jotec Cardiovascular was awarded lot 4 (high-profile supra-annular flat-leaflet bivalve mechanical aortic valve, EUR 52,820, contract signed 12/19/2025) and, per the results section of TED notice 315696-2026, lot 15 (flat-leaflet mechanical mitral valve for calcified annuli, EUR 132,000, contract signed 12/03/2025); the total only reconciles exactly against the notice's overall amount (EUR 1,094,617) with this attribution of lot 15, even though the same notice's 'contract information' section mistakenly names a different awardee for that lot."
+    }
+   }
+  },
+  {
+   "id": "es-adj-hcsc-edwards-valvulas-cardiacas-dic2025",
+   "fecha": "2026-05-08",
+   "ambito": "Comunidad de Madrid",
+   "organismo": "Hospital Clínico San Carlos (Servicio Madrileño de Salud) – Servicio de Cirugía Cardíaca",
+   "procedimiento": "Expediente PA 2022-0-022 (tercera prórroga) – procedimiento abierto, Directiva 2014/24/UE",
+   "objeto": "Válvulas aórticas y mitral de pericardio bovino (stent balón-expandible, trivalva supraanular, trivalva con tecnología de preservación tisular, biológica mitral) y anillos de anuloplastia (semirrígido cerrado mitral, tridimensional semirrígido tricuspídeo, rígido asimétrico cerrado mitral) — lotes 8, 10, 12, 17, 20, 21 y 22",
+   "rubro": "cardiovascular",
+   "proveedor": "EDWARDS LIFESCIENCES, S.L.",
+   "monto": 456597,
+   "moneda": "EUR",
+   "detalle": "Edwards Lifesciences se adjudicó 7 lotes: válvula aórtica de pericardio bovino con stent balón-expandible (lote 8, 32.500 EUR), válvula aórtica trivalva de pericardio bovino supraanular con anillo de sutura reducido (lote 10, 89.635 EUR), válvula aórtica trivalva con tecnología de preservación de integridad tisular (lote 12, 155.100 EUR), válvula mitral biológica de pericardio bovino (lote 17, 120.367 EUR), anillo de anuloplastia semirrígido cerrado para enfermedad mitral degenerativa/reumática (lote 20, 15.390 EUR), anillo de anuloplastia tridimensional semirrígido para reparación tricuspídea (lote 21, 42.750 EUR) y anillo de anuloplastia rígido asimétrico cerrado para enfermedad mitral isquémica (lote 22, 855 EUR), todos sin IVA. Contratos firmados el 02/12/2025.",
+   "vence": null,
+   "fuente": {
+    "nombre": "Tenders Electronic Daily (TED) – Diario Oficial de la UE",
+    "url": "https://ted.europa.eu/en/notice/315696-2026/pdf"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Bovine pericardial aortic and mitral valves (balloon-expandable stent, supra-annular trivalve, trivalve with tissue-preservation technology, biological mitral) and annuloplasty rings (closed semi-rigid mitral, three-dimensional semi-rigid tricuspid, asymmetric closed rigid mitral) — lots 8, 10, 12, 17, 20, 21 and 22",
+     "detalle": "Edwards Lifesciences was awarded 7 lots: bovine pericardial aortic valve with balloon-expandable stent (lot 8, EUR 32,500), supra-annular bovine pericardial trivalve aortic valve with reduced sewing ring (lot 10, EUR 89,635), trivalve aortic valve with tissue-integrity preservation technology (lot 12, EUR 155,100), bovine pericardial biological mitral valve (lot 17, EUR 120,367), closed semi-rigid annuloplasty ring for degenerative/rheumatic mitral disease (lot 20, EUR 15,390), three-dimensional semi-rigid annuloplasty ring for tricuspid repair (lot 21, EUR 42,750), and asymmetric closed rigid annuloplasty ring for ischemic mitral disease (lot 22, EUR 855), all excluding VAT. Contracts signed on 12/02/2025."
+    }
+   }
+  },
+  {
+   "id": "es-adj-hcsc-medtronic-valvulas-cardiacas-dic2025",
+   "fecha": "2026-05-08",
+   "ambito": "Comunidad de Madrid",
+   "organismo": "Hospital Clínico San Carlos (Servicio Madrileño de Salud) – Servicio de Cirugía Cardíaca",
+   "procedimiento": "Expediente PA 2022-0-022 (tercera prórroga) – procedimiento abierto, Directiva 2014/24/UE",
+   "objeto": "Válvula aórtica biológica porcina con stent preformado de diámetro reducido (lote 13)",
+   "rubro": "cardiovascular",
+   "proveedor": "MEDTRONIC IBÉRICA, S.A.",
+   "monto": 76800,
+   "moneda": "EUR",
+   "detalle": "Medtronic Ibérica se adjudicó el lote 13 (válvula aórtica biológica porcina con stent preformado de diámetro reducido) por 76.800 EUR sin IVA. Contrato firmado el 02/12/2025.",
+   "vence": null,
+   "fuente": {
+    "nombre": "Tenders Electronic Daily (TED) – Diario Oficial de la UE",
+    "url": "https://ted.europa.eu/en/notice/315696-2026/pdf"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Biological porcine aortic valve with reduced-diameter preformed stent (lot 13)",
+     "detalle": "Medtronic Ibérica was awarded lot 13 (biological porcine aortic valve with reduced-diameter preformed stent) for EUR 76,800 excluding VAT. Contract signed on 12/02/2025."
+    }
+   }
+  },
+  {
    "id": "es-hurc-epycardio-monitorizacion-domiciliaria-may2026",
    "fecha": "2026-05-05",
    "ambito": "Comunidad de Madrid",
@@ -406,6 +526,174 @@
     "en": {
      "objeto": "Paclitaxel drug-coated balloon catheter for coronary angioplasty",
      "detalle": "Award published on 2/27/2026; contract signed on 3/25/2026 for EUR 70,380.00 excluding tax (EUR 85,159.80 including tax), with 3 bids received. Term: 36 months."
+    }
+   }
+  },
+  {
+   "id": "es-adj-sas-cadiz-abbott-valvulas-cardiacas-feb2025",
+   "fecha": "2026-02-09",
+   "ambito": "Andalucía",
+   "organismo": "Hospital Universitario Puerta del Mar (Servicio Andaluz de Salud)",
+   "procedimiento": "Expediente CONTR 2024 0000350137 (anuncio previo 277593-2024) – procedimiento abierto, adjudicación al precio, sin acuerdo marco",
+   "objeto": "Suministro de prótesis de válvulas biológicas y mecánicas para cirugía cardiovascular (lote agrupado 1, lotes técnicos 2, 4, 7, 10, 13 y 15), para los centros sanitarios de la provincia de Cádiz",
+   "rubro": "cardiovascular",
+   "proveedor": "Abbott Medical España, S.A.",
+   "monto": 561000,
+   "moneda": "EUR",
+   "detalle": "Adjudicación publicada vía TED (DOUE S 27/2026). Abbott Medical España se adjudicó el lote agrupado 1 por 561.000,00 EUR sin IVA, con 4 ofertas recibidas. El anuncio no detalla el modelo de válvula por lote técnico, remite al pliego. Vigencia del contrato: 01/09/2024 a 31/08/2027. Elección del adjudicatario: 03/12/2024; firma del contrato: 05/02/2025.",
+   "vence": "2027-08-31",
+   "fuente": {
+    "nombre": "Tenders Electronic Daily (TED) – Diario Oficial de la UE",
+    "url": "https://ted.europa.eu/es/notice/92622-2026/pdf"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Supply of biological and mechanical heart valve prostheses for cardiovascular surgery (grouped lot 1, technical lots 2, 4, 7, 10, 13 and 15), for healthcare centers in the province of Cádiz",
+     "detalle": "Award published via TED (OJ S 27/2026). Abbott Medical España was awarded grouped lot 1 for EUR 561,000.00 excluding VAT, with 4 bids received. The notice does not detail the valve model per technical lot, referring to the tender documents. Contract term: 09/01/2024 to 08/31/2027. Winner selection: 12/03/2024; contract signed: 02/05/2025."
+    }
+   }
+  },
+  {
+   "id": "es-adj-sas-cadiz-cardiolink-valvulas-cardiacas-feb2025",
+   "fecha": "2026-02-09",
+   "ambito": "Andalucía",
+   "organismo": "Hospital Universitario Puerta del Mar (Servicio Andaluz de Salud)",
+   "procedimiento": "Expediente CONTR 2024 0000350137 (anuncio previo 277593-2024) – procedimiento abierto, adjudicación al precio, sin acuerdo marco",
+   "objeto": "Suministro de prótesis de válvulas biológicas y mecánicas para cirugía cardiovascular (lote agrupado 2, lotes técnicos 8, 9 y 12)",
+   "rubro": "cardiovascular",
+   "proveedor": "Cardiolink, S.L.",
+   "monto": 732900,
+   "moneda": "EUR",
+   "detalle": "Cardiolink se adjudicó el lote agrupado 2 por 732.900,00 EUR sin IVA, única oferta. Vigencia del contrato: 01/09/2024 a 31/08/2027. Firma del contrato: 05/02/2025.",
+   "vence": "2027-08-31",
+   "fuente": {
+    "nombre": "Tenders Electronic Daily (TED) – Diario Oficial de la UE",
+    "url": "https://ted.europa.eu/es/notice/92622-2026/pdf"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Supply of biological and mechanical heart valve prostheses for cardiovascular surgery (grouped lot 2, technical lots 8, 9 and 12)",
+     "detalle": "Cardiolink was awarded grouped lot 2 for EUR 732,900.00 excluding VAT, single bid. Contract term: 09/01/2024 to 08/31/2027. Contract signed: 02/05/2025."
+    }
+   }
+  },
+  {
+   "id": "es-adj-sas-cadiz-edwards-valvulas-cardiacas-feb2025",
+   "fecha": "2026-02-09",
+   "ambito": "Andalucía",
+   "organismo": "Hospital Universitario Puerta del Mar (Servicio Andaluz de Salud)",
+   "procedimiento": "Expediente CONTR 2024 0000350137 (anuncio previo 277593-2024) – procedimiento abierto, adjudicación al precio, sin acuerdo marco",
+   "objeto": "Suministro de prótesis de válvulas biológicas y mecánicas para cirugía cardiovascular (lote agrupado 3, lote técnico 16)",
+   "rubro": "cardiovascular",
+   "proveedor": "Edwards Lifesciences, S.L.",
+   "monto": 36000,
+   "moneda": "EUR",
+   "detalle": "Edwards Lifesciences se adjudicó el lote agrupado 3 por 36.000,00 EUR sin IVA, única oferta. Vigencia del contrato: 01/09/2024 a 31/08/2027. Firma del contrato: 05/02/2025.",
+   "vence": "2027-08-31",
+   "fuente": {
+    "nombre": "Tenders Electronic Daily (TED) – Diario Oficial de la UE",
+    "url": "https://ted.europa.eu/es/notice/92622-2026/pdf"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Supply of biological and mechanical heart valve prostheses for cardiovascular surgery (grouped lot 3, technical lot 16)",
+     "detalle": "Edwards Lifesciences was awarded grouped lot 3 for EUR 36,000.00 excluding VAT, single bid. Contract term: 09/01/2024 to 08/31/2027. Contract signed: 02/05/2025."
+    }
+   }
+  },
+  {
+   "id": "es-adj-sas-cadiz-medtronic-valvulas-cardiacas-feb2025",
+   "fecha": "2026-02-09",
+   "ambito": "Andalucía",
+   "organismo": "Hospital Universitario Puerta del Mar (Servicio Andaluz de Salud)",
+   "procedimiento": "Expediente CONTR 2024 0000350137 (anuncio previo 277593-2024) – procedimiento abierto, adjudicación al precio, sin acuerdo marco",
+   "objeto": "Suministro de prótesis de válvulas biológicas y mecánicas para cirugía cardiovascular (lote agrupado 5, lotes técnicos 1, 3, 5 y 14)",
+   "rubro": "cardiovascular",
+   "proveedor": "Medtronic Ibérica, S.A.",
+   "monto": 451350.01,
+   "moneda": "EUR",
+   "detalle": "Medtronic Ibérica se adjudicó el lote agrupado 5 por 451.350,01 EUR sin IVA, con 2 ofertas recibidas. Vigencia del contrato: 01/09/2024 a 31/08/2027. Firma del contrato: 05/02/2025.",
+   "vence": "2027-08-31",
+   "fuente": {
+    "nombre": "Tenders Electronic Daily (TED) – Diario Oficial de la UE",
+    "url": "https://ted.europa.eu/es/notice/92622-2026/pdf"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Supply of biological and mechanical heart valve prostheses for cardiovascular surgery (grouped lot 5, technical lots 1, 3, 5 and 14)",
+     "detalle": "Medtronic Ibérica was awarded grouped lot 5 for EUR 451,350.01 excluding VAT, with 2 bids received. Contract term: 09/01/2024 to 08/31/2027. Contract signed: 02/05/2025."
+    }
+   }
+  },
+  {
+   "id": "es-adj-sas-cadiz-palex-valvulas-cardiacas-feb2025",
+   "fecha": "2026-02-09",
+   "ambito": "Andalucía",
+   "organismo": "Hospital Universitario Puerta del Mar (Servicio Andaluz de Salud)",
+   "procedimiento": "Expediente CONTR 2024 0000350137 (anuncio previo 277593-2024) – procedimiento abierto, adjudicación al precio, sin acuerdo marco",
+   "objeto": "Suministro de prótesis de válvulas biológicas y mecánicas para cirugía cardiovascular (lote agrupado 6, lote técnico 11)",
+   "rubro": "cardiovascular",
+   "proveedor": "Palex Medical, S.A.",
+   "monto": 230400.01,
+   "moneda": "EUR",
+   "detalle": "Palex Medical se adjudicó el lote agrupado 6 por 230.400,01 EUR sin IVA, única oferta. El lote agrupado 7 (lote técnico 6) quedó desierto por retirada/inadmisión de todas las ofertas. Vigencia del contrato: 01/09/2024 a 31/08/2027. Firma del contrato: 05/02/2025.",
+   "vence": "2027-08-31",
+   "fuente": {
+    "nombre": "Tenders Electronic Daily (TED) – Diario Oficial de la UE",
+    "url": "https://ted.europa.eu/es/notice/92622-2026/pdf"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Supply of biological and mechanical heart valve prostheses for cardiovascular surgery (grouped lot 6, technical lot 11)",
+     "detalle": "Palex Medical was awarded grouped lot 6 for EUR 230,400.01 excluding VAT, single bid. Grouped lot 7 (technical lot 6) was declared void after all bids were withdrawn or deemed inadmissible. Contract term: 09/01/2024 to 08/31/2027. Contract signed: 02/05/2025."
+    }
+   }
+  },
+  {
+   "id": "es-adj-husmiguelservet-balt-stents-coils-cerebrales-ene2026",
+   "fecha": "2026-01-08",
+   "ambito": "Aragón",
+   "organismo": "Hospital Universitario Miguel Servet (Servicio Aragonés de Salud) – Unidad de Neurorradiología",
+   "procedimiento": "Expediente SAS_Z2_2026_PA_37 – procedimiento abierto, Directiva 2014/24/UE",
+   "objeto": "Stents intracerebrales y coils de embolización para aneurismas (lotes 14, 16 y 19)",
+   "rubro": "dispositivos",
+   "proveedor": "Balt Spain Medical, S.L.",
+   "monto": 701430,
+   "moneda": "EUR",
+   "detalle": "Balt Spain Medical se adjudicó 3 de los 21 lotes del acuerdo de suministro de stents y coils intracerebrales para la Unidad de Neurorradiología: lote 14 (94.710 EUR), lote 16 (587.400 EUR) y lote 19 (19.320 EUR), sin IVA. El aviso no detalla el producto/modelo por lote ni las cantidades (remite al pliego). Elección de ganadores: 05/12/2025; firma de contratos: 08/01/2026.",
+   "vence": null,
+   "fuente": {
+    "nombre": "Tenders Electronic Daily (TED) – Diario Oficial de la UE",
+    "url": "https://ted.europa.eu/es/notice/49277-2026/pdf"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Intracerebral stents and embolization coils for aneurysms (lots 14, 16 and 19)",
+     "detalle": "Balt Spain Medical was awarded 3 of the 21 lots of the intracerebral stent and coil supply agreement for the Neuroradiology Unit: lot 14 (EUR 94,710), lot 16 (EUR 587,400) and lot 19 (EUR 19,320), excluding VAT. The notice does not detail the product/model per lot or quantities. Winner selection: 12/05/2025; contracts signed: 01/08/2026."
+    }
+   }
+  },
+  {
+   "id": "es-adj-husmiguelservet-stryker-stents-coils-cerebrales-ene2026",
+   "fecha": "2026-01-08",
+   "ambito": "Aragón",
+   "organismo": "Hospital Universitario Miguel Servet (Servicio Aragonés de Salud) – Unidad de Neurorradiología",
+   "procedimiento": "Expediente SAS_Z2_2026_PA_37 – procedimiento abierto, Directiva 2014/24/UE",
+   "objeto": "Stents intracerebrales/carotídeos y material de neurointervencionismo (lotes 7, 8, 10, 15 y 20)",
+   "rubro": "dispositivos",
+   "proveedor": "Stryker Iberia, S.L.",
+   "monto": 427875,
+   "moneda": "EUR",
+   "detalle": "Stryker Iberia se adjudicó 5 de los 21 lotes: lote 7 (30.960 EUR), lote 8 (150.750 EUR), lote 10 (90.450 EUR), lote 15 (132.000 EUR) y lote 20 (23.715 EUR), sin IVA. El aviso no detalla el producto/modelo por lote ni las cantidades. Elección de ganadores: 05/12/2025; firma de contratos: 08/01/2026.",
+   "vence": null,
+   "fuente": {
+    "nombre": "Tenders Electronic Daily (TED) – Diario Oficial de la UE",
+    "url": "https://ted.europa.eu/es/notice/49277-2026/pdf"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Intracerebral/carotid stents and neurointerventional material (lots 7, 8, 10, 15 and 20)",
+     "detalle": "Stryker Iberia was awarded 5 of the 21 lots: lot 7 (EUR 30,960), lot 8 (EUR 150,750), lot 10 (EUR 90,450), lot 15 (EUR 132,000) and lot 20 (EUR 23,715), excluding VAT. The notice does not detail the product/model per lot or quantities. Winner selection: 12/05/2025; contracts signed: 01/08/2026."
     }
    }
   }

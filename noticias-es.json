@@ -1,6 +1,29 @@
 {
- "actualizado": "2026-11-27",
+ "actualizado": "2026-11-30",
  "noticias": [
+  {
+   "id": "es-aemps-ps-49-2026-minimed-go-android15",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "dispositivos",
+   "fecha": "2026-11-26",
+   "ambito": "Nacional",
+   "organismo": "Agencia Española de Medicamentos y Productos Sanitarios (AEMPS)",
+   "titulo": "AEMPS informa de un problema en la aplicación para la diabetes MiniMed Go en dispositivos Android 15 que afecta a las alertas sonoras",
+   "resumen": "La AEMPS publicó la Nota Informativa de productos sanitarios 49/2026: la app de diabetes MiniMed Go (Medtronic, modelo MMT-8601, UDI 00199150038961), en teléfonos Android 15 con versión de software anterior a la 1.3.0, puede no reproducir el sonido de las alertas cuando la app funciona en segundo plano tras reiniciar el móvil, aunque las alertas visuales y de vibración siguen activas. Esto podría retrasar la detección de una hipoglucemia o hiperglucemia, por ejemplo durante el sueño. Los dispositivos Apple no están afectados.",
+   "accion": "Pacientes con Android 15: actualizar la app MiniMed Go a la versión 1.3.0 o superior desde Google Play Store; ante dudas, contactar con el Servicio de Asistencia Técnica de Minimed (900 120 330, opción 1). Profesionales sanitarios: informar a los pacientes que usan MiniMed Go sobre el fallo y la necesidad de actualizar.",
+   "fuente": {
+    "nombre": "AEMPS – Notas informativas de productos sanitarios",
+    "url": "https://www.aemps.gob.es/informa/la-aemps-informa-de-un-problema-en-la-aplicacion-para-la-diabetes-minimed-go-en-dispositivos-android-15-que-afecta-a-las-alertas-sonoras/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "AEMPS reports a problem in the MiniMed Go diabetes app on Android 15 devices affecting audible alerts",
+     "resumen": "AEMPS published Medical Device Information Note 49/2026: the MiniMed Go diabetes app (Medtronic, model MMT-8601, UDI 00199150038961), on Android 15 phones running a software version earlier than 1.3.0, may fail to play alert sounds when the app runs in the background after a phone restart, although visual and vibration alerts keep working. This could delay detection of hypoglycemia or hyperglycemia, for example during sleep. Apple devices are not affected.",
+     "accion": "Android 15 patients: update the MiniMed Go app to version 1.3.0 or later via Google Play Store; for questions, contact Minimed Technical Support (900 120 330, option 1). Healthcare professionals: inform patients using MiniMed Go about the issue and the need to update."
+    }
+   }
+  },
   {
    "id": "es-aemps-ps-48-2026-esenta-stomahesive",
    "nivel": "rojo",

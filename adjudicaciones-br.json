@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-27",
+ "actualizado": "2026-11-30",
  "adjudicaciones": [
   {
    "id": "br-unicamp-ata00824-2026-gadali-cateter-balao",
@@ -98,6 +98,82 @@
    }
   },
   {
+   "id": "br-goias-ata118-2026-novonordisk-semaglutida-wegovy",
+   "fecha": "2026-09-18",
+   "ambito": "estadual (Goiás)",
+   "organismo": "Secretaria de Estado da Saúde de Goiás (SES-GO)",
+   "procedimiento": "Pregão Eletrônico nº 152/2026, Ata de Registro de Preços 118/2026 \"A\" (SES), processo nº 202600005018188 (Contratação SISLOG nº 120514)",
+   "objeto": "Price registration for semaglutide (Wegovy) 0.25/0.5/1.0/1.7/2.4 mg injectable pens for obesity treatment under the state PCDT (code 3135)",
+   "rubro": "medicamentos",
+   "proveedor": "Novo Nordisk Farmacêutica do Brasil Ltda.",
+   "monto": 9294563.88,
+   "moneda": "BRL",
+   "detalle": "Five items registered: item 1, semaglutide 0.25 mg, 804 units at R$595.14; item 2, semaglutide 0.5 mg, 804 units at R$595.14; item 3, semaglutide 1.0 mg, 804 units at R$595.14; item 4, semaglutide 1.7 mg, 1,608 units at R$891.47 = R$1,433,483.76; item 5, semaglutide 2.4 mg, 5,604 units at R$1,146.61 = R$6,425,602.44. The pregão was published July 30, 2026; the ata was signed in Goiânia September 8, 2026, with electronic signatures September 9 and 18, 2026. Validity is one year from the first business day after PNCP publication, extendable for an equal period.",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Semaglutide 0.25 mg injectable pen (Wegovy)",
+     "precio": 595.14,
+     "cantidad": 804,
+     "trad": {
+      "es": {
+       "item": "Semaglutida 0,25 mg pluma inyectable (Wegovy)"
+      }
+     }
+    },
+    {
+     "item": "Semaglutide 0.5 mg injectable pen (Wegovy)",
+     "precio": 595.14,
+     "cantidad": 804,
+     "trad": {
+      "es": {
+       "item": "Semaglutida 0,5 mg pluma inyectable (Wegovy)"
+      }
+     }
+    },
+    {
+     "item": "Semaglutide 1.0 mg injectable pen (Wegovy)",
+     "precio": 595.14,
+     "cantidad": 804,
+     "trad": {
+      "es": {
+       "item": "Semaglutida 1,0 mg pluma inyectable (Wegovy)"
+      }
+     }
+    },
+    {
+     "item": "Semaglutide 1.7 mg injectable pen (Wegovy)",
+     "precio": 891.47,
+     "cantidad": 1608,
+     "trad": {
+      "es": {
+       "item": "Semaglutida 1,7 mg pluma inyectable (Wegovy)"
+      }
+     }
+    },
+    {
+     "item": "Semaglutide 2.4 mg injectable pen (Wegovy)",
+     "precio": 1146.61,
+     "cantidad": 5604,
+     "trad": {
+      "es": {
+       "item": "Semaglutida 2,4 mg pluma inyectable (Wegovy)"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "Secretaria de Estado da Saúde de Goiás (SES-GO)",
+    "url": "https://goias.gov.br/saude/wp-content/uploads/sites/34/licitacao/ata-de-registro-de-preco/2026/120514.pdf"
+   },
+   "trad": {
+    "es": {
+     "objeto": "Registro de precios de semaglutida (Wegovy) en plumas inyectables de 0,25/0,5/1,0/1,7/2,4 mg para el tratamiento de la obesidad bajo el PCDT estadual (código 3135)",
+     "detalle": "Cinco ítems registrados: ítem 1, semaglutida 0,25 mg, 804 unidades a R$595,14; ítem 2, semaglutida 0,5 mg, 804 unidades a R$595,14; ítem 3, semaglutida 1,0 mg, 804 unidades a R$595,14; ítem 4, semaglutida 1,7 mg, 1.608 unidades a R$891,47 = R$1.433.483,76; ítem 5, semaglutida 2,4 mg, 5.604 unidades a R$1.146,61 = R$6.425.602,44. El pregão se publicó el 30 de julio de 2026; el acta se firmó en Goiânia el 8 de septiembre de 2026, con firmas electrónicas el 9 y el 18 de septiembre de 2026. La vigencia es de un año desde el primer día hábil posterior a la publicación en el PNCP, prorrogable por igual período."
+    }
+   }
+  },
+  {
    "id": "br-inc-arp-339-2026-aframed",
    "fecha": "2026-09-01",
    "ambito": "Rio de Janeiro",
@@ -174,6 +250,98 @@
     "es": {
      "objeto": "Registro de precios de los medicamentos oncologicos acetato de leuprorrelina 45 mg y vandetanib 100 mg/300 mg, para la Central Estadual de Medicamentos de Alto Costo Juarez Barbosa (CEMAC)",
      "detalle": "Tres items oncologicos registrados: item 1, acetato de leuprorrelina 45 mg inyeccion depot (Eligard), 15 unidades a R$1.458,29; item 19, vandetanib 100 mg comprimidos recubiertos (Caprelsa), 1.440 unidades a R$301,42; item 20, vandetanib 300 mg comprimidos recubiertos (Caprelsa), 2.160 unidades a R$800,58. El acta esta fechada el 14 de agosto de 2026, con firmas electronicas el 24 y el 27 de agosto de 2026; el Pregao Eletronico 124/2026 subyacente fue publicado el 30 de junio de 2026. La vigencia es de un año desde el primer dia habil posterior a la publicacion en el PNCP (fecha de publicacion no indicada en el documento), prorrogable por igual periodo."
+    }
+   }
+  },
+  {
+   "id": "br-goias-ata100-2026-oncovit-mesalazina-primidona",
+   "fecha": "2026-08-27",
+   "ambito": "estadual (Goiás)",
+   "organismo": "Secretaria de Estado da Saúde de Goiás (SES-GO)",
+   "procedimiento": "Pregão Eletrônico nº 137/2026 (SRP), Ata de Registro de Preços 100/2026 \"A\" (SES), processo nº 202600005017946 (Contratação SISLOG nº 120399)",
+   "objeto": "Price registration for mesalazine 500 mg suppositories and primidone 100/250 mg tablets, for the Central Estadual de Medicamentos de Alto Custo Juarez Barbosa (CEMAC)",
+   "rubro": "medicamentos",
+   "proveedor": "Oncovit Distribuidora de Medicamentos Ltda.",
+   "monto": 822580.92,
+   "moneda": "BRL",
+   "detalle": "Three items registered: item 1, mesalazine 500 mg suppositories (Mesacol, Takeda), 153,252 units at R$5.11 = R$783,117.72; item 9, primidone 100 mg film-coated tablets (Primid, Apsen), 43,740 units at R$0.48 = R$20,995.20; item 10, primidone 250 mg film-coated tablets (Primid, Apsen), 16,200 units at R$1.14 = R$18,468.00. The pregão was published July 6, 2026; the ata was signed in Goiânia August 27, 2026. Validity is one year from the first business day after PNCP publication, extendable for an equal period.",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Mesalazine 500 mg suppositories (Mesacol)",
+     "precio": 5.11,
+     "cantidad": 153252,
+     "trad": {
+      "es": {
+       "item": "Supositorios de mesalazina 500 mg (Mesacol)"
+      }
+     }
+    },
+    {
+     "item": "Primidone 100 mg film-coated tablets (Primid)",
+     "precio": 0.48,
+     "cantidad": 43740,
+     "trad": {
+      "es": {
+       "item": "Comprimidos recubiertos de primidona 100 mg (Primid)"
+      }
+     }
+    },
+    {
+     "item": "Primidone 250 mg film-coated tablets (Primid)",
+     "precio": 1.14,
+     "cantidad": 16200,
+     "trad": {
+      "es": {
+       "item": "Comprimidos recubiertos de primidona 250 mg (Primid)"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "Secretaria de Estado da Saúde de Goiás (SES-GO)",
+    "url": "https://goias.gov.br/saude/wp-content/uploads/sites/34/licitacao/ata-de-registro-de-preco/2026/120399-A.pdf"
+   },
+   "trad": {
+    "es": {
+     "objeto": "Registro de precios de supositorios de mesalazina 500 mg y comprimidos de primidona 100/250 mg, para la Central Estadual de Medicamentos de Alto Costo Juarez Barbosa (CEMAC)",
+     "detalle": "Tres ítems registrados: ítem 1, supositorios de mesalazina 500 mg (Mesacol, Takeda), 153.252 unidades a R$5,11 = R$783.117,72; ítem 9, comprimidos recubiertos de primidona 100 mg (Primid, Apsen), 43.740 unidades a R$0,48 = R$20.995,20; ítem 10, comprimidos recubiertos de primidona 250 mg (Primid, Apsen), 16.200 unidades a R$1,14 = R$18.468,00. El pregão se publicó el 6 de julio de 2026; el acta se firmó en Goiânia el 27 de agosto de 2026. La vigencia es de un año desde el primer día hábil posterior a la publicación en el PNCP, prorrogable por igual período."
+    }
+   }
+  },
+  {
+   "id": "br-goias-ata109-2026-gomedical-tiras-glicemia",
+   "fecha": "2026-08-27",
+   "ambito": "estadual (Goiás)",
+   "organismo": "Secretaria de Estado da Saúde de Goiás (SES-GO)",
+   "procedimiento": "Pregão Eletrônico nº 118/2026 (SRP), Ata de Registro de Preços 109/2026 \"A\" (SES), processo nº 202600005014869 (Contratação SISLOG nº 119895)",
+   "objeto": "Price registration for blood-glucose test strips to meet court-ordered demands, for the Central Estadual de Medicamentos de Alto Custo Juarez Barbosa (CEMAC)",
+   "rubro": "dispositivos",
+   "proveedor": "G.O Medical Ltda.",
+   "monto": 35043.84,
+   "moneda": "BRL",
+   "detalle": "Item 5, Sinocare blood-glucose test strips (ANVISA registration 81464750154), boxes of 50 units, 109,512 units at R$0.32 = R$35,043.84. The pregão was published June 26, 2026; the ata is dated August 18, 2026 in Goiânia. Validity is one year from the first business day after PNCP publication, extendable for an equal period.",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Sinocare blood-glucose test strips, box of 50",
+     "precio": 0.32,
+     "cantidad": 109512,
+     "trad": {
+      "es": {
+       "item": "Tiras reactivas de glucemia Sinocare, caja de 50"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "Secretaria de Estado da Saúde de Goiás (SES-GO)",
+    "url": "https://goias.gov.br/saude/wp-content/uploads/sites/34/licitacao/ata-de-registro-de-preco/2026/119895-A.pdf"
+   },
+   "trad": {
+    "es": {
+     "objeto": "Registro de precios de tiras reactivas para medir glucemia destinadas a atender demandas judiciales, para la Central Estadual de Medicamentos de Alto Costo Juarez Barbosa (CEMAC)",
+     "detalle": "Ítem 5, tiras reactivas de glucemia Sinocare (registro ANVISA 81464750154), cajas de 50 unidades, 109.512 unidades a R$0,32 = R$35.043,84. El pregão se publicó el 26 de junio de 2026; el acta está fechada el 18 de agosto de 2026 en Goiânia. La vigencia es de un año desde el primer día hábil posterior a la publicación en el PNCP, prorrogable por igual período."
     }
    }
   },
@@ -330,6 +498,42 @@
     "es": {
      "objeto": "Registro de precios del medicamento oncologico clorhidrato de pazopanib 200 mg",
      "detalle": "Item 1: clorhidrato de pazopanib 200 mg comprimidos recubiertos (generico, fabricado por Eurofarma, registro ANVISA 1004315470011), 10.800 unidades a R$52,30 = R$564.840,00. El texto del acta esta fechado el 16 de junio de 2026, con firmas electronicas registradas el 25 de junio y el 7 de julio de 2026; el Pregao Eletronico 63/2026 subyacente fue publicado el 15 de abril de 2026. La vigencia es de un año desde el primer dia habil posterior a la publicacion en el PNCP (fecha de publicacion no indicada en el documento), prorrogable por igual periodo."
+    }
+   }
+  },
+  {
+   "id": "br-goias-ata77-2026-coloplast-cateter-uretral",
+   "fecha": "2026-06-10",
+   "ambito": "estadual (Goiás)",
+   "organismo": "Secretaria de Estado da Saúde de Goiás (SES-GO)",
+   "procedimiento": "Pregão Eletrônico nº 86/2026 (SRP), Ata de Registro de Preços 77/2026 \"A\" (SES), processo nº 202600005014507",
+   "objeto": "Price registration for single-use, hydrophilic-coated male urinary catheters, caliber 10 (CH10)",
+   "rubro": "dispositivos",
+   "proveedor": "Coloplast do Brasil Ltda.",
+   "monto": 36000,
+   "moneda": "BRL",
+   "detalle": "Item 1, SpeediCath hydrophilic-coated male urinary catheter, caliber 10 (ANVISA registration 10430310196), 3,600 units at R$10.00 = R$36,000.00. The pregão was published May 11, 2026; the ata was signed in Goiânia June 8, 2026. Material shelf life is 24 months from manufacture. Price-registration validity is one year from the first business day after PNCP publication, extendable for an equal period.",
+   "vence": null,
+   "precios": [
+    {
+     "item": "SpeediCath hydrophilic-coated male urinary catheter, CH10",
+     "precio": 10.0,
+     "cantidad": 3600,
+     "trad": {
+      "es": {
+       "item": "Catéter uretral masculino hidrofílico SpeediCath, calibre 10 (CH10)"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "Secretaria de Estado da Saúde de Goiás (SES-GO)",
+    "url": "https://goias.gov.br/saude/wp-content/uploads/sites/34/licitacao/ata-de-registro-de-preco/2026/119834-A.pdf"
+   },
+   "trad": {
+    "es": {
+     "objeto": "Registro de precios de catéteres uretrales masculinos hidrofílicos de un solo uso, calibre 10 (CH10)",
+     "detalle": "Ítem 1, catéter uretral masculino hidrofílico SpeediCath, calibre 10 (registro ANVISA 10430310196), 3.600 unidades a R$10,00 = R$36.000,00. El pregão se publicó el 11 de mayo de 2026; el acta se firmó en Goiânia el 8 de junio de 2026. La validez del material es de 24 meses desde la fabricación. La vigencia del registro de precios es de un año desde el primer día hábil posterior a la publicación en el PNCP, prorrogable por igual período."
     }
    }
   },

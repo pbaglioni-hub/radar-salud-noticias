@@ -1,6 +1,30 @@
 {
- "actualizado": "2026-11-25",
+ "actualizado": "2026-11-30",
  "adjudicaciones": [
+  {
+   "id": "co-candelaria-11227007-caribe-osteosintesis",
+   "fecha": "2026-11-24",
+   "ambito": "Magdalena (El Banco)",
+   "organismo": "E.S.E. Hospital La Candelaria",
+   "procedimiento": "Proceso de contratación CO1.BDOS.11227007",
+   "objeto": "Suministro de material de osteosíntesis para la E.S.E. Hospital La Candelaria",
+   "rubro": "traumatologia",
+   "proveedor": "Suministros y Servicios Especializados del Caribe S.A.S.",
+   "monto": 50000000,
+   "moneda": "COP",
+   "detalle": "El dataset no informa precios unitarios ni cantidades por ítem. Contrato firmado el 24 de noviembre de 2026.",
+   "vence": "2026-12-24",
+   "fuente": {
+    "nombre": "Datos Abiertos SECOP II (Colombia Compra Eficiente)",
+    "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Supply of osteosynthesis material for E.S.E. Hospital La Candelaria",
+     "detalle": "The dataset does not report unit prices or per-item quantities. Contract signed November 24, 2026."
+    }
+   }
+  },
   {
    "id": "co-honda-11215021-traumasur-osteosintesis",
    "fecha": "2026-11-20",
@@ -122,6 +146,78 @@
    }
   },
   {
+   "id": "co-rases8-10701869-medipohds-oncologiaintegral",
+   "fecha": "2026-10-09",
+   "ambito": "Atlántico (Soledad)",
+   "organismo": "Regional de Aseguramiento en Salud N° 8 (Policía Nacional)",
+   "procedimiento": "Proceso de contratación CO1.BDOS.10701869",
+   "objeto": "Prestación integral de servicios de salud para la atención oncológica: detección temprana, diagnóstico, tratamiento y rehabilitación, administración de quimioterapia, radioterapia y medicamentos oncológicos ambulatorios",
+   "rubro": "oncologia",
+   "proveedor": "UT MEDIPOHDS, Radio Oncológico del Caribe y Cardiocentro Pediátrico",
+   "monto": 300000000,
+   "moneda": "COP",
+   "detalle": "Es un contrato de servicios integrales de atención oncológica (tipo paquete), no una adjudicación de un medicamento oncológico puntual con precio unitario.",
+   "vence": "2026-12-31",
+   "fuente": {
+    "nombre": "Datos Abiertos SECOP II (Colombia Compra Eficiente)",
+    "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Comprehensive oncology health services: early detection, diagnosis, treatment and rehabilitation, chemotherapy administration, radiotherapy, and outpatient oncology medicines",
+     "detalle": "This is a comprehensive, package-style oncology care services contract, not an award for a specific oncology drug with a unit price."
+    }
+   }
+  },
+  {
+   "id": "co-rases8-10735340-napoleonfranco-oncologiapediatrica",
+   "fecha": "2026-09-24",
+   "ambito": "Atlántico (Soledad)",
+   "organismo": "Regional de Aseguramiento en Salud N° 8 (Policía Nacional)",
+   "procedimiento": "Proceso de contratación CO1.BDOS.10735340",
+   "objeto": "Prestación de servicios de salud pediátricos y oncológicos, incluyendo consulta externa, hospitalización, urgencias, procedimientos ambulatorios, quimioterapias y dispensación de medicamentos e insumos intrahospitalarios",
+   "rubro": "oncologia",
+   "proveedor": "Fundación Hospital Infantil Napoleón Franco Pareja",
+   "monto": 262500000,
+   "moneda": "COP",
+   "detalle": "Es un contrato de servicios integrales (tipo paquete), no una adjudicación de un medicamento oncológico puntual con precio unitario.",
+   "vence": "2026-12-31",
+   "fuente": {
+    "nombre": "Datos Abiertos SECOP II (Colombia Compra Eficiente)",
+    "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Provision of pediatric and oncology health services, including outpatient consultation, hospitalization, emergency care, outpatient procedures, chemotherapy and in-hospital medicine/supply dispensing",
+     "detalle": "This is a comprehensive, package-style services contract, not an award for a specific oncology drug with a unit price."
+    }
+   }
+  },
+  {
+   "id": "co-uniatlantico-10537733-osteonorte-osteosintesis",
+   "fecha": "2026-08-19",
+   "ambito": "Atlántico (Puerto Colombia)",
+   "organismo": "Universidad del Atlántico (unidad de salud)",
+   "procedimiento": "Proceso de contratación CO1.BDOS.10537733",
+   "objeto": "Suministro integral de dispositivos médico quirúrgicos y materiales de osteosíntesis para los usuarios afiliados a la unidad de salud",
+   "rubro": "traumatologia",
+   "proveedor": "Osteonorte",
+   "monto": 200000000,
+   "moneda": "COP",
+   "detalle": "El dataset no informa precios unitarios ni cantidades por ítem.",
+   "vence": "2026-12-31",
+   "fuente": {
+    "nombre": "Datos Abiertos SECOP II (Colombia Compra Eficiente)",
+    "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Comprehensive supply of medical-surgical devices and osteosynthesis materials for the health unit's affiliated users",
+     "detalle": "The dataset does not report unit prices or per-item quantities."
+    }
+   }
+  },
+  {
    "id": "co-subred-centro-oriente-10574798-hospiclinic-osteosintesis",
    "fecha": "2026-07-31",
    "ambito": "Bogotá D.C.",
@@ -194,6 +290,30 @@
    }
   },
   {
+   "id": "co-rases5-10103579-disortho-osteosintesis",
+   "fecha": "2026-06-12",
+   "ambito": "Santander",
+   "organismo": "Regional de Aseguramiento en Salud N°5 (Policía Nacional)",
+   "procedimiento": "Proceso de contratación CO1.BDOS.10103579",
+   "objeto": "Suministro de elementos de osteosíntesis para el servicio de cirugía para los usuarios del subsistema de salud de la Policía Nacional, Regional 5",
+   "rubro": "traumatologia",
+   "proveedor": "Disortho SAS",
+   "monto": 661248000,
+   "moneda": "COP",
+   "detalle": "El dataset no informa precios unitarios ni cantidades por ítem.",
+   "vence": "2026-11-30",
+   "fuente": {
+    "nombre": "Datos Abiertos SECOP II (Colombia Compra Eficiente)",
+    "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Supply of osteosynthesis elements for the surgery service for National Police health-system users, Regional 5",
+     "detalle": "The dataset does not report unit prices or per-item quantities."
+    }
+   }
+  },
+  {
    "id": "co-sjd-rionegro-10252459-las-electromedicina",
    "fecha": "2026-05-19",
    "ambito": "Antioquia (Rionegro)",
@@ -214,6 +334,30 @@
     "en": {
      "objeto": "Purchase of biomedical equipment: defibrillator and external pacemaker",
      "detalle": "The contracts dataset does not report unit prices or per-item quantities."
+    }
+   }
+  },
+  {
+   "id": "co-dispmedellin-10151365-hualo-osteosintesis",
+   "fecha": "2026-04-27",
+   "ambito": "Antioquia (Medellín)",
+   "organismo": "Dispensario Médico de Medellín (Fuerzas Militares)",
+   "procedimiento": "Proceso de contratación CO1.BDOS.10151365",
+   "objeto": "Suministro de material de osteosíntesis para los usuarios y beneficiarios del subsistema de salud de las Fuerzas Militares, vigencia 2026",
+   "rubro": "traumatologia",
+   "proveedor": "Hualo y Compañía Limitada",
+   "monto": 75000000,
+   "moneda": "COP",
+   "detalle": "El dataset no informa precios unitarios ni cantidades por ítem.",
+   "vence": "2026-12-15",
+   "fuente": {
+    "nombre": "Datos Abiertos SECOP II (Colombia Compra Eficiente)",
+    "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Supply of osteosynthesis material for Armed Forces health-subsystem users, 2026 term",
+     "detalle": "The dataset does not report unit prices or per-item quantities."
     }
    }
   },
@@ -262,6 +406,152 @@
     "en": {
      "objeto": "Supply of a biphasic multiparameter-monitor defibrillator, pacemaker, built-in thermal printer and accessories",
      "detalle": "The contracts dataset does not report unit prices, per-item quantities, or the contract's term."
+    }
+   }
+  },
+  {
+   "id": "co-orinoquia-10122105-oritech-osteosintesis",
+   "fecha": "2026-04-06",
+   "ambito": "Casanare (Yopal)",
+   "organismo": "Hospital Regional de la Orinoquia E.S.E.",
+   "procedimiento": "Proceso de contratación CO1.BDOS.10122105",
+   "objeto": "Suministro de material de osteosíntesis, injertos óseos y dispositivos médico quirúrgicos para las especialidades de ortopedia y traumatología",
+   "rubro": "traumatologia",
+   "proveedor": "Oritech SAS",
+   "monto": 4524124620,
+   "moneda": "COP",
+   "detalle": "El dataset no informa precios unitarios ni cantidades por ítem.",
+   "vence": "2026-12-07",
+   "fuente": {
+    "nombre": "Datos Abiertos SECOP II (Colombia Compra Eficiente)",
+    "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Supply of osteosynthesis material, bone grafts and medical-surgical devices for the orthopedics and traumatology specialties",
+     "detalle": "The dataset does not report unit prices or per-item quantities."
+    }
+   }
+  },
+  {
+   "id": "co-rases6-10016838-oncomedica-oncologiaintegral",
+   "fecha": "2026-03-31",
+   "ambito": "Antioquia (Envigado)",
+   "organismo": "Regional de Aseguramiento en Salud N°6 (Policía Nacional)",
+   "procedimiento": "Proceso de contratación CO1.BDOS.10016838",
+   "objeto": "Prestación de servicios integrales de oncología, quimioterapia, radioterapia, imagenología, procedimientos diagnósticos/terapéuticos, suministro de medicamentos oncológicos y actividades quirúrgicas para el tratamiento del cáncer",
+   "rubro": "oncologia",
+   "proveedor": "Oncomedica S.A.",
+   "monto": 1779429180,
+   "moneda": "COP",
+   "detalle": "Es un contrato de servicios integrales de atención oncológica (tipo paquete), no una adjudicación de un medicamento oncológico puntual con precio unitario. Contrato distinto del ya registrado con Centro Oncológico de Antioquia para la misma Regional de Aseguramiento.",
+   "vence": "2026-11-30",
+   "fuente": {
+    "nombre": "Datos Abiertos SECOP II (Colombia Compra Eficiente)",
+    "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Comprehensive oncology, chemotherapy, radiotherapy, imaging, diagnostic/therapeutic procedures, oncology-drug supply and cancer-treatment surgical services",
+     "detalle": "This is a comprehensive, package-style oncology care services contract, not an award for a specific oncology drug with a unit price. A separate contract from the one already on file with Centro Oncológico de Antioquia for the same Regional de Aseguramiento."
+    }
+   }
+  },
+  {
+   "id": "co-sofiacaldas-9363198-stjude-cardioritmo",
+   "fecha": "2026-02-09",
+   "ambito": "Caldas (Manizales)",
+   "organismo": "Hospital Departamental Universitario Santa Sofía de Caldas",
+   "procedimiento": "Proceso de contratación CO1.BDOS.9363198",
+   "objeto": "Consignación de material médico quirúrgico en las líneas de cardioritmo, hemodinamia, vascular periférico y electrofisiología",
+   "rubro": "cardiovascular",
+   "proveedor": "St. Jude Medical Colombia Ltda. (Abbott)",
+   "monto": 1730000000,
+   "moneda": "COP",
+   "detalle": "El dataset de contratos no informa precios unitarios ni cantidades por ítem; suministro en consignación según necesidad clínica. Mismo hospital y tipo de línea que el contrato paralelo con Boston Scientific Colombia (CO1.BDOS.9468401).",
+   "vence": "2026-12-31",
+   "fuente": {
+    "nombre": "Datos Abiertos SECOP II (Colombia Compra Eficiente)",
+    "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json"
+   },
+   "comentario": "Dos líderes globales en cardioritmo/electrofisiología (Abbott vía St. Jude Medical y Boston Scientific) consignando material en el mismo hospital de Manizales por un total combinado de más de $2.100 millones COP; señal de que ese centro está consolidando su programa de electrofisiología y hemodinamia.",
+   "trad": {
+    "en": {
+     "objeto": "Consignment supply of medical-surgical material in the cardiac rhythm management, hemodynamics, peripheral vascular and electrophysiology lines",
+     "detalle": "The contracts dataset does not report unit prices or per-item quantities; supply is on an as-needed clinical consignment basis. Same hospital and product lines as the parallel contract with Boston Scientific Colombia (CO1.BDOS.9468401).",
+     "comentario": "Two global leaders in cardiac rhythm management/electrophysiology (Abbott via St. Jude Medical, and Boston Scientific) are both consigning material to the same Manizales hospital, combined worth over $2.1 billion COP; a sign that center is building up its electrophysiology and hemodynamics program."
+    }
+   }
+  },
+  {
+   "id": "co-sofiacaldas-9468401-bostonscientific-cardioritmo",
+   "fecha": "2026-01-23",
+   "ambito": "Caldas (Manizales)",
+   "organismo": "Hospital Departamental Universitario Santa Sofía de Caldas",
+   "procedimiento": "Proceso de contratación CO1.BDOS.9468401",
+   "objeto": "Consignación de material médico quirúrgico en las líneas de cardioritmo, hemodinamia, vascular periférico y electrofisiología",
+   "rubro": "cardiovascular",
+   "proveedor": "Boston Scientific Colombia Ltda",
+   "monto": 375000000,
+   "moneda": "COP",
+   "detalle": "El dataset de contratos no informa precios unitarios ni cantidades por ítem; suministro en consignación según necesidad clínica.",
+   "vence": "2026-12-31",
+   "fuente": {
+    "nombre": "Datos Abiertos SECOP II (Colombia Compra Eficiente)",
+    "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Consignment supply of medical-surgical material in the cardiac rhythm management, hemodynamics, peripheral vascular and electrophysiology lines",
+     "detalle": "The contracts dataset does not report unit prices or per-item quantities; supply is on an as-needed clinical consignment basis."
+    }
+   }
+  },
+  {
+   "id": "co-magdalenamedio-9393734-lh-osteosintesis",
+   "fecha": "2026-01-08",
+   "ambito": "Santander (Barrancabermeja)",
+   "organismo": "E.S.E. Hospital Regional del Magdalena Medio",
+   "procedimiento": "Proceso de contratación CO1.BDOS.9393734",
+   "objeto": "Depósito en calidad de compra de material de osteosíntesis para la especialidad de ortopedia",
+   "rubro": "traumatologia",
+   "proveedor": "LH S.A.S",
+   "monto": 240000000,
+   "moneda": "COP",
+   "detalle": "El dataset no informa precios unitarios ni cantidades por ítem.",
+   "vence": "2026-12-27",
+   "fuente": {
+    "nombre": "Datos Abiertos SECOP II (Colombia Compra Eficiente)",
+    "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Deposit-purchase arrangement for osteosynthesis material for the orthopedics specialty",
+     "detalle": "The dataset does not report unit prices or per-item quantities."
+    }
+   }
+  },
+  {
+   "id": "co-caqueza-9368185-innomed-osteosintesis",
+   "fecha": "2026-01-06",
+   "ambito": "Cundinamarca (Cáqueza)",
+   "organismo": "E.S.E. Hospital San Rafael de Cáqueza",
+   "procedimiento": "Proceso de contratación CO1.BDOS.9368185",
+   "objeto": "Suministro de material de osteosíntesis para la E.S.E. Hospital San Rafael de Cáqueza",
+   "rubro": "traumatologia",
+   "proveedor": "Innomed S.A",
+   "monto": 350000000,
+   "moneda": "COP",
+   "detalle": "El dataset no informa precios unitarios ni cantidades por ítem.",
+   "vence": "2026-12-31",
+   "fuente": {
+    "nombre": "Datos Abiertos SECOP II (Colombia Compra Eficiente)",
+    "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Supply of osteosynthesis material for E.S.E. Hospital San Rafael de Cáqueza",
+     "detalle": "The dataset does not report unit prices or per-item quantities."
     }
    }
   },

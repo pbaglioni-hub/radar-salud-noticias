@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-27",
+ "actualizado": "2026-11-30",
  "adjudicaciones": [
   {
    "id": "cl-hlh-1057544-351-lp26-medtronic",
@@ -142,6 +142,290 @@
      }
     }
    ]
+  },
+  {
+   "id": "cl-pereira-875646-6-lr26-mkaplan",
+   "fecha": "2026-05-27",
+   "ambito": "Región de Valparaíso",
+   "organismo": "Hospital Dr. Eduardo Pereira Ramírez (Valparaíso)",
+   "procedimiento": "Licitación Pública 875646-6-LR26 (\"PROTESIS E INSUMOS I\")",
+   "objeto": "Convenio de suministro de prótesis e insumos vasculares (injertos de dacron/PTFE, parches y shunt de carótida) para la Unidad de Pabellón Recuperación y Arco C (licitación \"Prótesis e Insumos I\")",
+   "rubro": "cardiovascular",
+   "proveedor": "M. Kaplan y Cía. Ltda.",
+   "monto": 48862400,
+   "moneda": "CLP",
+   "detalle": "Este proveedor se adjudicó 6 ítems: prótesis tubular de PTFE 6 mm x 30 cm (20 u. a $420.000); prótesis cónica/taper de PTFE 4-6 mm x 30 cm (16 u. a $670.000); parche vascular sintético de carótida 1x7 (20 u. a $87.120); parche vascular biológico de pericardio bovino 1x6 (16 u. a $240.000); valvulótomo hidrofílico de 1,5 mm con hojas retráctiles de 1,5 a 6 mm (16 u. a $1.200.000); y shunt de carótida Pruitt F3, 8 y 9 Fr (16 u. a $310.000). Total adjudicado: $48.862.400.",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Prótesis tubular de PTFE 6 mm, 30 cm",
+     "precio": 420000,
+     "cantidad": 20,
+     "trad": {
+      "en": {
+       "item": "PTFE tubular graft 6 mm, 30 cm"
+      }
+     }
+    },
+    {
+     "item": "Prótesis cónica (taper) de PTFE 4-6 mm x 30 cm",
+     "precio": 670000,
+     "cantidad": 16,
+     "trad": {
+      "en": {
+       "item": "Tapered PTFE graft 4-6 mm x 30 cm"
+      }
+     }
+    },
+    {
+     "item": "Parche vascular sintético de carótida 1x7",
+     "precio": 87120,
+     "cantidad": 20,
+     "trad": {
+      "en": {
+       "item": "Synthetic carotid patch 1x7"
+      }
+     }
+    },
+    {
+     "item": "Parche vascular biológico de pericardio bovino 1x6",
+     "precio": 240000,
+     "cantidad": 16,
+     "trad": {
+      "en": {
+       "item": "Bovine pericardium biological patch 1x6"
+      }
+     }
+    },
+    {
+     "item": "Valvulótomo hidrofílico 1,5 mm (hojas retráctiles 1,5-6 mm)",
+     "precio": 1200000,
+     "cantidad": 16,
+     "trad": {
+      "en": {
+       "item": "Hydrophilic valvulotome 1.5 mm (retractable blades 1.5-6 mm)"
+      }
+     }
+    },
+    {
+     "item": "Shunt de carótida Pruitt F3, 8 y 9 Fr",
+     "precio": 310000,
+     "cantidad": 16,
+     "trad": {
+      "en": {
+       "item": "Pruitt F3 carotid shunt, 8 and 9 Fr"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PortalChile / Mercado Público (DecideChile)",
+    "url": "https://www.portalchile.org/licitacion/875646-6-LR26"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Supply agreement for vascular prostheses and supplies (Dacron/PTFE grafts, patches and a carotid shunt) for the Recovery Ward and Cath Lab (\"Prostheses and Supplies I\" tender)",
+     "comentario": "This is a significant purchase of vascular grafts (aortic/bifemoral bypass) and surgical patches at a regional hospital; the per-supplier unit prices are a useful benchmark for bidding on similar agreements at other hospitals.",
+     "detalle": "This supplier was awarded 6 items: PTFE tubular graft 6 mm x 30 cm (20 units at $420,000); tapered PTFE graft 4-6 mm x 30 cm (16 units at $670,000); synthetic carotid patch 1x7 (20 units at $87,120); bovine pericardium biological patch 1x6 (16 units at $240,000); hydrophilic valvulotome 1.5 mm with retractable blades 1.5 to 6 mm (16 units at $1,200,000); and Pruitt carotid shunt F3, 8 and 9 Fr (16 units at $310,000). Total awarded: $48,862,400."
+    }
+   },
+   "comentario": "Es una compra relevante de injertos vasculares (bypass aórtico/bifemoral) y parches para cirugía vascular en un hospital regional; los precios unitarios por proveedor sirven de referencia para ofertar en convenios similares de otros hospitales."
+  },
+  {
+   "id": "cl-pereira-875646-6-lr26-arlab",
+   "fecha": "2026-05-27",
+   "ambito": "Región de Valparaíso",
+   "organismo": "Hospital Dr. Eduardo Pereira Ramírez (Valparaíso)",
+   "procedimiento": "Licitación Pública 875646-6-LR26 (\"PROTESIS E INSUMOS I\")",
+   "objeto": "Convenio de suministro de prótesis e insumos vasculares (injertos de dacron/PTFE, parches y shunt de carótida) para la Unidad de Pabellón Recuperación y Arco C (licitación \"Prótesis e Insumos I\")",
+   "rubro": "cardiovascular",
+   "proveedor": "Arlab Ltda. (Artículos, Equipos y Productos para la Medicina, Laboratorios y la Industria Ltda.)",
+   "monto": 48776000,
+   "moneda": "CLP",
+   "detalle": "Este proveedor se adjudicó 6 ítems de prótesis anilladas de PTFE y una prótesis bifurcada de dacron, todos a $469.000 cada uno: prótesis anillada de PTFE 6 mm x 80 cm (16 u.); 6 mm x 50-60 cm (20 u.); 6 mm x 40 cm (20 u.); 8 mm x 70-80 cm (16 u.); 8 mm x 40 cm (16 u.); y prótesis bifurcada de dacron 24x12 mm para bypass aórtico (16 u.). Total adjudicado: $48.776.000.",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Prótesis anillada de PTFE 6 mm, 80 cm",
+     "precio": 469000,
+     "cantidad": 16,
+     "trad": {
+      "en": {
+       "item": "Ringed PTFE graft 6 mm, 80 cm"
+      }
+     }
+    },
+    {
+     "item": "Prótesis anillada de PTFE 6 mm, 50-60 cm",
+     "precio": 469000,
+     "cantidad": 20,
+     "trad": {
+      "en": {
+       "item": "Ringed PTFE graft 6 mm, 50-60 cm"
+      }
+     }
+    },
+    {
+     "item": "Prótesis anillada de PTFE 6 mm, 40 cm",
+     "precio": 469000,
+     "cantidad": 20,
+     "trad": {
+      "en": {
+       "item": "Ringed PTFE graft 6 mm, 40 cm"
+      }
+     }
+    },
+    {
+     "item": "Prótesis anillada de PTFE 8 mm, 70-80 cm",
+     "precio": 469000,
+     "cantidad": 16,
+     "trad": {
+      "en": {
+       "item": "Ringed PTFE graft 8 mm, 70-80 cm"
+      }
+     }
+    },
+    {
+     "item": "Prótesis anillada de PTFE 8 mm, 40 cm",
+     "precio": 469000,
+     "cantidad": 16,
+     "trad": {
+      "en": {
+       "item": "Ringed PTFE graft 8 mm, 40 cm"
+      }
+     }
+    },
+    {
+     "item": "Prótesis bifurcada de dacron 24x12 mm (bypass aórtico)",
+     "precio": 469000,
+     "cantidad": 16,
+     "trad": {
+      "en": {
+       "item": "Bifurcated Dacron graft 24x12 mm (aortic bypass)"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PortalChile / Mercado Público (DecideChile)",
+    "url": "https://www.portalchile.org/licitacion/875646-6-LR26"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Supply agreement for vascular prostheses and supplies (Dacron/PTFE grafts, patches and a carotid shunt) for the Recovery Ward and Cath Lab (\"Prostheses and Supplies I\" tender)",
+     "comentario": "This is a significant purchase of vascular grafts (aortic/bifemoral bypass) and surgical patches at a regional hospital; the per-supplier unit prices are a useful benchmark for bidding on similar agreements at other hospitals.",
+     "detalle": "This supplier was awarded 6 ringed PTFE graft items and one bifurcated Dacron graft, all at $469,000 each: ringed PTFE graft 6 mm x 80 cm (16 units); 6 mm x 50-60 cm (20 units); 6 mm x 40 cm (20 units); 8 mm x 70-80 cm (16 units); 8 mm x 40 cm (16 units); and bifurcated Dacron graft 24x12 mm for aortic bypass (16 units). Total awarded: $48,776,000."
+    }
+   },
+   "comentario": "Es una compra relevante de injertos vasculares (bypass aórtico/bifemoral) y parches para cirugía vascular en un hospital regional; los precios unitarios por proveedor sirven de referencia para ofertar en convenios similares de otros hospitales."
+  },
+  {
+   "id": "cl-pereira-875646-6-lr26-cardiotec",
+   "fecha": "2026-05-27",
+   "ambito": "Región de Valparaíso",
+   "organismo": "Hospital Dr. Eduardo Pereira Ramírez (Valparaíso)",
+   "procedimiento": "Licitación Pública 875646-6-LR26 (\"PROTESIS E INSUMOS I\")",
+   "objeto": "Convenio de suministro de prótesis e insumos vasculares (injertos de dacron/PTFE, parches y shunt de carótida) para la Unidad de Pabellón Recuperación y Arco C (licitación \"Prótesis e Insumos I\")",
+   "rubro": "cardiovascular",
+   "proveedor": "Cardiotec Vascularis SpA",
+   "monto": 46760000,
+   "moneda": "CLP",
+   "detalle": "Este proveedor se adjudicó 8 ítems: prótesis bifurcada de dacron 22x11 mm (20 u.), 16x8 mm (20 u.) y 18x9 mm (24 u.) para bypass aórtico/bifemoral, todas a $340.000; prótesis vascular de dacron 20x10 mm bifurcada (16 u.) y 14x7 mm bifurcada (16 u.), a $340.000; prótesis de dacron 10 mm x 30-40 cm (20 u.) y prótesis recta de dacron 8 mm x 50-60 cm (16 u.), a $250.000; y parche vascular biológico de pericardio bovino 2x9 (20 u.) a $256.000. Total adjudicado: $46.760.000.",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Prótesis bifurcada de dacron 22x11 mm (bypass aórtico)",
+     "precio": 340000,
+     "cantidad": 20,
+     "trad": {
+      "en": {
+       "item": "Bifurcated Dacron graft 22x11 mm (aortic bypass)"
+      }
+     }
+    },
+    {
+     "item": "Prótesis bifurcada de dacron 16x8 mm (bypass aórtico bifemoral)",
+     "precio": 340000,
+     "cantidad": 20,
+     "trad": {
+      "en": {
+       "item": "Bifurcated Dacron graft 16x8 mm (aortobifemoral bypass)"
+      }
+     }
+    },
+    {
+     "item": "Prótesis bifurcada de dacron 18x9 mm (bypass aórtico bifemoral)",
+     "precio": 340000,
+     "cantidad": 24,
+     "trad": {
+      "en": {
+       "item": "Bifurcated Dacron graft 18x9 mm (aortobifemoral bypass)"
+      }
+     }
+    },
+    {
+     "item": "Prótesis vascular de dacron 20x10 mm, bifurcada (bifemoral)",
+     "precio": 340000,
+     "cantidad": 16,
+     "trad": {
+      "en": {
+       "item": "Dacron vascular graft 20x10 mm, bifurcated (bifemoral)"
+      }
+     }
+    },
+    {
+     "item": "Prótesis vascular de dacron 14x7 mm, bifurcada (bifemoral)",
+     "precio": 340000,
+     "cantidad": 16,
+     "trad": {
+      "en": {
+       "item": "Dacron vascular graft 14x7 mm, bifurcated (bifemoral)"
+      }
+     }
+    },
+    {
+     "item": "Prótesis de dacron 10 mm, 30-40 cm",
+     "precio": 250000,
+     "cantidad": 20,
+     "trad": {
+      "en": {
+       "item": "Dacron graft 10 mm, 30-40 cm"
+      }
+     }
+    },
+    {
+     "item": "Prótesis recta de dacron 8 mm, 50-60 cm",
+     "precio": 250000,
+     "cantidad": 16,
+     "trad": {
+      "en": {
+       "item": "Straight Dacron graft 8 mm, 50-60 cm"
+      }
+     }
+    },
+    {
+     "item": "Parche vascular biológico de pericardio bovino 2x9",
+     "precio": 256000,
+     "cantidad": 20,
+     "trad": {
+      "en": {
+       "item": "Bovine pericardium biological patch 2x9"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PortalChile / Mercado Público (DecideChile)",
+    "url": "https://www.portalchile.org/licitacion/875646-6-LR26"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Supply agreement for vascular prostheses and supplies (Dacron/PTFE grafts, patches and a carotid shunt) for the Recovery Ward and Cath Lab (\"Prostheses and Supplies I\" tender)",
+     "comentario": "This is a significant purchase of vascular grafts (aortic/bifemoral bypass) and surgical patches at a regional hospital; the per-supplier unit prices are a useful benchmark for bidding on similar agreements at other hospitals.",
+     "detalle": "This supplier was awarded 8 items: bifurcated Dacron graft 22x11 mm (20 units), 16x8 mm (20 units) and 18x9 mm (24 units) for aortic/bifemoral bypass, all at $340,000; bifurcated Dacron vascular graft 20x10 mm (16 units) and 14x7 mm (16 units), at $340,000; Dacron graft 10 mm x 30-40 cm (20 units) and straight Dacron graft 8 mm x 50-60 cm (16 units), at $250,000; and bovine pericardium biological patch 2x9 (20 units) at $256,000. Total awarded: $46,760,000."
+    }
+   },
+   "comentario": "Es una compra relevante de injertos vasculares (bypass aórtico/bifemoral) y parches para cirugía vascular en un hospital regional; los precios unitarios por proveedor sirven de referencia para ofertar en convenios similares de otros hospitales."
   },
   {
    "id": "cl-hggb-886954-129-lp26-terumo",

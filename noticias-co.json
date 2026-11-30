@@ -1,6 +1,69 @@
 {
- "actualizado": "2026-11-27",
+ "actualizado": "2026-11-30",
  "noticias": [
+  {
+   "id": "co-secop-hmc-hocen-osteosintesis-dic2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "traumatologia",
+   "fecha": "2026-11-27",
+   "ambito": "Nacional",
+   "organismo": "SECOP II (varias entidades)",
+   "titulo": "SECOP II: dos grandes licitaciones por material de osteosíntesis y reemplazos articulares en el Hospital Militar Central y el Hospital Central de la Policía",
+   "resumen": "El Hospital Militar Central abrió la Licitación Pública LP-020-2026-HOMIL para el suministro de material de osteosíntesis, implantes e insumos quirúrgicos con apoyo tecnológico y planeamiento 3D para ortopedia, neurocirugía, otorrinolaringología, cirugía plástica, maxilofacial y cirugía de tórax (66 lotes, precio base $15.159.313.733 COP, duración 8 meses, cierre 11 de diciembre de 2026 a las 9:00). Por separado, el Hospital Central de la Policía Nacional abrió por subasta inversa el proceso PN HOCEN SA 024 2026, para el suministro de elementos de osteosíntesis y reemplazos articulares del servicio de ortopedia del hospital y de la Clínica Sede Sur (56 lotes, precio base $3.662.303.080 COP, duración 185 días, cierre 3 de diciembre de 2026 a las 16:00).",
+   "accion": "Proveedores de material de osteosíntesis, implantes e instrumental ortopédico: revisar los pliegos en SECOP II y presentar oferta antes de cada cierre.",
+   "comentario": "No es un producto cardiovascular directo, pero confirma una demanda muy grande y sostenida de implantes ortopédicos en el sector de sanidad militar y policial; útil para monitorear después quién se adjudica estos lotes (en el histórico de HOMIL, proveedores como Smith & Nephew, Johnson & Johnson MedTech, Disortho y Bioart se reparten lotes de un contrato marco similar).",
+   "fuente": {
+    "nombre": "Datos Abiertos SECOP II (Colombia Compra Eficiente)",
+    "url": "https://www.datos.gov.co/resource/p6dx-8zbt.json"
+   },
+   "licitaciones": [
+    {
+     "numero": "LP-020-2026-HOMIL",
+     "objeto": "Suministro de material de osteosíntesis, implantes e insumos quirúrgicos con apoyo tecnológico para cirugía y planeamiento 3D para ortopedia, neurocirugía, otorrinolaringología, cirugía plástica, maxilofacial y cirugía de tórax",
+     "apertura": "2026-12-11",
+     "hora": "09:00",
+     "monto": "$15.159.313.733",
+     "lugar": "Bogotá D.C.",
+     "rubro": "traumatologia",
+     "trad": {
+      "en": {
+       "objeto": "Supply of osteosynthesis material, implants and surgical supplies with 3D surgical-planning technology support for orthopedics, neurosurgery, ENT, plastic surgery, maxillofacial surgery and thoracic surgery"
+      }
+     }
+    },
+    {
+     "numero": "PN HOCEN SA 024 2026",
+     "objeto": "Suministro de elementos de osteosíntesis y reemplazos articulares para el servicio de ortopedia del Hospital Central de la Policía y la Clínica Sede Sur",
+     "apertura": "2026-12-03",
+     "hora": "16:00",
+     "monto": "$3.662.303.080",
+     "lugar": "Bogotá D.C.",
+     "rubro": "traumatologia",
+     "trad": {
+      "en": {
+       "objeto": "Supply of osteosynthesis elements and joint replacements for the orthopedics service of Hospital Central de la Policía and the Clínica Sede Sur"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "SECOP II: two large tenders for osteosynthesis material and joint replacements at Hospital Militar Central and Hospital Central de la Policía",
+     "resumen": "Hospital Militar Central opened Public Tender LP-020-2026-HOMIL for osteosynthesis material, implants and surgical supplies with 3D planning support for orthopedics, neurosurgery, ENT, plastic surgery, maxillofacial surgery and thoracic surgery (66 lots, base price $15,159,313,733 COP, 8-month term, closing December 11, 2026 at 9:00 AM). Separately, the National Police's Hospital Central de la Policía opened, via reverse auction, process PN HOCEN SA 024 2026 for osteosynthesis elements and joint replacements for its orthopedics service and the Clínica Sede Sur (56 lots, base price $3,662,303,080 COP, 185-day term, closing December 3, 2026 at 4:00 PM).",
+     "accion": "Suppliers of osteosynthesis material, implants and orthopedic instruments should review the bid documents on SECOP II and submit offers before each closing date.",
+     "comentario": "Not a direct cardiovascular product, but it confirms very large, sustained demand for orthopedic implants in the military and police health systems; worth tracking who wins these lots later (in HOMIL's prior framework contract, suppliers such as Smith & Nephew, Johnson & Johnson MedTech, Disortho and Bioart split similar lots).",
+     "licitaciones": [
+      {
+       "objeto": "Supply of osteosynthesis material, implants and surgical supplies with 3D surgical-planning technology support for orthopedics, neurosurgery, ENT, plastic surgery, maxillofacial surgery and thoracic surgery"
+      },
+      {
+       "objeto": "Supply of osteosynthesis elements and joint replacements for the orthopedics service of Hospital Central de la Policía and the Clínica Sede Sur"
+      }
+     ]
+    }
+   }
+  },
   {
    "id": "co-invima-165-164-2026-philips-rayosx-arcoenc-cardiovascular",
    "nivel": "amarillo",
@@ -46,6 +109,73 @@
      "titulo": "INVIMA: defective-product alerts for Vanta AdaptiveStim neurostimulator, Arrow PICC catheters and cuff manometers",
      "resumen": "On November 24, INVIMA published three health alerts for defective products, under follow-up: 408-2026 for the Vanta AdaptiveStim implantable neurostimulator (pain therapy), 410-2026 for Arrow peripherally inserted central catheters, and 409-2026 for a universal cuff pressure manometer. The same day it also published safety reports on MRI systems, hospital sterilizers and a Raumedic intracranial pressure catheter system.",
      "accion": "Clinics, hospitals and distributors: check whether they have these products and ask the importer for the manufacturer's action plan; report incidents to Tecnovigilancia."
+    }
+   }
+  },
+  {
+   "id": "co-invima-410-2026-arrow-cateteres-centrales",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "dispositivos",
+   "fecha": "2026-11-24",
+   "ambito": "Nacional",
+   "organismo": "INVIMA",
+   "titulo": "INVIMA alerta por retiro voluntario de guías con resorte de catéteres centrales Arrow por riesgo de desprendimiento del recubrimiento",
+   "resumen": "El INVIMA publicó la Alerta Sanitaria N° 410-2026 sobre los catéteres centrales para inserción periférica marca Arrow (titular Teleflex Medical Colombia S.A.S., registro sanitario INVIMA 2022DM-0000097-R2). Arrow International LLC inició un retiro voluntario del mercado porque la guía con resorte (Spring Wire Guide) con recubrimiento hidrofílico puede hincharse de forma irregular al hidratarse con solución salina, aglutinarse y desprenderse durante el uso clínico. Los lotes identificados son 33F25C0067, 33F25D0002, 33F25G0031, 33F25B0401, 33F25D0101 y 33F25H083.",
+   "accion": "Establecimientos de salud: contactar al importador Teleflex Medical Colombia para conocer el plan de acción del fabricante, hacer trazabilidad de los lotes afectados y reportar eventos al Programa Nacional de Tecnovigilancia. IPS y profesionales: verificar inventario de catéteres Arrow antes de usarlos y reportar cualquier incidente.",
+   "fuente": {
+    "nombre": "INVIMA",
+    "url": "https://www.invima.gov.co/alertas-sanitarias/cateteres-centrales-para-insercion-periferica-marca-arrow"
+   },
+   "trad": {
+    "en": {
+     "titulo": "INVIMA warns of voluntary recall of Arrow central catheter guidewires over coating detachment risk",
+     "resumen": "INVIMA published Health Alert No. 410-2026 on Arrow-brand peripherally inserted central catheters (holder Teleflex Medical Colombia S.A.S., health registration INVIMA 2022DM-0000097-R2). Arrow International LLC began a voluntary market withdrawal because the hydrophilic-coated Spring Wire Guide can swell irregularly when hydrated with saline, clump and detach during clinical use. The affected lots are 33F25C0067, 33F25D0002, 33F25G0031, 33F25B0401, 33F25D0101 and 33F25H083.",
+     "accion": "Health facilities: contact importer Teleflex Medical Colombia for the manufacturer's action plan, trace affected lots and report events to the National Technovigilance Program. Health providers: check Arrow catheter inventory before use and report any incidents."
+    }
+   }
+  },
+  {
+   "id": "co-secop-hocen-hematooncologia-dic2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "oncologia",
+   "fecha": "2026-11-24",
+   "ambito": "Bogotá D.C.",
+   "organismo": "Hospital Central de la Policía Nacional",
+   "titulo": "SECOP II: licitación por subasta inversa para insumos de hemato-oncología, UCI, gastroenterología y fisiatría del Hospital Central de la Policía",
+   "resumen": "El Hospital Central de la Policía Nacional abrió el proceso PN HOCEN SA 032 2026, por selección abreviada mediante subasta inversa, para el suministro de insumos destinados a los servicios de gastroenterología, fisiatría, unidad de cuidados intensivos y hemato-oncología del hospital, para los usuarios del subsistema de salud de la Policía Nacional. El proceso tiene 29 lotes, precio base de $210.954.555 COP y un mes de duración. El cierre para presentar ofertas es el 1 de diciembre de 2026 a las 10:00.",
+   "accion": "Proveedores de insumos de hemato-oncología y de cuidados intensivos: revisar el pliego en SECOP II (proceso PN HOCEN SA 032 2026) y presentar oferta antes del cierre.",
+   "fuente": {
+    "nombre": "Datos Abiertos SECOP II (Colombia Compra Eficiente)",
+    "url": "https://www.datos.gov.co/resource/p6dx-8zbt.json"
+   },
+   "licitaciones": [
+    {
+     "numero": "PN HOCEN SA 032 2026",
+     "objeto": "Suministro de insumos para los servicios de gastroenterología, fisiatría, unidad de cuidados intensivos y hemato-oncología del Hospital Central de la Policía",
+     "apertura": "2026-12-01",
+     "hora": "10:00",
+     "monto": "$210.954.555",
+     "lugar": "Bogotá D.C.",
+     "rubro": "oncologia",
+     "trad": {
+      "en": {
+       "objeto": "Supply of consumables for the gastroenterology, physiatry, intensive care unit and hemato-oncology services of Hospital Central de la Policía"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "SECOP II: reverse-auction tender for hemato-oncology, ICU, gastroenterology and physiatry supplies at Hospital Central de la Policía",
+     "resumen": "Hospital Central de la Policía Nacional opened process PN HOCEN SA 032 2026, via an abbreviated reverse-auction procedure, for supplies for its gastroenterology, physiatry, intensive care unit and hemato-oncology services, for National Police health-system users. The process has 29 lots, a base price of $210,954,555 COP and a one-month term. The deadline to submit offers is December 1, 2026 at 10:00 AM.",
+     "accion": "Suppliers of hemato-oncology and intensive-care consumables should review the bid documents on SECOP II (process PN HOCEN SA 032 2026) and submit an offer before the closing date.",
+     "licitaciones": [
+      {
+       "objeto": "Supply of consumables for the gastroenterology, physiatry, intensive care unit and hemato-oncology services of Hospital Central de la Policía"
+      }
+     ]
     }
    }
   },
@@ -423,29 +553,6 @@
      "titulo": "INVIMA warns of monomer leakage in Heraeus's gentamicin bone cements",
      "resumen": "INVIMA safety report 149-2026 covers Heraeus Medical GmbH's radiopaque PMMA bone cements with gentamicin (PALACOS R+G pro 40/60/80, PALACOS MV+G pro 40/60/80 and COPAL G+C pro 40/80; INVIMA registration 2020DM-0003812-R1, all lots). The manufacturer reported isolated cases of liquid monomer leakage from the mixing/application systems, which can cause skin or eye contact for the user (irritation, redness, burning).",
      "accion": "Orthopedic surgery services should review their mixing procedure for these bone cements, use adequate protection, and report any event to Tecnovigilancia."
-    }
-   }
-  },
-  {
-   "id": "co-invima-410-2026-arrow-cateteres-centrales",
-   "nivel": "amarillo",
-   "tipo": "otro",
-   "rubro": "dispositivos",
-   "fecha": "2026-11-24",
-   "ambito": "Nacional",
-   "organismo": "INVIMA",
-   "titulo": "INVIMA alerta por retiro voluntario de guías con resorte de catéteres centrales Arrow por riesgo de desprendimiento del recubrimiento",
-   "resumen": "El INVIMA publicó la Alerta Sanitaria N° 410-2026 sobre los catéteres centrales para inserción periférica marca Arrow (titular Teleflex Medical Colombia S.A.S., registro sanitario INVIMA 2022DM-0000097-R2). Arrow International LLC inició un retiro voluntario del mercado porque la guía con resorte (Spring Wire Guide) con recubrimiento hidrofílico puede hincharse de forma irregular al hidratarse con solución salina, aglutinarse y desprenderse durante el uso clínico. Los lotes identificados son 33F25C0067, 33F25D0002, 33F25G0031, 33F25B0401, 33F25D0101 y 33F25H083.",
-   "accion": "Establecimientos de salud: contactar al importador Teleflex Medical Colombia para conocer el plan de acción del fabricante, hacer trazabilidad de los lotes afectados y reportar eventos al Programa Nacional de Tecnovigilancia. IPS y profesionales: verificar inventario de catéteres Arrow antes de usarlos y reportar cualquier incidente.",
-   "fuente": {
-    "nombre": "INVIMA",
-    "url": "https://www.invima.gov.co/alertas-sanitarias/cateteres-centrales-para-insercion-periferica-marca-arrow"
-   },
-   "trad": {
-    "en": {
-     "titulo": "INVIMA warns of voluntary recall of Arrow central catheter guidewires over coating detachment risk",
-     "resumen": "INVIMA published Health Alert No. 410-2026 on Arrow-brand peripherally inserted central catheters (holder Teleflex Medical Colombia S.A.S., health registration INVIMA 2022DM-0000097-R2). Arrow International LLC began a voluntary market withdrawal because the hydrophilic-coated Spring Wire Guide can swell irregularly when hydrated with saline, clump and detach during clinical use. The affected lots are 33F25C0067, 33F25D0002, 33F25G0031, 33F25B0401, 33F25D0101 and 33F25H083.",
-     "accion": "Health facilities: contact importer Teleflex Medical Colombia for the manufacturer's action plan, trace affected lots and report events to the National Technovigilance Program. Health providers: check Arrow catheter inventory before use and report any incidents."
     }
    }
   }

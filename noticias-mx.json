@@ -1,6 +1,75 @@
 {
- "actualizado": "2026-11-27",
+ "actualizado": "2026-11-30",
  "noticias": [
+  {
+   "id": "mx-imss-campeche-tomografo-256-nov2026",
+   "nivel": "verde",
+   "tipo": "otro",
+   "rubro": "dispositivos",
+   "fecha": "2026-11-29",
+   "ambito": "Campeche",
+   "organismo": "IMSS (Delegación Campeche) · Hospital General de Zona No. 4 (Ciudad del Carmen)",
+   "titulo": "IMSS Campeche gets a new 256-slice CT scanner at Hospital General de Zona No. 4 in Ciudad del Carmen",
+   "resumen": "A new 256-slice (axial) computed tomography scanner with AI-assisted 3D image reconstruction arrived at HGZ No. 4 in Ciudad del Carmen under the federal \"Programa Nacional de Sustitucion de Tomografos 2026,\" part of IMSS's \"12 acciones en 120 dias\" plan (action 4, high-tech medical equipment). It will serve about 115,000 beneficiaries once installed, calibrated and staffed; brand/model and cost were not disclosed.",
+   "accion": "Imaging providers and medical-equipment distributors should track the national tomograph-replacement program for further regional rollouts; no public tender details (supplier, price) were disclosed in this release.",
+   "fuente": {
+    "nombre": "IMSS (Boletin 610/2026)",
+    "url": "https://www.imss.gob.mx/prensa/archivo/202611/610"
+   },
+   "trad": {
+    "es": {
+     "titulo": "IMSS Campeche estrena tomógrafo de 256 cortes en el Hospital General de Zona No. 4 de Ciudad del Carmen",
+     "resumen": "Llegó un nuevo tomógrafo axial computarizado de 256 cortes con reconstrucción 3D asistida por IA al HGZ No. 4 de Ciudad del Carmen, dentro del Programa Nacional de Sustitución de Tomógrafos 2026, parte del plan \"12 acciones en 120 días\" del IMSS (acción 4, equipos médicos de alta tecnología). Beneficiará a unas 115.000 personas derechohabientes una vez instalado, calibrado y con personal capacitado; no se dio a conocer marca/modelo ni costo.",
+     "accion": "Proveedores y distribuidores de equipo de imagenología deben seguir el programa nacional de sustitución de tomógrafos para futuras ampliaciones regionales; este comunicado no reveló datos de licitación (proveedor, precio)."
+    }
+   }
+  },
+  {
+   "id": "mx-imss-maquinas-despachadoras-medicamentos-nov2026",
+   "nivel": "verde",
+   "tipo": "otro",
+   "rubro": "medicamentos",
+   "fecha": "2026-11-29",
+   "ambito": "Federal",
+   "organismo": "IMSS (Consejo Técnico) / Birmex",
+   "titulo": "IMSS authorizes 338 medication-dispensing machines for the \"Salud Casa por Casa\" program",
+   "resumen": "The IMSS Technical Council approved space in 338 Unidades de Medicina Familiar (first stage of a planned 1,000 across 24 states) for automated medication-dispensing machines under the \"Farmacias del Bienestar\" strategy, targeting older adults in the Salud Casa por Casa program. Each machine (up to 4 square meters of space) will dispense 22 medication keys mainly for type-2 diabetes, hypertension and lipid disorders. Birmex supplies the medicines, logistics, connectivity and maintenance under a May-2026 sectoral agreement; IMSS provides space, power and connectivity. The machines are separate from regular IMSS pharmacy supply and aim to eventually reach about 13 million older adults nationwide.",
+   "accion": "Pharma distributors and logistics providers serving the public sector should watch for the next phases of this 1,000-machine rollout and Birmex's expanding role as the program's sole supplier/operator.",
+   "fuente": {
+    "nombre": "IMSS (Boletin 609/2026)",
+    "url": "https://www.imss.gob.mx/prensa/archivo/202611/609"
+   },
+   "trad": {
+    "es": {
+     "titulo": "IMSS autoriza instalación de 338 máquinas despachadoras de medicamentos para el programa Salud Casa por Casa",
+     "resumen": "El Consejo Técnico del IMSS aprobó espacios en 338 Unidades de Medicina Familiar (primera etapa de una meta de 1.000 en 24 estados) para máquinas despachadoras automáticas de medicamentos, dentro de la estrategia \"Farmacias del Bienestar\", dirigida a personas adultas mayores del programa Salud Casa por Casa. Cada máquina (hasta 4 m²) despachará 22 claves, principalmente para diabetes tipo 2, hipertensión arterial y dislipidemias. Birmex surte los medicamentos, la logística, la conectividad y el mantenimiento bajo un convenio sectorial de mayo de 2026; el IMSS aporta el espacio, la energía y la conectividad. Las máquinas son independientes del surtimiento regular de farmacias del IMSS y buscan llegar a cerca de 13 millones de adultos mayores en el país.",
+     "accion": "Distribuidores farmacéuticos y de logística para el sector público deben seguir las próximas etapas de este despliegue de 1.000 máquinas y el rol creciente de Birmex como proveedor/operador único del programa."
+    }
+   }
+  },
+  {
+   "id": "mx-imss-doxiciclina-cancer-prostata-nov2026",
+   "nivel": "verde",
+   "tipo": "otro",
+   "rubro": "oncologia",
+   "fecha": "2026-11-28",
+   "ambito": "Federal",
+   "organismo": "IMSS (Coordinación de Investigación en Salud / Red Transversal de Investigación en Cáncer de Próstata)",
+   "titulo": "IMSS researches low-cost antibiotic doxycycline as adjunct therapy for castration-resistant prostate cancer",
+   "resumen": "IMSS's cross-cutting prostate-cancer research network (active since 2024, 24 specialists, 4 projects) is studying whether doxycycline — a low-cost, low-side-effect antibiotic — can improve outcomes in castration-resistant prostate cancer via drug repositioning. A parallel project studies the urine biomarker AR-V7 as a prognosis/survival predictor to help guide treatment choice. Lead researcher Dra. Ivonne Analí Roy García said doxycycline has shown effects on tumor cells and could become a complementary option to improve survival and quality of life, pending completed results. Context: prostate cancer caused about 26,742 new cases and about 7,500 deaths in Mexico in 2020, and is the leading cause of cancer illness and death among Mexican men.",
+   "accion": "Early-stage drug-repositioning research only; no near-term procurement or clinical-guideline impact. Oncology-drug and diagnostics suppliers should monitor the AR-V7 biomarker study as a potential future companion-diagnostic opportunity.",
+   "fuente": {
+    "nombre": "IMSS (Boletin 607/2026)",
+    "url": "https://www.imss.gob.mx/prensa/archivo/202611/607"
+   },
+   "trad": {
+    "es": {
+     "titulo": "IMSS investiga el antibiótico de bajo costo doxiciclina como terapia complementaria para el cáncer de próstata resistente a la castración",
+     "resumen": "La Red Transversal de Investigación en Cáncer de Próstata del IMSS (activa desde 2024, 24 especialistas, 4 proyectos) estudia si la doxiciclina —antibiótico de bajo costo y pocos efectos secundarios— puede mejorar resultados en cáncer de próstata resistente a la castración mediante reposicionamiento de fármacos. Un proyecto paralelo estudia el biomarcador urinario AR-V7 como predictor de pronóstico y supervivencia para orientar el tratamiento. La investigadora responsable, Dra. Ivonne Analí Roy García, señaló que la doxiciclina ha mostrado efectos sobre las células tumorales y podría ser una alternativa complementaria para mejorar la supervivencia y calidad de vida, a falta de resultados concluyentes. Contexto: el cáncer de próstata causó cerca de 26.742 casos nuevos y cerca de 7.500 muertes en México en 2020, y es la principal causa de enfermedad y muerte por cáncer en hombres mexicanos.",
+     "accion": "Investigación en etapa temprana de reposicionamiento de fármacos; sin impacto cercano en compras públicas o guías clínicas. Proveedores de oncológicos y diagnóstico deben seguir el estudio del biomarcador AR-V7 como posible oportunidad futura de diagnóstico complementario."
+    }
+   }
+  },
   {
    "id": "mx-indesalud-saludsinaloa-issea-equipo-medico-nov2026",
    "nivel": "amarillo",
