@@ -1,0 +1,11 @@
+{
+  "name": "radar-pliegos-servidor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Analizador de pliegos con IA para Radar Regulatorio de Salud (Radar Pro)",
+  "type": "module",
+  "main": "server.js",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "unpdf": "2.2.3" }
+}
