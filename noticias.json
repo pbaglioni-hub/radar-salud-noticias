@@ -310,6 +310,201 @@
    }
   },
   {
+   "id": "pba-pbac-cardio-hemodinamia-dic2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-11-30",
+   "ambito": "Buenos Aires",
+   "organismo": "Ministerio de Salud de la Provincia de Buenos Aires",
+   "titulo": "Cardiovascular: hospitales bonaerenses abren esta semana compras de insumos de hemodinamia, catéteres diagnósticos y sets de cardioplejia",
+   "resumen": "El portal de compras de la Provincia de Buenos Aires (PBAC) publica seis procesos de hospitales provinciales con apertura entre el 2 y el 4 de diciembre de 2026: insumos de hemodinamia 2026 y un segundo llamado por medios de contraste para hemodinamia del Hospital José Penna de Bahía Blanca (procedimientos abreviados); catéter diagnóstico y otros (licitación pública) y set de cardioplejia (procedimiento abreviado) del Hospital San Juan de Dios de La Plata; un monitor cardíaco multiparamétrico para UTI del Hospital Alejandro Korn de Melchor Romero; y la licitación privada de medicamentos cardiovasculares para 2027 del Hospital San Roque de Gonnet.",
+   "accion": "Proveedores de insumos de hemodinamia, catéteres, contraste y cirugía cardíaca: ingresar a PBAC con el número de proceso, revisar el pliego y cotizar antes de cada apertura.",
+   "comentario": "Son compras chicas de hospitales públicos provinciales, muchas por procedimiento abreviado o licitación privada, que no salen en el Boletín Oficial nacional: quien las sigue en PBAC suma clientes recurrentes que la competencia no ve.",
+   "fuente": {
+    "nombre": "Portal PBAC – Provincia de Buenos Aires (procesos con apertura próxima)",
+    "url": "https://pbac.cgp.gba.gov.ar/ListarAperturaProxima.aspx"
+   },
+   "licitaciones": [
+    {
+     "numero": "Procedimiento Abreviado 2026-298-99-304",
+     "objeto": "Insumos de hemodinamia 2026 (Hospital José Penna, Bahía Blanca)",
+     "apertura": "2026-12-03",
+     "hora": "11:00",
+     "lugar": "Portal PBAC (pbac.cgp.gba.gov.ar)",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Hemodynamics supplies 2026 (Hospital José Penna, Bahía Blanca)"
+      }
+     }
+    },
+    {
+     "numero": "Procedimiento Abreviado 2026-283-99-304 (2º llamado)",
+     "objeto": "Medios de contraste para hemodinamia (Hospital José Penna, Bahía Blanca)",
+     "apertura": "2026-12-04",
+     "hora": "12:00",
+     "lugar": "Portal PBAC (pbac.cgp.gba.gov.ar)",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Contrast media for hemodynamics (Hospital José Penna, Bahía Blanca)"
+      }
+     }
+    },
+    {
+     "numero": "Licitación Pública 2027-7-2-331",
+     "objeto": "Catéter diagnóstico y otros (Hospital San Juan de Dios, La Plata)",
+     "apertura": "2026-12-04",
+     "hora": "09:00",
+     "lugar": "Portal PBAC (pbac.cgp.gba.gov.ar)",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Diagnostic catheter and other items (Hospital San Juan de Dios, La Plata)"
+      }
+     }
+    },
+    {
+     "numero": "Procedimiento Abreviado 2027-24-99-331",
+     "objeto": "Set de cardioplejia (Hospital San Juan de Dios, La Plata)",
+     "apertura": "2026-12-04",
+     "hora": "11:00",
+     "lugar": "Portal PBAC (pbac.cgp.gba.gov.ar)",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Cardioplegia set (Hospital San Juan de Dios, La Plata)"
+      }
+     }
+    },
+    {
+     "numero": "Procedimiento Abreviado 2026-277-101-309",
+     "objeto": "Monitor cardíaco multiparamétrico para UTI (Hospital Alejandro Korn, Melchor Romero)",
+     "apertura": "2026-12-04",
+     "hora": "10:00",
+     "lugar": "Portal PBAC (pbac.cgp.gba.gov.ar)",
+     "rubro": "dispositivos",
+     "trad": {
+      "en": {
+       "objeto": "Multiparameter cardiac monitor for the ICU (Hospital Alejandro Korn, Melchor Romero)"
+      }
+     }
+    },
+    {
+     "numero": "Licitación Privada 2027-9-2-342",
+     "objeto": "Medicamentos cardiovasculares año 2027 (Hospital San Roque, Gonnet)",
+     "apertura": "2026-12-02",
+     "hora": "09:00",
+     "lugar": "Portal PBAC (pbac.cgp.gba.gov.ar)",
+     "rubro": "medicamentos",
+     "trad": {
+      "en": {
+       "objeto": "Cardiovascular medicines for 2027 (Hospital San Roque, Gonnet)"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "Cardiovascular: Buenos Aires provincial hospitals open purchases of hemodynamics supplies, diagnostic catheters and cardioplegia sets this week",
+     "resumen": "The Buenos Aires Province procurement portal (PBAC) lists six processes from provincial hospitals opening between December 2 and 4, 2026: hemodynamics supplies 2026 and a second call for hemodynamics contrast media at Hospital José Penna in Bahía Blanca (abbreviated procedures); diagnostic catheter and other items (public tender) and a cardioplegia set (abbreviated procedure) at Hospital San Juan de Dios in La Plata; a multiparameter cardiac monitor for the ICU at Hospital Alejandro Korn in Melchor Romero; and the private tender for cardiovascular medicines for 2027 at Hospital San Roque in Gonnet.",
+     "accion": "Suppliers of hemodynamics supplies, catheters, contrast media and cardiac surgery products: look up each process number on PBAC, review the terms and bid before each opening.",
+     "comentario": "These are small purchases by provincial public hospitals, many via abbreviated procedure or private tender, that do not appear in the national Official Gazette: tracking them on PBAC wins recurring customers that competitors miss."
+    }
+   }
+  },
+  {
+   "id": "pba-pbac-licitaciones-privadas-insumos-dic2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "dispositivos",
+   "fecha": "2026-11-30",
+   "ambito": "Buenos Aires",
+   "organismo": "Ministerio de Salud de la Provincia de Buenos Aires",
+   "titulo": "Licitaciones privadas y públicas de hospitales bonaerenses por insumos descartables, de terapia intensiva y de traumatología, con apertura en diciembre",
+   "resumen": "En PBAC figuran, entre otros, estos procesos de hospitales provinciales con apertura en diciembre de 2026: licitación privada 44/2026 del Hospital Eva Perón de San Martín por insumos para Neonatología, UTI, UTIP, UCO, Clínica Médica, Anestesia y Guardia (2/12); licitación privada de insumos descartables del Hospital San Roque de Gonnet (3/12); licitación pública de insumos descartables, de urología, traumatología y otros para el primer semestre de 2027 del Hospital José Penna de Bahía Blanca (9/12); procedimiento abreviado de prótesis de rodilla unicompartimental del Hospital Erill de Escobar (9/12); y licitación privada de insumos descartables (jeringas, agujas, etc.) del Hospital Evita de Lanús (10/12).",
+   "accion": "Distribuidores de insumos médicos y de traumatología: buscar cada número en PBAC, retirar el pliego y cotizar; en las licitaciones privadas el hospital invita a proveedores del rubro, conviene estar inscripto en el registro de proveedores de la Provincia.",
+   "fuente": {
+    "nombre": "Portal PBAC – Provincia de Buenos Aires (procesos con apertura próxima)",
+    "url": "https://pbac.cgp.gba.gov.ar/ListarAperturaProxima.aspx"
+   },
+   "licitaciones": [
+    {
+     "numero": "Licitación Privada 44/2026 (2026-44-2-128)",
+     "objeto": "Insumos para Neonatología, UTI, UTIP, UCO, Clínica Médica, Anestesia y Guardia (Hospital Eva Perón, San Martín)",
+     "apertura": "2026-12-02",
+     "hora": "09:30",
+     "lugar": "Portal PBAC (pbac.cgp.gba.gov.ar)",
+     "rubro": "dispositivos",
+     "trad": {
+      "en": {
+       "objeto": "Supplies for Neonatology, ICU, PICU, CCU, Internal Medicine, Anesthesia and Emergency (Hospital Eva Perón, San Martín)"
+      }
+     }
+    },
+    {
+     "numero": "Licitación Privada 2027-12-2-342",
+     "objeto": "Insumos descartables (Hospital San Roque, Gonnet)",
+     "apertura": "2026-12-03",
+     "hora": "10:00",
+     "lugar": "Portal PBAC (pbac.cgp.gba.gov.ar)",
+     "rubro": "dispositivos",
+     "trad": {
+      "en": {
+       "objeto": "Disposable supplies (Hospital San Roque, Gonnet)"
+      }
+     }
+    },
+    {
+     "numero": "Licitación Pública 2026-297-99-304",
+     "objeto": "Insumos descartables, de urología, traumatología y otros, 1er semestre 2027 (Hospital José Penna, Bahía Blanca)",
+     "apertura": "2026-12-09",
+     "hora": "11:00",
+     "lugar": "Portal PBAC (pbac.cgp.gba.gov.ar)",
+     "rubro": "traumatologia",
+     "trad": {
+      "en": {
+       "objeto": "Disposable, urology, traumatology and other supplies, first half of 2027 (Hospital José Penna, Bahía Blanca)"
+      }
+     }
+    },
+    {
+     "numero": "Procedimiento Abreviado 2026-102-99-291",
+     "objeto": "Prótesis de rodilla unicompartimental (Hospital Dr. E. Erill, Escobar)",
+     "apertura": "2026-12-09",
+     "hora": "10:00",
+     "lugar": "Portal PBAC (pbac.cgp.gba.gov.ar)",
+     "rubro": "traumatologia",
+     "trad": {
+      "en": {
+       "objeto": "Unicompartmental knee prosthesis (Hospital Dr. E. Erill, Escobar)"
+      }
+     }
+    },
+    {
+     "numero": "Licitación Privada 2026-172-2-266",
+     "objeto": "Insumos descartables: jeringas, agujas, etc. (Hospital Evita, Lanús)",
+     "apertura": "2026-12-10",
+     "hora": "10:00",
+     "lugar": "Portal PBAC (pbac.cgp.gba.gov.ar)",
+     "rubro": "dispositivos",
+     "trad": {
+      "en": {
+       "objeto": "Disposable supplies: syringes, needles, etc. (Hospital Evita, Lanús)"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "Private and public tenders from Buenos Aires provincial hospitals for disposable, intensive care and traumatology supplies, opening in December",
+     "resumen": "PBAC lists, among others, these provincial hospital processes opening in December 2026: private tender 44/2026 at Hospital Eva Perón in San Martín for supplies for Neonatology, ICU, PICU, CCU, Internal Medicine, Anesthesia and Emergency (12/2); a private tender for disposable supplies at Hospital San Roque in Gonnet (12/3); a public tender for disposable, urology, traumatology and other supplies for the first half of 2027 at Hospital José Penna in Bahía Blanca (12/9); an abbreviated procedure for a unicompartmental knee prosthesis at Hospital Erill in Escobar (12/9); and a private tender for disposable supplies (syringes, needles, etc.) at Hospital Evita in Lanús (12/10).",
+     "accion": "Medical and traumatology supply distributors: look up each number on PBAC, get the terms and bid; in private tenders the hospital invites suppliers in the field, so it pays to be registered in the Province's supplier registry."
+    }
+   }
+  },
+  {
    "id": "ips-salta-med21870-stent-coronario-liberador-drogas",
    "nivel": "amarillo",
    "tipo": "licitacion",
