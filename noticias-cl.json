@@ -2,52 +2,89 @@
  "actualizado": "2026-11-30",
  "noticias": [
   {
-   "id": "cl-cavrr-tavi-arlab-2026",
-   "nivel": "verde",
-   "tipo": "otro",
-   "rubro": "cardiovascular",
-   "fecha": "2026-08-09",
+   "id": "cl-hggb-neurovascular-stent-nov2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "dispositivos",
+   "fecha": "2026-11-28",
    "ambito": "Región del Biobío",
-   "organismo": "Complejo Asistencial Dr. Víctor Ríos Ruiz",
-   "titulo": "Cardiovascular: el Complejo Asistencial Dr. Víctor Ríos Ruiz adjudica a Arlab un convenio de suministro de kits de válvula TAVI para hemodinamia",
-   "resumen": "El Complejo Asistencial Dr. Víctor Ríos Ruiz (Región del Biobío) adjudicó la licitación pública 1057417-471-LP25, convenio de suministro de kits de válvula TAVI (implante transcatéter de válvula aórtica) para su unidad de Hemodinamia, por 12 unidades y un monto estimado de $241.332.000. La licitación, publicada el 23 de febrero de 2026 y cerrada el 17 de marzo de 2026, fue adjudicada a Arlab Ltda. (Artículos, Equipos y Productos para la Medicina, Laboratorios y la Industria Ltda.) por un monto igual o superior a $100.000.000; la cifra exacta de adjudicación no está disponible en la fuente consultada (estado verificado por última vez el 9 de agosto de 2026).",
-   "accion": "Proveedores de válvulas TAVI y kits de implante transcatéter: este adjudicatario y este comprador son una referencia de precio y de demanda para futuras licitaciones similares de válvulas aórticas percutáneas en la red pública.",
-   "comentario": "Es una de las pocas compras públicas confirmadas de válvulas TAVI en Chile; aunque el monto exacto de adjudicación no es público, el monto estimado (~$20 millones por unidad) sirve de referencia de precio para ofertar en licitaciones similares de hemodinamia.",
+   "organismo": "Hospital Guillermo Grant Benavente (Concepción)",
+   "titulo": "Neurovascular: el Hospital Guillermo Grant Benavente licita stent y endoprótesis en consignación por $288 millones",
+   "resumen": "El Hospital Guillermo Grant Benavente de Concepción publicó el 28 de noviembre de 2026 la licitación 886954-360-LP26, convenio anual en consignación de stent y endoprótesis para su Unidad de Neurovascular, con un monto estimado de $288.000.000 y cierre de ofertas el 10 de diciembre de 2026. Es el cuarto llamado de insumos neurovasculares de este hospital desde octubre.",
+   "accion": "Proveedores de stents y endoprótesis neurovasculares: revisar las bases en Mercado Público y ofertar antes del 10 de diciembre.",
    "fuente": {
-    "nombre": "BidsFactory (datos de Mercado Público)",
-    "url": "https://bidsfactory.com/en/tenders/convenio-suministro-kit-valvula-tavi-para-hemodina-chile_mercadopublico-1057417-471-LP25"
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/886954-360-LP26/convenio-anual-en-consignacion-de-stent-y-endoprotesis-para-la-unidad-de-neurovascular-del-hggb"
    },
+   "licitaciones": [
+    {
+     "numero": "886954-360-LP26",
+     "objeto": "Convenio anual en consignación de stent y endoprótesis, Unidad de Neurovascular",
+     "apertura": "2026-12-10",
+     "rubro": "dispositivos",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "trad": {
+      "en": {
+       "objeto": "Annual consignment agreement for stents and stent-grafts, Neurovascular Unit"
+      }
+     },
+     "monto": "$288.000.000"
+    }
+   ],
    "trad": {
     "en": {
-     "titulo": "Cardiovascular: Dr. Víctor Ríos Ruiz Medical Complex awards Arlab a TAVI valve kit supply agreement for its cath lab",
-     "resumen": "The Dr. Víctor Ríos Ruiz Medical Complex (Biobío Region) awarded public tender 1057417-471-LP25, a supply agreement for TAVI valve kits (transcatheter aortic valve implantation) for its Hemodynamics unit, for 12 units with an estimated value of $241,332,000 CLP. The tender, published February 23, 2026 and closed March 17, 2026, was awarded to Arlab Ltda. (Artículos, Equipos y Productos para la Medicina, Laboratorios y la Industria Ltda.) for an amount of $100,000,000 CLP or more; the exact awarded figure is not available in the source consulted (status last verified August 9, 2026).",
-     "accion": "Suppliers of TAVI valves and transcatheter implant kits should note this awardee and buyer as a price and demand benchmark for future similar percutaneous aortic valve tenders in the public network.",
-     "comentario": "This is one of the few confirmed public purchases of TAVI valves in Chile; although the exact awarded amount is not public, the estimated value (~$20 million CLP per unit) is a useful price benchmark for bidding on similar hemodynamics tenders."
+     "titulo": "Neurovascular: Hospital Guillermo Grant Benavente tenders consignment stents and stent-grafts for CLP 288 million",
+     "resumen": "Hospital Guillermo Grant Benavente in Concepción published tender 886954-360-LP26 on November 28, 2026, an annual consignment agreement for stents and stent-grafts for its Neurovascular Unit, with an estimated amount of CLP 288,000,000 and bids closing on December 10, 2026. It is this hospital's fourth neurovascular supplies call since October.",
+     "accion": "Neurovascular stent and stent-graft suppliers: review the terms on Mercado Público and bid before December 10."
     }
    }
   },
   {
-   "id": "cl-hggb-886954-129-hemodinamia-2026",
-   "nivel": "verde",
-   "tipo": "otro",
-   "rubro": "cardiovascular",
-   "fecha": "2026-05-26",
-   "ambito": "Región del Biobío",
-   "organismo": "Hospital Guillermo Grant Benavente (Concepción)",
-   "titulo": "Cardiovascular: el Hospital Guillermo Grant Benavente adjudica catéteres introductores vasculares y sistemas de visualización coronaria a Terumo, Medtronic y Arquimed",
-   "resumen": "El Hospital Guillermo Grant Benavente adjudicó la licitación pública 886954-129-LP26, convenio de suministro de insumos varios para su Unidad de Hemodinamia (monto estimado $170.000.000; monto adjudicado total $28.631.800 entre 5 proveedores, con 11 oferentes). Dentro de los ítems cardiovasculares: Comercializadora Terumo Chile Ltda. se adjudicó juegos de catéteres introductores vasculares intervencionales o diagnósticos (1.500 unidades a $9.000 cada una y 60 unidades a $47.000 cada una); Comercial Medtronic Chile Ltda. se adjudicó el mismo tipo de catéteres introductores (600 unidades a $12.000 cada una); e Importadora y Distribuidora Arquimed Ltda. se adjudicó sistemas de visualización coronaria (50 unidades a $12.000 cada una). Otros ítems del mismo convenio (válvulas de circuitos de ventilación y catéteres intravenosos periféricos de uso general) fueron adjudicados a Nemo Chile S.A. y a Importadora y Exportadora Camir SpA, fuera del foco cardiovascular.",
-   "accion": "Proveedores de catéteres introductores vasculares y sistemas de visualización coronaria: usar estos precios unitarios como referencia para cotizar en convenios similares de unidades de hemodinamia de la red pública.",
-   "comentario": "El mismo convenio de hemodinamia reparte ítems entre varios proveedores según precio por renglón, no a un solo ganador; es un patrón de compra a tener en cuenta al diseñar la oferta técnica y comercial para licitaciones similares.",
+   "id": "cl-insumos-clinicos-sanantonio-coquimbo-nov2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "dispositivos",
+   "fecha": "2026-11-25",
+   "ambito": "Regiones de Valparaíso y Coquimbo",
+   "organismo": "Servicio de Salud Valparaíso San Antonio / Hospital de Coquimbo",
+   "titulo": "Licitaciones de insumos clínicos en San Antonio y de mangas de compresión y dispositivos médicos en Coquimbo",
+   "resumen": "El Servicio de Salud Valparaíso San Antonio publicó el 23 de noviembre de 2026 la licitación 899-47-LR26, convenio de suministro de insumos clínicos para el Hospital San José de Casablanca (HSJC), que cierra el 23 de diciembre de 2026. El Hospital de Coquimbo publicó el 25 de noviembre la 2126-156-LP26, mangas de compresión con equipo asociado y dispositivos médicos misceláneos, que cierra el 16 de diciembre de 2026.",
+   "accion": "Distribuidores de insumos clínicos y dispositivos de compresión: revisar las bases en Mercado Público y ofertar antes de cada cierre.",
    "fuente": {
-    "nombre": "PortalChile (datos de Mercado Público)",
-    "url": "https://www.portalchile.org/licitacion/886954-129-LP26"
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/899-47-LR26/convenio-suministro-insumos-clinicos-hsjc"
    },
+   "licitaciones": [
+    {
+     "numero": "899-47-LR26",
+     "objeto": "Convenio de suministro de insumos clínicos HSJC (SS Valparaíso San Antonio)",
+     "apertura": "2026-12-23",
+     "rubro": "dispositivos",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "trad": {
+      "en": {
+       "objeto": "Clinical supplies supply agreement, HSJC (Valparaíso San Antonio Health Service)"
+      }
+     }
+    },
+    {
+     "numero": "2126-156-LP26",
+     "objeto": "Mangas de compresión con equipo asociado y dispositivos médicos misceláneos (Hospital de Coquimbo)",
+     "apertura": "2026-12-16",
+     "rubro": "dispositivos",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "trad": {
+      "en": {
+       "objeto": "Compression sleeves with associated equipment and miscellaneous medical devices (Hospital de Coquimbo)"
+      }
+     }
+    }
+   ],
    "trad": {
     "en": {
-     "titulo": "Cardiovascular: Guillermo Grant Benavente Hospital awards vascular introducer catheters and coronary visualization systems to Terumo, Medtronic and Arquimed",
-     "resumen": "Guillermo Grant Benavente Hospital awarded public tender 886954-129-LP26, a supply agreement for various supplies for its Hemodynamics Unit (estimated value $170,000,000 CLP; total awarded amount $28,631,800 CLP across 5 suppliers, with 11 bidders). Among the cardiovascular items: Comercializadora Terumo Chile Ltda. was awarded sets of interventional or diagnostic vascular introducer catheters (1,500 units at $9,000 CLP each and 60 units at $47,000 CLP each); Comercial Medtronic Chile Ltda. was awarded the same type of introducer catheters (600 units at $12,000 CLP each); and Importadora y Distribuidora Arquimed Ltda. was awarded coronary visualization systems (50 units at $12,000 CLP each). Other items in the same agreement (ventilation circuit valves and general-use peripheral intravenous catheters) were awarded to Nemo Chile S.A. and Importadora y Exportadora Camir SpA, outside the cardiovascular focus.",
-     "accion": "Suppliers of vascular introducer catheters and coronary visualization systems should use these unit prices as a benchmark when bidding on similar hemodynamics-unit agreements in the public network.",
-     "comentario": "The same hemodynamics agreement splits items among several suppliers by per-line price rather than to a single winner; this purchasing pattern is worth factoring into the technical and commercial offer for similar tenders."
+     "titulo": "Tenders for clinical supplies in San Antonio and for compression sleeves and medical devices in Coquimbo",
+     "resumen": "The Valparaíso San Antonio Health Service published tender 899-47-LR26 on November 23, 2026, a supply agreement for clinical supplies for Hospital San José de Casablanca (HSJC), closing on December 23, 2026. Hospital de Coquimbo published 2126-156-LP26 on November 25 for compression sleeves with associated equipment and miscellaneous medical devices, closing on December 16, 2026.",
+     "accion": "Clinical supply and compression device distributors: review the terms on Mercado Público and bid before each deadline."
     }
    }
   },
@@ -317,6 +354,58 @@
    }
   },
   {
+   "id": "cl-cardio-protesis-hemodinamia-nov2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-11-13",
+   "ambito": "Nacional",
+   "organismo": "Universidad de Chile / Complejo Asistencial Dr. Víctor Ríos Ruiz",
+   "titulo": "Cardiovascular: abiertas licitaciones de prótesis vasculares (Universidad de Chile, $567 millones) y de catéteres e insumos de hemodinamia (Los Ángeles)",
+   "resumen": "La Universidad de Chile publicó el 3 de noviembre de 2026 la licitación 800-13-LR26, suministro de prótesis vasculares, con un monto estimado de $567.255.150 y cierre de ofertas el 4 de diciembre de 2026. El Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles, Región del Biobío) publicó el 13 de noviembre de 2026 la licitación 1057417-157-LR26, convenio de suministro de catéter e insumos de hemodinamia, que cierra el 14 de diciembre de 2026.",
+   "accion": "Proveedores de prótesis vasculares, catéteres e insumos de hemodinamia: revisar las bases en Mercado Público y ofertar antes de cada cierre; la de prótesis vasculares cierra esta semana.",
+   "comentario": "Ambas son licitaciones mayores (LR) de convenio de suministro: quien gane fija el abastecimiento de ese comprador por un período largo.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/800-13-LR26/suministro-de-protesis-vasculares"
+   },
+   "licitaciones": [
+    {
+     "numero": "800-13-LR26",
+     "objeto": "Suministro de prótesis vasculares (Universidad de Chile)",
+     "apertura": "2026-12-04",
+     "rubro": "cardiovascular",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "trad": {
+      "en": {
+       "objeto": "Vascular prosthesis supply (Universidad de Chile)"
+      }
+     },
+     "monto": "$567.255.150"
+    },
+    {
+     "numero": "1057417-157-LR26",
+     "objeto": "Convenio de suministro de catéter e insumos de hemodinamia (C. A. Dr. Víctor Ríos Ruiz)",
+     "apertura": "2026-12-14",
+     "rubro": "cardiovascular",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "trad": {
+      "en": {
+       "objeto": "Supply agreement for hemodynamics catheters and supplies (C. A. Dr. Víctor Ríos Ruiz)"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "Cardiovascular: open tenders for vascular prostheses (Universidad de Chile, CLP 567 million) and hemodynamics catheters and supplies (Los Ángeles)",
+     "resumen": "Universidad de Chile published tender 800-13-LR26 on November 3, 2026 for the supply of vascular prostheses, with an estimated amount of CLP 567,255,150 and bids closing on December 4, 2026. Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles, Biobío Region) published tender 1057417-157-LR26 on November 13, 2026, a supply agreement for hemodynamics catheters and supplies, closing on December 14, 2026.",
+     "accion": "Suppliers of vascular prostheses, catheters and hemodynamics supplies: review the terms on Mercado Público and bid before each deadline; the vascular prosthesis tender closes this week.",
+     "comentario": "Both are large (LR) supply-agreement tenders: the winner secures that buyer's supply for a long period."
+    }
+   }
+  },
+  {
    "id": "cl-isp-ondansetron-kamla-lote2-nov2026",
    "nivel": "rojo",
    "tipo": "prohibicion",
@@ -405,6 +494,56 @@
      "titulo": "ISP publishes guidance on medical devices brought under sanitary control by Exempt Decree 25/2026",
      "resumen": "Chile's Public Health Institute published Informational Material No. 1 on Exempt Decree No. 25/2026 (Official Gazette, March 19, 2026), which brings certain medical devices and in vitro diagnostic devices under the sanitary control regime of article 111 of the Sanitary Code. The material includes a matrix of categories with their intended use, examples of products in and out of scope, and the risk class and validity period for each category. ISP announced further installments.",
      "accion": "Importers and manufacturers: check whether their products fall in any category of the decree and plan registration."
+    }
+   }
+  },
+  {
+   "id": "cl-cavrr-tavi-arlab-2026",
+   "nivel": "verde",
+   "tipo": "otro",
+   "rubro": "cardiovascular",
+   "fecha": "2026-08-09",
+   "ambito": "Región del Biobío",
+   "organismo": "Complejo Asistencial Dr. Víctor Ríos Ruiz",
+   "titulo": "Cardiovascular: el Complejo Asistencial Dr. Víctor Ríos Ruiz adjudica a Arlab un convenio de suministro de kits de válvula TAVI para hemodinamia",
+   "resumen": "El Complejo Asistencial Dr. Víctor Ríos Ruiz (Región del Biobío) adjudicó la licitación pública 1057417-471-LP25, convenio de suministro de kits de válvula TAVI (implante transcatéter de válvula aórtica) para su unidad de Hemodinamia, por 12 unidades y un monto estimado de $241.332.000. La licitación, publicada el 23 de febrero de 2026 y cerrada el 17 de marzo de 2026, fue adjudicada a Arlab Ltda. (Artículos, Equipos y Productos para la Medicina, Laboratorios y la Industria Ltda.) por un monto igual o superior a $100.000.000; la cifra exacta de adjudicación no está disponible en la fuente consultada (estado verificado por última vez el 9 de agosto de 2026).",
+   "accion": "Proveedores de válvulas TAVI y kits de implante transcatéter: este adjudicatario y este comprador son una referencia de precio y de demanda para futuras licitaciones similares de válvulas aórticas percutáneas en la red pública.",
+   "comentario": "Es una de las pocas compras públicas confirmadas de válvulas TAVI en Chile; aunque el monto exacto de adjudicación no es público, el monto estimado (~$20 millones por unidad) sirve de referencia de precio para ofertar en licitaciones similares de hemodinamia.",
+   "fuente": {
+    "nombre": "BidsFactory (datos de Mercado Público)",
+    "url": "https://bidsfactory.com/en/tenders/convenio-suministro-kit-valvula-tavi-para-hemodina-chile_mercadopublico-1057417-471-LP25"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Cardiovascular: Dr. Víctor Ríos Ruiz Medical Complex awards Arlab a TAVI valve kit supply agreement for its cath lab",
+     "resumen": "The Dr. Víctor Ríos Ruiz Medical Complex (Biobío Region) awarded public tender 1057417-471-LP25, a supply agreement for TAVI valve kits (transcatheter aortic valve implantation) for its Hemodynamics unit, for 12 units with an estimated value of $241,332,000 CLP. The tender, published February 23, 2026 and closed March 17, 2026, was awarded to Arlab Ltda. (Artículos, Equipos y Productos para la Medicina, Laboratorios y la Industria Ltda.) for an amount of $100,000,000 CLP or more; the exact awarded figure is not available in the source consulted (status last verified August 9, 2026).",
+     "accion": "Suppliers of TAVI valves and transcatheter implant kits should note this awardee and buyer as a price and demand benchmark for future similar percutaneous aortic valve tenders in the public network.",
+     "comentario": "This is one of the few confirmed public purchases of TAVI valves in Chile; although the exact awarded amount is not public, the estimated value (~$20 million CLP per unit) is a useful price benchmark for bidding on similar hemodynamics tenders."
+    }
+   }
+  },
+  {
+   "id": "cl-hggb-886954-129-hemodinamia-2026",
+   "nivel": "verde",
+   "tipo": "otro",
+   "rubro": "cardiovascular",
+   "fecha": "2026-05-26",
+   "ambito": "Región del Biobío",
+   "organismo": "Hospital Guillermo Grant Benavente (Concepción)",
+   "titulo": "Cardiovascular: el Hospital Guillermo Grant Benavente adjudica catéteres introductores vasculares y sistemas de visualización coronaria a Terumo, Medtronic y Arquimed",
+   "resumen": "El Hospital Guillermo Grant Benavente adjudicó la licitación pública 886954-129-LP26, convenio de suministro de insumos varios para su Unidad de Hemodinamia (monto estimado $170.000.000; monto adjudicado total $28.631.800 entre 5 proveedores, con 11 oferentes). Dentro de los ítems cardiovasculares: Comercializadora Terumo Chile Ltda. se adjudicó juegos de catéteres introductores vasculares intervencionales o diagnósticos (1.500 unidades a $9.000 cada una y 60 unidades a $47.000 cada una); Comercial Medtronic Chile Ltda. se adjudicó el mismo tipo de catéteres introductores (600 unidades a $12.000 cada una); e Importadora y Distribuidora Arquimed Ltda. se adjudicó sistemas de visualización coronaria (50 unidades a $12.000 cada una). Otros ítems del mismo convenio (válvulas de circuitos de ventilación y catéteres intravenosos periféricos de uso general) fueron adjudicados a Nemo Chile S.A. y a Importadora y Exportadora Camir SpA, fuera del foco cardiovascular.",
+   "accion": "Proveedores de catéteres introductores vasculares y sistemas de visualización coronaria: usar estos precios unitarios como referencia para cotizar en convenios similares de unidades de hemodinamia de la red pública.",
+   "comentario": "El mismo convenio de hemodinamia reparte ítems entre varios proveedores según precio por renglón, no a un solo ganador; es un patrón de compra a tener en cuenta al diseñar la oferta técnica y comercial para licitaciones similares.",
+   "fuente": {
+    "nombre": "PortalChile (datos de Mercado Público)",
+    "url": "https://www.portalchile.org/licitacion/886954-129-LP26"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Cardiovascular: Guillermo Grant Benavente Hospital awards vascular introducer catheters and coronary visualization systems to Terumo, Medtronic and Arquimed",
+     "resumen": "Guillermo Grant Benavente Hospital awarded public tender 886954-129-LP26, a supply agreement for various supplies for its Hemodynamics Unit (estimated value $170,000,000 CLP; total awarded amount $28,631,800 CLP across 5 suppliers, with 11 bidders). Among the cardiovascular items: Comercializadora Terumo Chile Ltda. was awarded sets of interventional or diagnostic vascular introducer catheters (1,500 units at $9,000 CLP each and 60 units at $47,000 CLP each); Comercial Medtronic Chile Ltda. was awarded the same type of introducer catheters (600 units at $12,000 CLP each); and Importadora y Distribuidora Arquimed Ltda. was awarded coronary visualization systems (50 units at $12,000 CLP each). Other items in the same agreement (ventilation circuit valves and general-use peripheral intravenous catheters) were awarded to Nemo Chile S.A. and Importadora y Exportadora Camir SpA, outside the cardiovascular focus.",
+     "accion": "Suppliers of vascular introducer catheters and coronary visualization systems should use these unit prices as a benchmark when bidding on similar hemodynamics-unit agreements in the public network.",
+     "comentario": "The same hemodynamics agreement splits items among several suppliers by per-line price rather than to a single winner; this purchasing pattern is worth factoring into the technical and commercial offer for similar tenders."
     }
    }
   },

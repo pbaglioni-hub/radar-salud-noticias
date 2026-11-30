@@ -2,6 +2,54 @@
  "actualizado": "2026-11-30",
  "noticias": [
   {
+   "id": "es-aemps-sevoflurano-ascendencia-venezolana-nov2026",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "medicamentos",
+   "fecha": "2026-11-30",
+   "ambito": "Nacional",
+   "organismo": "Agencia Española de Medicamentos y Productos Sanitarios (AEMPS)",
+   "titulo": "AEMPS informa de un posible riesgo de complicaciones neurológicas graves con sevoflurano en pacientes con ascendencia venezolana por línea materna",
+   "resumen": "La AEMPS publicó una nota de seguridad de medicamentos de uso humano sobre un posible riesgo de complicaciones neurológicas graves asociadas a la anestesia general con sevoflurano en pacientes con ascendencia venezolana por línea materna, vinculado a una variante genética presente en esa población.",
+   "accion": "Anestesiólogos, servicios de farmacia hospitalaria y centros quirúrgicos: revisar la nota completa de la AEMPS y preguntar por la ascendencia materna en la valoración preanestésica antes de usar sevoflurano.",
+   "fuente": {
+    "nombre": "AEMPS – Última información",
+    "url": "https://www.aemps.gob.es/informa/la-aemps-informa-sobre-un-posible-riesgo-de-complicaciones-neurologicas-graves-con-sevoflurano-en-pacientes-con-ascendencia-venezolana-por-linea-materna/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "AEMPS reports a possible risk of serious neurological complications with sevoflurane in patients with Venezuelan maternal ancestry",
+     "resumen": "AEMPS published a human-medicines safety note on a possible risk of serious neurological complications associated with general anesthesia using sevoflurane in patients with Venezuelan ancestry on the maternal line, linked to a genetic variant present in that population.",
+     "accion": "Anesthesiologists, hospital pharmacy services and surgical centers: review the full AEMPS note and ask about maternal ancestry during pre-anesthetic assessment before using sevoflurane."
+    }
+   }
+  },
+  {
+   "id": "es-aemps-recops-fin-transitorio-nov2026",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "dispositivos",
+   "fecha": "2026-11-27",
+   "ambito": "Nacional",
+   "organismo": "Agencia Española de Medicamentos y Productos Sanitarios (AEMPS)",
+   "titulo": "AEMPS da por finalizado el periodo transitorio para las comunicaciones de comercialización de productos sanitarios en RECOPS",
+   "resumen": "La AEMPS informó de la finalización del periodo transitorio para realizar las comunicaciones de comercialización de productos sanitarios en RECOPS, la aplicación de registro de comercialización de productos sanitarios, y actualizó la información dirigida a los agentes económicos.",
+   "accion": "Fabricantes, importadores y distribuidores de productos sanitarios en España: comprobar que todas las comunicaciones de comercialización estén hechas en RECOPS y revisar la información actualizada de la AEMPS para agentes económicos.",
+   "comentario": "Terminado el plazo de adaptación, un producto sin su comunicación en RECOPS queda expuesto a incidencias en la comercialización y en las licitaciones públicas; conviene revisar el catálogo completo.",
+   "fuente": {
+    "nombre": "AEMPS – Última información",
+    "url": "https://www.aemps.gob.es/informa/la-aemps-informa-de-la-finalizacion-del-periodo-transitorio-para-realizar-las-comunicaciones-de-comercializacion-en-recops-y-actualiza-la-informacion-para-los-agentes-economicos/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "AEMPS ends the transition period for medical device marketing notifications in RECOPS",
+     "resumen": "AEMPS announced the end of the transition period for submitting medical device marketing notifications in RECOPS, the medical device marketing registration application, and updated its guidance for economic operators.",
+     "accion": "Medical device manufacturers, importers and distributors in Spain: check that every marketing notification has been filed in RECOPS and review AEMPS's updated guidance for economic operators.",
+     "comentario": "With the adaptation period over, a product without its RECOPS notification is exposed to problems in marketing and public tenders; review the full catalog."
+    }
+   }
+  },
+  {
    "id": "es-aemps-ps-49-2026-minimed-go-android15",
    "nivel": "rojo",
    "tipo": "prohibicion",
@@ -21,6 +69,29 @@
      "titulo": "AEMPS reports a problem in the MiniMed Go diabetes app on Android 15 devices affecting audible alerts",
      "resumen": "AEMPS published Medical Device Information Note 49/2026: the MiniMed Go diabetes app (Medtronic, model MMT-8601, UDI 00199150038961), on Android 15 phones running a software version earlier than 1.3.0, may fail to play alert sounds when the app runs in the background after a phone restart, although visual and vibration alerts keep working. This could delay detection of hypoglycemia or hyperglycemia, for example during sleep. Apple devices are not affected.",
      "accion": "Android 15 patients: update the MiniMed Go app to version 1.3.0 or later via Google Play Store; for questions, contact Minimed Technical Support (900 120 330, option 1). Healthcare professionals: inform patients using MiniMed Go about the issue and the need to update."
+    }
+   }
+  },
+  {
+   "id": "es-aemps-nuevo-estatuto-nov2026",
+   "nivel": "verde",
+   "tipo": "otro",
+   "rubro": "otros",
+   "fecha": "2026-11-24",
+   "ambito": "Nacional",
+   "organismo": "Agencia Española de Medicamentos y Productos Sanitarios (AEMPS)",
+   "titulo": "Aprobado el nuevo estatuto de la AEMPS, que refuerza la estructura de la Agencia",
+   "resumen": "Se aprobó el nuevo estatuto de la Agencia Española de Medicamentos y Productos Sanitarios, que según la AEMPS refuerza su estructura y la adapta a las necesidades actuales.",
+   "accion": "Empresas reguladas por la AEMPS: revisar el estatuto para identificar cambios en los departamentos y en los interlocutores de sus trámites.",
+   "fuente": {
+    "nombre": "AEMPS – Última información",
+    "url": "https://www.aemps.gob.es/informa/aprobado-el-nuevo-estatuto-de-la-aemps-que-refuerza-la-estructura-de-la-agencia-y-la-adaptar-a-las-necesidades-actuales/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "New AEMPS statute approved, strengthening the Agency's structure",
+     "resumen": "The new statute of the Spanish Agency of Medicines and Medical Devices was approved; according to AEMPS it strengthens its structure and adapts it to current needs.",
+     "accion": "Companies regulated by AEMPS: review the statute to spot changes in departments and in the contacts for their procedures."
     }
    }
   },
@@ -229,6 +300,31 @@
    }
   },
   {
+   "id": "es-canarias-tavi-sda-nov2026",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "cardiovascular",
+   "fecha": "2026-11-16",
+   "ambito": "Canarias",
+   "organismo": "Gobierno de Canarias – Consejería de Sanidad (Servicio Canario de la Salud)",
+   "titulo": "Cardiovascular: Canarias autoriza 12,28 M EUR para comprar válvulas aórticas TAVI para sus cuatro hospitales de referencia",
+   "resumen": "El Consejo de Gobierno de Canarias autorizó a la Consejería de Sanidad un gasto de 12.279.890 EUR para el suministro de prótesis valvulares aórticas transcatéter (TAVI) destinadas al Complejo Hospitalario Universitario de Canarias, el Complejo Hospitalario Universitario Nuestra Señora de Candelaria, el Complejo Hospitalario Universitario Insular Materno-Infantil y el Hospital Universitario Dr. Negrín. El contrato será de un año, prorrogable hasta cuatro años más, y se tramitará como Sistema Dinámico de Adquisición con tramitación anticipada y compra centralizada, sin límite de licitadores.",
+   "accion": "Proveedores de válvulas TAVI: seguir la publicación del Sistema Dinámico de Adquisición en la Plataforma de Contratación del Sector Público y preparar la solicitud de participación.",
+   "comentario": "Un Sistema Dinámico de Adquisición admite nuevos proveedores durante toda su vigencia, así que es una puerta de entrada aunque no se gane la primera ronda.",
+   "fuente": {
+    "nombre": "Gobierno de Canarias – Noticias",
+    "url": "https://www3.gobiernodecanarias.org/noticias/hemeroteca/sanidad-destinara-122-millones-a-la-adquisicion-de-un-suministro-de-protesis-valvulares-aorticas/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Cardiovascular: Canary Islands authorizes EUR 12.28M to buy TAVI aortic valves for its four reference hospitals",
+     "resumen": "The Canary Islands Government Council authorized the Health Department to spend EUR 12,279,890 on transcatheter aortic valve prostheses (TAVI) for Complejo Hospitalario Universitario de Canarias, Complejo Hospitalario Universitario Nuestra Señora de Candelaria, Complejo Hospitalario Universitario Insular Materno-Infantil and Hospital Universitario Dr. Negrín. The contract will run for one year, extendable for up to four more, and will be processed as a Dynamic Purchasing System with advance processing and centralized purchasing, with no limit on bidders.",
+     "accion": "TAVI valve suppliers: watch for the Dynamic Purchasing System on the Public Sector Procurement Platform and prepare the request to participate.",
+     "comentario": "A Dynamic Purchasing System admits new suppliers throughout its term, so it is an entry point even if you miss the first round."
+    }
+   }
+  },
+  {
    "id": "es-vithas-vigo-instituto-cardiovascular-inversion-nov2026",
    "nivel": "verde",
    "tipo": "otro",
@@ -342,6 +438,52 @@
      "titulo": "Cardiovascular: AEMPS reports a labeling error on Silver Graft and Silver Graft Helix vascular prostheses",
      "resumen": "AEMPS published Medical Device Information Note 40/2026 on a labeling error on Silver Graft and Silver Graft Helix vascular prostheses.",
      "accion": "Vascular surgery departments and suppliers: check the affected products and lots and the instructions in the AEMPS note before implanting."
+    }
+   }
+  },
+  {
+   "id": "es-sermas-am-mitral-tricuspide-48-2025",
+   "nivel": "verde",
+   "tipo": "otro",
+   "rubro": "cardiovascular",
+   "fecha": "2026-06-23",
+   "ambito": "Comunidad de Madrid",
+   "organismo": "Servicio Madrileño de Salud – Agencia de Contratación Sanitaria de la Comunidad de Madrid",
+   "titulo": "Cardiovascular: SERMAS adjudica el acuerdo marco de implantes mitrales y tricuspídeos transcatéter a Abbott, Edwards, Epycardio y Products and Features Iberia",
+   "resumen": "El acuerdo marco AM SUM 48/2025 de implantes de sustitución y reparación valvular mitral y tricuspídea transcatéter (2 lotes; presupuesto base 1.653.500 EUR sin impuestos; 12 meses) se adjudicó el 23/06/2026 a Products and Features Iberia, Abbott Medical España, Edwards Lifesciences y Epycardio; la formalización se publicó el 29/07/2026. La ficha no publica importes por adjudicatario.",
+   "accion": "Proveedores de terapias mitrales y tricuspídeas transcatéter: estos cuatro adjudicatarios suministran a los hospitales del SERMAS hasta mediados de 2027; preparar la próxima convocatoria.",
+   "fuente": {
+    "nombre": "Portal de Contratación Pública de la Comunidad de Madrid",
+    "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/294992"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Cardiovascular: SERMAS awards its transcatheter mitral and tricuspid implant framework agreement to Abbott, Edwards, Epycardio and Products and Features Iberia",
+     "resumen": "Framework agreement AM SUM 48/2025 for transcatheter mitral and tricuspid valve replacement and repair implants (2 lots; base budget EUR 1,653,500 excl. tax; 12 months) was awarded on 06/23/2026 to Products and Features Iberia, Abbott Medical España, Edwards Lifesciences and Epycardio; the signing was published on 07/29/2026. The record does not publish amounts per awardee.",
+     "accion": "Transcatheter mitral and tricuspid therapy suppliers: these four awardees supply SERMAS hospitals until mid-2027; prepare for the next call."
+    }
+   }
+  },
+  {
+   "id": "es-sermas-am-tavi-13-2025",
+   "nivel": "verde",
+   "tipo": "otro",
+   "rubro": "cardiovascular",
+   "fecha": "2025-12-22",
+   "ambito": "Comunidad de Madrid",
+   "organismo": "Servicio Madrileño de Salud – Agencia de Contratación Sanitaria de la Comunidad de Madrid",
+   "titulo": "Cardiovascular: así quedó el acuerdo marco de SERMAS de válvulas transcatéter (TAVI, mitral, tricúspide y pulmonar), vigente hasta diciembre de 2026",
+   "resumen": "El acuerdo marco AM PA SUM 13/2025 de implantes de sustitución y reparación valvular transcatéter (valor estimado 137.358.826 EUR sin impuestos; 11 lotes; 12 meses) se formalizó el 22/12/2025. Adjudicatarios según la ficha: lote 1 (aórtica balón-expandible) Edwards y CathMedical; lote 2 (aórtica autoexpandible, pericardio bovino) Biosensors, Palex, Epycardio, Abbott y SMT Iberia; lote 3 (aórtica autoexpandible, pericardio porcino) Medtronic; lotes 4–5 (pulmonar) Edwards, Medtronic e Izasa; lote 6 (mitral) Edwards; lote 8 (tricúspide) Edwards; lote 9 (reparación mitral) Abbott y Edwards; lote 10 (reparación tricúspide borde a borde) Abbott. Los lotes 7 y 11 quedaron desiertos. La ficha no publica importes por adjudicatario.",
+   "accion": "Fabricantes de válvulas transcatéter: el acuerdo vence alrededor del 21/12/2026 (cálculo: formalización + 12 meses) salvo prórroga; vigilar la prórroga o la nueva licitación, y los lotes 7 y 11 desiertos, que pueden volver a licitarse.",
+   "fuente": {
+    "nombre": "Portal de Contratación Pública de la Comunidad de Madrid",
+    "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/290403"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Cardiovascular: SERMAS transcatheter valve framework agreement (TAVI, mitral, tricuspid and pulmonary) results, in force until December 2026",
+     "resumen": "Framework agreement AM PA SUM 13/2025 for transcatheter valve replacement and repair implants (estimated value EUR 137,358,826 excl. tax; 11 lots; 12 months) was signed on 12/22/2025. Awardees per the record: lot 1 (balloon-expandable aortic) Edwards and CathMedical; lot 2 (self-expanding aortic, bovine pericardium) Biosensors, Palex, Epycardio, Abbott and SMT Iberia; lot 3 (self-expanding aortic, porcine pericardium) Medtronic; lots 4–5 (pulmonary) Edwards, Medtronic and Izasa; lot 6 (mitral) Edwards; lot 8 (tricuspid) Edwards; lot 9 (mitral repair) Abbott and Edwards; lot 10 (tricuspid edge-to-edge repair) Abbott. Lots 7 and 11 received no bids. The record does not publish amounts per awardee.",
+     "accion": "Transcatheter valve manufacturers: the agreement expires around 12/21/2026 (calculated: signing + 12 months) unless extended; watch for the extension or a new tender, and for the void lots 7 and 11, which may be re-tendered."
     }
    }
   }
