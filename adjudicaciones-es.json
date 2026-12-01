@@ -1,6 +1,572 @@
 {
- "actualizado": "2026-11-30",
+ "actualizado": "2026-12-01",
  "adjudicaciones": [
+  {
+   "id": "es-sermas-stent-am15-2026-lote01",
+   "fecha": "2026-11-30",
+   "ambito": "Comunidad de Madrid",
+   "organismo": "Servicio Madrileño de Salud (SERMAS) – Agencia de Contratación Sanitaria de la Comunidad de Madrid",
+   "procedimiento": "Acuerdo marco AM PA SUM 15/2026 (A/SUM-018521/2026, ref. C14129) – procedimiento abierto para el suministro de stents coronarios, 15 lotes",
+   "objeto": "Lote 1: stents coronarios liberadores de sirolimus con polímero permanente",
+   "rubro": "cardiovascular",
+   "proveedor": "Cardiva 2, S.L.; Iberhospitex, S.A.",
+   "monto": 2094120.0,
+   "moneda": "EUR",
+   "detalle": "Adjudicación publicada el 30/11/2026 del acuerdo marco AM PA SUM 15/2026 (expediente A/SUM-018521/2026) de SERMAS para el suministro de stents coronarios a los hospitales del Servicio Madrileño de Salud (15 lotes; valor estimado total del acuerdo marco 39.930.220,00 EUR sin impuestos; presupuesto base de licitación 18.150.100,00 EUR sin impuestos). Lote 1: stents coronarios liberadores de sirolimus con polímero permanente: 2 adjudicatarios admitidos como proveedores del lote (régimen de distribución entre varios proveedores), por los importes indicados en 'precios' (sin impuestos). Importe total adjudicado al lote: 2.094.120,00 EUR sin impuestos.",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Cardiva 2, S.L. – stents coronarios liberadores de sirolimus con polímero permanente",
+     "precio": 1047060.0,
+     "marca": "Cardiva 2, S.L.",
+     "trad": {
+      "en": {
+       "item": "Cardiva 2, S.L. – coronary stents releasing sirolimus with a permanent polymer"
+      }
+     }
+    },
+    {
+     "item": "Iberhospitex, S.A. – stents coronarios liberadores de sirolimus con polímero permanente",
+     "precio": 1047060.0,
+     "marca": "Iberhospitex, S.A.",
+     "trad": {
+      "en": {
+       "item": "Iberhospitex, S.A. – coronary stents releasing sirolimus with a permanent polymer"
+      }
+     }
+    }
+   ],
+   "oferentes": 2,
+   "fuente": {
+    "nombre": "Plataforma de Contratación del Sector Público / Perfil del contratante – Comunidad de Madrid",
+    "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/298847"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Lot 1: coronary stents releasing sirolimus with a permanent polymer",
+     "detalle": "Award published on 11/30/2026 under framework agreement AM PA SUM 15/2026 (file A/SUM-018521/2026) by SERMAS for the supply of coronary stents to hospitals of the Madrid regional health service (15 lots; total estimated value of the framework agreement EUR 39,930,220.00 excluding tax; base tender budget EUR 18,150,100.00 excluding tax). Lot 1: coronary stents releasing sirolimus with a permanent polymer: 2 awardees were admitted as suppliers for this lot (multi-supplier award), for the amounts shown in 'precios' (excluding tax). Total amount awarded for the lot: EUR 2,094,120.00 excluding tax."
+    }
+   }
+  },
+  {
+   "id": "es-sermas-stent-am15-2026-lote02",
+   "fecha": "2026-11-30",
+   "ambito": "Comunidad de Madrid",
+   "organismo": "Servicio Madrileño de Salud (SERMAS) – Agencia de Contratación Sanitaria de la Comunidad de Madrid",
+   "procedimiento": "Acuerdo marco AM PA SUM 15/2026 (A/SUM-018521/2026, ref. C14129) – procedimiento abierto para el suministro de stents coronarios, 15 lotes",
+   "objeto": "Lote 2: stents coronarios liberadores de sirolimus con polímero degradable de ácido poliláctico, disposición abluminal",
+   "rubro": "cardiovascular",
+   "proveedor": "Duman Medical, S.L.; Terumo Europe España, S.L.; Palex Medical, S.A.; Cardiolink, S.L.",
+   "monto": 2341120.0,
+   "moneda": "EUR",
+   "detalle": "Adjudicación publicada el 30/11/2026 del acuerdo marco AM PA SUM 15/2026 (expediente A/SUM-018521/2026) de SERMAS para el suministro de stents coronarios a los hospitales del Servicio Madrileño de Salud (15 lotes; valor estimado total del acuerdo marco 39.930.220,00 EUR sin impuestos; presupuesto base de licitación 18.150.100,00 EUR sin impuestos). Lote 2: stents coronarios liberadores de sirolimus con polímero degradable de ácido poliláctico, disposición abluminal: 4 adjudicatarios admitidos como proveedores del lote (régimen de distribución entre varios proveedores), por los importes indicados en 'precios' (sin impuestos). Importe total adjudicado al lote: 2.341.120,00 EUR sin impuestos.",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Duman Medical, S.L. – stents coronarios liberadores de sirolimus con polímero degradable de ácido poliláctico, disposición abluminal",
+     "precio": 533120.0,
+     "marca": "Duman Medical, S.L.",
+     "trad": {
+      "en": {
+       "item": "Duman Medical, S.L. – coronary stents releasing sirolimus with a degradable poly-lactic-acid polymer, abluminal coating"
+      }
+     }
+    },
+    {
+     "item": "Terumo Europe España, S.L. – stents coronarios liberadores de sirolimus con polímero degradable de ácido poliláctico, disposición abluminal",
+     "precio": 627200.0,
+     "marca": "Terumo Europe España, S.L.",
+     "trad": {
+      "en": {
+       "item": "Terumo Europe España, S.L. – coronary stents releasing sirolimus with a degradable poly-lactic-acid polymer, abluminal coating"
+      }
+     }
+    },
+    {
+     "item": "Palex Medical, S.A. – stents coronarios liberadores de sirolimus con polímero degradable de ácido poliláctico, disposición abluminal",
+     "precio": 608000.0,
+     "marca": "Palex Medical, S.A.",
+     "trad": {
+      "en": {
+       "item": "Palex Medical, S.A. – coronary stents releasing sirolimus with a degradable poly-lactic-acid polymer, abluminal coating"
+      }
+     }
+    },
+    {
+     "item": "Cardiolink, S.L. – stents coronarios liberadores de sirolimus con polímero degradable de ácido poliláctico, disposición abluminal",
+     "precio": 572800.0,
+     "marca": "Cardiolink, S.L.",
+     "trad": {
+      "en": {
+       "item": "Cardiolink, S.L. – coronary stents releasing sirolimus with a degradable poly-lactic-acid polymer, abluminal coating"
+      }
+     }
+    }
+   ],
+   "oferentes": 4,
+   "fuente": {
+    "nombre": "Plataforma de Contratación del Sector Público / Perfil del contratante – Comunidad de Madrid",
+    "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/298847"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Lot 2: coronary stents releasing sirolimus with a degradable poly-lactic-acid polymer, abluminal coating",
+     "detalle": "Award published on 11/30/2026 under framework agreement AM PA SUM 15/2026 (file A/SUM-018521/2026) by SERMAS for the supply of coronary stents to hospitals of the Madrid regional health service (15 lots; total estimated value of the framework agreement EUR 39,930,220.00 excluding tax; base tender budget EUR 18,150,100.00 excluding tax). Lot 2: coronary stents releasing sirolimus with a degradable poly-lactic-acid polymer, abluminal coating: 4 awardees were admitted as suppliers for this lot (multi-supplier award), for the amounts shown in 'precios' (excluding tax). Total amount awarded for the lot: EUR 2,341,120.00 excluding tax."
+    }
+   }
+  },
+  {
+   "id": "es-sermas-stent-am15-2026-lote03",
+   "fecha": "2026-11-30",
+   "ambito": "Comunidad de Madrid",
+   "organismo": "Servicio Madrileño de Salud (SERMAS) – Agencia de Contratación Sanitaria de la Comunidad de Madrid",
+   "procedimiento": "Acuerdo marco AM PA SUM 15/2026 (A/SUM-018521/2026, ref. C14129) – procedimiento abierto para el suministro de stents coronarios, 15 lotes",
+   "objeto": "Lote 3: stents coronarios liberadores de sirolimus con polímero degradable, disposición circunferencial",
+   "rubro": "cardiovascular",
+   "proveedor": "Palex Medical, S.A.",
+   "monto": 313600.0,
+   "moneda": "EUR",
+   "detalle": "Adjudicación publicada el 30/11/2026 del acuerdo marco AM PA SUM 15/2026 (expediente A/SUM-018521/2026) de SERMAS para el suministro de stents coronarios a los hospitales del Servicio Madrileño de Salud (15 lotes; valor estimado total del acuerdo marco 39.930.220,00 EUR sin impuestos; presupuesto base de licitación 18.150.100,00 EUR sin impuestos). Lote 3: stents coronarios liberadores de sirolimus con polímero degradable, disposición circunferencial: adjudicado a Palex Medical, S.A. por 313.600,00 EUR sin impuestos (importe sin impuestos). La ficha pública no indica fecha de formalización del contrato.",
+   "vence": null,
+   "fuente": {
+    "nombre": "Plataforma de Contratación del Sector Público / Perfil del contratante – Comunidad de Madrid",
+    "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/298847"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Lot 3: coronary stents releasing sirolimus with a degradable polymer, circumferential coating",
+     "detalle": "Award published on 11/30/2026 under framework agreement AM PA SUM 15/2026 (file A/SUM-018521/2026) by SERMAS for the supply of coronary stents to hospitals of the Madrid regional health service (15 lots; total estimated value of the framework agreement EUR 39,930,220.00 excluding tax; base tender budget EUR 18,150,100.00 excluding tax). Lot 3: coronary stents releasing sirolimus with a degradable polymer, circumferential coating: awarded to Palex Medical, S.A. for EUR 313,600.00 excluding tax. The public record does not state a contract signing date."
+    }
+   }
+  },
+  {
+   "id": "es-sermas-stent-am15-2026-lote04",
+   "fecha": "2026-11-30",
+   "ambito": "Comunidad de Madrid",
+   "organismo": "Servicio Madrileño de Salud (SERMAS) – Agencia de Contratación Sanitaria de la Comunidad de Madrid",
+   "procedimiento": "Acuerdo marco AM PA SUM 15/2026 (A/SUM-018521/2026, ref. C14129) – procedimiento abierto para el suministro de stents coronarios, 15 lotes",
+   "objeto": "Lote 4: stents coronarios liberadores de sirolimus con doble polímero de ácido poliláctico y carburo de silicio",
+   "rubro": "cardiovascular",
+   "proveedor": "Teleflex Medical, S.A.",
+   "monto": 2254000.0,
+   "moneda": "EUR",
+   "detalle": "Adjudicación publicada el 30/11/2026 del acuerdo marco AM PA SUM 15/2026 (expediente A/SUM-018521/2026) de SERMAS para el suministro de stents coronarios a los hospitales del Servicio Madrileño de Salud (15 lotes; valor estimado total del acuerdo marco 39.930.220,00 EUR sin impuestos; presupuesto base de licitación 18.150.100,00 EUR sin impuestos). Lote 4: stents coronarios liberadores de sirolimus con doble polímero de ácido poliláctico y carburo de silicio: adjudicado a Teleflex Medical, S.A. por 2.254.000,00 EUR sin impuestos (importe sin impuestos). La ficha pública no indica fecha de formalización del contrato.",
+   "vence": null,
+   "fuente": {
+    "nombre": "Plataforma de Contratación del Sector Público / Perfil del contratante – Comunidad de Madrid",
+    "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/298847"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Lot 4: coronary stents releasing sirolimus with a dual poly-lactic-acid and silicon-carbide polymer",
+     "detalle": "Award published on 11/30/2026 under framework agreement AM PA SUM 15/2026 (file A/SUM-018521/2026) by SERMAS for the supply of coronary stents to hospitals of the Madrid regional health service (15 lots; total estimated value of the framework agreement EUR 39,930,220.00 excluding tax; base tender budget EUR 18,150,100.00 excluding tax). Lot 4: coronary stents releasing sirolimus with a dual poly-lactic-acid and silicon-carbide polymer: awarded to Teleflex Medical, S.A. for EUR 2,254,000.00 excluding tax. The public record does not state a contract signing date."
+    }
+   }
+  },
+  {
+   "id": "es-sermas-stent-am15-2026-lote05",
+   "fecha": "2026-11-30",
+   "ambito": "Comunidad de Madrid",
+   "organismo": "Servicio Madrileño de Salud (SERMAS) – Agencia de Contratación Sanitaria de la Comunidad de Madrid",
+   "procedimiento": "Acuerdo marco AM PA SUM 15/2026 (A/SUM-018521/2026, ref. C14129) – procedimiento abierto para el suministro de stents coronarios, 15 lotes",
+   "objeto": "Lote 5: stents coronarios liberadores de sirolimus con doble polímero de ácido poliláctico y polivinilpirrolidona",
+   "rubro": "cardiovascular",
+   "proveedor": "Sahajanand Medical Technologies Iberia, S.L.",
+   "monto": 2940000.0,
+   "moneda": "EUR",
+   "detalle": "Adjudicación publicada el 30/11/2026 del acuerdo marco AM PA SUM 15/2026 (expediente A/SUM-018521/2026) de SERMAS para el suministro de stents coronarios a los hospitales del Servicio Madrileño de Salud (15 lotes; valor estimado total del acuerdo marco 39.930.220,00 EUR sin impuestos; presupuesto base de licitación 18.150.100,00 EUR sin impuestos). Lote 5: stents coronarios liberadores de sirolimus con doble polímero de ácido poliláctico y polivinilpirrolidona: adjudicado a Sahajanand Medical Technologies Iberia, S.L. por 2.940.000,00 EUR sin impuestos (importe sin impuestos). La ficha pública no indica fecha de formalización del contrato.",
+   "vence": null,
+   "fuente": {
+    "nombre": "Plataforma de Contratación del Sector Público / Perfil del contratante – Comunidad de Madrid",
+    "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/298847"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Lot 5: coronary stents releasing sirolimus with a dual poly-lactic-acid and polyvinylpyrrolidone polymer",
+     "detalle": "Award published on 11/30/2026 under framework agreement AM PA SUM 15/2026 (file A/SUM-018521/2026) by SERMAS for the supply of coronary stents to hospitals of the Madrid regional health service (15 lots; total estimated value of the framework agreement EUR 39,930,220.00 excluding tax; base tender budget EUR 18,150,100.00 excluding tax). Lot 5: coronary stents releasing sirolimus with a dual poly-lactic-acid and polyvinylpyrrolidone polymer: awarded to Sahajanand Medical Technologies Iberia, S.L. for EUR 2,940,000.00 excluding tax. The public record does not state a contract signing date."
+    }
+   }
+  },
+  {
+   "id": "es-sermas-stent-am15-2026-lote06",
+   "fecha": "2026-11-30",
+   "ambito": "Comunidad de Madrid",
+   "organismo": "Servicio Madrileño de Salud (SERMAS) – Agencia de Contratación Sanitaria de la Comunidad de Madrid",
+   "procedimiento": "Acuerdo marco AM PA SUM 15/2026 (A/SUM-018521/2026, ref. C14129) – procedimiento abierto para el suministro de stents coronarios, 15 lotes",
+   "objeto": "Lote 6: stents coronarios liberadores de fármaco antiproliferativo sin polímero",
+   "rubro": "cardiovascular",
+   "proveedor": "Biomenco, S.L.; Biosensors Iberia, S.L.; B. Braun Surgical, S.A.",
+   "monto": 1593000.0,
+   "moneda": "EUR",
+   "detalle": "Adjudicación publicada el 30/11/2026 del acuerdo marco AM PA SUM 15/2026 (expediente A/SUM-018521/2026) de SERMAS para el suministro de stents coronarios a los hospitales del Servicio Madrileño de Salud (15 lotes; valor estimado total del acuerdo marco 39.930.220,00 EUR sin impuestos; presupuesto base de licitación 18.150.100,00 EUR sin impuestos). Lote 6: stents coronarios liberadores de fármaco antiproliferativo sin polímero: 3 adjudicatarios admitidos como proveedores del lote (régimen de distribución entre varios proveedores), por los importes indicados en 'precios' (sin impuestos). Importe total adjudicado al lote: 1.593.000,00 EUR sin impuestos.",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Biomenco, S.L. – stents coronarios liberadores de fármaco antiproliferativo sin polímero",
+     "precio": 552000.0,
+     "marca": "Biomenco, S.L.",
+     "trad": {
+      "en": {
+       "item": "Biomenco, S.L. – coronary stents releasing an antiproliferative drug with no polymer"
+      }
+     }
+    },
+    {
+     "item": "Biosensors Iberia, S.L. – stents coronarios liberadores de fármaco antiproliferativo sin polímero",
+     "precio": 555000.0,
+     "marca": "Biosensors Iberia, S.L.",
+     "trad": {
+      "en": {
+       "item": "Biosensors Iberia, S.L. – coronary stents releasing an antiproliferative drug with no polymer"
+      }
+     }
+    },
+    {
+     "item": "B. Braun Surgical, S.A. – stents coronarios liberadores de fármaco antiproliferativo sin polímero",
+     "precio": 486000.0,
+     "marca": "B. Braun Surgical, S.A.",
+     "trad": {
+      "en": {
+       "item": "B. Braun Surgical, S.A. – coronary stents releasing an antiproliferative drug with no polymer"
+      }
+     }
+    }
+   ],
+   "oferentes": 3,
+   "fuente": {
+    "nombre": "Plataforma de Contratación del Sector Público / Perfil del contratante – Comunidad de Madrid",
+    "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/298847"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Lot 6: coronary stents releasing an antiproliferative drug with no polymer",
+     "detalle": "Award published on 11/30/2026 under framework agreement AM PA SUM 15/2026 (file A/SUM-018521/2026) by SERMAS for the supply of coronary stents to hospitals of the Madrid regional health service (15 lots; total estimated value of the framework agreement EUR 39,930,220.00 excluding tax; base tender budget EUR 18,150,100.00 excluding tax). Lot 6: coronary stents releasing an antiproliferative drug with no polymer: 3 awardees were admitted as suppliers for this lot (multi-supplier award), for the amounts shown in 'precios' (excluding tax). Total amount awarded for the lot: EUR 1,593,000.00 excluding tax."
+    }
+   }
+  },
+  {
+   "id": "es-sermas-stent-am15-2026-lote07",
+   "fecha": "2026-11-30",
+   "ambito": "Comunidad de Madrid",
+   "organismo": "Servicio Madrileño de Salud (SERMAS) – Agencia de Contratación Sanitaria de la Comunidad de Madrid",
+   "procedimiento": "Acuerdo marco AM PA SUM 15/2026 (A/SUM-018521/2026, ref. C14129) – procedimiento abierto para el suministro de stents coronarios, 15 lotes",
+   "objeto": "Lote 7: stents coronarios liberadores de derivados de sirolimus no incluidos en otros lotes",
+   "rubro": "cardiovascular",
+   "proveedor": "Palex Medical, S.A.; World Medica, S.L.",
+   "monto": 232680.0,
+   "moneda": "EUR",
+   "detalle": "Adjudicación publicada el 30/11/2026 del acuerdo marco AM PA SUM 15/2026 (expediente A/SUM-018521/2026) de SERMAS para el suministro de stents coronarios a los hospitales del Servicio Madrileño de Salud (15 lotes; valor estimado total del acuerdo marco 39.930.220,00 EUR sin impuestos; presupuesto base de licitación 18.150.100,00 EUR sin impuestos). Lote 7: stents coronarios liberadores de derivados de sirolimus no incluidos en otros lotes: 2 adjudicatarios admitidos como proveedores del lote (régimen de distribución entre varios proveedores), por los importes indicados en 'precios' (sin impuestos). Importe total adjudicado al lote: 232.680,00 EUR sin impuestos.",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Palex Medical, S.A. – stents coronarios liberadores de derivados de sirolimus no incluidos en otros lotes",
+     "precio": 116400.0,
+     "marca": "Palex Medical, S.A.",
+     "trad": {
+      "en": {
+       "item": "Palex Medical, S.A. – coronary stents releasing sirolimus derivatives not covered by other lots"
+      }
+     }
+    },
+    {
+     "item": "World Medica, S.L. – stents coronarios liberadores de derivados de sirolimus no incluidos en otros lotes",
+     "precio": 116280.0,
+     "marca": "World Medica, S.L.",
+     "trad": {
+      "en": {
+       "item": "World Medica, S.L. – coronary stents releasing sirolimus derivatives not covered by other lots"
+      }
+     }
+    }
+   ],
+   "oferentes": 2,
+   "fuente": {
+    "nombre": "Plataforma de Contratación del Sector Público / Perfil del contratante – Comunidad de Madrid",
+    "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/298847"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Lot 7: coronary stents releasing sirolimus derivatives not covered by other lots",
+     "detalle": "Award published on 11/30/2026 under framework agreement AM PA SUM 15/2026 (file A/SUM-018521/2026) by SERMAS for the supply of coronary stents to hospitals of the Madrid regional health service (15 lots; total estimated value of the framework agreement EUR 39,930,220.00 excluding tax; base tender budget EUR 18,150,100.00 excluding tax). Lot 7: coronary stents releasing sirolimus derivatives not covered by other lots: 2 awardees were admitted as suppliers for this lot (multi-supplier award), for the amounts shown in 'precios' (excluding tax). Total amount awarded for the lot: EUR 232,680.00 excluding tax."
+    }
+   }
+  },
+  {
+   "id": "es-sermas-stent-am15-2026-lote08",
+   "fecha": "2026-11-30",
+   "ambito": "Comunidad de Madrid",
+   "organismo": "Servicio Madrileño de Salud (SERMAS) – Agencia de Contratación Sanitaria de la Comunidad de Madrid",
+   "procedimiento": "Acuerdo marco AM PA SUM 15/2026 (A/SUM-018521/2026, ref. C14129) – procedimiento abierto para el suministro de stents coronarios, 15 lotes",
+   "objeto": "Lote 8: stents coronarios liberadores de biolimus con polímero biodegradable",
+   "rubro": "cardiovascular",
+   "proveedor": "Biosensors Iberia, S.L.",
+   "monto": 87300.0,
+   "moneda": "EUR",
+   "detalle": "Adjudicación publicada el 30/11/2026 del acuerdo marco AM PA SUM 15/2026 (expediente A/SUM-018521/2026) de SERMAS para el suministro de stents coronarios a los hospitales del Servicio Madrileño de Salud (15 lotes; valor estimado total del acuerdo marco 39.930.220,00 EUR sin impuestos; presupuesto base de licitación 18.150.100,00 EUR sin impuestos). Lote 8: stents coronarios liberadores de biolimus con polímero biodegradable: adjudicado a Biosensors Iberia, S.L. por 87.300,00 EUR sin impuestos (importe sin impuestos). La ficha pública no indica fecha de formalización del contrato.",
+   "vence": null,
+   "fuente": {
+    "nombre": "Plataforma de Contratación del Sector Público / Perfil del contratante – Comunidad de Madrid",
+    "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/298847"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Lot 8: coronary stents releasing biolimus with a biodegradable polymer",
+     "detalle": "Award published on 11/30/2026 under framework agreement AM PA SUM 15/2026 (file A/SUM-018521/2026) by SERMAS for the supply of coronary stents to hospitals of the Madrid regional health service (15 lots; total estimated value of the framework agreement EUR 39,930,220.00 excluding tax; base tender budget EUR 18,150,100.00 excluding tax). Lot 8: coronary stents releasing biolimus with a biodegradable polymer: awarded to Biosensors Iberia, S.L. for EUR 87,300.00 excluding tax. The public record does not state a contract signing date."
+    }
+   }
+  },
+  {
+   "id": "es-sermas-stent-am15-2026-lote09",
+   "fecha": "2026-11-30",
+   "ambito": "Comunidad de Madrid",
+   "organismo": "Servicio Madrileño de Salud (SERMAS) – Agencia de Contratación Sanitaria de la Comunidad de Madrid",
+   "procedimiento": "Acuerdo marco AM PA SUM 15/2026 (A/SUM-018521/2026, ref. C14129) – procedimiento abierto para el suministro de stents coronarios, 15 lotes",
+   "objeto": "Lote 9: stents coronarios liberadores de everolimus con polímero permanente",
+   "rubro": "cardiovascular",
+   "proveedor": "Abbott Medical España, S.A.; Epycardio, S.L.; Palex Medical, S.A.",
+   "monto": 10573164.4,
+   "moneda": "EUR",
+   "detalle": "Adjudicación publicada el 30/11/2026 del acuerdo marco AM PA SUM 15/2026 (expediente A/SUM-018521/2026) de SERMAS para el suministro de stents coronarios a los hospitales del Servicio Madrileño de Salud (15 lotes; valor estimado total del acuerdo marco 39.930.220,00 EUR sin impuestos; presupuesto base de licitación 18.150.100,00 EUR sin impuestos). Lote 9: stents coronarios liberadores de everolimus con polímero permanente: 3 adjudicatarios admitidos como proveedores del lote (régimen de distribución entre varios proveedores), por los importes indicados en 'precios' (sin impuestos). Importe total adjudicado al lote: 10.573.164,40 EUR sin impuestos.",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Abbott Medical España, S.A. – stents coronarios liberadores de everolimus con polímero permanente",
+     "precio": 3524364.4,
+     "marca": "Abbott Medical España, S.A.",
+     "trad": {
+      "en": {
+       "item": "Abbott Medical España, S.A. – coronary stents releasing everolimus with a permanent polymer"
+      }
+     }
+    },
+    {
+     "item": "Epycardio, S.L. – stents coronarios liberadores de everolimus con polímero permanente",
+     "precio": 3524400.0,
+     "marca": "Epycardio, S.L.",
+     "trad": {
+      "en": {
+       "item": "Epycardio, S.L. – coronary stents releasing everolimus with a permanent polymer"
+      }
+     }
+    },
+    {
+     "item": "Palex Medical, S.A. – stents coronarios liberadores de everolimus con polímero permanente",
+     "precio": 3524400.0,
+     "marca": "Palex Medical, S.A.",
+     "trad": {
+      "en": {
+       "item": "Palex Medical, S.A. – coronary stents releasing everolimus with a permanent polymer"
+      }
+     }
+    }
+   ],
+   "oferentes": 3,
+   "fuente": {
+    "nombre": "Plataforma de Contratación del Sector Público / Perfil del contratante – Comunidad de Madrid",
+    "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/298847"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Lot 9: coronary stents releasing everolimus with a permanent polymer",
+     "detalle": "Award published on 11/30/2026 under framework agreement AM PA SUM 15/2026 (file A/SUM-018521/2026) by SERMAS for the supply of coronary stents to hospitals of the Madrid regional health service (15 lots; total estimated value of the framework agreement EUR 39,930,220.00 excluding tax; base tender budget EUR 18,150,100.00 excluding tax). Lot 9: coronary stents releasing everolimus with a permanent polymer: 3 awardees were admitted as suppliers for this lot (multi-supplier award), for the amounts shown in 'precios' (excluding tax). Total amount awarded for the lot: EUR 10,573,164.40 excluding tax."
+    }
+   }
+  },
+  {
+   "id": "es-sermas-stent-am15-2026-lote10",
+   "fecha": "2026-11-30",
+   "ambito": "Comunidad de Madrid",
+   "organismo": "Servicio Madrileño de Salud (SERMAS) – Agencia de Contratación Sanitaria de la Comunidad de Madrid",
+   "procedimiento": "Acuerdo marco AM PA SUM 15/2026 (A/SUM-018521/2026, ref. C14129) – procedimiento abierto para el suministro de stents coronarios, 15 lotes",
+   "objeto": "Lote 10: stents coronarios liberadores de everolimus con polímero degradable",
+   "rubro": "cardiovascular",
+   "proveedor": "Boston Scientific Ibérica, S.A.; Meril Healthcare Spain, S.L.",
+   "monto": 4471900.0,
+   "moneda": "EUR",
+   "detalle": "Adjudicación publicada el 30/11/2026 del acuerdo marco AM PA SUM 15/2026 (expediente A/SUM-018521/2026) de SERMAS para el suministro de stents coronarios a los hospitales del Servicio Madrileño de Salud (15 lotes; valor estimado total del acuerdo marco 39.930.220,00 EUR sin impuestos; presupuesto base de licitación 18.150.100,00 EUR sin impuestos). Lote 10: stents coronarios liberadores de everolimus con polímero degradable: 2 adjudicatarios admitidos como proveedores del lote (régimen de distribución entre varios proveedores), por los importes indicados en 'precios' (sin impuestos). Importe total adjudicado al lote: 4.471.900,00 EUR sin impuestos.",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Boston Scientific Ibérica, S.A. – stents coronarios liberadores de everolimus con polímero degradable",
+     "precio": 2235950.0,
+     "marca": "Boston Scientific Ibérica, S.A.",
+     "trad": {
+      "en": {
+       "item": "Boston Scientific Ibérica, S.A. – coronary stents releasing everolimus with a degradable polymer"
+      }
+     }
+    },
+    {
+     "item": "Meril Healthcare Spain, S.L. – stents coronarios liberadores de everolimus con polímero degradable",
+     "precio": 2235950.0,
+     "marca": "Meril Healthcare Spain, S.L.",
+     "trad": {
+      "en": {
+       "item": "Meril Healthcare Spain, S.L. – coronary stents releasing everolimus with a degradable polymer"
+      }
+     }
+    }
+   ],
+   "oferentes": 2,
+   "fuente": {
+    "nombre": "Plataforma de Contratación del Sector Público / Perfil del contratante – Comunidad de Madrid",
+    "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/298847"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Lot 10: coronary stents releasing everolimus with a degradable polymer",
+     "detalle": "Award published on 11/30/2026 under framework agreement AM PA SUM 15/2026 (file A/SUM-018521/2026) by SERMAS for the supply of coronary stents to hospitals of the Madrid regional health service (15 lots; total estimated value of the framework agreement EUR 39,930,220.00 excluding tax; base tender budget EUR 18,150,100.00 excluding tax). Lot 10: coronary stents releasing everolimus with a degradable polymer: 2 awardees were admitted as suppliers for this lot (multi-supplier award), for the amounts shown in 'precios' (excluding tax). Total amount awarded for the lot: EUR 4,471,900.00 excluding tax."
+    }
+   }
+  },
+  {
+   "id": "es-sermas-stent-am15-2026-lote11",
+   "fecha": "2026-11-30",
+   "ambito": "Comunidad de Madrid",
+   "organismo": "Servicio Madrileño de Salud (SERMAS) – Agencia de Contratación Sanitaria de la Comunidad de Madrid",
+   "procedimiento": "Acuerdo marco AM PA SUM 15/2026 (A/SUM-018521/2026, ref. C14129) – procedimiento abierto para el suministro de stents coronarios, 15 lotes",
+   "objeto": "Lote 11: stents coronarios liberadores de zotarolimus",
+   "rubro": "cardiovascular",
+   "proveedor": "Medtronic Ibérica, S.A.",
+   "monto": 4098600.0,
+   "moneda": "EUR",
+   "detalle": "Adjudicación publicada el 30/11/2026 del acuerdo marco AM PA SUM 15/2026 (expediente A/SUM-018521/2026) de SERMAS para el suministro de stents coronarios a los hospitales del Servicio Madrileño de Salud (15 lotes; valor estimado total del acuerdo marco 39.930.220,00 EUR sin impuestos; presupuesto base de licitación 18.150.100,00 EUR sin impuestos). Lote 11: stents coronarios liberadores de zotarolimus: adjudicado a Medtronic Ibérica, S.A. por 4.098.600,00 EUR sin impuestos (importe sin impuestos). La ficha pública no indica fecha de formalización del contrato.",
+   "vence": null,
+   "fuente": {
+    "nombre": "Plataforma de Contratación del Sector Público / Perfil del contratante – Comunidad de Madrid",
+    "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/298847"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Lot 11: coronary stents releasing zotarolimus",
+     "detalle": "Award published on 11/30/2026 under framework agreement AM PA SUM 15/2026 (file A/SUM-018521/2026) by SERMAS for the supply of coronary stents to hospitals of the Madrid regional health service (15 lots; total estimated value of the framework agreement EUR 39,930,220.00 excluding tax; base tender budget EUR 18,150,100.00 excluding tax). Lot 11: coronary stents releasing zotarolimus: awarded to Medtronic Ibérica, S.A. for EUR 4,098,600.00 excluding tax. The public record does not state a contract signing date."
+    }
+   }
+  },
+  {
+   "id": "es-sermas-stent-am15-2026-lote12",
+   "fecha": "2026-11-30",
+   "ambito": "Comunidad de Madrid",
+   "organismo": "Servicio Madrileño de Salud (SERMAS) – Agencia de Contratación Sanitaria de la Comunidad de Madrid",
+   "procedimiento": "Acuerdo marco AM PA SUM 15/2026 (A/SUM-018521/2026, ref. C14129) – procedimiento abierto para el suministro de stents coronarios, 15 lotes",
+   "objeto": "Lote 12: stents coronarios liberadores de fármaco para lesiones en bifurcaciones",
+   "rubro": "cardiovascular",
+   "proveedor": "Logística y Suministros Sanitarios, S.L.; Palex Medical, S.A.; Meril Healthcare Spain, S.L.",
+   "monto": 57500.0,
+   "moneda": "EUR",
+   "detalle": "Adjudicación publicada el 30/11/2026 del acuerdo marco AM PA SUM 15/2026 (expediente A/SUM-018521/2026) de SERMAS para el suministro de stents coronarios a los hospitales del Servicio Madrileño de Salud (15 lotes; valor estimado total del acuerdo marco 39.930.220,00 EUR sin impuestos; presupuesto base de licitación 18.150.100,00 EUR sin impuestos). Lote 12: stents coronarios liberadores de fármaco para lesiones en bifurcaciones: 3 adjudicatarios admitidos como proveedores del lote (régimen de distribución entre varios proveedores), por los importes indicados en 'precios' (sin impuestos). Importe total adjudicado al lote: 57.500,00 EUR sin impuestos.",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Logística y Suministros Sanitarios, S.L. – stents coronarios liberadores de fármaco para lesiones en bifurcaciones",
+     "precio": 18600.0,
+     "marca": "Logística y Suministros Sanitarios, S.L.",
+     "trad": {
+      "en": {
+       "item": "Logística y Suministros Sanitarios, S.L. – drug-releasing coronary stents for bifurcation lesions"
+      }
+     }
+    },
+    {
+     "item": "Palex Medical, S.A. – stents coronarios liberadores de fármaco para lesiones en bifurcaciones",
+     "precio": 19500.0,
+     "marca": "Palex Medical, S.A.",
+     "trad": {
+      "en": {
+       "item": "Palex Medical, S.A. – drug-releasing coronary stents for bifurcation lesions"
+      }
+     }
+    },
+    {
+     "item": "Meril Healthcare Spain, S.L. – stents coronarios liberadores de fármaco para lesiones en bifurcaciones",
+     "precio": 19400.0,
+     "marca": "Meril Healthcare Spain, S.L.",
+     "trad": {
+      "en": {
+       "item": "Meril Healthcare Spain, S.L. – drug-releasing coronary stents for bifurcation lesions"
+      }
+     }
+    }
+   ],
+   "oferentes": 3,
+   "fuente": {
+    "nombre": "Plataforma de Contratación del Sector Público / Perfil del contratante – Comunidad de Madrid",
+    "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/298847"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Lot 12: drug-releasing coronary stents for bifurcation lesions",
+     "detalle": "Award published on 11/30/2026 under framework agreement AM PA SUM 15/2026 (file A/SUM-018521/2026) by SERMAS for the supply of coronary stents to hospitals of the Madrid regional health service (15 lots; total estimated value of the framework agreement EUR 39,930,220.00 excluding tax; base tender budget EUR 18,150,100.00 excluding tax). Lot 12: drug-releasing coronary stents for bifurcation lesions: 3 awardees were admitted as suppliers for this lot (multi-supplier award), for the amounts shown in 'precios' (excluding tax). Total amount awarded for the lot: EUR 57,500.00 excluding tax."
+    }
+   }
+  },
+  {
+   "id": "es-sermas-stent-am15-2026-lote13",
+   "fecha": "2026-11-30",
+   "ambito": "Comunidad de Madrid",
+   "organismo": "Servicio Madrileño de Salud (SERMAS) – Agencia de Contratación Sanitaria de la Comunidad de Madrid",
+   "procedimiento": "Acuerdo marco AM PA SUM 15/2026 (A/SUM-018521/2026, ref. C14129) – procedimiento abierto para el suministro de stents coronarios, 15 lotes",
+   "objeto": "Lote 13: stents coronarios total o parcialmente bioabsorbibles liberadores de fármaco antiproliferativo",
+   "rubro": "cardiovascular",
+   "proveedor": "Palex Medical, S.A.; Teleflex Medical, S.A.; Biogen Diagnóstica, S.L.; Meril Healthcare Spain, S.L.",
+   "monto": 553200.0,
+   "moneda": "EUR",
+   "detalle": "Adjudicación publicada el 30/11/2026 del acuerdo marco AM PA SUM 15/2026 (expediente A/SUM-018521/2026) de SERMAS para el suministro de stents coronarios a los hospitales del Servicio Madrileño de Salud (15 lotes; valor estimado total del acuerdo marco 39.930.220,00 EUR sin impuestos; presupuesto base de licitación 18.150.100,00 EUR sin impuestos). Lote 13: stents coronarios total o parcialmente bioabsorbibles liberadores de fármaco antiproliferativo: 4 adjudicatarios admitidos como proveedores del lote (régimen de distribución entre varios proveedores), por los importes indicados en 'precios' (sin impuestos). Importe total adjudicado al lote: 553.200,00 EUR sin impuestos.",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Palex Medical, S.A. – stents coronarios total o parcialmente bioabsorbibles liberadores de fármaco antiproliferativo",
+     "precio": 140400.0,
+     "marca": "Palex Medical, S.A.",
+     "trad": {
+      "en": {
+       "item": "Palex Medical, S.A. – fully or partially bioabsorbable coronary stents releasing an antiproliferative drug"
+      }
+     }
+    },
+    {
+     "item": "Teleflex Medical, S.A. – stents coronarios total o parcialmente bioabsorbibles liberadores de fármaco antiproliferativo",
+     "precio": 140400.0,
+     "marca": "Teleflex Medical, S.A.",
+     "trad": {
+      "en": {
+       "item": "Teleflex Medical, S.A. – fully or partially bioabsorbable coronary stents releasing an antiproliferative drug"
+      }
+     }
+    },
+    {
+     "item": "Biogen Diagnóstica, S.L. – stents coronarios total o parcialmente bioabsorbibles liberadores de fármaco antiproliferativo",
+     "precio": 140400.0,
+     "marca": "Biogen Diagnóstica, S.L.",
+     "trad": {
+      "en": {
+       "item": "Biogen Diagnóstica, S.L. – fully or partially bioabsorbable coronary stents releasing an antiproliferative drug"
+      }
+     }
+    },
+    {
+     "item": "Meril Healthcare Spain, S.L. – stents coronarios total o parcialmente bioabsorbibles liberadores de fármaco antiproliferativo",
+     "precio": 132000.0,
+     "marca": "Meril Healthcare Spain, S.L.",
+     "trad": {
+      "en": {
+       "item": "Meril Healthcare Spain, S.L. – fully or partially bioabsorbable coronary stents releasing an antiproliferative drug"
+      }
+     }
+    }
+   ],
+   "oferentes": 4,
+   "fuente": {
+    "nombre": "Plataforma de Contratación del Sector Público / Perfil del contratante – Comunidad de Madrid",
+    "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/298847"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Lot 13: fully or partially bioabsorbable coronary stents releasing an antiproliferative drug",
+     "detalle": "Award published on 11/30/2026 under framework agreement AM PA SUM 15/2026 (file A/SUM-018521/2026) by SERMAS for the supply of coronary stents to hospitals of the Madrid regional health service (15 lots; total estimated value of the framework agreement EUR 39,930,220.00 excluding tax; base tender budget EUR 18,150,100.00 excluding tax). Lot 13: fully or partially bioabsorbable coronary stents releasing an antiproliferative drug: 4 awardees were admitted as suppliers for this lot (multi-supplier award), for the amounts shown in 'precios' (excluding tax). Total amount awarded for the lot: EUR 553,200.00 excluding tax."
+    }
+   }
+  },
   {
    "id": "es-hurc-edwards-valvula-pulmonar-transcateter-nov2026",
    "fecha": "2026-11-20",
@@ -406,6 +972,30 @@
     "en": {
      "objeto": "Total hip replacement revision system (lot 3 of a hip prosthesis and related equipment framework)",
      "detalle": "Award of lot 3 (total hip replacement revision system); contract signed on 9/3/2026. Lot 1 (uncemented ceramic total hip prosthesis) was declared void; the result for lot 2 (bipolar prosthesis) is not clearly stated in the public record and is not included in this amount. Term: 12 months."
+    }
+   }
+  },
+  {
+   "id": "es-hgugm-medtronic-desfibrilador-intratoracico-jun2026",
+   "fecha": "2026-06-26",
+   "ambito": "Comunidad de Madrid",
+   "organismo": "Hospital General Universitario Gregorio Marañón (Servicio Madrileño de Salud) – Servicio de Cardiología",
+   "procedimiento": "Expediente A/SUM-017160/2026 (ref. C13669) – procedimiento abierto",
+   "objeto": "Suministro de un desfibrilador automático implantable extravascular intratorácico y electrodo específico para el Servicio de Cardiología",
+   "rubro": "cardiovascular",
+   "proveedor": "Medtronic Ibérica, S.A.",
+   "monto": 92796.0,
+   "moneda": "EUR",
+   "detalle": "Adjudicado a Medtronic Ibérica, S.A. por el importe de licitación: 92.796,00 EUR sin impuestos (102.075,60 EUR con impuestos), sobre un presupuesto base y valor estimado de 92.800,00 EUR sin impuestos. Formalización del contrato publicada el 26/06/2026.",
+   "vence": null,
+   "fuente": {
+    "nombre": "Plataforma de Contratación del Sector Público / Perfil del contratante – Comunidad de Madrid",
+    "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/297803"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Supply of an automatic implantable extravascular intrathoracic defibrillator and a specific electrode for the Cardiology Department",
+     "detalle": "Awarded to Medtronic Ibérica, S.A. for the tender amount: EUR 92,796.00 excluding tax (EUR 102,075.60 including tax), against a base budget and estimated value of EUR 92,800.00 excluding tax. Contract signing published on 06/26/2026."
     }
    }
   },

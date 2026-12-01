@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30",
+ "actualizado": "2026-12-01",
  "noticias": [
   {
    "id": "pami-aperturas-cardiovascular-30nov-1dic-2026",
@@ -674,6 +674,29 @@
    }
   },
   {
+   "id": "anmat-retiro-gobbifol-nueve-lotes-nov2026",
+   "nivel": "rojo",
+   "fecha": "2026-11-27",
+   "ambito": "Nación",
+   "organismo": "ANMAT",
+   "titulo": "ANMAT informa el retiro preventivo de nueve lotes de GOBBIFOL (propofol) por posible contaminación",
+   "resumen": "GOBBI NOVAG S.A. inició de manera voluntaria el retiro del mercado de GOBBIFOL / Propofol 10 mg/ml, emulsión inyectable en envase de 25 ampollas de 20 ml (Certificado N° 50.390), usado para inducir y mantener la anestesia general y para sedación en procedimientos médicos. Los nueve lotes alcanzados son GBF1465, GBF1466, GBF1467, GBF1468, GBF1469, GBF1470, GBF1471, GBF1472 y GBF1473, con vencimientos entre enero y abril de 2029. La medida es preventiva, por la posible presencia de contaminantes vinculada a un defecto detectado durante el mantenimiento de un equipo productivo; los lotes ya habían sido inmovilizados el 12 de junio de 2026 por sospecha de desvío de calidad.",
+   "accion": "Hospitales, clínicas, quirófanos y servicios de anestesia deben revisar su stock, separar las unidades de los nueve lotes de GOBBIFOL alcanzados y abstenerse de utilizarlas.",
+   "fuente": {
+    "nombre": "ANMAT - argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/noticias/retiro-del-mercado-de-nueve-lotes-de-gobbifol"
+   },
+   "tipo": "otro",
+   "rubro": "medicamentos",
+   "trad": {
+    "en": {
+     "titulo": "ANMAT reports the preventive withdrawal of nine batches of GOBBIFOL (propofol) over possible contamination",
+     "resumen": "GOBBI NOVAG S.A. voluntarily began withdrawing from the market GOBBIFOL / Propofol 10 mg/ml, injectable emulsion in a box of 25 ampoules of 20 ml (Certificate No. 50,390), used to induce and maintain general anesthesia and for sedation in medical procedures. The nine affected batches are GBF1465, GBF1466, GBF1467, GBF1468, GBF1469, GBF1470, GBF1471, GBF1472 and GBF1473, expiring between January and April 2029. The measure is preventive, over possible contaminants linked to a defect found during maintenance of a production unit; the batches had already been impounded on June 12, 2026 over a suspected quality deviation.",
+     "accion": "Hospitals, clinics, operating rooms and anesthesia services must review their stock, set aside units from the nine affected GOBBIFOL batches and refrain from using them."
+    }
+   }
+  },
+  {
    "id": "ips-salta-med21870-stent-coronario-liberador-drogas",
    "nivel": "amarillo",
    "tipo": "licitacion",
@@ -1137,6 +1160,29 @@
        "objeto": "Six fenestrated or cannulated titanium screws, domestically sourced"
       }
      ]
+    }
+   }
+  },
+  {
+   "id": "anmat-7556-2026-spray-frio-gmp",
+   "nivel": "rojo",
+   "fecha": "2026-11-25",
+   "ambito": "Nación",
+   "organismo": "ANMAT",
+   "titulo": "ANMAT prohíbe el producto médico \"Spray Frío - GMP\" por falta de registro sanitario",
+   "resumen": "ANMAT dispuso prohibir el uso, la comercialización y la distribución en todo el país de todos los lotes del producto \"SPRAY FRÍO - GMP\" (envase de 440 ml, rotulado como fabricado en Argentina), tras detectar 31 unidades comercializadas a través de plataformas digitales sin inscripción ni autorización sanitaria. El envase no informaba lote, fabricante ni importador, por lo que no puede garantizarse su composición ni condiciones de seguridad. La medida, Disposición N° 7556/2026, también le retiró a la distribuidora MDF S.R.L. la habilitación para el tránsito interjurisdiccional de productos médicos y ordenó un sumario sanitario contra MDF S.R.L. y Jorge Omar Kazlauskas.",
+   "accion": "Farmacias, comercios y plataformas de venta online deben retirar de inmediato cualquier unidad de \"Spray Frío - GMP\", de cualquier lote; MDF S.R.L. queda inhabilitada para distribuir productos médicos entre jurisdicciones.",
+   "fuente": {
+    "nombre": "ANMAT - argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/noticias/anmat-prohibe-el-producto-spray-frio-gmp"
+   },
+   "tipo": "prohibicion",
+   "rubro": "otros",
+   "trad": {
+    "en": {
+     "titulo": "ANMAT bans the medical product \"Spray Frío - GMP\" for lacking sanitary registration",
+     "resumen": "ANMAT ordered a nationwide ban on the use, marketing and distribution of all batches of \"SPRAY FRÍO - GMP\" (440 ml container, labeled as made in Argentina), after finding 31 units sold through digital platforms without sanitary registration or authorization. The packaging did not state batch, manufacturer or importer information, so its composition and safety conditions cannot be guaranteed. The measure, Disposición N° 7556/2026, also withdrew distributor MDF S.R.L.'s authorization for interjurisdictional transit of medical products and ordered sanitary proceedings against MDF S.R.L. and Jorge Omar Kazlauskas.",
+     "accion": "Pharmacies, stores and online sales platforms must immediately withdraw any unit of \"Spray Frío - GMP\", from any batch; MDF S.R.L. is barred from distributing medical products across jurisdictions."
     }
    }
   },

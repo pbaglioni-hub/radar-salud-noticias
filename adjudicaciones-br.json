@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30",
+ "actualizado": "2026-12-01",
  "adjudicaciones": [
   {
    "id": "br-unicamp-ata00824-2026-gadali-cateter-balao",
@@ -346,6 +346,42 @@
    }
   },
   {
+   "id": "br-goias-ata87-2026-cmhospitalar-cabozantinibe",
+   "fecha": "2026-08-25",
+   "ambito": "estadual (Goias)",
+   "organismo": "Secretaria de Estado da Saude de Goias (SES-GO)",
+   "procedimiento": "Pregao Eletronico no 60/2026, Ata de Registro de Precos 87/2026 \"A\" (SES), processo no 202600005007094",
+   "objeto": "Price registration for the oncology drug cabozantinib 40 mg, among other high-cost drugs, for the Central Estadual de Medicamentos de Alto Custo Juarez Barbosa (CEMAC)",
+   "rubro": "oncologia",
+   "proveedor": "CM Hospitalar S/A",
+   "monto": 1658001.6,
+   "moneda": "BRL",
+   "detalle": "Item 17: cabozantinib malate 40 mg film-coated tablets (Cabometyx), 1,440 units at R$1,151.39 = R$1,658,001.60. The same ata also registers alfaolipudase alfa 20 mg (Xenpozyme, item 4, 336 units at R$20,933.26) and rabbit anti-thymocyte immunoglobulin 25 mg (Thymoglobuline, item 16, 360 units at R$609.27) for other indications; those two items fall outside this report's cardiovascular/oncology/trauma scope and are not included above. The ata text is dated August 11, 2026 in Goiania, with electronic signatures recorded August 17 and August 25, 2026; the underlying Pregao Eletronico 60/2026 corresponds to Processo 202600005007094. Validity is one year from the first business day after PNCP publication (publication date not given in the document), extendable for an equal period with the supplier's agreement.",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Cabozantinib malate 40 mg film-coated tablets (Cabometyx)",
+     "precio": 1151.39,
+     "cantidad": 1440,
+     "trad": {
+      "es": {
+       "item": "Malato de cabozantinib 40 mg comprimidos recubiertos (Cabometyx)"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "Secretaria de Estado da Saude de Goias (SES-GO)",
+    "url": "https://goias.gov.br/saude/wp-content/uploads/sites/34/licitacao/ata-de-registro-de-preco/2026/118800-A.pdf"
+   },
+   "trad": {
+    "es": {
+     "objeto": "Registro de precios del medicamento oncológico cabozantinib 40 mg, entre otros medicamentos de alto costo, para la Central Estadual de Medicamentos de Alto Custo Juarez Barbosa (CEMAC)",
+     "detalle": "Ítem 17: malato de cabozantinib 40 mg comprimidos recubiertos (Cabometyx), 1.440 unidades a R$1.151,39 = R$1.658.001,60. La misma acta también registra alfaolipudasa alfa 20 mg (Xenpozyme, ítem 4, 336 unidades a R$20.933,26) e inmunoglobulina de conejo anti-timocitos humanos 25 mg (Thymoglobuline, ítem 16, 360 unidades a R$609,27) para otras indicaciones; esos dos ítems quedan fuera del alcance cardiovascular/oncología/trauma de este informe y no se incluyen arriba. El texto del acta está fechado el 11 de agosto de 2026 en Goiânia, con firmas electrónicas registradas el 17 y el 25 de agosto de 2026; el Pregão Eletrônico 60/2026 subyacente corresponde al Processo 202600005007094. La vigencia es de un año desde el primer día hábil posterior a la publicación en el PNCP (fecha de publicación no indicada en el documento), prorrogable por igual período con la conformidad del proveedor."
+    }
+   }
+  },
+  {
    "id": "br-inc-arp-294-2026-liga-hospitalar",
    "fecha": "2026-08-11",
    "ambito": "Rio de Janeiro",
@@ -366,6 +402,65 @@
     "es": {
      "objeto": "Materiales hospitalarios (ítems 11, 13 a 20 y 22)",
      "detalle": "Registro de precios vigente por 12 meses. El aviso no indica cantidades ni precios unitarios."
+    }
+   }
+  },
+  {
+   "id": "br-goias-ata96-2026-cmhospitalar-entresto",
+   "fecha": "2026-08-07",
+   "ambito": "estadual (Goias)",
+   "organismo": "Secretaria de Estado da Saude de Goias (SES-GO)",
+   "procedimiento": "Pregao Eletronico no 16/2026, Ata de Registro de Precos 96/2026 \"E\" (SES), processo no 202500005043670",
+   "objeto": "Price registration for the heart-failure drug sacubitril/valsartan (Entresto) in three dosage strengths, among other high-cost drugs, for the Central Estadual de Medicamentos de Alto Custo Juarez Barbosa (CEMAC)",
+   "rubro": "cardiovascular",
+   "proveedor": "CM Hospitalar S.A.",
+   "monto": 15801058.8,
+   "moneda": "BRL",
+   "detalle": "Item 8: sacubitril/valsartan (Entresto) 100 mg film-coated tablets, boxes of 60, 1,637,820 tablets at R$3.46 = R$5,666,857.20. Item 9: Entresto 200 mg, 1,426,140 tablets at R$3.46 = R$4,934,444.40. Item 10: Entresto 50 mg, boxes of 28, 1,502,820 tablets at R$3.46 = R$5,199,757.20. Combined value of the three sacubitril/valsartan items: R$15,801,058.80, for a heart-failure drug used after acute decompensation and in chronic reduced-ejection-fraction heart failure. The same ata also registers secukinumab (Cosentyx) 150 mg/mL prefilled syringes (item 12, 1,452 units at R$2,915.36), which falls outside this report's cardiovascular/oncology/trauma scope and is not included above. The ata is dated August 5, 2026 in Goiania, with electronic signatures stamped August 7, 2026; the underlying Pregao Eletronico 16/2026 corresponds to Processo 202500005043670. Validity is one year from the first business day after PNCP publication (publication date not given in the document), extendable for an equal period with the supplier's agreement.",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Sacubitril/valsartan (Entresto) 100 mg film-coated tablets, box of 60",
+     "precio": 3.46,
+     "cantidad": 1637820,
+     "marca": "Entresto",
+     "trad": {
+      "es": {
+       "item": "Sacubitrilo/valsartán (Entresto) 100 mg comprimidos recubiertos, caja de 60"
+      }
+     }
+    },
+    {
+     "item": "Sacubitril/valsartan (Entresto) 200 mg film-coated tablets, box of 60",
+     "precio": 3.46,
+     "cantidad": 1426140,
+     "marca": "Entresto",
+     "trad": {
+      "es": {
+       "item": "Sacubitrilo/valsartán (Entresto) 200 mg comprimidos recubiertos, caja de 60"
+      }
+     }
+    },
+    {
+     "item": "Sacubitril/valsartan (Entresto) 50 mg film-coated tablets, box of 28",
+     "precio": 3.46,
+     "cantidad": 1502820,
+     "marca": "Entresto",
+     "trad": {
+      "es": {
+       "item": "Sacubitrilo/valsartán (Entresto) 50 mg comprimidos recubiertos, caja de 28"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "Secretaria de Estado da Saude de Goias (SES-GO)",
+    "url": "https://goias.gov.br/saude/wp-content/uploads/sites/34/licitacao/ata-de-registro-de-preco/2026/118249-E.pdf"
+   },
+   "trad": {
+    "es": {
+     "objeto": "Registro de precios del medicamento para insuficiencia cardíaca sacubitrilo/valsartán (Entresto) en tres presentaciones, entre otros medicamentos de alto costo, para la Central Estadual de Medicamentos de Alto Custo Juarez Barbosa (CEMAC)",
+     "detalle": "Ítem 8: sacubitrilo/valsartán (Entresto) 100 mg comprimidos recubiertos, caja de 60, 1.637.820 comprimidos a R$3,46 = R$5.666.857,20. Ítem 9: Entresto 200 mg, 1.426.140 comprimidos a R$3,46 = R$4.934.444,40. Ítem 10: Entresto 50 mg, caja de 28, 1.502.820 comprimidos a R$3,46 = R$5.199.757,20. Valor combinado de los tres ítems de sacubitrilo/valsartán: R$15.801.058,80, medicamento usado en insuficiencia cardíaca con fracción de eyección reducida y tras descompensación aguda. La misma acta también registra secukinumab (Cosentyx) jeringas prellenadas 150 mg/mL (ítem 12, 1.452 unidades a R$2.915,36), que queda fuera del alcance cardiovascular/oncología/trauma de este informe y no se incluye arriba. El acta está fechada el 5 de agosto de 2026 en Goiânia, con firmas electrónicas estampadas el 7 de agosto de 2026; el Pregão Eletrônico 16/2026 subyacente corresponde al Processo 202500005043670. La vigencia es de un año desde el primer día hábil posterior a la publicación en el PNCP (fecha de publicación no indicada en el documento), prorrogable por igual período con la conformidad del proveedor."
     }
    }
   },
@@ -498,6 +593,76 @@
     "es": {
      "objeto": "Registro de precios del medicamento oncologico clorhidrato de pazopanib 200 mg",
      "detalle": "Item 1: clorhidrato de pazopanib 200 mg comprimidos recubiertos (generico, fabricado por Eurofarma, registro ANVISA 1004315470011), 10.800 unidades a R$52,30 = R$564.840,00. El texto del acta esta fechado el 16 de junio de 2026, con firmas electronicas registradas el 25 de junio y el 7 de julio de 2026; el Pregao Eletronico 63/2026 subyacente fue publicado el 15 de abril de 2026. La vigencia es de un año desde el primer dia habil posterior a la publicacion en el PNCP (fecha de publicacion no indicada en el documento), prorrogable por igual periodo."
+    }
+   }
+  },
+  {
+   "id": "br-goias-ata83-2026-santemedica-pazopanibe-temozolomida",
+   "fecha": "2026-07-07",
+   "ambito": "estadual (Goias)",
+   "organismo": "Secretaria de Estado da Saude de Goias (SES-GO)",
+   "procedimiento": "Pregao Eletronico no 63/2026, Ata de Registro de Precos 83/2026 \"B\" (SES), processo no 202600005000152",
+   "objeto": "Price registration for the oncology drugs pazopanib hydrochloride 400 mg and temozolomide 100/140/250 mg, for the Central Estadual de Medicamentos de Alto Custo Juarez Barbosa (CEMAC)",
+   "rubro": "oncologia",
+   "proveedor": "Sante Medica Hospitalar Ltda",
+   "monto": 2403088.2,
+   "moneda": "BRL",
+   "detalle": "Item 2: pazopanib hydrochloride 400 mg film-coated tablets (Pazovant, Sun Pharma), 38,880 units at R$57.98 = R$2,254,262.40. Item 13: temozolomide 100 mg hard capsules (Sun Pharma), 2,700 units at R$30.81 = R$83,187.00. Item 14: temozolomide 140 mg hard capsules, 540 units at R$59.98 = R$32,389.20. Item 15: temozolomide 250 mg hard capsules, 480 units at R$69.27 = R$33,249.60. Combined registered value: R$2,403,088.20. The ata header is dated June 16, 2026 in Goiania; electronic signatures are recorded June 29, 2026 (provider) and July 7, 2026 (Secretary of Health). This is a separate supplier lot (\"B\") of the same Pregao Eletronico 63/2026 (Processo 202600005000152) that also produced Ata 83/2026 \"A\" with Costa Camargo Comercio de Produtos Hospitalares for pazopanib 200 mg. Validity is one year from the first business day after PNCP publication (publication date not given in the document), extendable for an equal period with the supplier's agreement.",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Pazopanib hydrochloride 400 mg film-coated tablets (Pazovant)",
+     "precio": 57.98,
+     "cantidad": 38880,
+     "marca": "Pazovant (Sun Pharma)",
+     "trad": {
+      "es": {
+       "item": "Clorhidrato de pazopanib 400 mg comprimidos recubiertos (Pazovant)"
+      }
+     }
+    },
+    {
+     "item": "Temozolomide 100 mg hard capsules",
+     "precio": 30.81,
+     "cantidad": 2700,
+     "marca": "Sun Pharma",
+     "trad": {
+      "es": {
+       "item": "Temozolomida 100 mg cápsulas duras"
+      }
+     }
+    },
+    {
+     "item": "Temozolomide 140 mg hard capsules",
+     "precio": 59.98,
+     "cantidad": 540,
+     "marca": "Sun Pharma",
+     "trad": {
+      "es": {
+       "item": "Temozolomida 140 mg cápsulas duras"
+      }
+     }
+    },
+    {
+     "item": "Temozolomide 250 mg hard capsules",
+     "precio": 69.27,
+     "cantidad": 480,
+     "marca": "Sun Pharma",
+     "trad": {
+      "es": {
+       "item": "Temozolomida 250 mg cápsulas duras"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "Secretaria de Estado da Saude de Goias (SES-GO)",
+    "url": "https://goias.gov.br/saude/wp-content/uploads/sites/34/licitacao/ata-de-registro-de-preco/2026/118273-B.pdf"
+   },
+   "trad": {
+    "es": {
+     "objeto": "Registro de precios de los medicamentos oncológicos clorhidrato de pazopanib 400 mg y temozolomida 100/140/250 mg, para la Central Estadual de Medicamentos de Alto Custo Juarez Barbosa (CEMAC)",
+     "detalle": "Ítem 2: clorhidrato de pazopanib 400 mg comprimidos recubiertos (Pazovant, Sun Pharma), 38.880 unidades a R$57,98 = R$2.254.262,40. Ítem 13: temozolomida 100 mg cápsulas duras (Sun Pharma), 2.700 unidades a R$30,81 = R$83.187,00. Ítem 14: temozolomida 140 mg cápsulas duras, 540 unidades a R$59,98 = R$32.389,20. Ítem 15: temozolomida 250 mg cápsulas duras, 480 unidades a R$69,27 = R$33.249,60. Valor registrado combinado: R$2.403.088,20. El encabezado del acta está fechado el 16 de junio de 2026 en Goiânia; las firmas electrónicas se registraron el 29 de junio de 2026 (proveedor) y el 7 de julio de 2026 (Secretaria de Salud). Se trata de un lote de proveedor distinto (\"B\") del mismo Pregão Eletrônico 63/2026 (Processo 202600005000152) que también produjo el Acta 83/2026 \"A\" con Costa Camargo Comércio de Produtos Hospitalares para pazopanib 200 mg. La vigencia es de un año desde el primer día hábil posterior a la publicación en el PNCP (fecha de publicación no indicada en el documento), prorrogable por igual período con la conformidad del proveedor."
     }
    }
   },

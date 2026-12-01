@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30",
+ "actualizado": "2026-12-01",
  "noticias": [
   {
    "id": "co-secop-hmc-hocen-osteosintesis-dic2026",
@@ -201,6 +201,31 @@
      "resumen": "INVIMA health alert 399-2026, under follow-up (defective product), covers the Treovance abdominal aortic endoprosthesis (INVIMA registration 2024DM-0010887-R1) and the Relay Plus/Relay NBS thoracic vascular endoprosthesis system (registration 2018DM-0000586-R1), from Terumo Colombia Andina. The company reported elevated endotoxin levels in the delivery systems and estimates that about 1% of units could exceed the allowed specification.",
      "accion": "Vascular surgery and hemodynamics services should check their stock of these devices, contact the manufacturer for the action plan, and report any adverse event to Tecnovigilancia.",
      "comentario": "An endotoxin risk in aortic and thoracic endoprostheses is a potentially serious infection event in vascular patients; it is worth watching whether Terumo widens the recall to more lots or registrations."
+    }
+   }
+  },
+  {
+   "id": "co-invima-406-2026-abbott-istat-troponina",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "cardiovascular",
+   "fecha": "2026-11-23",
+   "ambito": "Nacional",
+   "organismo": "INVIMA",
+   "titulo": "INVIMA alerta por posible reducción en la capacidad de los cartuchos de troponina I cardíaca i-STAT de Abbott para filtrar interferencias",
+   "resumen": "La alerta sanitaria 406-2026 de INVIMA, en seguimiento (producto defectuoso), cubre los cartuchos i-STAT HS-TNI Cartridge para troponina I cardíaca de Abbott Point of Care Inc. (registro INVIMA 2025RD-0009526). El fabricante informó una posible disminución en la capacidad de ciertos lotes (que inician con A24, A25, B25, B26, C26 y D26) para mitigar interferencias analíticas como la macrotroponina y los anticuerpos heterófilos, por variabilidad del componente de fosfatasa alcalina usado en su fabricación, lo que puede producir resultados falsamente elevados de troponina. No hay evidencia de resultados falsamente bajos.",
+   "accion": "Laboratorios clínicos y servicios de urgencias/cardiología que usen este reactivo: contactar a Abbott por el plan de acción, verificar los lotes afectados y reportar eventos al Programa Nacional de Reactivovigilancia.",
+   "comentario": "Un resultado falsamente elevado de troponina I puede inducir un diagnóstico erróneo de infarto agudo de miocardio en los servicios de urgencias que usan este cartucho para pruebas rápidas junto al paciente.",
+   "fuente": {
+    "nombre": "INVIMA",
+    "url": "https://www.invima.gov.co/alertas-sanitarias/i-stat-hs-tni-cartridge"
+   },
+   "trad": {
+    "en": {
+     "titulo": "INVIMA warns of possible reduced interference-mitigation capacity in Abbott's i-STAT cardiac troponin I cartridges",
+     "resumen": "INVIMA health alert 406-2026, under follow-up (defective product), covers Abbott Point of Care Inc.'s i-STAT HS-TNI Cartridge for cardiac troponin I (INVIMA registration 2025RD-0009526). The manufacturer reported a possible decrease in certain lots' (starting with A24, A25, B25, B26, C26 and D26) ability to mitigate analytical interferences such as macrotroponin and heterophile antibodies, due to variability in the alkaline phosphatase component used in manufacturing, which can produce falsely elevated troponin results. There is no evidence of falsely low results.",
+     "accion": "Clinical laboratories and emergency/cardiology services using this reagent should contact Abbott for the action plan, check affected lots, and report events to the National Reactivovigilance Program.",
+     "comentario": "A falsely elevated troponin I result can lead to a mistaken diagnosis of acute myocardial infarction in emergency departments that use this cartridge for rapid point-of-care testing."
     }
    }
   },
@@ -553,6 +578,29 @@
      "titulo": "INVIMA warns of monomer leakage in Heraeus's gentamicin bone cements",
      "resumen": "INVIMA safety report 149-2026 covers Heraeus Medical GmbH's radiopaque PMMA bone cements with gentamicin (PALACOS R+G pro 40/60/80, PALACOS MV+G pro 40/60/80 and COPAL G+C pro 40/80; INVIMA registration 2020DM-0003812-R1, all lots). The manufacturer reported isolated cases of liquid monomer leakage from the mixing/application systems, which can cause skin or eye contact for the user (irritation, redness, burning).",
      "accion": "Orthopedic surgery services should review their mixing procedure for these bone cements, use adequate protection, and report any event to Tecnovigilancia."
+    }
+   }
+  },
+  {
+   "id": "co-sic-hospital-militar-cartel-ortopedicos-ago2026",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "traumatologia",
+   "fecha": "2026-08-05",
+   "ambito": "Bogotá D.C.",
+   "organismo": "Superintendencia de Industria y Comercio (SIC)",
+   "titulo": "La SIC sanciona al Hospital Militar Central y a HELPEN S.A.S. con cerca de $1.774 millones por restringir la competencia en contratos de ortopedia y traumatología",
+   "resumen": "Mediante la Resolución 60209 de 2026, la Superintendencia de Industria y Comercio (SIC) sancionó al Hospital Militar Central y a HELPEN S.A.S. (en liquidación) por infringir la prohibición general de la Ley 155 de 1959 en la contratación de servicios de ortopedia y traumatología entre 2015 y 2022. Según la SIC, el hospital agrupó en una sola licitación servicios médicos, materiales de osteosíntesis, dispositivos médicos y equipos que podían contratarse por separado, sin que un estudio de mercado justificara esa integración, lo que redujo la competencia y favoreció a HELPEN; además hubo acceso privilegiado a información y modificaciones irregulares en los procesos. Las multas suman cerca de $1.774 millones: $782.718.224 al hospital, $4.734.041 a HELPEN S.A.S., y montos individuales de entre $104,9 y $379,9 millones a cinco personas naturales. El precio de los materiales de osteosíntesis no fue un factor determinante de evaluación pese a representar una parte importante del valor de los contratos. La decisión aún no está en firme: procede recurso de reposición.",
+   "accion": "Proveedores de material de osteosíntesis y dispositivos ortopédicos que contraten con el Hospital Militar Central: tener en cuenta este antecedente de integración irregular de procesos al evaluar la transparencia de futuras licitaciones del hospital.",
+   "fuente": {
+    "nombre": "La FM",
+    "url": "https://www.lafm.com.co/economia/sic-sanciona-al-hospital-militar-irregularidades-contratos-cartel-ortopedicos-406955"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Colombia's antitrust regulator fines Hospital Militar Central and HELPEN S.A.S. about $1.774 billion COP for restricting competition in orthopedic and trauma contracts",
+     "resumen": "Through Resolution 60209 of 2026, Colombia's Superintendence of Industry and Commerce (SIC) sanctioned Hospital Militar Central and HELPEN S.A.S. (in liquidation) for violating the general prohibition of Law 155 of 1959 in contracting orthopedic and trauma services between 2015 and 2022. According to the SIC, the hospital bundled medical services, osteosynthesis materials, medical devices and equipment that could have been procured separately into a single tender, with no market study justifying that bundling, which reduced competition and favored HELPEN; there was also privileged access to information and irregular changes to the processes. The fines total about $1.774 billion COP: $782,718,224 to the hospital, $4,734,041 to HELPEN S.A.S., and individual amounts between $104.9 million and $379.9 million COP to five individuals. The price of osteosynthesis materials was not a decisive evaluation factor despite representing a significant share of the contracts' value. The decision is not yet final: a motion for reconsideration is pending.",
+     "accion": "Suppliers of osteosynthesis material and orthopedic devices contracting with Hospital Militar Central should factor in this precedent of irregular process bundling when assessing the transparency of the hospital's future tenders."
     }
    }
   }

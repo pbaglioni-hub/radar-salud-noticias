@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30",
+ "actualizado": "2026-12-01",
  "noticias": [
   {
    "id": "cl-hggb-neurovascular-stent-nov2026",
@@ -475,6 +475,29 @@
    }
   },
   {
+   "id": "cl-proyecto-ley-farmacias-sin-quimico-farmaceutico-oct2026",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "medicamentos",
+   "fecha": "2026-10-16",
+   "ambito": "Nacional",
+   "organismo": "Cámara de Diputados (Comisión de Salud) / Colegio de Químicos Farmacéuticos y Bioquímicos de Chile / Ministerio de Salud",
+   "titulo": "Polémica por proyecto de ley que permitiría farmacias sin químico farmacéutico como director técnico",
+   "resumen": "El diputado Diego Vergara (Partido Republicano), junto a otros cinco parlamentarios, presentó un proyecto que modifica el Código Sanitario para ampliar quiénes pueden asumir la dirección técnica de una farmacia, permitiendo que ciertos establecimientos funcionen sin un químico farmacéutico, con el fin de facilitar la apertura de farmacias en localidades rurales o con acceso limitado a medicamentos. El Colegio de Químicos Farmacéuticos y Bioquímicos de Chile pidió a sus autores retirarlo y a la Comisión de Salud de la Cámara rechazarlo, advirtiendo riesgos para la supervisión profesional y la seguridad de los pacientes. La ministra de Salud, May Chomali, calificó el proyecto de \"complejo\" y advirtió que podría poner en riesgo a la población, porque algunos medicamentos solo pueden venderse bajo la supervisión de un químico farmacéutico.",
+   "accion": "Cadenas y farmacias independientes: seguir la tramitación en la Comisión de Salud de la Cámara de Diputados; el Colegio propone alternativas como farmacias móviles/populares y mayor intermediación de CENABAST en zonas apartadas.",
+   "fuente": {
+    "nombre": "Emol",
+    "url": "https://www.emol.com/noticias/Nacional/2026/10/16/1214305/polemica-proyecto-ley-quimicos-farmaceuticos.html"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Controversy over bill that would allow pharmacies to operate without a pharmacist as technical director",
+     "resumen": "Deputy Diego Vergara (Republican Party), along with five other lawmakers, introduced a bill to amend the Sanitary Code to broaden who can serve as a pharmacy's technical director, allowing certain outlets to operate without a licensed pharmacist, aiming to ease the opening of pharmacies in rural or underserved areas. The Chilean College of Pharmacists and Biochemists asked its authors to withdraw it and the Chamber of Deputies' Health Committee to reject it, warning of risks to professional oversight and patient safety. Health Minister May Chomali called the bill \"complex\" and warned it could endanger the public, since some medicines can only be sold under a pharmacist's supervision.",
+     "accion": "Pharmacy chains and independents should track the bill's progress in the Chamber's Health Committee; the College proposes alternatives such as mobile/community pharmacies and greater use of CENABAST intermediation in remote areas."
+    }
+   }
+  },
+  {
    "id": "cl-isp-decreto-25-2026-dispositivos",
    "nivel": "verde",
    "tipo": "otro",
@@ -494,6 +517,52 @@
      "titulo": "ISP publishes guidance on medical devices brought under sanitary control by Exempt Decree 25/2026",
      "resumen": "Chile's Public Health Institute published Informational Material No. 1 on Exempt Decree No. 25/2026 (Official Gazette, March 19, 2026), which brings certain medical devices and in vitro diagnostic devices under the sanitary control regime of article 111 of the Sanitary Code. The material includes a matrix of categories with their intended use, examples of products in and out of scope, and the risk class and validity period for each category. ISP announced further installments.",
      "accion": "Importers and manufacturers: check whether their products fall in any category of the decree and plan registration."
+    }
+   }
+  },
+  {
+   "id": "cl-isp-tecnovigilancia-5ed-consulta-sep2026",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "dispositivos",
+   "fecha": "2026-09-15",
+   "ambito": "Nacional",
+   "organismo": "ISP",
+   "titulo": "ISP somete a consulta pública la 5ª edición de la Guía del Sistema Nacional de Tecnovigilancia",
+   "resumen": "El Instituto de Salud Pública, a través del Subdepartamento de Vigilancia de la Agencia Nacional de Dispositivos Médicos (ANDIM), sometió a consulta pública (27 de agosto al 27 de septiembre de 2026) la 5ª edición de la Guía del Sistema Nacional de Tecnovigilancia, que actualiza la norma vigente para dispositivos médicos y de diagnóstico in vitro. La nueva guía exige designar formalmente ante el ISP un responsable de tecnovigilancia (con perfil, vínculo contractual y domicilio en Chile) y su subrogante; fija plazos para investigar eventos centinela (respuesta inicial en 20 días hábiles, intermedia 20 días después e informe final a 60 días hábiles); y establece plazos de 3 días hábiles (retiros de mercado o muerte/daño permanente de alta probabilidad) o 10 días hábiles (el resto) para comunicar Acciones Correctivas de Seguridad de Campo (FSCA). También incorpora un apartado de protección de datos clínicos y nuevos anexos, entre ellos uno con situaciones exentas de notificación.",
+   "accion": "Fabricantes, importadores y distribuidores de dispositivos médicos: revisar sus manuales de tecnovigilancia y designar/confirmar responsable y subrogante ante el ISP conforme a la nueva guía; prestadores de salud deben revisar sus redes internas de notificación.",
+   "fuente": {
+    "nombre": "AZ (basado en publicación del ISP)",
+    "url": "https://www.az.cl/isp-somete-a-consulta-publica-la-quinta-edicion-de-la-guia-del-sistema-nacional-de-tecnovigilancia/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "ISP opens public consultation on the 5th edition of the National Technovigilance System Guide",
+     "resumen": "Chile's Public Health Institute, through its Technovigilance Surveillance Subdepartment (ANDIM), opened a public consultation (August 27 to September 27, 2026) on the 5th edition of the National Technovigilance System Guide, updating the current standard for medical devices and in vitro diagnostics. The new guide requires formally designating a technovigilance officer before the ISP (with profile, contractual link and domicile in Chile) and an alternate; sets milestones for investigating sentinel events (initial response in 20 business days, interim response 20 days later, and a final report at 60 business days); and sets deadlines of 3 business days (market withdrawals or high-probability death/permanent harm) or 10 business days (other cases) to report Field Safety Corrective Actions (FSCA). It also adds a clinical data-protection section and new annexes, including one listing situations exempt from notification.",
+     "accion": "Medical device manufacturers, importers and distributors should review their technovigilance manuals and designate/confirm a responsible officer and alternate with the ISP under the new guide; healthcare providers should review their internal reporting networks."
+    }
+   }
+  },
+  {
+   "id": "cl-minsal-plan-inversiones-oncologicas-2026-2035-ago2026",
+   "nivel": "verde",
+   "tipo": "otro",
+   "rubro": "oncologia",
+   "fecha": "2026-08-31",
+   "ambito": "Nacional",
+   "organismo": "Ministerio de Salud",
+   "titulo": "Oncología: MINSAL presenta un plan de 29 proyectos de inversión 2026-2035 para fortalecer la atención oncológica de la red pública",
+   "resumen": "El Ministerio de Salud presentó un Plan de Inversiones Oncológicas con 29 proyectos entre 2026 y 2035 (25 del Plan Nacional de Cáncer y 4 del Plan de Inversiones Hospitalarias), de los cuales 10 en ejecución, 5 en diseño, 9 en estudio y 1 en propuesta; por etapa, 12 centros en construcción, 11 en habilitación de áreas y 2 en modernización de equipamiento, en regiones como Arica, Iquique, Calama, Copiapó, Valparaíso, Región Metropolitana (Puente Alto y Peñalolén), Chillán, Concepción, Temuco, Puerto Montt y Coyhaique (en ejecución), y Antofagasta, Viña del Mar, San Felipe, Santiago, Independencia, Rancagua, Talca, Los Ángeles y Valdivia (en habilitación). El Plan de Inversiones Hospitalarias suma unidades de alta complejidad oncológica en La Serena, el Instituto Nacional del Cáncer, el Complejo Hospitalario Dr. Sótero del Río y el Hospital El Salvador. Metas de equipamiento para la red pública: aceleradores lineales de 19 actuales a 24 (2030) y 53 (2035); braquiterapia de 4 a 6 y 12 equipos; SPECT-CT de 7 a 13 y 25 equipos; PET-CT de 3 (todos en la Región Metropolitana) a 7 y 18 equipos.",
+   "accion": "Proveedores de equipamiento de radioterapia (aceleradores lineales, braquiterapia) y de imágenes (SPECT-CT, PET-CT): estos proyectos anticipan licitaciones de equipamiento e infraestructura oncológica en los próximos años; conviene monitorear los centros en etapa de diseño y habilitación como primeras oportunidades.",
+   "fuente": {
+    "nombre": "MINSAL",
+    "url": "https://www.minsal.cl/ministerio-de-salud-presenta-proyectos-de-inversion-2026-2030-para-fortalecer-la-atencion-oncologica-en-la-red-publica-del-pais/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Oncology: MINSAL unveils a 29-project, 2026-2035 investment plan to strengthen oncology care in the public network",
+     "resumen": "Chile's Ministry of Health presented an Oncology Investment Plan with 29 projects between 2026 and 2035 (25 under the National Cancer Plan and 4 under the Hospital Investment Plan): 10 underway, 5 in design, 9 in study and 1 proposed; by stage, 12 centers under construction, 11 undergoing area fit-out and 2 undergoing equipment modernization, in regions including Arica, Iquique, Calama, Copiapó, Valparaíso, the Metropolitan Region (Puente Alto and Peñalolén), Chillán, Concepción, Temuco, Puerto Montt and Coyhaique (underway), and Antofagasta, Viña del Mar, San Felipe, Santiago, Independencia, Rancagua, Talca, Los Ángeles and Valdivia (fit-out). The Hospital Investment Plan adds high-complexity oncology units in La Serena, the National Cancer Institute, the Dr. Sótero del Río Hospital Complex and El Salvador Hospital. Public-network equipment targets: linear accelerators from 19 today to 24 (2030) and 53 (2035); brachytherapy from 4 to 6 and 12 units; SPECT-CT from 7 to 13 and 25 units; PET-CT from 3 (all in the Metropolitan Region) to 7 and 18 units.",
+     "accion": "Suppliers of radiotherapy equipment (linear accelerators, brachytherapy) and imaging systems (SPECT-CT, PET-CT) should note these projects anticipate equipment and infrastructure tenders in coming years; worth monitoring centers in design and fit-out stages as the earliest opportunities."
     }
    }
   },
@@ -519,6 +588,52 @@
      "resumen": "The Dr. Víctor Ríos Ruiz Medical Complex (Biobío Region) awarded public tender 1057417-471-LP25, a supply agreement for TAVI valve kits (transcatheter aortic valve implantation) for its Hemodynamics unit, for 12 units with an estimated value of $241,332,000 CLP. The tender, published February 23, 2026 and closed March 17, 2026, was awarded to Arlab Ltda. (Artículos, Equipos y Productos para la Medicina, Laboratorios y la Industria Ltda.) for an amount of $100,000,000 CLP or more; the exact awarded figure is not available in the source consulted (status last verified August 9, 2026).",
      "accion": "Suppliers of TAVI valves and transcatheter implant kits should note this awardee and buyer as a price and demand benchmark for future similar percutaneous aortic valve tenders in the public network.",
      "comentario": "This is one of the few confirmed public purchases of TAVI valves in Chile; although the exact awarded amount is not public, the estimated value (~$20 million CLP per unit) is a useful price benchmark for bidding on similar hemodynamics tenders."
+    }
+   }
+  },
+  {
+   "id": "cl-proyecto-cancer-tiroides-rechazo-articulado-jul2026",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "oncologia",
+   "fecha": "2026-07-31",
+   "ambito": "Nacional",
+   "organismo": "Cámara de Diputados (Comisión de Salud)",
+   "titulo": "Oncología: Comisión de Salud rechaza el articulado del proyecto sobre concientización y detección temprana del cáncer de tiroides",
+   "resumen": "La Comisión de Salud de la Cámara de Diputados despachó a la Sala, sin articulado, el proyecto (boletín 17462, moción del diputado Félix Bugueño) que buscaba facultar a prestadores públicos y privados para informar sobre detección temprana y tratamiento del cáncer de tiroides, crear un registro nacional de pacientes a cargo del Minsal y promover el autocuidado en enfermedades endocrinológicas. Aprobado en general el 5 de mayo de 2026, la comisión rechazó sus tres artículos permanentes en la votación en particular: según el jefe del Departamento de la Agencia Nacional de Prevención y Control del Cáncer del Minsal, Alejandro Berkovits, lo propuesto ya está cubierto por la Ley Nacional del Cáncer y el Plan Nacional del Cáncer, y el aumento de casos se explica más por el mayor uso de exámenes diagnósticos que por un alza real de la enfermedad; el cáncer de tiroides además tiene cobertura GES y alta sobrevida.",
+   "accion": "Seguir el proyecto en la Sala de la Cámara de Diputados, que lo recibirá sin artículos; no genera, por ahora, nuevas obligaciones regulatorias para prestadores ni proveedores.",
+   "fuente": {
+    "nombre": "Diario Estrategia",
+    "url": "https://www.diarioestrategia.cl/texto-diario/mostrar/5971855/cancer-tiroides-salud-despacho-proyecto-sobre-concientizacion-deteccion-temprana"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Oncology: Health Committee rejects the operative articles of the bill on thyroid cancer awareness and early detection",
+     "resumen": "The Chamber of Deputies' Health Committee sent to the floor, without operative articles, a bill (bulletin 17462, sponsored by deputy Félix Bugueño) that sought to authorize public and private providers to inform patients about early detection and treatment of thyroid cancer, create a Minsal-run national patient registry, and promote self-care for endocrine diseases. Approved in general terms on May 5, 2026, the committee rejected all three operative articles in the article-by-article vote: according to Alejandro Berkovits, head of Minsal's National Cancer Prevention and Control Agency department, the proposal is already covered by the National Cancer Law and National Cancer Plan, and the rise in cases is attributed more to greater use of diagnostic tests than to a real increase in the disease; thyroid cancer also has GES coverage and high survival rates.",
+     "accion": "Track the bill's progress on the Chamber floor, which will receive it without operative articles; for now it creates no new regulatory obligations for providers or suppliers."
+    }
+   }
+  },
+  {
+   "id": "cl-centro-oncologico-integral-sanmiguel-jul2026",
+   "nivel": "verde",
+   "tipo": "otro",
+   "rubro": "oncologia",
+   "fecha": "2026-07-29",
+   "ambito": "Región Metropolitana",
+   "organismo": "Fundación Nuestros Hijos / MOP / Gobierno Regional de Santiago",
+   "titulo": "Oncología: Fundación Nuestros Hijos construirá un Centro Oncológico Integral de 8.618 m² en San Miguel, con una inversión cercana a $17.000 millones",
+   "resumen": "La Fundación Nuestros Hijos anunció la construcción de un \"Centro Oncológico Integral\" en la comuna de San Miguel (Santiago), de 8.618 m² en dos edificios conectados, con una inversión cercana a $17.000 millones (unos US$18 millones); el Ministerio de Obras Públicas y el Gobierno Regional de Santiago aportan cerca del 60% y la Fundación reúne el 40% restante mediante campañas. El centro contempla rehabilitación oncológica infantil, una nueva casa de acogida con mayor capacidad, atención médica y psicosocial, investigación, formación, jardines terapéuticos, gimnasio especializado y auditorio, y amplía la atención a adolescentes de 15 a 19 años. Beneficiará a unos 1.100 niños, niñas y adolescentes al año, con capacidad proyectada de 2,7 millones de prestaciones en sus primeras dos décadas. Las obras, de 20 meses de duración, comenzarían en octubre de 2026 tras licitar la constructora, con el centro potencialmente terminado a fines de 2028.",
+   "accion": "Proveedores de equipamiento de rehabilitación oncológica y servicios de construcción hospitalaria: seguir la licitación de la obra civil (constructora) prevista para fines de 2026 y las futuras licitaciones de equipamiento del centro.",
+   "fuente": {
+    "nombre": "Diario Financiero (DF.cl)",
+    "url": "https://www.df.cl/empresas/salud/fundacion-nuestros-hijos-construira-centro-para-tratar-cancer"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Oncology: Fundación Nuestros Hijos to build an 8,618 m² Comprehensive Oncology Center in San Miguel, with investment of nearly CLP 17 billion",
+     "resumen": "Fundación Nuestros Hijos announced the construction of a \"Comprehensive Oncology Center\" in the San Miguel district of Santiago, covering 8,618 m² across two connected buildings, with an investment of nearly CLP 17 billion (about US$18 million); the Ministry of Public Works and the Santiago Regional Government fund about 60%, with the Foundation raising the remaining 40% through campaigns. The center will provide pediatric oncology rehabilitation, a larger new care home, medical and psychosocial support, research, training, therapeutic gardens, a specialized gym and an auditorium, and will extend care to adolescents aged 15 to 19. It is expected to benefit about 1,100 children and adolescents per year, with projected capacity for 2.7 million services over its first two decades. Construction, lasting 20 months, was expected to begin in October 2026 after a builder is selected via tender, with the center potentially finished by late 2028.",
+     "accion": "Suppliers of oncology rehabilitation equipment and hospital construction services should track the civil works tender (builder selection) expected in late 2026 and the center's future equipment tenders."
     }
    }
   },

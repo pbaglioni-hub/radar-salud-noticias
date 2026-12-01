@@ -146,6 +146,30 @@
    }
   },
   {
+   "id": "mx-imss-michoacan-charo-hemodinamia-ago2026",
+   "fecha": "2026-08-05",
+   "ambito": "Michoacán",
+   "organismo": "IMSS (Órgano de Operación Administrativa Desconcentrada Regional Michoacán)",
+   "procedimiento": "Licitación Pública Internacional LA-50-GYR-050GYR033-T-77-2026 (Servicio Médico Integral para Procedimientos Hemodinámicos - SMI PHE, Hospital General Regional No. 1, Charo)",
+   "objeto": "Integrated medical service for hemodynamic procedures (cardiac catheterization and angiography-related), Hospital General Regional No. 1, Charo, Michoacán",
+   "rubro": "cardiovascular",
+   "proveedor": "Diseño y Desarrollo Médico, S.A. de C.V.",
+   "monto": 14045773,
+   "moneda": "MXN",
+   "detalle": "Aviso de fallo fechado 5 de agosto de 2026, contrato No. 050GYR033T07726-097-00. El monto está etiquetado como máximo (\"MAXIMO\") en la fuente, no como valor final confirmado; no se detalla precio unitario.",
+   "vence": null,
+   "fuente": {
+    "nombre": "SIDOF (Diario Oficial de la Federación)",
+    "url": "https://sidof.segob.gob.mx/notas/docFuente/5798194"
+   },
+   "trad": {
+    "es": {
+     "objeto": "Servicio médico integral para procedimientos hemodinámicos (cateterismo cardiaco y angiografía), Hospital General Regional No. 1, Charo, Michoacán",
+     "detalle": "Aviso de fallo fechado 5 de agosto de 2026, contrato No. 050GYR033T07726-097-00. El monto está etiquetado como máximo (\"MAXIMO\") en la fuente, no como valor final confirmado; no se detalla precio unitario."
+    }
+   }
+  },
+  {
    "id": "mx-imss-sonora-endomedica-extraccion-electrodos-2026",
    "fecha": "2026-07-23",
    "ambito": "Sonora",
@@ -166,6 +190,54 @@
     "es": {
      "objeto": "Servicio integral de extracción de electrodos de marcapasos, incluyendo estiletes, vainas dilatadoras y lazos (snares)",
      "detalle": "Contrato abierto: mínimo MXN 720,725.00 + IVA, máximo MXN 1,364,426.00 + MXN 218,308.16 de IVA (MXN 1,582,734.16 total). Vigente del 3 de julio al 30 de septiembre de 2026 según la cláusula principal; un anexo indica el 30 de junio de 2026."
+    }
+   }
+  },
+  {
+   "id": "mx-imss-veracruz-sur-hemodinamia-radiologia-intervencionista-jun2026",
+   "fecha": "2026-06-24",
+   "ambito": "Veracruz",
+   "organismo": "IMSS (Órgano de Operación Administrativa Desconcentrada Regional Veracruz Sur)",
+   "procedimiento": "Licitación Pública Internacional LA-50-GYR-050GYR022-T-150-2026 (Servicio Médico Integral para Hemodinamia y Radiología Intervencionista, ejercicio 2026)",
+   "objeto": "Integrated medical service for hemodynamics and interventional radiology (cardiac catheterization and angiography-related procedures), 61 line items",
+   "rubro": "cardiovascular",
+   "proveedor": "Diseño y Desarrollo Médico, S.A. de C.V.",
+   "monto": 12000000,
+   "moneda": "MXN",
+   "detalle": "Aviso de fallo fechado 24 de junio de 2026, contrato No. S202637. Monto con impuestos incluidos por 61 partidas; la fuente no detalla precio unitario por partida.",
+   "vence": null,
+   "fuente": {
+    "nombre": "SIDOF (Diario Oficial de la Federación)",
+    "url": "https://sidof.segob.gob.mx/notas/docFuente/5793843"
+   },
+   "trad": {
+    "es": {
+     "objeto": "Servicio médico integral para hemodinamia y radiología intervencionista (procedimientos de cateterismo cardiaco y angiografía), 61 partidas",
+     "detalle": "Aviso de fallo fechado 24 de junio de 2026, contrato No. S202637. Monto con impuestos incluidos por 61 partidas; la fuente no detalla precio unitario por partida."
+    }
+   }
+  },
+  {
+   "id": "mx-imss-bienestar-elekta-acelerador-lineal-abr2026",
+   "fecha": "2026-04-08",
+   "ambito": "Federal",
+   "organismo": "IMSS-Bienestar (Servicios de Salud del IMSS para el Bienestar)",
+   "procedimiento": "Licitación Pública Internacional LA-47-AYO-047AYO954-T-416-2025 (programa de inversión \"Sustitución de Equipo de Radioterapia\")",
+   "objeto": "High-energy linear accelerator for radiotherapy with treatment-planning, information, fixation and dosimetry systems, flat couch and a 16-slice CT simulator",
+   "rubro": "oncologia",
+   "proveedor": "Human Corporis, S.A. de C.V. en participacion conjunta con Elekta Medical, S.A. de C.V.",
+   "monto": 124962000,
+   "moneda": "MXN",
+   "detalle": "Comunicación de fallo fechada 8 de abril de 2026, 10:10 h, bajo el programa de inversión \"Sustitución de Equipo de Radioterapia\" de IMSS-Bienestar. Monto con IVA incluido por una sola partida (el acelerador lineal con sus sistemas asociados); la fuente no detalla precio unitario desglosado.",
+   "vence": null,
+   "fuente": {
+    "nombre": "SIDOF (Diario Oficial de la Federación)",
+    "url": "https://sidof.segob.gob.mx/notas/docFuente/5793167"
+   },
+   "trad": {
+    "es": {
+     "objeto": "Acelerador lineal de alta energía para radioterapia, con sistemas de planeación, información, fijación y dosimetría, mesa plana y tomógrafo computarizado simulador de 16 cortes",
+     "detalle": "Comunicación de fallo fechada 8 de abril de 2026, 10:10 h, bajo el programa de inversión \"Sustitución de Equipo de Radioterapia\" de IMSS-Bienestar. Monto con IVA incluido por una sola partida (el acelerador lineal con sus sistemas asociados); la fuente no detalla precio unitario desglosado."
     }
    }
   }

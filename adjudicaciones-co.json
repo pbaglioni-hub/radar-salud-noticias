@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30",
+ "actualizado": "2026-12-01",
  "adjudicaciones": [
   {
    "id": "co-candelaria-11227007-caribe-osteosintesis",
@@ -266,6 +266,42 @@
    }
   },
   {
+   "id": "co-tvec-166979-inpec-camillas-fel",
+   "fecha": "2026-07-17",
+   "ambito": "Nacional (INPEC Regional Central)",
+   "organismo": "Instituto Nacional Penitenciario y Carcelario (INPEC) - Regional Central",
+   "procedimiento": "Orden de Compra No. 166979 - Instrumento de Agregación de Demanda \"Atención a Emergencias\" (Acuerdo Marco de Precios CCE-197-AMP-2021), Tienda Virtual del Estado Colombiano",
+   "objeto": "Suministro de camillas Férula Espinal Larga (FEL) para atención de emergencias",
+   "rubro": "traumatologia",
+   "proveedor": "UT Emergencias 2021",
+   "monto": 9786161,
+   "moneda": "COP",
+   "detalle": "Orden de compra bajo el Acuerdo Marco de Precios de Atención a Emergencias de Colombia Compra Eficiente: 54 unidades de camilla Férula Espinal Larga (FEL) a un precio unitario de $181.225,21 COP cada una, más servicio de distribución e IVA (ambos sin costo adicional en esta orden).",
+   "vence": "2026-10-15",
+   "precios": [
+    {
+     "item": "Camilla Férula Espinal Larga (FEL)",
+     "precio": 181225,
+     "cantidad": 54,
+     "trad": {
+      "en": {
+       "item": "Long Spinal Board (LSB)"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "Tienda Virtual del Estado Colombiano (Colombia Compra Eficiente)",
+    "url": "https://operaciones.colombiacompra.gov.co/tienda-virtual-del-estado-colombiano/ordenes-compra/166979"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Supply of Long Spinal Board (LSB) stretchers for emergency care",
+     "detalle": "Purchase order under Colombia Compra Eficiente's Emergency Care Price Framework Agreement: 54 units of Long Spinal Board (LSB) stretchers at a unit price of $181,225.21 COP each, plus distribution service and VAT (both at no extra cost in this order)."
+    }
+   }
+  },
+  {
    "id": "co-fllera-ibague-10312180-art-corporation-acelerador-lineal",
    "fecha": "2026-07-07",
    "ambito": "Tolima (Ibagué)",
@@ -310,6 +346,52 @@
     "en": {
      "objeto": "Supply of osteosynthesis elements for the surgery service for National Police health-system users, Regional 5",
      "detalle": "The dataset does not report unit prices or per-item quantities."
+    }
+   }
+  },
+  {
+   "id": "co-tvec-165098-justicia-penal-militar-pulsioximetro-tensiometro",
+   "fecha": "2026-05-27",
+   "ambito": "Nacional",
+   "organismo": "Unidad Administrativa Especial de la Justicia Penal Militar y Policial",
+   "procedimiento": "Orden de Compra No. 165098 - Instrumento de Agregación de Demanda \"Atención a Emergencias\", Tienda Virtual del Estado Colombiano",
+   "objeto": "Suministro de equipos de monitoreo de signos vitales (pulsioxímetro y tensiómetro digital) e insumos de atención de emergencias y protección personal",
+   "rubro": "cardiovascular",
+   "proveedor": "Inversión y Hogar SAS",
+   "monto": 7739946,
+   "moneda": "COP",
+   "detalle": "Orden de compra con 14 ítems; los de monitoreo cardiovascular: 2 pulsioxímetros a $160.187,02 COP c/u y 1 tensiómetro digital de brazalete a $197.393,59 COP; el resto son insumos de curación y protección personal.",
+   "vence": "2026-08-27",
+   "precios": [
+    {
+     "item": "Pulsioxímetro",
+     "precio": 160187,
+     "cantidad": 2,
+     "trad": {
+      "en": {
+       "item": "Pulse oximeter"
+      }
+     }
+    },
+    {
+     "item": "Tensiómetro digital de brazalete",
+     "precio": 197394,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "Digital arm-cuff blood pressure monitor"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "Tienda Virtual del Estado Colombiano (Colombia Compra Eficiente)",
+    "url": "https://operaciones.colombiacompra.gov.co/tienda-virtual-del-estado-colombiano/ordenes-compra/165098"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Supply of vital-signs monitoring equipment (pulse oximeter and digital blood pressure monitor) and emergency-care/personal-protection supplies",
+     "detalle": "Purchase order with 14 line items; the cardiovascular monitoring items: 2 pulse oximeters at $160,187.02 COP each and 1 digital arm-cuff blood pressure monitor at $197,393.59 COP; the remaining items are dressing supplies and personal protection equipment."
     }
    }
   },
@@ -624,6 +706,82 @@
     "en": {
      "objeto": "Acquisition of 2 Philips Azurion 7 C20 angiography systems (release 3.x): one for cardiovascular procedures and one for neurovascular procedures",
      "detalle": "The contracts dataset does not report a per-unit price; the amount is the contract's total value for both angiography systems."
+    }
+   }
+  },
+  {
+   "id": "co-tvec-148518-engativa-collares-ferulas",
+   "fecha": "2025-07-04",
+   "ambito": "Bogotá D.C. (Engativá)",
+   "organismo": "Alcaldía Local de Engativá (Bogotá D.C.)",
+   "procedimiento": "Orden de Compra No. 148518 - Instrumento de Agregación de Demanda \"Atención a Emergencias\", Tienda Virtual del Estado Colombiano",
+   "objeto": "Suministro de elementos de inmovilización y atención de emergencias (collares cervicales, férulas de miembros, insumos de curación) para las Juntas de Acción Comunal y la Defensa Civil de Engativá",
+   "rubro": "traumatologia",
+   "proveedor": "Inversión y Hogar SAS",
+   "monto": 17969019,
+   "moneda": "COP",
+   "detalle": "Orden de compra con 22 ítems; entre los de inmovilización traumatológica: 60 collares cervicales de adulto a $67.354,64 COP c/u, 60 collares cervicales pediátricos a $47.905,72 COP c/u, y 160 férulas/inmovilizadores de miembros superiores e inferiores (adulto y pediátrico) a $17.504,02 COP c/u cada tipo; el resto de los ítems son insumos de curación, un tensiómetro manual y un fonendoscopio.",
+   "vence": "2025-11-10",
+   "precios": [
+    {
+     "item": "Collar cervical de adulto",
+     "precio": 67355,
+     "cantidad": 60,
+     "trad": {
+      "en": {
+       "item": "Adult cervical collar"
+      }
+     }
+    },
+    {
+     "item": "Collar cervical pediátrico",
+     "precio": 47906,
+     "cantidad": 60,
+     "trad": {
+      "en": {
+       "item": "Pediatric cervical collar"
+      }
+     }
+    },
+    {
+     "item": "Inmovilizador/férula de miembros superiores, adulto",
+     "precio": 17504,
+     "cantidad": 80,
+     "trad": {
+      "en": {
+       "item": "Upper-limb splint/immobilizer, adult"
+      }
+     }
+    },
+    {
+     "item": "Inmovilizador/férula de miembros inferiores, adulto",
+     "precio": 17504,
+     "cantidad": 50,
+     "trad": {
+      "en": {
+       "item": "Lower-limb splint/immobilizer, adult"
+      }
+     }
+    },
+    {
+     "item": "Inmovilizador/férula de miembros inferiores, pediátrico",
+     "precio": 17504,
+     "cantidad": 30,
+     "trad": {
+      "en": {
+       "item": "Lower-limb splint/immobilizer, pediatric"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "Tienda Virtual del Estado Colombiano (Colombia Compra Eficiente)",
+    "url": "https://operaciones.colombiacompra.gov.co/tienda-virtual-del-estado-colombiano/ordenes-compra/148518"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Supply of immobilization and emergency-care items (cervical collars, limb splints, dressing supplies) for the Community Action Boards and Civil Defense of Engativá",
+     "detalle": "Purchase order with 22 line items; the trauma-immobilization items: 60 adult cervical collars at $67,354.64 COP each, 60 pediatric cervical collars at $47,905.72 COP each, and 160 upper- and lower-limb splints/immobilizers (adult and pediatric) at $17,504.02 COP each per type; the remaining items are dressing supplies, a manual blood pressure monitor and a stethoscope."
     }
    }
   },
