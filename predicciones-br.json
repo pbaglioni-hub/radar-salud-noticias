@@ -1,0 +1,449 @@
+{
+ "actualizado": "2026-12-02",
+ "predicciones": [
+  {
+   "id": "pred-adj-br-ebserh-ufmg-ata00281-2026-stjude-tavi",
+   "pais": "br",
+   "comprador": "EBSERH, Hospital das Clínicas (UFMG)",
+   "lugar": "federal/EBSERH (Belo Horizonte, MG)",
+   "productoId": "cardiovascular",
+   "producto": "Kits de prótese valvar aórtica transcateter (TAVI), itens 1 e 3",
+   "producto_en": "Kits de prótese valvar aórtica transcateter (TAVI), itens 1 e 3",
+   "rubro": "cardiovascular",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2027-03-04",
+   "hasta": "2027-07-02",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-04-27",
+    "proveedor": "St Jude Medical Brasil Ltda. (Abbott)",
+    "monto": 1915200,
+    "moneda": "BRL",
+    "vence": "2027-06-02",
+    "objeto": "Kits de prótese valvar aórtica transcateter (TAVI), itens 1 e 3",
+    "ref": "Atas de Registro de Preços 00281/2026, 00280/2026 e 00279/2026 (PNCP 15126437000305-1-004533/2025-000003)",
+    "marca": null
+   },
+   "historial": [
+    {
+     "fecha": "2026-04-27",
+     "proveedor": "St Jude Medical Brasil Ltda. (Abbott)",
+     "monto": 1915200
+    }
+   ],
+   "url": "https://pncp.gov.br/api/pncp/v1/orgaos/15126437000305/compras/2025/4533",
+   "adjudicacionId": "br-ebserh-ufmg-ata00281-2026-stjude-tavi",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-adj-br-ebserh-ufmg-ata00281-2026-endolife-tavi",
+   "pais": "br",
+   "comprador": "EBSERH, Hospital das Clínicas (UFMG)",
+   "lugar": "federal/EBSERH (Belo Horizonte, MG)",
+   "productoId": "cardiovascular",
+   "producto": "Kits de prótese valvar aórtica transcateter (TAVI), item 2",
+   "producto_en": "Kits de prótese valvar aórtica transcateter (TAVI), item 2",
+   "rubro": "cardiovascular",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2027-03-04",
+   "hasta": "2027-07-02",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-04-27",
+    "proveedor": "Endolife Importação, Exportação, Comércio e Representação de Material Hospitalar",
+    "monto": 1511760,
+    "moneda": "BRL",
+    "vence": "2027-06-02",
+    "objeto": "Kits de prótese valvar aórtica transcateter (TAVI), item 2",
+    "ref": "Atas de Registro de Preços 00281/2026, 00280/2026 e 00279/2026 (PNCP 15126437000305-1-004533/2025-000003)",
+    "marca": null
+   },
+   "historial": [
+    {
+     "fecha": "2026-04-27",
+     "proveedor": "Endolife Importação, Exportação, Comércio e Representação de Material Hospitalar",
+     "monto": 1511760
+    }
+   ],
+   "url": "https://pncp.gov.br/api/pncp/v1/orgaos/15126437000305/compras/2025/4533",
+   "adjudicacionId": "br-ebserh-ufmg-ata00281-2026-endolife-tavi",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-adj-br-inc-arp-249-2026-sellmed",
+   "pais": "br",
+   "comprador": "Instituto Nacional de Cardiologia (INC)",
+   "lugar": "Rio de Janeiro",
+   "productoId": "dispositivos",
+   "producto": "Hospital materials (item 11)",
+   "producto_en": "Hospital materials (item 11)",
+   "rubro": "dispositivos",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2027-04-16",
+   "hasta": "2027-08-14",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-07-15",
+    "proveedor": "Sellmed Produtos Medicos e Hospitalares Ltda.",
+    "monto": 7078.4,
+    "moneda": "BRL",
+    "vence": "2027-07-15",
+    "objeto": "Hospital materials (item 11)",
+    "ref": "Ata de Registro de Precos 249/2026 · Pregao Eletronico 90.030/2026",
+    "marca": null
+   },
+   "historial": [
+    {
+     "fecha": "2026-07-15",
+     "proveedor": "Sellmed Produtos Medicos e Hospitalares Ltda.",
+     "monto": 7078.4
+    }
+   ],
+   "url": "https://www.otempo.com.br/politica/2026/7/15/inc-oficializa-registro-de-precos-para-compra-de-materiais-hospitalares",
+   "adjudicacionId": "br-inc-arp-249-2026-sellmed",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-adj-br-inc-pe-90052-2026-levemed",
+   "pais": "br",
+   "comprador": "Instituto Nacional de Cardiologia (INC)",
+   "lugar": "Rio de Janeiro",
+   "productoId": "medicamentos",
+   "producto": "General-use medicines (items 1 and 13)",
+   "producto_en": "General-use medicines (items 1 and 13)",
+   "rubro": "medicamentos",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2027-05-07",
+   "hasta": "2027-09-04",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-08-05",
+    "proveedor": "Levemed Distribuicao, Importacao e Exportacao de Medicamentos Ltda",
+    "monto": 64519.51,
+    "moneda": "BRL",
+    "vence": "2027-08-05",
+    "objeto": "General-use medicines (items 1 and 13)",
+    "ref": "Price registration · Pregao Eletronico 90.052/2026",
+    "marca": null
+   },
+   "historial": [
+    {
+     "fecha": "2026-08-05",
+     "proveedor": "Levemed Distribuicao, Importacao e Exportacao de Medicamentos Ltda",
+     "monto": 64519.51
+    }
+   ],
+   "url": "https://www.otempo.com.br/politica/2026/8/5/instituto-nacional-de-cardiologia-registra-r-821-mil-para-compra-de-medicamentos",
+   "adjudicacionId": "br-inc-pe-90052-2026-levemed",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-adj-br-inc-pe-90052-2026-green-med",
+   "pais": "br",
+   "comprador": "Instituto Nacional de Cardiologia (INC)",
+   "lugar": "Rio de Janeiro",
+   "productoId": "medicamentos",
+   "producto": "General-use medicines (items 3 and 6)",
+   "producto_en": "General-use medicines (items 3 and 6)",
+   "rubro": "medicamentos",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2027-05-07",
+   "hasta": "2027-09-04",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-08-05",
+    "proveedor": "Green Med Distribuidora e Importadora de Medicamentos e Produtos para Saude Ltda",
+    "monto": 15352.56,
+    "moneda": "BRL",
+    "vence": "2027-08-05",
+    "objeto": "General-use medicines (items 3 and 6)",
+    "ref": "Price registration · Pregao Eletronico 90.052/2026",
+    "marca": null
+   },
+   "historial": [
+    {
+     "fecha": "2026-08-05",
+     "proveedor": "Green Med Distribuidora e Importadora de Medicamentos e Produtos para Saude Ltda",
+     "monto": 15352.56
+    }
+   ],
+   "url": "https://www.otempo.com.br/politica/2026/8/5/instituto-nacional-de-cardiologia-registra-r-821-mil-para-compra-de-medicamentos",
+   "adjudicacionId": "br-inc-pe-90052-2026-green-med",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-adj-br-inc-pe-90052-2026-fresenius",
+   "pais": "br",
+   "comprador": "Instituto Nacional de Cardiologia (INC)",
+   "lugar": "Rio de Janeiro",
+   "productoId": "medicamentos",
+   "producto": "General-use medicines (item 4)",
+   "producto_en": "General-use medicines (item 4)",
+   "rubro": "medicamentos",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2027-05-07",
+   "hasta": "2027-09-04",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-08-05",
+    "proveedor": "Fresenius Kabi Brasil Ltda",
+    "monto": 2267,
+    "moneda": "BRL",
+    "vence": "2027-08-05",
+    "objeto": "General-use medicines (item 4)",
+    "ref": "Price registration · Pregao Eletronico 90.052/2026",
+    "marca": null
+   },
+   "historial": [
+    {
+     "fecha": "2026-08-05",
+     "proveedor": "Fresenius Kabi Brasil Ltda",
+     "monto": 2267
+    }
+   ],
+   "url": "https://www.otempo.com.br/politica/2026/8/5/instituto-nacional-de-cardiologia-registra-r-821-mil-para-compra-de-medicamentos",
+   "adjudicacionId": "br-inc-pe-90052-2026-fresenius",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-adj-br-inc-arp-294-2026-liga-hospitalar",
+   "pais": "br",
+   "comprador": "Instituto Nacional de Cardiologia (INC)",
+   "lugar": "Rio de Janeiro",
+   "productoId": "dispositivos",
+   "producto": "Hospital materials (items 11, 13 to 20 and 22)",
+   "producto_en": "Hospital materials (items 11, 13 to 20 and 22)",
+   "rubro": "dispositivos",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2027-05-13",
+   "hasta": "2027-09-10",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-08-11",
+    "proveedor": "Liga Hospitalar Ltda.",
+    "monto": 35366.36,
+    "moneda": "BRL",
+    "vence": "2027-08-11",
+    "objeto": "Hospital materials (items 11, 13 to 20 and 22)",
+    "ref": "Ata de Registro de Precos 294/2026 · Pregao Eletronico 90.013/2026",
+    "marca": null
+   },
+   "historial": [
+    {
+     "fecha": "2026-08-11",
+     "proveedor": "Liga Hospitalar Ltda.",
+     "monto": 35366.36
+    }
+   ],
+   "url": "https://www.otempo.com.br/politica/2026/8/11/instituto-nacional-de-cardiologia-formaliza-registro-de-precos-para-materiais-hospitalares",
+   "adjudicacionId": "br-inc-arp-294-2026-liga-hospitalar",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-adj-br-inc-arp-339-2026-aframed",
+   "pais": "br",
+   "comprador": "Instituto Nacional de Cardiologia (INC)",
+   "lugar": "Rio de Janeiro",
+   "productoId": "dispositivos",
+   "producto": "Hospital materials (items 10 and 11)",
+   "producto_en": "Hospital materials (items 10 and 11)",
+   "rubro": "dispositivos",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2027-06-03",
+   "hasta": "2027-10-01",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-09-01",
+    "proveedor": "Aframed Produtos Hospitalares Ltda",
+    "monto": 837.5,
+    "moneda": "BRL",
+    "vence": "2027-09-01",
+    "objeto": "Hospital materials (items 10 and 11)",
+    "ref": "Ata de Registro de Precos 339/2026 · Pregao Eletronico 90.061/2026",
+    "marca": null
+   },
+   "historial": [
+    {
+     "fecha": "2026-09-01",
+     "proveedor": "Aframed Produtos Hospitalares Ltda",
+     "monto": 837.5
+    }
+   ],
+   "url": "https://www.otempo.com.br/politica/2026/9/1/inc-formaliza-registro-de-precos-para-aquisicao-de-materiais-hospitalares",
+   "adjudicacionId": "br-inc-arp-339-2026-aframed",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-adj-br-fmusp-ata90450-2026-microport-stent",
+   "pais": "br",
+   "comprador": "Hospital das Clínicas da FMUSP",
+   "lugar": "estadual (São Paulo)",
+   "productoId": "cardiovascular",
+   "producto": "Stent coronariano (endoprótese coronária), itens 1 e 4",
+   "producto_en": "Stent coronariano (endoprótese coronária), itens 1 e 4",
+   "rubro": "cardiovascular",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2027-07-03",
+   "hasta": "2027-10-31",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-10-01",
+    "proveedor": "MicroPort Scientific Vascular Brasil Ltda.",
+    "monto": 101962,
+    "moneda": "BRL",
+    "vence": "2027-10-01",
+    "objeto": "Stent coronariano (endoprótese coronária), itens 1 e 4",
+    "ref": "Ata de Registro de Preços 90450/2026 (PNCP 60448040000122-1-000423/2026-000001)",
+    "marca": null
+   },
+   "historial": [
+    {
+     "fecha": "2026-10-01",
+     "proveedor": "MicroPort Scientific Vascular Brasil Ltda.",
+     "monto": 101962
+    }
+   ],
+   "url": "https://pncp.gov.br/api/pncp/v1/orgaos/60448040000122/compras/2026/423",
+   "adjudicacionId": "br-fmusp-ata90450-2026-microport-stent",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-adj-br-inc-ata00452-2026-jotec-valvula-aortica",
+   "pais": "br",
+   "comprador": "Instituto Nacional de Cardiologia (Ministério da Saúde)",
+   "lugar": "federal (Rio de Janeiro)",
+   "productoId": "cardiovascular",
+   "producto": "Aquisição complementar de prótese valvar aórtica mecânica 19 a 27 mm, com comodato de 3 jogos de medidores",
+   "producto_en": "Aquisição complementar de prótese valvar aórtica mecânica 19 a 27 mm, com comodato de 3 jogos de medidores",
+   "rubro": "cardiovascular",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2027-07-31",
+   "hasta": "2027-11-28",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-10-28",
+    "proveedor": "Jotec do Brasil Importação e Comércio de Equipamentos Hospitalares Ltda.",
+    "monto": 140000,
+    "moneda": "BRL",
+    "vence": "2027-10-29",
+    "objeto": "Aquisição complementar de prótese valvar aórtica mecânica 19 a 27 mm, com comodato de 3 jogos de medidores",
+    "ref": "Ata de Registro de Preços 00452/2026 (PNCP 00394544000185-1-002108/2026-000001)",
+    "marca": null
+   },
+   "historial": [
+    {
+     "fecha": "2026-10-28",
+     "proveedor": "Jotec do Brasil Importação e Comércio de Equipamentos Hospitalares Ltda.",
+     "monto": 140000
+    }
+   ],
+   "url": "https://pncp.gov.br/api/pncp/v1/orgaos/00394544000185/compras/2026/2108",
+   "adjudicacionId": "br-inc-ata00452-2026-jotec-valvula-aortica",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-adj-br-ebserh-uftm-ata00628-2026-minasfar-stent-ptfe",
+   "pais": "br",
+   "comprador": "EBSERH, Hospital de Clínicas da UFTM",
+   "lugar": "federal/EBSERH (Uberaba, MG)",
+   "productoId": "cardiovascular",
+   "producto": "OPME para hemodinâmica: stent coronariano revestido em PTFE, item 1",
+   "producto_en": "OPME para hemodinâmica: stent coronariano revestido em PTFE, item 1",
+   "rubro": "cardiovascular",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2027-07-31",
+   "hasta": "2027-11-28",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-10-27",
+    "proveedor": "Minasfar Comércio, Importação e Exportação de Materiais Hospitalares Ltda.",
+    "monto": 117936,
+    "moneda": "BRL",
+    "vence": "2027-10-29",
+    "objeto": "OPME para hemodinâmica: stent coronariano revestido em PTFE, item 1",
+    "ref": "Ata de Registro de Preços 00628/2026 (PNCP 15126437000305-1-004443/2026-000001)",
+    "marca": null
+   },
+   "historial": [
+    {
+     "fecha": "2026-10-27",
+     "proveedor": "Minasfar Comércio, Importação e Exportação de Materiais Hospitalares Ltda.",
+     "monto": 117936
+    }
+   ],
+   "url": "https://pncp.gov.br/api/pncp/v1/orgaos/15126437000305/compras/2026/4443",
+   "adjudicacionId": "br-ebserh-uftm-ata00628-2026-minasfar-stent-ptfe",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-adj-br-unicamp-ata00824-2026-gadali-cateter-balao",
+   "pais": "br",
+   "comprador": "UNICAMP",
+   "lugar": "estadual (Campinas, SP)",
+   "productoId": "cardiovascular",
+   "producto": "Registro de preços de catéter balão para angioplastia, item 1",
+   "producto_en": "Registro de preços de catéter balão para angioplastia, item 1",
+   "rubro": "cardiovascular",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2027-08-24",
+   "hasta": "2027-12-22",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-11-18",
+    "proveedor": "Gadali Medical Comércio de Produtos Médico-Hospitalar Ltda.",
+    "monto": 7200,
+    "moneda": "BRL",
+    "vence": "2027-11-22",
+    "objeto": "Registro de preços de catéter balão para angioplastia, item 1",
+    "ref": "Pregão Eletrônico 90306/2026, Ata de Registro de Preços 00824/2026 (PNCP 46068425000133-1-001455/2026-000002)",
+    "marca": null
+   },
+   "historial": [
+    {
+     "fecha": "2026-11-18",
+     "proveedor": "Gadali Medical Comércio de Produtos Médico-Hospitalar Ltda.",
+     "monto": 7200
+    }
+   ],
+   "url": "https://pncp.gov.br/api/pncp/v1/orgaos/46068425000133/compras/2026/1455",
+   "adjudicacionId": "br-unicamp-ata00824-2026-gadali-cateter-balao",
+   "fuente": "Radar · adjudicaciones"
+  }
+ ]
+}

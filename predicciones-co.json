@@ -1,0 +1,6275 @@
+{
+ "actualizado": "2026-12-02",
+ "predicciones": [
+  {
+   "pais": "co",
+   "comprador": "Bolivar - E.S.E. Hospital Universitario Del Caribe",
+   "lugar": "Cartagena, Bolívar",
+   "productoId": "mmq",
+   "producto": "Material médico-quirúrgico (varios)",
+   "producto_en": "Medical-surgical supplies (assorted)",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-30",
+   "años": [
+    "2024",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-07-06",
+    "proveedor": "GIL PAREJA Y CIA SCA",
+    "monto": 5800000000.0,
+    "moneda": "COP",
+    "vence": "2026-12-31",
+    "objeto": "SUMINISTRO DE DISPOSITIVOS MEDICOS; REQUERIDOS PARA LA ATENCIÓN INTEGRAL EN SALUD DE LOS USUARIOS DE LA ESE HOSPITAL UNIVERSITARIO DEL CARIBE.",
+    "ref": "contrato No. 000219-HUC-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2024-08-02",
+     "proveedor": "GIL PAREJA Y CIA SCA",
+     "monto": 1550400000.0,
+     "vence": "2024-12-31"
+    },
+    {
+     "fecha": "2024-08-02",
+     "proveedor": "TECNICA MEDICOM S.A.S",
+     "monto": 2325600000.0,
+     "vence": "2024-12-31"
+    },
+    {
+     "fecha": "2026-07-06",
+     "proveedor": "GIL PAREJA Y CIA SCA",
+     "monto": 5800000000.0,
+     "vence": "2026-12-31"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10204176&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-b50fef36bb",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "REGIONAL DE ASEGURAMIENTO EN SALUD No. 1",
+   "lugar": "No Definido, Distrito Capital de Bogotá",
+   "productoId": "gases",
+   "producto": "Gases medicinales",
+   "producto_en": "Medical gases",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-30",
+   "años": [
+    "2022",
+    "2024",
+    "2025"
+   ],
+   "ultima": {
+    "fecha": "2025-07-30",
+    "proveedor": "Oxicol Ltda",
+    "monto": 3168645188.0,
+    "moneda": "COP",
+    "vence": "2026-12-31",
+    "objeto": "SUMINISTRO DE GASES MEDICINALES Y ALQUILER DE EQUIPOS PARA TRATAMIENTO DE APNEA DE SUEÑO; SUMINISTRO DE OXIGENO MEDICINAL DOMICILIARIO Y RECARGAS DE CILINDROS DE LAS AMBULANCIAS Y DE LOS ESTABLECIMIENTOS DE LA UPRES PERTENECIENTES A LA REGIONAL DE ASEGURAMIENTO EN SALUD No 1",
+    "ref": "81-8-20196-25"
+   },
+   "historial": [
+    {
+     "fecha": "2022-06-14",
+     "proveedor": "Oxicol Ltda",
+     "monto": 4553000000.0,
+     "vence": "2023-05-30"
+    },
+    {
+     "fecha": "2024-12-27",
+     "proveedor": "INVERSIONES LEAL Y OXIGENOS SAS",
+     "monto": 2647323140.0,
+     "vence": "2025-08-08"
+    },
+    {
+     "fecha": "2025-07-30",
+     "proveedor": "Oxicol Ltda",
+     "monto": 3168645188.0,
+     "vence": "2026-12-31"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.8381265&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-75992cb0e1",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Hospital Regional De La Orinoquia Empresa Social Del Estado",
+   "lugar": "Yopal, Casanare",
+   "productoId": "reactivos",
+   "producto": "Reactivos de laboratorio",
+   "producto_en": "Lab reagents",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-06",
+   "años": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-03-28",
+    "proveedor": "DICIMED S.A.S.",
+    "monto": 2846265984.0,
+    "moneda": "COP",
+    "vence": "2026-12-07",
+    "objeto": "CONTRATAR EL SUMINISTRO DE INSUMOS MÉDICOS; ROPA DESECHABLE; QUÍMICOS; REACTIVOS DE USO EN EL LABORATORIO CLÍNICO; BANCO DE SANGRE DEL HOSPITAL REGIONAL DE LA ORINOQUIA E.S.E",
+    "ref": "CD/26-1108"
+   },
+   "historial": [
+    {
+     "fecha": "2024-01-23",
+     "proveedor": "UNION TEMPORAL OPERANDO SUMINISTROS UT 1",
+     "monto": 2060000000.0,
+     "vence": "2024-05-28"
+    },
+    {
+     "fecha": "2024-06-21",
+     "proveedor": "DICIMED S.A.S.",
+     "monto": 1177142880.0,
+     "vence": "2024-08-23"
+    },
+    {
+     "fecha": "2024-11-26",
+     "proveedor": "DICIMED S.A.S.",
+     "monto": 1043380412.0,
+     "vence": "2024-12-31"
+    },
+    {
+     "fecha": "2025-03-11",
+     "proveedor": "DICIMED S.A.S.",
+     "monto": 3046669107.0,
+     "vence": "2025-10-16"
+    },
+    {
+     "fecha": "2025-11-29",
+     "proveedor": "DICIMED S.A.S.",
+     "monto": 1134000000.0,
+     "vence": "2026-01-31"
+    },
+    {
+     "fecha": "2026-03-28",
+     "proveedor": "DICIMED S.A.S.",
+     "monto": 2846265984.0,
+     "vence": "2026-12-07"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10160953&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-26bc68d666",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Direccion De Sanidad De La Policia Nacional - Disan Ponal",
+   "lugar": "No Definido, Distrito Capital de Bogotá",
+   "productoId": "sillas_ruedas",
+   "producto": "Sillas de ruedas y ayudas técnicas",
+   "producto_en": "Wheelchairs and mobility aids",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-09",
+   "años": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-06-09",
+    "proveedor": "HOME CARE TECHNOLOGY S.A.S",
+    "monto": 2116796929.0,
+    "moneda": "COP",
+    "vence": "2026-12-10",
+    "objeto": "SUMINISTRO DE SILLAS DE RUEDAS Y ACCESORIOS PARA USUARIOS CON DEFICIENCIA O DISCAPACIDAD DEL SUBSISTEMA DE SALUD DE LA POLICÍA NACIONAL. GRUPOS 1; 2; 3; 4; 5; 6.",
+    "ref": "07-8-20119-26"
+   },
+   "historial": [
+    {
+     "fecha": "2022-12-30",
+     "proveedor": "DISTRIBUIDORA GLX SAS",
+     "monto": 1116737302.0,
+     "vence": "2023-12-10"
+    },
+    {
+     "fecha": "2023-07-26",
+     "proveedor": "LOH ENTERPRISES COLOMBIA SAS",
+     "monto": 170804485.0,
+     "vence": "2023-10-28"
+    },
+    {
+     "fecha": "2024-10-21",
+     "proveedor": "DISTRIBUIDORA GLX SAS",
+     "monto": 447636097.0,
+     "vence": "2025-02-21"
+    },
+    {
+     "fecha": "2025-06-25",
+     "proveedor": "DISTRIBUIDORA GLX SAS",
+     "monto": 1995497776.0,
+     "vence": "2026-03-31"
+    },
+    {
+     "fecha": "2026-06-09",
+     "proveedor": "HOME CARE TECHNOLOGY S.A.S",
+     "monto": 2116796929.0,
+     "vence": "2026-12-10"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10210890&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-59fba758fc",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Empresa Social Del Estado Región De Salud Soacha.",
+   "lugar": "Soacha, Cundinamarca",
+   "productoId": "protesis_trauma",
+   "producto": "Prótesis y osteosíntesis",
+   "producto_en": "Orthopedic implants",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-30",
+   "años": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-05-07",
+    "proveedor": "SBO GROUP SAS",
+    "monto": 1734000000.0,
+    "moneda": "COP",
+    "vence": "2026-12-31",
+    "objeto": "SUMINISTRO DE MATERIAL DE OSTEOSÍNTESIS E INJERTOS ÓSEOS; REQUERIDOS PARA LA REALIZACIÓN DE LOS PROCEDIMIENTOS QUIRÚRGICOS DE ORTOPEDIA; TRAUMATOLOGÍA Y DEMÁS SUBESPECIALIDADES; EJECUTADOS POR LA EMPRESA SOCIAL DEL ESTADO REGIÓN DE SALUD SOACHA.",
+    "ref": "CTO-051-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2023-02-02",
+     "proveedor": "SBO GROUP SAS",
+     "monto": 1503997088.0,
+     "vence": "2024-02-29"
+    },
+    {
+     "fecha": "2024-03-08",
+     "proveedor": "SBO GROUP SAS",
+     "monto": 1281216000.0,
+     "vence": "2025-02-28"
+    },
+    {
+     "fecha": "2025-03-06",
+     "proveedor": "SBO GROUP SAS",
+     "monto": 111175000.0,
+     "vence": "2025-03-30"
+    },
+    {
+     "fecha": "2025-04-22",
+     "proveedor": "SBO GROUP SAS",
+     "monto": 71175000.0,
+     "vence": "2025-05-12"
+    },
+    {
+     "fecha": "2025-05-10",
+     "proveedor": "SBO GROUP SAS",
+     "monto": 1824459952.0,
+     "vence": "2026-05-06"
+    },
+    {
+     "fecha": "2026-05-07",
+     "proveedor": "SBO GROUP SAS",
+     "monto": 1734000000.0,
+     "vence": "2026-12-31"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10196445&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-038007198c",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "E.S.E. Hospital San Rafael De Fusagasugá",
+   "lugar": "Fusagasugá, Cundinamarca",
+   "productoId": "protesis_trauma",
+   "producto": "Prótesis y osteosíntesis",
+   "producto_en": "Orthopedic implants",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-30",
+   "años": [
+    "2024",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-03-03",
+    "proveedor": "TM MEDICAL S.A.S.",
+    "monto": 1400000000.0,
+    "moneda": "COP",
+    "vence": "2026-12-31",
+    "objeto": "SUMINISTRO DE MATERIAL DE OSTEOSÍNTESIS DE ORTOPEDIA PARA LA ATENCIÓN INTRA HOSPITALARIA DE PACIENTES DE LA EMPRESA SOCIAL DEL ESTADO HOSPITAL SAN RAFAEL DE FUSAGASUGÁ",
+    "ref": "CO1.PCCNTR.9364022"
+   },
+   "historial": [
+    {
+     "fecha": "2024-06-21",
+     "proveedor": "TM MEDICAL S.A.S.",
+     "monto": 680000000.0,
+     "vence": "2024-11-30"
+    },
+    {
+     "fecha": "2026-03-03",
+     "proveedor": "TM MEDICAL S.A.S.",
+     "monto": 1400000000.0,
+     "vence": "2026-12-31"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10023460&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-bf5cd18f8a",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Alejandro Prospero Reverend E.S.E..",
+   "lugar": "Santa Marta, Magdalena",
+   "productoId": "mmq",
+   "producto": "Material médico-quirúrgico (varios)",
+   "producto_en": "Medical-surgical supplies (assorted)",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-30",
+   "años": [
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-07-22",
+    "proveedor": "MAS SALUD IPS",
+    "monto": 1295814595.0,
+    "moneda": "COP",
+    "vence": "2026-12-31",
+    "objeto": "SUMINISTRAR MEDICAMENTOS E INSUMOS MÉDICO QUIRÚRGICOS A LA E.S.E ALEJANDRO PROSPERO REVEREND.",
+    "ref": "PJ-104-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2025-12-26",
+     "proveedor": "SUMINISTROS Y DOTACIONES COLOMBIA S.A.",
+     "monto": 58151341.5,
+     "vence": "2025-12-31"
+    },
+    {
+     "fecha": "2026-01-28",
+     "proveedor": "MAS SALUD IPS",
+     "monto": 1295815078.07,
+     "vence": "2026-07-28"
+    },
+    {
+     "fecha": "2026-02-06",
+     "proveedor": "DISTRIBUCIONES CLINICAS DE LA COSTA S.A.S",
+     "monto": 109383030.0,
+     "vence": "2026-03-01"
+    },
+    {
+     "fecha": "2026-07-22",
+     "proveedor": "MAS SALUD IPS",
+     "monto": 1295814595.0,
+     "vence": "2026-12-31"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10561219&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-e385fa5703",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Hospital Departamental San Juan De Dios De Puerto Carreño1",
+   "lugar": "Puerto Carreño, Vichada",
+   "productoId": "mmq",
+   "producto": "Material médico-quirúrgico (varios)",
+   "producto_en": "Medical-surgical supplies (assorted)",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-30",
+   "años": [
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-03-27",
+    "proveedor": "GESTIÓN Y PROCESOS INTEGRALES SAS",
+    "monto": 1160000000.0,
+    "moneda": "COP",
+    "vence": "2026-12-31",
+    "objeto": "SUMINISTRO DE MATERIAL MEDICO QUIRÚRGICO PARA EL HOSPITAL DEPARTAMENTAL SAN JUAN DE DIOS E.S.E. Y SUS SEDES ANEXAS",
+    "ref": "HDSJDD-RE-0798-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2024-04-09",
+     "proveedor": "GESTIÓN Y PROCESOS INTEGRALES SAS",
+     "monto": 973647700.0,
+     "vence": "2024-10-30"
+    },
+    {
+     "fecha": "2024-04-29",
+     "proveedor": "FUNDESOH",
+     "monto": 193158520.0,
+     "vence": "2024-05-15"
+    },
+    {
+     "fecha": "2025-02-26",
+     "proveedor": "FUNDESOH",
+     "monto": 158050500.0,
+     "vence": "2025-03-05"
+    },
+    {
+     "fecha": "2025-04-11",
+     "proveedor": "GESTIÓN Y PROCESOS INTEGRALES SAS",
+     "monto": 789970000.0,
+     "vence": "2025-12-31"
+    },
+    {
+     "fecha": "2026-03-27",
+     "proveedor": "GESTIÓN Y PROCESOS INTEGRALES SAS",
+     "monto": 1160000000.0,
+     "vence": "2026-12-31"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10160932&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-ee035aa365",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Direccion De Sanidad Ejercito Dispensario Médico Suroccidente",
+   "lugar": "No Definido, Distrito Capital de Bogotá",
+   "productoId": "optica",
+   "producto": "Lentes y prótesis oculares",
+   "producto_en": "Lenses and ocular prostheses",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-14",
+   "años": [
+    "2022",
+    "2023",
+    "2024",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-03-16",
+    "proveedor": "OPTICA IRIS S.A.S BIC",
+    "monto": 1150000000.0,
+    "moneda": "COP",
+    "vence": "2026-12-15",
+    "objeto": "SUMINISTRO DE LENTES OFTÁLMICOS; LENTES DE CONTACTO; PRÓTESIS OCULARES E INSUMOS ÓPTICOS (MONTURAS); ASÍ COMO AYUDAS ÓPTICAS Y NO ÓPTICAS REQUERIDAS PARA LA ATENCIÓN DE PACIENTES CON BAJA VISIÓN PARA LOS USUARIOS DEL SUBSISTEMA DE SALUD DE LAS FUERZAS MILITARES; ADSCRITOS A LOS ESTABLECIMIENTOS DE S",
+    "ref": "504-DISANEJEC-DMSOC-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2022-02-25",
+     "proveedor": "OPTICA IRIS S.A.S BIC",
+     "monto": 480000000.0,
+     "vence": "2022-12-15"
+    },
+    {
+     "fecha": "2022-08-30",
+     "proveedor": "OPTICA IRIS S.A.S BIC",
+     "monto": 290000000.0,
+     "vence": "2022-12-15"
+    },
+    {
+     "fecha": "2023-04-21",
+     "proveedor": "OPTICA IRIS S.A.S BIC",
+     "monto": 799981374.09,
+     "vence": "2023-12-26"
+    },
+    {
+     "fecha": "2024-05-02",
+     "proveedor": "OPTICA IRIS S.A.S BIC",
+     "monto": 903750000.0,
+     "vence": "2024-12-15"
+    },
+    {
+     "fecha": "2024-11-26",
+     "proveedor": "OPTICA IRIS S.A.S BIC",
+     "monto": 130000000.0,
+     "vence": "2024-12-15"
+    },
+    {
+     "fecha": "2026-03-16",
+     "proveedor": "OPTICA IRIS S.A.S BIC",
+     "monto": 1150000000.0,
+     "vence": "2026-12-15"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10088547&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-d2a05a79b2",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Hospital Regional De La Orinoquia Empresa Social Del Estado",
+   "lugar": "Yopal, Casanare",
+   "productoId": "esterilizador",
+   "producto": "Autoclaves y esterilizadores",
+   "producto_en": "Autoclaves and sterilizers",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-06",
+   "años": [
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-03-28",
+    "proveedor": "DICIMED S.A.S.",
+    "monto": 924880000.0,
+    "moneda": "COP",
+    "vence": "2026-12-07",
+    "objeto": "SUMINISTRAR INSUMOS DETERGENTES; DESINFECTANTES ENZIMATICOS INTERVINIENTES EN EL PROCESO DE ASEPSIA DE INSTRUMENTAL Y SUPERFICIES; NECESARIOS PARA EL ADECUADO FUNCIONAMIENTO DEL AREA LIMPIA; AREA DE AUTOCLAVES Y AREA ESTERIL DEL HOSPITAL REGIONAL DE LA ORINOQUIA E.S.E",
+    "ref": "CD/26-1104"
+   },
+   "historial": [
+    {
+     "fecha": "2024-01-24",
+     "proveedor": "DICIMED S.A.S.",
+     "monto": 600000000.0,
+     "vence": "2024-07-28"
+    },
+    {
+     "fecha": "2024-12-16",
+     "proveedor": "DICIMED S.A.S.",
+     "monto": 200000000.0,
+     "vence": "2024-12-31"
+    },
+    {
+     "fecha": "2025-03-21",
+     "proveedor": "DICIMED S.A.S.",
+     "monto": 880000000.0,
+     "vence": "2025-11-24"
+    },
+    {
+     "fecha": "2025-12-12",
+     "proveedor": "DICIMED S.A.S.",
+     "monto": 344247201.0,
+     "vence": "2026-01-31"
+    },
+    {
+     "fecha": "2026-03-28",
+     "proveedor": "DICIMED S.A.S.",
+     "monto": 924880000.0,
+     "vence": "2026-12-07"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10162528&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-f7ccc76dd9",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Subred Integrada De Servicios De Salud Sur E.S.E..**",
+   "lugar": "Bogotá, Distrito Capital de Bogotá",
+   "productoId": "mmq",
+   "producto": "Material médico-quirúrgico (varios)",
+   "producto_en": "Medical-surgical supplies (assorted)",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-14",
+   "años": [
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "ultima": {
+    "fecha": "2025-04-15",
+    "proveedor": "ULTRADENTAL S.A.S",
+    "monto": 860000000.0,
+    "moneda": "COP",
+    "vence": "2026-12-15",
+    "objeto": "SUMINISTRO DE DISPOSITIVOS MEDICO QUIRÚRGICOS E INSUMOS DE ODONTOLOGÍA PARA LA PRESTACIÓN DEL SERVICIO DE SALUD ORAL; EN LA SUBRED INTEGRADA DE SERVICIOS DE SALUD SUR E.S.E",
+    "ref": "5390-2025"
+   },
+   "historial": [
+    {
+     "fecha": "2024-12-27",
+     "proveedor": "MEDICOX LTDA",
+     "monto": 339002120.11,
+     "vence": "2025-05-31"
+    },
+    {
+     "fecha": "2024-12-28",
+     "proveedor": "Rafael Antonio Salamanca",
+     "monto": 457346054.31,
+     "vence": "2025-05-31"
+    },
+    {
+     "fecha": "2024-12-28",
+     "proveedor": "QUIRUMEDICAS S.A.S.",
+     "monto": 153212000.0,
+     "vence": "2025-05-31"
+    },
+    {
+     "fecha": "2024-12-30",
+     "proveedor": "Intercomercial Medica",
+     "monto": 65101040.0,
+     "vence": "2025-04-30"
+    },
+    {
+     "fecha": "2024-12-30",
+     "proveedor": "SMITH & NEPHEW",
+     "monto": 288393571.0,
+     "vence": "2025-04-30"
+    },
+    {
+     "fecha": "2025-04-15",
+     "proveedor": "ULTRADENTAL S.A.S",
+     "monto": 860000000.0,
+     "vence": "2026-12-15"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.7883376&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-311406ec7a",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Empresa Social Del Estado Del Departamento Del Meta E.S.E.",
+   "lugar": "Villavicencio, Meta",
+   "productoId": "mmq",
+   "producto": "Material médico-quirúrgico (varios)",
+   "producto_en": "Medical-surgical supplies (assorted)",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-15",
+   "años": [
+    "2022",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-04-15",
+    "proveedor": "DISTRIBUIDORA INGLESA S.A.S.",
+    "monto": 750000000.0,
+    "moneda": "COP",
+    "vence": "2026-12-16",
+    "objeto": "SUMINISTRO DE MEDICOQUIRURGICOS PARA LOS DIECISIETE (17) HOSPITALES LOCALES PERTENECIENTES A LA ESE SOLUCION SALUD",
+    "ref": "1546 DE 2026"
+   },
+   "historial": [
+    {
+     "fecha": "2024-07-31",
+     "proveedor": "SALUD VITAL DEL HUILA IPS S.A.S",
+     "monto": 280396500.0,
+     "vence": "2024-11-01"
+    },
+    {
+     "fecha": "2024-11-18",
+     "proveedor": "UT SUMINISTRO EQUIPOS MEDICOS",
+     "monto": 185997000.0,
+     "vence": "2024-12-31"
+    },
+    {
+     "fecha": "2025-03-04",
+     "proveedor": "SIKUANY SAS",
+     "monto": 411323550.0,
+     "vence": "2025-06-03"
+    },
+    {
+     "fecha": "2025-03-26",
+     "proveedor": "DISTRIBUIDORA INGLESA S.A.S.",
+     "monto": 1210000000.0,
+     "vence": "2025-12-31"
+    },
+    {
+     "fecha": "2025-07-24",
+     "proveedor": "INGENIERIA Y ARQUITECTURA HOSPITALARIA S.A.S",
+     "monto": 1789549316.0,
+     "vence": "2025-12-31"
+    },
+    {
+     "fecha": "2026-04-15",
+     "proveedor": "DISTRIBUIDORA INGLESA S.A.S.",
+     "monto": 750000000.0,
+     "vence": "2026-12-16"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10210063&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-ba5642636d",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Hospital Regional De La Orinoquia Empresa Social Del Estado",
+   "lugar": "Yopal, Casanare",
+   "productoId": "protesis_trauma",
+   "producto": "Prótesis y osteosíntesis",
+   "producto_en": "Orthopedic implants",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-30",
+   "años": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-06-25",
+    "proveedor": "FARMAORTOPEDICOS SAS",
+    "monto": 666045991.0,
+    "moneda": "COP",
+    "vence": "2026-12-31",
+    "objeto": "CONTRATAR EL SUMINISTRO DE MATERIAL DE OSTEOSINTESIS ESPECIALIZADO PARA NEUROCIRUGIA; CIRUGIA MAXILOFACIAL Y CIRUGIA PLASTICA; EQUIPOS NEUROQUIRURGICO; COLUMNA Y SUSTITUTOS ÓSEOS PARA PACIENTES DEL HOSPITAL REGIONAL DE LA ORINOQUIA E.S.E",
+    "ref": "CD/26-1262"
+   },
+   "historial": [
+    {
+     "fecha": "2025-03-21",
+     "proveedor": "FARMAORTOPEDICOS SAS",
+     "monto": 1256302480.0,
+     "vence": "2025-11-30"
+    },
+    {
+     "fecha": "2025-09-17",
+     "proveedor": "ORITECH SAS",
+     "monto": 1000000000.0,
+     "vence": "2025-12-04"
+    },
+    {
+     "fecha": "2025-11-29",
+     "proveedor": "FARMAORTOPEDICOS SAS",
+     "monto": 641384274.0,
+     "vence": "2026-04-01"
+    },
+    {
+     "fecha": "2025-12-06",
+     "proveedor": "ORITECH SAS",
+     "monto": 1658466448.0,
+     "vence": "2026-03-02"
+    },
+    {
+     "fecha": "2026-03-24",
+     "proveedor": "ORITECH SAS",
+     "monto": 4524124620.0,
+     "vence": "2026-12-07"
+    },
+    {
+     "fecha": "2026-06-25",
+     "proveedor": "FARMAORTOPEDICOS SAS",
+     "monto": 666045991.0,
+     "vence": "2026-12-31"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10406809&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-b6b125ef7d",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Empresa Social Del Estado Hospital San Rafael De Facatativa",
+   "lugar": "Facatativá, Cundinamarca",
+   "productoId": "protesis_trauma",
+   "producto": "Prótesis y osteosíntesis",
+   "producto_en": "Orthopedic implants",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-30",
+   "años": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-03-01",
+    "proveedor": "SOLINSISTEM SAS",
+    "monto": 610000000.0,
+    "moneda": "COP",
+    "vence": "2026-12-31",
+    "objeto": "SUMINISTRO DE MATERIAL DE OSTEOSÍNTESIS BÁSICO Y ESPECIALIZADO PARA EL MANEJO DE PATOLOGIAS Y TRAUMA MAXILOFACIAL Y CRANEOFACIAL PARA LA E.S.E. HOSPITAL SAN RAFAEL DE FACATATIVÁ.",
+    "ref": "668-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2025-02-18",
+     "proveedor": "ESPECIALISTAS EN INNOVACIÓN Y TECNOLOGÍAS MEDICAS ESINTEC M SAS",
+     "monto": 3805500000.0,
+     "vence": "2025-08-31"
+    },
+    {
+     "fecha": "2025-02-18",
+     "proveedor": "ESPECIALISTAS EN INNOVACIÓN Y TECNOLOGÍAS MEDICAS ESINTEC M SAS",
+     "monto": 1316250000.0,
+     "vence": "2025-10-31"
+    },
+    {
+     "fecha": "2025-10-02",
+     "proveedor": "ESPECIALISTAS EN INNOVACIÓN Y TECNOLOGÍAS MEDICAS ESINTEC M SAS",
+     "monto": 1460000000.0,
+     "vence": "2025-12-31"
+    },
+    {
+     "fecha": "2026-02-01",
+     "proveedor": "ESPECIALISTAS EN INNOVACIÓN Y TECNOLOGÍAS MEDICAS ESINTEC M SAS",
+     "monto": 4930000000.0,
+     "vence": "2026-10-31"
+    },
+    {
+     "fecha": "2026-03-01",
+     "proveedor": "ESPECIALISTAS EN INNOVACIÓN Y TECNOLOGÍAS MEDICAS ESINTEC M SAS",
+     "monto": 1208000000.0,
+     "vence": "2026-10-31"
+    },
+    {
+     "fecha": "2026-03-01",
+     "proveedor": "SOLINSISTEM SAS",
+     "monto": 610000000.0,
+     "vence": "2026-12-31"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10023307&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-c333d2dde6",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "REGIONAL DE ASEGURAMIENTO EN SALUD No. 1",
+   "lugar": "No Definido, Distrito Capital de Bogotá",
+   "productoId": "bomba_infusion",
+   "producto": "Bombas de infusión",
+   "producto_en": "Infusion pumps",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-14",
+   "años": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-03-04",
+    "proveedor": "MEDTRONIC COLOMBIA S.A. **",
+    "monto": 573116710.0,
+    "moneda": "COP",
+    "vence": "2026-12-15",
+    "objeto": "SUMINISTRO DE INSUMOS PARA EL FUNCIONAMIENTO DE BOMBAS DE INFUSIÓN DE INSULINA; BOMBAS DE INFUSION DE INSULINA Y BIENES DE AUTO CONTROL PARA PACIENTES DIABÉTICOS; PERTENECIENTES A LA REGIONAL DE ASEGURAMIENTO EN SALUD No.1; EN CUMPLIMIENTO A FALLOS DE TUTELA Y COMITÉS TÉCNICO CIENTÍFICO",
+    "ref": "81-5-20016-26"
+   },
+   "historial": [
+    {
+     "fecha": "2022-12-15",
+     "proveedor": "MEDTRONIC COLOMBIA S.A. **",
+     "monto": 258447260.0,
+     "vence": "2023-07-30"
+    },
+    {
+     "fecha": "2023-09-20",
+     "proveedor": "MEDTRONIC COLOMBIA S.A. **",
+     "monto": 540000000.0,
+     "vence": "2024-04-30"
+    },
+    {
+     "fecha": "2024-08-09",
+     "proveedor": "MEDTRONIC COLOMBIA S.A. **",
+     "monto": 373024590.0,
+     "vence": "2025-03-15"
+    },
+    {
+     "fecha": "2025-04-07",
+     "proveedor": "MEDTRONIC COLOMBIA S.A. **",
+     "monto": 692692848.0,
+     "vence": "2026-03-31"
+    },
+    {
+     "fecha": "2026-03-04",
+     "proveedor": "MEDTRONIC COLOMBIA S.A. **",
+     "monto": 573116710.0,
+     "vence": "2026-12-15"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10032061&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-edf5c35ec5",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Empresa Social Del Estado Región De Salud Soacha.",
+   "lugar": "Soacha, Cundinamarca",
+   "productoId": "bomba_infusion",
+   "producto": "Bombas de infusión",
+   "producto_en": "Infusion pumps",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-30",
+   "años": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-03-03",
+    "proveedor": "AYGPHARMA SAS",
+    "monto": 506210001.0,
+    "moneda": "COP",
+    "vence": "2026-12-31",
+    "objeto": "SUMINISTRAR A LA EMPRESA SOCIAL DEL ESTADO REGIÓN DE SALUD SOACHA Y CENTRO DE SALUD SIBATÉ; SETS DE EQUIPOS DESCARTABLES TRANSPARENTES Y FOTOSENSIBLES PARA BOMBA DE INFUSIÓN Y BOMBA DE PERFUSIÓN PARA BRINDAR EN CALIDAD DE COMODATO; LAS BOMBAS DE INFUSIÓN Y BOMBAS DE PERFUSIÓN DE SUSTANCIAS A LOS PAC",
+    "ref": "CTO-022-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2022-11-08",
+     "proveedor": "AYGPHARMA SAS",
+     "monto": 57332120.0,
+     "vence": "2023-01-10"
+    },
+    {
+     "fecha": "2023-02-17",
+     "proveedor": "AYGPHARMA SAS",
+     "monto": 317500000.0,
+     "vence": "2024-02-15"
+    },
+    {
+     "fecha": "2024-02-17",
+     "proveedor": "AYGPHARMA SAS",
+     "monto": 353405950.0,
+     "vence": "2025-02-28"
+    },
+    {
+     "fecha": "2025-04-03",
+     "proveedor": "AYGPHARMA SAS",
+     "monto": 436929014.0,
+     "vence": "2026-02-27"
+    },
+    {
+     "fecha": "2026-03-03",
+     "proveedor": "AYGPHARMA SAS",
+     "monto": 506210001.0,
+     "vence": "2026-12-31"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10003359&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-eec4203153",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "E.S.E. Hospital San Juan De Dios De Floridablanca",
+   "lugar": "Floridablanca, Santander",
+   "productoId": "mmq",
+   "producto": "Material médico-quirúrgico (varios)",
+   "producto_en": "Medical-surgical supplies (assorted)",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-30",
+   "años": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-07-10",
+    "proveedor": "DIAGNOSTIC MEDICAL S. A. S.",
+    "monto": 450000000.0,
+    "moneda": "COP",
+    "vence": "2026-12-31",
+    "objeto": "SUMINISTRO DE MATERIAL MEDICO QUIRÚRGICO; INSUMOS HOSPITALARIOS Y DOTACIÓN HOSPITALARIA NECESARIOS PARA LA ATENCIÓN INTEGRAL DE LOS SERVICIOS ASISTENCIALES DE LA ESE HOSPITAL SAN JUAN DE DIOS DE FLORIDABLANCA",
+    "ref": "069-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2024-05-23",
+     "proveedor": "DIAGNOSTIC MEDICAL S. A. S.",
+     "monto": 371250000.0,
+     "vence": "2024-12-31"
+    },
+    {
+     "fecha": "2025-01-24",
+     "proveedor": "DIAGNOSTIC MEDICAL S. A. S.",
+     "monto": 628027221.0,
+     "vence": "2025-11-28"
+    },
+    {
+     "fecha": "2025-02-06",
+     "proveedor": "BBraun Medical SA",
+     "monto": 353703861.0,
+     "vence": "2025-10-13"
+    },
+    {
+     "fecha": "2025-11-14",
+     "proveedor": "BBraun Medical SA",
+     "monto": 80000000.0,
+     "vence": "2025-12-31"
+    },
+    {
+     "fecha": "2025-12-11",
+     "proveedor": "DIAGNOSTIC MEDICAL S. A. S.",
+     "monto": 106062376.0,
+     "vence": "2025-12-31"
+    },
+    {
+     "fecha": "2026-07-10",
+     "proveedor": "DIAGNOSTIC MEDICAL S. A. S.",
+     "monto": 450000000.0,
+     "vence": "2026-12-31"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10485086&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-d8ee9f810f",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Armada Nacional Hospital Naval De Cartagena",
+   "lugar": "Cartagena, Bolívar",
+   "productoId": "mmq",
+   "producto": "Material médico-quirúrgico (varios)",
+   "producto_en": "Medical-surgical supplies (assorted)",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-14",
+   "años": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-07-02",
+    "proveedor": "Intercomercial Medica",
+    "monto": 413000000.0,
+    "moneda": "COP",
+    "vence": "2026-12-15",
+    "objeto": "CONTRATAR EL SUMINISTRO DISPOSITIVOS MEDICOS Y MATERIAL MEDICO QUIRURGICO PARA LOS DIFERENTES SERVICIOS ASISTENCIALES QUE PERMITAN REALIZAR LA ATENCION INTEGRAL Y ADMINISTRAR LOS TRATAMIENTOS PARA LAS DIFERENTES PATOLOGÍAS DE LOS USUARIOS QUE ASÍ LO REQUIERAN; INCLUYENDO LOS SERVICIOS AMBULATORIOS D",
+    "ref": "190-ARC-DISAN-DHONAC-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2024-05-28",
+     "proveedor": "Intercomercial Medica",
+     "monto": 95000000.0,
+     "vence": "2024-08-30"
+    },
+    {
+     "fecha": "2025-03-31",
+     "proveedor": "Intercomercial Medica",
+     "monto": 1148806782.09,
+     "vence": "2025-12-15"
+    },
+    {
+     "fecha": "2025-03-31",
+     "proveedor": "CEMINSUMOS SAS",
+     "monto": 251536800.0,
+     "vence": "2025-12-15"
+    },
+    {
+     "fecha": "2025-03-31",
+     "proveedor": "LIFESUMIMED SAS",
+     "monto": 115000000.0,
+     "vence": "2025-12-15"
+    },
+    {
+     "fecha": "2026-07-02",
+     "proveedor": "CEMINSUMOS SAS",
+     "monto": 389603831.0,
+     "vence": "2026-12-15"
+    },
+    {
+     "fecha": "2026-07-02",
+     "proveedor": "Intercomercial Medica",
+     "monto": 413000000.0,
+     "vence": "2026-12-15"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10325291&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-6a845a723b",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Hospital Central De La Policia",
+   "lugar": "Bogotá, Distrito Capital de Bogotá",
+   "productoId": "protesis_trauma",
+   "producto": "Prótesis y osteosíntesis",
+   "producto_en": "Orthopedic implants",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-29",
+   "años": [
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "ultima": {
+    "fecha": "2025-11-10",
+    "proveedor": "JOHNSON & JOHNSON MEDTECH COLOMBIA SAS",
+    "monto": 300000000.0,
+    "moneda": "COP",
+    "vence": "2026-12-30",
+    "objeto": "SUMINISTRO DE ELEMENTOS DE OSTEOSÍNTESIS Y REEMPLAZOS ARTICULARES PARA EL SERVICIO DE ORTOPEDIA DEL HOSPITAL CENTRAL DE LA POLICÍA NACIONAL GRUPO N.º 14",
+    "ref": "96-8-201517-25"
+   },
+   "historial": [
+    {
+     "fecha": "2024-12-27",
+     "proveedor": "JOHNSON & JOHNSON MEDTECH COLOMBIA SAS",
+     "monto": 180000000.0,
+     "vence": "2025-10-31"
+    },
+    {
+     "fecha": "2025-10-23",
+     "proveedor": "DISORTHO SAS",
+     "monto": 970438000.0,
+     "vence": "2026-09-30"
+    },
+    {
+     "fecha": "2025-10-30",
+     "proveedor": "DIPROMEDICOS SAS",
+     "monto": 1125000000.0,
+     "vence": "2026-09-30"
+    },
+    {
+     "fecha": "2025-10-30",
+     "proveedor": "PROMED QUIRURGICOS",
+     "monto": 1139295613.5,
+     "vence": "2026-09-30"
+    },
+    {
+     "fecha": "2025-11-05",
+     "proveedor": "ORTHOIMPLANTES SAS",
+     "monto": 1215000000.0,
+     "vence": "2026-09-30"
+    },
+    {
+     "fecha": "2025-11-10",
+     "proveedor": "JOHNSON & JOHNSON MEDTECH COLOMBIA SAS",
+     "monto": 300000000.0,
+     "vence": "2026-12-30"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.8752019&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-ac68bba4b6",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Empresa Social Del Estado Hospital Nuestra Señora De La Candelaria",
+   "lugar": "No Definido, No Definido",
+   "productoId": "reactivos",
+   "producto": "Reactivos de laboratorio",
+   "producto_en": "Lab reagents",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-25",
+   "años": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-01-26",
+    "proveedor": "DISTRIBUCIONES MEDITIENDA SAS",
+    "monto": 300000000.0,
+    "moneda": "COP",
+    "vence": "2026-12-26",
+    "objeto": "SUMINISTRO DE REACTIVOS DE LABORATORIO",
+    "ref": "CO1.PCCNTR.9091941"
+   },
+   "historial": [
+    {
+     "fecha": "2023-07-14",
+     "proveedor": "Tienda medica medellin sas",
+     "monto": 90000000.0,
+     "vence": "2023-10-14"
+    },
+    {
+     "fecha": "2024-07-08",
+     "proveedor": "Tienda medica medellin sas",
+     "monto": 60000000.0,
+     "vence": "2024-10-08"
+    },
+    {
+     "fecha": "2025-03-21",
+     "proveedor": "DISTRIBUCIONES MEDITIENDA SAS",
+     "monto": 151000000.0,
+     "vence": "2025-12-19"
+    },
+    {
+     "fecha": "2026-01-26",
+     "proveedor": "DISTRIBUCIONES MEDITIENDA SAS",
+     "monto": 300000000.0,
+     "vence": "2026-12-26"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.9726896&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-012257ab6f",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Subred Integrada De Servicios De Salud Sur E.S.E..**",
+   "lugar": "Bogotá, Distrito Capital de Bogotá",
+   "productoId": "protesis_trauma",
+   "producto": "Prótesis y osteosíntesis",
+   "producto_en": "Orthopedic implants",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-14",
+   "años": [
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "ultima": {
+    "fecha": "2025-07-08",
+    "proveedor": "LA INSTRUMENTADORA S.A.S.",
+    "monto": 285000000.0,
+    "moneda": "COP",
+    "vence": "2026-12-15",
+    "objeto": "SUMINISTRO DE MATERIAL DE OSTEOSÍNTESIS E INJERTOS ÓSEOS; PARA LAS ESPECIALIDADES DE ORTOPEDIA; CIRUGÍA DE TÓRAX; CIRUGÍA DE MANO; CIRUGÍA DE COLUMNA; CIRUGÍA MAXILOFACIAL Y NEUROCIRUGÍA; DENTRO DE LOS DIFERENTES PROCESOS Y PROCEDIMIENTOS QUIRÚRGICOS; EN LA SUBRED INTEGRADA DE SERVICIOS DE SALUD SUR",
+    "ref": "5941-2025"
+   },
+   "historial": [
+    {
+     "fecha": "2025-04-11",
+     "proveedor": "SMITH & NEPHEW",
+     "monto": 250000000.0,
+     "vence": "2026-12-15"
+    },
+    {
+     "fecha": "2025-04-11",
+     "proveedor": "Industrias Medicas Sampedro.",
+     "monto": 758000000.0,
+     "vence": "2026-12-15"
+    },
+    {
+     "fecha": "2025-04-11",
+     "proveedor": "AMAREY NOVA MEDICAL S.A.",
+     "monto": 455000000.0,
+     "vence": "2026-12-15"
+    },
+    {
+     "fecha": "2025-04-14",
+     "proveedor": "W.LORENZ HOLDING S.A.S",
+     "monto": 461000000.0,
+     "vence": "2026-12-15"
+    },
+    {
+     "fecha": "2025-04-14",
+     "proveedor": "DISORTHO SAS",
+     "monto": 1216000000.0,
+     "vence": "2026-12-15"
+    },
+    {
+     "fecha": "2025-07-08",
+     "proveedor": "LA INSTRUMENTADORA S.A.S.",
+     "monto": 285000000.0,
+     "vence": "2026-12-15"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.8284967&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-32870e9288",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "E.S.E. Hospital Regional Segundo Nivel De Atencion Valle De Tenza",
+   "lugar": "Guateque, Boyacá",
+   "productoId": "mmq",
+   "producto": "Material médico-quirúrgico (varios)",
+   "producto_en": "Medical-surgical supplies (assorted)",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-30",
+   "años": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-07-09",
+    "proveedor": "JEZA SOLUCIONES EMPRESARIALES SAS",
+    "monto": 245280000.0,
+    "moneda": "COP",
+    "vence": "2026-12-31",
+    "objeto": "SUMINISTRO DE MATERIAL MÉDICO QUIRÚRGICO PARA LA PRESTACION DE LOS SERVICIOS DE SALUD EN EL HOSPITAL REGIONAL SEGUNDO NIVEL DE ATENCION VALLE DE TENZA EMPRESA SOCIAL DEL ESTADO",
+    "ref": "CS-043-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2025-04-10",
+     "proveedor": "JEZA SOLUCIONES EMPRESARIALES SAS",
+     "monto": 134526547.0,
+     "vence": "2025-12-31"
+    },
+    {
+     "fecha": "2025-04-15",
+     "proveedor": "COMPANY MEDIQBOY OC S.A.S",
+     "monto": 69578531.0,
+     "vence": "2025-12-31"
+    },
+    {
+     "fecha": "2026-07-09",
+     "proveedor": "COMPANY MEDIQBOY OC S.A.S",
+     "monto": 56250000.0,
+     "vence": "2026-12-31"
+    },
+    {
+     "fecha": "2026-07-09",
+     "proveedor": "JEZA SOLUCIONES EMPRESARIALES SAS",
+     "monto": 153000000.0,
+     "vence": "2026-12-31"
+    },
+    {
+     "fecha": "2026-07-09",
+     "proveedor": "DISTRIBUIDORA COLOMBIANA DE MEDICAMENTOS Y TECNOLOGIAS EN SALUD S.A.S. BIC - DISCOLMETS S.A.S. BIC",
+     "monto": 129000000.0,
+     "vence": "2026-12-31"
+    },
+    {
+     "fecha": "2026-07-09",
+     "proveedor": "JEZA SOLUCIONES EMPRESARIALES SAS",
+     "monto": 245280000.0,
+     "vence": "2026-12-31"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10129614&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-78fa36f29c",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Subred Integrada De Servicio De Salud Centro Oriente E.S.E. 1",
+   "lugar": "No Definido, Distrito Capital de Bogotá",
+   "productoId": "mmq",
+   "producto": "Material médico-quirúrgico (varios)",
+   "producto_en": "Medical-surgical supplies (assorted)",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-02-14",
+   "años": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-07-14",
+    "proveedor": "LABORATORIOS GOTHAPLAST",
+    "monto": 223936613.0,
+    "moneda": "COP",
+    "vence": "2027-01-15",
+    "objeto": "SUMINISTRO DE LOS INSUMOS Y DISPOSITIVOS MÉDICO QUIRURGICOS PARA LAS UNIDADES HOSPITALARIAS; QUE SON NECESARIOS EN LA PRESTACIÓN DEL SERVICIO DE SALUD PARA LOS USUARIOS DE LA SUBRED INTEGRADA DE SERVICIOS DE SALUD CENTRO ORIENTE E.S.E.",
+    "ref": "02 BS 0059 2026"
+   },
+   "historial": [
+    {
+     "fecha": "2026-06-16",
+     "proveedor": "MEDICOX LTDA",
+     "monto": 2126275468.0,
+     "vence": "2027-01-15"
+    },
+    {
+     "fecha": "2026-06-30",
+     "proveedor": "TECNICA ELECTROMEDICA S.A.",
+     "monto": 429984475.0,
+     "vence": "2027-01-15"
+    },
+    {
+     "fecha": "2026-06-30",
+     "proveedor": "POLIMEDIC´S FARMACÉUTICA S.A.S",
+     "monto": 754250080.0,
+     "vence": "2027-01-15"
+    },
+    {
+     "fecha": "2026-07-01",
+     "proveedor": "DISTRIBUIDORA COLOMBIANA DE MEDICAMENTOS Y TECNOLOGIAS EN SALUD S.A.S. BIC - DISCOLMETS S.A.S. BIC",
+     "monto": 417756918.0,
+     "vence": "2027-01-15"
+    },
+    {
+     "fecha": "2026-07-02",
+     "proveedor": "BIOPLAST S.A.S",
+     "monto": 238627750.0,
+     "vence": "2027-01-15"
+    },
+    {
+     "fecha": "2026-07-14",
+     "proveedor": "LABORATORIOS GOTHAPLAST",
+     "monto": 223936613.0,
+     "vence": "2027-01-15"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10495977&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-8d4370ca1e",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Subred Integrada De Servicio De Salud Centro Oriente E.S.E. 1",
+   "lugar": "No Definido, Distrito Capital de Bogotá",
+   "productoId": "protesis_trauma",
+   "producto": "Prótesis y osteosíntesis",
+   "producto_en": "Orthopedic implants",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-02-09",
+   "años": [
+    "2023",
+    "2024",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-07-31",
+    "proveedor": "SBO GROUP SAS",
+    "monto": 208094719.0,
+    "moneda": "COP",
+    "vence": "2027-01-10",
+    "objeto": "CONTRATAR EL SUMINISTRO DE MATERIAL DE OSTEOSINTESIS PARA LA ATENCION DE LOS USUARIOS DE LA SUBRED INTEGRADA DE SERVICIOS DE SALUD CENTRO ORIENTE E.S.E.",
+    "ref": "02 BS 0077 2026"
+   },
+   "historial": [
+    {
+     "fecha": "2023-08-15",
+     "proveedor": "Industrias Medicas Sampedro.",
+     "monto": 52402948.0,
+     "vence": "2024-11-15"
+    },
+    {
+     "fecha": "2024-11-13",
+     "proveedor": "HOSPICLINIC DE COLOMBIA S.A.S",
+     "monto": 12067792072.0,
+     "vence": "2026-07-31"
+    },
+    {
+     "fecha": "2026-06-12",
+     "proveedor": "DIPROMEDICOS SAS",
+     "monto": 213669400.0,
+     "vence": "2027-01-15"
+    },
+    {
+     "fecha": "2026-07-21",
+     "proveedor": "SUMEQ SAS",
+     "monto": 60125000.0,
+     "vence": "2026-08-26"
+    },
+    {
+     "fecha": "2026-07-31",
+     "proveedor": "HOSPICLINIC DE COLOMBIA S.A.S",
+     "monto": 4761538091.0,
+     "vence": "2027-01-10"
+    },
+    {
+     "fecha": "2026-07-31",
+     "proveedor": "SBO GROUP SAS",
+     "monto": 208094719.0,
+     "vence": "2027-01-10"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10614916&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-27586f2a85",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "REGIONAL DE ASEGURAMIENTO EN SALUD No.7",
+   "lugar": "Villavicencio, Meta",
+   "productoId": "gases",
+   "producto": "Gases medicinales",
+   "producto_en": "Medical gases",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-30",
+   "años": [
+    "2022",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-05-08",
+    "proveedor": "OXINET SAS",
+    "monto": 186500000.0,
+    "moneda": "COP",
+    "vence": "2026-12-31",
+    "objeto": "SUMINISTRO INTEGRAL DE OXIGENO MEDICINAL DOMICILIARIO DE USUARIOS; RECARGA DE LAS BALAS DE OXIGENO DE ATENCIÓN PRIORITARIA DE CONSULTA EXTERNA Y DE LAS AMBULANCIAS DEL SUBSISTEMA DE SALUD DE LA POLICÍA NACIONAL DE LA REGIONAL DE ASEGURAMIENTO EN SALUD No 7",
+    "ref": "084-8-200033-26"
+   },
+   "historial": [
+    {
+     "fecha": "2022-05-02",
+     "proveedor": "Oxicol Ltda",
+     "monto": 94000000.0,
+     "vence": "2023-05-31"
+    },
+    {
+     "fecha": "2024-03-12",
+     "proveedor": "Oxicol Ltda",
+     "monto": 114000000.0,
+     "vence": "2024-12-31"
+    },
+    {
+     "fecha": "2024-11-01",
+     "proveedor": "OXINET SAS",
+     "monto": 73700000.0,
+     "vence": "2025-04-30"
+    },
+    {
+     "fecha": "2025-04-30",
+     "proveedor": "OXINET SAS",
+     "monto": 103500000.0,
+     "vence": "2025-10-31"
+    },
+    {
+     "fecha": "2025-10-20",
+     "proveedor": "OXINET SAS",
+     "monto": 126439775.0,
+     "vence": "2026-04-30"
+    },
+    {
+     "fecha": "2026-05-08",
+     "proveedor": "OXINET SAS",
+     "monto": 186500000.0,
+     "vence": "2026-12-31"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10217562&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-9c0a717b5b",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "E.S.E. Hospital Universitario Julio Mendez Barreneche",
+   "lugar": "Santa Marta, Magdalena",
+   "productoId": "endoscopio",
+   "producto": "Endoscopios y videoendoscopios",
+   "producto_en": "Endoscopes",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-30",
+   "años": [
+    "2022",
+    "2024",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-07-09",
+    "proveedor": "SERVIQUIRURGICOS S.A.S",
+    "monto": 180000000.0,
+    "moneda": "COP",
+    "vence": "2026-12-31",
+    "objeto": "SUMINISTRO DE MATERIAL PARA LA REALIZACIÓN DE ARTROSCOPIAS Y LAPAROSCOPIA A TRAVÉS DEL SERVICIO QUIRÚRGICO DEL HOSPITAL JULIO MÉNDEZ BARRENECHE. EN LOS TERMINOS Y CONDICIONES ESTABLECIDOS EN EL ESTUDIO PREVIO Y LA OFERTA; QUE HACEN PARTE INTEGRAL DEL PRESENTE CONTRATO.",
+    "ref": "CDSC20260044"
+   },
+   "historial": [
+    {
+     "fecha": "2022-09-01",
+     "proveedor": "HOSPICLINIC DE COLOMBIA S.A.S",
+     "monto": 180000000.0,
+     "vence": "2022-12-31"
+    },
+    {
+     "fecha": "2024-12-09",
+     "proveedor": "EXI-MEDICAL IMPLANT SAS",
+     "monto": 123026615.0,
+     "vence": "2024-12-31"
+    },
+    {
+     "fecha": "2026-07-09",
+     "proveedor": "SERVIQUIRURGICOS S.A.S",
+     "monto": 180000000.0,
+     "vence": "2026-12-31"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10484797&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-cdeba37157",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "REGIONAL DE ASEGURAMIENTO EN SALUD No 3",
+   "lugar": "No Definido, Risaralda",
+   "productoId": "gases",
+   "producto": "Gases medicinales",
+   "producto_en": "Medical gases",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-30",
+   "años": [
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-05-26",
+    "proveedor": "Oxicol Ltda",
+    "monto": 175000000.0,
+    "moneda": "COP",
+    "vence": "2026-12-31",
+    "objeto": "SUMINISTRO INTEGRAL DE GASES MEDICINALES DOMICILIARIO E INTRAHOSPITALARIO PARA LA UNIDAD PRESTADORA DE SALUD RISARALDA PERTENECIENTES A LA REGIONAL DE ASEGURAMIENTO EN SALUD N°3. GRUPO 1: OXIGENO DOMICILIARIO (ALQUILER DE EQUIPOS Y SUMINISTRO DE INSUMOS DE OXIGENOTERAPIA) PARA UNIDAD PRESTADORA DE S",
+    "ref": "86-8-20092-26"
+   },
+   "historial": [
+    {
+     "fecha": "2025-05-08",
+     "proveedor": "MESSER COLOMBIA S.A.",
+     "monto": 367000000.0,
+     "vence": "2026-05-31"
+    },
+    {
+     "fecha": "2026-05-26",
+     "proveedor": "Oxicol Ltda",
+     "monto": 175000000.0,
+     "vence": "2026-12-31"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10264498&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-53101a1e84",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Direccion De Sanidad Ejercito Dispensario Medico Yopal",
+   "lugar": "Yopal, Casanare",
+   "productoId": "rayos_x",
+   "producto": "Equipos de rayos X",
+   "producto_en": "X-ray equipment",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-14",
+   "años": [
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-04-22",
+    "proveedor": "LA MUELA SAS",
+    "monto": 168642000.0,
+    "moneda": "COP",
+    "vence": "2026-12-15",
+    "objeto": "SUMINISTRO DE MATERIALES; ELEMENTOS E INSUMOS ODONTOLÓGICOS Y RAYOS X; PARA LA ATENCIÓN DEL PERSONAL DE AFILIADOS Y BENEFICIARIOS DEL SUBSISTEMA DE SALUD DE LAS FUERZAS MILITARES ADSCRITOS A LOS ESTABLECIMIENTOS DE SANIDAD MILITAR CENTRALIZADOS POR LA REGIONAL N.º 8 EN LOS DEPARTAMENTOS DEL CASANARE",
+    "ref": "190-MC-ESMBAS16-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2025-03-13",
+     "proveedor": "ORBIDENTAL S.A.S.",
+     "monto": 180000000.0,
+     "vence": "2025-11-30"
+    },
+    {
+     "fecha": "2026-04-22",
+     "proveedor": "LA MUELA SAS",
+     "monto": 168642000.0,
+     "vence": "2026-12-15"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10140640&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-51fb0afb18",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "E.S.E. Hospital San Rafael De Concepcion",
+   "lugar": "No Definido, Santander",
+   "productoId": "mmq",
+   "producto": "Material médico-quirúrgico (varios)",
+   "producto_en": "Medical-surgical supplies (assorted)",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-29",
+   "años": [
+    "2024",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-01-20",
+    "proveedor": "COHOSAN",
+    "monto": 162000000.0,
+    "moneda": "COP",
+    "vence": "2026-12-30",
+    "objeto": "SUMINISTRO A PRECIOS DE ECONOMIA DE ESCALA DE MATERIAL MEDICO QUIRURGICO; MATERIAL ODONTOLOGICO; MATERIAL DE LABORATORIO CLINICO Y MATERIALES QUE SE REQUIERAN PARA LA PRESTACION DE SERVICIOS EN LA ESE HOSPITAL SAN RAFAEL DEL MUNICIPIO DE CONCEPCION.",
+    "ref": "C-05.07-005-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2024-05-21",
+     "proveedor": "COHOSAN",
+     "monto": 111500000.0,
+     "vence": "2024-12-31"
+    },
+    {
+     "fecha": "2026-01-20",
+     "proveedor": "COHOSAN",
+     "monto": 162000000.0,
+     "vence": "2026-12-30"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.9563078&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-a8b88d1b80",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Hospital Departamental Universitario Santa Sofia De Caldas",
+   "lugar": "Manizales, Caldas",
+   "productoId": "gases",
+   "producto": "Gases medicinales",
+   "producto_en": "Medical gases",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-30",
+   "años": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-01-23",
+    "proveedor": "MESSER COLOMBIA S.A.",
+    "monto": 150000000.0,
+    "moneda": "COP",
+    "vence": "2026-12-31",
+    "objeto": "SUMINISTRO DE GASES MEDICINALES",
+    "ref": "0190-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2023-05-15",
+     "proveedor": "MESSER COLOMBIA S.A.",
+     "monto": 67206038.0,
+     "vence": "2023-12-31"
+    },
+    {
+     "fecha": "2024-05-28",
+     "proveedor": "MESSER COLOMBIA S.A.",
+     "monto": 77887370.0,
+     "vence": "2024-12-31"
+    },
+    {
+     "fecha": "2025-05-27",
+     "proveedor": "MESSER COLOMBIA S.A.",
+     "monto": 109468266.0,
+     "vence": "2025-12-31"
+    },
+    {
+     "fecha": "2026-01-23",
+     "proveedor": "MESSER COLOMBIA S.A.",
+     "monto": 150000000.0,
+     "vence": "2026-12-31"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.9528424&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-45339f0040",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Dirección De Sanidad Armada Nacional",
+   "lugar": "Cartagena, Bolívar",
+   "productoId": "sillas_ruedas",
+   "producto": "Sillas de ruedas y ayudas técnicas",
+   "producto_en": "Wheelchairs and mobility aids",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-30",
+   "años": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-06-05",
+    "proveedor": "PROCAST SAS",
+    "monto": 133000000.0,
+    "moneda": "COP",
+    "vence": "2026-12-31",
+    "objeto": "SUMINISTRO DE SILLAS DE RUEDAS A TODO COSTO PARA AFILIADOS Y/O BENEFICIARIOS DEL SUBSISTEMA DE SALUD DE LAS FUERZAS MILITARES DE LOS ESTABLECIMIENTOS DE SANIDAD MILITAR DE LA ARMADA NACIONAL; DE ACUERDO CON EL REQUERIMIENTO Y EL CONCEPTO DEL MÉDICO ESPECIALISTA",
+    "ref": "049-ARC-DISAN-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2022-03-25",
+     "proveedor": "PROCAST SAS",
+     "monto": 57000000.0,
+     "vence": "2022-10-31"
+    },
+    {
+     "fecha": "2023-05-12",
+     "proveedor": "PROCAST SAS",
+     "monto": 82650000.0,
+     "vence": "2023-12-25"
+    },
+    {
+     "fecha": "2023-11-27",
+     "proveedor": "PROCAST SAS",
+     "monto": 93675000.0,
+     "vence": "2024-03-31"
+    },
+    {
+     "fecha": "2024-05-02",
+     "proveedor": "PROCAST SAS",
+     "monto": 124162500.0,
+     "vence": "2025-03-31"
+    },
+    {
+     "fecha": "2025-05-30",
+     "proveedor": "PROCAST SAS",
+     "monto": 142500000.0,
+     "vence": "2026-06-30"
+    },
+    {
+     "fecha": "2026-06-05",
+     "proveedor": "PROCAST SAS",
+     "monto": 133000000.0,
+     "vence": "2026-12-31"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10312830&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-a66bd0ec96",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Empresa Social Del Estado Hospital San Rafael.*",
+   "lugar": "Yolombó, Antioquia",
+   "productoId": "gases",
+   "producto": "Gases medicinales",
+   "producto_en": "Medical gases",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-30",
+   "años": [
+    "2023",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-02-09",
+    "proveedor": "BIOTECNICA",
+    "monto": 90000000.0,
+    "moneda": "COP",
+    "vence": "2026-12-31",
+    "objeto": "SUMINISTRO INTEGRAL DE OXIGENO MEDICINAL DOMICILIARIO",
+    "ref": "CO1.PCCNTR.9330029"
+   },
+   "historial": [
+    {
+     "fecha": "2023-03-22",
+     "proveedor": "BIOXIGEN S.A.S",
+     "monto": 77500000.0,
+     "vence": "2023-12-31"
+    },
+    {
+     "fecha": "2025-01-20",
+     "proveedor": "BIOXIGEN S.A.S",
+     "monto": 193900000.0,
+     "vence": "2025-12-31"
+    },
+    {
+     "fecha": "2025-06-19",
+     "proveedor": "GASES INDUSTRIALES DE COLOMBIA S.A",
+     "monto": 76000000.0,
+     "vence": "2025-12-31"
+    },
+    {
+     "fecha": "2026-01-22",
+     "proveedor": "GASES INDUSTRIALES DE COLOMBIA S.A",
+     "monto": 76000000.0,
+     "vence": "2026-12-31"
+    },
+    {
+     "fecha": "2026-02-09",
+     "proveedor": "BIOXIGEN S.A.S",
+     "monto": 60000000.0,
+     "vence": "2026-12-31"
+    },
+    {
+     "fecha": "2026-02-09",
+     "proveedor": "BIOTECNICA",
+     "monto": 90000000.0,
+     "vence": "2026-12-31"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.9994528&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-00b1a0b85d",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Jefatura Salud Fuerza Aerea",
+   "lugar": "Bogotá, Distrito Capital de Bogotá",
+   "productoId": "tomografo",
+   "producto": "Tomógrafos",
+   "producto_en": "CT scanners",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-17",
+   "años": [
+    "2024",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-07-08",
+    "proveedor": "Top Medical Systems s.a",
+    "monto": 80000000.0,
+    "moneda": "COP",
+    "vence": "2026-12-18",
+    "objeto": "SUMINISTRO DE REPUESTOS PARA EL RESONADOR MAGNÉTICO Y TOMÓGRAFO MARCA CANON (TOSHIBA) DEL DISPENSARIO MÉDICO DE LA FUERZA AEROESPACIAL COLOMBIANA",
+    "ref": "089-01-MDN-CGFM-DIGSA-FAC-JEFSA-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2024-07-30",
+     "proveedor": "Top Medical Systems s.a",
+     "monto": 75712917.0,
+     "vence": "2024-12-31"
+    },
+    {
+     "fecha": "2026-07-08",
+     "proveedor": "Top Medical Systems s.a",
+     "monto": 80000000.0,
+     "vence": "2026-12-18"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10419247&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-4f337ac333",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "E.S.E. Hospital Salazar De Villeta",
+   "lugar": "No Definido, Cundinamarca",
+   "productoId": "mmq",
+   "producto": "Material médico-quirúrgico (varios)",
+   "producto_en": "Medical-surgical supplies (assorted)",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-30",
+   "años": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-07-01",
+    "proveedor": "MEDICOX LTDA",
+    "monto": 53795856.0,
+    "moneda": "COP",
+    "vence": "2026-12-31",
+    "objeto": "SUMINISTRO DE MATERIAL MEDICO QUIRÚRGICOS PARA LA E.S.E. HOSPITAL SALAZAR DE VILLETA; CENTROS Y PUESTOS DE SALUD.",
+    "ref": "639-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2024-01-20",
+     "proveedor": "CONMEDIC SAS",
+     "monto": 219997230.0,
+     "vence": "2024-05-31"
+    },
+    {
+     "fecha": "2024-06-04",
+     "proveedor": "MEDICAMENTOS,DISPOSITIVOS MEDICOS Y TECNOLOGIAS EN SALUD S.A.S",
+     "monto": 220000000.0,
+     "vence": "2024-09-30"
+    },
+    {
+     "fecha": "2025-01-15",
+     "proveedor": "MEDICAMENTOS,DISPOSITIVOS MEDICOS Y TECNOLOGIAS EN SALUD S.A.S",
+     "monto": 239999675.0,
+     "vence": "2025-04-30"
+    },
+    {
+     "fecha": "2025-05-13",
+     "proveedor": "MEDICAMENTOS,DISPOSITIVOS MEDICOS Y TECNOLOGIAS EN SALUD S.A.S",
+     "monto": 79997016.0,
+     "vence": "2025-06-30"
+    },
+    {
+     "fecha": "2026-01-30",
+     "proveedor": "MEDICAMENTOS,DISPOSITIVOS MEDICOS Y TECNOLOGIAS EN SALUD S.A.S",
+     "monto": 180000000.0,
+     "vence": "2026-05-31"
+    },
+    {
+     "fecha": "2026-07-01",
+     "proveedor": "MEDICOX LTDA",
+     "monto": 53795856.0,
+     "vence": "2026-12-31"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10387165&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-5facebf872",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Subred Integrada De Servicio De Salud Centro Oriente E.S.E. 1",
+   "lugar": "No Definido, Distrito Capital de Bogotá",
+   "productoId": "dialisis",
+   "producto": "Insumos de diálisis",
+   "producto_en": "Dialysis supplies",
+   "base": "vencimiento",
+   "confianza": "media",
+   "desde": "2026-12-02",
+   "hasta": "2027-02-09",
+   "años": [
+    "2024"
+   ],
+   "ultima": {
+    "fecha": "2024-02-01",
+    "proveedor": "EMERGENCIAS CLINICAS SAS",
+    "monto": 4701568933.0,
+    "moneda": "COP",
+    "vence": "2027-01-10",
+    "objeto": "SUMINISTRO DE DISPOSITIVOS MÉDICO QUIRÚRGICOS E INSUMOS PARA PACIENTE CRÓNICO EN PROGRAMA DE HEMODIALISIS; DIALISIS PERITONEAL Y TERAPIAS DE REEMPLAZO RENAL LENTO CONTINUA COMO HEMOFILTRACIÓN; HEMODIAFILTRACION; PLASMAFERESIS Y HEMOPERFUSIÓN; O LAS QUE LLEGUEN A REQUERIRSE DE ESTE TIPO CON APOYO TEC",
+    "ref": "02 BS 0002 2024"
+   },
+   "historial": [
+    {
+     "fecha": "2024-02-01",
+     "proveedor": "EMERGENCIAS CLINICAS SAS",
+     "monto": 4701568933.0,
+     "vence": "2027-01-10"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.5462308&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-c35c5f345c",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Hospital Militar Central",
+   "lugar": "No Definido, Distrito Capital de Bogotá",
+   "productoId": "protesis_trauma",
+   "producto": "Prótesis y osteosíntesis",
+   "producto_en": "Orthopedic implants",
+   "base": "patron",
+   "confianza": "media",
+   "desde": "2026-12-02",
+   "hasta": "2027-02-28",
+   "años": [
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "ultima": {
+    "fecha": "2025-07-07",
+    "proveedor": "DISORTHO SAS",
+    "monto": 2880000000.0,
+    "moneda": "COP",
+    "vence": "2026-11-30",
+    "objeto": "SUMINISTRO DE MATERIAL DE OSTEOSÍNTESIS E INSUMOS QUIRÚRGICOS CON APOYO TECNOLÓGICO PARA EL HOSPITAL MILITAR CENTRAL VIGENCIA 2025 LOTE 2",
+    "ref": "130-2025"
+   },
+   "historial": [
+    {
+     "fecha": "2024-06-06",
+     "proveedor": "JOHNSON & JOHNSON MEDTECH COLOMBIA SAS",
+     "monto": 493600000.0,
+     "vence": "2025-05-31"
+    },
+    {
+     "fecha": "2024-06-11",
+     "proveedor": "W.LORENZ HOLDING S.A.S",
+     "monto": 65000000.0,
+     "vence": "2024-12-31"
+    },
+    {
+     "fecha": "2025-07-07",
+     "proveedor": "RP DENTAL SA",
+     "monto": 63600000.0,
+     "vence": "2025-12-31"
+    },
+    {
+     "fecha": "2025-07-07",
+     "proveedor": "Exel Medical",
+     "monto": 76000000.0,
+     "vence": "2026-12-15"
+    },
+    {
+     "fecha": "2025-07-07",
+     "proveedor": "JOHNSON & JOHNSON MEDTECH COLOMBIA SAS",
+     "monto": 310000000.0,
+     "vence": "2026-11-30"
+    },
+    {
+     "fecha": "2025-07-07",
+     "proveedor": "DISORTHO SAS",
+     "monto": 2880000000.0,
+     "vence": "2026-11-30"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.8087734&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-18a6af22ed",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "E.S.E. Hospital Universitario De Santander",
+   "lugar": "Bucaramanga, Santander",
+   "productoId": "descartables",
+   "producto": "Descartables (jeringas, agujas, guantes)",
+   "producto_en": "Disposables (syringes, needles, gloves)",
+   "base": "patron",
+   "confianza": "media",
+   "desde": "2026-12-02",
+   "hasta": "2027-03-01",
+   "años": [
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "ultima": {
+    "fecha": "2025-04-03",
+    "proveedor": "UT BIOSEGUROS HUS",
+    "monto": 2859845928.0,
+    "moneda": "COP",
+    "vence": "2025-12-31",
+    "objeto": "SUMINISTRO DE PAQUETES DESECHABLES QUIRURGICOS; BATAS QUIRÚRGICAS LARGAS DESECHABLES PARA RIESGO BIOLÓGICO CON PUÑO RESORTADO; GUANTES ESTERILES; GUANTES DE NITRILO Y GUANTES DESECHABLES PARA GARANTIZAR LA BIOSEGURIDAD DEL PERSONAL ASISTENCIAL DE LA ESE HOSPITAL UNIVERSITARIO DE SANTANDER",
+    "ref": "176-2025"
+   },
+   "historial": [
+    {
+     "fecha": "2023-06-21",
+     "proveedor": "DIAGNOSTIC MEDICAL S. A. S.",
+     "monto": 1874977328.0,
+     "vence": "2023-12-29"
+    },
+    {
+     "fecha": "2024-02-27",
+     "proveedor": "DIAGNOSTIC MEDICAL S. A. S.",
+     "monto": 1500000000.0,
+     "vence": "2024-04-30"
+    },
+    {
+     "fecha": "2024-05-10",
+     "proveedor": "SANTANDER MEDICAL GROUP",
+     "monto": 1287977407.0,
+     "vence": "2024-12-15"
+    },
+    {
+     "fecha": "2025-04-03",
+     "proveedor": "UT BIOSEGUROS HUS",
+     "monto": 2859845928.0,
+     "vence": "2025-12-31"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.7937795&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-ab476ceb65",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Subred Integrada De Servicios De Salud Norte E.S.E.. (Oficial)",
+   "lugar": "No Definido, Distrito Capital de Bogotá",
+   "productoId": "ris_pacs",
+   "producto": "Sistemas RIS/PACS",
+   "producto_en": "RIS/PACS systems",
+   "base": "vencimiento",
+   "confianza": "media",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-30",
+   "años": [
+    "2025"
+   ],
+   "ultima": {
+    "fecha": "2025-04-11",
+    "proveedor": "EDX TECNOLOGÍA EN SALUD S.A.S",
+    "monto": 1031744500.0,
+    "moneda": "COP",
+    "vence": "2026-12-31",
+    "objeto": "ARRENDAMIENTO DEL SISTEMA DE INFORMACIÓN RADIOLÓGICO (RIS) Y EL SISTEMA DE ALMACENAMIENTO Y DISTRIBUCIÓN DE IMAGEN DE ARCHIVOS DICOM (PACS) PARA EL SERVICIO DE IMÁGENES DIAGNOSTICAS DE LAS DIFERENTES UNIDADES DE SERVICIOS DE SALUD QUE CONFORMAN LA SUBRED INTEGRADA DE SERVICIOS DE SALUD NORTE E.S.E",
+    "ref": "CA BYS 019-2025"
+   },
+   "historial": [
+    {
+     "fecha": "2025-04-11",
+     "proveedor": "EDX TECNOLOGÍA EN SALUD S.A.S",
+     "monto": 1031744500.0,
+     "vence": "2026-12-31"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.7747870&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-cbf07985d5",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Hospital Militar Central",
+   "lugar": "No Definido, Distrito Capital de Bogotá",
+   "productoId": "mmq",
+   "producto": "Material médico-quirúrgico (varios)",
+   "producto_en": "Medical-surgical supplies (assorted)",
+   "base": "patron",
+   "confianza": "media",
+   "desde": "2026-12-02",
+   "hasta": "2027-02-03",
+   "años": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-11-19",
+    "proveedor": "MEDTRONIC COLOMBIA S.A. **",
+    "monto": 802000000.0,
+    "moneda": "COP",
+    "vence": "2026-11-30",
+    "objeto": "SUMINISTRO DE INSUMOS Y DISPOSITIVOS MÉDICO-QUIRÚRGICOS REQUERIDOS PARA GARANTIZAR LA ATENCIÓN INTEGRAL DE LOS PACIENTES MEDIANTE LA EJECUCIÓN DEL PROGRAMA QUIRÚRGICO DE LAS SALAS DE CIRUGÍA DE LA UNIDAD MÉDICO Y CLÍNICO QUIRÚRGICA DEL HOSPITAL MILITAR CENTRAL. (Lote 1; 3; 4; 5; 8; 10; 11; 12; 13; 1",
+    "ref": "304-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2026-08-14",
+     "proveedor": "GLS HEALTH & BIOTECHNOLOGY S.A.",
+     "monto": 55833333.0,
+     "vence": "2026-12-15"
+    },
+    {
+     "fecha": "2026-08-18",
+     "proveedor": "G BARCO SA",
+     "monto": 391666666.0,
+     "vence": "2026-11-30"
+    },
+    {
+     "fecha": "2026-08-18",
+     "proveedor": "MEDTRONIC COLOMBIA S.A. **",
+     "monto": 166666666.0,
+     "vence": "2026-12-15"
+    },
+    {
+     "fecha": "2026-08-18",
+     "proveedor": "Alcon",
+     "monto": 681666666.0,
+     "vence": "2026-12-15"
+    },
+    {
+     "fecha": "2026-08-22",
+     "proveedor": "KCI COLOMBIA SAS",
+     "monto": 560493076.0,
+     "vence": "2026-11-30"
+    },
+    {
+     "fecha": "2026-11-19",
+     "proveedor": "MEDTRONIC COLOMBIA S.A. **",
+     "monto": 802000000.0,
+     "vence": "2026-11-30"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11109017&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-1df32271fe",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Regional De Aseguramiento En Salud N°6",
+   "lugar": "Envigado, Antioquia",
+   "productoId": "mmq",
+   "producto": "Material médico-quirúrgico (varios)",
+   "producto_en": "Medical-surgical supplies (assorted)",
+   "base": "vencimiento",
+   "confianza": "media",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-30",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-07-14",
+    "proveedor": "CEMINSUMOS SAS",
+    "monto": 728476102.0,
+    "moneda": "COP",
+    "vence": "2026-12-31",
+    "objeto": "SUMINISTROS DE DISPOSITIVOS MÉDICOS; MATERIAL MÉDICO-QUIRÚRGICO; OTROS MATERIALES PARA LA PRESTACIÓN DE LOS SERVICIOS DE SALUD A LOS USUARIOS QUE HACEN PARTE DEL SUBSISTEMA DE SALUD DE LA POLICÍA NACIONAL; DE LA REGIONAL DE ASEGURAMIENTO EN SALUD N°6 - LOTES 2; 3; 5; 6; 8; 9; 10; 11; 16; 18; 19; 22;",
+    "ref": "65-8-20153-26"
+   },
+   "historial": [
+    {
+     "fecha": "2026-07-09",
+     "proveedor": "Intercomercial Medica",
+     "monto": 543723203.0,
+     "vence": "2026-11-30"
+    },
+    {
+     "fecha": "2026-07-14",
+     "proveedor": "AESTHETICS & MEDICAL SOLUTIONS S.A.S.",
+     "monto": 50992200.0,
+     "vence": "2026-11-30"
+    },
+    {
+     "fecha": "2026-07-14",
+     "proveedor": "CEMINSUMOS SAS",
+     "monto": 728476102.0,
+     "vence": "2026-12-31"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10255494&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-275a253859",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "E.S.E. Hospital Universitario De Santander",
+   "lugar": "Bucaramanga, Santander",
+   "productoId": "ecografo",
+   "producto": "Ecógrafos",
+   "producto_en": "Ultrasound scanners",
+   "base": "patron",
+   "confianza": "media",
+   "desde": "2026-12-02",
+   "hasta": "2027-02-15",
+   "años": [
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-04-24",
+    "proveedor": "G BARCO SA",
+    "monto": 672350000.0,
+    "moneda": "COP",
+    "vence": "2026-05-12",
+    "objeto": "ADQUISICIÓN; INSTALACIÓN Y PUESTA EN FUNCIONAMIENTO DE UN ECOCARDIÓGRAFO PARA EL SERVICIO DE CARDIOLOGÍA DE LA ESE HOSPITAL UNIVERSITARIO DE SANTANDER",
+    "ref": "334-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2024-12-06",
+     "proveedor": "Impulmedicos S.A.S",
+     "monto": 169259650.0,
+     "vence": "2025-01-27"
+    },
+    {
+     "fecha": "2025-03-14",
+     "proveedor": "Ajoveco SAS",
+     "monto": 243950000.0,
+     "vence": "2025-06-16"
+    },
+    {
+     "fecha": "2026-04-24",
+     "proveedor": "G BARCO SA",
+     "monto": 672350000.0,
+     "vence": "2026-05-12"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10231816&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-2ff43d17e0",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "E.S.E. Hospital Universitario San Jorge De Pereira",
+   "lugar": "Pereira, Risaralda",
+   "productoId": "protesis_trauma",
+   "producto": "Prótesis y osteosíntesis",
+   "producto_en": "Orthopedic implants",
+   "base": "vencimiento",
+   "confianza": "media",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-29",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-07-30",
+    "proveedor": "OSTEONORTE",
+    "monto": 525000000.0,
+    "moneda": "COP",
+    "vence": "2026-12-30",
+    "objeto": "SUMINISTRO DE MATERIALES DE OSTEOSÍNTESIS ESPECIALIZADOS PARA PROCEDIMIENTOS DE REEMPLAZOS ARTICULARES; QUE SON INDISPENSABLES PARA GARANTIZAR LA ATENCIÓN OPORTUNA E INTEGRAL DE LOS PACIENTES QUE REQUIEREN PROCEDIMIENTOS QUIRÚRGICOS EN EL SERVICIO DEL BLOQUE QUIRURGICO DE LA E.S.E HOSPITAL UNIVERSIT",
+    "ref": "312-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2026-07-30",
+     "proveedor": "OSTEONORTE",
+     "monto": 525000000.0,
+     "vence": "2026-12-30"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10601788&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-e610c22e97",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "E.S.E. Hospital Nuestra Señora De Las Mercedes Funza Del Municipio De Funza",
+   "lugar": "No Definido, Cundinamarca",
+   "productoId": "protesis_trauma",
+   "producto": "Prótesis y osteosíntesis",
+   "producto_en": "Orthopedic implants",
+   "base": "patron",
+   "confianza": "media",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-29",
+   "años": [
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-02-27",
+    "proveedor": "MEDCORE SAS",
+    "monto": 485000000.0,
+    "moneda": "COP",
+    "vence": "2026-07-31",
+    "objeto": "SUMINISTRO DE MATERIAL DE OSTEOSÍNTESIS; MATERIALES ESPECIALES CON DESTINO A LA E.S.E. HOSPITAL NUESTRA SEÑORA DE LAS MERCEDES DEL MUNICIPIO DE FUNZA.",
+    "ref": "261-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2025-02-13",
+     "proveedor": "MEDCORE SAS",
+     "monto": 420000000.0,
+     "vence": "2025-06-30"
+    },
+    {
+     "fecha": "2025-07-04",
+     "proveedor": "MEDCORE SAS",
+     "monto": 155000000.0,
+     "vence": "2025-09-03"
+    },
+    {
+     "fecha": "2025-09-04",
+     "proveedor": "MEDCORE SAS",
+     "monto": 170000000.0,
+     "vence": "2025-11-03"
+    },
+    {
+     "fecha": "2025-11-04",
+     "proveedor": "MEDCORE SAS",
+     "monto": 190000000.0,
+     "vence": "2025-12-31"
+    },
+    {
+     "fecha": "2026-01-07",
+     "proveedor": "MEDCORE SAS",
+     "monto": 180000000.0,
+     "vence": "2026-02-25"
+    },
+    {
+     "fecha": "2026-02-27",
+     "proveedor": "MEDCORE SAS",
+     "monto": 485000000.0,
+     "vence": "2026-07-31"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10074962&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-9b752e97ab",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "E.S.E. Hospital San Rafael De Caqueza",
+   "lugar": "Caqueza, Cundinamarca",
+   "productoId": "protesis_trauma",
+   "producto": "Prótesis y osteosíntesis",
+   "producto_en": "Orthopedic implants",
+   "base": "patron",
+   "confianza": "media",
+   "desde": "2026-12-02",
+   "hasta": "2027-02-05",
+   "años": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-01-06",
+    "proveedor": "INNOMED S.A",
+    "monto": 350000000.0,
+    "moneda": "COP",
+    "vence": "2026-12-31",
+    "objeto": "SUMINISTRO DE MATERIAL DE OSTEOSINTESIS PARA LA ESE HOSPITAL SAN RAFAEL DE CAQUEZA",
+    "ref": "CPS-406-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2023-01-18",
+     "proveedor": "DISORTHO SAS",
+     "monto": 135000000.0,
+     "vence": "2023-06-30"
+    },
+    {
+     "fecha": "2023-06-29",
+     "proveedor": "DISORTHO SAS",
+     "monto": 120000000.0,
+     "vence": "2023-10-08"
+    },
+    {
+     "fecha": "2024-01-03",
+     "proveedor": "GLORIA CONSTANZA RODRÍGUEZ ÁNGEL",
+     "monto": 125000000.0,
+     "vence": "2024-06-30"
+    },
+    {
+     "fecha": "2025-10-15",
+     "proveedor": "COMERCIALIZADORA FIJACION EXTERNA  SAS",
+     "monto": 100000000.0,
+     "vence": "2025-12-31"
+    },
+    {
+     "fecha": "2026-01-06",
+     "proveedor": "INNOMED S.A",
+     "monto": 350000000.0,
+     "vence": "2026-12-31"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.9383334&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-5d6ba52d74",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "E.S.E. Hospital Universitario Julio Mendez Barreneche",
+   "lugar": "Santa Marta, Magdalena",
+   "productoId": "protesis_trauma",
+   "producto": "Prótesis y osteosíntesis",
+   "producto_en": "Orthopedic implants",
+   "base": "patron",
+   "confianza": "media",
+   "desde": "2026-12-02",
+   "hasta": "2027-02-13",
+   "años": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-11-07",
+    "proveedor": "OSTEONORTE",
+    "monto": 350000000.0,
+    "moneda": "COP",
+    "vence": "2026-12-31",
+    "objeto": "SUMINISTRO DE MATERIAL DE OSTEOSÍNTESIS; IMPLANTES ORTOPÉDICOS Y DE COLUMNA; REEMPLAZOS ARTICULARES; MATERIAL BIOLÓGICO Y DISPOSITIVOS MÉDICO-QUIRÚRGICOS AFINES PARA LA E.S.E. HOSPITAL UNIVERSITARIO JULIO MÉNDEZ BARRENECHE",
+    "ref": "CDSC20260064"
+   },
+   "historial": [
+    {
+     "fecha": "2025-11-07",
+     "proveedor": "MEDQUIRURGICOS",
+     "monto": 200000000.0,
+     "vence": "2025-12-07"
+    },
+    {
+     "fecha": "2026-01-05",
+     "proveedor": "MEDQUIRURGICOS",
+     "monto": 795000000.0,
+     "vence": "2026-05-06"
+    },
+    {
+     "fecha": "2026-05-12",
+     "proveedor": "MEDQUIRURGICOS",
+     "monto": 795000000.0,
+     "vence": "2026-08-13"
+    },
+    {
+     "fecha": "2026-07-29",
+     "proveedor": "MEDQUIRURGICOS",
+     "monto": 760000000.0,
+     "vence": "2026-09-30"
+    },
+    {
+     "fecha": "2026-10-06",
+     "proveedor": "MEDQUIRURGICOS",
+     "monto": 280000000.0,
+     "vence": "2026-11-06"
+    },
+    {
+     "fecha": "2026-11-07",
+     "proveedor": "OSTEONORTE",
+     "monto": 350000000.0,
+     "vence": "2026-12-31"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11191956&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-7f0e1eca63",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Hospital Susana Lopez De Valencia",
+   "lugar": "Popayán, Cauca",
+   "productoId": "protesis_trauma",
+   "producto": "Prótesis y osteosíntesis",
+   "producto_en": "Orthopedic implants",
+   "base": "patron",
+   "confianza": "media",
+   "desde": "2026-12-02",
+   "hasta": "2027-02-01",
+   "años": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-10-23",
+    "proveedor": "MEDICAL HELP COLOMBIA SAS",
+    "monto": 330000000.0,
+    "moneda": "COP",
+    "vence": "2026-11-30",
+    "objeto": "SUMINISTRO DE MATERIAL DE OSTEOSÍNTESIS DE PRÓTESIS Y FIJADORES EXTERNOS PARA EL PROCESO QUIRÚRGICO DEL HOSPITAL SUSANA LÓPEZ DE VALENCIA E.S.E.",
+    "ref": "248-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2026-02-12",
+     "proveedor": "MEDICAL HELP COLOMBIA SAS",
+     "monto": 1110000000.0,
+     "vence": "2026-06-30"
+    },
+    {
+     "fecha": "2026-06-03",
+     "proveedor": "COMERCIALIZADORA FIJACION EXTERNA  SAS",
+     "monto": 437726250.0,
+     "vence": "2026-07-31"
+    },
+    {
+     "fecha": "2026-06-24",
+     "proveedor": "ORTHOSYSTEM S.A.S",
+     "monto": 950000000.0,
+     "vence": "2026-11-30"
+    },
+    {
+     "fecha": "2026-07-23",
+     "proveedor": "MEDICAL HELP COLOMBIA SAS",
+     "monto": 767000000.0,
+     "vence": "2026-10-22"
+    },
+    {
+     "fecha": "2026-09-23",
+     "proveedor": "COMERCIALIZADORA FIJACION EXTERNA  SAS",
+     "monto": 1100000000.0,
+     "vence": "2026-11-30"
+    },
+    {
+     "fecha": "2026-10-23",
+     "proveedor": "MEDICAL HELP COLOMBIA SAS",
+     "monto": 330000000.0,
+     "vence": "2026-11-30"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11107157&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-17dc8fcf76",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Empresa Social Del Estado Hospital San Rafael De Tunja",
+   "lugar": "Tunja, Boyacá",
+   "productoId": "esterilizador",
+   "producto": "Autoclaves y esterilizadores",
+   "producto_en": "Autoclaves and sterilizers",
+   "base": "vencimiento",
+   "confianza": "media",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-30",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-01-31",
+    "proveedor": "XINGMEDICAL SAS",
+    "monto": 313328190.0,
+    "moneda": "COP",
+    "vence": "2026-12-31",
+    "objeto": "SERVICIO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO; SUMINISTRO DE BOLSA DE REPUESTOS; REEMPLAZO DE COMPONENTES PERIFÉRICOS A LA CÁMARA DEL ESTERILIZADOR MARCA SHINVA DE LA E.S.E. HOSPITAL UNIVERSITARIO SAN RAFAEL DE TUNJA",
+    "ref": "368-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2026-01-31",
+     "proveedor": "XINGMEDICAL SAS",
+     "monto": 313328190.0,
+     "vence": "2026-12-31"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.9941269&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-1dc674bc5b",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "E.S.E.. Instituto De Salud De Bucaramanga",
+   "lugar": "No Definido, Santander",
+   "productoId": "mamografo",
+   "producto": "Mamógrafos",
+   "producto_en": "Mammography systems",
+   "base": "vencimiento",
+   "confianza": "media",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-30",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-06-01",
+    "proveedor": "RADIOLOGICA SAS",
+    "monto": 210000000.0,
+    "moneda": "COP",
+    "vence": "2026-12-31",
+    "objeto": "CONTRATAR LA PRESTACIÓN INTEGRAL DEL SERVICIO DE IMAGENOLOGÍA DIAGNÓSTICA PARA LA TOMA; PROCESAMIENTO; LECTURA; INTERPRETACIÓN; REPORTE Y ENTREGA DE RESULTADOS DE MAMOGRAFÍAS DE TAMIZAJE Y/O DIAGNÓSTICAS; MEDIANTE UNIDAD MÓVIL EXTRAMURAL DEBIDAMENTE HABILITADA; CON EQUIPO BIOMÉDICO; TALENTO HUMANO I",
+    "ref": "0627-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2026-06-01",
+     "proveedor": "RADIOLOGICA SAS",
+     "monto": 210000000.0,
+     "vence": "2026-12-31"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10342442&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-fd664442d0",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Instituto Nacional De Salud",
+   "lugar": "Bogotá, Distrito Capital de Bogotá",
+   "productoId": "reactivos",
+   "producto": "Reactivos de laboratorio",
+   "producto_en": "Lab reagents",
+   "base": "patron",
+   "confianza": "media",
+   "desde": "2026-12-02",
+   "hasta": "2027-02-17",
+   "años": [
+    "2022",
+    "2023",
+    "2024"
+   ],
+   "ultima": {
+    "fecha": "2024-11-06",
+    "proveedor": "PRODUCTOS ROCHE S.A.",
+    "monto": 201292279.0,
+    "moneda": "COP",
+    "vence": "2024-12-10",
+    "objeto": "Suministro de reactivos para asegurar la reproducibilidad de los procedimientos de los ensayos de laboratorio estandarizado y validado para los diferentes proyectos de eventos de interés en Salud Pública.",
+    "ref": "INS-CDE-335-2024"
+   },
+   "historial": [
+    {
+     "fecha": "2022-09-09",
+     "proveedor": "BECTON DICKINSON DE COLOMBIA LTDA",
+     "monto": 110745257.0,
+     "vence": "2022-12-09"
+    },
+    {
+     "fecha": "2023-11-01",
+     "proveedor": "PURIFICACION Y ANALISIS DE FLUIDOS S.A.S",
+     "monto": 68338911.0,
+     "vence": "2023-12-15"
+    },
+    {
+     "fecha": "2024-11-06",
+     "proveedor": "PRODUCTOS ROCHE S.A.",
+     "monto": 201292279.0,
+     "vence": "2024-12-10"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.6962867&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-6c86a5430d",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "id": "pred-adj-co-candelaria-11227007-caribe-osteosintesis",
+   "pais": "co",
+   "comprador": "E.S.E. Hospital La Candelaria",
+   "lugar": "Magdalena (El Banco)",
+   "productoId": "traumatologia",
+   "producto": "Suministro de material de osteosíntesis para la E.S.E. Hospital La Candelaria",
+   "producto_en": "Supply of osteosynthesis material for E.S.E. Hospital La Candelaria",
+   "rubro": "traumatologia",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-23",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-11-24",
+    "proveedor": "Suministros y Servicios Especializados del Caribe S.A.S.",
+    "monto": 50000000,
+    "moneda": "COP",
+    "vence": "2026-12-24",
+    "objeto": "Suministro de material de osteosíntesis para la E.S.E. Hospital La Candelaria",
+    "ref": "Proceso de contratación CO1.BDOS.11227007",
+    "marca": null
+   },
+   "historial": [
+    {
+     "fecha": "2026-11-24",
+     "proveedor": "Suministros y Servicios Especializados del Caribe S.A.S.",
+     "monto": 50000000
+    }
+   ],
+   "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json",
+   "adjudicacionId": "co-candelaria-11227007-caribe-osteosintesis",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-adj-co-honda-11215021-traumasur-osteosintesis",
+   "pais": "co",
+   "comprador": "Hospital San Juan de Dios de Honda ESE",
+   "lugar": "Tolima (Honda)",
+   "productoId": "traumatologia",
+   "producto": "Suministro de material de osteosíntesis para cirugías de ortopedia de mediana complejidad en miembro superior e inferior, en consignación según necesidad",
+   "producto_en": "Supply of osteosynthesis material for medium-complexity orthopedic surgery of the upper and lower limbs, on an as-needed consignment basis",
+   "rubro": "traumatologia",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-30",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-11-20",
+    "proveedor": "Traumasur",
+    "monto": 517000000,
+    "moneda": "COP",
+    "vence": "2026-12-31",
+    "objeto": "Suministro de material de osteosíntesis para cirugías de ortopedia de mediana complejidad en miembro superior e inferior, en consignación según necesidad",
+    "ref": "Proceso de contratación CO1.BDOS.11215021 (contrato 000654-2026)",
+    "marca": null
+   },
+   "historial": [
+    {
+     "fecha": "2026-11-20",
+     "proveedor": "Traumasur",
+     "monto": 517000000
+    }
+   ],
+   "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json",
+   "adjudicacionId": "co-honda-11215021-traumasur-osteosintesis",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-adj-co-sta-isabel-11179268-winmedik-desfibriladores",
+   "pais": "co",
+   "comprador": "E.S.E. Hospital Santa Isabel",
+   "lugar": "Antioquia (San Pedro de los Milagros)",
+   "productoId": "cardiovascular",
+   "producto": "Suministro de equipamiento biomédico y mobiliario hospitalario: dos desfibriladores, un succionador portátil y un carro de paro",
+   "producto_en": "Supply of biomedical equipment and hospital furniture: two defibrillators, a portable suction unit and a crash cart",
+   "rubro": "cardiovascular",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-10",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-11-13",
+    "proveedor": "Winmedik SAS",
+    "monto": 48987540,
+    "moneda": "COP",
+    "vence": "2026-12-11",
+    "objeto": "Suministro de equipamiento biomédico y mobiliario hospitalario: dos desfibriladores, un succionador portátil y un carro de paro",
+    "ref": "Proceso de contratación CO1.BDOS.11179268 (contrato CS-23-2026)",
+    "marca": null
+   },
+   "historial": [
+    {
+     "fecha": "2026-11-13",
+     "proveedor": "Winmedik SAS",
+     "monto": 48987540
+    }
+   ],
+   "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json",
+   "adjudicacionId": "co-sta-isabel-11179268-winmedik-desfibriladores",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-adj-co-huis-11148237-atx-acelerador-lineal",
+   "pais": "co",
+   "comprador": "E.S.E. Hospital Universitario de Santander",
+   "lugar": "Santander",
+   "productoId": "oncologia",
+   "producto": "Mantenimiento preventivo y correctivo del acelerador lineal Siemens Mevatron del hospital",
+   "producto_en": "Preventive and corrective maintenance of the hospital's Siemens Mevatron linear accelerator",
+   "rubro": "oncologia",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-30",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-11-09",
+    "proveedor": "ATX Alta Tecnologia Electronica SAS",
+    "monto": 83379500,
+    "moneda": "COP",
+    "vence": "2026-12-31",
+    "objeto": "Mantenimiento preventivo y correctivo del acelerador lineal Siemens Mevatron del hospital",
+    "ref": "Proceso de contratación CO1.BDOS.11148237",
+    "marca": null
+   },
+   "historial": [
+    {
+     "fecha": "2026-11-09",
+     "proveedor": "ATX Alta Tecnologia Electronica SAS",
+     "monto": 83379500
+    }
+   ],
+   "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json",
+   "adjudicacionId": "co-huis-11148237-atx-acelerador-lineal",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-adj-co-sena-bolivar-11025715-centro-radio-oncologico-caribe",
+   "pais": "co",
+   "comprador": "SENA Regional Bolívar",
+   "lugar": "Bolívar (Cartagena)",
+   "productoId": "oncologia",
+   "producto": "Servicio de salud integral en oncología (consultas especializadas, radioterapias, braquiterapias, quimioterapias y cuidados paliativos) para afiliados al Servicio Médico Asistencial del SENA Regional Bolívar",
+   "producto_en": "Comprehensive oncology health service (specialist consultations, radiotherapy, brachytherapy, chemotherapy and palliative care) for members of SENA Regional Bolívar's medical assistance service",
+   "rubro": "oncologia",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-30",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-11-05",
+    "proveedor": "Centro Radio Oncológico del Caribe SAS",
+    "monto": 30000000,
+    "moneda": "COP",
+    "vence": "2026-12-31",
+    "objeto": "Servicio de salud integral en oncología (consultas especializadas, radioterapias, braquiterapias, quimioterapias y cuidados paliativos) para afiliados al Servicio Médico Asistencial del SENA Regional Bolívar",
+    "ref": "Proceso de contratación CO1.BDOS.11025715",
+    "marca": null
+   },
+   "historial": [
+    {
+     "fecha": "2026-11-05",
+     "proveedor": "Centro Radio Oncológico del Caribe SAS",
+     "monto": 30000000
+    }
+   ],
+   "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json",
+   "adjudicacionId": "co-sena-bolivar-11025715-centro-radio-oncologico-caribe",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-adj-co-rases8-10701869-medipohds-oncologiaintegral",
+   "pais": "co",
+   "comprador": "Regional de Aseguramiento en Salud N° 8 (Policía Nacional)",
+   "lugar": "Atlántico (Soledad)",
+   "productoId": "oncologia",
+   "producto": "Prestación integral de servicios de salud para la atención oncológica: detección temprana, diagnóstico, tratamiento y rehabilitación, administración de quimioterapia, radioterapia y medicamentos oncológicos ambulatorios",
+   "producto_en": "Comprehensive oncology health services: early detection, diagnosis, treatment and rehabilitation, chemotherapy administration, radiotherapy, and outpatient oncology medicines",
+   "rubro": "oncologia",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-30",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-10-09",
+    "proveedor": "UT MEDIPOHDS, Radio Oncológico del Caribe y Cardiocentro Pediátrico",
+    "monto": 300000000,
+    "moneda": "COP",
+    "vence": "2026-12-31",
+    "objeto": "Prestación integral de servicios de salud para la atención oncológica: detección temprana, diagnóstico, tratamiento y rehabilitación, administración de quimioterapia, radioterapia y medicamentos oncológicos ambulatorios",
+    "ref": "Proceso de contratación CO1.BDOS.10701869",
+    "marca": null
+   },
+   "historial": [
+    {
+     "fecha": "2026-10-09",
+     "proveedor": "UT MEDIPOHDS, Radio Oncológico del Caribe y Cardiocentro Pediátrico",
+     "monto": 300000000
+    }
+   ],
+   "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json",
+   "adjudicacionId": "co-rases8-10701869-medipohds-oncologiaintegral",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-adj-co-rases8-10735340-napoleonfranco-oncologiapediatrica",
+   "pais": "co",
+   "comprador": "Regional de Aseguramiento en Salud N° 8 (Policía Nacional)",
+   "lugar": "Atlántico (Soledad)",
+   "productoId": "oncologia",
+   "producto": "Prestación de servicios de salud pediátricos y oncológicos, incluyendo consulta externa, hospitalización, urgencias, procedimientos ambulatorios, quimioterapias y dispensación de medicamentos e insumos intrahospitalarios",
+   "producto_en": "Provision of pediatric and oncology health services, including outpatient consultation, hospitalization, emergency care, outpatient procedures, chemotherapy and in-hospital medicine/supply dispensing",
+   "rubro": "oncologia",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-30",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-09-24",
+    "proveedor": "Fundación Hospital Infantil Napoleón Franco Pareja",
+    "monto": 262500000,
+    "moneda": "COP",
+    "vence": "2026-12-31",
+    "objeto": "Prestación de servicios de salud pediátricos y oncológicos, incluyendo consulta externa, hospitalización, urgencias, procedimientos ambulatorios, quimioterapias y dispensación de medicamentos e insumos intrahospitalarios",
+    "ref": "Proceso de contratación CO1.BDOS.10735340",
+    "marca": null
+   },
+   "historial": [
+    {
+     "fecha": "2026-09-24",
+     "proveedor": "Fundación Hospital Infantil Napoleón Franco Pareja",
+     "monto": 262500000
+    }
+   ],
+   "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json",
+   "adjudicacionId": "co-rases8-10735340-napoleonfranco-oncologiapediatrica",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-adj-co-uniatlantico-10537733-osteonorte-osteosintesis",
+   "pais": "co",
+   "comprador": "Universidad del Atlántico (unidad de salud)",
+   "lugar": "Atlántico (Puerto Colombia)",
+   "productoId": "traumatologia",
+   "producto": "Suministro integral de dispositivos médico quirúrgicos y materiales de osteosíntesis para los usuarios afiliados a la unidad de salud",
+   "producto_en": "Comprehensive supply of medical-surgical devices and osteosynthesis materials for the health unit's affiliated users",
+   "rubro": "traumatologia",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-30",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-08-19",
+    "proveedor": "Osteonorte",
+    "monto": 200000000,
+    "moneda": "COP",
+    "vence": "2026-12-31",
+    "objeto": "Suministro integral de dispositivos médico quirúrgicos y materiales de osteosíntesis para los usuarios afiliados a la unidad de salud",
+    "ref": "Proceso de contratación CO1.BDOS.10537733",
+    "marca": null
+   },
+   "historial": [
+    {
+     "fecha": "2026-08-19",
+     "proveedor": "Osteonorte",
+     "monto": 200000000
+    }
+   ],
+   "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json",
+   "adjudicacionId": "co-uniatlantico-10537733-osteonorte-osteosintesis",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-adj-co-subred-centro-oriente-10574798-hospiclinic-osteosintesis",
+   "pais": "co",
+   "comprador": "Subred Integrada de Servicios de Salud Centro Oriente E.S.E.",
+   "lugar": "Bogotá D.C.",
+   "productoId": "traumatologia",
+   "producto": "Suministro de material de osteosíntesis para la atención de los usuarios de la Subred",
+   "producto_en": "Supply of osteosynthesis material for the Subred's patients",
+   "rubro": "traumatologia",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-02-09",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-07-31",
+    "proveedor": "Hospiclinic de Colombia S.A.S",
+    "monto": 3761538091,
+    "moneda": "COP",
+    "vence": "2027-01-10",
+    "objeto": "Suministro de material de osteosíntesis para la atención de los usuarios de la Subred",
+    "ref": "Proceso de contratación CO1.BDOS.10574798 (contrato 02 BS 0076 2026)",
+    "marca": null
+   },
+   "historial": [
+    {
+     "fecha": "2026-07-31",
+     "proveedor": "Hospiclinic de Colombia S.A.S",
+     "monto": 3761538091
+    }
+   ],
+   "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json",
+   "adjudicacionId": "co-subred-centro-oriente-10574798-hospiclinic-osteosintesis",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-adj-co-subred-centro-oriente-10574798-sbo-group-osteosintesis",
+   "pais": "co",
+   "comprador": "Subred Integrada de Servicios de Salud Centro Oriente E.S.E.",
+   "lugar": "Bogotá D.C.",
+   "productoId": "traumatologia",
+   "producto": "Suministro de material de osteosíntesis para la atención de los usuarios de la Subred",
+   "producto_en": "Supply of osteosynthesis material for the Subred's patients",
+   "rubro": "traumatologia",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-02-09",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-07-31",
+    "proveedor": "SBO Group SAS",
+    "monto": 208094719,
+    "moneda": "COP",
+    "vence": "2027-01-10",
+    "objeto": "Suministro de material de osteosíntesis para la atención de los usuarios de la Subred",
+    "ref": "Proceso de contratación CO1.BDOS.10574798 (contrato 02 BS 0077 2026)",
+    "marca": null
+   },
+   "historial": [
+    {
+     "fecha": "2026-07-31",
+     "proveedor": "SBO Group SAS",
+     "monto": 208094719
+    }
+   ],
+   "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json",
+   "adjudicacionId": "co-subred-centro-oriente-10574798-sbo-group-osteosintesis",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-adj-co-dispmedellin-10151365-hualo-osteosintesis",
+   "pais": "co",
+   "comprador": "Dispensario Médico de Medellín (Fuerzas Militares)",
+   "lugar": "Antioquia (Medellín)",
+   "productoId": "traumatologia",
+   "producto": "Suministro de material de osteosíntesis para los usuarios y beneficiarios del subsistema de salud de las Fuerzas Militares, vigencia 2026",
+   "producto_en": "Supply of osteosynthesis material for Armed Forces health-subsystem users, 2026 term",
+   "rubro": "traumatologia",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-14",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-04-27",
+    "proveedor": "Hualo y Compañía Limitada",
+    "monto": 75000000,
+    "moneda": "COP",
+    "vence": "2026-12-15",
+    "objeto": "Suministro de material de osteosíntesis para los usuarios y beneficiarios del subsistema de salud de las Fuerzas Militares, vigencia 2026",
+    "ref": "Proceso de contratación CO1.BDOS.10151365",
+    "marca": null
+   },
+   "historial": [
+    {
+     "fecha": "2026-04-27",
+     "proveedor": "Hualo y Compañía Limitada",
+     "monto": 75000000
+    }
+   ],
+   "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json",
+   "adjudicacionId": "co-dispmedellin-10151365-hualo-osteosintesis",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-adj-co-orinoquia-10122105-oritech-osteosintesis",
+   "pais": "co",
+   "comprador": "Hospital Regional de la Orinoquia E.S.E.",
+   "lugar": "Casanare (Yopal)",
+   "productoId": "traumatologia",
+   "producto": "Suministro de material de osteosíntesis, injertos óseos y dispositivos médico quirúrgicos para las especialidades de ortopedia y traumatología",
+   "producto_en": "Supply of osteosynthesis material, bone grafts and medical-surgical devices for the orthopedics and traumatology specialties",
+   "rubro": "traumatologia",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-06",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-04-06",
+    "proveedor": "Oritech SAS",
+    "monto": 4524124620,
+    "moneda": "COP",
+    "vence": "2026-12-07",
+    "objeto": "Suministro de material de osteosíntesis, injertos óseos y dispositivos médico quirúrgicos para las especialidades de ortopedia y traumatología",
+    "ref": "Proceso de contratación CO1.BDOS.10122105",
+    "marca": null
+   },
+   "historial": [
+    {
+     "fecha": "2026-04-06",
+     "proveedor": "Oritech SAS",
+     "monto": 4524124620
+    }
+   ],
+   "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json",
+   "adjudicacionId": "co-orinoquia-10122105-oritech-osteosintesis",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-adj-co-sofiacaldas-9363198-stjude-cardioritmo",
+   "pais": "co",
+   "comprador": "Hospital Departamental Universitario Santa Sofía de Caldas",
+   "lugar": "Caldas (Manizales)",
+   "productoId": "cardiovascular",
+   "producto": "Consignación de material médico quirúrgico en las líneas de cardioritmo, hemodinamia, vascular periférico y electrofisiología",
+   "producto_en": "Consignment supply of medical-surgical material in the cardiac rhythm management, hemodynamics, peripheral vascular and electrophysiology lines",
+   "rubro": "cardiovascular",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-30",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-02-09",
+    "proveedor": "St. Jude Medical Colombia Ltda. (Abbott)",
+    "monto": 1730000000,
+    "moneda": "COP",
+    "vence": "2026-12-31",
+    "objeto": "Consignación de material médico quirúrgico en las líneas de cardioritmo, hemodinamia, vascular periférico y electrofisiología",
+    "ref": "Proceso de contratación CO1.BDOS.9363198",
+    "marca": null
+   },
+   "historial": [
+    {
+     "fecha": "2026-02-09",
+     "proveedor": "St. Jude Medical Colombia Ltda. (Abbott)",
+     "monto": 1730000000
+    }
+   ],
+   "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json",
+   "adjudicacionId": "co-sofiacaldas-9363198-stjude-cardioritmo",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-adj-co-sofiacaldas-9468401-bostonscientific-cardioritmo",
+   "pais": "co",
+   "comprador": "Hospital Departamental Universitario Santa Sofía de Caldas",
+   "lugar": "Caldas (Manizales)",
+   "productoId": "cardiovascular",
+   "producto": "Consignación de material médico quirúrgico en las líneas de cardioritmo, hemodinamia, vascular periférico y electrofisiología",
+   "producto_en": "Consignment supply of medical-surgical material in the cardiac rhythm management, hemodynamics, peripheral vascular and electrophysiology lines",
+   "rubro": "cardiovascular",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-30",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-01-23",
+    "proveedor": "Boston Scientific Colombia Ltda",
+    "monto": 375000000,
+    "moneda": "COP",
+    "vence": "2026-12-31",
+    "objeto": "Consignación de material médico quirúrgico en las líneas de cardioritmo, hemodinamia, vascular periférico y electrofisiología",
+    "ref": "Proceso de contratación CO1.BDOS.9468401",
+    "marca": null
+   },
+   "historial": [
+    {
+     "fecha": "2026-01-23",
+     "proveedor": "Boston Scientific Colombia Ltda",
+     "monto": 375000000
+    }
+   ],
+   "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json",
+   "adjudicacionId": "co-sofiacaldas-9468401-bostonscientific-cardioritmo",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-adj-co-magdalenamedio-9393734-lh-osteosintesis",
+   "pais": "co",
+   "comprador": "E.S.E. Hospital Regional del Magdalena Medio",
+   "lugar": "Santander (Barrancabermeja)",
+   "productoId": "traumatologia",
+   "producto": "Depósito en calidad de compra de material de osteosíntesis para la especialidad de ortopedia",
+   "producto_en": "Deposit-purchase arrangement for osteosynthesis material for the orthopedics specialty",
+   "rubro": "traumatologia",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-26",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-01-08",
+    "proveedor": "LH S.A.S",
+    "monto": 240000000,
+    "moneda": "COP",
+    "vence": "2026-12-27",
+    "objeto": "Depósito en calidad de compra de material de osteosíntesis para la especialidad de ortopedia",
+    "ref": "Proceso de contratación CO1.BDOS.9393734",
+    "marca": null
+   },
+   "historial": [
+    {
+     "fecha": "2026-01-08",
+     "proveedor": "LH S.A.S",
+     "monto": 240000000
+    }
+   ],
+   "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json",
+   "adjudicacionId": "co-magdalenamedio-9393734-lh-osteosintesis",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-adj-co-caqueza-9368185-innomed-osteosintesis",
+   "pais": "co",
+   "comprador": "E.S.E. Hospital San Rafael de Cáqueza",
+   "lugar": "Cundinamarca (Cáqueza)",
+   "productoId": "traumatologia",
+   "producto": "Suministro de material de osteosíntesis para la E.S.E. Hospital San Rafael de Cáqueza",
+   "producto_en": "Supply of osteosynthesis material for E.S.E. Hospital San Rafael de Cáqueza",
+   "rubro": "traumatologia",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-30",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-01-06",
+    "proveedor": "Innomed S.A",
+    "monto": 350000000,
+    "moneda": "COP",
+    "vence": "2026-12-31",
+    "objeto": "Suministro de material de osteosíntesis para la E.S.E. Hospital San Rafael de Cáqueza",
+    "ref": "Proceso de contratación CO1.BDOS.9368185",
+    "marca": null
+   },
+   "historial": [
+    {
+     "fecha": "2026-01-06",
+     "proveedor": "Innomed S.A",
+     "monto": 350000000
+    }
+   ],
+   "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json",
+   "adjudicacionId": "co-caqueza-9368185-innomed-osteosintesis",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-adj-co-manuel-uribe-angel-8526160-general-medica-angiografos",
+   "pais": "co",
+   "comprador": "ESE Hospital Manuel Uribe Ángel",
+   "lugar": "Antioquia",
+   "productoId": "cardiovascular",
+   "producto": "Adquisición de 2 angiógrafos Philips Azurion 7 C20 (release 3.x): uno para procedimientos cardiovasculares y uno para neurovasculares",
+   "producto_en": "Acquisition of 2 Philips Azurion 7 C20 angiography systems (release 3.x): one for cardiovascular procedures and one for neurovascular procedures",
+   "rubro": "cardiovascular",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-02",
+   "hasta": "2027-01-27",
+   "años": [
+    "2025"
+   ],
+   "ultima": {
+    "fecha": "2025-09-30",
+    "proveedor": "General Médica de Colombia S.A.S",
+    "monto": 8795052000,
+    "moneda": "COP",
+    "vence": "2026-12-28",
+    "objeto": "Adquisición de 2 angiógrafos Philips Azurion 7 C20 (release 3.x): uno para procedimientos cardiovasculares y uno para neurovasculares",
+    "ref": "Proceso de contratación CO1.BDOS.8526160 (contrato AF-368-2025)",
+    "marca": null
+   },
+   "historial": [
+    {
+     "fecha": "2025-09-30",
+     "proveedor": "General Médica de Colombia S.A.S",
+     "monto": 8795052000
+    }
+   ],
+   "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json",
+   "adjudicacionId": "co-manuel-uribe-angel-8526160-general-medica-angiografos",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "pais": "co",
+   "comprador": "Hospital Federico Lleras Acosta De Ibague Tolima - Empresa Social Del Estado",
+   "lugar": "Ibagué, Tolima",
+   "productoId": "protesis_trauma",
+   "producto": "Prótesis y osteosíntesis",
+   "producto_en": "Orthopedic implants",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-05",
+   "hasta": "2027-03-05",
+   "años": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-06-03",
+    "proveedor": "TRAUMASUR",
+    "monto": 1300000000.0,
+    "moneda": "COP",
+    "vence": "2027-02-03",
+    "objeto": "CONTRATAR EL SUMINISTRO DE MATERIAL DE OSTEOSÍNTESIS REQUERIDO PARA LA ESPECIALIDAD DE NEUROCIRUGIA; EN VIRTUD DEL CONTRATO DE COMODATO SUSCRITO CON TRAUMASUR TIENDA DE LA SALUD S.A.S. Y EL HOSPITAL FEDERICO LLERAS ACOSTA",
+    "ref": "2026-0388"
+   },
+   "historial": [
+    {
+     "fecha": "2024-06-11",
+     "proveedor": "TRAUMASUR",
+     "monto": 6096236000.0,
+     "vence": "2025-01-11"
+    },
+    {
+     "fecha": "2025-05-07",
+     "proveedor": "TRAUMASUR",
+     "monto": 450000000.0,
+     "vence": "2025-06-07"
+    },
+    {
+     "fecha": "2025-05-08",
+     "proveedor": "TRAUMASUR",
+     "monto": 1800000000.0,
+     "vence": "2026-04-08"
+    },
+    {
+     "fecha": "2025-06-09",
+     "proveedor": "Union temporal Osteo Salud",
+     "monto": 3000000000.0,
+     "vence": "2026-04-15"
+    },
+    {
+     "fecha": "2026-05-05",
+     "proveedor": "TRAUMASUR",
+     "monto": 3000000000.0,
+     "vence": "2027-02-04"
+    },
+    {
+     "fecha": "2026-06-03",
+     "proveedor": "TRAUMASUR",
+     "monto": 1300000000.0,
+     "vence": "2027-02-03"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10341930&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-e72401a616",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Hospital Susana Lopez De Valencia",
+   "lugar": "Popayán, Cauca",
+   "productoId": "bomba_infusion",
+   "producto": "Bombas de infusión",
+   "producto_en": "Infusion pumps",
+   "base": "patron",
+   "confianza": "media",
+   "desde": "2026-12-08",
+   "hasta": "2027-03-08",
+   "años": [
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-07-08",
+    "proveedor": "JOSE ANTONIO ERASO RIVAS",
+    "monto": 1200000000.0,
+    "moneda": "COP",
+    "vence": "2026-09-15",
+    "objeto": "SUMINISTRO DE DISPOSITIVOS MÉDICOS COMO AGUJA PARA ANESTESIA ESPINAL; CÁNULAS; CATÉTER; CONECTOR; EQUIPOS PARA BOMBAS DE INFUSIÓN; EQUIPO PERFUSORES; EQUIPO TRANSFUSIÓN; JERINGAS PARA PERFUSOR; ENTRE OTROS; PARA EL HOSPITAL SUSANA LÓPEZ DE VALENCIA E.S.E.",
+    "ref": "197-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2024-03-01",
+     "proveedor": "BBraun Medical SA",
+     "monto": 180000000.0,
+     "vence": "2024-03-29"
+    },
+    {
+     "fecha": "2025-03-06",
+     "proveedor": "JOSE ANTONIO ERASO RIVAS",
+     "monto": 325000000.0,
+     "vence": "2025-04-10"
+    },
+    {
+     "fecha": "2025-10-10",
+     "proveedor": "JOSE ANTONIO ERASO RIVAS",
+     "monto": 355875000.0,
+     "vence": "2025-11-14"
+    },
+    {
+     "fecha": "2026-02-04",
+     "proveedor": "JOSE ANTONIO ERASO RIVAS",
+     "monto": 2985000000.0,
+     "vence": "2026-05-29"
+    },
+    {
+     "fecha": "2026-07-08",
+     "proveedor": "JOSE ANTONIO ERASO RIVAS",
+     "monto": 1200000000.0,
+     "vence": "2026-09-15"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10462209&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-277a1cdf65",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "id": "pred-adj-co-fllera-ibague-11042284-abbott-hemodinamia",
+   "pais": "co",
+   "comprador": "Hospital Federico Lleras Acosta de Ibagué E.S.E.",
+   "lugar": "Tolima (Ibagué)",
+   "productoId": "cardiovascular",
+   "producto": "Suministro de dispositivos médicos especializados para la atención de pacientes en los servicios de hemodinamia, neurointervencionismo y radiología intervencionista",
+   "producto_en": "Supply of specialized medical devices for patient care in the hemodynamics, neurointervention and interventional radiology services",
+   "rubro": "cardiovascular",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-17",
+   "hasta": "2027-04-16",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-11-05",
+    "proveedor": "Abbott Laboratories de Colombia S.A.S",
+    "monto": 150000000,
+    "moneda": "COP",
+    "vence": "2027-03-17",
+    "objeto": "Suministro de dispositivos médicos especializados para la atención de pacientes en los servicios de hemodinamia, neurointervencionismo y radiología intervencionista",
+    "ref": "Proceso de contratación CO1.BDOS.11042284 (contrato 2026-0700)",
+    "marca": null
+   },
+   "historial": [
+    {
+     "fecha": "2026-11-05",
+     "proveedor": "Abbott Laboratories de Colombia S.A.S",
+     "monto": 150000000
+    }
+   ],
+   "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json",
+   "adjudicacionId": "co-fllera-ibague-11042284-abbott-hemodinamia",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "pais": "co",
+   "comprador": "Hospital De Aguazul Juan Hernando Urrego E.S.E.",
+   "lugar": "Aguazul, Casanare",
+   "productoId": "mmq",
+   "producto": "Material médico-quirúrgico (varios)",
+   "producto_en": "Medical-surgical supplies (assorted)",
+   "base": "patron",
+   "confianza": "media",
+   "desde": "2026-12-27",
+   "hasta": "2027-03-27",
+   "años": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-11-13",
+    "proveedor": "GLOBALFARMA SAS",
+    "monto": 400000000.0,
+    "moneda": "COP",
+    "vence": "2026-12-18",
+    "objeto": "SUMINISTRAR DISPOSITIVOS MÉDICOS; MATERIALES E INSUMOS MÉDICO QUIRÚRGICOS REQUERIDOS EN LA ATENCIÓN DE LOS SERVICIOS PRESTADOS EN LAS ÁREAS DE URGENCIAS; INTERNACIÓN; CONSULTA EXTERNA Y APOYO DIAGNÓSTICO Y TERAPÉUTICO DEL HOSPITAL DE AGUAZUL JUAN HERNANDO URREGO E.S.E",
+    "ref": "622-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2025-06-05",
+     "proveedor": "AOMANTENIMIENTOHOSPITALARIOYBIOMEDICOSSAS",
+     "monto": 50182650.0,
+     "vence": "2025-06-23"
+    },
+    {
+     "fecha": "2025-06-24",
+     "proveedor": "AOMANTENIMIENTOHOSPITALARIOYBIOMEDICOSSAS",
+     "monto": 93397210.0,
+     "vence": "2025-07-24"
+    },
+    {
+     "fecha": "2025-10-16",
+     "proveedor": "GLOBALFARMA SAS",
+     "monto": 540000000.0,
+     "vence": "2026-01-15"
+    },
+    {
+     "fecha": "2026-03-02",
+     "proveedor": "GLOBALFARMA SAS",
+     "monto": 500000000.0,
+     "vence": "2026-06-02"
+    },
+    {
+     "fecha": "2026-07-27",
+     "proveedor": "GLOBALFARMA SAS",
+     "monto": 200000000.0,
+     "vence": "2026-10-04"
+    },
+    {
+     "fecha": "2026-11-13",
+     "proveedor": "GLOBALFARMA SAS",
+     "monto": 400000000.0,
+     "vence": "2026-12-18"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11222170&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-8fb1885b0e",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Hospital Departamental Universitario Santa Sofia De Caldas",
+   "lugar": "Manizales, Caldas",
+   "productoId": "protesis_trauma",
+   "producto": "Prótesis y osteosíntesis",
+   "producto_en": "Orthopedic implants",
+   "base": "patron",
+   "confianza": "media",
+   "desde": "2026-12-29",
+   "hasta": "2027-03-29",
+   "años": [
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "ultima": {
+    "fecha": "2025-02-18",
+    "proveedor": "MEDICAL SURGICAL SAS",
+    "monto": 3600000000.0,
+    "moneda": "COP",
+    "vence": "2025-12-31",
+    "objeto": "CONSIGNACION DE MATERIAL DE OSTEOSINTESIS",
+    "ref": "0285-2025"
+   },
+   "historial": [
+    {
+     "fecha": "2024-01-05",
+     "proveedor": "IMPLANTES Y SISTEMAS ORTOPÉDICOS S.A.",
+     "monto": 500000000.0,
+     "vence": "2024-12-31"
+    },
+    {
+     "fecha": "2024-01-23",
+     "proveedor": "MEDIREX BIC SAS",
+     "monto": 140000000.0,
+     "vence": "2024-12-31"
+    },
+    {
+     "fecha": "2024-04-23",
+     "proveedor": "DISORTHO SAS",
+     "monto": 200000000.0,
+     "vence": "2024-12-31"
+    },
+    {
+     "fecha": "2025-01-07",
+     "proveedor": "MEDICAL SURGICAL SAS",
+     "monto": 314751901.0,
+     "vence": "2025-02-01"
+    },
+    {
+     "fecha": "2025-02-14",
+     "proveedor": "INNOVASALUD EJE",
+     "monto": 1125000000.0,
+     "vence": "2025-12-31"
+    },
+    {
+     "fecha": "2025-02-18",
+     "proveedor": "MEDICAL SURGICAL SAS",
+     "monto": 3600000000.0,
+     "vence": "2025-12-31"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.7612844&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-410e90892c",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Empresa Social Del Estado Hospital San Rafael De Tunja",
+   "lugar": "Tunja, Boyacá",
+   "productoId": "mmq",
+   "producto": "Material médico-quirúrgico (varios)",
+   "producto_en": "Medical-surgical supplies (assorted)",
+   "base": "patron",
+   "confianza": "media",
+   "desde": "2027-01-01",
+   "hasta": "2027-04-01",
+   "años": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-10-22",
+    "proveedor": "EQUITRONIC SAS",
+    "monto": 340833666.0,
+    "moneda": "COP",
+    "vence": "2026-12-30",
+    "objeto": "SUMINISTRO DE INSUMOS MEDICOS PARA TERAPIA RESPIRATORIA DE ALTO FLUJO PARA LA E.S.E HOSPITAL UNIVERSITARIO SAN RAFAEL DE TUNJA",
+    "ref": "552-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2025-04-10",
+     "proveedor": "REM EQUIPOS INGENIERIA BIOMEDICA SAS",
+     "monto": 170382670.0,
+     "vence": "2025-12-31"
+    },
+    {
+     "fecha": "2025-10-17",
+     "proveedor": "JEZA SOLUCIONES EMPRESARIALES SAS",
+     "monto": 511556550.0,
+     "vence": "2025-12-30"
+    },
+    {
+     "fecha": "2025-10-24",
+     "proveedor": "GLS HEALTH & BIOTECHNOLOGY S.A.",
+     "monto": 1282433188.0,
+     "vence": "2025-12-30"
+    },
+    {
+     "fecha": "2026-01-30",
+     "proveedor": "JEZA SOLUCIONES EMPRESARIALES SAS",
+     "monto": 3269279327.0,
+     "vence": "2026-05-31"
+    },
+    {
+     "fecha": "2026-02-20",
+     "proveedor": "REM EQUIPOS INGENIERIA BIOMEDICA SAS",
+     "monto": 180515300.0,
+     "vence": "2026-11-30"
+    },
+    {
+     "fecha": "2026-10-22",
+     "proveedor": "EQUITRONIC SAS",
+     "monto": 340833666.0,
+     "vence": "2026-12-30"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11100702&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-8155e7c8a3",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Hospital Municipal De Acacias E.S.E..",
+   "lugar": "Acacías, Meta",
+   "productoId": "mmq",
+   "producto": "Material médico-quirúrgico (varios)",
+   "producto_en": "Medical-surgical supplies (assorted)",
+   "base": "patron",
+   "confianza": "media",
+   "desde": "2027-01-04",
+   "hasta": "2027-04-04",
+   "años": [
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "ultima": {
+    "fecha": "2025-04-09",
+    "proveedor": "SIKUANY SAS",
+    "monto": 360000000.0,
+    "moneda": "COP",
+    "vence": "2025-08-20",
+    "objeto": "SUMINISTRO DE INSUMOS MÉDICO QUIRURGICOS PARA EL HOSPITAL MUNICIPAL DE ACACÍAS E.S.E. Y SUS CENTROS DE SALUD.",
+    "ref": "CSFP-226-2025"
+   },
+   "historial": [
+    {
+     "fecha": "2023-09-21",
+     "proveedor": "BRAY MEDICAL",
+     "monto": 65000000.0,
+     "vence": "2023-10-20"
+    },
+    {
+     "fecha": "2023-11-01",
+     "proveedor": "BRAY MEDICAL",
+     "monto": 120000000.0,
+     "vence": "2023-11-29"
+    },
+    {
+     "fecha": "2024-06-29",
+     "proveedor": "SIKUANY SAS",
+     "monto": 100000000.0,
+     "vence": "2024-09-27"
+    },
+    {
+     "fecha": "2024-09-13",
+     "proveedor": "SIKUANY SAS",
+     "monto": 90000000.0,
+     "vence": "2024-10-27"
+    },
+    {
+     "fecha": "2024-12-19",
+     "proveedor": "SIKUANY SAS",
+     "monto": 61000000.0,
+     "vence": "2025-01-13"
+    },
+    {
+     "fecha": "2025-04-09",
+     "proveedor": "SIKUANY SAS",
+     "monto": 360000000.0,
+     "vence": "2025-08-20"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.7866012&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-ec23283eff",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "E.S.E. Hospital Universitario De Santander",
+   "lugar": "Bucaramanga, Santander",
+   "productoId": "mmq",
+   "producto": "Material médico-quirúrgico (varios)",
+   "producto_en": "Medical-surgical supplies (assorted)",
+   "base": "patron",
+   "confianza": "media",
+   "desde": "2027-01-18",
+   "hasta": "2027-04-18",
+   "años": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-09-24",
+    "proveedor": "LA MUELA SAS",
+    "monto": 3500000000.0,
+    "moneda": "COP",
+    "vence": "2026-12-31",
+    "objeto": "SUMINISTRO DE DISPOSITIVOS MÉDICOS ESPECIALIZADOS PARA LOS SERVICIOS CLÍNICOS; QUIRÚRGICOS; DE REHABILITACIÓN; GASTROENTEROLOGÍA Y CIRUGÍA EN LA ESE HOSPITAL UNIVERSITARIO DE SANTANDER",
+    "ref": "508-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2026-04-22",
+     "proveedor": "MEDIREX BIC SAS",
+     "monto": 550000000.0,
+     "vence": "2026-12-31"
+    },
+    {
+     "fecha": "2026-04-22",
+     "proveedor": "BECTON DICKINSON DE COLOMBIA LTDA",
+     "monto": 935000000.0,
+     "vence": "2026-12-31"
+    },
+    {
+     "fecha": "2026-04-29",
+     "proveedor": "COHOSAN",
+     "monto": 320670900.0,
+     "vence": "2026-12-31"
+    },
+    {
+     "fecha": "2026-05-08",
+     "proveedor": "LA MUELA SAS",
+     "monto": 5250000000.0,
+     "vence": "2026-12-15"
+    },
+    {
+     "fecha": "2026-05-16",
+     "proveedor": "APOYO CLINICO",
+     "monto": 5580000000.0,
+     "vence": "2026-12-15"
+    },
+    {
+     "fecha": "2026-09-24",
+     "proveedor": "LA MUELA SAS",
+     "monto": 3500000000.0,
+     "vence": "2026-12-31"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10947289&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-0dc6a739af",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Empresa Social Del Estado Hospital San Rafael De Facatativa",
+   "lugar": "Facatativá, Cundinamarca",
+   "productoId": "mmq",
+   "producto": "Material médico-quirúrgico (varios)",
+   "producto_en": "Medical-surgical supplies (assorted)",
+   "base": "patron",
+   "confianza": "media",
+   "desde": "2027-01-18",
+   "hasta": "2027-04-18",
+   "años": [
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-02-18",
+    "proveedor": "SOLINSISTEM SAS",
+    "monto": 810000000.0,
+    "moneda": "COP",
+    "vence": "2026-10-31",
+    "objeto": "SUMINISTRO Y DISTRIBUCIÓN DE DISPOSITIVOS MÉDICOS (MATERIAL MÉDICO QUIRÚRGICO) ESPECIALIZADO PARA PROCEDIMIENTOS DE GASTROENTEROLOGÍA",
+    "ref": "658-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2024-01-22",
+     "proveedor": "AYGPHARMA SAS",
+     "monto": 708000000.0,
+     "vence": "2024-04-30"
+    },
+    {
+     "fecha": "2025-09-17",
+     "proveedor": "ALLIANCE MEDICAL SUPPLIES SAS",
+     "monto": 540000000.0,
+     "vence": "2025-11-30"
+    },
+    {
+     "fecha": "2026-02-18",
+     "proveedor": "SOLINSISTEM SAS",
+     "monto": 810000000.0,
+     "vence": "2026-10-31"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.9887484&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-272186ebd3",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "E.S.E. Hospital San Rafael De Caqueza",
+   "lugar": "Caqueza, Cundinamarca",
+   "productoId": "bomba_infusion",
+   "producto": "Bombas de infusión",
+   "producto_en": "Infusion pumps",
+   "base": "patron",
+   "confianza": "media",
+   "desde": "2027-01-20",
+   "hasta": "2027-04-20",
+   "años": [
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "ultima": {
+    "fecha": "2025-02-18",
+    "proveedor": "EQUIMEDICA PHARMA SAS",
+    "monto": 283000000.0,
+    "moneda": "COP",
+    "vence": "2025-04-16",
+    "objeto": "SUMINISTRO DE INSUMOS MEDICO QUIRURGICO (EQUIPOS BOMBAS DE INFUSION Y EQUIPOS DE NUTRICION) PARA LA ESE HOSPITAL SAN RAFAEL DE CAQUEZA Y SUS CENTROS DE SALUD ADSCRITOS.",
+    "ref": "CPS-337-2025"
+   },
+   "historial": [
+    {
+     "fecha": "2023-02-03",
+     "proveedor": "PHARMASYS LTDA",
+     "monto": 150000000.0,
+     "vence": "2023-11-30"
+    },
+    {
+     "fecha": "2023-02-03",
+     "proveedor": "EQUIMEDICA PHARMA SAS",
+     "monto": 60000000.0,
+     "vence": "2023-06-30"
+    },
+    {
+     "fecha": "2024-05-09",
+     "proveedor": "EQUIMEDICA PHARMA SAS",
+     "monto": 105000000.0,
+     "vence": "2024-09-07"
+    },
+    {
+     "fecha": "2025-02-18",
+     "proveedor": "EQUIMEDICA PHARMA SAS",
+     "monto": 283000000.0,
+     "vence": "2025-04-16"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.7653180&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-1326a2193d",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "E.S.E.. Instituto De Salud De Bucaramanga",
+   "lugar": "No Definido, Santander",
+   "productoId": "reactivos",
+   "producto": "Reactivos de laboratorio",
+   "producto_en": "Lab reagents",
+   "base": "patron",
+   "confianza": "media",
+   "desde": "2027-01-26",
+   "hasta": "2027-04-26",
+   "años": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-02-26",
+    "proveedor": "ANNAR DIAGNOSTICA IMPORT S.A.S.",
+    "monto": 1170000000.0,
+    "moneda": "COP",
+    "vence": "2026-11-15",
+    "objeto": "SUMINISTRO DE MATERIAL REACTIVO PARA EL LABORATORIO CLÍNICO DE LA ESE ISABU",
+    "ref": "0279-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2024-04-18",
+     "proveedor": "ANNAR DIAGNOSTICA IMPORT S.A.S.",
+     "monto": 130000000.0,
+     "vence": "2024-05-17"
+    },
+    {
+     "fecha": "2024-05-24",
+     "proveedor": "ANNAR DIAGNOSTICA IMPORT S.A.S.",
+     "monto": 65000000.0,
+     "vence": "2024-05-31"
+    },
+    {
+     "fecha": "2024-06-19",
+     "proveedor": "ANNAR DIAGNOSTICA IMPORT S.A.S.",
+     "monto": 450000000.0,
+     "vence": "2024-07-31"
+    },
+    {
+     "fecha": "2024-09-16",
+     "proveedor": "ANNAR DIAGNOSTICA IMPORT S.A.S.",
+     "monto": 450000000.0,
+     "vence": "2024-12-31"
+    },
+    {
+     "fecha": "2025-02-12",
+     "proveedor": "ANNAR DIAGNOSTICA IMPORT S.A.S.",
+     "monto": 900000000.0,
+     "vence": "2025-08-31"
+    },
+    {
+     "fecha": "2026-02-26",
+     "proveedor": "ANNAR DIAGNOSTICA IMPORT S.A.S.",
+     "monto": 1170000000.0,
+     "vence": "2026-11-15"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10074163&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-368c801d7c",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Subred Integrada De Servicios De Salud Sur Occidente Ese.",
+   "lugar": "No Definido, Distrito Capital de Bogotá",
+   "productoId": "mmq",
+   "producto": "Material médico-quirúrgico (varios)",
+   "producto_en": "Medical-surgical supplies (assorted)",
+   "base": "patron",
+   "confianza": "media",
+   "desde": "2027-01-30",
+   "hasta": "2027-04-30",
+   "años": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-03-04",
+    "proveedor": "MEDICOX LTDA",
+    "monto": 150500000.0,
+    "moneda": "COP",
+    "vence": "2026-12-01",
+    "objeto": "ADQUISICIÓN DE LOS DISPOSITIVOS MÉDICOS DETALLADOS EN EL EVENTO DE COTIZACIÓN NO. OS-001-2026; DE ACUERDO CON LAS ESPECIFICACIONES TÉCNICAS; PRECIOS DE REFERENCIA Y CONDICIONES OPERATIVAS Y TIEMPOS DE ENTREGA APROBADAS EN EL CATÁLOGO DEL ACUERDO COMERCIAL Y SUS RESPECTIVOS ANEXOS",
+    "ref": "3290-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2025-12-22",
+     "proveedor": "Rafael Antonio Salamanca",
+     "monto": 143840000.0,
+     "vence": "2027-01-18"
+    },
+    {
+     "fecha": "2025-12-22",
+     "proveedor": "BECTON DICKINSON DE COLOMBIA LTDA",
+     "monto": 180290000.0,
+     "vence": "2026-12-03"
+    },
+    {
+     "fecha": "2025-12-29",
+     "proveedor": "DISTRIBUIDORA COLOMBIANA DE MEDICAMENTOS Y TECNOLOGIAS EN SALUD S.A.S. BIC - DISCOLMETS S.A.S. BIC",
+     "monto": 267650000.0,
+     "vence": "2026-12-03"
+    },
+    {
+     "fecha": "2026-03-04",
+     "proveedor": "MEDTRONIC COLOMBIA S.A. **",
+     "monto": 150000000.0,
+     "vence": "2026-12-01"
+    },
+    {
+     "fecha": "2026-03-04",
+     "proveedor": "WORLD MEDICAL SOCIEDAD POR ACCIONES SIMPLIFICADA",
+     "monto": 158000000.0,
+     "vence": "2027-01-16"
+    },
+    {
+     "fecha": "2026-03-04",
+     "proveedor": "MEDICOX LTDA",
+     "monto": 150500000.0,
+     "vence": "2026-12-01"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10011215&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-088957cfb9",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Armada Nacional Hospital Naval De Cartagena",
+   "lugar": "Cartagena, Bolívar",
+   "productoId": "gases",
+   "producto": "Gases medicinales",
+   "producto_en": "Medical gases",
+   "base": "patron",
+   "confianza": "media",
+   "desde": "2027-01-31",
+   "hasta": "2027-05-01",
+   "años": [
+    "2022",
+    "2023",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-05-07",
+    "proveedor": "MESSER COLOMBIA S.A.",
+    "monto": 550000000.0,
+    "moneda": "COP",
+    "vence": "2026-10-31",
+    "objeto": "CONTRATAR EL SUMINISTRO DE GASES MEDICINALES Y DOMICILIARIOS E INCLUIDO LOS SERVICIOS INTEGRALES CON DESTINO A LA ATENCION INTEGRAL DE LOS PACIENTES DEL HOSPITAL NAVAL NIVEL III DE CARTAGENA; SUS UNIDADES DE ATENCIÓN PRIMARIA Y E.S.M. ADSCRITOS A LA REGIONAL NORTE DE ACUERDO CON LAS ESPECIFICACIONES",
+    "ref": "138 -ARC-DISAN-DHONAC-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2022-09-09",
+     "proveedor": "MESSER COLOMBIA S.A.",
+     "monto": 71000000.0,
+     "vence": "2022-11-15"
+    },
+    {
+     "fecha": "2023-07-14",
+     "proveedor": "MESSER COLOMBIA S.A.",
+     "monto": 150000000.0,
+     "vence": "2023-11-30"
+    },
+    {
+     "fecha": "2023-12-12",
+     "proveedor": "MESSER COLOMBIA S.A.",
+     "monto": 116000000.0,
+     "vence": "2024-03-31"
+    },
+    {
+     "fecha": "2025-06-27",
+     "proveedor": "MESSER COLOMBIA S.A.",
+     "monto": 790000000.0,
+     "vence": "2026-03-31"
+    },
+    {
+     "fecha": "2026-05-07",
+     "proveedor": "MESSER COLOMBIA S.A.",
+     "monto": 550000000.0,
+     "vence": "2026-10-31"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10165583&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-57ff118113",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Empresa Social Del Estado Hospital San Juan De Dios De Pamplona",
+   "lugar": "Pamplona, Norte de Santander",
+   "productoId": "mmq",
+   "producto": "Material médico-quirúrgico (varios)",
+   "producto_en": "Medical-surgical supplies (assorted)",
+   "base": "patron",
+   "confianza": "media",
+   "desde": "2027-02-04",
+   "hasta": "2027-05-05",
+   "años": [
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "ultima": {
+    "fecha": "2025-06-27",
+    "proveedor": "INNOVAMED  COMERCIALIZADORA DE INSUMOS MEDICOS SAS",
+    "monto": 249626247.0,
+    "moneda": "COP",
+    "vence": "2025-08-12",
+    "objeto": "SUMINISTRO DE MATERIAL MEDICO QUIRURGICO PARA LA ESE HOSPITAL SAN JUAN DE DIOS DE PAMPLONA Y SUS ORGANISMOS DE SALUD ADSCRITOS",
+    "ref": "SC2555"
+   },
+   "historial": [
+    {
+     "fecha": "2023-03-02",
+     "proveedor": "MEDICLINICOS SUMINISTROS SAS",
+     "monto": 250000000.0,
+     "vence": "2023-07-01"
+    },
+    {
+     "fecha": "2023-06-28",
+     "proveedor": "MEDICLINICOS SUMINISTROS SAS",
+     "monto": 105000000.0,
+     "vence": "2023-08-26"
+    },
+    {
+     "fecha": "2023-10-04",
+     "proveedor": "MEDICLINICOS SUMINISTROS SAS",
+     "monto": 270000000.0,
+     "vence": "2023-12-31"
+    },
+    {
+     "fecha": "2024-01-24",
+     "proveedor": "MEDICLINICOS SUMINISTROS SAS",
+     "monto": 437500000.0,
+     "vence": "2024-05-24"
+    },
+    {
+     "fecha": "2025-06-27",
+     "proveedor": "INNOVAMED  COMERCIALIZADORA DE INSUMOS MEDICOS SAS",
+     "monto": 249626247.0,
+     "vence": "2025-08-12"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.8308534&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-4aefeaa02b",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Subred Integrada De Servicio De Salud Centro Oriente E.S.E. 1",
+   "lugar": "No Definido, Distrito Capital de Bogotá",
+   "productoId": "sillas_ruedas",
+   "producto": "Sillas de ruedas y ayudas técnicas",
+   "producto_en": "Wheelchairs and mobility aids",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2027-02-12",
+   "hasta": "2027-05-13",
+   "años": [
+    "2022",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-10-01",
+    "proveedor": "PRAXIS",
+    "monto": 1236117156.0,
+    "moneda": "COP",
+    "vence": "2027-04-13",
+    "objeto": "CONTRATAR EL SUMINISTRO DE DISPOSITIVOS DE ASISTENCIA PERSONAL DAP- (AYUDAS TÉCNICAS) NO INCLUIDAS EN EL PLAN DE BENEFICIOS EN SALUD; PARA PERSONAS CON DISCAPACIDAD IDENTIFICADAS CON LOS CONVENIOS/CONTRATOS INTERADMINISTRATIVOS; SUSCRITOS ENTRE LA SUBRED INTEGRADA DE SERVICIOS DE SALUD CENTRO ORIENT",
+    "ref": "02 BS 0096 2026"
+   },
+   "historial": [
+    {
+     "fecha": "2022-08-18",
+     "proveedor": "ENTIS",
+     "monto": 393479524.0,
+     "vence": "2023-02-13"
+    },
+    {
+     "fecha": "2022-09-26",
+     "proveedor": "PRAXIS",
+     "monto": 342548000.0,
+     "vence": "2023-03-03"
+    },
+    {
+     "fecha": "2022-09-26",
+     "proveedor": "SOLUCIONES INTEGRALES VER S.A.S. E.P.",
+     "monto": 61731410.0,
+     "vence": "2023-03-11"
+    },
+    {
+     "fecha": "2022-09-26",
+     "proveedor": "ENTIS",
+     "monto": 158758953.0,
+     "vence": "2023-03-03"
+    },
+    {
+     "fecha": "2022-10-04",
+     "proveedor": "TU SALUD H&G SOCIEDAD POR ACCIONES SIMPLIFICADA SAS",
+     "monto": 81942850.0,
+     "vence": "2023-03-11"
+    },
+    {
+     "fecha": "2026-10-01",
+     "proveedor": "PRAXIS",
+     "monto": 1236117156.0,
+     "vence": "2027-04-13"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10799018&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-9ca308d299",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Empresa Social Del Estado Hospital Emiro Quintero Cañizares 12",
+   "lugar": "Ocaña, Norte de Santander",
+   "productoId": "bomba_infusion",
+   "producto": "Bombas de infusión",
+   "producto_en": "Infusion pumps",
+   "base": "patron",
+   "confianza": "media",
+   "desde": "2027-02-21",
+   "hasta": "2027-05-22",
+   "años": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-10-26",
+    "proveedor": "INVERSIONES TECNOMEDICA DE COLOMBIA SAS",
+    "monto": 300342600.0,
+    "moneda": "COP",
+    "vence": "2026-12-15",
+    "objeto": "SUMINISTRO DE MATERIAL MEDICO QUIRÚRGICO (EQUIPOS PARA BOMBAS DE INFUSIÓN) NECESARIOS PARA INFUSIÓN DE SOLUCIONES PARENTALES; EN LA ATENCIÓN DE LOS USUARIOS INGRESADOS EN LA ESE HOSPITAL EMIRO QUINTERO CAÑIZAREZ Y SUS SEDES ADSCRITAS.",
+    "ref": "1074-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2024-09-13",
+     "proveedor": "COHOSAN",
+     "monto": 240299512.5,
+     "vence": "2024-12-20"
+    },
+    {
+     "fecha": "2025-02-20",
+     "proveedor": "COHOSAN",
+     "monto": 253175535.0,
+     "vence": "2025-07-06"
+    },
+    {
+     "fecha": "2025-06-25",
+     "proveedor": "COHOSAN",
+     "monto": 360302562.5,
+     "vence": "2025-11-10"
+    },
+    {
+     "fecha": "2026-02-26",
+     "proveedor": "INVERSIONES TECNOMEDICA DE COLOMBIA SAS",
+     "monto": 495120400.0,
+     "vence": "2026-03-29"
+    },
+    {
+     "fecha": "2026-05-11",
+     "proveedor": "INVERSIONES TECNOMEDICA DE COLOMBIA SAS",
+     "monto": 728722500.0,
+     "vence": "2026-07-25"
+    },
+    {
+     "fecha": "2026-10-26",
+     "proveedor": "INVERSIONES TECNOMEDICA DE COLOMBIA SAS",
+     "monto": 300342600.0,
+     "vence": "2026-12-15"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11122667&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-0f277a092d",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Hospital Federico Lleras Acosta De Ibague Tolima - Empresa Social Del Estado",
+   "lugar": "Ibagué, Tolima",
+   "productoId": "endoscopio",
+   "producto": "Endoscopios y videoendoscopios",
+   "producto_en": "Endoscopes",
+   "base": "patron",
+   "confianza": "media",
+   "desde": "2027-02-24",
+   "hasta": "2027-05-25",
+   "años": [
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "ultima": {
+    "fecha": "2025-05-14",
+    "proveedor": "JOHNSON & JOHNSON MEDTECH COLOMBIA SAS",
+    "monto": 1238489694.0,
+    "moneda": "COP",
+    "vence": "2026-01-18",
+    "objeto": "ADQUIRIR MEDIANTE SUMINISTROS LOS DISPOSITIVOS MÉDICOS PARA LA ATENCIÓN DE PACIENTES EN LOS SERVICIOS ASISTENCIALES QUE REQUIEREN MANEJO CON SUTURAS DE HILO; SUTURAS MECÁNICAS; MALLAS DE POLIPROPILENO; HEMOSTÁTICOS ENTRE OTROS; EN VIRTUD AL CONTRATO DE COMODATO DE EQUIPOS BIOMÉDICOS DE TÉCNICA ENDOS",
+    "ref": "2025-0447"
+   },
+   "historial": [
+    {
+     "fecha": "2022-05-12",
+     "proveedor": "Johnson y Johnson de Colombia S.A.",
+     "monto": 425900000.0,
+     "vence": "2022-08-15"
+    },
+    {
+     "fecha": "2022-09-20",
+     "proveedor": "Johnson y Johnson de Colombia S.A.",
+     "monto": 71180960.0,
+     "vence": "2022-10-21"
+    },
+    {
+     "fecha": "2022-10-18",
+     "proveedor": "Johnson y Johnson de Colombia S.A.",
+     "monto": 455217621.0,
+     "vence": "2023-02-19"
+    },
+    {
+     "fecha": "2023-02-08",
+     "proveedor": "JOHNSON & JOHNSON MEDTECH COLOMBIA SAS",
+     "monto": 1432180843.0,
+     "vence": "2024-02-19"
+    },
+    {
+     "fecha": "2024-01-22",
+     "proveedor": "JOHNSON & JOHNSON MEDTECH COLOMBIA SAS",
+     "monto": 2244854837.42,
+     "vence": "2025-04-23"
+    },
+    {
+     "fecha": "2025-05-14",
+     "proveedor": "JOHNSON & JOHNSON MEDTECH COLOMBIA SAS",
+     "monto": 1238489694.0,
+     "vence": "2026-01-18"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.8122296&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-022c9a680b",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Hospital Federico Lleras Acosta De Ibague Tolima - Empresa Social Del Estado",
+   "lugar": "Ibagué, Tolima",
+   "productoId": "mmq",
+   "producto": "Material médico-quirúrgico (varios)",
+   "producto_en": "Medical-surgical supplies (assorted)",
+   "base": "patron",
+   "confianza": "media",
+   "desde": "2027-02-27",
+   "hasta": "2027-05-28",
+   "años": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-11-23",
+    "proveedor": "KCI COLOMBIA SAS",
+    "monto": 374352367.0,
+    "moneda": "COP",
+    "vence": "2027-02-12",
+    "objeto": "CONTRATAR EL SUMINISTRO DE DISPOSITIVOS MÉDICOS PARA LA ATENCIÓN DE PACIENTES QUE REQUIEREN TRATAMIENTO CON TERAPIA DE PRESIÓN NEGATIVA (VAC) Y SISTEMAS DE CALENTAMIENTO CORPORAL (NORMOTERMIA); REQUERIDOS PARA EL FUNCIONAMIENTO DE LOS EQUIPOS ENTREGADOS EN VIRTUD DEL CONTRATO DE COMODATO SUSCRITO EN",
+    "ref": "2026-0717"
+   },
+   "historial": [
+    {
+     "fecha": "2026-07-31",
+     "proveedor": "COMERCIALIZADORA INSUMEDIC",
+     "monto": 125642944.0,
+     "vence": "2026-12-03"
+    },
+    {
+     "fecha": "2026-08-19",
+     "proveedor": "JUAN CAMILO CARDONA OLMOS",
+     "monto": 64345235.0,
+     "vence": "2026-12-19"
+    },
+    {
+     "fecha": "2026-08-20",
+     "proveedor": "GLOBAL INTEGRAL",
+     "monto": 239996106.0,
+     "vence": "2027-01-20"
+    },
+    {
+     "fecha": "2026-09-15",
+     "proveedor": "MEDIEQUIPOS Y SUMINISTROS SAS",
+     "monto": 358553652.0,
+     "vence": "2027-01-15"
+    },
+    {
+     "fecha": "2026-11-20",
+     "proveedor": "JUAN CAMILO CARDONA OLMOS",
+     "monto": 100000000.0,
+     "vence": "2027-03-23"
+    },
+    {
+     "fecha": "2026-11-23",
+     "proveedor": "KCI COLOMBIA SAS",
+     "monto": 374352367.0,
+     "vence": "2027-02-12"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11215349&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-f9e1a30b34",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Hospital Jorge Isaac Rincon Torres",
+   "lugar": "La Jagua De Ibirico, Cesar",
+   "productoId": "mmq",
+   "producto": "Material médico-quirúrgico (varios)",
+   "producto_en": "Medical-surgical supplies (assorted)",
+   "base": "patron",
+   "confianza": "media",
+   "desde": "2027-03-03",
+   "hasta": "2027-06-01",
+   "años": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-06-03",
+    "proveedor": "DISTRIBUIDORA FARMACENTRO S.A.S",
+    "monto": 760000000.0,
+    "moneda": "COP",
+    "vence": "2026-12-29",
+    "objeto": "NEGOCIACIÓN CONJUNTA PARA LA COMPRA DE MEDICAMENTOS E INSUMOS Y DISPOSITIVOS MEDICO QUIRÚRGICOS PARA LAS EMPRESAS SOCIALES DEL ESTADO HOSPITAL JORGE ISAAC RINCÓN TORRES DE LA JAGUA DE IBIRICO CESAR Y HOSPITAL CAMILO VILLAZON PUMAREJO DE PUEBLO BELLO CESAR.",
+    "ref": "190-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2023-02-08",
+     "proveedor": "DISTRIBUIDORA FARMACENTRO S.A.S",
+     "monto": 456000000.0,
+     "vence": "2023-12-31"
+    },
+    {
+     "fecha": "2024-01-18",
+     "proveedor": "DISTRIBUIDORA FARMACENTRO S.A.S",
+     "monto": 300000000.0,
+     "vence": "2024-06-28"
+    },
+    {
+     "fecha": "2024-08-01",
+     "proveedor": "DISTRIBUIDORA FARMACENTRO S.A.S",
+     "monto": 272216000.0,
+     "vence": "2024-12-28"
+    },
+    {
+     "fecha": "2025-08-14",
+     "proveedor": "DISTRIBUIDORA FARMACENTRO S.A.S",
+     "monto": 594760943.0,
+     "vence": "2025-12-31"
+    },
+    {
+     "fecha": "2026-03-25",
+     "proveedor": "DISTRIBUIDORA FARMACENTRO S.A.S",
+     "monto": 299924430.0,
+     "vence": "2026-04-15"
+    },
+    {
+     "fecha": "2026-06-03",
+     "proveedor": "DISTRIBUIDORA FARMACENTRO S.A.S",
+     "monto": 760000000.0,
+     "vence": "2026-12-29"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10348842&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-1fb46118b7",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Hospital Susana Lopez De Valencia",
+   "lugar": "Popayán, Cauca",
+   "productoId": "descartables",
+   "producto": "Descartables (jeringas, agujas, guantes)",
+   "producto_en": "Disposables (syringes, needles, gloves)",
+   "base": "patron",
+   "confianza": "media",
+   "desde": "2027-03-14",
+   "hasta": "2027-06-12",
+   "años": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-06-05",
+    "proveedor": "MENNAR SAS",
+    "monto": 457860000.0,
+    "moneda": "COP",
+    "vence": "2026-10-30",
+    "objeto": "SUMINISTRO DE DISPOSITIVOS MÉDICOS DE CIRUGÍA PERCUTÁNEA; ELECTRODOS DE RADIO FRECUENCIA Y JERINGAS PARA LOS DIFERENTES SERVICIOS DEL HOSPITAL SUSANA LÓPEZ DE VALENCIA E.S.E",
+    "ref": "186-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2023-10-31",
+     "proveedor": "MENNAR SAS",
+     "monto": 540000000.0,
+     "vence": "2023-12-31"
+    },
+    {
+     "fecha": "2023-11-22",
+     "proveedor": "BECTON DICKINSON DE COLOMBIA LTDA",
+     "monto": 132000000.0,
+     "vence": "2023-12-31"
+    },
+    {
+     "fecha": "2024-03-14",
+     "proveedor": "MENNAR SAS",
+     "monto": 610000000.0,
+     "vence": "2024-12-31"
+    },
+    {
+     "fecha": "2025-02-04",
+     "proveedor": "MENNAR SAS",
+     "monto": 533812500.0,
+     "vence": "2025-10-31"
+    },
+    {
+     "fecha": "2026-02-19",
+     "proveedor": "MENNAR SAS",
+     "monto": 437700000.0,
+     "vence": "2026-05-29"
+    },
+    {
+     "fecha": "2026-06-05",
+     "proveedor": "MENNAR SAS",
+     "monto": 457860000.0,
+     "vence": "2026-10-30"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10353886&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-05c51e1a4c",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Hospital San Juan De Dios De Honda Ese",
+   "lugar": "Honda, Tolima",
+   "productoId": "protesis_trauma",
+   "producto": "Prótesis y osteosíntesis",
+   "producto_en": "Orthopedic implants",
+   "base": "patron",
+   "confianza": "media",
+   "desde": "2027-03-20",
+   "hasta": "2027-06-18",
+   "años": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-11-20",
+    "proveedor": "TRAUMASUR",
+    "monto": 517000000.0,
+    "moneda": "COP",
+    "vence": "2026-12-31",
+    "objeto": "SUMINISTRO DE MATERIAL DE OSTEOSINTESIS PARA LA PRACTICA DE CIRUGIAS DE ORTOPÈDIA DE MEDIANA COMPLEJIDAD EN MIEMBRO SUPERIOR E INFERIOR ; PARA LA ATENCION DE LOS USUARIOS DEL HOSPITAL SAN JUAN DE DIOS DE HONDA E.S.E.(MATERIAL EN CONSIGANACION SEGÚN NECESIDAD Y ROTACION)",
+    "ref": "000654-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2025-09-30",
+     "proveedor": "TRAUMASUR",
+     "monto": 519923638.4,
+     "vence": "2025-11-19"
+    },
+    {
+     "fecha": "2025-11-24",
+     "proveedor": "TRAUMASUR",
+     "monto": 359420588.0,
+     "vence": "2025-12-31"
+    },
+    {
+     "fecha": "2026-02-27",
+     "proveedor": "TRAUMASUR",
+     "monto": 665798552.7,
+     "vence": "2026-04-30"
+    },
+    {
+     "fecha": "2026-06-26",
+     "proveedor": "TRAUMASUR",
+     "monto": 700000000.0,
+     "vence": "2026-08-31"
+    },
+    {
+     "fecha": "2026-08-31",
+     "proveedor": "TRAUMASUR",
+     "monto": 700000000.0,
+     "vence": "2026-11-20"
+    },
+    {
+     "fecha": "2026-11-20",
+     "proveedor": "TRAUMASUR",
+     "monto": 517000000.0,
+     "vence": "2026-12-31"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11259286&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-8203389b66",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Hospital Federico Lleras Acosta De Ibague Tolima - Empresa Social Del Estado",
+   "lugar": "Ibagué, Tolima",
+   "productoId": "hemodinamia",
+   "producto": "Insumos de hemodinamia",
+   "producto_en": "Cath-lab supplies",
+   "base": "patron",
+   "confianza": "media",
+   "desde": "2027-03-20",
+   "hasta": "2027-06-18",
+   "años": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-11-05",
+    "proveedor": "ABBOTT LABORATORIES DE COLOMBIA S.A.S",
+    "monto": 150000000.0,
+    "moneda": "COP",
+    "vence": "2027-03-17",
+    "objeto": "CONTRATAR EL SUMINISTRO DE DISPOSITIVOS MÉDICOS ESPECIALIZADOS PARA LA ATENCIÓN DE PACIENTES EN LOS SERVICIOS DE HEMODINAMIA; NEUROINTERVENCIONISMO Y RADIOLOGÍA INTERVENCIONISTA DEL HOSPITAL FEDERICO LLERAS ACOSTA E.S.E. DE IBAGUÉ; TOLIMA; CONFORME A LAS ESPECIFICACIONES TÉCNICAS; REQUERIMIENTOS ANA",
+    "ref": "2026-0700"
+   },
+   "historial": [
+    {
+     "fecha": "2025-06-11",
+     "proveedor": "BOSTON SCIENTIFIC COLOMBIA LTDA",
+     "monto": 200000000.0,
+     "vence": "2027-02-17"
+    },
+    {
+     "fecha": "2025-09-30",
+     "proveedor": "MEDTRONIC COLOMBIA S.A. **",
+     "monto": 65000000.0,
+     "vence": "2026-05-01"
+    },
+    {
+     "fecha": "2026-02-27",
+     "proveedor": "TERUMO COLOMBIA ANDINA SAS",
+     "monto": 254219742.0,
+     "vence": "2026-10-10"
+    },
+    {
+     "fecha": "2026-05-06",
+     "proveedor": "ABBOTT LABORATORIES DE COLOMBIA S.A.S",
+     "monto": 300000000.0,
+     "vence": "2026-10-19"
+    },
+    {
+     "fecha": "2026-10-02",
+     "proveedor": "MEDTRONIC COLOMBIA S.A. **",
+     "monto": 237000000.0,
+     "vence": "2027-02-04"
+    },
+    {
+     "fecha": "2026-11-05",
+     "proveedor": "ABBOTT LABORATORIES DE COLOMBIA S.A.S",
+     "monto": 150000000.0,
+     "vence": "2027-03-17"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11169844&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-34437cc480",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Unidad Prestadora De Salud Huila",
+   "lugar": "Neiva, Huila",
+   "productoId": "protesis_trauma",
+   "producto": "Prótesis y osteosíntesis",
+   "producto_en": "Orthopedic implants",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2027-04-01",
+   "hasta": "2027-06-30",
+   "años": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-11-19",
+    "proveedor": "PROMED QUIRURGICOS",
+    "monto": 104632352.0,
+    "moneda": "COP",
+    "vence": "2027-05-31",
+    "objeto": "SUMINISTRO DE MATERIAL DE OSTEOSÍNTESIS PARA LA ATENCIÓN QUIRÚRGICA DE ARTROSCOPIA DE RODILLA EN EL ESTABLECIMIENTO DE SANIDAD POLICIAL COMPLEMENTARIO CLINICA DEUIL DE LA UNIDAD PRESTADORA DE SALUD HUILA",
+    "ref": "98-7-20365-26"
+   },
+   "historial": [
+    {
+     "fecha": "2024-10-30",
+     "proveedor": "PROMED QUIRURGICOS",
+     "monto": 173118839.0,
+     "vence": "2025-08-31"
+    },
+    {
+     "fecha": "2025-09-09",
+     "proveedor": "PROMED QUIRURGICOS",
+     "monto": 171093471.0,
+     "vence": "2026-06-15"
+    },
+    {
+     "fecha": "2025-09-17",
+     "proveedor": "Osteosur Colombia S.A.S.",
+     "monto": 55224139.0,
+     "vence": "2026-05-15"
+    },
+    {
+     "fecha": "2026-04-07",
+     "proveedor": "Osteosur Colombia S.A.S.",
+     "monto": 62000000.0,
+     "vence": "2027-05-31"
+    },
+    {
+     "fecha": "2026-06-16",
+     "proveedor": "PROMED QUIRURGICOS",
+     "monto": 117000000.0,
+     "vence": "2026-11-15"
+    },
+    {
+     "fecha": "2026-11-19",
+     "proveedor": "PROMED QUIRURGICOS",
+     "monto": 104632352.0,
+     "vence": "2027-05-31"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11132447&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-0d20418175",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "E.S.E. Hospital Universitario De Santander",
+   "lugar": "Bucaramanga, Santander",
+   "productoId": "protesis_trauma",
+   "producto": "Prótesis y osteosíntesis",
+   "producto_en": "Orthopedic implants",
+   "base": "patron",
+   "confianza": "media",
+   "desde": "2027-04-06",
+   "hasta": "2027-07-05",
+   "años": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-05-21",
+    "proveedor": "JAIMES RUEDA Y COMPAÑIA PRECIMEC S.A.S",
+    "monto": 5425000000.0,
+    "moneda": "COP",
+    "vence": "2026-12-15",
+    "objeto": "SUMINISTRO DE MATERIAL DE OSTEOSÍNTESIS; ACCESORIOS E INSUMOS EN SUS DIFERENTES CLASIFICACIONES; Y CANTIDADES PARA GARANTIZAR LA ATENCIÓN OPORTUNA Y ADECUADA A LOS PACIENTES QUE REQUIERAN PROCEDIMIENTOS QUIRÚRGICOS EN LOS DIFERENTES SERVICIOS DE INTERNAMIENTO DE LA ESE HOSPITAL UNIVERSITARIO DE SANT",
+    "ref": "382-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2023-02-04",
+     "proveedor": "IMPORCLINICOS   SAS",
+     "monto": 300000000.0,
+     "vence": "2023-03-03"
+    },
+    {
+     "fecha": "2023-02-27",
+     "proveedor": "JAIMES RUEDA Y COMPAÑIA PRECIMEC S.A.S",
+     "monto": 4541958461.0,
+     "vence": "2024-01-31"
+    },
+    {
+     "fecha": "2024-01-19",
+     "proveedor": "Curvilco del Oriente S.A.S.",
+     "monto": 700000000.0,
+     "vence": "2024-05-31"
+    },
+    {
+     "fecha": "2025-04-11",
+     "proveedor": "JAIMES RUEDA Y COMPAÑIA PRECIMEC S.A.S",
+     "monto": 5330360280.0,
+     "vence": "2025-09-17"
+    },
+    {
+     "fecha": "2025-09-18",
+     "proveedor": "JAIMES RUEDA Y COMPAÑIA PRECIMEC S.A.S",
+     "monto": 2641577265.0,
+     "vence": "2026-01-31"
+    },
+    {
+     "fecha": "2026-05-21",
+     "proveedor": "JAIMES RUEDA Y COMPAÑIA PRECIMEC S.A.S",
+     "monto": 5425000000.0,
+     "vence": "2026-12-15"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10278711&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-59f1a24c94",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "id": "pred-adj-co-fllera-ibague-10312180-art-corporation-acelerador-lineal",
+   "pais": "co",
+   "comprador": "Hospital Federico Lleras Acosta de Ibagué E.S.E.",
+   "lugar": "Tolima (Ibagué)",
+   "productoId": "oncologia",
+   "producto": "Mantenimiento preventivo y correctivo del acelerador lineal en la sede Francia del hospital",
+   "producto_en": "Preventive and corrective maintenance of the linear accelerator at the hospital's Francia site",
+   "rubro": "oncologia",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2027-04-21",
+   "hasta": "2027-08-19",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-07-07",
+    "proveedor": "ART Corporation SA",
+    "monto": 730107840,
+    "moneda": "COP",
+    "vence": "2027-07-20",
+    "objeto": "Mantenimiento preventivo y correctivo del acelerador lineal en la sede Francia del hospital",
+    "ref": "Proceso de contratación CO1.BDOS.10312180",
+    "marca": null
+   },
+   "historial": [
+    {
+     "fecha": "2026-07-07",
+     "proveedor": "ART Corporation SA",
+     "monto": 730107840
+    }
+   ],
+   "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json",
+   "adjudicacionId": "co-fllera-ibague-10312180-art-corporation-acelerador-lineal",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "pais": "co",
+   "comprador": "REGIONAL DE ASEGURAMIENTO EN SALUD No. 5",
+   "lugar": "No Definido, Santander",
+   "productoId": "bomba_infusion",
+   "producto": "Bombas de infusión",
+   "producto_en": "Infusion pumps",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2027-05-01",
+   "hasta": "2027-07-30",
+   "años": [
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-11-25",
+    "proveedor": "MEDTRONIC COLOMBIA S.A. **",
+    "monto": 121289508.0,
+    "moneda": "COP",
+    "vence": "2027-06-30",
+    "objeto": "SUMINISTRO DE ACCESORIOS PARA BOMBA DE INFUSION DE INSULINA; PARA USUARIOS DEL SUBSISTEMA DE SALUD DE LA POLICIA NACIONAL REGIONAL DE ASEGURAMIENTO EN SALUD No.5",
+    "ref": "068-8-200232-26"
+   },
+   "historial": [
+    {
+     "fecha": "2025-05-26",
+     "proveedor": "MEDTRONIC COLOMBIA S.A. **",
+     "monto": 56938700.0,
+     "vence": "2025-11-15"
+    },
+    {
+     "fecha": "2025-11-27",
+     "proveedor": "MEDTRONIC COLOMBIA S.A. **",
+     "monto": 51586548.0,
+     "vence": "2026-05-20"
+    },
+    {
+     "fecha": "2026-06-03",
+     "proveedor": "MEDTRONIC COLOMBIA S.A. **",
+     "monto": 88364244.0,
+     "vence": "2026-10-31"
+    },
+    {
+     "fecha": "2026-11-25",
+     "proveedor": "MEDTRONIC COLOMBIA S.A. **",
+     "monto": 121289508.0,
+     "vence": "2027-06-30"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11130647&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-2826c7bd1c",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Subred Integrada De Servicios De Salud Sur E.S.E..**",
+   "lugar": "Bogotá, Distrito Capital de Bogotá",
+   "productoId": "endoscopio",
+   "producto": "Endoscopios y videoendoscopios",
+   "producto_en": "Endoscopes",
+   "base": "patron",
+   "confianza": "media",
+   "desde": "2027-05-12",
+   "hasta": "2027-08-10",
+   "años": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-11-26",
+    "proveedor": "POLIMEDIC´S FARMACÉUTICA S.A.S",
+    "monto": 328635356.0,
+    "moneda": "COP",
+    "vence": "2027-02-28",
+    "objeto": "SUMINISTRO DE INSUMOS MEDICO QUIRÚRGICOS PARA CUBRIR CIRUGIA ABIERTA Y LAPAROSCOPIA; HOSPITALIZACION; UCI. URGENCIAS; HOSPITALIZACION ENTRE OTROS; CON APOYO TECNOLOGICO PARA CUBRIR LAS NECESIDADES DE LOS SERVICIOS ASISTENCIALES DE LAS UNIDADES QUE COMPONEN LA SUBRED INTEGRADA DE SERVICIOS DE SALUD S",
+    "ref": "7370-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2026-09-25",
+     "proveedor": "ALFA TRADING SAS",
+     "monto": 361401288.0,
+     "vence": "2026-12-29"
+    },
+    {
+     "fecha": "2026-09-25",
+     "proveedor": "ADVANCED STERILIZATION PRODUCTS COLOMBIA SAS",
+     "monto": 91677600.0,
+     "vence": "2027-01-04"
+    },
+    {
+     "fecha": "2026-09-28",
+     "proveedor": "JOHNSON & JOHNSON MEDTECH COLOMBIA SAS",
+     "monto": 137156899.0,
+     "vence": "2027-01-06"
+    },
+    {
+     "fecha": "2026-09-29",
+     "proveedor": "DISTRIBUIDORA COLOMBIANA DE MEDICAMENTOS Y TECNOLOGIAS EN SALUD S.A.S. BIC - DISCOLMETS S.A.S. BIC",
+     "monto": 156256940.0,
+     "vence": "2027-01-14"
+    },
+    {
+     "fecha": "2026-11-26",
+     "proveedor": "LIFESUMIMED SAS",
+     "monto": 223244538.0,
+     "vence": "2027-02-28"
+    },
+    {
+     "fecha": "2026-11-26",
+     "proveedor": "POLIMEDIC´S FARMACÉUTICA S.A.S",
+     "monto": 328635356.0,
+     "vence": "2027-02-28"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11276370&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-6fce8bcfb5",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Unidad Prestadora De Salud Antioquia",
+   "lugar": "Envigado, Antioquia",
+   "productoId": "protesis_trauma",
+   "producto": "Prótesis y osteosíntesis",
+   "producto_en": "Orthopedic implants",
+   "base": "patron",
+   "confianza": "media",
+   "desde": "2027-05-17",
+   "hasta": "2027-08-15",
+   "años": [
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "ultima": {
+    "fecha": "2025-05-09",
+    "proveedor": "DISORTHO SAS",
+    "monto": 250000000.0,
+    "moneda": "COP",
+    "vence": "2025-09-30",
+    "objeto": "SUMINISTRO DE MATERIAL DE OSTEOSINTESIS PARA LA ATENCION QUIRURGICA DE LAS DIFERENTES PATOLOGIAS EN LA ESPECIALIDAD MEDICA DE ORTOPEDIA;NEUROCIRUGIA Y MAXILOFACIAL QUE REQUIERAN LOS USUARIOS Y BENEFICIARIOS DEL SUBSISTEMADE SALUD DE LA POLICIA NACIONAL. GRUPOS 3 Y 4",
+    "ref": "102-8-20118-25"
+   },
+   "historial": [
+    {
+     "fecha": "2024-11-29",
+     "proveedor": "Arthromeds SA",
+     "monto": 307500000.0,
+     "vence": "2025-04-30"
+    },
+    {
+     "fecha": "2024-11-29",
+     "proveedor": "Industrias Medicas Sampedro.",
+     "monto": 159000000.0,
+     "vence": "2025-04-30"
+    },
+    {
+     "fecha": "2024-12-06",
+     "proveedor": "DISORTHO SAS",
+     "monto": 440557174.0,
+     "vence": "2025-04-30"
+    },
+    {
+     "fecha": "2025-05-06",
+     "proveedor": "Industrias Medicas Sampedro.",
+     "monto": 141750000.0,
+     "vence": "2025-09-30"
+    },
+    {
+     "fecha": "2025-05-06",
+     "proveedor": "Arthromeds SA",
+     "monto": 300000000.0,
+     "vence": "2025-09-30"
+    },
+    {
+     "fecha": "2025-05-09",
+     "proveedor": "DISORTHO SAS",
+     "monto": 250000000.0,
+     "vence": "2025-09-30"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.7955888&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-c7261788b8",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "REGIONAL DE ASEGURAMIENTO EN SALUD No. 1",
+   "lugar": "No Definido, Distrito Capital de Bogotá",
+   "productoId": "descartables",
+   "producto": "Descartables (jeringas, agujas, guantes)",
+   "producto_en": "Disposables (syringes, needles, gloves)",
+   "base": "patron",
+   "confianza": "media",
+   "desde": "2027-05-27",
+   "hasta": "2027-08-25",
+   "años": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-07-23",
+    "proveedor": "CEMINSUMOS SAS",
+    "monto": 342156041.0,
+    "moneda": "COP",
+    "vence": "2026-12-15",
+    "objeto": "SUMINISTRO DE ELEMENTOS DE AUTOCONTROL DE PACIENTES DIABÉTICOS (TIRAS DE GLUCOMETRÍA Y AGUJAS PEN DE INSULINA) CON DESTINO A LOS USUARIOS DEL SUBSISTEMA DE SALUD DE LA POLICÍA NACIONAL; PERTENECIENTES A LA REGIONAL DE ASEGURAMIENTO EN SALUD No. 1",
+    "ref": "81-8-20173-26"
+   },
+   "historial": [
+    {
+     "fecha": "2022-08-17",
+     "proveedor": "CEMINSUMOS SAS",
+     "monto": 790000000.0,
+     "vence": "2023-07-31"
+    },
+    {
+     "fecha": "2023-12-01",
+     "proveedor": "CEMINSUMOS SAS",
+     "monto": 660000000.0,
+     "vence": "2024-08-31"
+    },
+    {
+     "fecha": "2024-09-26",
+     "proveedor": "CEMINSUMOS SAS",
+     "monto": 510953350.0,
+     "vence": "2025-03-31"
+    },
+    {
+     "fecha": "2025-06-12",
+     "proveedor": "CEMINSUMOS SAS",
+     "monto": 630000000.0,
+     "vence": "2026-03-31"
+    },
+    {
+     "fecha": "2026-07-23",
+     "proveedor": "CEMINSUMOS SAS",
+     "monto": 342156041.0,
+     "vence": "2026-12-15"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10398065&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-17198af5f9",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Empresa Social Del Estado Hospital Emiro Quintero Cañizares 12",
+   "lugar": "Ocaña, Norte de Santander",
+   "productoId": "mmq",
+   "producto": "Material médico-quirúrgico (varios)",
+   "producto_en": "Medical-surgical supplies (assorted)",
+   "base": "patron",
+   "confianza": "media",
+   "desde": "2027-05-27",
+   "hasta": "2027-08-25",
+   "años": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-11-11",
+    "proveedor": "CONVATEC COLOMBIA LTDA",
+    "monto": 149958090.0,
+    "moneda": "COP",
+    "vence": "2026-12-15",
+    "objeto": "SUMINISTRO DE MATERIAL MÉDICO QUIRÚRGICO ESPECIALIZADO; INCLUYENDO APÓSITOS Y DISPOSITIVOS DESTINADOS AL MANEJO; TRATAMIENTO Y CURACIÓN DE HERIDAS AGUDAS Y CRÓNICAS; PARA LA ATENCIÓN INTEGRAL DE LOS PACIENTES DEL SERVICIO DE CLÍNICA DE HERIDAS DE LA E.S.E. HOSPITAL EMIRO QUINTERO CAÑIZARES",
+    "ref": "930-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2026-04-08",
+     "proveedor": "LANDAZABAL GROUP SAS",
+     "monto": 532344585.0,
+     "vence": "2026-07-09"
+    },
+    {
+     "fecha": "2026-04-08",
+     "proveedor": "REPRESENTACIONES M&M MEDICAL SAS",
+     "monto": 297038420.0,
+     "vence": "2026-07-07"
+    },
+    {
+     "fecha": "2026-08-28",
+     "proveedor": "SOLUCIONES MEDICAS DEL NORTE SAS",
+     "monto": 1224483915.0,
+     "vence": "2026-12-31"
+    },
+    {
+     "fecha": "2026-09-03",
+     "proveedor": "VANTIVE SAS",
+     "monto": 178834964.56,
+     "vence": "2026-12-31"
+    },
+    {
+     "fecha": "2026-09-07",
+     "proveedor": "INVERSIONES TECNOMEDICA DE COLOMBIA SAS",
+     "monto": 1312039374.0,
+     "vence": "2026-12-31"
+    },
+    {
+     "fecha": "2026-11-11",
+     "proveedor": "CONVATEC COLOMBIA LTDA",
+     "monto": 149958090.0,
+     "vence": "2026-12-15"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11177259&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-72264c0325",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Empresa Social Del Estado E.S.E.. Hospital Regional Norte",
+   "lugar": "Tibú, Norte de Santander",
+   "productoId": "mmq",
+   "producto": "Material médico-quirúrgico (varios)",
+   "producto_en": "Medical-surgical supplies (assorted)",
+   "base": "patron",
+   "confianza": "media",
+   "desde": "2027-06-03",
+   "hasta": "2027-09-01",
+   "años": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-09-10",
+    "proveedor": "COHOSAN",
+    "monto": 270002332.0,
+    "moneda": "COP",
+    "vence": "2026-12-15",
+    "objeto": "SUMINISTRO DE MATERIAL MÉDICO QUIRÚRGICO PARA LAS DIFERENTES IPS PERTENECIENTES A LA ESE HOSPITAL REGIONAL NORTE.",
+    "ref": "1134-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2025-01-21",
+     "proveedor": "COHOSAN",
+     "monto": 195114171.0,
+     "vence": "2025-05-31"
+    },
+    {
+     "fecha": "2025-06-19",
+     "proveedor": "COHOSAN",
+     "monto": 194238044.0,
+     "vence": "2025-10-31"
+    },
+    {
+     "fecha": "2025-12-02",
+     "proveedor": "COHOSAN",
+     "monto": 100132010.0,
+     "vence": "2025-12-15"
+    },
+    {
+     "fecha": "2026-01-22",
+     "proveedor": "COHOSAN",
+     "monto": 140286949.0,
+     "vence": "2026-04-30"
+    },
+    {
+     "fecha": "2026-05-20",
+     "proveedor": "COHOSAN",
+     "monto": 179965712.0,
+     "vence": "2026-08-31"
+    },
+    {
+     "fecha": "2026-09-10",
+     "proveedor": "COHOSAN",
+     "monto": 270002332.0,
+     "vence": "2026-12-15"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10864206&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-b6afdd1ca2",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Subred Integrada De Servicios De Salud Norte E.S.E.. (Oficial)",
+   "lugar": "No Definido, Distrito Capital de Bogotá",
+   "productoId": "mmq",
+   "producto": "Material médico-quirúrgico (varios)",
+   "producto_en": "Medical-surgical supplies (assorted)",
+   "base": "patron",
+   "confianza": "media",
+   "desde": "2027-06-05",
+   "hasta": "2027-09-03",
+   "años": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-11-23",
+    "proveedor": "MEDICOX LTDA",
+    "monto": 375124928.0,
+    "moneda": "COP",
+    "vence": "2026-12-12",
+    "objeto": "SUMINISTRO DE DISPOSITIVOS MÉDICO QUIRÚRGICOS - SUTURAS PARA LA OPORTUNA ATENCIÓN DE LOS PACIENTES DE LAS DIFERENTES UNIDADES ASISTENCIALES DE LA SUBRED INTEGRADA DE SERVICIOS DE SALUD NORTE E S E",
+    "ref": "BYS CS 120-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2026-11-10",
+     "proveedor": "BIOPLAST S.A.S",
+     "monto": 151091742.0,
+     "vence": "2027-01-09"
+    },
+    {
+     "fecha": "2026-11-10",
+     "proveedor": "DISTRIBUIDORA COLOMBIANA DE MEDICAMENTOS Y TECNOLOGIAS EN SALUD S.A.S. BIC - DISCOLMETS S.A.S. BIC",
+     "monto": 111052102.0,
+     "vence": "2027-01-09"
+    },
+    {
+     "fecha": "2026-11-12",
+     "proveedor": "Rafael Antonio Salamanca",
+     "monto": 53126360.0,
+     "vence": "2027-01-09"
+    },
+    {
+     "fecha": "2026-11-12",
+     "proveedor": "TECNICA ELECTROMEDICA S.A.",
+     "monto": 453378100.0,
+     "vence": "2027-01-09"
+    },
+    {
+     "fecha": "2026-11-17",
+     "proveedor": "MEDICOX LTDA",
+     "monto": 179209921.0,
+     "vence": "2027-01-09"
+    },
+    {
+     "fecha": "2026-11-23",
+     "proveedor": "MEDICOX LTDA",
+     "monto": 375124928.0,
+     "vence": "2026-12-12"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10533646&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-113eb49f6c",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Regional De Aseguramiento En Salud N° 8",
+   "lugar": "Soledad, Atlántico",
+   "productoId": "mmq",
+   "producto": "Material médico-quirúrgico (varios)",
+   "producto_en": "Medical-surgical supplies (assorted)",
+   "base": "patron",
+   "confianza": "media",
+   "desde": "2027-06-06",
+   "hasta": "2027-09-04",
+   "años": [
+    "2022",
+    "2023",
+    "2024"
+   ],
+   "ultima": {
+    "fecha": "2024-12-09",
+    "proveedor": "CEMINSUMOS SAS",
+    "monto": 1506554864.2,
+    "moneda": "COP",
+    "vence": "2024-12-31",
+    "objeto": "SUMINISTRO DE INSUMOS MEDICO QUIRÚRGICO Y ELEMENTOS DE PROTECCION PERSONAL PARA LA ATENCION DE LOS USUARIOS Y BENEFICIARIOS DEL SUBSISTEMA DE SALUD DE LA POLICÍA NACIONAL QUE COMPRENDEN LAS UNIDADES PRESTADORAS DE SALUD DE LA REGIONAL DE ASEGURAMIENTO EN SALUD No. 8.GRUPOS 1; 3; 7; 8; 11; 12; 13",
+    "ref": "67-8-20261-24"
+   },
+   "historial": [
+    {
+     "fecha": "2023-12-14",
+     "proveedor": "Intercomercial Medica",
+     "monto": 59000000.0,
+     "vence": "2024-05-31"
+    },
+    {
+     "fecha": "2024-05-16",
+     "proveedor": "Intercomercial Medica",
+     "monto": 164085840.0,
+     "vence": "2024-07-30"
+    },
+    {
+     "fecha": "2024-05-20",
+     "proveedor": "GIL PAREJA Y CIA SCA",
+     "monto": 112674835.0,
+     "vence": "2024-07-30"
+    },
+    {
+     "fecha": "2024-12-06",
+     "proveedor": "Intercomercial Medica",
+     "monto": 1002679453.84,
+     "vence": "2025-05-31"
+    },
+    {
+     "fecha": "2024-12-09",
+     "proveedor": "ALFA TRADING SAS",
+     "monto": 343260450.0,
+     "vence": "2024-12-31"
+    },
+    {
+     "fecha": "2024-12-09",
+     "proveedor": "CEMINSUMOS SAS",
+     "monto": 1506554864.2,
+     "vence": "2024-12-31"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.6714617&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-4cfc0c5a46",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Red Salud Casanare E.S.E.. *",
+   "lugar": "Yopal, Casanare",
+   "productoId": "mmq",
+   "producto": "Material médico-quirúrgico (varios)",
+   "producto_en": "Medical-surgical supplies (assorted)",
+   "base": "patron",
+   "confianza": "media",
+   "desde": "2027-07-06",
+   "hasta": "2027-10-04",
+   "años": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-09-03",
+    "proveedor": "DISTRIBUIDORA INGLESA S.A.S.",
+    "monto": 320000000.0,
+    "moneda": "COP",
+    "vence": "2026-11-03",
+    "objeto": "SUMINISTRO DE INSUMOS MÉDICO QUIRÚRGICOS PARA LA OPORTUNA PRESTACIÓN DE LOS SERVICIOS EN LAS IPS´S ADSCRITAS A RED SALUD CASANARE E.S.E.",
+    "ref": "RSC-CD-1542-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2024-10-29",
+     "proveedor": "DISTRIBUIDORA INGLESA S.A.S.",
+     "monto": 260000000.0,
+     "vence": "2024-12-28"
+    },
+    {
+     "fecha": "2025-02-06",
+     "proveedor": "DISTRIBUIDORA INGLESA S.A.S.",
+     "monto": 260000000.0,
+     "vence": "2025-04-06"
+    },
+    {
+     "fecha": "2025-05-23",
+     "proveedor": "DISTRIBUIDORA INGLESA S.A.S.",
+     "monto": 620000000.0,
+     "vence": "2025-08-22"
+    },
+    {
+     "fecha": "2025-10-02",
+     "proveedor": "DISTRIBUIDORA INGLESA S.A.S.",
+     "monto": 420000000.0,
+     "vence": "2025-12-02"
+    },
+    {
+     "fecha": "2026-02-20",
+     "proveedor": "DISTRIBUIDORA INGLESA S.A.S.",
+     "monto": 1090000000.0,
+     "vence": "2026-07-19"
+    },
+    {
+     "fecha": "2026-09-03",
+     "proveedor": "DISTRIBUIDORA INGLESA S.A.S.",
+     "monto": 320000000.0,
+     "vence": "2026-11-03"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10816637&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-600be5049b",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Red De Salud Del Oriente Ese",
+   "lugar": "Cali, Valle del Cauca",
+   "productoId": "mmq",
+   "producto": "Material médico-quirúrgico (varios)",
+   "producto_en": "Medical-surgical supplies (assorted)",
+   "base": "patron",
+   "confianza": "media",
+   "desde": "2027-07-11",
+   "hasta": "2027-10-09",
+   "años": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-10-15",
+    "proveedor": "VALPFARMA SAS",
+    "monto": 739400000.0,
+    "moneda": "COP",
+    "vence": "2026-11-15",
+    "objeto": "SUMINISTRO DE MATERIAL MÉDICO QUIRÚRGICO PARA LA RED DE SALUD DEL ORIENTE E.S.E.",
+    "ref": "100.23.21.20260048"
+   },
+   "historial": [
+    {
+     "fecha": "2025-08-20",
+     "proveedor": "VALPFARMA SAS",
+     "monto": 557211388.0,
+     "vence": "2025-12-31"
+    },
+    {
+     "fecha": "2025-10-10",
+     "proveedor": "LABORATORIOS BIOTEK SAS",
+     "monto": 254178500.0,
+     "vence": "2025-11-30"
+    },
+    {
+     "fecha": "2026-02-03",
+     "proveedor": "VALPFARMA SAS",
+     "monto": 814795603.0,
+     "vence": "2026-03-31"
+    },
+    {
+     "fecha": "2026-04-10",
+     "proveedor": "VALPFARMA SAS",
+     "monto": 878262531.0,
+     "vence": "2026-06-30"
+    },
+    {
+     "fecha": "2026-07-15",
+     "proveedor": "DISTRIBUIDORA COLOMBIANA DE MEDICAMENTOS Y TECNOLOGIAS EN SALUD S.A.S. BIC - DISCOLMETS S.A.S. BIC",
+     "monto": 927011301.0,
+     "vence": "2026-10-31"
+    },
+    {
+     "fecha": "2026-10-15",
+     "proveedor": "VALPFARMA SAS",
+     "monto": 739400000.0,
+     "vence": "2026-11-15"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11065657&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-b42fae7190",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Empresa Social Del Estado Hospital Emiro Quintero Cañizares 12",
+   "lugar": "Ocaña, Norte de Santander",
+   "productoId": "protesis_trauma",
+   "producto": "Prótesis y osteosíntesis",
+   "producto_en": "Orthopedic implants",
+   "base": "patron",
+   "confianza": "media",
+   "desde": "2027-07-28",
+   "hasta": "2027-10-26",
+   "años": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-11-06",
+    "proveedor": "SOLUCIONES MEDICAS DEL NORTE SAS",
+    "monto": 3000000000.0,
+    "moneda": "COP",
+    "vence": "2026-12-31",
+    "objeto": "SUMINISTRO DE MATERIAL DE OSTEOSÍNTESIS DE USO GENERAL; ASÍ COMO PRÓTESIS Y REEMPLAZOS PARCIALES Y TOTALES DE CADERA Y RODILLA; INSUMOS ESPECIALIZADOS PARA OSTEOSÍNTESIS DE MANO; MAXILOFACIAL Y NEUROCIRUGÍA; Y DEMÁS DISPOSITIVOS MÉDICOS Y PRODUCTOS ESPECIALES DE ORTOPEDIA REQUERIDOS PARA LOS PROCEDI",
+    "ref": "1089-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2025-12-02",
+     "proveedor": "SOLUCIONES MEDICAS DEL NORTE SAS",
+     "monto": 2000000000.0,
+     "vence": "2025-12-31"
+    },
+    {
+     "fecha": "2026-01-15",
+     "proveedor": "SOLUCIONES MEDICAS DEL NORTE SAS",
+     "monto": 3000000000.0,
+     "vence": "2026-03-15"
+    },
+    {
+     "fecha": "2026-03-24",
+     "proveedor": "SOLUCIONES MEDICAS DEL NORTE SAS",
+     "monto": 3000000000.0,
+     "vence": "2026-05-24"
+    },
+    {
+     "fecha": "2026-06-05",
+     "proveedor": "SOLUCIONES MEDICAS DEL NORTE SAS",
+     "monto": 3000000000.0,
+     "vence": "2026-08-03"
+    },
+    {
+     "fecha": "2026-08-14",
+     "proveedor": "SOLUCIONES MEDICAS DEL NORTE SAS",
+     "monto": 2700000000.0,
+     "vence": "2026-10-13"
+    },
+    {
+     "fecha": "2026-11-06",
+     "proveedor": "SOLUCIONES MEDICAS DEL NORTE SAS",
+     "monto": 3000000000.0,
+     "vence": "2026-12-31"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11191348&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-78f6b49af8",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "E.S.E. Hospital Universitario De Santander",
+   "lugar": "Bucaramanga, Santander",
+   "productoId": "oncologicos",
+   "producto": "Medicamentos oncológicos",
+   "producto_en": "Oncology drugs",
+   "base": "patron",
+   "confianza": "media",
+   "desde": "2027-08-01",
+   "hasta": "2027-10-30",
+   "años": [
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "ultima": {
+    "fecha": "2025-03-05",
+    "proveedor": "MEDPHYS&RAD SAS",
+    "monto": 163575762.0,
+    "moneda": "COP",
+    "vence": "2025-07-15",
+    "objeto": "PRESTACIÓN DE SERVICIOS PROFESIONALES DE FÍSICA MÉDICA PARA EL SERVICIO DE RADIOTERAPIA Y PROTECCIÓN RADIOLÓGICA; CUBRIENDO PERMANENTEMENTE LAS NECESIDADES DIARIAS ACORDE CON EL HORARIO HABILITADO POR LA INSTITUCIÓN; DERIVADAS DE LA ATENCIÓN DEL PACIENTE ONCOLÓGICO",
+    "ref": "112-2025"
+   },
+   "historial": [
+    {
+     "fecha": "2024-02-28",
+     "proveedor": "SOCIEDAD DE ONCOLOGIA Y RADIOTERAPIA DE SANTANDER S.A.S",
+     "monto": 99154126.0,
+     "vence": "2024-04-30"
+    },
+    {
+     "fecha": "2024-04-24",
+     "proveedor": "SOCIEDAD DE ONCOLOGIA Y RADIOTERAPIA DE SANTANDER S.A.S",
+     "monto": 99154126.0,
+     "vence": "2024-06-30"
+    },
+    {
+     "fecha": "2024-04-30",
+     "proveedor": "MEDPHYS&RAD SAS",
+     "monto": 90715922.0,
+     "vence": "2024-06-30"
+    },
+    {
+     "fecha": "2024-06-27",
+     "proveedor": "MEDPHYS&RAD SAS",
+     "monto": 136073883.0,
+     "vence": "2024-09-30"
+    },
+    {
+     "fecha": "2024-06-27",
+     "proveedor": "SOCIEDAD DE ONCOLOGIA Y RADIOTERAPIA DE SANTANDER S.A.S",
+     "monto": 396616505.0,
+     "vence": "2025-02-28"
+    },
+    {
+     "fecha": "2025-03-05",
+     "proveedor": "MEDPHYS&RAD SAS",
+     "monto": 163575762.0,
+     "vence": "2025-07-15"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.7747690&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-5bcbbbead5",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Unidad Prestadora De Salud Santander",
+   "lugar": "Bucaramanga, Santander",
+   "productoId": "mmq",
+   "producto": "Material médico-quirúrgico (varios)",
+   "producto_en": "Medical-surgical supplies (assorted)",
+   "base": "patron",
+   "confianza": "media",
+   "desde": "2027-08-10",
+   "hasta": "2027-11-08",
+   "años": [
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "ultima": {
+    "fecha": "2025-12-23",
+    "proveedor": "Intercomercial Medica",
+    "monto": 384000000.0,
+    "moneda": "COP",
+    "vence": "2026-06-30",
+    "objeto": "SUMINISTRO DE DISPOSITIVOS MÉDICOS PARA LA ATENCIÓN DE LOS USUARIOS DEL SUBSISTEMA DE SALUD DE LA POLICÍA NACIONAL UNIDAD PRESTADORA DE SALUD SANTANDER GRUPOS 2 Y 3",
+    "ref": "101-8-201035-25"
+   },
+   "historial": [
+    {
+     "fecha": "2025-02-18",
+     "proveedor": "CEMINSUMOS SAS",
+     "monto": 142500000.0,
+     "vence": "2025-04-30"
+    },
+    {
+     "fecha": "2025-02-21",
+     "proveedor": "Intercomercial Medica",
+     "monto": 277500000.0,
+     "vence": "2025-04-30"
+    },
+    {
+     "fecha": "2025-07-07",
+     "proveedor": "Intercomercial Medica",
+     "monto": 364715250.0,
+     "vence": "2025-11-30"
+    },
+    {
+     "fecha": "2025-09-29",
+     "proveedor": "COHOSAN",
+     "monto": 142000000.0,
+     "vence": "2025-11-30"
+    },
+    {
+     "fecha": "2025-12-23",
+     "proveedor": "CEMINSUMOS SAS",
+     "monto": 178500000.0,
+     "vence": "2026-05-30"
+    },
+    {
+     "fecha": "2025-12-23",
+     "proveedor": "Intercomercial Medica",
+     "monto": 384000000.0,
+     "vence": "2026-06-30"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.9098635&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-1092995093",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Jefatura Salud Fuerza Aerea",
+   "lugar": "Bogotá, Distrito Capital de Bogotá",
+   "productoId": "mmq",
+   "producto": "Material médico-quirúrgico (varios)",
+   "producto_en": "Medical-surgical supplies (assorted)",
+   "base": "patron",
+   "confianza": "media",
+   "desde": "2027-08-31",
+   "hasta": "2027-11-29",
+   "años": [
+    "2022",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-09-30",
+    "proveedor": "Intercomercial Medica",
+    "monto": 500827518.96,
+    "moneda": "COP",
+    "vence": "2026-12-15",
+    "objeto": "SUMINISTRO DE INSUMOS MÉDICO QUIRÚRGICOS PARA LOS ESM DE LA FAC A NIVEL NACIONAL; DE ACUERDO CON ANEXO TÉCNICO",
+    "ref": "092-02-MDN-CGFM-DIGSA-FAC-JEFSA-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2024-10-28",
+     "proveedor": "DIGECOL SAS",
+     "monto": 80335823.0,
+     "vence": "2024-12-06"
+    },
+    {
+     "fecha": "2025-11-12",
+     "proveedor": "VEYALTHI GROUP S.A.S",
+     "monto": 69950500.0,
+     "vence": "2025-12-15"
+    },
+    {
+     "fecha": "2026-04-15",
+     "proveedor": "DIGECOL SAS",
+     "monto": 170000000.0,
+     "vence": "2026-05-31"
+    },
+    {
+     "fecha": "2026-09-29",
+     "proveedor": "CEMINSUMOS SAS",
+     "monto": 108843515.82,
+     "vence": "2026-12-15"
+    },
+    {
+     "fecha": "2026-09-29",
+     "proveedor": "DIGECOL SAS",
+     "monto": 100320284.56,
+     "vence": "2026-12-15"
+    },
+    {
+     "fecha": "2026-09-30",
+     "proveedor": "Intercomercial Medica",
+     "monto": 500827518.96,
+     "vence": "2026-12-15"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10625532&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-16f5e8e5a2",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "E.S.E. Hospital Departamental San Rafael",
+   "lugar": "Fundación, Magdalena",
+   "productoId": "mmq",
+   "producto": "Material médico-quirúrgico (varios)",
+   "producto_en": "Medical-surgical supplies (assorted)",
+   "base": "patron",
+   "confianza": "media",
+   "desde": "2027-09-07",
+   "hasta": "2027-12-06",
+   "años": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-11-09",
+    "proveedor": "DISTRIBUIDORA INGEBO",
+    "monto": 300000000.0,
+    "moneda": "COP",
+    "vence": "2026-12-31",
+    "objeto": "SUMINISTRO OPORTUNO DE INSUMOS Y DISPOSITIVOS MÉDICOS A LA EMPRESA SOCIAL DEL ESTADO HOSPITAL DEPARTAMENTAL SAN RAFAEL DE FUNDACIÓN MAGDALENA.",
+    "ref": "CDP20260232"
+   },
+   "historial": [
+    {
+     "fecha": "2026-04-27",
+     "proveedor": "MEDQUIRURGICOS",
+     "monto": 200000000.0,
+     "vence": "2026-05-31"
+    },
+    {
+     "fecha": "2026-05-14",
+     "proveedor": "ENGLOBA DOTACIONES Y SUMINISTROS SAS",
+     "monto": 100000000.0,
+     "vence": "2026-06-10"
+    },
+    {
+     "fecha": "2026-06-11",
+     "proveedor": "ENGLOBA DOTACIONES Y SUMINISTROS SAS",
+     "monto": 200000000.0,
+     "vence": "2026-07-31"
+    },
+    {
+     "fecha": "2026-07-28",
+     "proveedor": "ENGLOBA DOTACIONES Y SUMINISTROS SAS",
+     "monto": 200000000.0,
+     "vence": "2026-09-30"
+    },
+    {
+     "fecha": "2026-09-02",
+     "proveedor": "DISTRIBUIDORA INGEBO",
+     "monto": 270000000.0,
+     "vence": "2026-10-31"
+    },
+    {
+     "fecha": "2026-11-09",
+     "proveedor": "DISTRIBUIDORA INGEBO",
+     "monto": 300000000.0,
+     "vence": "2026-12-31"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11181843&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-88b82d639c",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "Hospital San Juan De Dios De Honda Ese",
+   "lugar": "Honda, Tolima",
+   "productoId": "mmq",
+   "producto": "Material médico-quirúrgico (varios)",
+   "producto_en": "Medical-surgical supplies (assorted)",
+   "base": "patron",
+   "confianza": "media",
+   "desde": "2027-09-08",
+   "hasta": "2027-12-07",
+   "años": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-10-28",
+    "proveedor": "JUAN CAMILO CARDONA OLMOS",
+    "monto": 160000000.0,
+    "moneda": "COP",
+    "vence": "2026-12-31",
+    "objeto": "SUMINISTRO DE MATERIAL MEDICO QUIRURGICO PARA LA ATENCION DE LOS USUARIOS EN LOS DIFERENTES SERVICIOS DEL HOSPITAL SAN JUAN DE DIOS DE HONDA E.S.E.",
+    "ref": "000643-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2026-03-30",
+     "proveedor": "COODESTOL",
+     "monto": 352372881.0,
+     "vence": "2026-06-30"
+    },
+    {
+     "fecha": "2026-04-29",
+     "proveedor": "JUAN CAMILO CARDONA OLMOS",
+     "monto": 199994202.0,
+     "vence": "2026-07-31"
+    },
+    {
+     "fecha": "2026-06-30",
+     "proveedor": "COODESTOL",
+     "monto": 445000000.0,
+     "vence": "2026-09-30"
+    },
+    {
+     "fecha": "2026-07-30",
+     "proveedor": "JUAN CAMILO CARDONA OLMOS",
+     "monto": 200000000.0,
+     "vence": "2026-10-31"
+    },
+    {
+     "fecha": "2026-09-29",
+     "proveedor": "COODESTOL",
+     "monto": 500000000.0,
+     "vence": "2026-12-31"
+    },
+    {
+     "fecha": "2026-10-28",
+     "proveedor": "JUAN CAMILO CARDONA OLMOS",
+     "monto": 160000000.0,
+     "vence": "2026-12-31"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11133740&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-8633a277c1",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "E.S.E. Hospital San Antonio De Padua De Simiti",
+   "lugar": "Simití, Bolívar",
+   "productoId": "protesis_trauma",
+   "producto": "Prótesis y osteosíntesis",
+   "producto_en": "Orthopedic implants",
+   "base": "patron",
+   "confianza": "media",
+   "desde": "2027-09-16",
+   "hasta": "2027-12-15",
+   "años": [
+    "2022",
+    "2023",
+    "2025",
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-08-14",
+    "proveedor": "SUMMEDIC -SAS",
+    "monto": 1300000000.0,
+    "moneda": "COP",
+    "vence": "2026-12-31",
+    "objeto": "SUMINISTRO DE MATERIAL OSTEOSÍNTESIS; PARA ATENCION EN SALUD DE LOS USUARIOS AREA DE ORTOPEDIA Y ARTROSCOPIA DE RODILLA; PARA LA ENTIDAD HOSPITALARIA EMPRESA SOCIAL DEL ESTADO SAN ANTONIO DE PADUA",
+    "ref": "CTO-284-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2022-12-06",
+     "proveedor": "SUMMEDIC S.A.S",
+     "monto": 150000000.0,
+     "vence": "2022-12-30"
+    },
+    {
+     "fecha": "2023-06-07",
+     "proveedor": "SUMMEDIC S.A.S",
+     "monto": 375000000.0,
+     "vence": "2023-10-02"
+    },
+    {
+     "fecha": "2025-04-04",
+     "proveedor": "SUMMEDIC S.A.S",
+     "monto": 297499999.0,
+     "vence": "2025-05-29"
+    },
+    {
+     "fecha": "2025-05-28",
+     "proveedor": "SUMMEDIC S.A.S",
+     "monto": 1360000000.0,
+     "vence": "2025-12-15"
+    },
+    {
+     "fecha": "2026-01-20",
+     "proveedor": "SUMMEDIC S.A.S",
+     "monto": 150000000.0,
+     "vence": "2026-01-30"
+    },
+    {
+     "fecha": "2026-08-14",
+     "proveedor": "SUMMEDIC -SAS",
+     "monto": 1300000000.0,
+     "vence": "2026-12-31"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10344551&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-b4e1391960",
+   "fuente": "SECOP II – datos.gov.co"
+  },
+  {
+   "pais": "co",
+   "comprador": "E.S.E. Hospital Departamental San Rafael",
+   "lugar": "Fundación, Magdalena",
+   "productoId": "protesis_trauma",
+   "producto": "Prótesis y osteosíntesis",
+   "producto_en": "Orthopedic implants",
+   "base": "patron",
+   "confianza": "media",
+   "desde": "2027-09-29",
+   "hasta": "2027-12-28",
+   "años": [
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "ultima": {
+    "fecha": "2025-11-27",
+    "proveedor": "MEDQUIRURGICOS",
+    "monto": 150000000.0,
+    "moneda": "COP",
+    "vence": "2025-12-31",
+    "objeto": "SUMINISTRO DE MATERIAL DE OSTEOSÍNTESIS; EQUIPOS; INSUMOS Y DISPOSITIVOS ORTOPÉDICOS A LA E.S.E. HOSPITAL DEPARTAMENTAL SAN RAFAEL DE FUNDACION MAGDALENA",
+    "ref": "CDP20250171"
+   },
+   "historial": [
+    {
+     "fecha": "2024-02-05",
+     "proveedor": "MEDQUIRURGICOS",
+     "monto": 120000000.0,
+     "vence": "2024-03-03"
+    },
+    {
+     "fecha": "2024-03-11",
+     "proveedor": "MEDQUIRURGICOS",
+     "monto": 80000000.0,
+     "vence": "2024-04-10"
+    },
+    {
+     "fecha": "2024-04-19",
+     "proveedor": "GLOBAL LINK C&C SAS",
+     "monto": 100000000.0,
+     "vence": "2024-05-17"
+    },
+    {
+     "fecha": "2024-07-09",
+     "proveedor": "MEDQUIRURGICOS",
+     "monto": 300000000.0,
+     "vence": "2024-10-04"
+    },
+    {
+     "fecha": "2025-07-10",
+     "proveedor": "MEDQUIRURGICOS",
+     "monto": 75000000.0,
+     "vence": "2025-08-30"
+    },
+    {
+     "fecha": "2025-11-27",
+     "proveedor": "MEDQUIRURGICOS",
+     "monto": 150000000.0,
+     "vence": "2025-12-31"
+    }
+   ],
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.9195742&isFromPublicArea=True&isModal=true&asPopupView=true",
+   "id": "pred-co-32062e5a5a",
+   "fuente": "SECOP II – datos.gov.co"
+  }
+ ]
+}

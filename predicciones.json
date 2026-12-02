@@ -1,0 +1,437 @@
+{
+ "actualizado": "2026-12-02",
+ "predicciones": [
+  {
+   "pais": "ar",
+   "comprador": "Hospital Nacional Dr. Baldomero Sommer",
+   "lugar": "Argentina",
+   "productoId": "rayos_x",
+   "producto": "Equipos de rayos X",
+   "producto_en": "X-ray equipment",
+   "base": "vida_util",
+   "confianza": "baja",
+   "desde": "2026-12-02",
+   "hasta": "2027-12-02",
+   "vidaUtil": 10,
+   "vencida": true,
+   "años": [
+    "2015"
+   ],
+   "ultima": {
+    "fecha": "2015-12-14",
+    "proveedor": "MACOR INSUMOS HOSPITALARIOS S.R.L.",
+    "monto": 3478898.0,
+    "moneda": "ARS",
+    "vence": null,
+    "objeto": "PROVISION, INSTALACION Y PUESTA EN FUNCIONAMIENTO DE UN EQUIPO DE RAYOS X",
+    "ref": "418220"
+   },
+   "historial": [
+    {
+     "fecha": "2015-12-14",
+     "proveedor": "MACOR INSUMOS HOSPITALARIOS S.R.L.",
+     "monto": 3478898.0
+    }
+   ],
+   "url": "https://datos.gob.ar/dataset/jgm-sistema-contrataciones-electronicas",
+   "id": "pred-ar-387324ee26",
+   "fuente": "COMPR.AR – datos.gob.ar"
+  },
+  {
+   "pais": "ar",
+   "comprador": "Hospital Nacional Dr. Baldomero Sommer",
+   "lugar": "Argentina",
+   "productoId": "anestesia",
+   "producto": "Máquinas de anestesia",
+   "producto_en": "Anesthesia machines",
+   "base": "vida_util",
+   "confianza": "baja",
+   "desde": "2026-12-02",
+   "hasta": "2027-12-02",
+   "vidaUtil": 10,
+   "vencida": true,
+   "años": [
+    "2016"
+   ],
+   "ultima": {
+    "fecha": "2016-11-02",
+    "proveedor": "ADOX S.A.",
+    "monto": 450000.0,
+    "moneda": "ARS",
+    "vence": null,
+    "objeto": "Compra de Mesa de Anestesia",
+    "ref": "437534"
+   },
+   "historial": [
+    {
+     "fecha": "2016-11-02",
+     "proveedor": "ADOX S.A.",
+     "monto": 450000.0
+    }
+   ],
+   "url": "https://datos.gob.ar/dataset/jgm-sistema-contrataciones-electronicas",
+   "id": "pred-ar-990d4c05cf",
+   "fuente": "COMPR.AR – datos.gob.ar"
+  },
+  {
+   "pais": "ar",
+   "comprador": "Hospital Nacional Prof. Alejandro Posadas",
+   "lugar": "Argentina",
+   "productoId": "desfibrilador",
+   "producto": "Desfibriladores externos",
+   "producto_en": "External defibrillators",
+   "base": "vida_util",
+   "confianza": "baja",
+   "desde": "2026-12-02",
+   "hasta": "2027-12-02",
+   "vidaUtil": 8,
+   "vencida": true,
+   "años": [
+    "2015"
+   ],
+   "ultima": {
+    "fecha": "2015-09-15",
+    "proveedor": "CENTRO DE SERVICIOS HOSPITALARIOS S.A.",
+    "monto": 1820200.0,
+    "moneda": "ARS",
+    "vence": null,
+    "objeto": "ADQUISICION DE DESFIBRILADORES",
+    "ref": "398331"
+   },
+   "historial": [
+    {
+     "fecha": "2015-09-15",
+     "proveedor": "CENTRO DE SERVICIOS HOSPITALARIOS S.A.",
+     "monto": 1820200.0
+    }
+   ],
+   "url": "https://datos.gob.ar/dataset/jgm-sistema-contrataciones-electronicas",
+   "id": "pred-ar-aa1d1b9666",
+   "fuente": "COMPR.AR – datos.gob.ar"
+  },
+  {
+   "pais": "ar",
+   "comprador": "Hospital Nacional Prof. Alejandro Posadas",
+   "lugar": "Argentina",
+   "productoId": "bomba_infusion",
+   "producto": "Bombas de infusión",
+   "producto_en": "Infusion pumps",
+   "base": "vida_util",
+   "confianza": "baja",
+   "desde": "2026-12-02",
+   "hasta": "2027-12-02",
+   "vidaUtil": 7,
+   "vencida": true,
+   "años": [
+    "2015"
+   ],
+   "ultima": {
+    "fecha": "2015-09-22",
+    "proveedor": "ADOX S.A.",
+    "monto": 306637.5,
+    "moneda": "ARS",
+    "vence": null,
+    "objeto": "ADQUISICION DE BOMBAS DE INFUSION A JERINGA",
+    "ref": "397754"
+   },
+   "historial": [
+    {
+     "fecha": "2015-09-22",
+     "proveedor": "ADOX S.A.",
+     "monto": 306637.5
+    }
+   ],
+   "url": "https://datos.gob.ar/dataset/jgm-sistema-contrataciones-electronicas",
+   "id": "pred-ar-fce0f19818",
+   "fuente": "COMPR.AR – datos.gob.ar"
+  },
+  {
+   "pais": "ar",
+   "comprador": "Hospital Nacional Prof. Alejandro Posadas",
+   "lugar": "Argentina",
+   "productoId": "endoscopio",
+   "producto": "Endoscopios y videoendoscopios",
+   "producto_en": "Endoscopes",
+   "base": "vida_util",
+   "confianza": "baja",
+   "desde": "2026-12-02",
+   "hasta": "2027-12-02",
+   "vidaUtil": 7,
+   "vencida": true,
+   "años": [
+    "2016"
+   ],
+   "ultima": {
+    "fecha": "2016-12-13",
+    "proveedor": "BARRACA ACHER ARGENTINA S.R.L.",
+    "monto": 1010000.0,
+    "moneda": "ARS",
+    "vence": null,
+    "objeto": "Adquisición de Equipamiento Médico Para el Servicio de Endoscopia de Adultos",
+    "ref": "444758"
+   },
+   "historial": [
+    {
+     "fecha": "2016-12-13",
+     "proveedor": "BARRACA ACHER ARGENTINA S.R.L.",
+     "monto": 1010000.0
+    }
+   ],
+   "url": "https://datos.gob.ar/dataset/jgm-sistema-contrataciones-electronicas",
+   "id": "pred-ar-613f5e63c3",
+   "fuente": "COMPR.AR – datos.gob.ar"
+  },
+  {
+   "pais": "ar",
+   "comprador": "Hospital Naval Buenos Aires Cirujano Mayor Dr. Pedro Mallo",
+   "lugar": "Argentina",
+   "productoId": "ecografo",
+   "producto": "Ecógrafos",
+   "producto_en": "Ultrasound scanners",
+   "base": "vida_util",
+   "confianza": "baja",
+   "desde": "2026-12-02",
+   "hasta": "2027-06-02",
+   "vidaUtil": 7,
+   "vencida": false,
+   "años": [
+    "2019"
+   ],
+   "ultima": {
+    "fecha": "2019-12-04",
+    "proveedor": "SONOCARE S.A.",
+    "monto": 49429.0,
+    "moneda": "ARS",
+    "vence": null,
+    "objeto": "ADQUISICIÓN DE UN ECÓGRAFO DOPPLER Y ECÓGRAFO PORTÁTIL PARA ESTE HOSPITAL NAVAL BUENOS AIRES CIRUJANO MAYOR DR. PEDRO MALLO . Adquisición de Ecógrafo Doppler y Ecógrafo Portátil",
+    "ref": "38/38-0183-LPU19"
+   },
+   "historial": [
+    {
+     "fecha": "2019-12-04",
+     "proveedor": "SONOCARE S.A.",
+     "monto": 49429.0
+    }
+   ],
+   "url": "https://datos.gob.ar/dataset/jgm-sistema-contrataciones-electronicas",
+   "id": "pred-ar-6e2fd1f55f",
+   "fuente": "COMPR.AR – datos.gob.ar"
+  },
+  {
+   "pais": "ar",
+   "comprador": "INAREPS – Instituto Nacional de Rehabilitación Psicofísica del Sur",
+   "lugar": "Argentina",
+   "productoId": "bomba_infusion",
+   "producto": "Bombas de infusión",
+   "producto_en": "Infusion pumps",
+   "base": "vida_util",
+   "confianza": "baja",
+   "desde": "2026-12-02",
+   "hasta": "2027-09-14",
+   "vidaUtil": 7,
+   "vencida": false,
+   "años": [
+    "2020"
+   ],
+   "ultima": {
+    "fecha": "2020-03-18",
+    "proveedor": "CENTRO DE SERVICIOS HOSPITALARIOS S.A.",
+    "monto": 655000.0,
+    "moneda": "ARS",
+    "vence": null,
+    "objeto": "Adquisición de Bombas de Infusión Adquisición de Bombas de Infusión",
+    "ref": "88-0004-CDI20"
+   },
+   "historial": [
+    {
+     "fecha": "2020-03-18",
+     "proveedor": "CENTRO DE SERVICIOS HOSPITALARIOS S.A.",
+     "monto": 655000.0
+    }
+   ],
+   "url": "https://datos.gob.ar/dataset/jgm-sistema-contrataciones-electronicas",
+   "id": "pred-ar-c96e6da84d",
+   "fuente": "COMPR.AR – datos.gob.ar"
+  },
+  {
+   "pais": "ar",
+   "comprador": "INAREPS – Instituto Nacional de Rehabilitación Psicofísica del Sur",
+   "lugar": "Argentina",
+   "productoId": "desfibrilador",
+   "producto": "Desfibriladores externos",
+   "producto_en": "External defibrillators",
+   "base": "vida_util",
+   "confianza": "baja",
+   "desde": "2026-12-02",
+   "hasta": "2027-12-02",
+   "vidaUtil": 8,
+   "vencida": true,
+   "años": [
+    "2016"
+   ],
+   "ultima": {
+    "fecha": "2016-12-16",
+    "proveedor": "JOTATEC S R L",
+    "monto": 76000.0,
+    "moneda": "ARS",
+    "vence": null,
+    "objeto": "Adquisicion Cardiodesfibriladores.",
+    "ref": "443160"
+   },
+   "historial": [
+    {
+     "fecha": "2016-12-16",
+     "proveedor": "JOTATEC S R L",
+     "monto": 76000.0
+    }
+   ],
+   "url": "https://datos.gob.ar/dataset/jgm-sistema-contrataciones-electronicas",
+   "id": "pred-ar-f8fadf14d4",
+   "fuente": "COMPR.AR – datos.gob.ar"
+  },
+  {
+   "pais": "ar",
+   "comprador": "Hospital Nacional Prof. Alejandro Posadas",
+   "lugar": "Argentina",
+   "productoId": "resonador",
+   "producto": "Resonadores magnéticos",
+   "producto_en": "MRI scanners",
+   "base": "vida_util",
+   "confianza": "baja",
+   "desde": "2027-05-25",
+   "hasta": "2028-05-19",
+   "vidaUtil": 10,
+   "vencida": false,
+   "años": [
+    "2017"
+   ],
+   "ultima": {
+    "fecha": "2017-11-21",
+    "proveedor": "Siemens Healthcare S.A.",
+    "monto": 29417310.0,
+    "moneda": "ARS",
+    "vence": null,
+    "objeto": "ADQUISICIÓN DE EQUIPO DE RESONANCIA MAGNÉTICA NUCLEAR DE 1.5 TESLA. ADQUISICIÓN DE EQUIPO DE RESONANCIA MAGNÉTICA NUCLEAR DE 1.5 TESLA.",
+    "ref": "96-0023-LPU17"
+   },
+   "historial": [
+    {
+     "fecha": "2017-11-21",
+     "proveedor": "Siemens Healthcare S.A.",
+     "monto": 29417310.0
+    }
+   ],
+   "url": "https://datos.gob.ar/dataset/jgm-sistema-contrataciones-electronicas",
+   "id": "pred-ar-9d0ccc8cb8",
+   "fuente": "COMPR.AR – datos.gob.ar"
+  },
+  {
+   "pais": "ar",
+   "comprador": "Hospital Nacional Prof. Alejandro Posadas",
+   "lugar": "Argentina",
+   "productoId": "angiografo",
+   "producto": "Angiógrafos",
+   "producto_en": "Angiography systems",
+   "base": "vida_util",
+   "confianza": "baja",
+   "desde": "2027-08-19",
+   "hasta": "2028-08-13",
+   "vidaUtil": 10,
+   "vencida": false,
+   "años": [
+    "2018"
+   ],
+   "ultima": {
+    "fecha": "2018-02-15",
+    "proveedor": "Siemens Healthcare S.A.",
+    "monto": 18932428.0,
+    "moneda": "ARS",
+    "vence": null,
+    "objeto": "ADQUISICIÓN DE EQUIPO DE ANGIOGRAFIA DIGITAL ADQUISICIÓN DE EQUIPO DE ANGIOGRAFIA DIGITAL",
+    "ref": "96-0024-LPU17"
+   },
+   "historial": [
+    {
+     "fecha": "2018-02-15",
+     "proveedor": "Siemens Healthcare S.A.",
+     "monto": 18932428.0
+    }
+   ],
+   "url": "https://datos.gob.ar/dataset/jgm-sistema-contrataciones-electronicas",
+   "id": "pred-ar-ddb20bee6c",
+   "fuente": "COMPR.AR – datos.gob.ar"
+  },
+  {
+   "pais": "ar",
+   "comprador": "Hospital Nacional Dr. Baldomero Sommer",
+   "lugar": "Argentina",
+   "productoId": "tomografo",
+   "producto": "Tomógrafos",
+   "producto_en": "CT scanners",
+   "base": "vida_util",
+   "confianza": "baja",
+   "desde": "2028-05-25",
+   "hasta": "2029-05-20",
+   "vidaUtil": 10,
+   "vencida": false,
+   "años": [
+    "2018"
+   ],
+   "ultima": {
+    "fecha": "2018-11-21",
+    "proveedor": "PHILIPS ARGENTINA SA",
+    "monto": 12166294.0,
+    "moneda": "ARS",
+    "vence": null,
+    "objeto": "ADQUISICIÓN DE TOMOGRAFO COMPUTADO PARA EL SERVICIO DE RADIODIAGNOSTICO ADQUISICIÓN DE TOMOGRAFO COMPUTADO PARA EL SERVICIO DE RADIODIAGNOSTICO",
+    "ref": "97-0003-LPU18"
+   },
+   "historial": [
+    {
+     "fecha": "2018-11-21",
+     "proveedor": "PHILIPS ARGENTINA SA",
+     "monto": 12166294.0
+    }
+   ],
+   "url": "https://datos.gob.ar/dataset/jgm-sistema-contrataciones-electronicas",
+   "id": "pred-ar-4e3f170a06",
+   "fuente": "COMPR.AR – datos.gob.ar"
+  },
+  {
+   "pais": "ar",
+   "comprador": "Hospital Nacional Prof. Alejandro Posadas",
+   "lugar": "Argentina",
+   "productoId": "tomografo",
+   "producto": "Tomógrafos",
+   "producto_en": "CT scanners",
+   "base": "vida_util",
+   "confianza": "baja",
+   "desde": "2028-12-14",
+   "hasta": "2029-12-09",
+   "vidaUtil": 10,
+   "vencida": false,
+   "años": [
+    "2019"
+   ],
+   "ultima": {
+    "fecha": "2019-06-12",
+    "proveedor": "CANON MEDICAL SYSTEMS ARGENTINA S.A.",
+    "monto": 18800285.0,
+    "moneda": "ARS",
+    "vence": null,
+    "objeto": "Adquisición de UN (1) EQUIPO DE TOMOGRAFÍA SUBMILIMETRICO DE CUERPO ENTERO DE 64 CORTES Adquisición de UN (1) EQUIPO DE TOMOGRAFÍA SUBMILIMETRICO DE CUERPO ENTERO DE 64 CORTES",
+    "ref": "96-0018-LPU19"
+   },
+   "historial": [
+    {
+     "fecha": "2019-06-12",
+     "proveedor": "CANON MEDICAL SYSTEMS ARGENTINA S.A.",
+     "monto": 18800285.0
+    }
+   ],
+   "url": "https://datos.gob.ar/dataset/jgm-sistema-contrataciones-electronicas",
+   "id": "pred-ar-2186fd41ad",
+   "fuente": "COMPR.AR – datos.gob.ar"
+  }
+ ]
+}
