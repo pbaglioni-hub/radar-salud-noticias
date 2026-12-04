@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03",
+ "actualizado": "2026-12-04",
  "noticias": [
   {
    "id": "mx-imss-manufactura-ortesis-protesis-2027-nov2026",
@@ -266,6 +266,50 @@
       },
       {
        "objeto": "Adquisición, dotación, reparación o suministro de órtesis y prótesis (2027)"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "mx-imss-hemodinamia-radiologia-integral-2027-2031",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-11-24",
+   "ambito": "Federal",
+   "organismo": "IMSS",
+   "titulo": "IMSS opens multi-year, record-size tender for integral hemodynamics and interventional radiology service 2027-2031",
+   "resumen": "IMSS published international tender LA-50-GYR-050GYR988-T-9-2026 for an integral medical service for hemodynamics and interventional radiology (SMI-HERI) covering 2027-2031, with a budget ceiling between MXN 6,142,505,202.96 and MXN 15,338,616,426.55 before VAT — the largest of the three multi-year \"integral service\" mega-tenders published this cycle, alongside ophthalmology and transplants. The bid opening is December 10, 2026, with the award decision on December 30, 2026.",
+   "accion": "Hemodynamics/interventional cardiology service providers, and the device and consumable suppliers feeding those contracts (stents, catheters, pacemakers), should review scope and budget ceilings now.",
+   "fuente": {
+    "nombre": "SIDOF",
+    "url": "https://sidof.segob.gob.mx/notas/docFuente/5805479"
+   },
+   "licitaciones": [
+    {
+     "numero": "LA-50-GYR-050GYR988-T-9-2026",
+     "objeto": "Servicio Médico Integral para Hemodinamia y Radiología Intervencionista (SMI para HERI) 2027-2031",
+     "apertura": "2026-12-10",
+     "hora": "13:00",
+     "monto": "$6,142,505,202.96 a $15,338,616,426.55 (volumen a adquirir, antes de IVA)",
+     "lugar": "IMSS (ComprasMX)",
+     "rubro": "cardiovascular",
+     "trad": {
+      "es": {
+       "objeto": "Servicio Médico Integral para Hemodinamia y Radiología Intervencionista (SMI para HERI) 2027-2031"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "es": {
+     "titulo": "El IMSS abre licitación plurianual récord para servicio integral de hemodinamia y radiología intervencionista 2027-2031",
+     "resumen": "El IMSS publicó la licitación pública internacional LA-50-GYR-050GYR988-T-9-2026 para un servicio médico integral de hemodinamia y radiología intervencionista (SMI-HERI) que cubre el periodo 2027-2031, con un volumen a adquirir de entre MXN 6,142,505,202.96 y MXN 15,338,616,426.55 antes de IVA: la mayor de las tres megalicitaciones plurianuales de \"servicio integral\" publicadas en este ciclo, junto con oftalmología y trasplantes. La apertura de ofertas es el 10 de diciembre de 2026, con fallo el 30 de diciembre de 2026.",
+     "accion": "Los proveedores de servicios de hemodinamia/cardiología intervencionista, y los proveedores de equipo e insumos que abastecen esos contratos (stents, catéteres, marcapasos), deberían revisar desde ahora el alcance y los volúmenes de adquisición.",
+     "licitaciones": [
+      {
+       "objeto": "Servicio Médico Integral para Hemodinamia y Radiología Intervencionista (SMI para HERI) 2027-2031"
       }
      ]
     }

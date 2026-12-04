@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-23",
+ "actualizado": "2026-12-04",
  "adjudicaciones": [
   {
    "id": "mx-imss-philips-angiografos-nov2026",
@@ -238,6 +238,318 @@
     "es": {
      "objeto": "Acelerador lineal de alta energía para radioterapia, con sistemas de planeación, información, fijación y dosimetría, mesa plana y tomógrafo computarizado simulador de 16 cortes",
      "detalle": "Comunicación de fallo fechada 8 de abril de 2026, 10:10 h, bajo el programa de inversión \"Sustitución de Equipo de Radioterapia\" de IMSS-Bienestar. Monto con IVA incluido por una sola partida (el acelerador lineal con sus sistemas asociados); la fuente no detalla precio unitario desglosado."
+    }
+   }
+  },
+  {
+   "id": "mx-imss-colima-hemodinamia-feb2026",
+   "fecha": "2026-02-19",
+   "ambito": "Colima",
+   "organismo": "IMSS (Órgano de Operación Administrativa Desconcentrada Regional Colima)",
+   "procedimiento": "Licitación Pública Electrónica Nacional LA-50-GYR-050GYR012-N-42-2026 (subrogated hemodynamics diagnostic and laboratory service)",
+   "objeto": "Subrogated medical service for hemodynamics diagnosis and laboratory (diagnostic coronary angiography, coronary angioplasty with drug-eluting and non-drug-eluting stents, MRI-compatible pacemaker implantation), through December 31, 2026",
+   "rubro": "cardiovascular",
+   "proveedor": "Instituto Cardiológico y Endovascular, S.A. de C.V.",
+   "monto": 1941871.56,
+   "moneda": "MXN",
+   "detalle": "Acta de fallo dated February 19, 2026 (contract 050GYR012N04226-..., in force from March 12, 2026 to December 31, 2026). Eleven priced line items: diagnostic angiography, coronary angioplasty with 1-4 non-drug-eluting or drug-eluting stents plus balloon, and MRI-compatible pacemakers (VVI and DDD-R). Amounts before VAT (16%); sole bidder.",
+   "vence": "2026-12-31",
+   "precios": [
+    {
+     "item": "Diagnostic coronary angiography procedure",
+     "precio": 25813.54,
+     "trad": {
+      "es": {
+       "item": "Procedimiento diagnóstico de angiografía"
+      }
+     }
+    },
+    {
+     "item": "Coronary angioplasty with 1 non-drug-eluting stent plus balloon",
+     "precio": 18930.88,
+     "trad": {
+      "es": {
+       "item": "Angioplastia coronaria con un (1) stent no medicado más balón"
+      }
+     }
+    },
+    {
+     "item": "Coronary angioplasty with 2 non-drug-eluting stents plus balloon",
+     "precio": 20500.0,
+     "trad": {
+      "es": {
+       "item": "Angioplastia coronaria con dos (2) stents no medicados más balón"
+      }
+     }
+    },
+    {
+     "item": "Coronary angioplasty with 3 non-drug-eluting stents plus balloon",
+     "precio": 23310.19,
+     "trad": {
+      "es": {
+       "item": "Angioplastia coronaria con tres (3) stents no medicados más balón"
+      }
+     }
+    },
+    {
+     "item": "Coronary angioplasty with 4 non-drug-eluting stents plus balloon",
+     "precio": 25999.85,
+     "trad": {
+      "es": {
+       "item": "Angioplastia coronaria con cuatro (4) stents no medicados más balón"
+      }
+     }
+    },
+    {
+     "item": "Coronary angioplasty with 1 drug-eluting stent plus balloon",
+     "precio": 84663.35,
+     "trad": {
+      "es": {
+       "item": "Angioplastia coronaria con un (1) stent medicado más balón"
+      }
+     }
+    },
+    {
+     "item": "Coronary angioplasty with 2 or more drug-eluting stents plus balloon",
+     "precio": 110107.69,
+     "trad": {
+      "es": {
+       "item": "Angioplastia coronaria con dos (2) o más stents medicados más balón"
+      }
+     }
+    },
+    {
+     "item": "Coronary angioplasty with 3 or more drug-eluting stents plus balloon",
+     "precio": 112455.0,
+     "trad": {
+      "es": {
+       "item": "Angioplastia coronaria con tres (3) o más stents medicados más balón"
+      }
+     }
+    },
+    {
+     "item": "Coronary angioplasty with 4 or more drug-eluting stents plus balloon",
+     "precio": 113720.0,
+     "trad": {
+      "es": {
+       "item": "Angioplastia coronaria con cuatro (4) o más stents medicados más balón"
+      }
+     }
+    },
+    {
+     "item": "MRI-compatible permanent pacemaker, VVI",
+     "precio": 73331.62,
+     "trad": {
+      "es": {
+       "item": "Marcapaso definitivo VVI apto para resonancia"
+      }
+     }
+    },
+    {
+     "item": "MRI-compatible permanent pacemaker, DDD-R",
+     "precio": 82121.72,
+     "trad": {
+      "es": {
+       "item": "Marcapaso definitivo DDD-R apto para resonancia"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "IMSS (reposipot.imss.gob.mx)",
+    "url": "https://reposipot.imss.gob.mx/OOAD/COLIMA/2026/1.%20PRIMER%20TRIMESTRE/SIPOT%20LA-N-42-2026/6.%20acta_de_fallo-42.pdf"
+   },
+   "trad": {
+    "es": {
+     "objeto": "Servicio médico subrogado de diagnóstico y laboratorio de hemodinamia (angiografía coronaria diagnóstica, angioplastia coronaria con stents medicados y no medicados, implante de marcapasos aptos para resonancia), hasta el 31 de diciembre de 2026",
+     "detalle": "Acta de fallo fechada el 19 de febrero de 2026 (contrato 050GYR012N04226-..., vigente del 12 de marzo al 31 de diciembre de 2026). Once partidas con precio: angiografía diagnóstica, angioplastia coronaria con 1 a 4 stents no medicados o medicados más balón, y marcapasos aptos para resonancia (VVI y DDD-R). Montos antes de IVA (16%); único licitante."
+    }
+   }
+  },
+  {
+   "id": "mx-imss-colima-hemodinamia-radiologia-ene2026",
+   "fecha": "2026-01-23",
+   "ambito": "Colima",
+   "organismo": "IMSS (Órgano de Operación Administrativa Desconcentrada Regional Colima)",
+   "procedimiento": "Licitación Pública Electrónica Nacional LA-50-GYR-050GYR012-N-26-2026 (integral medical service for hemodynamics and interventional radiology)",
+   "objeto": "Integral medical service for hemodynamics and interventional radiology (diagnostic and therapeutic catheterization procedures plus associated consumables: coated balloons, intra-aortic counterpulsation balloon, drug-eluting stents, thrombus-extraction and imaging catheters, pacemaker leads), February 16 to April 30, 2026",
+   "rubro": "cardiovascular",
+   "proveedor": "Diseño y Desarrollo Médico, S.A. de C.V.",
+   "monto": 8303673.56,
+   "moneda": "MXN",
+   "detalle": "Acta de fallo dated January 23, 2026 (contract 050GYR012N02626-025-00), sole bidder, contract valid February 16 to April 30, 2026. Pricing covers diagnostic/interventional procedures and a long list of catheterization consumables; a representative subset of 13 priced items is listed here. Amounts before VAT (16%).",
+   "vence": "2026-04-30",
+   "precios": [
+    {
+     "item": "Diagnostic femoral catheterization procedure (adult)",
+     "precio": 1980.0,
+     "trad": {
+      "es": {
+       "item": "Procedimiento de cateterismo diagnóstico adulto femoral"
+      }
+     }
+    },
+    {
+     "item": "Diagnostic radial cardiac catheterization procedure (adult or pediatric)",
+     "precio": 4985.0,
+     "trad": {
+      "es": {
+       "item": "Procedimiento de cateterismo cardiaco diagnóstico por técnica radial (adulto o pediátrico)"
+      }
+     }
+    },
+    {
+     "item": "Balloon angioplasty (ACTP) procedure",
+     "precio": 9750.0,
+     "trad": {
+      "es": {
+       "item": "Procedimiento de ACTP (angioplastia) con balón"
+      }
+     }
+    },
+    {
+     "item": "Direct angioplasty procedure, radial technique",
+     "precio": 12190.0,
+     "trad": {
+      "es": {
+       "item": "Procedimiento de angioplastia directa por técnica radial"
+      }
+     }
+    },
+    {
+     "item": "Direct angioplasty procedure, femoral technique",
+     "precio": 6190.0,
+     "trad": {
+      "es": {
+       "item": "Procedimiento de angioplastia directa por técnica femoral"
+      }
+     }
+    },
+    {
+     "item": "Drug-coated coronary balloon (paclitaxel or sirolimus), various sizes",
+     "precio": 13990.0,
+     "trad": {
+      "es": {
+       "item": "Balón coronario con medicamento (paclitaxel o sirolimus), diversas medidas"
+      }
+     }
+    },
+    {
+     "item": "Intra-aortic counterpulsation balloon catheter, 30/40/50 cc",
+     "precio": 19990.0,
+     "trad": {
+      "es": {
+       "item": "Balón de contrapulsación de 30, 40 o 50 cc"
+      }
+     }
+    },
+    {
+     "item": "High-pressure non-compliant coronary angioplasty balloon",
+     "precio": 6750.0,
+     "trad": {
+      "es": {
+       "item": "Balón de angioplastia coronaria de alta presión no complaciente"
+      }
+     }
+    },
+    {
+     "item": "High-definition intracoronary OCT/rotational IVUS imaging catheter (60 MHz)",
+     "precio": 27450.0,
+     "trad": {
+      "es": {
+       "item": "Catéter para adquisición de imágenes OCT intravascular o ultrasonido intracoronario de tipo mecánica rotatoria de 60 Mhz, alta definición"
+      }
+     }
+    },
+    {
+     "item": "Intracoronary thrombus-extraction catheter",
+     "precio": 14500.0,
+     "trad": {
+      "es": {
+       "item": "Extractor de trombos intracoronario"
+      }
+     }
+    },
+    {
+     "item": "Temporary bipolar pacemaker lead/electrode",
+     "precio": 13000.0,
+     "trad": {
+      "es": {
+       "item": "Electrodo para marcapaso temporal bipolar"
+      }
+     }
+    },
+    {
+     "item": "Pericardiocentesis kit",
+     "precio": 11450.0,
+     "trad": {
+      "es": {
+       "item": "Kit de pericardiocentésis"
+      }
+     }
+    },
+    {
+     "item": "Drug-eluting coronary stent (everolimus or zotarolimus, platinum-chromium or cobalt-chromium)",
+     "precio": 690.0,
+     "trad": {
+      "es": {
+       "item": "Prótesis endovascular coronaria (stent medicado) con revestimiento de everolimus en platino cromo o zotarolimus/everolimus en cromo cobalto"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "IMSS (reposipot.imss.gob.mx)",
+    "url": "https://reposipot.imss.gob.mx/OOAD/COLIMA/2026/1.%20PRIMER%20TRIMESTRE/SIPOT%20LA-N-26-2026/6.%20acta_de_fallo.pdf"
+   },
+   "trad": {
+    "es": {
+     "objeto": "Servicio médico integral para hemodinamia y radiología intervencionista (procedimientos de cateterismo diagnóstico y terapéutico más insumos asociados: balones recubiertos, balón de contrapulsación, stents medicados, catéteres de extracción de trombos e imagen, electrodos de marcapaso), del 16 de febrero al 30 de abril de 2026",
+     "detalle": "Acta de fallo fechada el 23 de enero de 2026 (contrato 050GYR012N02626-025-00), único licitante, vigencia del 16 de febrero al 30 de abril de 2026. Los precios cubren procedimientos diagnósticos/terapéuticos y una larga lista de insumos de cateterismo; aquí se incluye una muestra representativa de 13 partidas con precio. Montos antes de IVA (16%)."
+    }
+   }
+  },
+  {
+   "id": "mx-imss-queretaro-angioplastia-subrogada-nov2025",
+   "fecha": "2025-11-27",
+   "ambito": "Querétaro",
+   "organismo": "IMSS (Órgano de Operación Administrativa Desconcentrada Regional Querétaro)",
+   "procedimiento": "Licitación Pública Electrónica Nacional LA-50-GYR-050GYR075-N-5-2026 (subrogated angioplasty service)",
+   "objeto": "Subrogated angioplasty service (therapeutic percutaneous coronary intervention) for 2026, including endovascular fibrinolysis treatment",
+   "rubro": "cardiovascular",
+   "proveedor": "Instituto de Corazón de Querétaro, S.A. de C.V. (joint venture with CHSISI Salud, S.A.P.I. de C.V.)",
+   "monto": 3049900,
+   "moneda": "MXN",
+   "detalle": "Acta de fallo dated November 27, 2025 (contract 050GYR075N00526-001-00), sole bidder, contract valid January 1 to December 31, 2026. Two priced line items: therapeutic percutaneous coronary intervention (10 to 25 procedures) and endovascular fibrinolysis treatment (1 to 3 procedures). Amounts before VAT (16%); performance bond 10% (MXN 304,990).",
+   "vence": "2026-12-31",
+   "precios": [
+    {
+     "item": "Percutaneous coronary intervention (therapeutic angioplasty)",
+     "precio": 115887.2,
+     "trad": {
+      "es": {
+       "item": "Intervencionismo coronario percutáneo terapéutico"
+      }
+     }
+    },
+    {
+     "item": "Endovascular fibrinolysis treatment",
+     "precio": 73762.0,
+     "trad": {
+      "es": {
+       "item": "Tratamiento endovascular mediante fibrinólisis"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "IMSS (reposipot.imss.gob.mx)",
+    "url": "https://reposipot.imss.gob.mx/OOAD/QUERETARO/1er%20Trimestre%202026/Licitaciones%20Publicas/LA-N-5-2026/acta_de_fallo-firmada%20(32).pdf"
+   },
+   "trad": {
+    "es": {
+     "objeto": "Servicio subrogado de angioplastia (intervencionismo coronario percutáneo terapéutico) para 2026, incluye tratamiento endovascular mediante fibrinólisis",
+     "detalle": "Acta de fallo fechada el 27 de noviembre de 2025 (contrato 050GYR075N00526-001-00), único licitante, vigencia del 1 de enero al 31 de diciembre de 2026. Dos partidas con precio: intervencionismo coronario percutáneo terapéutico (de 10 a 25 procedimientos) y tratamiento endovascular mediante fibrinólisis (de 1 a 3 procedimientos). Montos antes de IVA (16%); garantía de cumplimiento 10% (MXN 304,990)."
     }
    }
   }

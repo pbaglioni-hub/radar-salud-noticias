@@ -1,6 +1,186 @@
 {
- "actualizado": "2026-12-03",
+ "actualizado": "2026-12-04",
  "noticias": [
+  {
+   "id": "pami-aperturas-cardiovascular-4-10dic-2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-12-04",
+   "ambito": "Nación",
+   "organismo": "PAMI",
+   "titulo": "PAMI suma ocho nuevas compulsas cardiovasculares de alta complejidad entre el 4 y el 10 de diciembre: reparación mitral, válvulas aórticas, microstent y aterectomía rotacional",
+   "resumen": "El calendario de compulsas abreviadas (CA) de PAMI (Nivel Central) incorporó ocho aperturas de alta complejidad cardiovascular no informadas previamente, todas a las 11:00 hs: CA 1587/26 (dispositivo de reparación percutánea valvular mitral con set de punción transeptal), apertura 4/12; CA 1591/26 (microstent de celdas cerradas tipo ACCLINO o equivalente), CA 1592/26 (endoprótesis de aorta abdominal con rama contralateral e ilíaca con preservación hipogástrica) y CA 1595/26 (kit de aterectomía rotacional periférica), las tres con apertura 9/12; y CA 1588/26 (válvula aórtica transcatéter transfemoral expandible por balón), CA 1594/26 (válvula aórtica biológica con estructura de nitinol, sin sutura), CA 1596/26 (kit de aterectomía rotacional periférica) y CA 1609/26 (sistema de reparación percutánea de válvula mitral borde a borde), las cuatro con apertura 10/12.",
+   "accion": "Proveedores de dispositivos de reparación mitral, válvulas TAVI, microstents y sistemas de aterectomía rotacional deben revisar los pliegos antes de las aperturas del 4, 9 y 10 de diciembre.",
+   "fuente": {
+    "nombre": "PAMI – Prestadores (Calendario de Aperturas, Nivel Central)",
+    "url": "https://prestadores.pami.org.ar/result.php?c=7-1-1-3&par=1"
+   },
+   "licitaciones": [
+    {
+     "numero": "CA 1587/26",
+     "objeto": "Dispositivo para reparación percutánea valvular mitral, con set de punción transeptal",
+     "apertura": "2026-12-04",
+     "hora": "11:00",
+     "lugar": "Nivel Central",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Percutaneous mitral valve repair device with transseptal puncture set"
+      }
+     }
+    },
+    {
+     "numero": "CA 1591/26",
+     "objeto": "Microstent de celdas cerradas, referencia tipo ACCLINO o equivalente",
+     "apertura": "2026-12-09",
+     "hora": "11:00",
+     "lugar": "Nivel Central",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Closed-cell microstent, ACCLINO type or equivalent"
+      }
+     }
+    },
+    {
+     "numero": "CA 1592/26",
+     "objeto": "Endoprótesis de aorta abdominal con rama contralateral, endoprótesis ilíaca con preservación de rama hipogástrica y extensiones ilíacas",
+     "apertura": "2026-12-09",
+     "hora": "11:00",
+     "lugar": "Nivel Central",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Abdominal aortic endoprosthesis with contralateral branch, iliac endoprosthesis with hypogastric branch preservation and iliac extensions"
+      }
+     }
+    },
+    {
+     "numero": "CA 1595/26",
+     "objeto": "Kit de aterectomía rotacional periférica, sin catéter IVUS",
+     "apertura": "2026-12-09",
+     "hora": "11:00",
+     "lugar": "Nivel Central",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Peripheral rotational atherectomy kit, without IVUS catheter"
+      }
+     }
+    },
+    {
+     "numero": "CA 1588/26",
+     "objeto": "Válvula aórtica transcatéter transfemoral expandible por balón",
+     "apertura": "2026-12-10",
+     "hora": "11:00",
+     "lugar": "Nivel Central",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Balloon-expandable transfemoral transcatheter aortic valve"
+      }
+     }
+    },
+    {
+     "numero": "CA 1594/26",
+     "objeto": "Válvula aórtica biológica con estructura de nitinol y tratamiento anticalcificante, sin sutura",
+     "apertura": "2026-12-10",
+     "hora": "11:00",
+     "lugar": "Nivel Central",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Biological aortic valve with nitinol frame and anti-calcification treatment, sutureless"
+      }
+     }
+    },
+    {
+     "numero": "CA 1596/26",
+     "objeto": "Kit de aterectomía rotacional periférica, sin catéter IVUS",
+     "apertura": "2026-12-10",
+     "hora": "11:00",
+     "lugar": "Nivel Central",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Peripheral rotational atherectomy kit, without IVUS catheter"
+      }
+     }
+    },
+    {
+     "numero": "CA 1609/26",
+     "objeto": "Sistema para reparación percutánea de válvula mitral borde a borde, con set de punción transeptal",
+     "apertura": "2026-12-10",
+     "hora": "11:00",
+     "lugar": "Nivel Central",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Percutaneous edge-to-edge mitral valve repair system with transseptal puncture set"
+      }
+     }
+    }
+   ],
+   "comentario": "La concentración de ocho compulsas de alta gama en una semana -dos válvulas aórticas transcatéter, dos sistemas de reparación mitral borde a borde y dos kits de aterectomía rotacional- confirma que PAMI sigue canalizando la demanda de estructurales e intervencionismo coronario/periférico por compulsa abreviada semanal, y no por licitación anual consolidada.",
+   "trad": {
+    "en": {
+     "titulo": "PAMI adds eight new high-complexity cardiovascular purchase processes between December 4 and 10: mitral repair, aortic valves, microstent and rotational atherectomy",
+     "resumen": "PAMI's (Central Level) abbreviated-purchase (CA) calendar added eight previously unreported high-complexity cardiovascular openings, all at 11:00: CA 1587/26 (percutaneous mitral valve repair device with transseptal puncture set), opening Dec 4; CA 1591/26 (closed-cell microstent, ACCLINO type or equivalent), CA 1592/26 (abdominal aortic endoprosthesis with contralateral branch and iliac branch with hypogastric preservation) and CA 1595/26 (peripheral rotational atherectomy kit), all three opening Dec 9; and CA 1588/26 (balloon-expandable transfemoral transcatheter aortic valve), CA 1594/26 (sutureless biological aortic valve with nitinol frame), CA 1596/26 (peripheral rotational atherectomy kit) and CA 1609/26 (percutaneous edge-to-edge mitral valve repair system), all four opening Dec 10.",
+     "accion": "Suppliers of mitral repair devices, TAVI valves, microstents and rotational atherectomy systems should review the bidding documents before the December 4, 9 and 10 openings.",
+     "comentario": "The concentration of eight high-end purchase processes in one week -two transcatheter aortic valves, two edge-to-edge mitral repair systems and two rotational atherectomy kits- confirms PAMI keeps channeling demand for structural and coronary/peripheral intervention devices through weekly abbreviated purchases rather than a consolidated annual tender.",
+     "licitaciones": [
+      {
+       "objeto": "Percutaneous mitral valve repair device with transseptal puncture set"
+      },
+      {
+       "objeto": "Closed-cell microstent, ACCLINO type or equivalent"
+      },
+      {
+       "objeto": "Abdominal aortic endoprosthesis with contralateral branch, iliac endoprosthesis with hypogastric branch preservation and iliac extensions"
+      },
+      {
+       "objeto": "Peripheral rotational atherectomy kit, without IVUS catheter"
+      },
+      {
+       "objeto": "Balloon-expandable transfemoral transcatheter aortic valve"
+      },
+      {
+       "objeto": "Biological aortic valve with nitinol frame and anti-calcification treatment, sutureless"
+      },
+      {
+       "objeto": "Peripheral rotational atherectomy kit, without IVUS catheter"
+      },
+      {
+       "objeto": "Percutaneous edge-to-edge mitral valve repair system with transseptal puncture set"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "anmat-prohibe-hanshi-magnetic-tape-dic-2026",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "dispositivos",
+   "fecha": "2026-12-03",
+   "ambito": "Nación",
+   "organismo": "ANMAT",
+   "titulo": "ANMAT prohíbe todos los productos médicos de Hanshi S.R.L. y las cintas Kinesiology Taping de Magnetic Tape por falta de autorización",
+   "resumen": "Mediante la Disposición 7613/2026, publicada en el Boletín Oficial el 3 de diciembre de 2026, ANMAT prohibió en todo el país el uso, la comercialización y la distribución de todos los productos médicos de la firma Hanshi S.R.L. (CUIT 30-71689395-9) -entre ellos fajas de compresión abdominal, algunas usadas para sostener bolsas colectoras de pacientes ostomizados- y de todos los lotes, modelos y medidas de las cintas Kinesiology Taping de la marca Magnetic Tape (fabricadas por Magnetic Tape SLU, España), notificando también la medida a Divimed S.R.L. Ambas prohibiciones rigen \"hasta tanto obtengan su correspondiente autorización\" sanitaria.",
+   "accion": "Distribuidores, depósitos y prestadores que tengan en stock fajas de compresión de la marca Hanshi o cintas Kinesiology Taping de Magnetic Tape deben retirarlas de circulación hasta que las firmas regularicen su registro sanitario ante ANMAT.",
+   "fuente": {
+    "nombre": "Perfil – ANMAT prohibió una serie de insumos médicos",
+    "url": "https://www.perfil.com/sociedad/la-anmat-prohibio-una-serie-de-insumos-medicos-el-motivo-y-a-que-marcas-afecta-akOGY9M0kXmq"
+   },
+   "trad": {
+    "en": {
+     "titulo": "ANMAT bans all medical products from Hanshi S.R.L. and Magnetic Tape's Kinesiology Taping for lacking authorization",
+     "resumen": "Through Disposición 7613/2026, published in the Official Gazette on December 3, 2026, ANMAT banned the use, marketing and distribution nationwide of all medical products from Hanshi S.R.L. (CUIT 30-71689395-9) -including abdominal compression belts, some used to hold ostomy collection bags- and of all batches, models and sizes of Magnetic Tape's Kinesiology Taping (made by Magnetic Tape SLU, Spain), also notifying the measure to Divimed S.R.L. Both bans apply \"until they obtain the corresponding authorization\".",
+     "accion": "Distributors, warehouses and providers holding Hanshi-brand compression belts or Magnetic Tape Kinesiology Taping must withdraw them from circulation until the firms regularize their sanitary registration with ANMAT."
+    }
+   }
+  },
   {
    "id": "pami-aperturas-cardiovascular-30nov-1dic-2026",
    "nivel": "amarillo",

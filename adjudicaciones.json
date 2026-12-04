@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30",
+ "actualizado": "2026-12-04",
  "adjudicaciones": [
   {
    "id": "ar-fernandez-hemodinamia-1177-26-femani",
@@ -650,6 +650,278 @@
     "en": {
      "objeto": "Heart valves and valved conduits",
      "detalle": "The notice reports only the total amount, without a breakdown by line item."
+    }
+   }
+  },
+  {
+   "id": "ar-hgajaf-angioplastia-femanimedical-106-20",
+   "fecha": "2020-05-11",
+   "ambito": "Ciudad de Buenos Aires",
+   "organismo": "Hospital General de Agudos Juan A. Fernández (GCABA)",
+   "procedimiento": "Licitación Pública 418-0106-LPU20 – Dictamen de Evaluación N° 106/20 (Expte. N° 4.441.281-HGAJAF-2020)",
+   "objeto": "Balón de angioplastia coronaria y otros insumos de hemodinamia (renglones 1, 4 y 5)",
+   "rubro": "cardiovascular",
+   "proveedor": "Femani Medical S.A.",
+   "monto": 10387404,
+   "moneda": "ARS",
+   "detalle": "Adjudicación publicada en el Boletín Oficial de la Ciudad del 11/05/2020 (N° 5866), dentro de la Licitación Pública 418-0106-LPU20 (\"Adquisición balón para angioplastia coronaria y otros - Servicio de Hemodinamia\"): renglón 1, 140 unidades a $5.880,60 c/u ($823.284,00); renglón 4, 10 unidades a $6.792,00 c/u ($67.920,00); renglón 5, 340 unidades a $27.930,00 c/u ($9.496.200,00). El aviso no describe el insumo específico de cada renglón más allá del objeto general de la licitación.",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Insumo de hemodinamia (renglón 1, balón de angioplastia coronaria u otros)",
+     "precio": 5880.6,
+     "cantidad": 140,
+     "trad": {
+      "en": {
+       "item": "Hemodynamics supply (line item 1, coronary angioplasty balloon or other)"
+      }
+     }
+    },
+    {
+     "item": "Insumo de hemodinamia (renglón 4)",
+     "precio": 6792.0,
+     "cantidad": 10,
+     "trad": {
+      "en": {
+       "item": "Hemodynamics supply (line item 4)"
+      }
+     }
+    },
+    {
+     "item": "Insumo de hemodinamia (renglón 5)",
+     "precio": 27930.0,
+     "cantidad": 340,
+     "trad": {
+      "en": {
+       "item": "Hemodynamics supply (line item 5)"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "Boletín Oficial de la Ciudad de Buenos Aires – adjudicación",
+    "url": "https://documentosboletinoficial.buenosaires.gob.ar/publico/20200511.pdf"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Coronary angioplasty balloon and other hemodynamics supplies (line items 1, 4 and 5)",
+     "detalle": "Award published in the Buenos Aires City Official Gazette on 05/11/2020 (No. 5866), under Public Tender 418-0106-LPU20 (\"Purchase of coronary angioplasty balloon and other items - Hemodynamics Department\"): line item 1, 140 units at ARS 5,880.60 each (ARS 823,284.00); line item 4, 10 units at ARS 6,792.00 each (ARS 67,920.00); line item 5, 340 units at ARS 27,930.00 each (ARS 9,496,200.00). The notice does not describe the specific supply for each line item beyond the tender's general purpose."
+    }
+   }
+  },
+  {
+   "id": "ar-hgajaf-angioplastia-fvendovascular-106-20",
+   "fecha": "2020-05-11",
+   "ambito": "Ciudad de Buenos Aires",
+   "organismo": "Hospital General de Agudos Juan A. Fernández (GCABA)",
+   "procedimiento": "Licitación Pública 418-0106-LPU20 – Dictamen de Evaluación N° 106/20 (Expte. N° 4.441.281-HGAJAF-2020)",
+   "objeto": "Insumo de hemodinamia (renglones 2 y 3)",
+   "rubro": "cardiovascular",
+   "proveedor": "FV Endovascular S.R.L.",
+   "monto": 186100,
+   "moneda": "ARS",
+   "detalle": "Dentro de la misma licitación 418-0106-LPU20: renglón 2, 10 unidades a $10.500,00 c/u ($105.000,00). El renglón 3 también fue adjudicado a esta firma por un total de $81.100,00 según el Boletín Oficial, pero el precio unitario allí consignado ($100,00 para 10 unidades) es matemáticamente inconsistente con ese total, por lo que no se informa como precio unitario verificado; se incluye solo el monto total de ese renglón.",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Insumo de hemodinamia (renglón 2)",
+     "precio": 10500.0,
+     "cantidad": 10,
+     "trad": {
+      "en": {
+       "item": "Hemodynamics supply (line item 2)"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "Boletín Oficial de la Ciudad de Buenos Aires – adjudicación",
+    "url": "https://documentosboletinoficial.buenosaires.gob.ar/publico/20200511.pdf"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Hemodynamics supply (line items 2 and 3)",
+     "detalle": "Under the same tender 418-0106-LPU20: line item 2, 10 units at ARS 10,500.00 each (ARS 105,000.00). Line item 3 was also awarded to this firm for a total of ARS 81,100.00 per the Official Gazette, but the unit price stated there (ARS 100.00 for 10 units) is mathematically inconsistent with that total, so it is not reported as a verified unit price; only that line item's total amount is included."
+    }
+   }
+  },
+  {
+   "id": "ar-hgajaf-angioplastia-biosud-106-20",
+   "fecha": "2020-05-11",
+   "ambito": "Ciudad de Buenos Aires",
+   "organismo": "Hospital General de Agudos Juan A. Fernández (GCABA)",
+   "procedimiento": "Licitación Pública 418-0106-LPU20 – Dictamen de Evaluación N° 106/20 (Expte. N° 4.441.281-HGAJAF-2020)",
+   "objeto": "Insumo de hemodinamia (renglón 6)",
+   "rubro": "cardiovascular",
+   "proveedor": "Biosud S.A.",
+   "monto": 670993,
+   "moneda": "ARS",
+   "detalle": "Dentro de la misma licitación 418-0106-LPU20: renglón 6, 100 unidades a $6.709,93 c/u ($670.993,00).",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Insumo de hemodinamia (renglón 6)",
+     "precio": 6709.93,
+     "cantidad": 100,
+     "trad": {
+      "en": {
+       "item": "Hemodynamics supply (line item 6)"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "Boletín Oficial de la Ciudad de Buenos Aires – adjudicación",
+    "url": "https://documentosboletinoficial.buenosaires.gob.ar/publico/20200511.pdf"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Hemodynamics supply (line item 6)",
+     "detalle": "Under the same tender 418-0106-LPU20: line item 6, 100 units at ARS 6,709.93 each (ARS 670,993.00)."
+    }
+   }
+  },
+  {
+   "id": "ar-hgajaf-angioplastia-unifarma-106-20",
+   "fecha": "2020-05-11",
+   "ambito": "Ciudad de Buenos Aires",
+   "organismo": "Hospital General de Agudos Juan A. Fernández (GCABA)",
+   "procedimiento": "Licitación Pública 418-0106-LPU20 – Dictamen de Evaluación N° 106/20 (Expte. N° 4.441.281-HGAJAF-2020)",
+   "objeto": "Insumo de hemodinamia (renglón 7)",
+   "rubro": "cardiovascular",
+   "proveedor": "Unifarma S.A.",
+   "monto": 945000,
+   "moneda": "ARS",
+   "detalle": "Dentro de la misma licitación 418-0106-LPU20: renglón 7, 5 unidades a $189.000,00 c/u ($945.000,00).",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Insumo de hemodinamia (renglón 7)",
+     "precio": 189000.0,
+     "cantidad": 5,
+     "trad": {
+      "en": {
+       "item": "Hemodynamics supply (line item 7)"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "Boletín Oficial de la Ciudad de Buenos Aires – adjudicación",
+    "url": "https://documentosboletinoficial.buenosaires.gob.ar/publico/20200511.pdf"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Hemodynamics supply (line item 7)",
+     "detalle": "Under the same tender 418-0106-LPU20: line item 7, 5 units at ARS 189,000.00 each (ARS 945,000.00)."
+    }
+   }
+  },
+  {
+   "id": "ar-irps-ortesis-ortopediaalemana-423-20",
+   "fecha": "2020-05-11",
+   "ambito": "Ciudad de Buenos Aires",
+   "organismo": "Instituto de Rehabilitación Psicofísica (GCABA)",
+   "procedimiento": "Disposición Conjunta N° 46/IRPS/20 – Licitación Pública 446-0423-LPU20",
+   "objeto": "Ortesis larga",
+   "rubro": "traumatologia",
+   "proveedor": "Ortopedia Alemana Sociedad Anónima Comercial e Industrial",
+   "monto": 336857,
+   "moneda": "ARS",
+   "detalle": "Adjudicación publicada en el Boletín Oficial de la Ciudad del 11/05/2020 (N° 5866): renglón 1, 1 unidad de ortesis larga por $336.857,00.",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Ortesis larga",
+     "precio": 336857.0,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "Long leg orthosis"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "Boletín Oficial de la Ciudad de Buenos Aires – adjudicación",
+    "url": "https://documentosboletinoficial.buenosaires.gob.ar/publico/20200511.pdf"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Long leg orthosis",
+     "detalle": "Award published in the Buenos Aires City Official Gazette on 05/11/2020 (No. 5866): line item 1, 1 unit of long leg orthosis for ARS 336,857.00."
+    }
+   }
+  },
+  {
+   "id": "ar-irps-protesis-ortopediabernat-447-20",
+   "fecha": "2020-05-11",
+   "ambito": "Ciudad de Buenos Aires",
+   "organismo": "Instituto de Rehabilitación Psicofísica (GCABA)",
+   "procedimiento": "Disposición N° 47/IRPS/20 – Licitación Pública 446-0447-LPU20",
+   "objeto": "Prótesis para amputación de miembro inferior",
+   "rubro": "traumatologia",
+   "proveedor": "Ortopedia Bernat S.R.L.",
+   "monto": 975000,
+   "moneda": "ARS",
+   "detalle": "Adjudicación publicada en el Boletín Oficial de la Ciudad del 11/05/2020 (N° 5866): renglón 1, 1 unidad de prótesis para amputación de miembro inferior por $975.000,00.",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Prótesis para amputación de miembro inferior",
+     "precio": 975000.0,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "Lower limb amputation prosthesis"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "Boletín Oficial de la Ciudad de Buenos Aires – adjudicación",
+    "url": "https://documentosboletinoficial.buenosaires.gob.ar/publico/20200511.pdf"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Lower limb amputation prosthesis",
+     "detalle": "Award published in the Buenos Aires City Official Gazette on 05/11/2020 (No. 5866): line item 1, 1 unit of a lower limb amputation prosthesis for ARS 975,000.00."
+    }
+   }
+  },
+  {
+   "id": "ar-irps-protesis-osteolife-419-20",
+   "fecha": "2020-05-11",
+   "ambito": "Ciudad de Buenos Aires",
+   "organismo": "Instituto de Rehabilitación Psicofísica (GCABA)",
+   "procedimiento": "Disposición N° 48/IRPS/20 – Licitación Pública 446-0419-LPU20",
+   "objeto": "Prótesis para amputación de miembro inferior",
+   "rubro": "traumatologia",
+   "proveedor": "Osteolife S.R.L.",
+   "monto": 174500,
+   "moneda": "ARS",
+   "detalle": "Adjudicación publicada en el Boletín Oficial de la Ciudad del 11/05/2020 (N° 5866): renglón 1, 1 unidad de prótesis para amputación de miembro inferior por $174.500,00.",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Prótesis para amputación de miembro inferior",
+     "precio": 174500.0,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "Lower limb amputation prosthesis"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "Boletín Oficial de la Ciudad de Buenos Aires – adjudicación",
+    "url": "https://documentosboletinoficial.buenosaires.gob.ar/publico/20200511.pdf"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Lower limb amputation prosthesis",
+     "detalle": "Award published in the Buenos Aires City Official Gazette on 05/11/2020 (No. 5866): line item 1, 1 unit of a lower limb amputation prosthesis for ARS 174,500.00."
     }
    }
   }

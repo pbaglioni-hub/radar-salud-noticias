@@ -1,6 +1,119 @@
 {
- "actualizado": "2026-12-03",
+ "actualizado": "2026-12-04",
  "noticias": [
+  {
+   "id": "br-ms-dlog-medicamentos-pregoes-dez2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "medicamentos",
+   "fecha": "2026-12-04",
+   "ambito": "federal",
+   "organismo": "Ministerio da Saude - Departamento de Logistica em Saude (DLOG), UASG 250005",
+   "titulo": "Brazil's Health Ministry opens three federal pregoes for ustekinumab, adalimumab and five essential medicines, with sessions running December 8-17",
+   "resumen": "Three Sistema de Registro de Precos pregoes run by the Ministry of Health's Department of Health Logistics (DLOG, UASG 250005) open in the second week of December: Pregao Eletronico no 90129/2026 for ustekinumab 90 mg/mL and 5 mg/mL injectable solutions (5,381 and 4,609 units) opens December 8 at 09:00; Pregao Eletronico no 90132/2026 for five tablet medicines - alendronate sodium, dexchlorpheniramine maleate, ibuprofen, potassium permanganate and promethazine hydrochloride (over 2.8 million tablets combined) opens December 9 at 09:00; and Pregao Eletronico no 90136/2026 for adalimumab 40 mg injectable solution (1,918,919 doses) opens December 17 at 09:00. All three list the estimated budget as confidential (sigiloso) pending the proposal judgment.",
+   "accion": "Pharmaceutical manufacturers and distributors supplying the federal essential-medicines and biologics program should review each edital on the Ministry of Health's tender page and submit proposals ahead of the December 8, 9 and 17 sessions.",
+   "fuente": {
+    "nombre": "Ministerio da Saude",
+    "url": "https://www.gov.br/saude/pt-br/acesso-a-informacao/licitacoes-e-contratos/pregoes/2026/pregao-eletronico-no-90129-2026-dlog/edital.pdf"
+   },
+   "licitaciones": [
+    {
+     "numero": "Pregao Eletronico 90129/2026",
+     "objeto": "Aquisicao de Ustequinumabe 90 mg/mL e 5 mg/mL, solucao injetavel",
+     "apertura": "2026-12-08",
+     "hora": "09:00",
+     "lugar": "Ministerio da Saude - DLOG (federal)",
+     "rubro": "medicamentos",
+     "trad": {
+      "es": {
+       "objeto": "Adquisición de ustekinumab 90 mg/mL y 5 mg/mL, solución inyectable"
+      }
+     }
+    },
+    {
+     "numero": "Pregao Eletronico 90132/2026",
+     "objeto": "Aquisicao de Alendronato de Sodio, Dexclorfeniramina Maleato, Ibuprofeno, Permanganato de Potassio e Prometazina Cloridrato (comprimidos)",
+     "apertura": "2026-12-09",
+     "hora": "09:00",
+     "lugar": "Ministerio da Saude - DLOG (federal)",
+     "rubro": "medicamentos",
+     "trad": {
+      "es": {
+       "objeto": "Adquisición de alendronato de sodio, dexclorfeniramina maleato, ibuprofeno, permanganato de potasio y prometazina clorhidrato (comprimidos)"
+      }
+     }
+    },
+    {
+     "numero": "Pregao Eletronico 90136/2026",
+     "objeto": "Aquisicao de Adalimumabe 40 mg, solucao injetavel (1.918.919 doses)",
+     "apertura": "2026-12-17",
+     "hora": "09:00",
+     "lugar": "Ministerio da Saude - DLOG (federal)",
+     "rubro": "medicamentos",
+     "trad": {
+      "es": {
+       "objeto": "Adquisición de adalimumab 40 mg, solución inyectable (1.918.919 dosis)"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "es": {
+     "titulo": "El Ministerio de Salud de Brasil abre tres pregones federales por ustekinumab, adalimumab y cinco medicamentos esenciales, con sesiones entre el 8 y el 17 de diciembre",
+     "resumen": "Tres pregones electrónicos de registro de precios, a cargo del Departamento de Logística en Salud (DLOG, UASG 250005) del Ministerio de Salud, abren en la segunda semana de diciembre: el Pregão Eletrônico n° 90129/2026, por soluciones inyectables de ustekinumab 90 mg/mL y 5 mg/mL (5.381 y 4.609 unidades), abre el 8 de diciembre a las 09:00; el Pregão Eletrônico n° 90132/2026, por cinco medicamentos en comprimidos -alendronato de sodio, dexclorfeniramina maleato, ibuprofeno, permanganato de potasio y prometazina clorhidrato- (más de 2,8 millones de comprimidos en conjunto), abre el 9 de diciembre a las 09:00; y el Pregão Eletrônico n° 90136/2026, por solución inyectable de adalimumab 40 mg (1.918.919 dosis), abre el 17 de diciembre a las 09:00. Los tres edictos indican que el presupuesto estimado es confidencial (sigiloso) hasta el juzgamiento de las propuestas.",
+     "accion": "Los fabricantes y distribuidores farmacéuticos que abastecen el programa federal de medicamentos esenciales y biológicos deberían revisar cada edital en la página de licitaciones del Ministerio de Salud y presentar propuestas antes de las sesiones del 8, 9 y 17 de diciembre.",
+     "licitaciones": [
+      {
+       "objeto": "Adquisición de ustekinumab 90 mg/mL y 5 mg/mL, solución inyectable"
+      },
+      {
+       "objeto": "Adquisición de alendronato de sodio, dexclorfeniramina maleato, ibuprofeno, permanganato de potasio y prometazina clorhidrato (comprimidos)"
+      },
+      {
+       "objeto": "Adquisición de adalimumab 40 mg, solución inyectable (1.918.919 dosis)"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "br-ms-dlog-olaparibe-pregao90137-15dez2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "oncologia",
+   "fecha": "2026-12-04",
+   "ambito": "federal",
+   "organismo": "Ministerio da Saude - Departamento de Logistica em Saude (DLOG), UASG 250005",
+   "titulo": "Brazil's Health Ministry opens tender for olaparib tablets for the national oncology drug program",
+   "resumen": "Pregao Eletronico no 90137/2026 (SRP), run by the Ministry of Health's Department of Health Logistics (DLOG, UASG 250005), is tendering olaparib in two presentations: 100 mg (77,086 tablets) and 150 mg (727,075 tablets), tied to the Oncology Pharmaceutical Assistance Component (AF-ONCO). The proposal session opens December 15, 2026 at 10:00 Brasilia time; the estimated value is undisclosed (sigiloso) per the edital.",
+   "accion": "Oncology-drug manufacturers and distributors should review the edital on the Ministry of Health's tender page and submit proposals before the December 15 session; the awarded price will set a reference for AF-ONCO olaparib purchases nationwide.",
+   "fuente": {
+    "nombre": "Ministerio da Saude",
+    "url": "https://www.gov.br/saude/pt-br/acesso-a-informacao/licitacoes-e-contratos/pregoes/2026/pregao-eletronico-no-90137-2026-dlog/edital"
+   },
+   "licitaciones": [
+    {
+     "numero": "Pregao Eletronico 90137/2026",
+     "objeto": "Aquisicao de Olaparibe 100 mg e 150 mg, comprimido revestido",
+     "apertura": "2026-12-15",
+     "hora": "10:00",
+     "lugar": "Ministerio da Saude - DLOG (federal)",
+     "rubro": "oncologia",
+     "trad": {
+      "es": {
+       "objeto": "Adquisición de olaparib 100 mg y 150 mg, comprimido recubierto"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "es": {
+     "titulo": "El Ministerio de Salud de Brasil abre una licitación por comprimidos de olaparib para su programa nacional de oncología",
+     "resumen": "El Pregão Eletrônico n° 90137/2026 (SRP), a cargo del Departamento de Logística en Salud (DLOG, UASG 250005) del Ministerio de Salud, licita olaparib en dos presentaciones: 100 mg (77.086 comprimidos) y 150 mg (727.075 comprimidos), vinculado al Componente de Asistencia Farmacéutica en Oncología (AF-ONCO). La sesión de propuestas abre el 15 de diciembre de 2026 a las 10:00 hora de Brasilia; el valor estimado es reservado según el edital.",
+     "accion": "Los fabricantes y distribuidores de medicamentos oncológicos deberían revisar el edital en la página de licitaciones del Ministerio de Salud y presentar propuestas antes de la sesión del 15 de diciembre; el precio adjudicado fijará una referencia para las compras de olaparib del AF-ONCO a nivel nacional."
+    }
+   }
+  },
   {
    "id": "br-messejana-cd202636610-cateter-balao-introdutor-02dec2026",
    "nivel": "amarillo",
@@ -117,6 +230,52 @@
      }
     }
    ]
+  },
+  {
+   "id": "br-anvisa-alert-5403-elekta-monaco-cone-beam-angle",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "oncologia",
+   "fecha": "2026-11-27",
+   "ambito": "Federal",
+   "organismo": "ANVISA (Agencia Nacional de Vigilancia Sanitaria)",
+   "titulo": "ANVISA issues field alert for Elekta Monaco radiotherapy planning software over a cone-beam static-arc angle error",
+   "resumen": "Alert 5403 (Tecnovigilancia), published November 27, 2026, covers the Elekta Monaco treatment-planning system (Class III software as a medical device, registration 80569320003), made by Elekta Solutions AB (Sweden) and distributed by Elekta Medical Systems Comercio e Servicos Radioterapia Ltda. Affected versions 6.2.3.0, 6.2.3.1 and 6.3.0.0 can export a static cone-beam arc plan without the final gantry angle in the DICOM file; the record-and-verify system may then default that angle to the starting value, which the delivery system reads as a 360-degree rotation, risking a collision between the treatment unit and the patient. Field Correction Action FCA-ESAB-0014 covers units distributed in Rio Grande do Sul and Sao Paulo; the issue was identified by the company on May 30, 2026.",
+   "accion": "Radiotherapy and medical-physics teams using Monaco 6.2.3.0, 6.2.3.1 or 6.3.0.0 should avoid counterclockwise static cone-beam arcs, verify that start and end gantry angles match the approved plan in the record-and-verify system before each delivery, and run a full dry-run of the treatment as part of plan QA until Elekta's correction is applied.",
+   "fuente": {
+    "nombre": "Legismap (replica del boletin de Tecnovigilancia de ANVISA)",
+    "url": "https://legismap.com.br/conteudos/artigos-e-noticias/alertas-anvisa-em-27-11-2026"
+   },
+   "trad": {
+    "es": {
+     "titulo": "ANVISA emite una alerta de campo para el software de planificación de radioterapia Elekta Monaco por un error de ángulo en arcos estáticos de haz cónico",
+     "resumen": "La Alerta 5403 (Tecnovigilância), publicada el 27 de noviembre de 2026, abarca el sistema de planificación de tratamiento Elekta Monaco (software como dispositivo médico, Clase III, registro 80569320003), fabricado por Elekta Solutions AB (Suecia) y distribuido por Elekta Medical Systems Comércio e Serviços Radioterapia Ltda. Las versiones afectadas 6.2.3.0, 6.2.3.1 y 6.3.0.0 pueden exportar un plan de arco estático de haz cónico sin el ángulo final del pórtico en el archivo DICOM; el sistema de registro y verificación puede entonces asignarle a ese ángulo el valor inicial, lo que el equipo de entrega interpreta como una rotación de 360 grados, con riesgo de colisión entre el equipo de tratamiento y el paciente. La Acción de Corrección de Campo FCA-ESAB-0014 abarca unidades distribuidas en Rio Grande do Sul y San Pablo; la empresa identificó el problema el 30 de mayo de 2026.",
+     "accion": "Los equipos de radioterapia y física médica que usan Monaco 6.2.3.0, 6.2.3.1 o 6.3.0.0 deberían evitar los arcos estáticos antihorarios de haz cónico, verificar que los ángulos inicial y final del pórtico coincidan con el plan aprobado en el sistema de registro y verificación antes de cada sesión, y realizar un ensayo completo del tratamiento como parte del control de calidad del plan hasta que Elekta aplique la corrección."
+    }
+   }
+  },
+  {
+   "id": "br-anvisa-alert-5402-biorad-multiqual-stability",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "dispositivos",
+   "fecha": "2026-11-27",
+   "ambito": "Federal",
+   "organismo": "ANVISA (Agencia Nacional de Vigilancia Sanitaria)",
+   "titulo": "ANVISA flags stability issue in Bio-Rad Multiqual quality-control materials used by clinical laboratories",
+   "resumen": "Alert 5402 (Tecnovigilancia), published November 27, 2026, covers three Bio-Rad quality-control product families used to validate clinical chemistry analyzers: Liquid Unassayed Multiqual (registration 80020690379), Liquid Assayed Multiqual (80020690398) and InteliQ Assayed Multiqual Control (80020690404), made by Bio-Rad Laboratories Inc. (USA) and distributed by Bio-Rad Laboratorios Brasil Ltda. Specific lots (including 56761-56763, 46021-46043 and 10321T-10333T) show triglyceride, phosphorus and magnesium values that drift after thawing and opening, which can mask out-of-control results in the lab. Affected lots were distributed to nine states (Amazonas, Distrito Federal, Maranhao, Minas Gerais, Para, Parana, Rio de Janeiro, Santa Catarina and Sao Paulo); the company identified the issue on November 2, 2026.",
+   "accion": "Clinical laboratories using the affected Multiqual lots should follow their internal out-of-control procedures for triglycerides, phosphorus and magnesium, replace the package insert with Bio-Rad's revised version, and switch to an alternate or replacement control lot if the material no longer meets internal acceptance criteria.",
+   "fuente": {
+    "nombre": "Legismap (replica del boletin de Tecnovigilancia de ANVISA)",
+    "url": "https://legismap.com.br/conteudos/artigos-e-noticias/alertas-anvisa-em-27-11-2026"
+   },
+   "trad": {
+    "es": {
+     "titulo": "ANVISA señala un problema de estabilidad en los materiales de control de calidad Multiqual de Bio-Rad usados por laboratorios clínicos",
+     "resumen": "La Alerta 5402 (Tecnovigilância), publicada el 27 de noviembre de 2026, abarca tres familias de productos de control de calidad de Bio-Rad usadas para validar analizadores de química clínica: Liquid Unassayed Multiqual (registro 80020690379), Liquid Assayed Multiqual (80020690398) e InteliQ Assayed Multiqual Control (80020690404), fabricados por Bio-Rad Laboratories Inc. (EE. UU.) y distribuidos por Bio-Rad Laboratórios Brasil Ltda. Determinados lotes (incluidos 56761-56763, 46021-46043 y 10321T-10333T) muestran valores de triglicéridos, fósforo y magnesio que varían tras la descongelación y apertura, lo que puede ocultar resultados fuera de control en el laboratorio. Los lotes afectados se distribuyeron en nueve estados (Amazonas, Distrito Federal, Maranhão, Minas Gerais, Pará, Paraná, Río de Janeiro, Santa Catarina y San Pablo); la empresa identificó el problema el 2 de noviembre de 2026.",
+     "accion": "Los laboratorios clínicos que usan los lotes afectados de Multiqual deberían aplicar sus procedimientos internos ante resultados fuera de control para triglicéridos, fósforo y magnesio, reemplazar el prospecto por la versión revisada de Bio-Rad, y usar un lote de control alternativo o de reposición si el material ya no cumple los criterios internos de aceptación."
+    }
+   }
   },
   {
    "id": "br-anvisa-alert-5401-celer-troponina-i-recall",

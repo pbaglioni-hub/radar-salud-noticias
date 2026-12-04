@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01",
+ "actualizado": "2026-12-04",
  "adjudicaciones": [
   {
    "id": "br-unicamp-ata00824-2026-gadali-cateter-balao",
@@ -346,6 +346,112 @@
    }
   },
   {
+   "id": "br-goias-ata099-2026-hospcom-ultrassom",
+   "fecha": "2026-08-27",
+   "ambito": "estadual (Goias)",
+   "organismo": "Secretaria de Estado da Saude de Goias (SES-GO)",
+   "procedimiento": "Pregao Eletronico 102/2026, Ata de Registro de Precos 099/2026 (Processo 202600005006219, Contratacao Sislog 118711)",
+   "objeto": "Registro de precos de aparelho de ultrassom portatil, item 1",
+   "rubro": "dispositivos",
+   "proveedor": "Hospcom Equipamentos Hospitalares",
+   "monto": 12169000,
+   "moneda": "BRL",
+   "detalle": "Item 1: 283 unidades x R$43.000,00 = R$12.169.000,00 (aparelho de ultrassom portatil Mindray MX3T, com modos Doppler e M, uso abdominal, obstetrico, ginecologico e pediatrico).",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Aparelho de ultrassom portatil (Mindray MX3T)",
+     "precio": 43000,
+     "cantidad": 283,
+     "marca": "Mindray",
+     "trad": {
+      "es": {
+       "item": "Aparato de ultrasonido portátil (Mindray MX3T)"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "Secretaria de Estado da Saude de Goias (SES-GO) - Ata de Registro de Precos",
+    "url": "https://goias.gov.br/saude/wp-content/uploads/sites/34/licitacao/ata-de-registro-de-preco/2026/118711.pdf"
+   },
+   "trad": {
+    "es": {
+     "objeto": "Registro de precios de aparato de ultrasonido portátil, ítem 1",
+     "detalle": "Ítem 1: 283 unidades x R$43.000,00 = R$12.169.000,00 (aparato de ultrasonido portátil Mindray MX3T, con modos Doppler y M, de uso abdominal, obstétrico, ginecológico y pediátrico)."
+    }
+   }
+  },
+  {
+   "id": "br-goias-ata111-2026-cristalia-morfina-pilocarpina-riluzol",
+   "fecha": "2026-08-27",
+   "ambito": "estadual (Goias)",
+   "organismo": "Secretaria de Estado da Saude de Goias (SES-GO)",
+   "procedimiento": "Pregao Eletronico 149/2026, Ata de Registro de Precos 111/2026 'A' (Processo 202600005017382, SEI 94723224)",
+   "objeto": "Registro de precos de medicamentos destinados ao CEMAC/SES-GO (sulfato de morfina, cloridrato de pilocarpina e riluzol), itens 003, 004, 006 e 007",
+   "rubro": "medicamentos",
+   "proveedor": "Cristalia Produtos Quimicos Farmaceuticos Ltda",
+   "monto": 593603.52,
+   "moneda": "BRL",
+   "detalle": "Item 003: 235.308 comprimidos x R$0,57 = R$134.125,56; Item 004: 78.432 comprimidos x R$0,57 = R$44.706,24 (sulfato de morfina 10 mg, Dimorf); Item 006: 336 frascos de 10 mL x R$20,97 = R$7.045,92 (cloridrato de pilocarpina 2% colirio, Pilocan); Item 007: 19.860 comprimidos x R$20,53 = R$407.725,80 (riluzol 50 mg).",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Sulfato de morfina 10 mg, comprimido (Dimorf)",
+     "precio": 0.57,
+     "cantidad": 235308,
+     "marca": "Dimorf",
+     "trad": {
+      "es": {
+       "item": "Sulfato de morfina 10 mg, comprimido (Dimorf)"
+      }
+     }
+    },
+    {
+     "item": "Sulfato de morfina 10 mg, comprimido (Dimorf)",
+     "precio": 0.57,
+     "cantidad": 78432,
+     "marca": "Dimorf",
+     "trad": {
+      "es": {
+       "item": "Sulfato de morfina 10 mg, comprimido (Dimorf)"
+      }
+     }
+    },
+    {
+     "item": "Cloridrato de pilocarpina 2% colirio, frasco de 10 mL (Pilocan)",
+     "precio": 20.97,
+     "cantidad": 336,
+     "marca": "Pilocan",
+     "trad": {
+      "es": {
+       "item": "Clorhidrato de pilocarpina 2% colirio, frasco de 10 mL (Pilocan)"
+      }
+     }
+    },
+    {
+     "item": "Riluzol 50 mg, comprimido",
+     "precio": 20.53,
+     "cantidad": 19860,
+     "trad": {
+      "es": {
+       "item": "Riluzol 50 mg, comprimido"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "Secretaria de Estado da Saude de Goias (SES-GO) - Ata de Registro de Precos",
+    "url": "https://goias.gov.br/saude/wp-content/uploads/sites/34/licitacao/ata-de-registro-de-preco/2026/120268-A.pdf"
+   },
+   "trad": {
+    "es": {
+     "objeto": "Registro de precios de medicamentos destinados al CEMAC/SES-GO (sulfato de morfina, clorhidrato de pilocarpina y riluzol), ítems 003, 004, 006 y 007",
+     "detalle": "Ítem 003: 235.308 comprimidos x R$0,57 = R$134.125,56; Ítem 004: 78.432 comprimidos x R$0,57 = R$44.706,24 (sulfato de morfina 10 mg, Dimorf); Ítem 006: 336 frascos de 10 mL x R$20,97 = R$7.045,92 (clorhidrato de pilocarpina 2% colirio, Pilocan); Ítem 007: 19.860 comprimidos x R$20,53 = R$407.725,80 (riluzol 50 mg)."
+    }
+   }
+  },
+  {
    "id": "br-goias-ata87-2026-cmhospitalar-cabozantinibe",
    "fecha": "2026-08-25",
    "ambito": "estadual (Goias)",
@@ -537,6 +643,43 @@
    }
   },
   {
+   "id": "br-goias-ata92-2026-oncoprod-zanubrutinibe",
+   "fecha": "2026-07-17",
+   "ambito": "estadual (Goias)",
+   "organismo": "Secretaria de Estado da Saude de Goias (SES-GO)",
+   "procedimiento": "Pregao Eletronico SRP 99/2026, Ata de Registro de Precos 92/2026 'E' (Processo 202600005007555, Contratacao Sislog 118870)",
+   "objeto": "Registro de precos de zanubrutinibe 80 mg, capsula dura, item 19",
+   "rubro": "oncologia",
+   "proveedor": "Onco Prod Distribuidora de Produtos Hospitalares e Oncologicos Ltda",
+   "monto": 1585324.8,
+   "moneda": "BRL",
+   "detalle": "Item 19: 5.760 unidades x R$275,23 = R$1.585.324,80 (zanubrutinibe 80 mg capsula dura, Brukinsa, embalagem com 120 unidades).",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Zanubrutinibe 80 mg, capsula dura (Brukinsa)",
+     "precio": 275.23,
+     "cantidad": 5760,
+     "marca": "Brukinsa",
+     "trad": {
+      "es": {
+       "item": "Zanubrutinib 80 mg, cápsula dura (Brukinsa)"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "Secretaria de Estado da Saude de Goias (SES-GO) - Ata de Registro de Precos",
+    "url": "https://goias.gov.br/saude/wp-content/uploads/sites/34/licitacao/ata-de-registro-de-preco/2026/118870-E.pdf"
+   },
+   "trad": {
+    "es": {
+     "objeto": "Registro de precios de zanubrutinib 80 mg, cápsula dura, ítem 19",
+     "detalle": "Ítem 19: 5.760 unidades x R$275,23 = R$1.585.324,80 (zanubrutinib 80 mg cápsula dura, Brukinsa, envase con 120 unidades)."
+    }
+   }
+  },
+  {
    "id": "br-inc-arp-249-2026-sellmed",
    "fecha": "2026-07-15",
    "ambito": "Rio de Janeiro",
@@ -699,6 +842,43 @@
     "es": {
      "objeto": "Registro de precios de catéteres uretrales masculinos hidrofílicos de un solo uso, calibre 10 (CH10)",
      "detalle": "Ítem 1, catéter uretral masculino hidrofílico SpeediCath, calibre 10 (registro ANVISA 10430310196), 3.600 unidades a R$10,00 = R$36.000,00. El pregão se publicó el 11 de mayo de 2026; el acta se firmó en Goiânia el 8 de junio de 2026. La validez del material es de 24 meses desde la fabricación. La vigencia del registro de precios es de un año desde el primer día hábil posterior a la publicación en el PNCP, prorrogable por igual período."
+    }
+   }
+  },
+  {
+   "id": "br-goias-ata57-2026-atamedical-pembrolizumabe",
+   "fecha": "2026-05-21",
+   "ambito": "estadual (Goias)",
+   "organismo": "Secretaria de Estado da Saude de Goias (SES-GO)",
+   "procedimiento": "Pregao Eletronico SRP 22/2026, Ata de Registro de Precos 57/2026 (Processo 202500005035970 / SEI 90245800)",
+   "objeto": "Registro de precos de pembrolizumabe 100 mg/4 mL, solucao injetavel (Keytruda), item 1",
+   "rubro": "oncologia",
+   "proveedor": "Atamedical Comercio e Servicos Ltda",
+   "monto": 48943440,
+   "moneda": "BRL",
+   "detalle": "Item 1: 3.024 unidades x R$16.185,00 = R$48.943.440,00 (pembrolizumabe 100 mg/4 mL solucao injetavel, Keytruda).",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Pembrolizumabe 100 mg/4 mL, solucao injetavel (Keytruda)",
+     "precio": 16185,
+     "cantidad": 3024,
+     "marca": "Keytruda",
+     "trad": {
+      "es": {
+       "item": "Pembrolizumab 100 mg/4 mL, solución inyectable (Keytruda)"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "Secretaria de Estado da Saude de Goias (SES-GO) - Ata de Registro de Precos",
+    "url": "https://goias.gov.br/saude/wp-content/uploads/sites/34/licitacao/ata-de-registro-de-preco/2026/117264.pdf"
+   },
+   "trad": {
+    "es": {
+     "objeto": "Registro de precios de pembrolizumab 100 mg/4 mL, solución inyectable (Keytruda), ítem 1",
+     "detalle": "Ítem 1: 3.024 unidades x R$16.185,00 = R$48.943.440,00 (pembrolizumab 100 mg/4 mL solución inyectable, Keytruda)."
     }
    }
   },

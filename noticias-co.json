@@ -1,6 +1,29 @@
 {
- "actualizado": "2026-12-03",
+ "actualizado": "2026-12-04",
  "noticias": [
+  {
+   "id": "co-invima-414-2026-glucoflex-fraudulento",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "medicamentos",
+   "fecha": "2026-11-30",
+   "ambito": "Nacional",
+   "organismo": "INVIMA",
+   "titulo": "INVIMA alerta por el producto fraudulento GLUCO-FLEX, vendido para dolor articular y de tendones",
+   "resumen": "La alerta sanitaria 414-2026 del INVIMA advierte sobre GLUCO-FLEX (cápsulas), promocionado para el dolor de tendones y articulaciones y que dice contener glucosamina, condroitina y MSM. El registro sanitario que figura en su etiqueta (SD2006-13I36701) no existe en la base de datos del INVIMA, y el producto no cuenta con aprobación como suplemento dietario, fitoterapéutico ni homeopático, por lo que se clasifica como fraudulento conforme al Decreto 3249 de 2006. No hay garantías sobre su composición real, fabricación, almacenamiento ni transporte.",
+   "accion": "Consumidores: no comprar ni usar el producto; si lo están consumiendo, suspenderlo de inmediato y reportar eventos adversos a Farmacovigilancia (VigiFlow o invimafv@invima.gov.co). Profesionales de salud y establecimientos: abstenerse de distribuirlo, informar a los pacientes de los riesgos y reportar a INVIMA los puntos de venta detectados.",
+   "fuente": {
+    "nombre": "INVIMA",
+    "url": "https://www.invima.gov.co/alertas-sanitarias/producto-fraudulento-gluco-flex"
+   },
+   "trad": {
+    "en": {
+     "titulo": "INVIMA warns of the fraudulent product GLUCO-FLEX, sold for joint and tendon pain",
+     "resumen": "INVIMA health alert 414-2026 warns about GLUCO-FLEX (capsules), marketed for tendon and joint pain and said to contain glucosamine, chondroitin and MSM. The health registration shown on its label (SD2006-13I36701) does not exist in INVIMA's database, and the product has no approval as a dietary supplement, herbal product or homeopathic remedy, so it is classified as fraudulent under Decree 3249 of 2006. There is no assurance about its real composition, manufacturing, storage or transport conditions.",
+     "accion": "Consumers should not buy or use the product; if currently using it, they should stop immediately and report adverse events to Pharmacovigilance (VigiFlow or invimafv@invima.gov.co). Health professionals and establishments should refrain from distributing it, inform patients of the risks, and report any point of sale found to INVIMA."
+    }
+   }
+  },
   {
    "id": "co-secop-hmc-hocen-osteosintesis-dic2026",
    "nivel": "amarillo",
@@ -61,6 +84,29 @@
        "objeto": "Supply of osteosynthesis elements and joint replacements for the orthopedics service of Hospital Central de la Policía and the Clínica Sede Sur"
       }
      ]
+    }
+   }
+  },
+  {
+   "id": "co-invima-413-2026-artriplus-artrosinplus-fraudulento",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "traumatologia",
+   "fecha": "2026-11-26",
+   "ambito": "Nacional",
+   "organismo": "INVIMA",
+   "titulo": "INVIMA alerta por los productos fraudulentos ARTRI+PLUS y ARTROSIN PLUS, vendidos para artritis, tendinitis y ciática",
+   "resumen": "La alerta sanitaria 413-2026 del INVIMA advierte sobre ARTRI+PLUS y ARTROSIN PLUS (cápsulas), etiquetados como suplementos dietarios pero promocionados con indicaciones farmacológicas no autorizadas para artritis, tendinitis, ciática, sinovitis y dismenorrea. El registro sanitario de su etiqueta (SD2013-0002916) está vencido en la base de datos del INVIMA y corresponde a otro producto distinto (WEI-MIEL, de Laboratorios Weider S.A.); el fabricante declarado, Laboratorio Natura-Amazona, no tiene registros de suplementos dietarios a su nombre. El INVIMA los clasifica como fraudulentos conforme al Decreto 3249 de 2006 y reitera la alerta previa 312-2021 sobre Artrosin Plus.",
+   "accion": "Consumidores: no comprar estos productos; si los están consumiendo, suspenderlos de inmediato y reportar eventos adversos a Farmacovigilancia (VigiFlow o invimafv@invima.gov.co). Profesionales de salud e IPS: advertir a los pacientes sobre los riesgos y notificar a INVIMA los datos de adquisición. Establecimientos: abstenerse de distribuirlos o comercializarlos.",
+   "fuente": {
+    "nombre": "INVIMA",
+    "url": "https://www.invima.gov.co/alertas-sanitarias/productos-fraudulentos-artriplus-y-artrosin-plus"
+   },
+   "trad": {
+    "en": {
+     "titulo": "INVIMA warns of the fraudulent products ARTRI+PLUS and ARTROSIN PLUS, sold for arthritis, tendinitis and sciatica",
+     "resumen": "INVIMA health alert 413-2026 warns about ARTRI+PLUS and ARTROSIN PLUS (capsules), labeled as dietary supplements but marketed with unauthorized pharmacological claims for arthritis, tendinitis, sciatica, synovitis and dysmenorrhea. The health registration shown on the label (SD2013-0002916) is expired in INVIMA's database and actually belongs to a different product (WEI-MIEL, by Laboratorios Weider S.A.); the stated manufacturer, Laboratorio Natura-Amazona, has no dietary-supplement registrations under its name. INVIMA classifies them as fraudulent under Decree 3249 of 2006 and reiterates its earlier 2021 alert (312-2021) on Artrosin Plus.",
+     "accion": "Consumers should not buy these products; if currently using them, they should stop immediately and report adverse events to Pharmacovigilance (VigiFlow or invimafv@invima.gov.co). Health professionals and health facilities should warn patients of the risks and report acquisition details to INVIMA. Establishments should refrain from distributing or selling them."
     }
    }
   },
@@ -417,6 +463,92 @@
      "titulo": "Bogotá's El Tunal Hospital receives an investment of over $4.173 billion COP in orthopedic surgery and imaging equipment",
      "resumen": "El Tunal Hospital, part of Bogotá's public hospital network, received an investment of more than $4.173 billion COP to add seven pieces of biomedical equipment: an arthroscopy tower, a laparoscopy tower, two portable X-ray units and three C-arms, aimed at strengthening surgical procedures (including orthopedic surgery) and diagnostic imaging.",
      "accion": "Suppliers of arthroscopy equipment, C-arms and imaging systems: this kind of hospital investment in Bogotá signals future demand for maintenance, supplies and upgrades of similar equipment."
+    }
+   }
+  },
+  {
+   "id": "co-homil-lp019-2026-patologia-dic2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "oncologia",
+   "fecha": "2026-11-05",
+   "ambito": "Bogotá D.C.",
+   "organismo": "Hospital Militar Central",
+   "titulo": "SECOP II: el Hospital Militar Central licita reactivos de patología oncológica por más de $1.966 millones, cierre el 9 de diciembre",
+   "resumen": "El Hospital Militar Central abrió la Licitación Pública LP-019-2026 para el suministro de reactivos e insumos destinados al procesamiento de estudios histopatológicos, inmunohistoquímica automatizada y manual, citometría de flujo, autopsias y estudios moleculares/genética de los usuarios del hospital, por un presupuesto de $1.966.942.733 COP. Según el agregador de procesos SECOP II Colombia Licita, el cierre para presentar ofertas es el 9 de diciembre de 2026 (el número exacto de proceso y la hora de cierre conviene confirmarlos directamente en SECOP II). Varias de estas técnicas (histopatología, inmunohistoquímica, citometría de flujo) son herramientas centrales del diagnóstico oncológico, aunque el proceso también cubre patología general y autopsias.",
+   "accion": "Proveedores de reactivos e insumos de histopatología, inmunohistoquímica y citometría de flujo: revisar el pliego del proceso LP-019-2026 en SECOP II y presentar oferta antes del cierre.",
+   "fuente": {
+    "nombre": "Colombia Licita (agregador de procesos SECOP II)",
+    "url": "https://colombialicita.com/licitacion/315280975"
+   },
+   "licitaciones": [
+    {
+     "numero": "LP-019-2026",
+     "objeto": "Suministro de reactivos e insumos para el procesamiento de estudios histopatológicos, inmunohistoquímica automatizada y manual, citometría de flujo, autopsias y estudios moleculares/genética",
+     "apertura": "2026-12-09",
+     "monto": "$1.966.942.733",
+     "lugar": "Bogotá D.C.",
+     "rubro": "oncologia",
+     "trad": {
+      "en": {
+       "objeto": "Supply of reagents and supplies for processing histopathology studies, automated and manual immunohistochemistry, flow cytometry, autopsies and molecular/genetic studies"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "SECOP II: Hospital Militar Central tenders over $1.966 billion COP in oncology pathology reagents, closing December 9",
+     "resumen": "Hospital Militar Central opened Public Tender LP-019-2026 for reagents and supplies for processing histopathology studies, automated and manual immunohistochemistry, flow cytometry, autopsies and molecular/genetic studies for the hospital's patients, with a budget of $1,966,942,733 COP. According to SECOP II aggregator Colombia Licita, the deadline to submit offers is December 9, 2026 (the exact process number and closing time should be confirmed directly on SECOP II). Several of these techniques (histopathology, immunohistochemistry, flow cytometry) are core tools of cancer diagnosis, although the process also covers general pathology and autopsies.",
+     "accion": "Suppliers of histopathology, immunohistochemistry and flow cytometry reagents and supplies should review the LP-019-2026 bid documents on SECOP II and submit an offer before the closing date.",
+     "licitaciones": [
+      {
+       "objeto": "Supply of reagents and supplies for processing histopathology studies, automated and manual immunohistochemistry, flow cytometry, autopsies and molecular/genetic studies"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "co-homil-spectct-arrendamiento-dic2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "otros",
+   "fecha": "2026-10-31",
+   "ambito": "Bogotá D.C.",
+   "organismo": "Hospital Militar Central",
+   "titulo": "SECOP II: el Hospital Militar Central licita el arrendamiento de un equipo SPECT-CT, cierre el 4 de diciembre",
+   "resumen": "El Hospital Militar Central abrió una Licitación Pública para el arrendamiento de un equipo SPECT-CT (tomografía computarizada de emisión monofotónica) con estación de trabajo, instalación, mantenimiento preventivo y correctivo y soporte técnico, por un presupuesto de $972.108.967 COP. Según el agregador de procesos SECOP II Colombia Licita, la fecha de cierre para presentar ofertas es el 4 de diciembre de 2026; el número oficial de proceso y la hora exacta de cierre no son visibles en esa fuente, por lo que conviene confirmarlos directamente en SECOP II antes de ofertar. El SPECT-CT es un equipo de imagenología usado tanto en diagnóstico oncológico (rastreo óseo, estadificación tumoral) como en perfusión miocárdica cardiovascular.",
+   "accion": "Proveedores y distribuidores de equipos de medicina nuclear (SPECT-CT) y servicios de imagenología: confirmar el número de proceso y la hora de cierre en SECOP II y presentar oferta antes del cierre.",
+   "fuente": {
+    "nombre": "Colombia Licita (agregador de procesos SECOP II)",
+    "url": "https://colombialicita.com/licitacion/314926722"
+   },
+   "licitaciones": [
+    {
+     "numero": "CDP 237326 (HOMIL)",
+     "objeto": "Arrendamiento de un equipo SPECT-CT con estación de trabajo, instalación, mantenimiento preventivo/correctivo y soporte técnico",
+     "apertura": "2026-12-04",
+     "monto": "$972.108.967",
+     "lugar": "Bogotá D.C.",
+     "rubro": "otros",
+     "trad": {
+      "en": {
+       "objeto": "Lease of a SPECT-CT system with workstation, installation, preventive/corrective maintenance and technical support"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "SECOP II: Hospital Militar Central tenders the lease of a SPECT-CT system, closing December 4",
+     "resumen": "Hospital Militar Central opened a Public Tender for the lease of a SPECT-CT system (single-photon emission computed tomography) with workstation, installation, preventive/corrective maintenance and technical support, with a budget of $972,108,967 COP. According to SECOP II aggregator Colombia Licita, the deadline to submit offers is December 4, 2026; the official process number and the exact closing time are not visible on that source, so they should be confirmed directly on SECOP II before bidding. SPECT-CT is an imaging system used both in oncology diagnosis (bone scans, tumor staging) and in cardiovascular myocardial perfusion studies.",
+     "accion": "Suppliers and distributors of nuclear-medicine (SPECT-CT) equipment and imaging services should confirm the process number and closing time on SECOP II and submit an offer before the deadline.",
+     "licitaciones": [
+      {
+       "objeto": "Lease of a SPECT-CT system with workstation, installation, preventive/corrective maintenance and technical support"
+      }
+     ]
     }
    }
   },

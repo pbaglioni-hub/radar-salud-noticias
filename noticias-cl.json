@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03",
+ "actualizado": "2026-12-04",
  "noticias": [
   {
    "id": "cl-hggb-neurovascular-stent-nov2026",
@@ -354,6 +354,52 @@
    }
   },
   {
+   "id": "cl-isp-guia-uso-provisional-dm-investigacion-nov2026",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "dispositivos",
+   "fecha": "2026-11-18",
+   "ambito": "Nacional",
+   "organismo": "ISP",
+   "titulo": "ISP aprueba la guía de autorización de uso provisional de dispositivos médicos en investigaciones clínicas",
+   "resumen": "Mediante la Resolución Exenta N° E5.435/26, dictada el 28 de octubre de 2026 y publicada en el Diario Oficial el 18 de noviembre, el ISP aprobó la \"Guía de autorización de uso provisional de dispositivos médicos (DM) en investigaciones clínicas en seres humanos\", elaborada por el Departamento ANDIM. La guía distingue entre investigaciones sujetas a autorización de uso provisional (artículo 111 A del Código Sanitario) y aquellas sujetas solo a notificación (DM clases I y II y ciertos estudios observacionales o de post-comercialización), aplica a investigaciones realizadas total o parcialmente en Chile sobre dispositivos nuevos o con cambios relevantes, excluye los dispositivos de diagnóstico in vitro, y exige un expediente único con plan de investigación clínica, manual del investigador, verificación de conformidad e informe favorable de un comité de ética científica.",
+   "accion": "Fabricantes, importadores, patrocinadores y centros de investigación clínica con dispositivos médicos: ajustar sus expedientes al nuevo formulario ANDIM antes de iniciar o renovar estudios en Chile.",
+   "fuente": {
+    "nombre": "Diario Oficial de Chile",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/18/44602/01/2901594.pdf"
+   },
+   "trad": {
+    "en": {
+     "titulo": "ISP approves guidance on provisional-use authorization for medical devices in clinical investigations",
+     "resumen": "Through Exempt Resolution No. E5.435/26, issued October 28, 2026 and published in the Official Gazette on November 18, Chile's ISP approved the \"Guidance on provisional-use authorization for medical devices (DM) in clinical investigations involving human subjects,\" prepared by the ANDIM Department. The guidance distinguishes between investigations subject to provisional-use authorization (article 111 A of the Sanitary Code) and those subject only to notification (class I and II devices and certain observational or post-market studies), applies to investigations carried out wholly or partly in Chile on new devices or devices with relevant changes, excludes in vitro diagnostic devices, and requires a single file with a clinical investigation plan, investigator's brochure, conformity verification and a favorable opinion from a scientific ethics committee.",
+     "accion": "Medical device manufacturers, importers, sponsors and clinical research sites: align their files with the new ANDIM form before starting or renewing studies in Chile."
+    }
+   }
+  },
+  {
+   "id": "cl-isp-pmr-hidroxietil-almidon-nov2026",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "medicamentos",
+   "fecha": "2026-11-18",
+   "ambito": "Nacional",
+   "organismo": "ISP",
+   "titulo": "ISP exige Plan de Manejo de Riesgos para medicamentos con hidroxietil almidón",
+   "resumen": "La Resolución Exenta N° E5.558/26, dictada el 4 de noviembre de 2026 y publicada en el Diario Oficial el 18 de noviembre, ordena a los titulares de registros sanitarios de productos farmacéuticos con hidroxietil almidón (HEA) presentar al ISP un Plan de Manejo de Riesgos (PMR) dentro de 45 días hábiles desde la publicación, siguiendo la resolución 3.496 de 2013 y actualizándolo durante todo el ciclo de vida del producto. El PMR debe incluir un plan de minimización de riesgos con mecanismo de evaluación de efectividad. La medida se funda en advertencias previas del ISP (2013, 2014 y 2018) sobre riesgo de insuficiencia renal y mortalidad en pacientes críticos, la suspensión de estos productos en la Unión Europea (recomendación del PRAC de 2022) y su cancelación en Argentina en 2026. No ordena el retiro del mercado en Chile.",
+   "accion": "Titulares de registros sanitarios con hidroxietil almidón: preparar y enviar el Plan de Manejo de Riesgos dentro del plazo de 45 días hábiles.",
+   "fuente": {
+    "nombre": "Diario Oficial de Chile",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/18/44602/01/2901733.pdf"
+   },
+   "trad": {
+    "en": {
+     "titulo": "ISP requires a Risk Management Plan for medicines containing hydroxyethyl starch",
+     "resumen": "Exempt Resolution No. E5.558/26, issued November 4, 2026 and published in the Official Gazette on November 18, orders holders of sanitary registrations for pharmaceutical products containing hydroxyethyl starch (HES) to submit a Risk Management Plan (RMP) to the ISP within 45 business days of publication, following 2013 resolution 3,496 and updating it throughout the product's life cycle. The RMP must include a risk-minimization plan with a mechanism to assess its effectiveness. The measure is based on earlier ISP warnings (2013, 2014 and 2018) about kidney failure and mortality risk in critically ill patients, the suspension of these products in the European Union (2022 PRAC recommendation) and their cancellation in Argentina in 2026. It does not order a market withdrawal in Chile.",
+     "accion": "Holders of sanitary registrations containing hydroxyethyl starch: prepare and submit the Risk Management Plan within the 45-business-day deadline."
+    }
+   }
+  },
+  {
    "id": "cl-cardio-protesis-hemodinamia-nov2026",
    "nivel": "amarillo",
    "tipo": "licitacion",
@@ -475,6 +521,29 @@
    }
   },
   {
+   "id": "cl-minsal-presupuesto-salud-2027-oct2026",
+   "nivel": "verde",
+   "tipo": "otro",
+   "rubro": "otros",
+   "fecha": "2026-10-21",
+   "ambito": "Nacional",
+   "organismo": "Ministerio de Salud",
+   "titulo": "Comisión de Presupuesto aprueba la partida de Salud para 2027 con alza de 4,7% e impulso al Plan Nacional de Cáncer",
+   "resumen": "La Tercera Subcomisión Mixta de Presupuestos aprobó, el 21 de octubre de 2026, la partida del Ministerio de Salud para el proyecto de Ley de Presupuestos 2027: más de $18,3 billones, un alza de 4,7% ($829.568 millones adicionales) respecto de 2026. Según el detalle entregado por la ministra May Chomali, los recursos incluyen $22.843 millones para el Plan Nacional de Cáncer y más prestaciones oncológicas, $20.000 millones para reposición de equipamiento médico, y $1,11 billones para infraestructura y concesiones hospitalarias, lo que eleva de 58,7% a 81,9% la proporción del financiamiento hospitalario ligada a actividad valorizada.",
+   "accion": "Proveedores de equipamiento médico y oncológico: el alza presupuestaria confirma mayor disponibilidad de fondos para licitaciones de reposición de equipos y proyectos oncológicos durante 2027.",
+   "fuente": {
+    "nombre": "Ministerio de Salud de Chile",
+    "url": "https://www.minsal.cl/tercera-subcomision-mixta-de-presupuestos-aprueba-partida-del-ministerio-de-salud-para-2027-recursos-aumentan-47-y-superan-los-183-billones/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Budget committee approves 2027 Health Ministry allocation, up 4.7%, boosting the National Cancer Plan",
+     "resumen": "Chile's Third Joint Budget Subcommittee approved, on October 21, 2026, the Ministry of Health's allocation for the 2027 Budget Bill: more than CLP 18.3 trillion, a 4.7% increase (CLP 829.568 billion more) over 2026. According to details given by Minister May Chomali, the funds include CLP 22.843 billion for the National Cancer Plan and more oncology services, CLP 20 billion for replacing medical equipment, and CLP 1.11 trillion for hospital infrastructure and concessions, raising the share of hospital funding tied to valued care activity from 58.7% to 81.9%.",
+     "accion": "Medical and oncology equipment suppliers: the budget increase confirms greater funding availability for equipment-replacement and oncology-project tenders during 2027."
+    }
+   }
+  },
+  {
    "id": "cl-proyecto-ley-farmacias-sin-quimico-farmaceutico-oct2026",
    "nivel": "amarillo",
    "tipo": "otro",
@@ -494,6 +563,31 @@
      "titulo": "Controversy over bill that would allow pharmacies to operate without a pharmacist as technical director",
      "resumen": "Deputy Diego Vergara (Republican Party), along with five other lawmakers, introduced a bill to amend the Sanitary Code to broaden who can serve as a pharmacy's technical director, allowing certain outlets to operate without a licensed pharmacist, aiming to ease the opening of pharmacies in rural or underserved areas. The Chilean College of Pharmacists and Biochemists asked its authors to withdraw it and the Chamber of Deputies' Health Committee to reject it, warning of risks to professional oversight and patient safety. Health Minister May Chomali called the bill \"complex\" and warned it could endanger the public, since some medicines can only be sold under a pharmacist's supervision.",
      "accion": "Pharmacy chains and independents should track the bill's progress in the Chamber's Health Committee; the College proposes alternatives such as mobile/community pharmacies and greater use of CENABAST intermediation in remote areas."
+    }
+   }
+  },
+  {
+   "id": "cl-isp-eritromicina-folleto-qt-oct2026",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "cardiovascular",
+   "fecha": "2026-10-13",
+   "ambito": "Nacional",
+   "organismo": "ISP",
+   "titulo": "ISP ordena actualizar los folletos de eritromicina por riesgo cardiovascular y estenosis pilórica infantil",
+   "resumen": "La Resolución Exenta N° E4.925/26, dictada el 30 de septiembre de 2026 y publicada en el Diario Oficial el 13 de octubre, instruye a los titulares de registros sanitarios de medicamentos de uso sistémico con eritromicina actualizar los folletos de información al profesional y al paciente. La base es información de seguridad de la AEMPS y la EMA que identificó riesgos de prolongación del intervalo QT, arritmias, torsades de pointes, infarto y mortalidad cardiovascular, mayor riesgo de estenosis pilórica hipertrófica en lactantes expuestos en sus primeros 14 días de vida, y mayor efecto anticoagulante con anticoagulantes orales como rivaroxabán. En Chile se registraron 29 notificaciones de sospechas de reacciones adversas a eritromicina entre 2014 y noviembre de 2025. Los titulares tienen 90 días hábiles desde la publicación para presentar los folletos modificados, con nuevas contraindicaciones (antecedentes de QT prolongado, hipopotasemia o hipomagnesemia) y advertencias en embarazo y lactancia.",
+   "accion": "Titulares de registros de eritromicina sistémica: preparar los folletos actualizados dentro de los 90 días hábiles; equipos clínicos: reforzar la evaluación de QT y las interacciones con anticoagulantes orales antes de prescribir.",
+   "comentario": "La medida no retira el medicamento del mercado, pero obliga a reforzar advertencias de riesgo cardiovascular en todos los registros vigentes de eritromicina sistémica, lo que puede acelerar la sustitución por alternativas en pacientes con antecedentes de QT prolongado o en tratamiento anticoagulante.",
+   "fuente": {
+    "nombre": "Diario Oficial de Chile",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/13/44572/01/2882183.pdf"
+   },
+   "trad": {
+    "en": {
+     "titulo": "ISP orders updated erythromycin labeling over cardiovascular risk and infant pyloric stenosis",
+     "resumen": "Exempt Resolution No. E4.925/26, issued September 30, 2026 and published in the Official Gazette on October 13, instructs holders of sanitary registrations for systemic erythromycin medicines to update their professional and patient information leaflets. It is based on safety information from Spain's AEMPS and the EMA identifying risks of QT interval prolongation, arrhythmias, torsades de pointes, heart attack and cardiovascular mortality, higher risk of infantile hypertrophic pyloric stenosis in infants exposed in their first 14 days of life, and increased anticoagulant effect with oral anticoagulants such as rivaroxaban. Chile recorded 29 reports of suspected adverse reactions to erythromycin between 2014 and November 2025. Holders have 90 business days from publication to submit the revised leaflets, with new contraindications (history of prolonged QT, hypokalemia or hypomagnesemia) and pregnancy/lactation warnings.",
+     "accion": "Holders of systemic erythromycin registrations: prepare updated leaflets within the 90-business-day deadline; clinicians: reinforce QT assessment and oral-anticoagulant interaction checks before prescribing.",
+     "comentario": "The measure does not pull the medicine from the market, but it forces stronger cardiovascular warnings across all current systemic erythromycin registrations, which may speed substitution with alternatives in patients with a history of prolonged QT or on anticoagulant therapy."
     }
    }
   },
