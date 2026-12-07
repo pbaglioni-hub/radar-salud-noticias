@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30",
+ "actualizado": "2026-12-07",
  "adjudicaciones": [
   {
    "id": "cl-hlh-1057544-351-lp26-medtronic",
@@ -426,6 +426,222 @@
     }
    },
    "comentario": "Es una compra relevante de injertos vasculares (bypass aórtico/bifemoral) y parches para cirugía vascular en un hospital regional; los precios unitarios por proveedor sirven de referencia para ofertar en convenios similares de otros hospitales."
+  },
+  {
+   "id": "cl-andacollo-2146-24-l126-impoline-toallas-esterilizacion",
+   "fecha": "2026-05-27",
+   "ambito": "Región de Coquimbo",
+   "organismo": "Servicio de Salud Coquimbo, Hospital de Andacollo",
+   "procedimiento": "Licitación Pública 2146-24-L126 (Convenio Suministro Insumos Clínicos Hospital de Andacollo)",
+   "objeto": "Toallas de esterilización",
+   "rubro": "otros",
+   "proveedor": "Impoline SpA",
+   "monto": 552900,
+   "moneda": "CLP",
+   "detalle": "Convenio de suministro de insumos clínicos del Hospital de Andacollo (Servicio de Salud Coquimbo), solicitud de compra N° 134 de la bodega de farmacia, para mantener stock ante eventuales faltantes de CENABAST. Monto estimado de la licitación: $6.303.000; monto total adjudicado: $5.118.580. Participaron 25 oferentes. Publicación: 06-04-2026; cierre de ofertas: 20-04-2026; adjudicación: 27-05-2026. Ítem adjudicado a este proveedor: toallas de esterilización. cantidad 291. precio unitario $1.900 (subtotal $552.900).",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Toallas de esterilización",
+     "precio": 1900,
+     "cantidad": 291,
+     "trad": {
+      "en": {
+       "item": "Sterilization wraps/towels"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "Portal Chile (datos de Mercado Público)",
+    "url": "https://www.portalchile.org/licitacion/2146-24-L126"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Sterilization wraps/towels",
+     "detalle": "Supply agreement for clinical supplies for Hospital de Andacollo (Servicio de Salud Coquimbo), purchase request No. 134 from the pharmacy warehouse, to keep stock on hand against possible CENABAST shortages. Estimated tender value: $6,303,000 CLP; total awarded amount: $5,118,580 CLP. 25 bidders took part. Published: 04-06-2026; bid closing: 04-20-2026; award: 05-27-2026. Item awarded to this supplier: sterilization wraps/towels, quantity 291, unit price $1,900 CLP (subtotal $552,900 CLP)."
+    }
+   }
+  },
+  {
+   "id": "cl-andacollo-2146-24-l126-limax-vendajes-pelicula",
+   "fecha": "2026-05-27",
+   "ambito": "Región de Coquimbo",
+   "organismo": "Servicio de Salud Coquimbo, Hospital de Andacollo",
+   "procedimiento": "Licitación Pública 2146-24-L126 (Convenio Suministro Insumos Clínicos Hospital de Andacollo)",
+   "objeto": "Vendajes de película transparente",
+   "rubro": "otros",
+   "proveedor": "Comercial Limax SpA",
+   "monto": 2760000,
+   "moneda": "CLP",
+   "detalle": "Convenio de suministro de insumos clínicos del Hospital de Andacollo (Servicio de Salud Coquimbo), solicitud de compra N° 134 de la bodega de farmacia, para mantener stock ante eventuales faltantes de CENABAST. Monto estimado de la licitación: $6.303.000; monto total adjudicado: $5.118.580. Participaron 25 oferentes. Publicación: 06-04-2026; cierre de ofertas: 20-04-2026; adjudicación: 27-05-2026. Ítem adjudicado a este proveedor: vendajes de película transparente. cantidad 6000. precio unitario $460 (subtotal $2.760.000).",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Vendajes de película transparente",
+     "precio": 460,
+     "cantidad": 6000,
+     "trad": {
+      "en": {
+       "item": "Transparent film dressings"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "Portal Chile (datos de Mercado Público)",
+    "url": "https://www.portalchile.org/licitacion/2146-24-L126"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Transparent film dressings",
+     "detalle": "Supply agreement for clinical supplies for Hospital de Andacollo (Servicio de Salud Coquimbo), purchase request No. 134 from the pharmacy warehouse, to keep stock on hand against possible CENABAST shortages. Estimated tender value: $6,303,000 CLP; total awarded amount: $5,118,580 CLP. 25 bidders took part. Published: 04-06-2026; bid closing: 04-20-2026; award: 05-27-2026. Item awarded to this supplier: transparent film dressings, quantity 6000, unit price $460 CLP (subtotal $2,760,000 CLP)."
+    }
+   }
+  },
+  {
+   "id": "cl-andacollo-2146-24-l126-bbraun-contenedores-filtro-suero",
+   "fecha": "2026-05-27",
+   "ambito": "Región de Coquimbo",
+   "organismo": "Servicio de Salud Coquimbo, Hospital de Andacollo",
+   "procedimiento": "Licitación Pública 2146-24-L126 (Convenio Suministro Insumos Clínicos Hospital de Andacollo)",
+   "objeto": "Contenedores de recogida con filtro de suero",
+   "rubro": "otros",
+   "proveedor": "B. Braun Medical SpA",
+   "monto": 780000,
+   "moneda": "CLP",
+   "detalle": "Convenio de suministro de insumos clínicos del Hospital de Andacollo (Servicio de Salud Coquimbo), solicitud de compra N° 134 de la bodega de farmacia, para mantener stock ante eventuales faltantes de CENABAST. Monto estimado de la licitación: $6.303.000; monto total adjudicado: $5.118.580. Participaron 25 oferentes. Publicación: 06-04-2026; cierre de ofertas: 20-04-2026; adjudicación: 27-05-2026. Ítem adjudicado a este proveedor: contenedores de recogida con filtro de suero. cantidad 200. precio unitario $3.900 (subtotal $780.000).",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Contenedores de recogida con filtro de suero",
+     "precio": 3900,
+     "cantidad": 200,
+     "trad": {
+      "en": {
+       "item": "Collection containers with serum filter"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "Portal Chile (datos de Mercado Público)",
+    "url": "https://www.portalchile.org/licitacion/2146-24-L126"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Collection containers with serum filter",
+     "detalle": "Supply agreement for clinical supplies for Hospital de Andacollo (Servicio de Salud Coquimbo), purchase request No. 134 from the pharmacy warehouse, to keep stock on hand against possible CENABAST shortages. Estimated tender value: $6,303,000 CLP; total awarded amount: $5,118,580 CLP. 25 bidders took part. Published: 04-06-2026; bid closing: 04-20-2026; award: 05-27-2026. Item awarded to this supplier: collection containers with serum filter, quantity 200, unit price $3,900 CLP (subtotal $780,000 CLP)."
+    }
+   }
+  },
+  {
+   "id": "cl-andacollo-2146-24-l126-chivensu-bolsas-plastico",
+   "fecha": "2026-05-27",
+   "ambito": "Región de Coquimbo",
+   "organismo": "Servicio de Salud Coquimbo, Hospital de Andacollo",
+   "procedimiento": "Licitación Pública 2146-24-L126 (Convenio Suministro Insumos Clínicos Hospital de Andacollo)",
+   "objeto": "Bolsas de plástico",
+   "rubro": "otros",
+   "proveedor": "Importadora y Comercializadora Chivensu SpA",
+   "monto": 200600,
+   "moneda": "CLP",
+   "detalle": "Convenio de suministro de insumos clínicos del Hospital de Andacollo (Servicio de Salud Coquimbo), solicitud de compra N° 134 de la bodega de farmacia, para mantener stock ante eventuales faltantes de CENABAST. Monto estimado de la licitación: $6.303.000; monto total adjudicado: $5.118.580. Participaron 25 oferentes. Publicación: 06-04-2026; cierre de ofertas: 20-04-2026; adjudicación: 27-05-2026. Ítem adjudicado a este proveedor: bolsas de plástico. cantidad 11800. precio unitario $17 (subtotal $200.600).",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Bolsas de plástico",
+     "precio": 17,
+     "cantidad": 11800,
+     "trad": {
+      "en": {
+       "item": "Plastic bags"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "Portal Chile (datos de Mercado Público)",
+    "url": "https://www.portalchile.org/licitacion/2146-24-L126"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Plastic bags",
+     "detalle": "Supply agreement for clinical supplies for Hospital de Andacollo (Servicio de Salud Coquimbo), purchase request No. 134 from the pharmacy warehouse, to keep stock on hand against possible CENABAST shortages. Estimated tender value: $6,303,000 CLP; total awarded amount: $5,118,580 CLP. 25 bidders took part. Published: 04-06-2026; bid closing: 04-20-2026; award: 05-27-2026. Item awarded to this supplier: plastic bags, quantity 11800, unit price $17 CLP (subtotal $200,600 CLP)."
+    }
+   }
+  },
+  {
+   "id": "cl-andacollo-2146-24-l126-schonfeldt-cintas-adhesivas",
+   "fecha": "2026-05-27",
+   "ambito": "Región de Coquimbo",
+   "organismo": "Servicio de Salud Coquimbo, Hospital de Andacollo",
+   "procedimiento": "Licitación Pública 2146-24-L126 (Convenio Suministro Insumos Clínicos Hospital de Andacollo)",
+   "objeto": "Cintas adhesivas médicas y quirúrgicas de uso general",
+   "rubro": "otros",
+   "proveedor": "Schonfeldt Vidamedica SpA",
+   "monto": 728280,
+   "moneda": "CLP",
+   "detalle": "Convenio de suministro de insumos clínicos del Hospital de Andacollo (Servicio de Salud Coquimbo), solicitud de compra N° 134 de la bodega de farmacia, para mantener stock ante eventuales faltantes de CENABAST. Monto estimado de la licitación: $6.303.000; monto total adjudicado: $5.118.580. Participaron 25 oferentes. Publicación: 06-04-2026; cierre de ofertas: 20-04-2026; adjudicación: 27-05-2026. Ítem adjudicado a este proveedor: cintas adhesivas médicas y quirúrgicas de uso general. cantidad 714. precio unitario $1.020 (subtotal $728.280).",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Cintas adhesivas médicas y quirúrgicas de uso general",
+     "precio": 1020,
+     "cantidad": 714,
+     "trad": {
+      "en": {
+       "item": "General-purpose medical and surgical adhesive tape"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "Portal Chile (datos de Mercado Público)",
+    "url": "https://www.portalchile.org/licitacion/2146-24-L126"
+   },
+   "trad": {
+    "en": {
+     "objeto": "General-purpose medical and surgical adhesive tape",
+     "detalle": "Supply agreement for clinical supplies for Hospital de Andacollo (Servicio de Salud Coquimbo), purchase request No. 134 from the pharmacy warehouse, to keep stock on hand against possible CENABAST shortages. Estimated tender value: $6,303,000 CLP; total awarded amount: $5,118,580 CLP. 25 bidders took part. Published: 04-06-2026; bid closing: 04-20-2026; award: 05-27-2026. Item awarded to this supplier: general-purpose medical and surgical adhesive tape, quantity 714, unit price $1,020 CLP (subtotal $728,280 CLP)."
+    }
+   }
+  },
+  {
+   "id": "cl-andacollo-2146-24-l126-nipro-cintas-adhesivas",
+   "fecha": "2026-05-27",
+   "ambito": "Región de Coquimbo",
+   "organismo": "Servicio de Salud Coquimbo, Hospital de Andacollo",
+   "procedimiento": "Licitación Pública 2146-24-L126 (Convenio Suministro Insumos Clínicos Hospital de Andacollo)",
+   "objeto": "Cintas adhesivas médicas y quirúrgicas de uso general",
+   "rubro": "otros",
+   "proveedor": "Nipro Medical Corporation (Agencia en Chile)",
+   "monto": 96800,
+   "moneda": "CLP",
+   "detalle": "Convenio de suministro de insumos clínicos del Hospital de Andacollo (Servicio de Salud Coquimbo), solicitud de compra N° 134 de la bodega de farmacia, para mantener stock ante eventuales faltantes de CENABAST. Monto estimado de la licitación: $6.303.000; monto total adjudicado: $5.118.580. Participaron 25 oferentes. Publicación: 06-04-2026; cierre de ofertas: 20-04-2026; adjudicación: 27-05-2026. Ítem adjudicado a este proveedor: cintas adhesivas médicas y quirúrgicas de uso general. cantidad 200. precio unitario $484 (subtotal $96.800).",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Cintas adhesivas médicas y quirúrgicas de uso general",
+     "precio": 484,
+     "cantidad": 200,
+     "trad": {
+      "en": {
+       "item": "General-purpose medical and surgical adhesive tape"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "Portal Chile (datos de Mercado Público)",
+    "url": "https://www.portalchile.org/licitacion/2146-24-L126"
+   },
+   "trad": {
+    "en": {
+     "objeto": "General-purpose medical and surgical adhesive tape",
+     "detalle": "Supply agreement for clinical supplies for Hospital de Andacollo (Servicio de Salud Coquimbo), purchase request No. 134 from the pharmacy warehouse, to keep stock on hand against possible CENABAST shortages. Estimated tender value: $6,303,000 CLP; total awarded amount: $5,118,580 CLP. 25 bidders took part. Published: 04-06-2026; bid closing: 04-20-2026; award: 05-27-2026. Item awarded to this supplier: general-purpose medical and surgical adhesive tape, quantity 200, unit price $484 CLP (subtotal $96,800 CLP)."
+    }
+   }
   },
   {
    "id": "cl-hggb-886954-129-lp26-terumo",
