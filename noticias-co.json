@@ -2,6 +2,52 @@
  "actualizado": "2026-12-07",
  "noticias": [
   {
+   "id": "co-minsalud-mipres-res-1816-rige-7dic-2026",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "medicamentos",
+   "fecha": "2026-12-07",
+   "ambito": "Nacional",
+   "organismo": "Ministerio de Salud y Protección Social",
+   "titulo": "Desde hoy rigen las nuevas reglas de MIPRES (Res. 1816 de 2026) para tecnologías no financiadas con la UPC",
+   "resumen": "La Resolución 1816 de 2026 se aplica plenamente desde el 7 de diciembre y reemplaza los procedimientos de las Resoluciones 740 y 2622 de 2024 para prescripción, suministro, verificación, control y pago de tecnologías no financiadas con la UPC. Distingue el direccionamiento a un proveedor del suministro efectivo (entrega física o servicio prestado) y obliga a las EPS a verificar la capacidad económica en prescripciones excepcionales.",
+   "accion": "Laboratorios, gestores farmacéuticos e IPS: adecuar el registro en MIPRES y el reporte de entrega efectiva para no frenar facturación ni pagos.",
+   "fuente": {
+    "nombre": "Consultorsalud – Nuevas reglas de MIPRES desde el 7 de diciembre",
+    "url": "https://consultorsalud.com/minsalud-nuevas-reglas-de-mipres-7-de-diciembre/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "New MIPRES rules take effect today (Res. 1816 of 2026) for technologies not funded by the UPC",
+     "resumen": "Resolution 1816 of 2026 fully applies from December 7, replacing the procedures of Resolutions 740 and 2622 of 2024 for prescribing, supplying, verifying, controlling and paying for technologies not funded by the UPC. It separates referral to a provider from effective supply (physical delivery or service rendered) and requires EPSs to verify economic capacity for exceptional prescriptions.",
+     "accion": "Labs, pharmaceutical managers and IPSs: adapt MIPRES registration and effective-delivery reporting to avoid billing and payment delays."
+    }
+   }
+  },
+  {
+   "id": "co-invima-nicotine-detox-fraudulento-dic-2026",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "medicamentos",
+   "fecha": "2026-12-02",
+   "ambito": "Nacional",
+   "organismo": "INVIMA",
+   "titulo": "INVIMA alerta por cápsulas NICOTINE DETOX fraudulentas vendidas por internet",
+   "resumen": "El INVIMA alertó por las cápsulas NICOTINE DETOX (rotuladas por SEP PHARMA, California), sin registro sanitario y consideradas fraudulentas, que se venden por internet. Recomienda no consumirlas y menciona como alternativas aprobadas NICORETTE MENTA HELADA 2 mg (2018M-0013750-R1) y 4 mg (2018M-0013785-R1).",
+   "accion": "Droguerías y plataformas de venta: retirar el producto y reportar su comercialización al INVIMA.",
+   "fuente": {
+    "nombre": "El Universal – Invima alerta sobre producto que venden por internet",
+    "url": "https://www.eluniversal.com.co/colombia/2026/12/02/invima-alerta-sobre-producto-que-venden-por-internet-y-pide-no-consumirlo/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "INVIMA warns of fraudulent NICOTINE DETOX capsules sold online",
+     "resumen": "INVIMA warned about NICOTINE DETOX capsules (labeled SEP PHARMA, California), unregistered and considered fraudulent, sold online. It advises not to take them and names approved alternatives NICORETTE MENTA HELADA 2 mg (2018M-0013750-R1) and 4 mg (2018M-0013785-R1).",
+     "accion": "Drugstores and online platforms: remove the product and report its sale to INVIMA."
+    }
+   }
+  },
+  {
    "id": "co-invima-414-2026-glucoflex-fraudulento",
    "nivel": "rojo",
    "tipo": "prohibicion",

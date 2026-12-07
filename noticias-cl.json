@@ -2,6 +2,52 @@
  "actualizado": "2026-12-07",
  "noticias": [
   {
+   "id": "cl-isp-preservativos-durex-sin-registro-dic-2026",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "dispositivos",
+   "fecha": "2026-12-04",
+   "ambito": "Nacional",
+   "organismo": "ISP",
+   "titulo": "ISP alerta por preservativos Durex sin autorización sanitaria vendidos en Santiago",
+   "resumen": "El Instituto de Salud Pública alertó por tres presentaciones de preservativos Durex sin autorización sanitaria: Fetherlite Feel x3, Fetherlite Feel x12 y Love x3, de origen asiático y no reconocidas por el titular del registro. Se detectaron en el Centro Comercial Asia Pacífico (Chinamart), en Santiago Centro.",
+   "accion": "Farmacias y distribuidores: no comercializar estas presentaciones y comprar dispositivos médicos solo a importadores con registro ISP.",
+   "fuente": {
+    "nombre": "Pauta – Alerta sanitaria del ISP por preservativos Durex",
+    "url": "https://www.pauta.cl/actualidad/2026/12/05/alerta-sanitaria-del-isp-advierten-sobre-tres-presentaciones-de-preservativos-durex-sin-autorizacion-en-chile.html"
+   },
+   "trad": {
+    "en": {
+     "titulo": "ISP warns of unauthorized Durex condoms sold in Santiago",
+     "resumen": "Chile's Public Health Institute warned about three Durex condom presentations with no health authorization: Fetherlite Feel x3, Fetherlite Feel x12 and Love x3, of Asian origin and not recognized by the registration holder. They were found at the Asia Pacífico (Chinamart) shopping center in downtown Santiago.",
+     "accion": "Pharmacies and distributors: do not sell these presentations and buy medical devices only from ISP-registered importers."
+    }
+   }
+  },
+  {
+   "id": "cl-hospital-del-salvador-posterga-apertura-2027",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "otros",
+   "fecha": "2026-12-01",
+   "ambito": "Región Metropolitana",
+   "organismo": "Ministerio de Salud",
+   "titulo": "El nuevo Hospital del Salvador posterga su apertura al segundo trimestre de 2027",
+   "resumen": "El subsecretario Julio Montt informó que el nuevo Hospital del Salvador, previsto para fines de 2026, abrirá en el segundo trimestre de 2027. Tendrá 525 camas y 26 pabellones; la concesión suma 641 camas junto al Instituto Nacional de Geriatría en unos 172.500 m². Las pruebas de equipamiento comenzaron el 10 de noviembre con unas 250 personas.",
+   "accion": "Proveedores con contratos de equipamiento o insumos para el nuevo Salvador: reprogramar entregas y puesta en marcha para 2027.",
+   "fuente": {
+    "nombre": "Portal Red Salud – Nuevo Hospital del Salvador posterga su apertura",
+    "url": "https://portalredsalud.cl/2026/12/01/nuevo-hospital-del-salvador-posterga-su-apertura-hasta-el-segundo-trimestre-de-2027-continua-proceso-de-habilitacion-clinica-y-operacional/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "New Hospital del Salvador postpones its opening to Q2 2027",
+     "resumen": "Undersecretary Julio Montt said the new Hospital del Salvador, planned for late 2026, will open in the second quarter of 2027. It will have 525 beds and 26 operating rooms; the concession totals 641 beds with the National Geriatrics Institute over about 172,500 m². Equipment testing began on November 10 with about 250 staff.",
+     "accion": "Suppliers with equipment or supply contracts for the new Salvador: reschedule deliveries and commissioning for 2027."
+    }
+   }
+  },
+  {
    "id": "cl-hggb-neurovascular-stent-nov2026",
    "nivel": "amarillo",
    "tipo": "licitacion",

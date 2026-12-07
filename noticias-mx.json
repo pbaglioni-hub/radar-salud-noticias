@@ -2,6 +2,52 @@
  "actualizado": "2026-12-07",
  "noticias": [
   {
+   "id": "mx-imss-bienestar-cessa-yaganiza-oaxaca-dic-2026",
+   "nivel": "verde",
+   "tipo": "otro",
+   "rubro": "otros",
+   "fecha": "2026-12-04",
+   "ambito": "Oaxaca",
+   "organismo": "IMSS-Bienestar",
+   "titulo": "Sheinbaum opens IMSS-Bienestar expanded health center in San Pablo Yaganiza, Oaxaca (MXN 70.7 million)",
+   "resumen": "President Claudia Sheinbaum inaugurated the IMSS-Bienestar Centro de Salud con Servicios Ampliados (CESSA) in San Pablo Yaganiza, Sierra de Juárez, Oaxaca, with MXN 70.7 million invested in infrastructure and equipment (over MXN 85 million including state funds). It has an operating room, delivery room, clinical lab, X-ray, ultrasound, pharmacy and 24-hour emergency care.",
+   "accion": "Equipment and consumables suppliers: new IMSS-Bienestar units generate recurring demand for lab reagents, imaging and surgical supplies; track them in IMSS-Bienestar purchasing.",
+   "fuente": {
+    "nombre": "Infobae – Sheinbaum inaugura centro de salud del IMSS-Bienestar en Oaxaca",
+    "url": "https://infobae.com/mexico/2026/12/05/claudia-sheinbaum-inaugura-centro-de-salud-del-imss-bienestar-en-oaxaca-tras-casi-20-anos-de-espera"
+   },
+   "trad": {
+    "es": {
+     "titulo": "Sheinbaum inaugura un centro de salud ampliado del IMSS-Bienestar en San Pablo Yaganiza, Oaxaca (70,7 millones de pesos)",
+     "resumen": "La presidenta Claudia Sheinbaum inauguró el Centro de Salud con Servicios Ampliados (CESSA) del IMSS-Bienestar en San Pablo Yaganiza, Sierra de Juárez, Oaxaca, con 70,7 millones de pesos en infraestructura y equipamiento (más de 85 millones con aportes estatales). Cuenta con quirófano, sala de partos, laboratorio clínico, rayos X, ultrasonido, farmacia y urgencias.",
+     "accion": "Proveedores de equipos e insumos: las nuevas unidades del IMSS-Bienestar generan demanda recurrente de reactivos, imagen e insumos quirúrgicos; seguirlas en las compras del IMSS-Bienestar."
+    }
+   }
+  },
+  {
+   "id": "mx-cofepris-aspirina-falsificada-dic-2026",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "medicamentos",
+   "fecha": "2026-12-03",
+   "ambito": "Federal",
+   "organismo": "COFEPRIS",
+   "titulo": "COFEPRIS warns of counterfeit Aspirina Protect 100 mg and Aspirina 500 mg lots",
+   "resumen": "COFEPRIS issued a health alert on December 3 for counterfeit Aspirina Protect 100 mg lot 8T17US3 (the original expiry was August 2024) and Aspirina 500 mg lot X25C81 (that lot number belongs to a different product), based on information from Bayer de México. It advises not to buy or use them.",
+   "accion": "Pharmacies and distributors must quarantine any stock of these lots and report them to COFEPRIS; buy only from authorized suppliers.",
+   "fuente": {
+    "nombre": "Infobae – Cofepris alerta por falsificación de Aspirina",
+    "url": "https://www.infobae.com/mexico/2026/12/03/cofepris-emite-alerta-sanitaria-por-falsificacion-de-aspirina-pide-evitar-dos-presentaciones-del-medicamento/"
+   },
+   "trad": {
+    "es": {
+     "titulo": "COFEPRIS alerta por lotes falsificados de Aspirina Protect 100 mg y Aspirina 500 mg",
+     "resumen": "COFEPRIS emitió el 3 de diciembre una alerta sanitaria por la falsificación de Aspirina Protect 100 mg lote 8T17US3 (el vencimiento original era agosto de 2024) y Aspirina 500 mg lote X25C81 (ese lote corresponde a otro producto), con base en información de Bayer de México. Recomienda no comprarlas ni usarlas.",
+     "accion": "Farmacias y distribuidores deben inmovilizar el stock de esos lotes y denunciarlo ante COFEPRIS; comprar solo a proveedores autorizados."
+    }
+   }
+  },
+  {
    "id": "mx-imss-manufactura-ortesis-protesis-2027-nov2026",
    "nivel": "amarillo",
    "tipo": "licitacion",

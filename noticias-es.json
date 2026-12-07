@@ -2,6 +2,52 @@
  "actualizado": "2026-12-07",
  "noticias": [
   {
+   "id": "es-aemps-nueva-legislacion-farmaceutica-ue-dic-2026",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "medicamentos",
+   "fecha": "2026-12-03",
+   "ambito": "Nacional",
+   "organismo": "AEMPS",
+   "titulo": "La nueva legislación farmacéutica de la UE entra en vigor el 23 de diciembre: evaluación en 180 días y planes obligatorios contra desabastecimientos",
+   "resumen": "La AEMPS (nota 38/2026) informó que el Reglamento (UE) 2026/2648 y la Directiva (UE) 2026/2649 entran en vigor el 23 de diciembre. La mayoría de las disposiciones se aplicarán desde diciembre de 2028; desde ya rigen los sandboxes regulatorios y los incentivos contra resistencias antimicrobianas (bono transferible de exclusividad de datos, en consulta pública hasta el 31 de enero de 2027). La evaluación de nuevos medicamentos baja de 210 a 180 días, la EMA pasa de cinco a dos comités (CHMP y PRAC) y los fabricantes deberán notificar antes los desabastecimientos y tener planes de prevención.",
+   "accion": "Laboratorios con registros en la UE: revisar plazos de notificación de desabastecimientos y planes de prevención; los que desarrollan antimicrobianos, presentar comentarios a la consulta antes del 31 de enero de 2027.",
+   "fuente": {
+    "nombre": "AEMPS – Entrada en vigor de la nueva legislación farmacéutica de la UE",
+    "url": "https://www.aemps.gob.es/?p=46876"
+   },
+   "trad": {
+    "en": {
+     "titulo": "New EU pharmaceutical legislation takes effect December 23: 180-day assessment and mandatory shortage-prevention plans",
+     "resumen": "AEMPS (note 38/2026) reported that Regulation (EU) 2026/2648 and Directive (EU) 2026/2649 take effect on December 23. Most provisions apply from December 2028; regulatory sandboxes and antimicrobial-resistance incentives (a transferable data exclusivity voucher, under public consultation until January 31, 2027) apply now. Assessment of new medicines drops from 210 to 180 days, EMA goes from five to two committees (CHMP and PRAC), and manufacturers must report shortages earlier and have prevention plans.",
+     "accion": "Companies with EU marketing authorizations: review shortage-notification timelines and prevention plans; antimicrobial developers should comment on the consultation before January 31, 2027."
+    }
+   }
+  },
+  {
+   "id": "es-nuevo-hospital-puertollano-inauguracion-dic-2026",
+   "nivel": "verde",
+   "tipo": "otro",
+   "rubro": "otros",
+   "fecha": "2026-12-03",
+   "ambito": "Castilla-La Mancha",
+   "organismo": "SESCAM",
+   "titulo": "El nuevo Hospital Universitario de Puertollano (140 M€) se inaugurará en las próximas semanas",
+   "resumen": "El presidente de Castilla-La Mancha, Emiliano García-Page, anunció que los Reyes asistirán \"en próximas semanas\" a la inminente inauguración del nuevo Hospital Universitario de Puertollano, con una inversión de 140 millones de euros, más capacidad de hospitalización, un área crítica y quirúrgica más grande y nuevos espacios de diagnóstico.",
+   "accion": "Proveedores de equipamiento e insumos: la puesta en marcha del nuevo hospital abrirá contratos de suministro y mantenimiento del SESCAM; seguirlos en la PLACSP.",
+   "fuente": {
+    "nombre": "La Comarca de Puertollano – Inminente inauguración del nuevo hospital",
+    "url": "https://www.lacomarcadepuertollano.com/puertollano/reyes-espana-asistiran-proximas-semanas-puertollano-inminente-inauguracion-nuevo-hospital/20261203153045658272.html"
+   },
+   "trad": {
+    "en": {
+     "titulo": "New Puertollano University Hospital (€140M) to open in the coming weeks",
+     "resumen": "Castilla-La Mancha president Emiliano García-Page announced that the King and Queen will attend \"in the coming weeks\" the imminent opening of the new Puertollano University Hospital, a €140 million investment with more inpatient capacity, a larger critical-care and surgical area and new diagnostic spaces.",
+     "accion": "Equipment and supply vendors: commissioning the new hospital will open SESCAM supply and maintenance contracts; track them on PLACSP."
+    }
+   }
+  },
+  {
    "id": "es-aemps-sevoflurano-ascendencia-venezolana-nov2026",
    "nivel": "rojo",
    "tipo": "prohibicion",

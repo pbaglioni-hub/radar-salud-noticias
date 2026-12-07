@@ -159,6 +159,52 @@
    }
   },
   {
+   "id": "msal-res-1758-2026-medicamentos-alto-costo-dinadic",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "medicamentos",
+   "fecha": "2026-12-04",
+   "ambito": "Nación",
+   "organismo": "Ministerio de Salud de la Nación",
+   "titulo": "Salud fija plazos y nuevos controles para la entrega de medicamentos de alto costo a pacientes sin cobertura (Res. 1758/2026)",
+   "resumen": "La Resolución 1758/2026, publicada en el Boletín Oficial el 4 de diciembre, reordena la asistencia con medicamentos de alto costo que gestiona la DINADIC: evaluación social en hasta 5 días hábiles, auditoría médica en hasta 10, autorizaciones de hasta 6 meses y 10 días hábiles para la etapa administrativa y de compra. Exige consulta previa a ANMAT para fármacos o indicaciones con menos de 5 años de aprobación, receta electrónica con nombre genérico, y trazabilidad de entrega y cadena de frío. Alcanza a medicamentos cuyo costo unitario iguala o supera un Salario Mínimo, Vital y Móvil; la compra queda centralizada en el área técnica.",
+   "accion": "Laboratorios y droguerías que venden medicamentos de alto costo al Estado nacional: revisar plazos, exigencia de nombre genérico y trazabilidad, y prever la consulta a ANMAT para productos aprobados hace menos de 5 años.",
+   "fuente": {
+    "nombre": "Infobae – El Ministerio de Salud fijó plazos y nuevos controles para medicamentos de alto costo",
+    "url": "https://www.infobae.com/salud/2026/12/04/el-ministerio-de-salud-fijo-plazos-y-nuevos-controles-para-la-cobertura-de-medicamentos-de-alto-costo/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Health Ministry sets deadlines and new controls for high-cost drugs for uninsured patients (Res. 1758/2026)",
+     "resumen": "Resolution 1758/2026, published in the Boletín Oficial on December 4, reorganizes the high-cost drug assistance run by DINADIC: social assessment within 5 business days, medical audit within 10, authorizations of up to 6 months, and 10 business days for the administrative and purchasing stage. It requires prior ANMAT consultation for drugs or indications approved less than 5 years ago, electronic prescriptions by generic name, and traceability of delivery and cold chain. It covers drugs whose unit cost equals or exceeds one minimum wage; purchasing is centralized in the technical area.",
+     "accion": "Labs and distributors selling high-cost drugs to the national government: review deadlines, the generic-name requirement and traceability, and plan for ANMAT consultation on products approved less than 5 years ago."
+    }
+   }
+  },
+  {
+   "id": "la-costa-hospital-mar-de-ajo-estacion-anestesia-dic-2026",
+   "nivel": "verde",
+   "tipo": "otro",
+   "rubro": "dispositivos",
+   "fecha": "2026-12-04",
+   "ambito": "Buenos Aires – Partido de La Costa",
+   "organismo": "Municipio de La Costa",
+   "titulo": "El Hospital de Mar de Ajó incorpora una estación de anestesia de última generación",
+   "resumen": "El sistema de salud del Partido de La Costa instaló una nueva estación de anestesia con ventilación de alta precisión en el quirófano del Hospital de Mar de Ajó, según informó el municipio el 4 de diciembre de 2026. El comunicado no detalla modelo ni monto.",
+   "accion": "Proveedores de equipamiento quirúrgico y anestesia: el municipio está renovando quirófanos; conviene seguir sus próximas compras y servicios de mantenimiento.",
+   "fuente": {
+    "nombre": "Prensa La Costa – Nueva mesa de anestesia",
+    "url": "https://prensa.lacosta.gob.ar/el-sistema-de-salud-de-la-costa-incorporo-una-nueva-mesa-de-anestesia-de-ultima-generacion/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Mar de Ajó Hospital adds a state-of-the-art anesthesia workstation",
+     "resumen": "The Partido de La Costa health system installed a new anesthesia workstation with high-precision ventilation in the operating room of Mar de Ajó Hospital, the municipality reported on December 4, 2026. The release gives no model or amount.",
+     "accion": "Surgical and anesthesia equipment suppliers: the municipality is upgrading operating rooms; watch its upcoming purchases and maintenance contracts."
+    }
+   }
+  },
+  {
    "id": "anmat-prohibe-hanshi-magnetic-tape-dic-2026",
    "nivel": "rojo",
    "tipo": "prohibicion",
@@ -178,6 +224,29 @@
      "titulo": "ANMAT bans all medical products from Hanshi S.R.L. and Magnetic Tape's Kinesiology Taping for lacking authorization",
      "resumen": "Through Disposición 7613/2026, published in the Official Gazette on December 3, 2026, ANMAT banned the use, marketing and distribution nationwide of all medical products from Hanshi S.R.L. (CUIT 30-71689395-9) -including abdominal compression belts, some used to hold ostomy collection bags- and of all batches, models and sizes of Magnetic Tape's Kinesiology Taping (made by Magnetic Tape SLU, Spain), also notifying the measure to Divimed S.R.L. Both bans apply \"until they obtain the corresponding authorization\".",
      "accion": "Distributors, warehouses and providers holding Hanshi-brand compression belts or Magnetic Tape Kinesiology Taping must withdraw them from circulation until the firms regularize their sanitary registration with ANMAT."
+    }
+   }
+  },
+  {
+   "id": "anmat-prohibe-sondas-bioplas-bioequip-dic-2026",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "dispositivos",
+   "fecha": "2026-12-03",
+   "ambito": "Nación",
+   "organismo": "ANMAT",
+   "titulo": "ANMAT amplía la prohibición de las sondas para succión BIOEQUIP de Bioplas S.R.L. por suciedad dentro de la sonda",
+   "resumen": "A partir de un reporte de tecnovigilancia que detectó suciedad dentro de la sonda, ANMAT amplió la prohibición de uso, comercialización y distribución de las sondas para succión marca BIOEQUIP de Bioplas S.R.L. y sumó el lote 112/25 a los ya prohibidos (89/24, 126/24, 89/25 y 112/25). La medida se publicó en el Boletín Oficial el 3 de diciembre de 2026.",
+   "accion": "Hospitales, clínicas y distribuidores deben revisar su stock de sondas de succión BIOEQUIP, apartar los lotes 89/24, 126/24, 89/25 y 112/25 y reportar cualquier evento adverso a Tecnovigilancia de ANMAT.",
+   "fuente": {
+    "nombre": "Infobae – La ANMAT prohibió fajas de compresión e insumos médicos",
+    "url": "https://www.infobae.com/sociedad/2026/12/03/la-anmat-prohibio-unas-fajas-de-compresion-e-insumos-medicos-por-graves-irregularidades/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "ANMAT extends ban on Bioplas BIOEQUIP suction catheters over dirt found inside the catheter",
+     "resumen": "Following a technovigilance report that found dirt inside the catheter, ANMAT extended the ban on the use, sale and distribution of BIOEQUIP suction catheters made by Bioplas S.R.L., adding lot 112/25 to the banned lots (89/24, 126/24, 89/25 and 112/25). The measure was published in the Boletín Oficial on December 3, 2026.",
+     "accion": "Hospitals, clinics and distributors should check BIOEQUIP suction catheter stock, quarantine lots 89/24, 126/24, 89/25 and 112/25, and report any adverse event to ANMAT Technovigilance."
     }
    }
   },
