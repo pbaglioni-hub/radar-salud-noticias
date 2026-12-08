@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07",
+ "actualizado": "2026-12-08",
  "adjudicaciones": [
   {
    "id": "mx-imss-philips-angiografos-nov2026",
@@ -609,6 +609,150 @@
      "trad": {
       "es": {
        "item": "Cateterismo diagnóstico adulto (femoral)"
+      }
+     }
+    },
+    {
+     "item": "Balloon angioplasty catheter (PTCA)",
+     "precio": 11890,
+     "trad": {
+      "es": {
+       "item": "Catéter de angioplastia con balón (ACTP)"
+      }
+     }
+    },
+    {
+     "item": "Aortic coarctation stent",
+     "precio": 21500,
+     "trad": {
+      "es": {
+       "item": "Stent para coartación aórtica"
+      }
+     }
+    },
+    {
+     "item": "Patent ductus arteriosus (PDA) closure device, adult",
+     "precio": 64621,
+     "trad": {
+      "es": {
+       "item": "Oclusor para cierre de ductus arterioso persistente (PCA), adulto"
+      }
+     }
+    },
+    {
+     "item": "Septal defect closure device",
+     "precio": 144000,
+     "trad": {
+      "es": {
+       "item": "Dispositivo oclusor para cierre de defectos septales"
+      }
+     }
+    },
+    {
+     "item": "Left atrial appendage (LAA) occluder",
+     "precio": 137508,
+     "trad": {
+      "es": {
+       "item": "Oclusor de orejuela auricular izquierda"
+      }
+     }
+    },
+    {
+     "item": "Infrarenal abdominal aortic endoprosthesis (EVAR)",
+     "precio": 360027,
+     "trad": {
+      "es": {
+       "item": "Endoprótesis de aorta abdominal infrarrenal (EVAR)"
+      }
+     }
+    },
+    {
+     "item": "Percutaneous (transcatheter) aortic valve",
+     "precio": 560026,
+     "trad": {
+      "es": {
+       "item": "Válvula aórtica transcatéter (percutánea)"
+      }
+     }
+    },
+    {
+     "item": "Inferior vena cava filter",
+     "precio": 22086,
+     "trad": {
+      "es": {
+       "item": "Filtro de vena cava inferior"
+      }
+     }
+    },
+    {
+     "item": "Retrievable thrombectomy stent",
+     "precio": 39500,
+     "trad": {
+      "es": {
+       "item": "Stent retraíble para trombectomía"
+      }
+     }
+    },
+    {
+     "item": "Peripheral venous stent",
+     "precio": 37000,
+     "trad": {
+      "es": {
+       "item": "Stent periférico venoso"
+      }
+     }
+    },
+    {
+     "item": "Rotational atherectomy catheter",
+     "precio": 46696,
+     "trad": {
+      "es": {
+       "item": "Catéter de aterectomía rotacional"
+      }
+     }
+    },
+    {
+     "item": "Drug-coated coronary angioplasty balloon",
+     "precio": 25000,
+     "trad": {
+      "es": {
+       "item": "Balón de angioplastia coronaria liberador de fármaco"
+      }
+     }
+    },
+    {
+     "item": "High-pressure coronary angioplasty balloon",
+     "precio": 4500,
+     "trad": {
+      "es": {
+       "item": "Balón de angioplastia coronaria de alta presión"
+      }
+     }
+    },
+    {
+     "item": "Diagnostic catheters, 4-8 Fr",
+     "precio": 224,
+     "trad": {
+      "es": {
+       "item": "Catéteres diagnósticos, 4-8 Fr"
+      }
+     }
+    },
+    {
+     "item": "Uncontrolled-release embolization coils",
+     "precio": 2832,
+     "trad": {
+      "es": {
+       "item": "Coils de embolización de liberación no controlada"
+      }
+     }
+    },
+    {
+     "item": "Neurovascular embolization coils",
+     "precio": 11571,
+     "trad": {
+      "es": {
+       "item": "Coils de embolización neurovasculares"
       }
      }
     }
