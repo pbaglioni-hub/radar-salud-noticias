@@ -1,0 +1,74 @@
+{
+ "actualizado": "2026-12-08",
+ "noticias": [
+  {
+   "id": "pe-hospital-antonio-lorena-cusco-dic-2026",
+   "nivel": "verde",
+   "tipo": "otro",
+   "rubro": "oncologia",
+   "fecha": "2026-12-05",
+   "ambito": "Cusco",
+   "organismo": "Ministerio de Salud",
+   "titulo": "El Gobierno garantiza el presupuesto para el nuevo Hospital Antonio Lorena de Cusco (487 camas, acelerador lineal, RM 3T)",
+   "resumen": "El Minsa entregó el 20 de noviembre el nuevo Hospital Antonio Lorena (categoría III-1) al Gobierno Regional del Cusco, y un decreto supremo garantiza el presupuesto para su funcionamiento. Tiene 487 camas, 36 incubadoras y 19.141 equipos, entre ellos un acelerador lineal, braquiterapia, 13 sillones de quimioterapia, resonador de 3 teslas, tomógrafo de 320 cortes y mamógrafo con tomosíntesis. La fuente no informa el monto.",
+   "accion": "Proveedores de oncología, imagen e insumos: la puesta en marcha del hospital abrirá compras de insumos, mantenimiento y servicios del Gobierno Regional del Cusco; seguirlas en SEACE.",
+   "fuente": {
+    "nombre": "Notiperú – Gobierno garantiza presupuesto para el nuevo Hospital Antonio Lorena",
+    "url": "https://www.notiperu.com.pe/peru/noticia-peru-gobierno-garantiza-presupuesto-funcionamiento-nuevo-hospital-antonio-lorena-20261205223501.html"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Government guarantees budget for the new Antonio Lorena Hospital in Cusco (487 beds, linear accelerator, 3T MRI)",
+     "resumen": "Minsa handed the new Antonio Lorena Hospital (category III-1) to the Cusco Regional Government on November 20, and a supreme decree guarantees its operating budget. It has 487 beds, 36 incubators and 19,141 pieces of equipment, including a linear accelerator, brachytherapy, 13 chemotherapy chairs, a 3-tesla MRI, a 320-slice CT scanner and a mammography unit with tomosynthesis. The source gives no amount.",
+     "accion": "Oncology, imaging and supply vendors: commissioning will open purchases of supplies, maintenance and services by the Cusco Regional Government; track them on SEACE."
+    }
+   }
+  },
+  {
+   "id": "pe-digemid-retiro-guantes-gasas-nov-2026",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "dispositivos",
+   "fecha": "2026-11-28",
+   "ambito": "Nacional",
+   "organismo": "DIGEMID",
+   "titulo": "DIGEMID ordena retirar y destruir lotes de guantes quirúrgicos con agujeros y gasas estériles contaminadas",
+   "resumen": "DIGEMID dispuso el retiro y la destrucción de guantes quirúrgicos estériles de un solo uso, lote 20250502QX, por presentar agujeros, y de gasas estériles marca CORONA, lote 201109015 (sobres de 5 unidades), por manchas negras, partículas extrañas, restos de algodón y bordes con hilos sueltos. Lo difundió Indecopi en su Sistema de Alertas de Consumo.",
+   "accion": "Hospitales, clínicas y distribuidores: revisar stock, apartar esos lotes y reportar a DIGEMID (01) 631-4300.",
+   "fuente": {
+    "nombre": "Diario de Chimbote – Retiro de lotes de gasas y guantes quirúrgicos",
+    "url": "https://diariodechimbote.com/2026/11/28/disponen-retiro-y-destruccion-de-lotes-de-gasas-y-guantes-quirurgicos-defectuosos/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "DIGEMID orders recall and destruction of surgical glove lots with holes and contaminated sterile gauze",
+     "resumen": "DIGEMID ordered the recall and destruction of single-use sterile surgical gloves, lot 20250502QX, for having holes, and of CORONA-brand sterile gauze, lot 201109015 (5-unit envelopes), for black stains, foreign particles, cotton remnants and frayed edges. Indecopi published it in its Consumer Alert System.",
+     "accion": "Hospitals, clinics and distributors: check stock, quarantine those lots and report to DIGEMID (01) 631-4300."
+    }
+   }
+  },
+  {
+   "id": "pe-digemid-alerta-137-2026-falsificados",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "medicamentos",
+   "fecha": "2026-11-22",
+   "ambito": "Lambayeque",
+   "organismo": "DIGEMID",
+   "titulo": "Alerta DIGEMID 137-2026: Apronax, Dolo Neurobion y Dioxaflex falsificados en boticas de Chiclayo",
+   "resumen": "La alerta DIGEMID 137-2026 advierte por lotes que no corresponden a los comercializados por el titular: Apronax 550 mg tabletas (lotes 20702534 y 20302555), Dolo Neurobion NF cápsulas (lote 2120353), Dolo Neurobion Forte (lotes M52725-1, M32936 y 160057901) y Dioxaflex CB Plus cápsulas blandas. Se detectaron en boticas de Lagunas, Pomalca y José Leonardo Ortiz (Chiclayo).",
+   "accion": "Farmacias y distribuidores: verificar lotes antes de comprar y comprar solo a droguerías autorizadas; no vender productos sin registro sanitario.",
+   "fuente": {
+    "nombre": "Wapa – DIGEMID advierte por medicamentos falsificados",
+    "url": "https://wapa.pe/ocio/2026/11/22/digemid-lanza-advertencia-medicamentos-falsificados-conocidos-farmacos-fueron-retirados-farmacias-1850024"
+   },
+   "trad": {
+    "en": {
+     "titulo": "DIGEMID alert 137-2026: counterfeit Apronax, Dolo Neurobion and Dioxaflex in Chiclayo drugstores",
+     "resumen": "DIGEMID alert 137-2026 warns about lots that do not match those sold by the registration holder: Apronax 550 mg tablets (lots 20702534 and 20302555), Dolo Neurobion NF capsules (lot 2120353), Dolo Neurobion Forte (lots M52725-1, M32936 and 160057901) and Dioxaflex CB Plus softgels. They were found in drugstores in Lagunas, Pomalca and José Leonardo Ortiz (Chiclayo).",
+     "accion": "Pharmacies and distributors: check lots before buying and buy only from authorized wholesalers; do not sell products without health registration."
+    }
+   }
+  }
+ ]
+}
