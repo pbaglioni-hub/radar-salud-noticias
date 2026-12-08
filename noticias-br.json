@@ -1,6 +1,29 @@
 {
- "actualizado": "2026-12-07",
+ "actualizado": "2026-12-08",
  "noticias": [
+  {
+   "id": "br-anvisa-registro-ozivy-glinovy-semaglutida-dic-2026",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "medicamentos",
+   "fecha": "2026-12-07",
+   "ambito": "Nación",
+   "organismo": "Anvisa",
+   "titulo": "Anvisa registers Ozivy (EMS) and Glinovy (Libbs), Brazil's first domestically made semaglutide pens",
+   "resumen": "Anvisa published resolutions on December 7 approving two new semaglutide-based pen products: Ozivy, from EMS, for weight control (described by Anvisa as the first medicine manufactured in Brazil approved for this indication, though its active ingredient is imported from China), and Glinovy, from Libbs, for type 2 diabetes treatment, to be manufactured by Onesource Specialty Pharma in India.",
+   "accion": "GLP-1 drug distributors and pharmacy chains: two new domestically registered semaglutide brands widen the competitive field against imported originators.",
+   "fuente": {
+    "nombre": "Portal Terra da Luz – Anvisa aprova duas novas canetas à base de semaglutida",
+    "url": "https://portalterradaluz.com.br/noticias/saude-anvisa-aprova-duas-novas-canetas-a-base-de-semaglutida/"
+   },
+   "trad": {
+    "es": {
+     "titulo": "Anvisa registra Ozivy (EMS) y Glinovy (Libbs), las primeras canetas de semaglutida fabricadas en Brasil",
+     "resumen": "Anvisa publicó el 7 de diciembre resoluciones que aprueban dos nuevos productos de semaglutida en pluma inyectable: Ozivy, de EMS, para control de peso (descripto por Anvisa como el primer medicamento fabricado en Brasil aprobado con esta indicación, aunque su principio activo se importa de China), y Glinovy, de Libbs, para el tratamiento de diabetes tipo 2, que fabricará Onesource Specialty Pharma en India.",
+     "accion": "Distribuidores de medicamentos GLP-1 y cadenas de farmacias: dos nuevas marcas de semaglutida de fabricación local amplían la competencia frente a los originales importados."
+    }
+   }
+  },
   {
    "id": "br-ms-dlog-medicamentos-pregoes-dez2026",
    "nivel": "amarillo",
@@ -134,6 +157,31 @@
      "titulo": "Anvisa suspende suplementos Lux Life y ordena incautar Vicicury y Gastrizen falsificados",
      "resumen": "Por las Resoluciones 4.727/2026 y 4.729/2026 (DOU, 4 de diciembre), Anvisa suspendió la venta, distribución y uso de los suplementos Lux Life y retiró los lotes 030126, 170126, 150326, 010426 y 110426 de New Face (sin estudio de estabilidad, licopeno por encima del límite, sin control de calidad final). También ordenó incautar todos los lotes de Vicicury y Gastrizen, vendidos con etiquetas falsificadas que el fabricante indicado no reconoce.",
      "accion": "Farmacias y distribuidores: retirar estos productos y lotes y revisar a los proveedores de suplementos vendidos por internet."
+    }
+   }
+  },
+  {
+   "id": "br-lei-15572-autorizacao-anvisa-implantes-dic-2026",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "dispositivos",
+   "fecha": "2026-12-04",
+   "ambito": "Nación",
+   "organismo": "Anvisa / Presidência da República",
+   "titulo": "New Law 15,572 requires prior Anvisa authorization for surgical implants, including pacemakers, and mandatory failure reporting",
+   "resumen": "Law 15,572/2026, signed December 4 and published in the Diário Oficial da União, requires prior Anvisa authorization to manufacture, import or sell surgical implants - the law's own examples include próteses, marcapassos (pacemakers), pinos e parafusos, and bone plates - and bans implant materials that are toxic, allergenic or lack proof of biocompatibility. It also makes it mandatory for doctors, hospitals and clinics to report implant failures to health authorities, which today mostly surface only through complaints. Non-compliance is treated as a sanitary infraction (warning, fine, seizure, suspension of sales or manufacturing, facility closure or license cancellation), plus possible civil and criminal liability. The law originated from a bill by deputy Laura Carneiro, with senator Mara Gabrilli as Senate rapporteur.",
+   "accion": "Manufacturers and importers of cardiovascular and orthopedic implants (pacemakers, prostheses, screws, bone plates): prepare for a prior Anvisa authorization requirement and new implant-failure reporting duties for hospitals and clinics.",
+   "comentario": "La ley nombra explícitamente a los marcapasos entre los implantes alcanzados, por lo que fabricantes de dispositivos de estimulación cardíaca y otros implantes cardiovasculares deberán sumar la autorización previa de Anvisa a sus procesos de registro, además de quedar bajo el nuevo régimen obligatorio de notificación de fallas.",
+   "fuente": {
+    "nombre": "TV Sim Brasil – Nova lei exige autorização da Anvisa para implantes cirúrgicos",
+    "url": "https://tvsimbrasil.com.br/brasil/saude/noticia/2026/12/07/lei-exige-autorizacao-anvisa-implantes-cirurgicos"
+   },
+   "trad": {
+    "es": {
+     "titulo": "La nueva Ley 15.572 exige autorización previa de Anvisa para implantes quirúrgicos, incluidos marcapasos, y notificación obligatoria de fallas",
+     "resumen": "La Ley 15.572/2026, firmada el 4 de diciembre y publicada en el Diário Oficial da União, exige autorización previa de Anvisa para fabricar, importar o vender implantes quirúrgicos -la propia ley da como ejemplos prótesis, marcapasos, clavos y tornillos, y placas óseas- y prohíbe materiales de implante tóxicos, alergénicos o sin comprobación de biocompatibilidad. También vuelve obligatorio que médicos, hospitales y clínicas notifiquen a las autoridades sanitarias las fallas de implantes, hoy detectadas mayormente solo por denuncias. El incumplimiento se trata como infracción sanitaria (advertencia, multa, incautación, suspensión de venta o fabricación, cierre de establecimientos o cancelación de licencias), además de responsabilidad civil y penal. La ley se originó en un proyecto de la diputada Laura Carneiro, con la senadora Mara Gabrilli como relatora en el Senado.",
+     "accion": "Fabricantes e importadores de implantes cardiovasculares y ortopédicos (marcapasos, prótesis, tornillos, placas óseas): prepararse para la exigencia de autorización previa de Anvisa y los nuevos deberes de notificación de fallas de implantes para hospitales y clínicas.",
+     "comentario": "The law explicitly names pacemakers among the implants covered, so manufacturers of cardiac stimulation devices and other cardiovascular implants will need to add Anvisa's prior authorization to their registration process, in addition to the new mandatory failure-reporting regime."
     }
    }
   },

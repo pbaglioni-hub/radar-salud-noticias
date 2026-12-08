@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07",
+ "actualizado": "2026-12-08",
  "noticias": [
   {
    "id": "co-minsalud-mipres-res-1816-rige-7dic-2026",
@@ -21,6 +21,29 @@
      "titulo": "New MIPRES rules take effect today (Res. 1816 of 2026) for technologies not funded by the UPC",
      "resumen": "Resolution 1816 of 2026 fully applies from December 7, replacing the procedures of Resolutions 740 and 2622 of 2024 for prescribing, supplying, verifying, controlling and paying for technologies not funded by the UPC. It separates referral to a provider from effective supply (physical delivery or service rendered) and requires EPSs to verify economic capacity for exceptional prescriptions.",
      "accion": "Labs, pharmaceutical managers and IPSs: adapt MIPRES registration and effective-delivery reporting to avoid billing and payment delays."
+    }
+   }
+  },
+  {
+   "id": "co-balance-red-salud-cartagena-dic-2026",
+   "nivel": "verde",
+   "tipo": "otro",
+   "rubro": "otros",
+   "fecha": "2026-12-04",
+   "ambito": "Cartagena (Bolívar)",
+   "organismo": "Alcaldía de Cartagena / DADIS",
+   "titulo": "Cartagena reporta una inversión conjunta superior a $56.000 millones en dos nuevos hospitales durante 2026",
+   "resumen": "El balance distrital de diciembre de la Alcaldía de Cartagena informó la apertura, en enero de 2026, de los hospitales de Canapote (más de $26.792 millones, 4.200 m², 57.735 atenciones desde su apertura) y Nelson Mandela (más de $29.809 millones, cuatro pisos, 1.970 m², con urgencias, consulta externa, hospitalización, sala de partos y vacunación), con una inversión conjunta que supera los $56.000 millones y 165.000 personas atendidas. El hospital de El Pozón (abierto en 2024) superó 32.000 atenciones de urgencias en 2026, el doble que en 2025. El Dadis también reportó 15 intervenciones de mantenimiento en la red y 711.144 afiliados al régimen subsidiado.",
+   "accion": "Proveedores de equipamiento médico y dotación hospitalaria: la expansión de la red pública de Cartagena (dos hospitales nuevos y mantenimiento de 15 sedes) sostiene demanda de equipamiento básico y de imagenología.",
+   "fuente": {
+    "nombre": "El Universal (Cartagena) – Así creció la red pública de salud de Cartagena en 2026, según el balance distrital",
+    "url": "https://www.eluniversal.com.co/cartagena/2026/12/04/asi-crecio-la-red-publica-de-salud-de-cartagena-en-2026-segun-el-balance-distrital/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Cartagena reports a combined investment of over $56 billion pesos in two new hospitals during 2026",
+     "resumen": "Cartagena's December year-end report from the city government covered the January 2026 openings of Canapote Hospital (over $26.792 billion pesos, 4,200 m², 57,735 visits since opening) and Nelson Mandela Hospital (over $29.809 billion pesos, four floors, 1,970 m², with emergency care, outpatient consultation, hospitalization, delivery room and vaccination), with combined investment above $56 billion pesos and 165,000 people served. El Pozón Hospital (opened 2024) passed 32,000 emergency visits in 2026, double 2025's figure. Dadis also reported 15 maintenance interventions across the network and 711,144 people affiliated to the subsidized regime.",
+     "accion": "Medical equipment and hospital-supply vendors: Cartagena's public network expansion (two new hospitals plus maintenance at 15 facilities) sustains demand for basic equipment and imaging."
     }
    }
   },
