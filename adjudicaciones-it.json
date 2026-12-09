@@ -1,4 +1,489 @@
 {
- "actualizado": "2026-12-08",
- "adjudicaciones": []
+ "actualizado": "2026-12-09",
+ "adjudicaciones": [
+  {
+   "id": "it-consip-2788-lote1-1",
+   "fecha": "2025-07-22",
+   "ambito": "Nacional",
+   "organismo": "Consip S.p.A.",
+   "procedimiento": "Accordo Quadro Consip ID 2788 – CRT-D, PM leadless e ICD non transvenosi (Lotti 1-2) – Lote 1",
+   "objeto": "Desfibrilador biventricular de resincronización cardíaca (CRT-D), gama media",
+   "rubro": "cardiovascular",
+   "proveedor": "Boston Scientific S.p.A.",
+   "monto": 48110400.0,
+   "moneda": "EUR",
+   "detalle": "Acuerdo marco multi-operador (sin reapertura de certamen); los 5 oferentes resultaron adjudicatarios. Valor de oferta total para una cantidad indicativa de 3000 unidades (no vinculante). Precio unitario calculado dividiendo el valor de oferta entre las 3000 unidades indicativas (no declarado explícitamente por la fuente).",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Desfibrilador biventricular de resincronización cardíaca (CRT-D)",
+     "precio": 16036.8,
+     "cantidad": 3000,
+     "trad": {
+      "en": {
+       "item": "Biventricular cardiac resynchronization defibrillator (CRT-D)"
+      }
+     }
+    }
+   ],
+   "oferentes": 5,
+   "fuente": {
+    "nombre": "Consip – Avviso di aggiudicazione ID 2788 (Lotti 1-2), GU S 148/2025",
+    "url": "https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/AVVISO%20DI%20ESITO%20ID%202788%20LOTTI%201-2.pdf"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Biventricular cardiac resynchronization defibrillator (CRT-D), mid-range",
+     "detalle": "Multi-supplier framework agreement (no competitive reopening); all 5 bidders were awarded. Total offer value for an indicative, non-binding quantity of 3000 units. Unit price calculated by dividing the offer value by the 3000 indicative units (not explicitly stated by the source)."
+    }
+   },
+   "ofertas": [
+    {
+     "proveedor": "Boston Scientific S.p.A.",
+     "item": "Desfibrilador biventricular de resincronización cardíaca (CRT-D)",
+     "precio": 16036.8,
+     "gano": true,
+     "trad": {
+      "en": {
+       "item": "Biventricular cardiac resynchronization defibrillator (CRT-D)"
+      }
+     }
+    },
+    {
+     "proveedor": "Biotronik Italia S.p.A.",
+     "item": "Desfibrilador biventricular de resincronización cardíaca (CRT-D)",
+     "precio": 16684.2,
+     "gano": true,
+     "trad": {
+      "en": {
+       "item": "Biventricular cardiac resynchronization defibrillator (CRT-D)"
+      }
+     }
+    },
+    {
+     "proveedor": "Microport CRM S.r.l.",
+     "item": "Desfibrilador biventricular de resincronización cardíaca (CRT-D)",
+     "precio": 16793.4,
+     "gano": true,
+     "trad": {
+      "en": {
+       "item": "Biventricular cardiac resynchronization defibrillator (CRT-D)"
+      }
+     }
+    },
+    {
+     "proveedor": "Abbott Medical Italia S.r.l.",
+     "item": "Desfibrilador biventricular de resincronización cardíaca (CRT-D)",
+     "precio": 17035.2,
+     "gano": true,
+     "trad": {
+      "en": {
+       "item": "Biventricular cardiac resynchronization defibrillator (CRT-D)"
+      }
+     }
+    },
+    {
+     "proveedor": "Medtronic Italia S.p.A.",
+     "item": "Desfibrilador biventricular de resincronización cardíaca (CRT-D)",
+     "precio": 17191.2,
+     "gano": true,
+     "trad": {
+      "en": {
+       "item": "Biventricular cardiac resynchronization defibrillator (CRT-D)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "it-consip-2788-lote1-2",
+   "fecha": "2025-07-22",
+   "ambito": "Nacional",
+   "organismo": "Consip S.p.A.",
+   "procedimiento": "Accordo Quadro Consip ID 2788 – CRT-D, PM leadless e ICD non transvenosi (Lotti 1-2) – Lote 1",
+   "objeto": "Desfibrilador biventricular de resincronización cardíaca (CRT-D), gama media",
+   "rubro": "cardiovascular",
+   "proveedor": "Biotronik Italia S.p.A.",
+   "monto": 50052600.0,
+   "moneda": "EUR",
+   "detalle": "Acuerdo marco multi-operador (sin reapertura de certamen); los 5 oferentes resultaron adjudicatarios. Valor de oferta total para una cantidad indicativa de 3000 unidades (no vinculante). Precio unitario calculado dividiendo el valor de oferta entre las 3000 unidades indicativas (no declarado explícitamente por la fuente).",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Desfibrilador biventricular de resincronización cardíaca (CRT-D)",
+     "precio": 16684.2,
+     "cantidad": 3000,
+     "trad": {
+      "en": {
+       "item": "Biventricular cardiac resynchronization defibrillator (CRT-D)"
+      }
+     }
+    }
+   ],
+   "oferentes": 5,
+   "fuente": {
+    "nombre": "Consip – Avviso di aggiudicazione ID 2788 (Lotti 1-2), GU S 148/2025",
+    "url": "https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/AVVISO%20DI%20ESITO%20ID%202788%20LOTTI%201-2.pdf"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Biventricular cardiac resynchronization defibrillator (CRT-D), mid-range",
+     "detalle": "Multi-supplier framework agreement (no competitive reopening); all 5 bidders were awarded. Total offer value for an indicative, non-binding quantity of 3000 units. Unit price calculated by dividing the offer value by the 3000 indicative units (not explicitly stated by the source)."
+    }
+   }
+  },
+  {
+   "id": "it-consip-2788-lote1-3",
+   "fecha": "2025-07-22",
+   "ambito": "Nacional",
+   "organismo": "Consip S.p.A.",
+   "procedimiento": "Accordo Quadro Consip ID 2788 – CRT-D, PM leadless e ICD non transvenosi (Lotti 1-2) – Lote 1",
+   "objeto": "Desfibrilador biventricular de resincronización cardíaca (CRT-D), gama media",
+   "rubro": "cardiovascular",
+   "proveedor": "Microport CRM S.r.l.",
+   "monto": 50380200.0,
+   "moneda": "EUR",
+   "detalle": "Acuerdo marco multi-operador (sin reapertura de certamen); los 5 oferentes resultaron adjudicatarios. Valor de oferta total para una cantidad indicativa de 3000 unidades (no vinculante). Precio unitario calculado dividiendo el valor de oferta entre las 3000 unidades indicativas (no declarado explícitamente por la fuente).",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Desfibrilador biventricular de resincronización cardíaca (CRT-D)",
+     "precio": 16793.4,
+     "cantidad": 3000,
+     "trad": {
+      "en": {
+       "item": "Biventricular cardiac resynchronization defibrillator (CRT-D)"
+      }
+     }
+    }
+   ],
+   "oferentes": 5,
+   "fuente": {
+    "nombre": "Consip – Avviso di aggiudicazione ID 2788 (Lotti 1-2), GU S 148/2025",
+    "url": "https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/AVVISO%20DI%20ESITO%20ID%202788%20LOTTI%201-2.pdf"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Biventricular cardiac resynchronization defibrillator (CRT-D), mid-range",
+     "detalle": "Multi-supplier framework agreement (no competitive reopening); all 5 bidders were awarded. Total offer value for an indicative, non-binding quantity of 3000 units. Unit price calculated by dividing the offer value by the 3000 indicative units (not explicitly stated by the source)."
+    }
+   }
+  },
+  {
+   "id": "it-consip-2788-lote1-4",
+   "fecha": "2025-07-22",
+   "ambito": "Nacional",
+   "organismo": "Consip S.p.A.",
+   "procedimiento": "Accordo Quadro Consip ID 2788 – CRT-D, PM leadless e ICD non transvenosi (Lotti 1-2) – Lote 1",
+   "objeto": "Desfibrilador biventricular de resincronización cardíaca (CRT-D), gama media",
+   "rubro": "cardiovascular",
+   "proveedor": "Abbott Medical Italia S.r.l.",
+   "monto": 51105600.0,
+   "moneda": "EUR",
+   "detalle": "Acuerdo marco multi-operador (sin reapertura de certamen); los 5 oferentes resultaron adjudicatarios. Valor de oferta total para una cantidad indicativa de 3000 unidades (no vinculante). Precio unitario calculado dividiendo el valor de oferta entre las 3000 unidades indicativas (no declarado explícitamente por la fuente).",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Desfibrilador biventricular de resincronización cardíaca (CRT-D)",
+     "precio": 17035.2,
+     "cantidad": 3000,
+     "trad": {
+      "en": {
+       "item": "Biventricular cardiac resynchronization defibrillator (CRT-D)"
+      }
+     }
+    }
+   ],
+   "oferentes": 5,
+   "fuente": {
+    "nombre": "Consip – Avviso di aggiudicazione ID 2788 (Lotti 1-2), GU S 148/2025",
+    "url": "https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/AVVISO%20DI%20ESITO%20ID%202788%20LOTTI%201-2.pdf"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Biventricular cardiac resynchronization defibrillator (CRT-D), mid-range",
+     "detalle": "Multi-supplier framework agreement (no competitive reopening); all 5 bidders were awarded. Total offer value for an indicative, non-binding quantity of 3000 units. Unit price calculated by dividing the offer value by the 3000 indicative units (not explicitly stated by the source)."
+    }
+   }
+  },
+  {
+   "id": "it-consip-2788-lote1-5",
+   "fecha": "2025-07-22",
+   "ambito": "Nacional",
+   "organismo": "Consip S.p.A.",
+   "procedimiento": "Accordo Quadro Consip ID 2788 – CRT-D, PM leadless e ICD non transvenosi (Lotti 1-2) – Lote 1",
+   "objeto": "Desfibrilador biventricular de resincronización cardíaca (CRT-D), gama media",
+   "rubro": "cardiovascular",
+   "proveedor": "Medtronic Italia S.p.A.",
+   "monto": 51573600.0,
+   "moneda": "EUR",
+   "detalle": "Acuerdo marco multi-operador (sin reapertura de certamen); los 5 oferentes resultaron adjudicatarios. Valor de oferta total para una cantidad indicativa de 3000 unidades (no vinculante). Precio unitario calculado dividiendo el valor de oferta entre las 3000 unidades indicativas (no declarado explícitamente por la fuente).",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Desfibrilador biventricular de resincronización cardíaca (CRT-D)",
+     "precio": 17191.2,
+     "cantidad": 3000,
+     "trad": {
+      "en": {
+       "item": "Biventricular cardiac resynchronization defibrillator (CRT-D)"
+      }
+     }
+    }
+   ],
+   "oferentes": 5,
+   "fuente": {
+    "nombre": "Consip – Avviso di aggiudicazione ID 2788 (Lotti 1-2), GU S 148/2025",
+    "url": "https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/AVVISO%20DI%20ESITO%20ID%202788%20LOTTI%201-2.pdf"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Biventricular cardiac resynchronization defibrillator (CRT-D), mid-range",
+     "detalle": "Multi-supplier framework agreement (no competitive reopening); all 5 bidders were awarded. Total offer value for an indicative, non-binding quantity of 3000 units. Unit price calculated by dividing the offer value by the 3000 indicative units (not explicitly stated by the source)."
+    }
+   }
+  },
+  {
+   "id": "it-consip-2788-lote2-6",
+   "fecha": "2025-07-22",
+   "ambito": "Nacional",
+   "organismo": "Consip S.p.A.",
+   "procedimiento": "Accordo Quadro Consip ID 2788 – CRT-D, PM leadless e ICD non transvenosi (Lotti 1-2) – Lote 2",
+   "objeto": "Desfibrilador biventricular de resincronización cardíaca (CRT-D), gama alta",
+   "rubro": "cardiovascular",
+   "proveedor": "Biotronik Italia S.p.A.",
+   "monto": 54264600.0,
+   "moneda": "EUR",
+   "detalle": "Acuerdo marco multi-operador (sin reapertura de certamen); los 5 oferentes resultaron adjudicatarios. Valor de oferta total para una cantidad indicativa de 3000 unidades (no vinculante). Precio unitario calculado dividiendo el valor de oferta entre las 3000 unidades indicativas (no declarado explícitamente por la fuente).",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Desfibrilador biventricular de resincronización cardíaca (CRT-D)",
+     "precio": 18088.2,
+     "cantidad": 3000,
+     "trad": {
+      "en": {
+       "item": "Biventricular cardiac resynchronization defibrillator (CRT-D)"
+      }
+     }
+    }
+   ],
+   "oferentes": 5,
+   "fuente": {
+    "nombre": "Consip – Avviso di aggiudicazione ID 2788 (Lotti 1-2), GU S 148/2025",
+    "url": "https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/AVVISO%20DI%20ESITO%20ID%202788%20LOTTI%201-2.pdf"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Biventricular cardiac resynchronization defibrillator (CRT-D), high-end",
+     "detalle": "Multi-supplier framework agreement (no competitive reopening); all 5 bidders were awarded. Total offer value for an indicative, non-binding quantity of 3000 units. Unit price calculated by dividing the offer value by the 3000 indicative units (not explicitly stated by the source)."
+    }
+   },
+   "ofertas": [
+    {
+     "proveedor": "Biotronik Italia S.p.A.",
+     "item": "Desfibrilador biventricular de resincronización cardíaca (CRT-D)",
+     "precio": 18088.2,
+     "gano": true,
+     "trad": {
+      "en": {
+       "item": "Biventricular cardiac resynchronization defibrillator (CRT-D)"
+      }
+     }
+    },
+    {
+     "proveedor": "Boston Scientific S.p.A.",
+     "item": "Desfibrilador biventricular de resincronización cardíaca (CRT-D)",
+     "precio": 19078.8,
+     "gano": true,
+     "trad": {
+      "en": {
+       "item": "Biventricular cardiac resynchronization defibrillator (CRT-D)"
+      }
+     }
+    },
+    {
+     "proveedor": "Microport CRM S.r.l.",
+     "item": "Desfibrilador biventricular de resincronización cardíaca (CRT-D)",
+     "precio": 19133.4,
+     "gano": true,
+     "trad": {
+      "en": {
+       "item": "Biventricular cardiac resynchronization defibrillator (CRT-D)"
+      }
+     }
+    },
+    {
+     "proveedor": "Abbott Medical Italia S.r.l.",
+     "item": "Desfibrilador biventricular de resincronización cardíaca (CRT-D)",
+     "precio": 19687.2,
+     "gano": true,
+     "trad": {
+      "en": {
+       "item": "Biventricular cardiac resynchronization defibrillator (CRT-D)"
+      }
+     }
+    },
+    {
+     "proveedor": "Medtronic Italia S.p.A.",
+     "item": "Desfibrilador biventricular de resincronización cardíaca (CRT-D)",
+     "precio": 19843.2,
+     "gano": true,
+     "trad": {
+      "en": {
+       "item": "Biventricular cardiac resynchronization defibrillator (CRT-D)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "it-consip-2788-lote2-7",
+   "fecha": "2025-07-22",
+   "ambito": "Nacional",
+   "organismo": "Consip S.p.A.",
+   "procedimiento": "Accordo Quadro Consip ID 2788 – CRT-D, PM leadless e ICD non transvenosi (Lotti 1-2) – Lote 2",
+   "objeto": "Desfibrilador biventricular de resincronización cardíaca (CRT-D), gama alta",
+   "rubro": "cardiovascular",
+   "proveedor": "Boston Scientific S.p.A.",
+   "monto": 57236400.0,
+   "moneda": "EUR",
+   "detalle": "Acuerdo marco multi-operador (sin reapertura de certamen); los 5 oferentes resultaron adjudicatarios. Valor de oferta total para una cantidad indicativa de 3000 unidades (no vinculante). Precio unitario calculado dividiendo el valor de oferta entre las 3000 unidades indicativas (no declarado explícitamente por la fuente).",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Desfibrilador biventricular de resincronización cardíaca (CRT-D)",
+     "precio": 19078.8,
+     "cantidad": 3000,
+     "trad": {
+      "en": {
+       "item": "Biventricular cardiac resynchronization defibrillator (CRT-D)"
+      }
+     }
+    }
+   ],
+   "oferentes": 5,
+   "fuente": {
+    "nombre": "Consip – Avviso di aggiudicazione ID 2788 (Lotti 1-2), GU S 148/2025",
+    "url": "https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/AVVISO%20DI%20ESITO%20ID%202788%20LOTTI%201-2.pdf"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Biventricular cardiac resynchronization defibrillator (CRT-D), high-end",
+     "detalle": "Multi-supplier framework agreement (no competitive reopening); all 5 bidders were awarded. Total offer value for an indicative, non-binding quantity of 3000 units. Unit price calculated by dividing the offer value by the 3000 indicative units (not explicitly stated by the source)."
+    }
+   }
+  },
+  {
+   "id": "it-consip-2788-lote2-8",
+   "fecha": "2025-07-22",
+   "ambito": "Nacional",
+   "organismo": "Consip S.p.A.",
+   "procedimiento": "Accordo Quadro Consip ID 2788 – CRT-D, PM leadless e ICD non transvenosi (Lotti 1-2) – Lote 2",
+   "objeto": "Desfibrilador biventricular de resincronización cardíaca (CRT-D), gama alta",
+   "rubro": "cardiovascular",
+   "proveedor": "Microport CRM S.r.l.",
+   "monto": 57400200.0,
+   "moneda": "EUR",
+   "detalle": "Acuerdo marco multi-operador (sin reapertura de certamen); los 5 oferentes resultaron adjudicatarios. Valor de oferta total para una cantidad indicativa de 3000 unidades (no vinculante). Precio unitario calculado dividiendo el valor de oferta entre las 3000 unidades indicativas (no declarado explícitamente por la fuente).",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Desfibrilador biventricular de resincronización cardíaca (CRT-D)",
+     "precio": 19133.4,
+     "cantidad": 3000,
+     "trad": {
+      "en": {
+       "item": "Biventricular cardiac resynchronization defibrillator (CRT-D)"
+      }
+     }
+    }
+   ],
+   "oferentes": 5,
+   "fuente": {
+    "nombre": "Consip – Avviso di aggiudicazione ID 2788 (Lotti 1-2), GU S 148/2025",
+    "url": "https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/AVVISO%20DI%20ESITO%20ID%202788%20LOTTI%201-2.pdf"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Biventricular cardiac resynchronization defibrillator (CRT-D), high-end",
+     "detalle": "Multi-supplier framework agreement (no competitive reopening); all 5 bidders were awarded. Total offer value for an indicative, non-binding quantity of 3000 units. Unit price calculated by dividing the offer value by the 3000 indicative units (not explicitly stated by the source)."
+    }
+   }
+  },
+  {
+   "id": "it-consip-2788-lote2-9",
+   "fecha": "2025-07-22",
+   "ambito": "Nacional",
+   "organismo": "Consip S.p.A.",
+   "procedimiento": "Accordo Quadro Consip ID 2788 – CRT-D, PM leadless e ICD non transvenosi (Lotti 1-2) – Lote 2",
+   "objeto": "Desfibrilador biventricular de resincronización cardíaca (CRT-D), gama alta",
+   "rubro": "cardiovascular",
+   "proveedor": "Abbott Medical Italia S.r.l.",
+   "monto": 59061600.0,
+   "moneda": "EUR",
+   "detalle": "Acuerdo marco multi-operador (sin reapertura de certamen); los 5 oferentes resultaron adjudicatarios. Valor de oferta total para una cantidad indicativa de 3000 unidades (no vinculante). Precio unitario calculado dividiendo el valor de oferta entre las 3000 unidades indicativas (no declarado explícitamente por la fuente).",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Desfibrilador biventricular de resincronización cardíaca (CRT-D)",
+     "precio": 19687.2,
+     "cantidad": 3000,
+     "trad": {
+      "en": {
+       "item": "Biventricular cardiac resynchronization defibrillator (CRT-D)"
+      }
+     }
+    }
+   ],
+   "oferentes": 5,
+   "fuente": {
+    "nombre": "Consip – Avviso di aggiudicazione ID 2788 (Lotti 1-2), GU S 148/2025",
+    "url": "https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/AVVISO%20DI%20ESITO%20ID%202788%20LOTTI%201-2.pdf"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Biventricular cardiac resynchronization defibrillator (CRT-D), high-end",
+     "detalle": "Multi-supplier framework agreement (no competitive reopening); all 5 bidders were awarded. Total offer value for an indicative, non-binding quantity of 3000 units. Unit price calculated by dividing the offer value by the 3000 indicative units (not explicitly stated by the source)."
+    }
+   }
+  },
+  {
+   "id": "it-consip-2788-lote2-10",
+   "fecha": "2025-07-22",
+   "ambito": "Nacional",
+   "organismo": "Consip S.p.A.",
+   "procedimiento": "Accordo Quadro Consip ID 2788 – CRT-D, PM leadless e ICD non transvenosi (Lotti 1-2) – Lote 2",
+   "objeto": "Desfibrilador biventricular de resincronización cardíaca (CRT-D), gama alta",
+   "rubro": "cardiovascular",
+   "proveedor": "Medtronic Italia S.p.A.",
+   "monto": 59529600.0,
+   "moneda": "EUR",
+   "detalle": "Acuerdo marco multi-operador (sin reapertura de certamen); los 5 oferentes resultaron adjudicatarios. Valor de oferta total para una cantidad indicativa de 3000 unidades (no vinculante). Precio unitario calculado dividiendo el valor de oferta entre las 3000 unidades indicativas (no declarado explícitamente por la fuente).",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Desfibrilador biventricular de resincronización cardíaca (CRT-D)",
+     "precio": 19843.2,
+     "cantidad": 3000,
+     "trad": {
+      "en": {
+       "item": "Biventricular cardiac resynchronization defibrillator (CRT-D)"
+      }
+     }
+    }
+   ],
+   "oferentes": 5,
+   "fuente": {
+    "nombre": "Consip – Avviso di aggiudicazione ID 2788 (Lotti 1-2), GU S 148/2025",
+    "url": "https://www.consip.it/sites/default/files/bandi/documentazione_non_firmata/AVVISO%20DI%20ESITO%20ID%202788%20LOTTI%201-2.pdf"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Biventricular cardiac resynchronization defibrillator (CRT-D), high-end",
+     "detalle": "Multi-supplier framework agreement (no competitive reopening); all 5 bidders were awarded. Total offer value for an indicative, non-binding quantity of 3000 units. Unit price calculated by dividing the offer value by the 3000 indicative units (not explicitly stated by the source)."
+    }
+   }
+  }
+ ]
 }
