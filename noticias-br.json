@@ -2,6 +2,75 @@
  "actualizado": "2026-12-09",
  "noticias": [
   {
+   "id": "br-forca-nacional-sus-base-fortaleza-dez-2026",
+   "nivel": "verde",
+   "tipo": "otro",
+   "rubro": "otros",
+   "fecha": "2026-12-08",
+   "ambito": "Ceará",
+   "organismo": "Ministério da Saúde",
+   "titulo": "Health Ministry opens a regional Força Nacional do SUS base in Fortaleza to cover Ceará, Maranhão and Piauí",
+   "resumen": "On 8/12/2026 the Ministry of Health inaugurated a regional base of the Força Nacional do SUS (FN-SUS) in Fortaleza, its rapid-response unit for health emergencies, disasters and climate crises, which now has nine regional units outside Brasília. The base covers Ceará, Maranhão and Piauí with five fixed specialists for situational diagnosis plus a 50-person rapid-response team, aiming to arrive within 12 hours and deploy teams and equipment, including field hospitals, within 72 hours. Attending were Mozart Sales (Specialized Care secretary), André Longo (AgSUS) and Ceará health secretary Tânia Mara.",
+   "accion": "Suppliers of field-hospital, emergency and logistics equipment in the Northeast: the new base may generate local purchasing and stock demand.",
+   "fuente": {
+    "nombre": "O Povo – Ceará passa a ter base da Força Nacional do SUS para emergências",
+    "url": "https://www.opovo.com.br/noticias/ceara/2026/12/08/ceara-ganha-base-da-forca-nacional-do-sus-para-emergencias.html"
+   },
+   "trad": {
+    "es": {
+     "titulo": "El Ministerio de Salud abre en Fortaleza una base regional de la Fuerza Nacional del SUS para Ceará, Maranhão y Piauí",
+     "resumen": "El 8/12/2026 el Ministerio de Salud inauguró en Fortaleza una base regional de la Força Nacional do SUS (FN-SUS), su unidad de respuesta rápida para emergencias sanitarias, desastres y crisis climáticas, que ya tiene nueve unidades regionales fuera de Brasilia. La base cubre Ceará, Maranhão y Piauí con cinco especialistas fijos para diagnóstico situacional y un equipo de respuesta rápida de 50 personas, con la meta de llegar en 12 horas y desplegar equipos y material, incluidos hospitales de campaña, en 72 horas. Asistieron Mozart Sales (secretario de Atención Especializada), André Longo (AgSUS) y la secretaria de Salud de Ceará, Tânia Mara.",
+     "accion": "Proveedores de hospitales de campaña, equipamiento de emergencia y logística en el Nordeste: la nueva base puede generar demanda local de compras y stock."
+    }
+   }
+  },
+  {
+   "id": "br-anvisa-amoxicilina-hytamicina-dobutamina-bacwater-dez-2026",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "medicamentos",
+   "fecha": "2026-12-07",
+   "ambito": "Nação",
+   "organismo": "ANVISA",
+   "titulo": "Anvisa suspends lots of amoxicillin-clavulanate (Ranbaxy) and gentamicin (Hytamicina), recalls a dobutamine lot and seizes Bacwater diluents",
+   "resumen": "In measures published in the Diário Oficial da União on 7/12/2026, Anvisa suspended sale, distribution and use of amoxicillin 500 mg + potassium clavulanate 125 mg lot DFF4088A (Ranbaxy; voluntary recall) for tablet discoloration, out-of-spec clavulanate content, dissolution and uniformity, and swollen blisters; and of injectable Hytamicina (gentamicin sulfate 40 mg/mL, Hypofarma) lots 25091503, 25101513, 25111514 and 25111737 for foreign particles. It ordered the recall of dobutamine hydrochloride 12.5 mg/mL injectable lot 26081432 (box of 10 x 20 mL amber ampoules) for suspended particles, and the seizure of all lots of unregistered Bacwater diluents sold online (nasal diluent kit, acetic-acid water and bacteriostatic water).",
+   "accion": "Hospitals and pharmacies: quarantine the listed lots of amoxicillin-clavulanate, Hytamicina and dobutamine and return them to suppliers; do not buy Bacwater diluents.",
+   "fuente": {
+    "nombre": "Forbes Brasil – Anvisa suspende venda e distribuição de lotes de dois antibióticos",
+    "url": "https://forbes.com.br/forbes-saude/2026/12/anvisa-suspende-venda-e-distribuicao-de-lotes-de-dois-antibioticos/"
+   },
+   "trad": {
+    "es": {
+     "titulo": "Anvisa suspende lotes de amoxicilina-clavulanato (Ranbaxy) y gentamicina (Hytamicina), retira un lote de dobutamina y aprehende diluyentes Bacwater",
+     "resumen": "En medidas publicadas en el Diário Oficial da União del 7/12/2026, Anvisa suspendió la venta, distribución y uso de amoxicilina 500 mg + clavulanato de potasio 125 mg lote DFF4088A (Ranbaxy; retiro voluntario) por cambio de color de los comprimidos, contenido de clavulanato, disolución y uniformidad fuera de especificación y blísteres hinchados; y de Hytamicina inyectable (sulfato de gentamicina 40 mg/mL, Hypofarma) lotes 25091503, 25101513, 25111514 y 25111737 por partículas extrañas. Ordenó el retiro del lote 26081432 de clorhidrato de dobutamina 12,5 mg/mL inyectable (caja de 10 ampollas ámbar de 20 mL) por partículas en suspensión, y la aprehensión de todos los lotes de diluyentes Bacwater sin registro vendidos en internet (kit diluyente nasal, agua con ácido acético y agua bacteriostática).",
+     "accion": "Hospitales y farmacias: poner en cuarentena los lotes indicados de amoxicilina-clavulanato, Hytamicina y dobutamina y devolverlos a los proveedores; no comprar diluyentes Bacwater."
+    }
+   }
+  },
+  {
+   "id": "br-anvisa-chamamento-9-tecnovigilancia-dez-2026",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "dispositivos",
+   "fecha": "2026-12-07",
+   "ambito": "Nação",
+   "organismo": "ANVISA",
+   "titulo": "Anvisa opens Call No. 9 to revise technovigilance rules for medical-device registration holders",
+   "resumen": "Anvisa published in the Diário Oficial da União of 7/12/2026 Edital de Chamamento No. 9, signed on 30/11 by Fifth Directorate director Thiago Lopes Cardoso Campos, to collect input for revising the technovigilance rules that apply to holders of medical-device registrations or notifications in Brazil (process 25351.913194/2023-51, Regulatory Agenda 2026-2027). Entities of the National Health Surveillance System can participate through Anvisa's electronic form for 30 calendar days.",
+   "accion": "Medical-device registration holders: follow the revision, which may change adverse-event reporting, field actions and recall obligations; coordinate input through state and municipal health surveillance bodies.",
+   "fuente": {
+    "nombre": "Atlas Público – Anvisa abre chamamento ao Sistema Nacional de Vigilância Sanitária para revisar regras de tecnovigilância",
+    "url": "https://atlaspublico.com.br/noticias/anvisa-abre-chamamento-ao-sistema-nacional-de-vigilancia-108354"
+   },
+   "trad": {
+    "es": {
+     "titulo": "Anvisa abre el Llamado n.º 9 para revisar las reglas de tecnovigilancia de titulares de dispositivos médicos",
+     "resumen": "Anvisa publicó en el Diário Oficial da União del 7/12/2026 el Edital de Chamamento n.º 9, firmado el 30/11 por el director de la Quinta Diretoria, Thiago Lopes Cardoso Campos, para recoger aportes a la revisión de las reglas de tecnovigilancia aplicables a titulares de registro o notificación de dispositivos médicos en Brasil (proceso 25351.913194/2023-51, Agenda Regulatoria 2026-2027). Pueden participar los entes del Sistema Nacional de Vigilancia Sanitaria mediante el formulario electrónico de Anvisa durante 30 días corridos.",
+     "accion": "Titulares de registro de dispositivos médicos: seguir la revisión, que puede cambiar obligaciones de notificación de eventos adversos, acciones de campo y retiros; coordinar aportes a través de las vigilancias sanitarias estatales y municipales."
+    }
+   }
+  },
+  {
    "id": "br-anvisa-registro-ozivy-glinovy-semaglutida-dic-2026",
    "nivel": "amarillo",
    "tipo": "otro",

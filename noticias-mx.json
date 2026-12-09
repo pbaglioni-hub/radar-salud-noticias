@@ -2,6 +2,52 @@
  "actualizado": "2026-12-09",
  "noticias": [
   {
+   "id": "mx-cofepris-biktarvy-venta-ilegal-lotes-dic-2026",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "medicamentos",
+   "fecha": "2026-12-08",
+   "ambito": "Nación",
+   "organismo": "COFEPRIS / SESA Querétaro",
+   "titulo": "COFEPRIS warns of illegal online sale of HIV drug Biktarvy, lots CVDSNA and 10012212",
+   "resumen": "COFEPRIS issued a risk notice, spread by Querétaro's Health Secretariat (SESA), over illegal sale of the HIV drug Biktarvy on e-commerce platforms, websites and apps. Lot CVDSNA (expiry December 2026) showed adhesive residue where the label \"Propiedad del Sector Salud, Prohibida su venta\" had been removed; lot 10012212 (expiry April 2027) was distributed entirely to the public sector and must not be sold. Having left the authorized supply chain, their storage and transport conditions are unknown, so quality, safety and efficacy cannot be guaranteed.",
+   "accion": "Pharmacies and distributors: do not buy or sell Biktarvy lots CVDSNA or 10012212; buy only through authorized channels and report outlets offering them.",
+   "fuente": {
+    "nombre": "Quadratín Querétaro – Alertan por venta ilegal del medicamento Biktarvy",
+    "url": "https://queretaro.quadratin.com.mx/alertan-por-venta-ilegal-del-medicamento-biktarvy/"
+   },
+   "trad": {
+    "es": {
+     "titulo": "COFEPRIS alerta por venta ilegal en línea del antirretroviral Biktarvy, lotes CVDSNA y 10012212",
+     "resumen": "COFEPRIS emitió un aviso de riesgo, difundido por la Secretaría de Salud de Querétaro (SESA), por la venta ilegal del medicamento contra el VIH Biktarvy en plataformas de comercio electrónico, sitios web y apps. El lote CVDSNA (caducidad diciembre de 2026) presentaba residuos de adhesivo donde se retiró la etiqueta \"Propiedad del Sector Salud, Prohibida su venta\"; el lote 10012212 (caducidad abril de 2027) se distribuyó íntegramente al sector público y no debe venderse. Al salir de la cadena de suministro autorizada, se desconocen sus condiciones de almacenamiento y transporte, por lo que no se puede garantizar su calidad, seguridad ni eficacia.",
+     "accion": "Farmacias y distribuidores: no comprar ni vender Biktarvy de los lotes CVDSNA o 10012212; abastecerse solo por canales autorizados y denunciar puntos de venta que los ofrezcan."
+    }
+   }
+  },
+  {
+   "id": "mx-imss-bienestar-cecan-xalapa-cuarto-acelerador-dic-2026",
+   "nivel": "verde",
+   "tipo": "otro",
+   "rubro": "oncologia",
+   "fecha": "2026-12-08",
+   "ambito": "Veracruz",
+   "organismo": "IMSS-Bienestar",
+   "titulo": "IMSS-Bienestar adds a fourth linear accelerator at Xalapa's State Cancer Center (CECAN)",
+   "resumen": "At President Claudia Sheinbaum's morning press conference, IMSS-Bienestar director Alejandro Svarch Pérez reported the fourth linear accelerator at the Centro Estatal de Cancerología (CECAN) in Xalapa, Veracruz, presented as the radiotherapy center serving the most people in the country. The same report cited a 128-slice AI-enabled CT scanner at Hospital de Jesús María (Nayarit), a first batch of 6,227 everyday equipment items for general and rural hospitals, and 5,618 of 8,200 health centers integrated into \"Todo en Tu Clínica\".",
+   "accion": "Radiotherapy and imaging suppliers: IMSS-Bienestar keeps expanding high-tech equipment (accelerators, CT); watch for service, maintenance and further procurement.",
+   "fuente": {
+    "nombre": "Hora Cero – CECAN de Xalapa se consolida como el centro radiológico con mayor atención del país",
+    "url": "https://horacero.mx/2026/12/08/cecan-de-xalapa-se-consolida-como-el-centro-radiologico-con-mayor-atencion-del-pais-dentro-de-la-estrategia-nacional-del-imss-bienestar/"
+   },
+   "trad": {
+    "es": {
+     "titulo": "IMSS-Bienestar suma un cuarto acelerador lineal en el Centro Estatal de Cancerología (CECAN) de Xalapa",
+     "resumen": "En la conferencia matutina de la presidenta Claudia Sheinbaum, el director del IMSS-Bienestar, Alejandro Svarch Pérez, informó del cuarto acelerador lineal del Centro Estatal de Cancerología (CECAN) de Xalapa, Veracruz, presentado como el centro de radioterapia que más personas atiende en el país. El mismo informe mencionó un tomógrafo de 128 cortes con inteligencia artificial en el Hospital de Jesús María (Nayarit), un primer bloque de 6,227 equipos de uso diario para hospitales generales y rurales, y 5,618 de 8,200 centros de salud integrados a \"Todo en Tu Clínica\".",
+     "accion": "Proveedores de radioterapia e imagen: el IMSS-Bienestar sigue ampliando equipo de alta tecnología (aceleradores, tomógrafos); atentos a servicio, mantenimiento y nuevas compras."
+    }
+   }
+  },
+  {
    "id": "mx-ley-imss-bienestar-comisiones-senado-dic-2026",
    "nivel": "amarillo",
    "tipo": "otro",

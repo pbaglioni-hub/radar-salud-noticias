@@ -2,6 +2,29 @@
  "actualizado": "2026-12-09",
  "noticias": [
   {
+   "id": "cl-minsal-lista-espera-quirurgica-oct-2026",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "cirugia",
+   "fecha": "2026-12-04",
+   "ambito": "Nacional",
+   "organismo": "Minsal",
+   "titulo": "La lista de espera quirúrgica sube 17,2% en un año a 488.871 registros y la mediana de espera llega a 292 días",
+   "resumen": "Según el Visor Ciudadano de Tiempos de Espera del Minsal, analizado por Mala Espina, la lista de espera quirúrgica pasó de 417.035 registros en octubre de 2025 a 488.871 en octubre de 2026 (+17,2%), y la mediana de espera subió de 254 a 292 días. Las cirugías mayores pendientes crecieron de 303.316 a 358.488 (+18,2%), con una espera que pasó de 283 a 339 días; las menores, de 113.719 a 130.383 (+14,7%), con espera de 199 a 206 días. Las cifras son registros de prestaciones, no pacientes únicos.",
+   "accion": "Proveedores de insumos quirúrgicos, implantes y clínicas en convenio: el aumento de la lista presiona por compras de resolución (licitaciones y convenios con privados); seguir planes de reducción del Minsal.",
+   "fuente": {
+    "nombre": "Mala Espina Check – Lista de espera quirúrgica aumenta un 17,2% en doce meses",
+    "url": "https://www.malaespinacheck.cl/pais/2026/12/04/lista-de-espera-quirurgica-aumenta-un-172-en-doce-meses-y-los-tiempos-de-espera-pasan-de-254-a-292-dias/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Surgical waiting list rises 17.2% in a year to 488,871 records; median wait reaches 292 days",
+     "resumen": "According to Minsal's Citizen Waiting-Time Viewer, analyzed by Mala Espina, the surgical waiting list went from 417,035 records in October 2025 to 488,871 in October 2026 (+17.2%), and the median wait rose from 254 to 292 days. Pending major surgeries grew from 303,316 to 358,488 (+18.2%), with waits rising from 283 to 339 days; minor ones from 113,719 to 130,383 (+14.7%), with waits from 199 to 206 days. Figures are service records, not unique patients.",
+     "accion": "Surgical supply, implant providers and contracted clinics: the growing list pushes for resolution purchases (tenders and private agreements); follow Minsal's reduction plans."
+    }
+   }
+  },
+  {
    "id": "cl-isp-preservativos-durex-sin-registro-dic-2026",
    "nivel": "rojo",
    "tipo": "prohibicion",
@@ -128,6 +151,29 @@
      "titulo": "Neurovascular: Hospital Guillermo Grant Benavente tenders consignment stents and stent-grafts for CLP 288 million",
      "resumen": "Hospital Guillermo Grant Benavente in Concepción published tender 886954-360-LP26 on November 28, 2026, an annual consignment agreement for stents and stent-grafts for its Neurovascular Unit, with an estimated amount of CLP 288,000,000 and bids closing on December 10, 2026. It is this hospital's fourth neurovascular supplies call since October.",
      "accion": "Neurovascular stent and stent-graft suppliers: review the terms on Mercado Público and bid before December 10."
+    }
+   }
+  },
+  {
+   "id": "cl-collipulli-hospital-de-dia-salud-mental-nov-2026",
+   "nivel": "verde",
+   "tipo": "otro",
+   "rubro": "otros",
+   "fecha": "2026-11-25",
+   "ambito": "La Araucanía",
+   "organismo": "Minsal",
+   "titulo": "La ministra de Salud inaugura un Hospital de Día de Salud Mental para adultos en Collipulli",
+   "resumen": "La ministra de Salud, May Chomali, junto al subsecretario de Redes Asistenciales, Julio Montt, inauguró el 25/11/2026 un Hospital de Día de Salud Mental para adultos dentro del Hospital Intercultural de Collipulli (La Araucanía), con 10 plazas para personas mayores de 18 años con trastornos mentales graves. Funciona como atención ambulatoria intensiva, entre la hospitalización y la atención ambulatoria habitual, y busca reducir traslados, por ejemplo a Angol, sobre todo desde sectores rurales.",
+   "accion": "Proveedores de servicios de salud mental en La Araucanía: nueva oferta pública ambulatoria intensiva en Collipulli.",
+   "fuente": {
+    "nombre": "Portal Red Salud – Ministra de Salud inaugura Hospital de Día de Salud Mental para Adultos en Collipulli",
+    "url": "https://portalredsalud.cl/2026/11/26/ministra-de-salud-inaugura-hospital-de-dia-de-salud-mental-para-adultos-en-collipulli/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Health Minister opens an adult Mental Health Day Hospital in Collipulli",
+     "resumen": "Health Minister May Chomali, with Undersecretary of Care Networks Julio Montt, opened on 25/11/2026 an adult Mental Health Day Hospital inside the Collipulli Intercultural Hospital (La Araucanía), with 10 places for people over 18 with severe mental disorders. It provides intensive outpatient care, between hospitalization and regular outpatient care, and aims to reduce transfers, for example to Angol, especially from rural areas.",
+     "accion": "Mental-health service providers in La Araucanía: new public intensive outpatient capacity in Collipulli."
     }
    }
   },

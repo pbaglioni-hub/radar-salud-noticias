@@ -2,6 +2,75 @@
  "actualizado": "2026-12-09",
  "noticias": [
   {
+   "id": "it-san-benedetto-ospedale-comunita-19-letti-dic-2026",
+   "nivel": "verde",
+   "tipo": "otro",
+   "rubro": "otros",
+   "fecha": "2026-12-04",
+   "ambito": "Marche",
+   "organismo": "AST Ascoli Piceno",
+   "titulo": "San Benedetto del Tronto inaugura su Hospital de Comunidad con 19 camas, financiado en parte por el PNRR",
+   "resumen": "La AST de Ascoli Piceno inauguró el 4/12/2026 el Ospedale di Comunità de San Benedetto del Tronto: 19 camas en 925 m² (siete habitaciones dobles y cinco individuales, con oxígeno y aspiración), con una inversión de unos 2,7 millones de euros, de los cuales 2 millones del PNRR. Contará con seis enfermeros y seis operadores sociosanitarios; la mitad de las camas servirá al hospital Madonna del Soccorso para descongestionar urgencias y recibir pacientes postagudos. Los primeros pacientes se esperan para enero de 2027.",
+   "accion": "Proveedores de equipamiento para cuidados intermedios en Marche: nueva estructura operativa desde enero de 2027.",
+   "fuente": {
+    "nombre": "ANSA – Ospedale di comunità a San Benedetto, pronti i primi 19 nuovi posti letto",
+    "url": "https://www.ansa.it/marche/notizie/2026/12/04/ospedale-di-comunita-a-san-benedetto-pronti-i-primi-19-nuovi-posti-letto_d64e8888-67f1-4119-b186-ca2d7227c6c7.html"
+   },
+   "trad": {
+    "en": {
+     "titulo": "San Benedetto del Tronto opens its 19-bed Community Hospital, partly funded by the NRRP",
+     "resumen": "AST Ascoli Piceno opened on 4/12/2026 the Ospedale di Comunità in San Benedetto del Tronto: 19 beds over 925 m² (seven double and five single rooms, with oxygen and suction), an investment of about €2.7 million, of which €2 million from the PNRR. It will have six nurses and six social-health workers; half the beds will serve Madonna del Soccorso hospital to ease emergency-department crowding and host post-acute patients. First patients are expected in January 2027.",
+     "accion": "Intermediate-care equipment suppliers in Marche: new facility operating from January 2027."
+    }
+   }
+  },
+  {
+   "id": "it-nas-palermo-medicina-estetica-abusiva-dic-2026",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "dispositivos",
+   "fecha": "2026-12-03",
+   "ambito": "Sicilia",
+   "organismo": "Carabinieri NAS",
+   "titulo": "NAS de Palermo desmantelan dos consultorios estéticos abusivos: más de 200 dispositivos médicos y fármacos ilegales incautados",
+   "resumen": "Los Carabinieri del NAS denunciaron a tres mujeres en Palermo por ejercicio abusivo de la profesión sanitaria y administración de medicamentos no autorizados en dos consultorios ilegales (un coworking y un departamento), donde se inyectaban fillers; algunas clientas habían referido lesiones en el rostro. Se incautaron más de 200 dispositivos médicos, 83 envases de filler y gel de ácido hialurónico con lidocaína, 31 envases de anestésicos, 10 fármacos de uso dérmico y una toxina botulínica surcoreana prohibida en Italia.",
+   "accion": "Distribuidores de fillers, ácido hialurónico y toxina botulínica: vender solo a profesionales habilitados y verificar el destino; las incautaciones del NAS alcanzan también la cadena de suministro.",
+   "fuente": {
+    "nombre": "Agenparl – Palermo: medicina estetica abusiva, i Carabinieri del NAS denunciano tre persone",
+    "url": "https://agenparl.eu/2026/12/03/palermo-medicina-estetica-abusiva-i-carabinieri-del-nas-denunciano-tre-persone-sequestrati-farmaci-illegali-e-dispositivi-medici/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Palermo NAS shut down two illegal aesthetic clinics: over 200 medical devices and illegal drugs seized",
+     "resumen": "Carabinieri NAS reported three women in Palermo for unlicensed practice of a health profession and administering unauthorized medicines at two illegal clinics (a coworking office and an apartment) where fillers were injected; some clients had reported facial injuries. Seized were over 200 medical devices, 83 packs of filler and hyaluronic-acid gel with lidocaine, 31 packs of anesthetics, 10 dermal drugs and a South Korean botulinum toxin banned in Italy.",
+     "accion": "Distributors of fillers, hyaluronic acid and botulinum toxin: sell only to licensed professionals and verify end use; NAS seizures also reach the supply chain."
+    }
+   }
+  },
+  {
+   "id": "it-stato-regioni-registro-diabete-247-milioni-prevenzione-dic-2026",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "otros",
+   "fecha": "2026-12-03",
+   "ambito": "Nazionale",
+   "organismo": "Conferenza Stato-Regioni / Ministero della Salute",
+   "titulo": "Conferencia Estado-Regiones: luz verde al registro nacional de diabetes y al reparto de 247 millones para prevención",
+   "resumen": "En la sesión del 3/12/2026, la Conferencia Estado-Regiones dio su acuerdo al decreto del Ministerio de Salud que crea el registro nacional de diabetes (tipo 1, tipo 2 y gestacional, con datos de prescripciones, sensores, complicaciones e internaciones; centros regionales en 90 días y registros regionales en un año) y al reparto de 247 millones para prevención 2026: 130,5 M€ para el Plan Nacional de Prevención 2026-2031, 70 M€ para inmunización anti-VRS 2026-2027 y 25 M€ para prevención oncológica, entre otros. También aprobó la financiación de la actualización de tarifas hospitalarias 2025 y 50 M€ de fondos VRS 2024-2025; quedaron postergadas las tarifas de cuidados paliativos.",
+   "accion": "Fabricantes de sensores de glucosa, vacunas VRS y tecnologías de prevención: el registro y los fondos regionales orientarán compras 2026-2027; seguir la publicación en Gazzetta Ufficiale.",
+   "fuente": {
+    "nombre": "Quotidiano Sanità – Stato-Regioni. Via libera al Registro diabete e ai 247 milioni per la prevenzione",
+    "url": "https://www.quotidianosanita.it/governo-e-parlamento/stato-regioni-via-libera-al-registro-diabete-e-ai-247-milioni-per-la-prevenzione/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "State-Regions Conference approves national diabetes registry and €247 million for prevention",
+     "resumen": "At its 3/12/2026 session, the State-Regions Conference agreed to the Health Ministry decree creating the national diabetes registry (type 1, type 2 and gestational, with data on prescriptions, sensors, complications and admissions; regional centers within 90 days and regional registries within a year) and to the 2026 split of €247 million for prevention: €130.5M for the 2026-2031 National Prevention Plan, €70M for RSV immunization 2026-2027 and €25M for cancer prevention, among others. It also approved funding for the 2025 hospital-tariff update and €50M of 2024-2025 RSV funds; palliative-care tariffs were postponed.",
+     "accion": "Glucose-sensor, RSV-vaccine and prevention-technology makers: the registry and regional funds will steer 2026-2027 purchasing; watch for publication in the Gazzetta Ufficiale."
+    }
+   }
+  },
+  {
    "id": "it-aifa-daraxonrasib-rasonque-ley648-dic-2026",
    "nivel": "amarillo",
    "tipo": "otro",

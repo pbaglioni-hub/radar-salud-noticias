@@ -2,6 +2,52 @@
  "actualizado": "2026-12-09",
  "noticias": [
   {
+   "id": "pe-essalud-almanzor-aguinaga-unidad-cuidados-criticos-dengue-dic-2026",
+   "nivel": "verde",
+   "tipo": "otro",
+   "rubro": "otros",
+   "fecha": "2026-12-07",
+   "ambito": "Lambayeque",
+   "organismo": "EsSalud",
+   "titulo": "EsSalud abre una nueva unidad de cuidados críticos en el Hospital Almanzor Aguinaga Asenjo y llega a 21 camas especializadas",
+   "resumen": "EsSalud, a través de la Red Prestacional Lambayeque, puso en funcionamiento una nueva unidad de cuidados críticos en la Unidad de Vigilancia Clínica (UVICLIN) del Hospital Nacional Almanzor Aguinaga Asenjo, con lo que el hospital alcanza 21 camas especializadas para pacientes con complicaciones por dengue o enfermedades preexistentes. El gerente de la red, José Bernable Villasante, indicó que la ampliación continuará según la evolución de los casos.",
+   "accion": "Proveedores de monitoreo, ventilación e insumos críticos en Lambayeque: EsSalud amplía camas especializadas ante el dengue y prevé seguir ampliando.",
+   "fuente": {
+    "nombre": "Gob.pe (EsSalud) – EsSalud refuerza atención de pacientes con dengue en Lambayeque con nueva unidad de cuidados críticos",
+    "url": "https://www.gob.pe/institucion/essalud/noticias/1485653"
+   },
+   "trad": {
+    "en": {
+     "titulo": "EsSalud opens a new critical-care unit at Almanzor Aguinaga Asenjo Hospital, reaching 21 specialized beds",
+     "resumen": "EsSalud, through its Lambayeque care network, opened a new critical-care unit in the Clinical Surveillance Unit (UVICLIN) of the Almanzor Aguinaga Asenjo National Hospital, bringing the hospital to 21 specialized beds for patients with dengue complications or preexisting conditions. Network manager José Bernable Villasante said the expansion will continue as cases evolve.",
+     "accion": "Monitoring, ventilation and critical-care supply providers in Lambayeque: EsSalud is expanding specialized beds for dengue and plans further growth."
+    }
+   }
+  },
+  {
+   "id": "pe-minsa-alerta-ae-cdc-011-2026-el-nino",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "otros",
+   "fecha": "2026-12-05",
+   "ambito": "Nacional",
+   "organismo": "Minsa / CDC Perú",
+   "titulo": "Minsa emite la Alerta Epidemiológica AE-CDC-N.° 011-2026 ante el dengue y otros riesgos por El Niño",
+   "resumen": "El Minsa emitió la Alerta Epidemiológica AE-CDC-N.° 011-2026, dirigida a establecimientos de salud públicos, privados y mixtos de todo el país, ante el riesgo de que lluvias e inundaciones por el fenómeno El Niño agraven la epidemia de dengue, el aumento de leptospirosis, enfermedades diarreicas e infecciones respiratorias agudas y la transmisión persistente de sarampión. Dispone garantizar medicamentos e insumos, fortalecer unidades febriles y de vigilancia clínica, mantener equipos de respuesta rápida, intensificar la notificación de casos, el control del zancudo y la vigilancia del agua, y reforzar la vacunación contra dengue y sarampión.",
+   "accion": "Distribuidores de medicamentos, pruebas diagnósticas e insumos para dengue: anticipar mayor demanda de establecimientos públicos y privados en las regiones afectadas.",
+   "fuente": {
+    "nombre": "Gob.pe (Minsa) – Minsa emite alerta para reforzar la atención ante el dengue y otros riesgos por El Niño",
+    "url": "https://www.gob.pe/institucion/minsa/noticias/1485423"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Minsa issues Epidemiological Alert AE-CDC-N.° 011-2026 over dengue and other El Niño risks",
+     "resumen": "Minsa issued Epidemiological Alert AE-CDC-N.° 011-2026 to public, private and mixed health facilities nationwide, as rains and flooding from El Niño may worsen the dengue epidemic, rising leptospirosis, diarrheal and acute respiratory infections and persistent measles transmission. It requires guaranteeing medicines and supplies, strengthening fever and clinical-surveillance units, keeping rapid-response teams active, stepping up case reporting, mosquito control and water monitoring, and reinforcing dengue and measles vaccination.",
+     "accion": "Distributors of medicines, diagnostic tests and dengue supplies: anticipate higher demand from public and private facilities in affected regions."
+    }
+   }
+  },
+  {
    "id": "pe-hospital-antonio-lorena-cusco-dic-2026",
    "nivel": "verde",
    "tipo": "otro",

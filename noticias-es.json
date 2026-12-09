@@ -2,6 +2,52 @@
  "actualizado": "2026-12-09",
  "noticias": [
   {
+   "id": "es-manzanares-centro-salud-ii-dic-2026",
+   "nivel": "verde",
+   "tipo": "otro",
+   "rubro": "otros",
+   "fecha": "2026-12-07",
+   "ambito": "Castilla-La Mancha",
+   "organismo": "Junta de Comunidades de Castilla-La Mancha / SESCAM",
+   "titulo": "Castilla-La Mancha inaugura el centro de salud Manzanares II, de 3,94 millones de euros, y anuncia un nuevo paritorio para 2027",
+   "resumen": "El presidente de Castilla-La Mancha, Emiliano García-Page, con el consejero de Sanidad, Jesús Fernández Sanz, inauguró el 7/12/2026 el centro de salud Manzanares II (Ciudad Real), con una inversión de 3,94 millones de euros, para 15.544 tarjetas sanitarias. Cuenta con siete consultas de medicina general, siete de enfermería, dos salas de curas, una sala polivalente de emergencias y áreas de pediatría y rehabilitación. García-Page anunció además un nuevo paritorio en el Hospital Virgen de Altagracia de Manzanares a lo largo de 2027.",
+   "accion": "Proveedores de equipamiento de atención primaria y obstétrico en Ciudad Real: nuevo centro operativo y paritorio previsto en 2027.",
+   "fuente": {
+    "nombre": "La Cerca – Manzanares estrena un centro de salud de casi cuatro millones",
+    "url": "https://www.lacerca.com/noticias/ciudad_real/manzanares-centro-salud-millones-page-nuevo-paritorio-hospital-840259-1.html"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Castilla-La Mancha opens the €3.94 million Manzanares II health center and announces a new delivery room for 2027",
+     "resumen": "Castilla-La Mancha President Emiliano García-Page, with Health Councillor Jesús Fernández Sanz, opened on 7/12/2026 the Manzanares II health center (Ciudad Real), a €3.94 million investment serving 15,544 health cards. It has seven general-practice and seven nursing consulting rooms, two treatment rooms, a multipurpose emergency room and pediatric and rehabilitation areas. García-Page also announced a new delivery room at Manzanares' Virgen de Altagracia Hospital during 2027.",
+     "accion": "Primary-care and obstetric equipment suppliers in Ciudad Real: new center in operation and a delivery room planned for 2027."
+    }
+   }
+  },
+  {
+   "id": "es-aemps-r42-r43-2026-vacunas-alergia-diater",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "medicamentos",
+   "fecha": "2026-12-03",
+   "ambito": "Nacional",
+   "organismo": "AEMPS",
+   "titulo": "La AEMPS ordena retirar 36 lotes de vacunas individualizadas para la alergia fabricadas por Diater por posible contaminación microbiológica",
+   "resumen": "La AEMPS emitió el 3/12/2026 las alertas de clase 1 R_42/2026 y R_43/2026: 33 lotes de vacunas individualizadas contra alergias de Kenko Biotech (caducidad 1/11/2027) y 3 lotes de ITAI Polimerizado Plus Viales 3-3 de ITAI Pharma (caducidad 30/11/2027), fabricados por Laboratorios Diater en Leganés (Madrid). El motivo es una posible contaminación microbiológica, porque la monitorización ambiental durante la fabricación dio resultados fuera de especificaciones; no se han confirmado infecciones.",
+   "accion": "Farmacias, alergólogos y centros: comprobar lotes, no administrar nuevas dosis de los lotes afectados hasta valorar al paciente y devolver las unidades al laboratorio por los cauces habituales.",
+   "fuente": {
+    "nombre": "El Digital de Albacete – Sanidad ordena retirar 36 lotes de vacunas contra las alergias",
+    "url": "https://www.eldigitaldealbacete.com/2026/12/04/sanidad-ordena-retirar-36-lotes-de-vacunas-contra-las-alergias-por-posible-contaminacion-microbiologica/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "AEMPS orders recall of 36 lots of individualized allergy vaccines made by Diater over possible microbial contamination",
+     "resumen": "On 3/12/2026 AEMPS issued class 1 alerts R_42/2026 and R_43/2026: 33 lots of Kenko Biotech individualized allergy vaccines (expiry 1/11/2027) and 3 lots of ITAI Polimerizado Plus Viales 3-3 from ITAI Pharma (expiry 30/11/2027), manufactured by Laboratorios Diater in Leganés (Madrid). The reason is possible microbial contamination, as environmental monitoring during manufacturing was out of specification; no infections have been confirmed.",
+     "accion": "Pharmacies, allergists and centers: check lots, do not give new doses from affected lots until the patient is assessed, and return units to the manufacturer through usual channels."
+    }
+   }
+  },
+  {
    "id": "es-aemps-nueva-legislacion-farmaceutica-ue-dic-2026",
    "nivel": "amarillo",
    "tipo": "otro",
@@ -44,6 +90,29 @@
      "titulo": "New Puertollano University Hospital (€140M) to open in the coming weeks",
      "resumen": "Castilla-La Mancha president Emiliano García-Page announced that the King and Queen will attend \"in the coming weeks\" the imminent opening of the new Puertollano University Hospital, a €140 million investment with more inpatient capacity, a larger critical-care and surgical area and new diagnostic spaces.",
      "accion": "Equipment and supply vendors: commissioning the new hospital will open SESCAM supply and maintenance contracts; track them on PLACSP."
+    }
+   }
+  },
+  {
+   "id": "es-listas-espera-quirurgicas-record-jun-2026",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "cirugia",
+   "fecha": "2026-12-02",
+   "ambito": "Nacional",
+   "organismo": "Ministerio de Sanidad",
+   "titulo": "Las listas de espera quirúrgicas marcan récord: 897.259 pacientes y 124 días de demora media",
+   "resumen": "Según la estadística del Ministerio de Sanidad con datos a junio de 2026, 897.259 pacientes esperan una operación en el Sistema Nacional de Salud, 64.531 más que en junio de 2025, con una demora media que sube de 118 a 124 días y un 20,9% esperando más de seis meses. Cirugía Plástica (263 días), Neurocirugía (176) y Angiología y Cirugía Vascular (162) lideran las demoras; Cirugía Cardíaca tiene la menor (57 días). La espera media para consulta con el especialista es de 97 días.",
+   "accion": "Proveedores de implantes, material quirúrgico y centros concertados: la presión de las listas impulsa planes autonómicos de choque y derivaciones; seguir los conciertos por especialidad.",
+   "fuente": {
+    "nombre": "El Español – Las listas de espera vuelven a batir récord histórico",
+    "url": "https://www.elespanol.com/invertia/observatorios/sanidad/20261202/listas-espera-no-dejan-crecer-vuelven-batir-record-historico-alcanzan-pacientes-sin-operar/1003744481116_0.html"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Surgical waiting lists hit a record: 897,259 patients and an average 124-day wait",
+     "resumen": "According to Ministry of Health statistics with data to June 2026, 897,259 patients are waiting for surgery in the National Health System, 64,531 more than in June 2025, with the average wait rising from 118 to 124 days and 20.9% waiting more than six months. Plastic Surgery (263 days), Neurosurgery (176) and Angiology and Vascular Surgery (162) have the longest waits; Cardiac Surgery the shortest (57 days). The average wait for a specialist consultation is 97 days.",
+     "accion": "Implant and surgical-supply providers and contracted centers: list pressure drives regional catch-up plans and referrals; follow contracts by specialty."
     }
    }
   },

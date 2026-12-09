@@ -25,6 +25,29 @@
    }
   },
   {
+   "id": "co-invima-heka-max-alerta-419-2026",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "medicamentos",
+   "fecha": "2026-12-04",
+   "ambito": "Nacional",
+   "organismo": "Invima",
+   "titulo": "Invima declara fraudulento el quemador de grasa \"Heka Max\" y pide suspender su uso (alerta 419-2026)",
+   "resumen": "El Invima emitió el 4/12/2026 la alerta sanitaria 419-2026 de la Dirección de Medicamentos y Productos Biológicos (caso MA2612-240, originado en una denuncia) sobre \"Heka Max\", cápsulas promocionadas como suplemento para acelerar la pérdida de grasa y mejorar el metabolismo. Lo clasificó como fraudulento según el artículo 2 del Decreto 3249 de 2006 por no tener registro sanitario vigente; se desconocen su composición real y sus condiciones de fabricación, almacenamiento y transporte.",
+   "accion": "Farmacias, droguerías y comercios: no vender \"Heka Max\"; consumidores deben suspender su uso y reportar eventos adversos en VigiFlow o a invimafv@invima.gov.co.",
+   "fuente": {
+    "nombre": "Noticias RCN – Invima alerta por quemador de grasa sin registro sanitario",
+    "url": "https://www.noticiasrcn.com/salud-y-bienestar/invima-alerta-por-quemador-de-grasa-sin-registro-sanitario-1089525"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Invima declares \"Heka Max\" fat burner fraudulent and asks consumers to stop using it (alert 419-2026)",
+     "resumen": "On 4/12/2026 Invima issued health alert 419-2026 from its Directorate of Medicines and Biological Products (case MA2612-240, from a complaint) on \"Heka Max\", capsules marketed as a supplement to speed fat loss and improve metabolism. It classified the product as fraudulent under article 2 of Decree 3249 of 2006 because it lacks a valid health registration; its real composition and manufacturing, storage and transport conditions are unknown.",
+     "accion": "Pharmacies, drugstores and retailers: do not sell \"Heka Max\"; consumers should stop using it and report adverse events via VigiFlow or invimafv@invima.gov.co."
+    }
+   }
+  },
+  {
    "id": "co-balance-red-salud-cartagena-dic-2026",
    "nivel": "verde",
    "tipo": "otro",
@@ -44,6 +67,29 @@
      "titulo": "Cartagena reports a combined investment of over $56 billion pesos in two new hospitals during 2026",
      "resumen": "Cartagena's December year-end report from the city government covered the January 2026 openings of Canapote Hospital (over $26.792 billion pesos, 4,200 m², 57,735 visits since opening) and Nelson Mandela Hospital (over $29.809 billion pesos, four floors, 1,970 m², with emergency care, outpatient consultation, hospitalization, delivery room and vaccination), with combined investment above $56 billion pesos and 165,000 people served. El Pozón Hospital (opened 2024) passed 32,000 emergency visits in 2026, double 2025's figure. Dadis also reported 15 maintenance interventions across the network and 711,144 people affiliated to the subsidized regime.",
      "accion": "Medical equipment and hospital-supply vendors: Cartagena's public network expansion (two new hospitals plus maintenance at 15 facilities) sustains demand for basic equipment and imaging."
+    }
+   }
+  },
+  {
+   "id": "co-huc-cartagena-pediatria-34-camas-uci-dic-2026",
+   "nivel": "verde",
+   "tipo": "otro",
+   "rubro": "otros",
+   "fecha": "2026-12-02",
+   "ambito": "Bolívar",
+   "organismo": "Hospital Universitario del Caribe",
+   "titulo": "El Hospital Universitario del Caribe se prepara para abrir Pediatría con 34 camas y habilita su UCI renovada",
+   "resumen": "El Hospital Universitario del Caribe (HUC) de Cartagena abrirá en enero de 2027 una unidad de Pediatría con 34 camas (21 de hospitalización general, 9 de cuidados intensivos y 4 de intermedios), y prevé habilitar el 10/12/2026 el área renovada de cuidados intensivos de la sede Zaragocilla, con ocho camas remodeladas. También incorporó el equipo BD MAX para resultados de tuberculosis en 24 horas con detección de resistencia a rifampicina e isoniazida, coledocoscopia con litotricia intraductal y 14 unidades más de recuperación posquirúrgica. El proyecto cuenta con el respaldo del gobernador Yamil Arana y de la ministra de Salud, Ana María Vesga.",
+   "accion": "Proveedores de equipamiento pediátrico, UCI y diagnóstico en el Caribe colombiano: la apertura de Pediatría en enero de 2027 implica compras de dotación e insumos.",
+   "fuente": {
+    "nombre": "El Universal – Hospital Universitario del Caribe se prepara para abrir Pediatría con 34 camas",
+    "url": "https://www.eluniversal.com.co/cartagena/2026/12/02/hospital-universitario-del-caribe-se-prepara-para-abrir-pediatria-con-34-camas/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Hospital Universitario del Caribe prepares to open a 34-bed Pediatrics unit and its renovated ICU",
+     "resumen": "Cartagena's Hospital Universitario del Caribe (HUC) will open in January 2027 a 34-bed Pediatrics unit (21 general ward, 9 intensive care and 4 intermediate care beds), and plans to enable on 10/12/2026 the renovated intensive-care area at its Zaragocilla site, with eight remodeled beds. It also added BD MAX equipment for tuberculosis results within 24 hours with rifampicin and isoniazid resistance detection, cholangioscopy with intraductal lithotripsy, and 14 more post-surgical recovery units. The project is backed by Governor Yamil Arana and Health Minister Ana María Vesga.",
+     "accion": "Pediatric, ICU and diagnostics equipment suppliers in Colombia's Caribbean region: the January 2027 Pediatrics opening implies equipment and supply purchases."
     }
    }
   },
