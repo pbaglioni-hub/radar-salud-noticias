@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08",
+ "actualizado": "2026-12-09",
  "noticias": [
   {
    "id": "pe-hospital-antonio-lorena-cusco-dic-2026",
@@ -21,6 +21,29 @@
      "titulo": "Government guarantees budget for the new Antonio Lorena Hospital in Cusco (487 beds, linear accelerator, 3T MRI)",
      "resumen": "Minsa handed the new Antonio Lorena Hospital (category III-1) to the Cusco Regional Government on November 20, and a supreme decree guarantees its operating budget. It has 487 beds, 36 incubators and 19,141 pieces of equipment, including a linear accelerator, brachytherapy, 13 chemotherapy chairs, a 3-tesla MRI, a 320-slice CT scanner and a mammography unit with tomosynthesis. The source gives no amount.",
      "accion": "Oncology, imaging and supply vendors: commissioning will open purchases of supplies, maintenance and services by the Cusco Regional Government; track them on SEACE."
+    }
+   }
+  },
+  {
+   "id": "pe-essalud-duplica-camas-cayetano-heredia-dengue-dic-2026",
+   "nivel": "verde",
+   "tipo": "otro",
+   "rubro": "otros",
+   "fecha": "2026-12-04",
+   "ambito": "Lima",
+   "organismo": "EsSalud",
+   "titulo": "EsSalud duplicará a 50 las camas de vigilancia clínica y ampliará la UCI del Hospital Cayetano Heredia por la emergencia de dengue",
+   "resumen": "EsSalud solicitó al Minsa su inclusión en la declaratoria de emergencia sanitaria por dengue ante el Fenómeno El Niño. Su presidenta ejecutiva, Zulema Tomás, anunció que el Hospital Cayetano Heredia duplicará a 50 las camas de vigilancia clínica, ampliará la Unidad de Cuidados Intensivos a más de 30 camas e implementará cuidados intensivos pediátricos, dentro de un plan que prioriza medicamentos, insumos, dispositivos médicos y personal de salud para 26 redes prestacionales en 19 regiones.",
+   "accion": "Proveedores de insumos de terapia intensiva, monitores y dispositivos médicos: anticipar compras de EsSalud ligadas al plan de emergencia por dengue en las 19 regiones alcanzadas.",
+   "fuente": {
+    "nombre": "El Peruano – Duplican camas de hospital",
+    "url": "https://elperuano.pe/noticia/310300-duplican-camas-de-hospital"
+   },
+   "trad": {
+    "en": {
+     "titulo": "EsSalud will double clinical surveillance beds to 50 and expand the ICU at Cayetano Heredia Hospital over the dengue emergency",
+     "resumen": "EsSalud asked Peru's Health Ministry (Minsa) to include it in the dengue sanitary emergency declaration tied to the El Niño phenomenon. Its executive president, Zulema Tomás, announced that Cayetano Heredia Hospital will double its clinical surveillance beds to 50, expand its Intensive Care Unit to more than 30 beds, and set up pediatric intensive care, under a plan that prioritizes medicines, supplies, medical devices and health staff for 26 care networks across 19 regions.",
+     "accion": "Suppliers of intensive-care supplies, monitors and medical devices: anticipate EsSalud purchases tied to the dengue emergency plan across the 19 affected regions."
     }
    }
   },
