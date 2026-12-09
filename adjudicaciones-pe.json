@@ -1,4 +1,2707 @@
 {
- "actualizado": "2026-12-08",
- "adjudicaciones": []
+ "actualizado": "2026-12-09",
+ "adjudicaciones": [
+  {
+   "id": "pe-lp-sm-21-2026-essalud-rpr-1-dispositivos-medicos-e-i-r-l",
+   "fecha": "2026-11-20",
+   "ambito": "Nacional",
+   "organismo": "EsSalud – Hospital Nacional Edgardo Rebagliati Martins",
+   "procedimiento": "Licitación Pública LP-SM-21-2026-ESSALUD-RPR-1 – buena pro",
+   "objeto": "Marcapaso definitivo bicameral; Marcapaso definitivo unicameral",
+   "rubro": "cardiovascular",
+   "proveedor": "DISPOSITIVOS MEDICOS E.I.R.L.",
+   "monto": 2666640.0,
+   "moneda": "PEN",
+   "detalle": "Marcapaso definitivo bicameral: 500 u. por S/ 2.100.000 (S/ 4.200 c/u) – buena pro otorgada; Marcapaso definitivo unicameral: 180 u. por S/ 566.640 (S/ 3.148 c/u) – buena pro otorgada. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 6.",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Marcapaso definitivo bicameral",
+     "precio": 4200.0,
+     "cantidad": 500,
+     "trad": {
+      "en": {
+       "item": "Dual-chamber permanent pacemaker"
+      }
+     }
+    },
+    {
+     "item": "Marcapaso definitivo unicameral",
+     "precio": 3148.0,
+     "cantidad": 180,
+     "trad": {
+      "en": {
+       "item": "Single-chamber permanent pacemaker"
+      }
+     }
+    }
+   ],
+   "oferentes": 6,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-21-2026-ESSALUD-RPR-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-1245595/adquisicion-de-material-medico-marcapasos-del-departamento-de-cardiologia-del-hospital-nacional-nedgardo-rebagliati-martins"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Dual-chamber permanent pacemaker; Single-chamber permanent pacemaker",
+     "detalle": "Dual-chamber permanent pacemaker: 500 units for S/ 2,100,000 (S/ 4,200 each) – award granted; Single-chamber permanent pacemaker: 180 units for S/ 566,640 (S/ 3,148 each) – award granted. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 6."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-sm-21-2026-essalud-rpr-1-covidien-peru-s-a",
+   "fecha": "2026-11-17",
+   "ambito": "Nacional",
+   "organismo": "EsSalud – Hospital Nacional Edgardo Rebagliati Martins",
+   "procedimiento": "Licitación Pública LP-SM-21-2026-ESSALUD-RPR-1 – buena pro",
+   "objeto": "Marcapaso definitivo bicameral con funciones avanzadas",
+   "rubro": "cardiovascular",
+   "proveedor": "COVIDIEN PERU S.A.",
+   "monto": 1433747.0,
+   "moneda": "PEN",
+   "detalle": "Marcapaso definitivo bicameral con funciones avanzadas: 160 u. por S/ 1.433.747 (S/ 8.960,92 c/u) – buena pro consentida. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 6.",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Marcapaso definitivo bicameral con funciones avanzadas",
+     "precio": 8960.92,
+     "cantidad": 160,
+     "trad": {
+      "en": {
+       "item": "Advanced-feature dual-chamber permanent pacemaker"
+      }
+     }
+    }
+   ],
+   "oferentes": 6,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-21-2026-ESSALUD-RPR-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-1245595/adquisicion-de-material-medico-marcapasos-del-departamento-de-cardiologia-del-hospital-nacional-nedgardo-rebagliati-martins"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Advanced-feature dual-chamber permanent pacemaker",
+     "detalle": "Advanced-feature dual-chamber permanent pacemaker: 160 units for S/ 1,433,747 (S/ 8,960.92 each) – award confirmed (consentida). Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 6."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-sm-1-2026-essalud-rpa-1-covidien-peru-s-a",
+   "fecha": "2026-11-17",
+   "ambito": "Nacional",
+   "organismo": "EsSalud – Hospital Nacional Guillermo Almenara Irigoyen",
+   "procedimiento": "Licitación Pública LP-SM-1-2026-ESSALUD-RPA-1 – buena pro",
+   "objeto": "Catéter guía para angioplastia coronaria Judkins derecho 6 Fr; Catéter de angioplastia con balón 35-100-8-4.0; Catéter balón de angioplastia coronaria no complaciente 3,5 mm (8 a 15 mm)",
+   "rubro": "cardiovascular",
+   "proveedor": "COVIDIEN PERU S.A.",
+   "monto": 708992.0,
+   "moneda": "PEN",
+   "detalle": "Catéter guía para angioplastia coronaria Judkins derecho 6 Fr: 420 u. por S/ 67.402 (S/ 160,48 c/u) – buena pro consentida; Catéter de angioplastia con balón 35-100-8-4.0: 240 u. por S/ 591.888 (S/ 2.466,20 c/u) – buena pro otorgada; Catéter balón de angioplastia coronaria no complaciente 3,5 mm (8 a 15 mm): 360 u. por S/ 49.702 (S/ 138,06 c/u) – buena pro consentida. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 11.",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Catéter guía para angioplastia coronaria Judkins derecho 6 Fr",
+     "precio": 160.48,
+     "cantidad": 420,
+     "trad": {
+      "en": {
+       "item": "Judkins right 6 Fr coronary angioplasty guiding catheter"
+      }
+     }
+    },
+    {
+     "item": "Catéter de angioplastia con balón 35-100-8-4.0",
+     "precio": 2466.2,
+     "cantidad": 240,
+     "trad": {
+      "en": {
+       "item": "Balloon angioplasty catheter 35-100-8-4.0"
+      }
+     }
+    },
+    {
+     "item": "Catéter balón de angioplastia coronaria no complaciente 3,5 mm (8 a 15 mm)",
+     "precio": 138.06,
+     "cantidad": 360,
+     "trad": {
+      "en": {
+       "item": "Non-compliant coronary angioplasty balloon catheter 3.5 mm (8 to 15 mm)"
+      }
+     }
+    }
+   ],
+   "oferentes": 11,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-1-2026-ESSALUD-RPA-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-2026-2543-34/adquisicion-de-material-medico-cateter-y-cateteres-guia-para-angioplastia-para-el-servicio-de-cardiologia-del-hospital-nacional-guillermo-almenara"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Judkins right 6 Fr coronary angioplasty guiding catheter; Balloon angioplasty catheter 35-100-8-4.0; Non-compliant coronary angioplasty balloon catheter 3.5 mm (8 to 15 mm)",
+     "detalle": "Judkins right 6 Fr coronary angioplasty guiding catheter: 420 units for S/ 67,402 (S/ 160.48 each) – award confirmed (consentida); Balloon angioplasty catheter 35-100-8-4.0: 240 units for S/ 591,888 (S/ 2,466.20 each) – award granted; Non-compliant coronary angioplasty balloon catheter 3.5 mm (8 to 15 mm): 360 units for S/ 49,702 (S/ 138.06 each) – award confirmed (consentida). Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 11."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-sm-1-2026-essalud-rpa-1-boston-scientific-peru-s-a-c",
+   "fecha": "2026-11-17",
+   "ambito": "Nacional",
+   "organismo": "EsSalud – Hospital Nacional Guillermo Almenara Irigoyen",
+   "procedimiento": "Licitación Pública LP-SM-1-2026-ESSALUD-RPA-1 – buena pro",
+   "objeto": "Catéter de angioplastia con balón 35-100-6-4.0",
+   "rubro": "cardiovascular",
+   "proveedor": "BOSTON SCIENTIFIC PERU S.A.C.",
+   "monto": 395914.0,
+   "moneda": "PEN",
+   "detalle": "Catéter de angioplastia con balón 35-100-6-4.0: 240 u. por S/ 395.914 (S/ 1.649,64 c/u) – buena pro otorgada. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 11.",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Catéter de angioplastia con balón 35-100-6-4.0",
+     "precio": 1649.64,
+     "cantidad": 240,
+     "trad": {
+      "en": {
+       "item": "Balloon angioplasty catheter 35-100-6-4.0"
+      }
+     }
+    }
+   ],
+   "oferentes": 11,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-1-2026-ESSALUD-RPA-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-2026-2543-34/adquisicion-de-material-medico-cateter-y-cateteres-guia-para-angioplastia-para-el-servicio-de-cardiologia-del-hospital-nacional-guillermo-almenara"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Balloon angioplasty catheter 35-100-6-4.0",
+     "detalle": "Balloon angioplasty catheter 35-100-6-4.0: 240 units for S/ 395,914 (S/ 1,649.64 each) – award granted. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 11."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-abr-20-2025-hrdc-2-covidien-peru-s-a",
+   "fecha": "2026-11-09",
+   "ambito": "Nacional",
+   "organismo": "Hospital Regional Docente de Cajamarca",
+   "procedimiento": "Licitación Pública LP-ABR-20-2025-HRDC-2 – buena pro",
+   "objeto": "Stent coronario liberador de fármaco 3,0 × 24 mm",
+   "rubro": "cardiovascular",
+   "proveedor": "COVIDIEN PERU S.A.",
+   "monto": 203904.0,
+   "moneda": "PEN",
+   "detalle": "Stent coronario liberador de fármaco 3,0 × 24 mm: 288 u. por S/ 203.904 (S/ 708 c/u) – buena pro consentida. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 2.",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Stent coronario liberador de fármaco 3,0 × 24 mm",
+     "precio": 708.0,
+     "cantidad": 288,
+     "trad": {
+      "en": {
+       "item": "Drug-eluting coronary stent 3.0 × 24 mm"
+      }
+     }
+    }
+   ],
+   "oferentes": 2,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-ABR-20-2025-HRDC-2",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-1208733/adquisicion-de-canula-endoluminal-stent-coronaria-de-metal-medicada-30-mm-x-24-mm-para-el-servicio-de-cardiologia-en"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Drug-eluting coronary stent 3.0 × 24 mm",
+     "detalle": "Drug-eluting coronary stent 3.0 × 24 mm: 288 units for S/ 203,904 (S/ 708 each) – award confirmed (consentida). Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 2."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-sm-11-2026-essalud-rpa-1-multi-med-peru-s-a-c",
+   "fecha": "2026-11-06",
+   "ambito": "Nacional",
+   "organismo": "EsSalud – Hospital Nacional Guillermo Almenara Irigoyen",
+   "procedimiento": "Licitación Pública LP-SM-11-2026-ESSALUD-RPA-1 – buena pro",
+   "objeto": "Sistema de reparación mitral transcatéter borde a borde (TEER)",
+   "rubro": "cardiovascular",
+   "proveedor": "MULTI MED PERU S.A.C.",
+   "monto": 4186800.0,
+   "moneda": "PEN",
+   "detalle": "Sistema de reparación mitral transcatéter borde a borde (TEER): 36 u. por S/ 4.186.800 (S/ 116.300 c/u) – buena pro otorgada. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 5.",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Sistema de reparación mitral transcatéter borde a borde (TEER)",
+     "precio": 116300.0,
+     "cantidad": 36,
+     "trad": {
+      "en": {
+       "item": "Transcatheter edge-to-edge mitral repair system (TEER)"
+      }
+     }
+    }
+   ],
+   "oferentes": 5,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-11-2026-ESSALUD-RPA-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-2026-2543-63/adquisicion-de-material-medico-especializado-sistema-para-reparacion-transcateter-borde-a-borde-de-valvula-mitral-para-el-servicio-de-cardiologia"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Transcatheter edge-to-edge mitral repair system (TEER)",
+     "detalle": "Transcatheter edge-to-edge mitral repair system (TEER): 36 units for S/ 4,186,800 (S/ 116,300 each) – award granted. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 5."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-abr-4-2026-essalud-raan-1-covidien-peru-s-a",
+   "fecha": "2026-11-04",
+   "ambito": "Nacional",
+   "organismo": "EsSalud – Red Asistencial Áncash",
+   "procedimiento": "Licitación Pública LP-ABR-4-2026-ESSALUD/RAAN-1",
+   "objeto": "Marcapaso definitivo unicameral",
+   "rubro": "cardiovascular",
+   "proveedor": "COVIDIEN PERU S.A.",
+   "monto": 192066.0,
+   "moneda": "PEN",
+   "detalle": "Marcapaso definitivo unicameral: 48 u. por S/ 192.066 (S/ 4.001,38 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 4.",
+   "vence": "2026-11-24",
+   "precios": [
+    {
+     "item": "Marcapaso definitivo unicameral",
+     "precio": 4001.38,
+     "cantidad": 48,
+     "trad": {
+      "en": {
+       "item": "Single-chamber permanent pacemaker"
+      }
+     }
+    }
+   ],
+   "oferentes": 4,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-ABR-4-2026-ESSALUD/RAAN-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-1246741/adquisicion-de-marcapaso-definitivo-unicameral"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Single-chamber permanent pacemaker",
+     "detalle": "Single-chamber permanent pacemaker: 48 units for S/ 192,066 (S/ 4,001.38 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 4."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-abr-38-2026-insn-1-covidien-peru-s-a",
+   "fecha": "2026-10-27",
+   "ambito": "Nacional",
+   "organismo": "Instituto Nacional de Salud del Niño",
+   "procedimiento": "Licitación Pública LP-ABR-38-2026-INSN-1",
+   "objeto": "Bioprótesis de válvula cardíaca transcatéter pulmonar N° 25",
+   "rubro": "cardiovascular",
+   "proveedor": "COVIDIEN PERU S.A.",
+   "monto": 460002.0,
+   "moneda": "PEN",
+   "detalle": "Bioprótesis de válvula cardíaca transcatéter pulmonar N° 25: 4 u. por S/ 460.002 (S/ 115.000,50 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 2.",
+   "vence": "2027-11-30",
+   "precios": [
+    {
+     "item": "Bioprótesis de válvula cardíaca transcatéter pulmonar N° 25",
+     "precio": 115000.5,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "Transcatheter pulmonary heart valve bioprosthesis No. 25"
+      }
+     }
+    }
+   ],
+   "oferentes": 2,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-ABR-38-2026-INSN-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-1253661/suministro-de-insumos-medicos-cardiologia-hemodinamica-item-nro-2-bioprotesis-de-valvula-cardiaca-transcateter-pulmonar-nro-25"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Transcatheter pulmonary heart valve bioprosthesis No. 25",
+     "detalle": "Transcatheter pulmonary heart valve bioprosthesis No. 25: 4 units for S/ 460,002 (S/ 115,000.50 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 2."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-abr-14-2026-essalud-rajul-1-covidien-peru-s-a",
+   "fecha": "2026-10-23",
+   "ambito": "Nacional",
+   "organismo": "EsSalud – Hospital Base III Juliaca (Red Asistencial Juliaca)",
+   "procedimiento": "Licitación Pública LP-ABR-14-2026-ESSALUD-RAJUL-1",
+   "objeto": "Marcapaso definitivo bicameral",
+   "rubro": "cardiovascular",
+   "proveedor": "COVIDIEN PERU S.A.",
+   "monto": 106613.0,
+   "moneda": "PEN",
+   "detalle": "Marcapaso definitivo bicameral: 13 u. por S/ 106.613 (S/ 8.201 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 3.",
+   "vence": "2026-11-11",
+   "precios": [
+    {
+     "item": "Marcapaso definitivo bicameral",
+     "precio": 8201.0,
+     "cantidad": 13,
+     "trad": {
+      "en": {
+       "item": "Dual-chamber permanent pacemaker"
+      }
+     }
+    }
+   ],
+   "oferentes": 3,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-ABR-14-2026-ESSALUD-RAJUL-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-1252941/adquisicion-de-material-medico-especialidad-de-cardiologia-para-el-hospital-base-iii-de-la-red-asistencial-juliaca"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Dual-chamber permanent pacemaker",
+     "detalle": "Dual-chamber permanent pacemaker: 13 units for S/ 106,613 (S/ 8,201 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 3."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-sm-2-2026-essalud-incor-1-multi-med-peru-s-a-c",
+   "fecha": "2026-10-09",
+   "ambito": "Nacional",
+   "organismo": "EsSalud – Instituto Nacional Cardiovascular (INCOR)",
+   "procedimiento": "Licitación Pública LP-SM-2-2026-ESSALUD-INCOR-1",
+   "objeto": "Sistema de reparación mitral transcatéter borde a borde (TEER)",
+   "rubro": "cardiovascular",
+   "proveedor": "MULTI MED PERU S.A.C.",
+   "monto": 1539000.0,
+   "moneda": "PEN",
+   "detalle": "Sistema de reparación mitral transcatéter borde a borde (TEER): 10 u. por S/ 1.539.000 (S/ 153.900 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 5.",
+   "vence": "2027-11-09",
+   "precios": [
+    {
+     "item": "Sistema de reparación mitral transcatéter borde a borde (TEER)",
+     "precio": 153900.0,
+     "cantidad": 10,
+     "trad": {
+      "en": {
+       "item": "Transcatheter edge-to-edge mitral repair system (TEER)"
+      }
+     }
+    }
+   ],
+   "oferentes": 5,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-2-2026-ESSALUD-INCOR-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-1227336/contratacion-de-suministro-material-medico-sistema-para-repacion-transcateter-borde-a-borde-de-valvula-mitral-para-el-instituto-nacional-cardiovascular"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Transcatheter edge-to-edge mitral repair system (TEER)",
+     "detalle": "Transcatheter edge-to-edge mitral repair system (TEER): 10 units for S/ 1,539,000 (S/ 153,900 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 5."
+    }
+   }
+  },
+  {
+   "id": "pe-directa-directa-2-2026-essalud-incor-1-multi-med-peru-s-a-c",
+   "fecha": "2026-10-09",
+   "ambito": "Nacional",
+   "organismo": "EsSalud – Instituto Nacional Cardiovascular (INCOR)",
+   "procedimiento": "Contratación Directa DIRECTA-DIRECTA-2-2026-ESSALUD-INCOR-1",
+   "objeto": "Prótesis valvular pulmonar percutánea autoexpandible",
+   "rubro": "cardiovascular",
+   "proveedor": "MULTI MED PERU S.A.C.",
+   "monto": 1840000.0,
+   "moneda": "PEN",
+   "detalle": "Prótesis valvular pulmonar percutánea autoexpandible: 16 u. por S/ 1.840.000 (S/ 115.000 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 1.",
+   "vence": "2027-11-04",
+   "precios": [
+    {
+     "item": "Prótesis valvular pulmonar percutánea autoexpandible",
+     "precio": 115000.0,
+     "cantidad": 16,
+     "trad": {
+      "en": {
+       "item": "Self-expanding percutaneous pulmonary valve"
+      }
+     }
+    }
+   ],
+   "oferentes": 1,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – DIRECTA-DIRECTA-2-2026-ESSALUD-INCOR-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-1237377/contratacion-de-suministro-material-medico-protesis-valvular-pulmonar-percutanea-autoexpandible-para-el-instituto-nacional-cardiovascular-incor"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Self-expanding percutaneous pulmonary valve",
+     "detalle": "Self-expanding percutaneous pulmonary valve: 16 units for S/ 1,840,000 (S/ 115,000 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 1."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-sm-10-2025-essalud-rpa-1-covidien-peru-s-a",
+   "fecha": "2026-10-01",
+   "ambito": "Nacional",
+   "organismo": "EsSalud – Hospital Nacional Guillermo Almenara Irigoyen",
+   "procedimiento": "Licitación Pública LP-SM-10-2025-ESSALUD-RPA-1",
+   "objeto": "Endoprótesis de aorta abdominal bifurcada; Endoprótesis de aorta torácica recubierta",
+   "rubro": "cardiovascular",
+   "proveedor": "COVIDIEN PERU S.A.",
+   "monto": 1380678.0,
+   "moneda": "PEN",
+   "detalle": "Endoprótesis de aorta abdominal bifurcada: 30 u. por S/ 901.815 (S/ 30.060,50 c/u) – contrato firmado; Endoprótesis de aorta torácica recubierta: 24 u. por S/ 478.863 (S/ 19.952,62 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 8.",
+   "vence": "2027-10-27",
+   "precios": [
+    {
+     "item": "Endoprótesis de aorta abdominal bifurcada",
+     "precio": 30060.5,
+     "cantidad": 30,
+     "trad": {
+      "en": {
+       "item": "Bifurcated abdominal aortic endograft"
+      }
+     }
+    },
+    {
+     "item": "Endoprótesis de aorta torácica recubierta",
+     "precio": 19952.62,
+     "cantidad": 24,
+     "trad": {
+      "en": {
+       "item": "Covered thoracic aortic endograft"
+      }
+     }
+    }
+   ],
+   "oferentes": 8,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-10-2025-ESSALUD-RPA-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-1223930/adquisicion-de-endoprotesis-de-aorta-abdominal-bifurcada-y-endoprotesis-de-aorta-toracica-recubierta-para-el-servicio-de-cirugia-cardiaca-y"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Bifurcated abdominal aortic endograft; Covered thoracic aortic endograft",
+     "detalle": "Bifurcated abdominal aortic endograft: 30 units for S/ 901,815 (S/ 30,060.50 each) – contract signed; Covered thoracic aortic endograft: 24 units for S/ 478,863 (S/ 19,952.62 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 8."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-abr-6-2026-essalud-rpr-1-cardiomed-s-a-c",
+   "fecha": "2026-09-30",
+   "ambito": "Nacional",
+   "organismo": "EsSalud – Hospital Nacional Edgardo Rebagliati Martins",
+   "procedimiento": "Licitación Pública LP-ABR-6-2026-ESSALUD-RPR-1 – buena pro",
+   "objeto": "Catéter diagnóstico coronario derecho braquial 6 Fr",
+   "rubro": "cardiovascular",
+   "proveedor": "CARDIOMED S.A.C.",
+   "monto": 106560.0,
+   "moneda": "PEN",
+   "detalle": "Catéter diagnóstico coronario derecho braquial 6 Fr: 1440 u. por S/ 106.560 (S/ 74 c/u) – buena pro consentida. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 9.",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Catéter diagnóstico coronario derecho braquial 6 Fr",
+     "precio": 74.0,
+     "cantidad": 1440,
+     "trad": {
+      "en": {
+       "item": "Right coronary brachial diagnostic catheter 6 Fr"
+      }
+     }
+    }
+   ],
+   "oferentes": 9,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-ABR-6-2026-ESSALUD-RPR-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-2026-2543-705/adquisicion-de-material-medico-para-procedimientos-hemodinamicos-del-departamento-de-cardiologia-del-hospital-nacional-edgardo-rebagliati-martins"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Right coronary brachial diagnostic catheter 6 Fr",
+     "detalle": "Right coronary brachial diagnostic catheter 6 Fr: 1440 units for S/ 106,560 (S/ 74 each) – award confirmed (consentida). Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 9."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-sm-10-2025-essalud-rps-1-covidien-peru-s-a",
+   "fecha": "2026-09-23",
+   "ambito": "Nacional",
+   "organismo": "EsSalud – Hospital Nacional Alberto Sabogal Sologuren",
+   "procedimiento": "Licitación Pública LP-SM-10-2025-ESSALUD/RPS-1",
+   "objeto": "Marcapaso definitivo bicameral",
+   "rubro": "cardiovascular",
+   "proveedor": "COVIDIEN PERU S.A.",
+   "monto": 1585920.0,
+   "moneda": "PEN",
+   "detalle": "Marcapaso definitivo bicameral: 384 u. por S/ 1.585.920 (S/ 4.130 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 5.",
+   "vence": "2027-10-17",
+   "precios": [
+    {
+     "item": "Marcapaso definitivo bicameral",
+     "precio": 4130.0,
+     "cantidad": 384,
+     "trad": {
+      "en": {
+       "item": "Dual-chamber permanent pacemaker"
+      }
+     }
+    }
+   ],
+   "oferentes": 5,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-10-2025-ESSALUD/RPS-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-1181874/adquisicion-por-un-periodo-de-doce-12-meses-de-dispositivos-medicos-especializados-marcapaso-definitivo-bicameral-y-marcapaso-definitivo-unicameral-para"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Dual-chamber permanent pacemaker",
+     "detalle": "Dual-chamber permanent pacemaker: 384 units for S/ 1,585,920 (S/ 4,130 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 5."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-sm-10-2025-essalud-rps-1-dispositivos-medicos-e-i-r-l",
+   "fecha": "2026-09-23",
+   "ambito": "Nacional",
+   "organismo": "EsSalud – Hospital Nacional Alberto Sabogal Sologuren",
+   "procedimiento": "Licitación Pública LP-SM-10-2025-ESSALUD/RPS-1",
+   "objeto": "Marcapaso definitivo unicameral",
+   "rubro": "cardiovascular",
+   "proveedor": "DISPOSITIVOS MEDICOS E.I.R.L.",
+   "monto": 621588.0,
+   "moneda": "PEN",
+   "detalle": "Marcapaso definitivo unicameral: 204 u. por S/ 621.588 (S/ 3.047 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 5.",
+   "vence": "2027-10-17",
+   "precios": [
+    {
+     "item": "Marcapaso definitivo unicameral",
+     "precio": 3047.0,
+     "cantidad": 204,
+     "trad": {
+      "en": {
+       "item": "Single-chamber permanent pacemaker"
+      }
+     }
+    }
+   ],
+   "oferentes": 5,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-10-2025-ESSALUD/RPS-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-1181874/adquisicion-por-un-periodo-de-doce-12-meses-de-dispositivos-medicos-especializados-marcapaso-definitivo-bicameral-y-marcapaso-definitivo-unicameral-para"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Single-chamber permanent pacemaker",
+     "detalle": "Single-chamber permanent pacemaker: 204 units for S/ 621,588 (S/ 3,047 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 5."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-sm-11-2026-essalud-rpr-1-cardio-perfusion-empresa-indiv",
+   "fecha": "2026-09-21",
+   "ambito": "Nacional",
+   "organismo": "EsSalud – Hospital Nacional Edgardo Rebagliati Martins",
+   "procedimiento": "Licitación Pública LP-SM-11-2026-ESSALUD-RPR-1",
+   "objeto": "Aguja transeptal Brockenbrough 71 mm",
+   "rubro": "cardiovascular",
+   "proveedor": "CARDIO PERFUSION EMPRESA INDIVIDUAL DE RESPONSABILIDAD LIMITADA",
+   "monto": 62102.0,
+   "moneda": "PEN",
+   "detalle": "Aguja transeptal Brockenbrough 71 mm: 48 u. por S/ 62.102 (S/ 1.293,79 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 7.",
+   "vence": "2027-10-31",
+   "precios": [
+    {
+     "item": "Aguja transeptal Brockenbrough 71 mm",
+     "precio": 1293.79,
+     "cantidad": 48,
+     "trad": {
+      "en": {
+       "item": "Brockenbrough transseptal needle 71 mm"
+      }
+     }
+    }
+   ],
+   "oferentes": 7,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-11-2026-ESSALUD-RPR-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-2026-2543-704/adquisicion-de-material-medico-para-procedimientos-electrofisiologicos-del-departamento-de-cardiologia-del-hospital-nacional-edgardo-rebagliati-martins-essalud"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Brockenbrough transseptal needle 71 mm",
+     "detalle": "Brockenbrough transseptal needle 71 mm: 48 units for S/ 62,102 (S/ 1,293.79 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 7."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-sm-11-2025-hnal-1-hospal-medica-peru-sociedad-an",
+   "fecha": "2026-09-21",
+   "ambito": "Nacional",
+   "organismo": "Hospital Nacional Arzobispo Loayza",
+   "procedimiento": "Licitación Pública LP-SM-11-2025-HNAL-1",
+   "objeto": "Marcapaso definitivo unicameral; Marcapaso con resincronización cardíaca (CRT-P)",
+   "rubro": "cardiovascular",
+   "proveedor": "HOSPAL MEDICA PERU SOCIEDAD ANONIMA CERRADA - HOSPAL MEDICA PERU S.A.C.",
+   "monto": 565500.0,
+   "moneda": "PEN",
+   "detalle": "Marcapaso definitivo unicameral: 36 u. por S/ 198.000 (S/ 5.500 c/u) – contrato firmado; Marcapaso con resincronización cardíaca (CRT-P): 15 u. por S/ 367.500 (S/ 24.500 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 6.",
+   "vence": "2027-10-22",
+   "precios": [
+    {
+     "item": "Marcapaso definitivo unicameral",
+     "precio": 5500.0,
+     "cantidad": 36,
+     "trad": {
+      "en": {
+       "item": "Single-chamber permanent pacemaker"
+      }
+     }
+    },
+    {
+     "item": "Marcapaso con resincronización cardíaca (CRT-P)",
+     "precio": 24500.0,
+     "cantidad": 15,
+     "trad": {
+      "en": {
+       "item": "Cardiac resynchronization pacemaker (CRT-P)"
+      }
+     }
+    }
+   ],
+   "oferentes": 6,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-11-2025-HNAL-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-1230971/adquisicion-de-dispositivos-medicos-para-electrofisiologia-para-12-meses-para-el-servicio-de-cardiologia-y-cuidados-coronarios-del-hospital-nacional"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Single-chamber permanent pacemaker; Cardiac resynchronization pacemaker (CRT-P)",
+     "detalle": "Single-chamber permanent pacemaker: 36 units for S/ 198,000 (S/ 5,500 each) – contract signed; Cardiac resynchronization pacemaker (CRT-P): 15 units for S/ 367,500 (S/ 24,500 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 6."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-sm-1-2026-essalud-incor-1-covidien-peru-s-a",
+   "fecha": "2026-09-03",
+   "ambito": "Nacional",
+   "organismo": "EsSalud – Instituto Nacional Cardiovascular (INCOR)",
+   "procedimiento": "Licitación Pública LP-SM-1-2026-ESSALUD-INCOR-1",
+   "objeto": "Prótesis valvular aórtica percutánea autoexpandible (TAVI)",
+   "rubro": "cardiovascular",
+   "proveedor": "COVIDIEN PERU S.A.",
+   "monto": 2191260.0,
+   "moneda": "PEN",
+   "detalle": "Prótesis valvular aórtica percutánea autoexpandible (TAVI): 60 u. por S/ 2.191.260 (S/ 36.521 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 5.",
+   "vence": "2027-10-28",
+   "precios": [
+    {
+     "item": "Prótesis valvular aórtica percutánea autoexpandible (TAVI)",
+     "precio": 36521.0,
+     "cantidad": 60,
+     "trad": {
+      "en": {
+       "item": "Self-expanding transcatheter aortic valve (TAVI)"
+      }
+     }
+    }
+   ],
+   "oferentes": 5,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-1-2026-ESSALUD-INCOR-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-2026-2543-389/contratacion-de-suministro-material-medico-protesis-vavular-aortica-percutanea-autoexpandible-para-el-instituto-nacional-cardiovascular-incor"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Self-expanding transcatheter aortic valve (TAVI)",
+     "detalle": "Self-expanding transcatheter aortic valve (TAVI): 60 units for S/ 2,191,260 (S/ 36,521 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 5."
+    }
+   }
+  },
+  {
+   "id": "pe-directa-directa-41-2025-essalud-rpa-1-covidien-peru-s-a",
+   "fecha": "2026-08-05",
+   "ambito": "Nacional",
+   "organismo": "EsSalud – Hospital Nacional Guillermo Almenara Irigoyen",
+   "procedimiento": "Contratación Directa DIRECTA-DIRECTA-41-2025-ESSALUD-RPA-1",
+   "objeto": "Prótesis valvular aórtica percutánea autoexpandible (TAVI)",
+   "rubro": "cardiovascular",
+   "proveedor": "COVIDIEN PERU S.A.",
+   "monto": 6881760.0,
+   "moneda": "PEN",
+   "detalle": "Prótesis valvular aórtica percutánea autoexpandible (TAVI): 180 u. por S/ 6.881.760 (S/ 38.232 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 1.",
+   "vence": "2027-11-15",
+   "precios": [
+    {
+     "item": "Prótesis valvular aórtica percutánea autoexpandible (TAVI)",
+     "precio": 38232.0,
+     "cantidad": 180,
+     "trad": {
+      "en": {
+       "item": "Self-expanding transcatheter aortic valve (TAVI)"
+      }
+     }
+    }
+   ],
+   "oferentes": 1,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – DIRECTA-DIRECTA-41-2025-ESSALUD-RPA-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-1184055/adquisicion-de-material-medico-especializado-para-el-servicio-de-cardiologia-del-hospital-nacional-guillermo-almenara-irigoyen"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Self-expanding transcatheter aortic valve (TAVI)",
+     "detalle": "Self-expanding transcatheter aortic valve (TAVI): 180 units for S/ 6,881,760 (S/ 38,232 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 1."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-abr-2-2026-essalud-rajunin-1-covidien-peru-s-a",
+   "fecha": "2026-08-03",
+   "ambito": "Nacional",
+   "organismo": "EsSalud – Hospital Nacional Ramiro Prialé Prialé (Red Asistencial Junín)",
+   "procedimiento": "Licitación Pública LP-ABR-2-2026-ESSALUD/RAJUNIN-1",
+   "objeto": "Marcapasos definitivos unicamerales y bicamerales",
+   "rubro": "cardiovascular",
+   "proveedor": "COVIDIEN PERU S.A.",
+   "monto": 198799.0,
+   "moneda": "PEN",
+   "detalle": "Marcapasos definitivos unicamerales y bicamerales: cantidad 42, S/ 198.799 – contrato firmado (sin precio unitario desagregado). Oferentes en el proceso: 3.",
+   "vence": "2027-06-11",
+   "oferentes": 3,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-ABR-2-2026-ESSALUD/RAJUNIN-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-1219217/adquisicion-anual-de-dispositivos-medicos-marcapaso-unicameral-y-bicameral-permanente-para-pacientes-del-hospital-nacional-ramiro-priale-priale-de-la"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Single- and dual-chamber permanent pacemakers",
+     "detalle": "Single- and dual-chamber permanent pacemakers: quantity 42, S/ 198,799 – contract signed (no itemized unit price). Bidders in the procedure: 3."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-sm-10-2026-insn-1-cardio-perfusion-e-i-r-ltda",
+   "fecha": "2026-07-22",
+   "ambito": "Nacional",
+   "organismo": "Instituto Nacional de Salud del Niño",
+   "procedimiento": "Licitación Pública LP-SM-10-2026-INSN-1",
+   "objeto": "Oclusor percutáneo multifuncional para defecto septal 9 × 7 mm",
+   "rubro": "cardiovascular",
+   "proveedor": "CARDIO PERFUSION E.I.R.LTDA",
+   "monto": 92000.0,
+   "moneda": "PEN",
+   "detalle": "Oclusor percutáneo multifuncional para defecto septal 9 × 7 mm: 8 u. por S/ 92.000 (S/ 11.500 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 6.",
+   "vence": "2027-08-31",
+   "precios": [
+    {
+     "item": "Oclusor percutáneo multifuncional para defecto septal 9 × 7 mm",
+     "precio": 11500.0,
+     "cantidad": 8,
+     "trad": {
+      "en": {
+       "item": "Multifunctional percutaneous septal defect occluder 9 × 7 mm"
+      }
+     }
+    }
+   ],
+   "oferentes": 6,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-10-2026-INSN-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-1219459/suministro-de-insumos-medicos-cardiologia-hemodinamica"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Multifunctional percutaneous septal defect occluder 9 × 7 mm",
+     "detalle": "Multifunctional percutaneous septal defect occluder 9 × 7 mm: 8 units for S/ 92,000 (S/ 11,500 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 6."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-sm-10-2026-insn-1-multi-med-peru-s-a-c",
+   "fecha": "2026-07-22",
+   "ambito": "Nacional",
+   "organismo": "Instituto Nacional de Salud del Niño",
+   "procedimiento": "Licitación Pública LP-SM-10-2026-INSN-1",
+   "objeto": "Bioprótesis de válvula cardíaca transcatéter pulmonar; Oclusor percutáneo de ductus arterioso persistente 5 × 3,5 mm; Stent montado para coartación de aorta 8 mm × 3,9 cm",
+   "rubro": "cardiovascular",
+   "proveedor": "MULTI MED PERU S.A.C.",
+   "monto": 298100.0,
+   "moneda": "PEN",
+   "detalle": "Bioprótesis de válvula cardíaca transcatéter pulmonar: 2 u. por S/ 191.600 (S/ 95.800 c/u) – contrato firmado; Oclusor percutáneo de ductus arterioso persistente 5 × 3,5 mm: 10 u. por S/ 54.000 (S/ 5.400 c/u) – contrato firmado; Stent montado para coartación de aorta 8 mm × 3,9 cm: 5 u. por S/ 52.500 (S/ 10.500 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 6.",
+   "vence": "2027-08-31",
+   "precios": [
+    {
+     "item": "Bioprótesis de válvula cardíaca transcatéter pulmonar",
+     "precio": 95800.0,
+     "cantidad": 2,
+     "trad": {
+      "en": {
+       "item": "Transcatheter pulmonary heart valve bioprosthesis"
+      }
+     }
+    },
+    {
+     "item": "Oclusor percutáneo de ductus arterioso persistente 5 × 3,5 mm",
+     "precio": 5400.0,
+     "cantidad": 10,
+     "trad": {
+      "en": {
+       "item": "Percutaneous patent ductus arteriosus occluder 5 × 3.5 mm"
+      }
+     }
+    },
+    {
+     "item": "Stent montado para coartación de aorta 8 mm × 3,9 cm",
+     "precio": 10500.0,
+     "cantidad": 5,
+     "trad": {
+      "en": {
+       "item": "Mounted stent for aortic coarctation 8 mm × 3.9 cm"
+      }
+     }
+    }
+   ],
+   "oferentes": 6,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-10-2026-INSN-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-1219459/suministro-de-insumos-medicos-cardiologia-hemodinamica"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Transcatheter pulmonary heart valve bioprosthesis; Percutaneous patent ductus arteriosus occluder 5 × 3.5 mm; Mounted stent for aortic coarctation 8 mm × 3.9 cm",
+     "detalle": "Transcatheter pulmonary heart valve bioprosthesis: 2 units for S/ 191,600 (S/ 95,800 each) – contract signed; Percutaneous patent ductus arteriosus occluder 5 × 3.5 mm: 10 units for S/ 54,000 (S/ 5,400 each) – contract signed; Mounted stent for aortic coarctation 8 mm × 3.9 cm: 5 units for S/ 52,500 (S/ 10,500 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 6."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-sm-10-2026-insn-1-dispositivos-medicos-e-i-r-l",
+   "fecha": "2026-07-22",
+   "ambito": "Nacional",
+   "organismo": "Instituto Nacional de Salud del Niño",
+   "procedimiento": "Licitación Pública LP-SM-10-2026-INSN-1",
+   "objeto": "Oclusor percutáneo de ductus arterioso persistente 10 × 8 mm; Oclusor percutáneo de ductus arterioso persistente 8 × 6 mm",
+   "rubro": "cardiovascular",
+   "proveedor": "DISPOSITIVOS MEDICOS E.I.R.L.",
+   "monto": 150000.0,
+   "moneda": "PEN",
+   "detalle": "Oclusor percutáneo de ductus arterioso persistente 10 × 8 mm: 20 u. por S/ 75.000 (S/ 3.750 c/u) – contrato firmado; Oclusor percutáneo de ductus arterioso persistente 8 × 6 mm: 20 u. por S/ 75.000 (S/ 3.750 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 6.",
+   "vence": "2027-08-31",
+   "precios": [
+    {
+     "item": "Oclusor percutáneo de ductus arterioso persistente 10 × 8 mm",
+     "precio": 3750.0,
+     "cantidad": 20,
+     "trad": {
+      "en": {
+       "item": "Percutaneous patent ductus arteriosus occluder 10 × 8 mm"
+      }
+     }
+    },
+    {
+     "item": "Oclusor percutáneo de ductus arterioso persistente 8 × 6 mm",
+     "precio": 3750.0,
+     "cantidad": 20,
+     "trad": {
+      "en": {
+       "item": "Percutaneous patent ductus arteriosus occluder 8 × 6 mm"
+      }
+     }
+    }
+   ],
+   "oferentes": 6,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-10-2026-INSN-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-1219459/suministro-de-insumos-medicos-cardiologia-hemodinamica"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Percutaneous patent ductus arteriosus occluder 10 × 8 mm; Percutaneous patent ductus arteriosus occluder 8 × 6 mm",
+     "detalle": "Percutaneous patent ductus arteriosus occluder 10 × 8 mm: 20 units for S/ 75,000 (S/ 3,750 each) – contract signed; Percutaneous patent ductus arteriosus occluder 8 × 6 mm: 20 units for S/ 75,000 (S/ 3,750 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 6."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-abr-2-2025-essalud-incor-1-miret-medical-asociados-s-a-c",
+   "fecha": "2026-07-10",
+   "ambito": "Nacional",
+   "organismo": "EsSalud – Instituto Nacional Cardiovascular (INCOR)",
+   "procedimiento": "Licitación Pública LP-ABR-2-2025-ESSALUD-INCOR-1 – buena pro",
+   "objeto": "Catéter balón de angioplastia coronaria no complaciente 3,0 mm (8 a 15 mm); Catéter balón de angioplastia coronaria semicomplaciente 1,5 mm (5 a 20 mm); Catéter balón de angioplastia coronaria semicomplaciente 2,0 mm (8 a 20 mm)",
+   "rubro": "cardiovascular",
+   "proveedor": "MIRET MEDICAL ASOCIADOS S.A.C. - MIRET MED",
+   "monto": 298298.0,
+   "moneda": "PEN",
+   "detalle": "Catéter balón de angioplastia coronaria no complaciente 3,0 mm (8 a 15 mm): 368 u. por S/ 65.419 (S/ 177,77 c/u) – buena pro consentida; Catéter balón de angioplastia coronaria semicomplaciente 1,5 mm (5 a 20 mm): 480 u. por S/ 85.330 (S/ 177,77 c/u) – buena pro otorgada; Catéter balón de angioplastia coronaria semicomplaciente 2,0 mm (8 a 20 mm): 830 u. por S/ 147.549 (S/ 177,77 c/u) – buena pro otorgada. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 8.",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Catéter balón de angioplastia coronaria no complaciente 3,0 mm (8 a 15 mm)",
+     "precio": 177.77,
+     "cantidad": 368,
+     "trad": {
+      "en": {
+       "item": "Non-compliant coronary angioplasty balloon catheter 3.0 mm (8 to 15 mm)"
+      }
+     }
+    },
+    {
+     "item": "Catéter balón de angioplastia coronaria semicomplaciente 1,5 mm (5 a 20 mm)",
+     "precio": 177.77,
+     "cantidad": 480,
+     "trad": {
+      "en": {
+       "item": "Semi-compliant coronary angioplasty balloon catheter 1.5 mm (5 to 20 mm)"
+      }
+     }
+    },
+    {
+     "item": "Catéter balón de angioplastia coronaria semicomplaciente 2,0 mm (8 a 20 mm)",
+     "precio": 177.77,
+     "cantidad": 830,
+     "trad": {
+      "en": {
+       "item": "Semi-compliant coronary angioplasty balloon catheter 2.0 mm (8 to 20 mm)"
+      }
+     }
+    }
+   ],
+   "oferentes": 8,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-ABR-2-2025-ESSALUD-INCOR-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-2025-2543-588/contratacion-de-suministro-material-medico-cateter-balon-para-angioplastia-coronaria-para-el-instituto-nacional-cardiovascular-carlos-alberto-peschiera-carrillo-incor"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Non-compliant coronary angioplasty balloon catheter 3.0 mm (8 to 15 mm); Semi-compliant coronary angioplasty balloon catheter 1.5 mm (5 to 20 mm); Semi-compliant coronary angioplasty balloon catheter 2.0 mm (8 to 20 mm)",
+     "detalle": "Non-compliant coronary angioplasty balloon catheter 3.0 mm (8 to 15 mm): 368 units for S/ 65,419 (S/ 177.77 each) – award confirmed (consentida); Semi-compliant coronary angioplasty balloon catheter 1.5 mm (5 to 20 mm): 480 units for S/ 85,330 (S/ 177.77 each) – award granted; Semi-compliant coronary angioplasty balloon catheter 2.0 mm (8 to 20 mm): 830 units for S/ 147,549 (S/ 177.77 each) – award granted. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 8."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-abr-91-2025-insn-sb-2-medcore-medical-supply-e-i-r-l",
+   "fecha": "2026-07-10",
+   "ambito": "Nacional",
+   "organismo": "Instituto Nacional de Salud del Niño – San Borja",
+   "procedimiento": "Licitación Pública LP-ABR-91-2025-INSN-SB-2",
+   "objeto": "Stent periférico de metal",
+   "rubro": "cardiovascular",
+   "proveedor": "MEDCORE MEDICAL SUPPLY E.I.R.L.",
+   "monto": 91000.0,
+   "moneda": "PEN",
+   "detalle": "Stent periférico de metal: 14 u. por S/ 91.000 (S/ 6.500 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 3.",
+   "vence": "2027-07-10",
+   "precios": [
+    {
+     "item": "Stent periférico de metal",
+     "precio": 6500.0,
+     "cantidad": 14,
+     "trad": {
+      "en": {
+       "item": "Peripheral metal stent"
+      }
+     }
+    }
+   ],
+   "oferentes": 3,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-ABR-91-2025-INSN-SB-2",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-1215891/suministro-del-dispositivo-medico-canula-endoluminal-stent-periferica-de-metal"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Peripheral metal stent",
+     "detalle": "Peripheral metal stent: 14 units for S/ 91,000 (S/ 6,500 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 3."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-sm-11-2025-hnal-1-boston-scientific-peru-s-a-c",
+   "fecha": "2026-07-07",
+   "ambito": "Nacional",
+   "organismo": "Hospital Nacional Arzobispo Loayza",
+   "procedimiento": "Licitación Pública LP-SM-11-2025-HNAL-1",
+   "objeto": "Marcapaso definitivo bicameral",
+   "rubro": "cardiovascular",
+   "proveedor": "BOSTON SCIENTIFIC PERU S.A.C.",
+   "monto": 1043875.0,
+   "moneda": "PEN",
+   "detalle": "Marcapaso definitivo bicameral: 240 u. por S/ 1.043.875 (S/ 4.349,48 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 6.",
+   "vence": "2027-08-07",
+   "precios": [
+    {
+     "item": "Marcapaso definitivo bicameral",
+     "precio": 4349.48,
+     "cantidad": 240,
+     "trad": {
+      "en": {
+       "item": "Dual-chamber permanent pacemaker"
+      }
+     }
+    }
+   ],
+   "oferentes": 6,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-11-2025-HNAL-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-1230940/adquisicion-de-dispositivos-medicos-para-electrofisiologia-para-12-meses-para-el-servicio-de-cardiologia-y-cuidados-coronarios-del-hospital-nacional"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Dual-chamber permanent pacemaker",
+     "detalle": "Dual-chamber permanent pacemaker: 240 units for S/ 1,043,875 (S/ 4,349.48 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 6."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-sm-11-2025-essalud-incor-1-cardio-perfusion-e-i-r-ltda",
+   "fecha": "2026-06-15",
+   "ambito": "Nacional",
+   "organismo": "EsSalud – Instituto Nacional Cardiovascular (INCOR)",
+   "procedimiento": "Licitación Pública LP-SM-11-2025-ESSALUD-INCOR-1",
+   "objeto": "Oclusor percutáneo de ductus arterioso",
+   "rubro": "cardiovascular",
+   "proveedor": "CARDIO PERFUSION E.I.R.LTDA",
+   "monto": 792000.0,
+   "moneda": "PEN",
+   "detalle": "Oclusor percutáneo de ductus arterioso: 72 u. por S/ 792.000 (S/ 11.000 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 6.",
+   "vence": "2027-07-09",
+   "precios": [
+    {
+     "item": "Oclusor percutáneo de ductus arterioso",
+     "precio": 11000.0,
+     "cantidad": 72,
+     "trad": {
+      "en": {
+       "item": "Percutaneous ductus arteriosus occluder"
+      }
+     }
+    }
+   ],
+   "oferentes": 6,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-11-2025-ESSALUD-INCOR-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-2025-2543-600/contratacion-de-suministro-material-medico-set-de-oclusion-percutaneo-para-defecto-de-ductus-arteriovenoso-y-oclusor-percutaneo-para-defecto-del"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Percutaneous ductus arteriosus occluder",
+     "detalle": "Percutaneous ductus arteriosus occluder: 72 units for S/ 792,000 (S/ 11,000 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 6."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-sm-5-2025-essalud-incor-1-cardiomed-s-a-c",
+   "fecha": "2026-06-12",
+   "ambito": "Nacional",
+   "organismo": "EsSalud – Instituto Nacional Cardiovascular (INCOR)",
+   "procedimiento": "Licitación Pública LP-SM-5-2025-ESSALUD-INCOR-1",
+   "objeto": "Aguja transeptal Brockenbrough 71 mm",
+   "rubro": "cardiovascular",
+   "proveedor": "CARDIOMED S.A.C.",
+   "monto": 284480.0,
+   "moneda": "PEN",
+   "detalle": "Aguja transeptal Brockenbrough 71 mm: 224 u. por S/ 284.480 (S/ 1.270 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 3.",
+   "vence": "2027-07-20",
+   "precios": [
+    {
+     "item": "Aguja transeptal Brockenbrough 71 mm",
+     "precio": 1270.0,
+     "cantidad": 224,
+     "trad": {
+      "en": {
+       "item": "Brockenbrough transseptal needle 71 mm"
+      }
+     }
+    }
+   ],
+   "oferentes": 3,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-5-2025-ESSALUD-INCOR-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-2025-2543-603/contratacion-de-suministro-material-medico-introductor-transeptal-introductor-vascular-electrofisiologico-y-aguja-transeptal-boockembrough-para-el-instituto-nacional-cardiovascular-carlos"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Brockenbrough transseptal needle 71 mm",
+     "detalle": "Brockenbrough transseptal needle 71 mm: 224 units for S/ 284,480 (S/ 1,270 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 3."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-sm-11-2025-hnal-1-covidien-peru-s-a",
+   "fecha": "2026-05-28",
+   "ambito": "Nacional",
+   "organismo": "Hospital Nacional Arzobispo Loayza",
+   "procedimiento": "Licitación Pública LP-SM-11-2025-HNAL-1",
+   "objeto": "Cardiodesfibrilador automático implantable (CDI) bicameral",
+   "rubro": "cardiovascular",
+   "proveedor": "COVIDIEN PERU S.A.",
+   "monto": 827510.0,
+   "moneda": "PEN",
+   "detalle": "Cardiodesfibrilador automático implantable (CDI) bicameral: 36 u. por S/ 827.510 (S/ 22.986,39 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 6.",
+   "vence": "2027-06-19",
+   "precios": [
+    {
+     "item": "Cardiodesfibrilador automático implantable (CDI) bicameral",
+     "precio": 22986.39,
+     "cantidad": 36,
+     "trad": {
+      "en": {
+       "item": "Dual-chamber implantable cardioverter-defibrillator (ICD)"
+      }
+     }
+    }
+   ],
+   "oferentes": 6,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-11-2025-HNAL-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-1182038/adquisicion-de-dispositivos-medicos-para-electrofisiologia-para-12-meses-para-el-servicio-de-cardiologia-y-cuidados-coronarios-del-hospital-nacional"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Dual-chamber implantable cardioverter-defibrillator (ICD)",
+     "detalle": "Dual-chamber implantable cardioverter-defibrillator (ICD): 36 units for S/ 827,510 (S/ 22,986.39 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 6."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-sm-11-2025-hnal-1-dispositivos-medicos-e-i-r-l",
+   "fecha": "2026-05-28",
+   "ambito": "Nacional",
+   "organismo": "Hospital Nacional Arzobispo Loayza",
+   "procedimiento": "Licitación Pública LP-SM-11-2025-HNAL-1",
+   "objeto": "Cardiodesfibrilador automático implantable (CDI) unicameral",
+   "rubro": "cardiovascular",
+   "proveedor": "DISPOSITIVOS MEDICOS E.I.R.L.",
+   "monto": 113981.0,
+   "moneda": "PEN",
+   "detalle": "Cardiodesfibrilador automático implantable (CDI) unicameral: 6 u. por S/ 113.981 (S/ 18.996,83 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 6.",
+   "vence": "2027-06-25",
+   "precios": [
+    {
+     "item": "Cardiodesfibrilador automático implantable (CDI) unicameral",
+     "precio": 18996.83,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "Single-chamber implantable cardioverter-defibrillator (ICD)"
+      }
+     }
+    }
+   ],
+   "oferentes": 6,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-11-2025-HNAL-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-1182038/adquisicion-de-dispositivos-medicos-para-electrofisiologia-para-12-meses-para-el-servicio-de-cardiologia-y-cuidados-coronarios-del-hospital-nacional"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Single-chamber implantable cardioverter-defibrillator (ICD)",
+     "detalle": "Single-chamber implantable cardioverter-defibrillator (ICD): 6 units for S/ 113,981 (S/ 18,996.83 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 6."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-abr-86-2025-insn-sb-1-cardio-perfusion-e-i-r-ltda",
+   "fecha": "2026-05-06",
+   "ambito": "Nacional",
+   "organismo": "Instituto Nacional de Salud del Niño – San Borja",
+   "procedimiento": "Licitación Pública LP-ABR-86-2025-INSN-SB-1",
+   "objeto": "Oclusor percutáneo multifuncional para defecto septal 7 × 5 mm; Oclusor percutáneo multifuncional para defecto septal 8 × 6 mm; Oclusor percutáneo multifuncional para defecto septal 9 × 7 mm; Oclusor percutáneo multifuncional para defecto septal 10 × 8 mm y otros",
+   "rubro": "cardiovascular",
+   "proveedor": "CARDIO PERFUSION E.I.R.LTDA",
+   "monto": 379500.0,
+   "moneda": "PEN",
+   "detalle": "Oclusor percutáneo multifuncional para defecto septal 7 × 5 mm: 6 u. por S/ 69.000 (S/ 11.500 c/u) – contrato firmado; Oclusor percutáneo multifuncional para defecto septal 8 × 6 mm: 6 u. por S/ 69.000 (S/ 11.500 c/u) – contrato firmado; Oclusor percutáneo multifuncional para defecto septal 9 × 7 mm: 10 u. por S/ 115.000 (S/ 11.500 c/u) – contrato firmado; Oclusor percutáneo multifuncional para defecto septal 10 × 8 mm: 5 u. por S/ 57.500 (S/ 11.500 c/u) – contrato firmado; Oclusor percutáneo multifuncional para defecto septal 12 × 10 mm: 6 u. por S/ 69.000 (S/ 11.500 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 1.",
+   "vence": "2027-05-20",
+   "precios": [
+    {
+     "item": "Oclusor percutáneo multifuncional para defecto septal 7 × 5 mm",
+     "precio": 11500.0,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "Multifunctional percutaneous septal defect occluder 7 × 5 mm"
+      }
+     }
+    },
+    {
+     "item": "Oclusor percutáneo multifuncional para defecto septal 8 × 6 mm",
+     "precio": 11500.0,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "Multifunctional percutaneous septal defect occluder 8 × 6 mm"
+      }
+     }
+    },
+    {
+     "item": "Oclusor percutáneo multifuncional para defecto septal 9 × 7 mm",
+     "precio": 11500.0,
+     "cantidad": 10,
+     "trad": {
+      "en": {
+       "item": "Multifunctional percutaneous septal defect occluder 9 × 7 mm"
+      }
+     }
+    },
+    {
+     "item": "Oclusor percutáneo multifuncional para defecto septal 10 × 8 mm",
+     "precio": 11500.0,
+     "cantidad": 5,
+     "trad": {
+      "en": {
+       "item": "Multifunctional percutaneous septal defect occluder 10 × 8 mm"
+      }
+     }
+    },
+    {
+     "item": "Oclusor percutáneo multifuncional para defecto septal 12 × 10 mm",
+     "precio": 11500.0,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "Multifunctional percutaneous septal defect occluder 12 × 10 mm"
+      }
+     }
+    }
+   ],
+   "oferentes": 1,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-ABR-86-2025-INSN-SB-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-1183563/suministro-del-dispositivo-medico-oclusor-percutaneo-para-defecto-septal"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Multifunctional percutaneous septal defect occluder 7 × 5 mm; Multifunctional percutaneous septal defect occluder 8 × 6 mm; Multifunctional percutaneous septal defect occluder 9 × 7 mm; Multifunctional percutaneous septal defect occluder 10 × 8 mm and others",
+     "detalle": "Multifunctional percutaneous septal defect occluder 7 × 5 mm: 6 units for S/ 69,000 (S/ 11,500 each) – contract signed; Multifunctional percutaneous septal defect occluder 8 × 6 mm: 6 units for S/ 69,000 (S/ 11,500 each) – contract signed; Multifunctional percutaneous septal defect occluder 9 × 7 mm: 10 units for S/ 115,000 (S/ 11,500 each) – contract signed; Multifunctional percutaneous septal defect occluder 10 × 8 mm: 5 units for S/ 57,500 (S/ 11,500 each) – contract signed; Multifunctional percutaneous septal defect occluder 12 × 10 mm: 6 units for S/ 69,000 (S/ 11,500 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 1."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-sm-8-2025-essalud-incor-1-boston-scientific-peru-s-a-c",
+   "fecha": "2026-05-05",
+   "ambito": "Nacional",
+   "organismo": "EsSalud – Instituto Nacional Cardiovascular (INCOR)",
+   "procedimiento": "Licitación Pública LP-SM-8-2025-ESSALUD-INCOR-1 – buena pro",
+   "objeto": "Catéter de ultrasonido intracoronario (IVUS)",
+   "rubro": "cardiovascular",
+   "proveedor": "BOSTON SCIENTIFIC PERU S.A.C.",
+   "monto": 456365.0,
+   "moneda": "PEN",
+   "detalle": "Catéter de ultrasonido intracoronario (IVUS): 130 u. por S/ 456.365 (S/ 3.510,50 c/u) – buena pro otorgada. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 3.",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Catéter de ultrasonido intracoronario (IVUS)",
+     "precio": 3510.5,
+     "cantidad": 130,
+     "trad": {
+      "en": {
+       "item": "Intracoronary ultrasound (IVUS) catheter"
+      }
+     }
+    }
+   ],
+   "oferentes": 3,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-8-2025-ESSALUD-INCOR-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-2025-2543-609/contratacion-de-suministro-material-medico-cateter-balon-para-ultrasonido-intracoronario-para-el-instituto-nacional-cardiovascular-carlos-alberto-peschiera-carrillo-incor"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Intracoronary ultrasound (IVUS) catheter",
+     "detalle": "Intracoronary ultrasound (IVUS) catheter: 130 units for S/ 456,365 (S/ 3,510.50 each) – award granted. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 3."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-sm-7-2025-essalud-incor-1-cardio-perfusion-e-i-r-ltda",
+   "fecha": "2026-03-31",
+   "ambito": "Nacional",
+   "organismo": "EsSalud – Instituto Nacional Cardiovascular (INCOR)",
+   "procedimiento": "Licitación Pública LP-SM-7-2025-ESSALUD-INCOR-1",
+   "objeto": "Adaptador en Y para angioplastia coronaria con válvula regulable",
+   "rubro": "cardiovascular",
+   "proveedor": "CARDIO PERFUSION E.I.R.LTDA",
+   "monto": 124800.0,
+   "moneda": "PEN",
+   "detalle": "Adaptador en Y para angioplastia coronaria con válvula regulable: 1560 u. por S/ 124.800 (S/ 80 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 6.",
+   "vence": "2027-06-21",
+   "precios": [
+    {
+     "item": "Adaptador en Y para angioplastia coronaria con válvula regulable",
+     "precio": 80.0,
+     "cantidad": 1560,
+     "trad": {
+      "en": {
+       "item": "Y-adapter for coronary angioplasty with adjustable valve"
+      }
+     }
+    }
+   ],
+   "oferentes": 6,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-7-2025-ESSALUD-INCOR-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-2025-2543-594/contratacion-de-suministro-material-medico-adaptador-en-y-para-angioplastia-coronaria-jeringa-de-alta-presion-con-manometro-e-introductores-percutaneo"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Y-adapter for coronary angioplasty with adjustable valve",
+     "detalle": "Y-adapter for coronary angioplasty with adjustable valve: 1560 units for S/ 124,800 (S/ 80 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 6."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-abr-81-2025-insn-sb-1-cardio-perfusion-e-i-r-ltda",
+   "fecha": "2026-03-25",
+   "ambito": "Nacional",
+   "organismo": "Instituto Nacional de Salud del Niño – San Borja",
+   "procedimiento": "Licitación Pública LP-ABR-81-2025-INSN-SB-1",
+   "objeto": "Oclusor vascular II",
+   "rubro": "cardiovascular",
+   "proveedor": "CARDIO PERFUSION E.I.R.LTDA",
+   "monto": 245000.0,
+   "moneda": "PEN",
+   "detalle": "Oclusor vascular II: 5 u. por S/ 245.000 (S/ 49.000 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 1.",
+   "vence": "2027-01-10",
+   "precios": [
+    {
+     "item": "Oclusor vascular II",
+     "precio": 49000.0,
+     "cantidad": 5,
+     "trad": {
+      "en": {
+       "item": "Vascular occluder II"
+      }
+     }
+    }
+   ],
+   "oferentes": 1,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-ABR-81-2025-INSN-SB-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-1182184/suministro-del-dispositivo-medico-oclusor-vascular-ii"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Vascular occluder II",
+     "detalle": "Vascular occluder II: 5 units for S/ 245,000 (S/ 49,000 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 1."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-abr-7-2025-essalud-rpr-1-covidien-peru-s-a",
+   "fecha": "2026-03-25",
+   "ambito": "Nacional",
+   "organismo": "EsSalud – Hospital Nacional Edgardo Rebagliati Martins",
+   "procedimiento": "Licitación Pública LP-ABR-7-2025-ESSALUD-RPR-1",
+   "objeto": "Cardiodesfibrilador automático implantable (CDI) bicameral",
+   "rubro": "cardiovascular",
+   "proveedor": "COVIDIEN PERU S.A.",
+   "monto": 185850.0,
+   "moneda": "PEN",
+   "detalle": "Cardiodesfibrilador automático implantable (CDI) bicameral: 9 u. por S/ 185.850 (S/ 20.650 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 2.",
+   "vence": "2027-01-07",
+   "precios": [
+    {
+     "item": "Cardiodesfibrilador automático implantable (CDI) bicameral",
+     "precio": 20650.0,
+     "cantidad": 9,
+     "trad": {
+      "en": {
+       "item": "Dual-chamber implantable cardioverter-defibrillator (ICD)"
+      }
+     }
+    }
+   ],
+   "oferentes": 2,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-ABR-7-2025-ESSALUD-RPR-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-1178383/adquisicion-de-cardio-desfibrilador-automatico-implantable-bicameral-para-el-hnerm"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Dual-chamber implantable cardioverter-defibrillator (ICD)",
+     "detalle": "Dual-chamber implantable cardioverter-defibrillator (ICD): 9 units for S/ 185,850 (S/ 20,650 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 2."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-sm-22-2024-essalud-rpr-1-cardio-perfusion-e-i-r-ltda",
+   "fecha": "2026-03-19",
+   "ambito": "Nacional",
+   "organismo": "EsSalud – Hospital Nacional Edgardo Rebagliati Martins",
+   "procedimiento": "Licitación Pública LP-SM-22-2024-ESSALUD-RPR-1",
+   "objeto": "Catéter balón de angioplastia 3 mm × 2 cm, 0,035\", 120 cm",
+   "rubro": "cardiovascular",
+   "proveedor": "CARDIO PERFUSION E.I.R.LTDA",
+   "monto": 101400.0,
+   "moneda": "PEN",
+   "detalle": "Catéter balón de angioplastia 3 mm × 2 cm, 0,035\", 120 cm: 120 u. por S/ 101.400 (S/ 845 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 11.",
+   "vence": "2027-05-25",
+   "precios": [
+    {
+     "item": "Catéter balón de angioplastia 3 mm × 2 cm, 0,035\", 120 cm",
+     "precio": 845.0,
+     "cantidad": 120,
+     "trad": {
+      "en": {
+       "item": "Angioplasty balloon catheter 3 mm × 2 cm, 0.035\", 120 cm"
+      }
+     }
+    }
+   ],
+   "oferentes": 11,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-22-2024-ESSALUD-RPR-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-1152447/contratacion-del-suministro-de-dispositivos-medicos-para-el-departamento-de-cirugia-de-torax-y-cardiovascular-del-hnerm"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Angioplasty balloon catheter 3 mm × 2 cm, 0.035\", 120 cm",
+     "detalle": "Angioplasty balloon catheter 3 mm × 2 cm, 0.035\", 120 cm: 120 units for S/ 101,400 (S/ 845 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 11."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-sm-15-2025-essalud-rpr-1-covidien-peru-s-a",
+   "fecha": "2026-03-09",
+   "ambito": "Nacional",
+   "organismo": "EsSalud – Hospital Nacional Edgardo Rebagliati Martins",
+   "procedimiento": "Licitación Pública LP-SM-15-2025-ESSALUD-RPR-1",
+   "objeto": "Cardiodesfibrilador con terapia de resincronización cardíaca (CRT-D)",
+   "rubro": "cardiovascular",
+   "proveedor": "COVIDIEN PERU S.A.",
+   "monto": 457198.0,
+   "moneda": "PEN",
+   "detalle": "Cardiodesfibrilador con terapia de resincronización cardíaca (CRT-D): 12 u. por S/ 457.198 (S/ 38.099,83 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 5.",
+   "vence": "2027-03-25",
+   "precios": [
+    {
+     "item": "Cardiodesfibrilador con terapia de resincronización cardíaca (CRT-D)",
+     "precio": 38099.83,
+     "cantidad": 12,
+     "trad": {
+      "en": {
+       "item": "Cardiac resynchronization therapy defibrillator (CRT-D)"
+      }
+     }
+    }
+   ],
+   "oferentes": 5,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-15-2025-ESSALUD-RPR-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-2025-2543-984/adquisicion-de-cardiodesfibrilador-con-terapia-de-resincronizacion-cardiaca-para-el-hnerm"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Cardiac resynchronization therapy defibrillator (CRT-D)",
+     "detalle": "Cardiac resynchronization therapy defibrillator (CRT-D): 12 units for S/ 457,198 (S/ 38,099.83 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 5."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-abr-4-2025-mgp-disamar-i-1-covidien-peru-s-a",
+   "fecha": "2026-02-27",
+   "ambito": "Nacional",
+   "organismo": "IAFAS de la Marina de Guerra del Perú",
+   "procedimiento": "Licitación Pública LP-ABR-4-2025-MGP/DISAMAR (I)-1",
+   "objeto": "Marcapasos",
+   "rubro": "cardiovascular",
+   "proveedor": "COVIDIEN PERU S.A.",
+   "monto": 94122.0,
+   "moneda": "PEN",
+   "detalle": "Marcapasos: cantidad 1, S/ 94.122 – contrato firmado (sin precio unitario desagregado). Oferentes en el proceso: 14.",
+   "vence": "2026-12-31",
+   "oferentes": 14,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-ABR-4-2025-MGP/DISAMAR (I)-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-1180447/adquisicion-de-material-medico-para-procedimientos-invasivos-del-servicio-de-cardiologia"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Pacemakers",
+     "detalle": "Pacemakers: quantity 1, S/ 94,122 – contract signed (no itemized unit price). Bidders in the procedure: 14."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-sm-22-2024-essalud-rpr-1-cardiomed-s-a-c",
+   "fecha": "2026-01-23",
+   "ambito": "Nacional",
+   "organismo": "EsSalud – Hospital Nacional Edgardo Rebagliati Martins",
+   "procedimiento": "Licitación Pública LP-SM-22-2024-ESSALUD-RPR-1",
+   "objeto": "Endoprótesis de aorta abdominal bifurcada",
+   "rubro": "cardiovascular",
+   "proveedor": "CARDIOMED S.A.C.",
+   "monto": 342000.0,
+   "moneda": "PEN",
+   "detalle": "Endoprótesis de aorta abdominal bifurcada: 18 u. por S/ 342.000 (S/ 19.000 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 11.",
+   "vence": "2027-03-19",
+   "precios": [
+    {
+     "item": "Endoprótesis de aorta abdominal bifurcada",
+     "precio": 19000.0,
+     "cantidad": 18,
+     "trad": {
+      "en": {
+       "item": "Bifurcated abdominal aortic endograft"
+      }
+     }
+    }
+   ],
+   "oferentes": 11,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-22-2024-ESSALUD-RPR-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-1152447/contratacion-del-suministro-de-dispositivos-medicos-para-el-departamento-de-cirugia-de-torax-y-cardiovascular-del-hnerm"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Bifurcated abdominal aortic endograft",
+     "detalle": "Bifurcated abdominal aortic endograft: 18 units for S/ 342,000 (S/ 19,000 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 11."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-sm-22-2024-essalud-rpr-1-dispositivos-medicos-e-i-r-l",
+   "fecha": "2026-01-23",
+   "ambito": "Nacional",
+   "organismo": "EsSalud – Hospital Nacional Edgardo Rebagliati Martins",
+   "procedimiento": "Licitación Pública LP-SM-22-2024-ESSALUD-RPR-1",
+   "objeto": "Endoprótesis de aorta abdominal aorto-uni-ilíaca",
+   "rubro": "cardiovascular",
+   "proveedor": "DISPOSITIVOS MEDICOS E.I.R.L.",
+   "monto": 55000.0,
+   "moneda": "PEN",
+   "detalle": "Endoprótesis de aorta abdominal aorto-uni-ilíaca: 2 u. por S/ 55.000 (S/ 27.500 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 11.",
+   "vence": "2027-03-12",
+   "precios": [
+    {
+     "item": "Endoprótesis de aorta abdominal aorto-uni-ilíaca",
+     "precio": 27500.0,
+     "cantidad": 2,
+     "trad": {
+      "en": {
+       "item": "Aorto-uni-iliac abdominal aortic endograft"
+      }
+     }
+    }
+   ],
+   "oferentes": 11,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-22-2024-ESSALUD-RPR-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-1152447/contratacion-del-suministro-de-dispositivos-medicos-para-el-departamento-de-cirugia-de-torax-y-cardiovascular-del-hnerm"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Aorto-uni-iliac abdominal aortic endograft",
+     "detalle": "Aorto-uni-iliac abdominal aortic endograft: 2 units for S/ 55,000 (S/ 27,500 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 11."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-sm-2-2025-essalud-rpr-1-miret-medical-asociados-s-a-c",
+   "fecha": "2026-01-09",
+   "ambito": "Nacional",
+   "organismo": "EsSalud – Hospital Nacional Edgardo Rebagliati Martins",
+   "procedimiento": "Licitación Pública LP-SM-2-2025-ESSALUD-RPR-1",
+   "objeto": "Prótesis valvular aórtica percutánea balón-expandible (TAVI)",
+   "rubro": "cardiovascular",
+   "proveedor": "MIRET MEDICAL ASOCIADOS S.A.C. - MIRET MED",
+   "monto": 1526400.0,
+   "moneda": "PEN",
+   "detalle": "Prótesis valvular aórtica percutánea balón-expandible (TAVI): 36 u. por S/ 1.526.400 (S/ 42.400 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 6.",
+   "vence": "2027-02-26",
+   "precios": [
+    {
+     "item": "Prótesis valvular aórtica percutánea balón-expandible (TAVI)",
+     "precio": 42400.0,
+     "cantidad": 36,
+     "trad": {
+      "en": {
+       "item": "Balloon-expandable transcatheter aortic valve (TAVI)"
+      }
+     }
+    }
+   ],
+   "oferentes": 6,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-2-2025-ESSALUD-RPR-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-1181413/contratacion-del-suministro-de-dispositivos-medicos-especializados-protesis-valvular-aortica-percutanea-balon-expandible-para-el-departamento-de-cardiologia-del"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Balloon-expandable transcatheter aortic valve (TAVI)",
+     "detalle": "Balloon-expandable transcatheter aortic valve (TAVI): 36 units for S/ 1,526,400 (S/ 42,400 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 6."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-sm-1-2025-essalud-rpl-1-covidien-peru-s-a",
+   "fecha": "2025-12-17",
+   "ambito": "Nacional",
+   "organismo": "EsSalud – Hospital Nacional Almanzor Aguinaga Asenjo (Red Prestacional Lambayeque)",
+   "procedimiento": "Licitación Pública LP-SM-1-2025-ESSALUD/RPL-1",
+   "objeto": "Marcapaso definitivo bicameral",
+   "rubro": "cardiovascular",
+   "proveedor": "COVIDIEN PERU S.A.",
+   "monto": 499423.0,
+   "moneda": "PEN",
+   "detalle": "Marcapaso definitivo bicameral: 120 u. por S/ 499.423 (S/ 4.161,86 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 4.",
+   "vence": "2027-02-17",
+   "precios": [
+    {
+     "item": "Marcapaso definitivo bicameral",
+     "precio": 4161.86,
+     "cantidad": 120,
+     "trad": {
+      "en": {
+       "item": "Dual-chamber permanent pacemaker"
+      }
+     }
+    }
+   ],
+   "oferentes": 4,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-1-2025-ESSALUD/RPL-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-1161361/contratacion-del-suministro-de-material-medico-marcapaso-definitivo-bicameral-de-la-especialidad-cardiologia-hemodinamia-para-abastecimiento-y-distribucion-del-hnaaa-de"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Dual-chamber permanent pacemaker",
+     "detalle": "Dual-chamber permanent pacemaker: 120 units for S/ 499,423 (S/ 4,161.86 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 4."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-abr-43-2025-insn-sb-1-dispositivos-medicos-e-i-r-l",
+   "fecha": "2025-12-03",
+   "ambito": "Nacional",
+   "organismo": "Instituto Nacional de Salud del Niño – San Borja",
+   "procedimiento": "Licitación Pública LP-ABR-43-2025-INSN-SB-1",
+   "objeto": "Oclusor percutáneo de comunicación interauricular (CIA), paquete 3",
+   "rubro": "cardiovascular",
+   "proveedor": "DISPOSITIVOS MEDICOS E.I.R.L.",
+   "monto": 59100.0,
+   "moneda": "PEN",
+   "detalle": "Oclusor percutáneo de comunicación interauricular (CIA), paquete 3: cantidad 1, S/ 59.100 – contrato firmado (sin precio unitario desagregado). Oferentes en el proceso: 3.",
+   "vence": "2026-12-12",
+   "oferentes": 3,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-ABR-43-2025-INSN-SB-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-1161692/suministro-del-dispositivo-medico-oclusor-percutaneo-para-defecto-septal-interauricular-y-oclusor-de-comunicacion-interauricular-cia"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Percutaneous atrial septal defect (ASD) occluder, package 3",
+     "detalle": "Percutaneous atrial septal defect (ASD) occluder, package 3: quantity 1, S/ 59,100 – contract signed (no itemized unit price). Bidders in the procedure: 3."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-sm-7-2025-essalud-rpa-1-miret-medical-asociados-s-a-c",
+   "fecha": "2025-11-21",
+   "ambito": "Nacional",
+   "organismo": "EsSalud – Hospital Nacional Guillermo Almenara Irigoyen",
+   "procedimiento": "Licitación Pública LP-SM-7-2025-ESSALUD-RPA-1",
+   "objeto": "Prótesis valvular aórtica percutánea balón-expandible (TAVI)",
+   "rubro": "cardiovascular",
+   "proveedor": "MIRET MEDICAL ASOCIADOS S.A.C. - MIRET MED",
+   "monto": 7573800.0,
+   "moneda": "PEN",
+   "detalle": "Prótesis valvular aórtica percutánea balón-expandible (TAVI): 156 u. por S/ 7.573.800 (S/ 48.550 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 2.",
+   "vence": "2027-01-26",
+   "precios": [
+    {
+     "item": "Prótesis valvular aórtica percutánea balón-expandible (TAVI)",
+     "precio": 48550.0,
+     "cantidad": 156,
+     "trad": {
+      "en": {
+       "item": "Balloon-expandable transcatheter aortic valve (TAVI)"
+      }
+     }
+    }
+   ],
+   "oferentes": 2,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-7-2025-ESSALUD-RPA-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-1151663/adquisicion-de-protesis-valvular-aortica-percutanea-balon-expandible-para-el-servicio-de-cardiologia-del-hospital-nacional-guillermo-almenara-irigoyen-essalud"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Balloon-expandable transcatheter aortic valve (TAVI)",
+     "detalle": "Balloon-expandable transcatheter aortic valve (TAVI): 156 units for S/ 7,573,800 (S/ 48,550 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 2."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-sm-9-2025-hrdc-1-covidien-peru-s-a",
+   "fecha": "2025-11-10",
+   "ambito": "Nacional",
+   "organismo": "Hospital Regional Docente de Cajamarca",
+   "procedimiento": "Licitación Pública LP-SM-9-2025-HRDC-1",
+   "objeto": "Marcapasos definitivos unicamerales y bicamerales",
+   "rubro": "cardiovascular",
+   "proveedor": "COVIDIEN PERU S.A.",
+   "monto": 561055.0,
+   "moneda": "PEN",
+   "detalle": "Marcapasos definitivos unicamerales y bicamerales: cantidad 135, S/ 561.055 – contrato firmado (sin precio unitario desagregado). Oferentes en el proceso: 5.",
+   "vence": "2027-12-06",
+   "oferentes": 5,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-9-2025-HRDC-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-1157597/adquisicion-de-marcapasos-unicameral-y-bicameral-permanente-para-el-servicio-de-cardiologia-en-la-atencion-a-pacientes-sis-del-hospital"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Single- and dual-chamber permanent pacemakers",
+     "detalle": "Single- and dual-chamber permanent pacemakers: quantity 135, S/ 561,055 – contract signed (no itemized unit price). Bidders in the procedure: 5."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-sm-5-2025-hma-1-covidien-peru-s-a",
+   "fecha": "2025-09-01",
+   "ambito": "Nacional",
+   "organismo": "Hospital de Apoyo Departamental María Auxiliadora",
+   "procedimiento": "Licitación Pública LP-SM-5-2025-HMA-1",
+   "objeto": "Marcapaso definitivo unicameral",
+   "rubro": "cardiovascular",
+   "proveedor": "COVIDIEN PERU S.A.",
+   "monto": 154504.0,
+   "moneda": "PEN",
+   "detalle": "Marcapaso definitivo unicameral: 52 u. por S/ 154.504 (S/ 2.971,23 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 5.",
+   "vence": "2026-09-24",
+   "precios": [
+    {
+     "item": "Marcapaso definitivo unicameral",
+     "precio": 2971.23,
+     "cantidad": 52,
+     "trad": {
+      "en": {
+       "item": "Single-chamber permanent pacemaker"
+      }
+     }
+    }
+   ],
+   "oferentes": 5,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-5-2025-HMA-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-1132932/adquisicion-anual-de-marcapaso-unicameral-y-bicameral-permanente-para-paciente-para-el-equipo-de-cardiologia"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Single-chamber permanent pacemaker",
+     "detalle": "Single-chamber permanent pacemaker: 52 units for S/ 154,504 (S/ 2,971.23 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 5."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-sm-5-2025-hma-1-boston-scientific-peru-s-a-c",
+   "fecha": "2025-09-01",
+   "ambito": "Nacional",
+   "organismo": "Hospital de Apoyo Departamental María Auxiliadora",
+   "procedimiento": "Licitación Pública LP-SM-5-2025-HMA-1",
+   "objeto": "Marcapaso definitivo bicameral",
+   "rubro": "cardiovascular",
+   "proveedor": "BOSTON SCIENTIFIC PERU S.A.C.",
+   "monto": 400630.0,
+   "moneda": "PEN",
+   "detalle": "Marcapaso definitivo bicameral: 88 u. por S/ 400.630 (S/ 4.552,61 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 5.",
+   "vence": "2026-09-23",
+   "precios": [
+    {
+     "item": "Marcapaso definitivo bicameral",
+     "precio": 4552.61,
+     "cantidad": 88,
+     "trad": {
+      "en": {
+       "item": "Dual-chamber permanent pacemaker"
+      }
+     }
+    }
+   ],
+   "oferentes": 5,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-5-2025-HMA-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-1132932/adquisicion-anual-de-marcapaso-unicameral-y-bicameral-permanente-para-paciente-para-el-equipo-de-cardiologia"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Dual-chamber permanent pacemaker",
+     "detalle": "Dual-chamber permanent pacemaker: 88 units for S/ 400,630 (S/ 4,552.61 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 5."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-sm-17-2024-essalud-raar-1-covidien-peru-s-a",
+   "fecha": "2025-08-27",
+   "ambito": "Nacional",
+   "organismo": "EsSalud – Red Asistencial Arequipa",
+   "procedimiento": "Licitación Pública LP-SM-17-2024-ESSALUD/RAAR-1",
+   "objeto": "Cardiodesfibrilador con terapia de resincronización cardíaca (CRT-D); Marcapaso definitivo bicameral; Marcapaso definitivo unicameral",
+   "rubro": "cardiovascular",
+   "proveedor": "COVIDIEN PERU S.A.",
+   "monto": 1133834.0,
+   "moneda": "PEN",
+   "detalle": "Cardiodesfibrilador con terapia de resincronización cardíaca (CRT-D): 3 u. por S/ 119.298 (S/ 39.766 c/u) – contrato firmado; Marcapaso definitivo bicameral: 192 u. por S/ 806.554 (S/ 4.200,80 c/u) – contrato firmado; Marcapaso definitivo unicameral: 72 u. por S/ 207.982 (S/ 2.888,64 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 11.",
+   "vence": "2026-11-16",
+   "precios": [
+    {
+     "item": "Cardiodesfibrilador con terapia de resincronización cardíaca (CRT-D)",
+     "precio": 39766.0,
+     "cantidad": 3,
+     "trad": {
+      "en": {
+       "item": "Cardiac resynchronization therapy defibrillator (CRT-D)"
+      }
+     }
+    },
+    {
+     "item": "Marcapaso definitivo bicameral",
+     "precio": 4200.8,
+     "cantidad": 192,
+     "trad": {
+      "en": {
+       "item": "Dual-chamber permanent pacemaker"
+      }
+     }
+    },
+    {
+     "item": "Marcapaso definitivo unicameral",
+     "precio": 2888.64,
+     "cantidad": 72,
+     "trad": {
+      "en": {
+       "item": "Single-chamber permanent pacemaker"
+      }
+     }
+    }
+   ],
+   "oferentes": 11,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-17-2024-ESSALUD/RAAR-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-2024-2543-1708/suministro-de-dispositivos-medicos-cineangiografia-y-cardiologia-raar-2024"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Cardiac resynchronization therapy defibrillator (CRT-D); Dual-chamber permanent pacemaker; Single-chamber permanent pacemaker",
+     "detalle": "Cardiac resynchronization therapy defibrillator (CRT-D): 3 units for S/ 119,298 (S/ 39,766 each) – contract signed; Dual-chamber permanent pacemaker: 192 units for S/ 806,554 (S/ 4,200.80 each) – contract signed; Single-chamber permanent pacemaker: 72 units for S/ 207,982 (S/ 2,888.64 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 11."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-sm-6-2024-essalud-incor-1-covidien-peru-s-a",
+   "fecha": "2025-07-11",
+   "ambito": "Nacional",
+   "organismo": "EsSalud – Instituto Nacional Cardiovascular (INCOR)",
+   "procedimiento": "Licitación Pública LP-SM-6-2024-ESSALUD-INCOR-1",
+   "objeto": "Cardiodesfibrilador con terapia de resincronización cardíaca (CRT-D)",
+   "rubro": "cardiovascular",
+   "proveedor": "COVIDIEN PERU S.A.",
+   "monto": 463032.0,
+   "moneda": "PEN",
+   "detalle": "Cardiodesfibrilador con terapia de resincronización cardíaca (CRT-D): 12 u. por S/ 463.032 (S/ 38.586 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 4.",
+   "vence": "2026-08-21",
+   "precios": [
+    {
+     "item": "Cardiodesfibrilador con terapia de resincronización cardíaca (CRT-D)",
+     "precio": 38586.0,
+     "cantidad": 12,
+     "trad": {
+      "en": {
+       "item": "Cardiac resynchronization therapy defibrillator (CRT-D)"
+      }
+     }
+    }
+   ],
+   "oferentes": 4,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-6-2024-ESSALUD-INCOR-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-2024-2543-240/contratacion-de-suministro-material-medico-cardiodesfibrilador-automatico-implantable-para-el-instituto-nacional-cardiovacular-incor"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Cardiac resynchronization therapy defibrillator (CRT-D)",
+     "detalle": "Cardiac resynchronization therapy defibrillator (CRT-D): 12 units for S/ 463,032 (S/ 38,586 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 4."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-sm-6-2024-essalud-incor-1-boston-scientific-peru-s-a-c",
+   "fecha": "2025-07-11",
+   "ambito": "Nacional",
+   "organismo": "EsSalud – Instituto Nacional Cardiovascular (INCOR)",
+   "procedimiento": "Licitación Pública LP-SM-6-2024-ESSALUD-INCOR-1",
+   "objeto": "Cardiodesfibrilador automático implantable (CDI) unicameral; Cardiodesfibrilador automático implantable (CDI) unicameral pediátrico; Cardiodesfibrilador automático implantable (CDI) bicameral; Cardiodesfibrilador automático implantable (CDI) bicameral pediátrico",
+   "rubro": "cardiovascular",
+   "proveedor": "BOSTON SCIENTIFIC PERU S.A.C.",
+   "monto": 1706779.0,
+   "moneda": "PEN",
+   "detalle": "Cardiodesfibrilador automático implantable (CDI) unicameral: 60 u. por S/ 1.215.000 (S/ 20.250 c/u) – contrato firmado; Cardiodesfibrilador automático implantable (CDI) unicameral pediátrico: 2 u. por S/ 43.000 (S/ 21.500 c/u) – contrato firmado; Cardiodesfibrilador automático implantable (CDI) bicameral: 15 u. por S/ 390.015 (S/ 26.001 c/u) – contrato firmado; Cardiodesfibrilador automático implantable (CDI) bicameral pediátrico: 2 u. por S/ 58.764 (S/ 29.382 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 4.",
+   "vence": "2026-09-22",
+   "precios": [
+    {
+     "item": "Cardiodesfibrilador automático implantable (CDI) unicameral",
+     "precio": 20250.0,
+     "cantidad": 60,
+     "trad": {
+      "en": {
+       "item": "Single-chamber implantable cardioverter-defibrillator (ICD)"
+      }
+     }
+    },
+    {
+     "item": "Cardiodesfibrilador automático implantable (CDI) unicameral pediátrico",
+     "precio": 21500.0,
+     "cantidad": 2,
+     "trad": {
+      "en": {
+       "item": "Pediatric single-chamber implantable cardioverter-defibrillator (ICD)"
+      }
+     }
+    },
+    {
+     "item": "Cardiodesfibrilador automático implantable (CDI) bicameral",
+     "precio": 26001.0,
+     "cantidad": 15,
+     "trad": {
+      "en": {
+       "item": "Dual-chamber implantable cardioverter-defibrillator (ICD)"
+      }
+     }
+    },
+    {
+     "item": "Cardiodesfibrilador automático implantable (CDI) bicameral pediátrico",
+     "precio": 29382.0,
+     "cantidad": 2,
+     "trad": {
+      "en": {
+       "item": "Pediatric dual-chamber implantable cardioverter-defibrillator (ICD)"
+      }
+     }
+    }
+   ],
+   "oferentes": 4,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-6-2024-ESSALUD-INCOR-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-2024-2543-240/contratacion-de-suministro-material-medico-cardiodesfibrilador-automatico-implantable-para-el-instituto-nacional-cardiovacular-incor"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Single-chamber implantable cardioverter-defibrillator (ICD); Pediatric single-chamber implantable cardioverter-defibrillator (ICD); Dual-chamber implantable cardioverter-defibrillator (ICD); Pediatric dual-chamber implantable cardioverter-defibrillator (ICD)",
+     "detalle": "Single-chamber implantable cardioverter-defibrillator (ICD): 60 units for S/ 1,215,000 (S/ 20,250 each) – contract signed; Pediatric single-chamber implantable cardioverter-defibrillator (ICD): 2 units for S/ 43,000 (S/ 21,500 each) – contract signed; Dual-chamber implantable cardioverter-defibrillator (ICD): 15 units for S/ 390,015 (S/ 26,001 each) – contract signed; Pediatric dual-chamber implantable cardioverter-defibrillator (ICD): 2 units for S/ 58,764 (S/ 29,382 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 4."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-sm-2-2024-essalud-rall-1-boston-scientific-peru-s-a-c",
+   "fecha": "2025-05-30",
+   "ambito": "Nacional",
+   "organismo": "EsSalud – Red Asistencial La Libertad",
+   "procedimiento": "Licitación Pública LP-SM-2-2024-ESSALUD-RALL-1",
+   "objeto": "Marcapaso definitivo bicameral",
+   "rubro": "cardiovascular",
+   "proveedor": "BOSTON SCIENTIFIC PERU S.A.C.",
+   "monto": 469383.0,
+   "moneda": "PEN",
+   "detalle": "Marcapaso definitivo bicameral: 98 u. por S/ 469.383 (S/ 4.789,62 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 4.",
+   "vence": "2025-10-15",
+   "precios": [
+    {
+     "item": "Marcapaso definitivo bicameral",
+     "precio": 4789.62,
+     "cantidad": 98,
+     "trad": {
+      "en": {
+       "item": "Dual-chamber permanent pacemaker"
+      }
+     }
+    }
+   ],
+   "oferentes": 4,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-2-2024-ESSALUD-RALL-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-1085996/adquisicion-de-material-medico-compra-local-anual-2024-essalud-marcapaso-definitivo-bicameral-red-asistencial-la-libertad"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Dual-chamber permanent pacemaker",
+     "detalle": "Dual-chamber permanent pacemaker: 98 units for S/ 469,383 (S/ 4,789.62 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 4."
+    }
+   }
+  },
+  {
+   "id": "pe-as-sm-102-2024-dirsapol-ue-020-1-covidien-peru-s-a",
+   "fecha": "2025-05-28",
+   "ambito": "Nacional",
+   "organismo": "Dirección de Sanidad de la Policía Nacional del Perú",
+   "procedimiento": "Adjudicación Simplificada AS-SM-102-2024-DIRSAPOL-UE 020-1",
+   "objeto": "Marcapaso definitivo bicameral",
+   "rubro": "cardiovascular",
+   "proveedor": "COVIDIEN PERU S.A.",
+   "monto": 113676.0,
+   "moneda": "PEN",
+   "detalle": "Marcapaso definitivo bicameral: 24 u. por S/ 113.676 (S/ 4.736,50 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 3.",
+   "vence": "2025-07-02",
+   "precios": [
+    {
+     "item": "Marcapaso definitivo bicameral",
+     "precio": 4736.5,
+     "cantidad": 24,
+     "trad": {
+      "en": {
+       "item": "Dual-chamber permanent pacemaker"
+      }
+     }
+    }
+   ],
+   "oferentes": 3,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – AS-SM-102-2024-DIRSAPOL-UE 020-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-1120433/adquisicion-de-dispositivos-medicos-de-uso-exclusivo-del-departamento-de-cardiologia-para-el-abastecimiento-del-ano-fiscal-2024-marcapaso-bicameral"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Dual-chamber permanent pacemaker",
+     "detalle": "Dual-chamber permanent pacemaker: 24 units for S/ 113,676 (S/ 4,736.50 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 3."
+    }
+   }
+  },
+  {
+   "id": "pe-as-sm-102-2024-dirsapol-ue-020-1-boston-scientific-peru-s-a-c",
+   "fecha": "2025-05-28",
+   "ambito": "Nacional",
+   "organismo": "Dirección de Sanidad de la Policía Nacional del Perú",
+   "procedimiento": "Adjudicación Simplificada AS-SM-102-2024-DIRSAPOL-UE 020-1",
+   "objeto": "Marcapaso definitivo unicameral",
+   "rubro": "cardiovascular",
+   "proveedor": "BOSTON SCIENTIFIC PERU S.A.C.",
+   "monto": 309600.0,
+   "moneda": "PEN",
+   "detalle": "Marcapaso definitivo unicameral: 72 u. por S/ 309.600 (S/ 4.300 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 3.",
+   "vence": "2025-06-30",
+   "precios": [
+    {
+     "item": "Marcapaso definitivo unicameral",
+     "precio": 4300.0,
+     "cantidad": 72,
+     "trad": {
+      "en": {
+       "item": "Single-chamber permanent pacemaker"
+      }
+     }
+    }
+   ],
+   "oferentes": 3,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – AS-SM-102-2024-DIRSAPOL-UE 020-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-1120433/adquisicion-de-dispositivos-medicos-de-uso-exclusivo-del-departamento-de-cardiologia-para-el-abastecimiento-del-ano-fiscal-2024-marcapaso-bicameral"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Single-chamber permanent pacemaker",
+     "detalle": "Single-chamber permanent pacemaker: 72 units for S/ 309,600 (S/ 4,300 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 3."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-sm-4-2024-hndm-1-covidien-peru-s-a",
+   "fecha": "2025-05-16",
+   "ambito": "Nacional",
+   "organismo": "Hospital Nacional Dos de Mayo",
+   "procedimiento": "Licitación Pública LP-SM-4-2024-HNDM-1",
+   "objeto": "Marcapaso definitivo bicameral; Marcapaso definitivo unicameral",
+   "rubro": "cardiovascular",
+   "proveedor": "COVIDIEN PERU S.A.",
+   "monto": 485299.0,
+   "moneda": "PEN",
+   "detalle": "Marcapaso definitivo bicameral: 100 u. por S/ 454.300 (S/ 4.543 c/u) – contrato firmado; Marcapaso definitivo unicameral: 10 u. por S/ 30.999 (S/ 3.099,90 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 4.",
+   "vence": "2026-06-12",
+   "precios": [
+    {
+     "item": "Marcapaso definitivo bicameral",
+     "precio": 4543.0,
+     "cantidad": 100,
+     "trad": {
+      "en": {
+       "item": "Dual-chamber permanent pacemaker"
+      }
+     }
+    },
+    {
+     "item": "Marcapaso definitivo unicameral",
+     "precio": 3099.9,
+     "cantidad": 10,
+     "trad": {
+      "en": {
+       "item": "Single-chamber permanent pacemaker"
+      }
+     }
+    }
+   ],
+   "oferentes": 4,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-4-2024-HNDM-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-2024-10215-34/adquisicion-de-marcapasos-permanentes-para-el-servicio-de-cardiologia"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Dual-chamber permanent pacemaker; Single-chamber permanent pacemaker",
+     "detalle": "Dual-chamber permanent pacemaker: 100 units for S/ 454,300 (S/ 4,543 each) – contract signed; Single-chamber permanent pacemaker: 10 units for S/ 30,999 (S/ 3,099.90 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 4."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-sm-36-2024-essalud-rpa-1-covidien-peru-s-a",
+   "fecha": "2025-04-16",
+   "ambito": "Nacional",
+   "organismo": "EsSalud – Hospital Nacional Guillermo Almenara Irigoyen",
+   "procedimiento": "Licitación Pública LP-SM-36-2024-ESSALUD-RPA-1",
+   "objeto": "Prótesis valvular aórtica percutánea autoexpandible (TAVI)",
+   "rubro": "cardiovascular",
+   "proveedor": "COVIDIEN PERU S.A.",
+   "monto": 1099241.0,
+   "moneda": "PEN",
+   "detalle": "Prótesis valvular aórtica percutánea autoexpandible (TAVI): 30 u. por S/ 1.099.241 (S/ 36.641,37 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 3.",
+   "vence": "2025-07-29",
+   "precios": [
+    {
+     "item": "Prótesis valvular aórtica percutánea autoexpandible (TAVI)",
+     "precio": 36641.37,
+     "cantidad": 30,
+     "trad": {
+      "en": {
+       "item": "Self-expanding transcatheter aortic valve (TAVI)"
+      }
+     }
+    }
+   ],
+   "oferentes": 3,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-36-2024-ESSALUD-RPA-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-2024-2543-2224/adquisicion-de-protesis-valvular-aortica-percutanea-autoexpandible-para-el-servicio-de-cardiologia-del-hospital-nacional-guillermo-almenara-irigoyen-essalud"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Self-expanding transcatheter aortic valve (TAVI)",
+     "detalle": "Self-expanding transcatheter aortic valve (TAVI): 30 units for S/ 1,099,241 (S/ 36,641.37 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 3."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-sm-7-2024-essalud-incor-1-covidien-peru-s-a",
+   "fecha": "2025-04-16",
+   "ambito": "Nacional",
+   "organismo": "EsSalud – Instituto Nacional Cardiovascular (INCOR)",
+   "procedimiento": "Licitación Pública LP-SM-7-2024-ESSALUD-INCOR-1",
+   "objeto": "Prótesis valvular aórtica percutánea autoexpandible (TAVI)",
+   "rubro": "cardiovascular",
+   "proveedor": "COVIDIEN PERU S.A.",
+   "monto": 890494.0,
+   "moneda": "PEN",
+   "detalle": "Prótesis valvular aórtica percutánea autoexpandible (TAVI): 24 u. por S/ 890.494 (S/ 37.103,92 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 5.",
+   "vence": "2026-05-14",
+   "precios": [
+    {
+     "item": "Prótesis valvular aórtica percutánea autoexpandible (TAVI)",
+     "precio": 37103.92,
+     "cantidad": 24,
+     "trad": {
+      "en": {
+       "item": "Self-expanding transcatheter aortic valve (TAVI)"
+      }
+     }
+    }
+   ],
+   "oferentes": 5,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-7-2024-ESSALUD-INCOR-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-2024-2543-2277/contratacion-de-suministro-material-medico-protesis-valvular-aortica-percutanea-para-el-instituto-naconal-cardiovascular"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Self-expanding transcatheter aortic valve (TAVI)",
+     "detalle": "Self-expanding transcatheter aortic valve (TAVI): 24 units for S/ 890,494 (S/ 37,103.92 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 5."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-sm-7-2024-essalud-incor-1-miret-medical-asociados-s-a-c",
+   "fecha": "2025-04-16",
+   "ambito": "Nacional",
+   "organismo": "EsSalud – Instituto Nacional Cardiovascular (INCOR)",
+   "procedimiento": "Licitación Pública LP-SM-7-2024-ESSALUD-INCOR-1",
+   "objeto": "Prótesis valvular aórtica percutánea balón-expandible (TAVI)",
+   "rubro": "cardiovascular",
+   "proveedor": "MIRET MEDICAL ASOCIADOS S.A.C. - MIRET MED",
+   "monto": 787500.0,
+   "moneda": "PEN",
+   "detalle": "Prótesis valvular aórtica percutánea balón-expandible (TAVI): 15 u. por S/ 787.500 (S/ 52.500 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 5.",
+   "vence": "2026-05-14",
+   "precios": [
+    {
+     "item": "Prótesis valvular aórtica percutánea balón-expandible (TAVI)",
+     "precio": 52500.0,
+     "cantidad": 15,
+     "trad": {
+      "en": {
+       "item": "Balloon-expandable transcatheter aortic valve (TAVI)"
+      }
+     }
+    }
+   ],
+   "oferentes": 5,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-7-2024-ESSALUD-INCOR-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-2024-2543-2277/contratacion-de-suministro-material-medico-protesis-valvular-aortica-percutanea-para-el-instituto-naconal-cardiovascular"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Balloon-expandable transcatheter aortic valve (TAVI)",
+     "detalle": "Balloon-expandable transcatheter aortic valve (TAVI): 15 units for S/ 787,500 (S/ 52,500 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 5."
+    }
+   }
+  },
+  {
+   "id": "pe-as-sm-95-2024-insnsb-1-multi-med-peru-s-a-c",
+   "fecha": "2025-03-05",
+   "ambito": "Nacional",
+   "organismo": "Instituto Nacional de Salud del Niño – San Borja",
+   "procedimiento": "Adjudicación Simplificada AS-SM-95-2024-INSNSB-1 – buena pro",
+   "objeto": "Stent metálico no cubierto para aorta y arteria pulmonar",
+   "rubro": "cardiovascular",
+   "proveedor": "MULTI MED PERU S.A.C.",
+   "monto": 149800.0,
+   "moneda": "PEN",
+   "detalle": "Stent metálico no cubierto para aorta y arteria pulmonar: cantidad 1, S/ 149.800 – buena pro consentida (sin precio unitario desagregado). Oferentes en el proceso: 5.",
+   "vence": null,
+   "oferentes": 5,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – AS-SM-95-2024-INSNSB-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-2024-200551-198/contratacion-anual-de-stent-metalico-para-cateterismo-cardiaco-para-la-especialidad-de-cateterismo-cardiaco-del-servicio-de-cardiologia-de-la"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Uncovered metal stent for aorta and pulmonary artery",
+     "detalle": "Uncovered metal stent for aorta and pulmonary artery: quantity 1, S/ 149,800 – award confirmed (consentida) (no itemized unit price). Bidders in the procedure: 5."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-sm-27-2024-insnsb-1-multi-med-peru-s-a-c",
+   "fecha": "2025-02-26",
+   "ambito": "Nacional",
+   "organismo": "Instituto Nacional de Salud del Niño – San Borja",
+   "procedimiento": "Licitación Pública LP-SM-27-2024-INSNSB-1",
+   "objeto": "Oclusor percutáneo de ductus arterioso persistente 7 × 5 mm; Oclusor percutáneo de ductus arterioso persistente 15 × 12 mm",
+   "rubro": "cardiovascular",
+   "proveedor": "MULTI MED PERU S.A.C.",
+   "monto": 165000.0,
+   "moneda": "PEN",
+   "detalle": "Oclusor percutáneo de ductus arterioso persistente 7 × 5 mm: 20 u. por S/ 110.000 (S/ 5.500 c/u) – contrato firmado; Oclusor percutáneo de ductus arterioso persistente 15 × 12 mm: 10 u. por S/ 55.000 (S/ 5.500 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 3.",
+   "vence": "2026-03-20",
+   "precios": [
+    {
+     "item": "Oclusor percutáneo de ductus arterioso persistente 7 × 5 mm",
+     "precio": 5500.0,
+     "cantidad": 20,
+     "trad": {
+      "en": {
+       "item": "Percutaneous patent ductus arteriosus occluder 7 × 5 mm"
+      }
+     }
+    },
+    {
+     "item": "Oclusor percutáneo de ductus arterioso persistente 15 × 12 mm",
+     "precio": 5500.0,
+     "cantidad": 10,
+     "trad": {
+      "en": {
+       "item": "Percutaneous patent ductus arteriosus occluder 15 × 12 mm"
+      }
+     }
+    }
+   ],
+   "oferentes": 3,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-27-2024-INSNSB-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-2024-200551-175/requerimiento-anual-de-oclusor-percutaneo-de-persistencia-de-ductus-arterioso-para-cateterismo-cardiaco"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Percutaneous patent ductus arteriosus occluder 7 × 5 mm; Percutaneous patent ductus arteriosus occluder 15 × 12 mm",
+     "detalle": "Percutaneous patent ductus arteriosus occluder 7 × 5 mm: 20 units for S/ 110,000 (S/ 5,500 each) – contract signed; Percutaneous patent ductus arteriosus occluder 15 × 12 mm: 10 units for S/ 55,000 (S/ 5,500 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 3."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-sm-27-2024-insnsb-1-dispositivos-medicos-e-i-r-l",
+   "fecha": "2025-02-26",
+   "ambito": "Nacional",
+   "organismo": "Instituto Nacional de Salud del Niño – San Borja",
+   "procedimiento": "Licitación Pública LP-SM-27-2024-INSNSB-1",
+   "objeto": "Oclusor percutáneo de ductus arterioso persistente 8 × 6 mm; Oclusor percutáneo de ductus arterioso persistente 16 × 14 mm; Oclusor percutáneo de ductus arterioso persistente 14 × 12 mm; Oclusor percutáneo de ductus arterioso persistente 10 × 8 mm y otros",
+   "rubro": "cardiovascular",
+   "proveedor": "DISPOSITIVOS MEDICOS E.I.R.L.",
+   "monto": 449640.0,
+   "moneda": "PEN",
+   "detalle": "Oclusor percutáneo de ductus arterioso persistente 8 × 6 mm: 20 u. por S/ 74.940 (S/ 3.747 c/u) – contrato firmado; Oclusor percutáneo de ductus arterioso persistente 16 × 14 mm: 10 u. por S/ 37.470 (S/ 3.747 c/u) – contrato firmado; Oclusor percutáneo de ductus arterioso persistente 14 × 12 mm: 10 u. por S/ 37.470 (S/ 3.747 c/u) – contrato firmado; Oclusor percutáneo de ductus arterioso persistente 10 × 8 mm: 30 u. por S/ 112.410 (S/ 3.747 c/u) – contrato firmado; Oclusor percutáneo de ductus arterioso persistente 12 × 10 mm: 30 u. por S/ 112.410 (S/ 3.747 c/u) – contrato firmado; Oclusor percutáneo de ductus arterioso persistente 6 × 4 mm: 20 u. por S/ 74.940 (S/ 3.747 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 3.",
+   "vence": "2025-12-31",
+   "precios": [
+    {
+     "item": "Oclusor percutáneo de ductus arterioso persistente 8 × 6 mm",
+     "precio": 3747.0,
+     "cantidad": 20,
+     "trad": {
+      "en": {
+       "item": "Percutaneous patent ductus arteriosus occluder 8 × 6 mm"
+      }
+     }
+    },
+    {
+     "item": "Oclusor percutáneo de ductus arterioso persistente 16 × 14 mm",
+     "precio": 3747.0,
+     "cantidad": 10,
+     "trad": {
+      "en": {
+       "item": "Percutaneous patent ductus arteriosus occluder 16 × 14 mm"
+      }
+     }
+    },
+    {
+     "item": "Oclusor percutáneo de ductus arterioso persistente 14 × 12 mm",
+     "precio": 3747.0,
+     "cantidad": 10,
+     "trad": {
+      "en": {
+       "item": "Percutaneous patent ductus arteriosus occluder 14 × 12 mm"
+      }
+     }
+    },
+    {
+     "item": "Oclusor percutáneo de ductus arterioso persistente 10 × 8 mm",
+     "precio": 3747.0,
+     "cantidad": 30,
+     "trad": {
+      "en": {
+       "item": "Percutaneous patent ductus arteriosus occluder 10 × 8 mm"
+      }
+     }
+    },
+    {
+     "item": "Oclusor percutáneo de ductus arterioso persistente 12 × 10 mm",
+     "precio": 3747.0,
+     "cantidad": 30,
+     "trad": {
+      "en": {
+       "item": "Percutaneous patent ductus arteriosus occluder 12 × 10 mm"
+      }
+     }
+    },
+    {
+     "item": "Oclusor percutáneo de ductus arterioso persistente 6 × 4 mm",
+     "precio": 3747.0,
+     "cantidad": 20,
+     "trad": {
+      "en": {
+       "item": "Percutaneous patent ductus arteriosus occluder 6 × 4 mm"
+      }
+     }
+    }
+   ],
+   "oferentes": 3,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-27-2024-INSNSB-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-2024-200551-175/requerimiento-anual-de-oclusor-percutaneo-de-persistencia-de-ductus-arterioso-para-cateterismo-cardiaco"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Percutaneous patent ductus arteriosus occluder 8 × 6 mm; Percutaneous patent ductus arteriosus occluder 16 × 14 mm; Percutaneous patent ductus arteriosus occluder 14 × 12 mm; Percutaneous patent ductus arteriosus occluder 10 × 8 mm and others",
+     "detalle": "Percutaneous patent ductus arteriosus occluder 8 × 6 mm: 20 units for S/ 74,940 (S/ 3,747 each) – contract signed; Percutaneous patent ductus arteriosus occluder 16 × 14 mm: 10 units for S/ 37,470 (S/ 3,747 each) – contract signed; Percutaneous patent ductus arteriosus occluder 14 × 12 mm: 10 units for S/ 37,470 (S/ 3,747 each) – contract signed; Percutaneous patent ductus arteriosus occluder 10 × 8 mm: 30 units for S/ 112,410 (S/ 3,747 each) – contract signed; Percutaneous patent ductus arteriosus occluder 12 × 10 mm: 30 units for S/ 112,410 (S/ 3,747 each) – contract signed; Percutaneous patent ductus arteriosus occluder 6 × 4 mm: 20 units for S/ 74,940 (S/ 3,747 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 3."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-sm-19-2024-essalud-rpr-1-covidien-peru-s-a",
+   "fecha": "2025-02-14",
+   "ambito": "Nacional",
+   "organismo": "EsSalud – Hospital Nacional Edgardo Rebagliati Martins",
+   "procedimiento": "Licitación Pública LP-SM-19-2024-ESSALUD-RPR-1",
+   "objeto": "Marcapaso definitivo unicameral; Marcapaso definitivo bicameral; Marcapaso con resincronización cardíaca (CRT-P); Marcapaso definitivo bicameral con funciones avanzadas",
+   "rubro": "cardiovascular",
+   "proveedor": "COVIDIEN PERU S.A.",
+   "monto": 3674950.0,
+   "moneda": "PEN",
+   "detalle": "Marcapaso definitivo unicameral: 240 u. por S/ 716.779 (S/ 2.986,58 c/u) – contrato firmado; Marcapaso definitivo bicameral: 600 u. por S/ 2.691.108 (S/ 4.485,18 c/u) – contrato firmado; Marcapaso con resincronización cardíaca (CRT-P): 4 u. por S/ 83.549 (S/ 20.887,25 c/u) – contrato firmado; Marcapaso definitivo bicameral con funciones avanzadas: 18 u. por S/ 183.514 (S/ 10.195,22 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 5.",
+   "vence": "2026-05-31",
+   "precios": [
+    {
+     "item": "Marcapaso definitivo unicameral",
+     "precio": 2986.58,
+     "cantidad": 240,
+     "trad": {
+      "en": {
+       "item": "Single-chamber permanent pacemaker"
+      }
+     }
+    },
+    {
+     "item": "Marcapaso definitivo bicameral",
+     "precio": 4485.18,
+     "cantidad": 600,
+     "trad": {
+      "en": {
+       "item": "Dual-chamber permanent pacemaker"
+      }
+     }
+    },
+    {
+     "item": "Marcapaso con resincronización cardíaca (CRT-P)",
+     "precio": 20887.25,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "Cardiac resynchronization pacemaker (CRT-P)"
+      }
+     }
+    },
+    {
+     "item": "Marcapaso definitivo bicameral con funciones avanzadas",
+     "precio": 10195.22,
+     "cantidad": 18,
+     "trad": {
+      "en": {
+       "item": "Advanced-feature dual-chamber permanent pacemaker"
+      }
+     }
+    }
+   ],
+   "oferentes": 5,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-19-2024-ESSALUD-RPR-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-2024-2543-1589/contratacion-del-suministro-de-dispositivos-medicos-para-el-departamento-de-cardiologia-del-hospital-nacional-edgardo-rebagliati-martins-marcapasos"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Single-chamber permanent pacemaker; Dual-chamber permanent pacemaker; Cardiac resynchronization pacemaker (CRT-P); Advanced-feature dual-chamber permanent pacemaker",
+     "detalle": "Single-chamber permanent pacemaker: 240 units for S/ 716,779 (S/ 2,986.58 each) – contract signed; Dual-chamber permanent pacemaker: 600 units for S/ 2,691,108 (S/ 4,485.18 each) – contract signed; Cardiac resynchronization pacemaker (CRT-P): 4 units for S/ 83,549 (S/ 20,887.25 each) – contract signed; Advanced-feature dual-chamber permanent pacemaker: 18 units for S/ 183,514 (S/ 10,195.22 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 5."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-sm-26-2023-essalud-rpa-1-cardio-perfusion-e-i-r-ltda",
+   "fecha": "2025-02-04",
+   "ambito": "Nacional",
+   "organismo": "EsSalud – Hospital Nacional Guillermo Almenara Irigoyen",
+   "procedimiento": "Licitación Pública LP-SM-26-2023-ESSALUD-RPA-1",
+   "objeto": "Catéter Judkins coronario izquierdo de alto flujo 6 Fr; Guía de angioplastia punta recta 0,014\" × 300 cm",
+   "rubro": "cardiovascular",
+   "proveedor": "CARDIO PERFUSION E.I.R.LTDA",
+   "monto": 105000.0,
+   "moneda": "PEN",
+   "detalle": "Catéter Judkins coronario izquierdo de alto flujo 6 Fr: 600 u. por S/ 42.000 (S/ 70 c/u) – contrato firmado; Guía de angioplastia punta recta 0,014\" × 300 cm: 180 u. por S/ 63.000 (S/ 350 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 15.",
+   "vence": "2026-05-31",
+   "precios": [
+    {
+     "item": "Catéter Judkins coronario izquierdo de alto flujo 6 Fr",
+     "precio": 70.0,
+     "cantidad": 600,
+     "trad": {
+      "en": {
+       "item": "High-flow Judkins left coronary catheter 6 Fr"
+      }
+     }
+    },
+    {
+     "item": "Guía de angioplastia punta recta 0,014\" × 300 cm",
+     "precio": 350.0,
+     "cantidad": 180,
+     "trad": {
+      "en": {
+       "item": "Straight-tip angioplasty guidewire 0.014\" × 300 cm"
+      }
+     }
+    }
+   ],
+   "oferentes": 15,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-26-2023-ESSALUD-RPA-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-2023-2543-2278/adquisicion-de-dispositivos-medicos-especializados-cateteres-y-guias-del-servicio-de-cardiologia-del-hngai-essalud"
+   },
+   "trad": {
+    "en": {
+     "objeto": "High-flow Judkins left coronary catheter 6 Fr; Straight-tip angioplasty guidewire 0.014\" × 300 cm",
+     "detalle": "High-flow Judkins left coronary catheter 6 Fr: 600 units for S/ 42,000 (S/ 70 each) – contract signed; Straight-tip angioplasty guidewire 0.014\" × 300 cm: 180 units for S/ 63,000 (S/ 350 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 15."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-sm-26-2023-essalud-rpa-1-multi-med-peru-s-a-c",
+   "fecha": "2025-02-04",
+   "ambito": "Nacional",
+   "organismo": "EsSalud – Hospital Nacional Guillermo Almenara Irigoyen",
+   "procedimiento": "Licitación Pública LP-SM-26-2023-ESSALUD-RPA-1",
+   "objeto": "Guía de angioplastia coronaria compleja de alto soporte; Guía de angioplastia coronaria compleja de soporte intermedio",
+   "rubro": "cardiovascular",
+   "proveedor": "MULTI MED PERU S.A.C.",
+   "monto": 75600.0,
+   "moneda": "PEN",
+   "detalle": "Guía de angioplastia coronaria compleja de alto soporte: 120 u. por S/ 37.800 (S/ 315 c/u) – contrato firmado; Guía de angioplastia coronaria compleja de soporte intermedio: 120 u. por S/ 37.800 (S/ 315 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 15.",
+   "vence": "2026-02-19",
+   "precios": [
+    {
+     "item": "Guía de angioplastia coronaria compleja de alto soporte",
+     "precio": 315.0,
+     "cantidad": 120,
+     "trad": {
+      "en": {
+       "item": "High-support complex coronary angioplasty guidewire"
+      }
+     }
+    },
+    {
+     "item": "Guía de angioplastia coronaria compleja de soporte intermedio",
+     "precio": 315.0,
+     "cantidad": 120,
+     "trad": {
+      "en": {
+       "item": "Intermediate-support complex coronary angioplasty guidewire"
+      }
+     }
+    }
+   ],
+   "oferentes": 15,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-26-2023-ESSALUD-RPA-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-2023-2543-2278/adquisicion-de-dispositivos-medicos-especializados-cateteres-y-guias-del-servicio-de-cardiologia-del-hngai-essalud"
+   },
+   "trad": {
+    "en": {
+     "objeto": "High-support complex coronary angioplasty guidewire; Intermediate-support complex coronary angioplasty guidewire",
+     "detalle": "High-support complex coronary angioplasty guidewire: 120 units for S/ 37,800 (S/ 315 each) – contract signed; Intermediate-support complex coronary angioplasty guidewire: 120 units for S/ 37,800 (S/ 315 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 15."
+    }
+   }
+  },
+  {
+   "id": "pe-lp-sm-26-2023-essalud-rpa-1-phs-peruvian-hospital-supply-e",
+   "fecha": "2025-02-04",
+   "ambito": "Nacional",
+   "organismo": "EsSalud – Hospital Nacional Guillermo Almenara Irigoyen",
+   "procedimiento": "Licitación Pública LP-SM-26-2023-ESSALUD-RPA-1",
+   "objeto": "Catéter balón de angioplastia coronaria no complaciente 5,0 mm (8 a 15 mm); Catéter diagnóstico coronario derecho braquial 6 Fr",
+   "rubro": "cardiovascular",
+   "proveedor": "PHS PERUVIAN HOSPITAL SUPPLY EMPRESA INDIVIDUAL DE RESPONSABILIDAD LIMITADA",
+   "monto": 77172.0,
+   "moneda": "PEN",
+   "detalle": "Catéter balón de angioplastia coronaria no complaciente 5,0 mm (8 a 15 mm): 120 u. por S/ 14.760 (S/ 123 c/u) – contrato firmado; Catéter diagnóstico coronario derecho braquial 6 Fr: 840 u. por S/ 62.412 (S/ 74,30 c/u) – buena pro otorgada. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 15.",
+   "vence": "2026-04-20",
+   "precios": [
+    {
+     "item": "Catéter balón de angioplastia coronaria no complaciente 5,0 mm (8 a 15 mm)",
+     "precio": 123.0,
+     "cantidad": 120,
+     "trad": {
+      "en": {
+       "item": "Non-compliant coronary angioplasty balloon catheter 5.0 mm (8 to 15 mm)"
+      }
+     }
+    },
+    {
+     "item": "Catéter diagnóstico coronario derecho braquial 6 Fr",
+     "precio": 74.3,
+     "cantidad": 840,
+     "trad": {
+      "en": {
+       "item": "Right coronary brachial diagnostic catheter 6 Fr"
+      }
+     }
+    }
+   ],
+   "oferentes": 15,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-26-2023-ESSALUD-RPA-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-2023-2543-2278/adquisicion-de-dispositivos-medicos-especializados-cateteres-y-guias-del-servicio-de-cardiologia-del-hngai-essalud"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Non-compliant coronary angioplasty balloon catheter 5.0 mm (8 to 15 mm); Right coronary brachial diagnostic catheter 6 Fr",
+     "detalle": "Non-compliant coronary angioplasty balloon catheter 5.0 mm (8 to 15 mm): 120 units for S/ 14,760 (S/ 123 each) – contract signed; Right coronary brachial diagnostic catheter 6 Fr: 840 units for S/ 62,412 (S/ 74.30 each) – award granted. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 15."
+    }
+   }
+  },
+  {
+   "id": "pe-as-sm-117-2024-essalud-rpa-1-multi-med-peru-s-a-c",
+   "fecha": "2025-01-30",
+   "ambito": "Nacional",
+   "organismo": "EsSalud – Hospital Nacional Guillermo Almenara Irigoyen",
+   "procedimiento": "Adjudicación Simplificada AS-SM-117-2024-ESSALUD-RPA.-1",
+   "objeto": "Electrodo bipolar para marcapaso temporal externo",
+   "rubro": "cardiovascular",
+   "proveedor": "MULTI MED PERU S.A.C.",
+   "monto": 331200.0,
+   "moneda": "PEN",
+   "detalle": "Electrodo bipolar para marcapaso temporal externo: 360 u. por S/ 331.200 (S/ 920 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 2.",
+   "vence": "2026-03-02",
+   "precios": [
+    {
+     "item": "Electrodo bipolar para marcapaso temporal externo",
+     "precio": 920.0,
+     "cantidad": 360,
+     "trad": {
+      "en": {
+       "item": "Bipolar lead for external temporary pacemaker"
+      }
+     }
+    }
+   ],
+   "oferentes": 2,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – AS-SM-117-2024-ESSALUD-RPA.-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-2024-2543-2225/adquisicion-de-material-medico-especializado-electrodo-bipolar-para-marcapaso-temporal-externo-para-el-servicio-de-cardiologia-del-hospital-nacional"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Bipolar lead for external temporary pacemaker",
+     "detalle": "Bipolar lead for external temporary pacemaker: 360 units for S/ 331,200 (S/ 920 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 2."
+    }
+   }
+  },
+  {
+   "id": "pe-as-sm-48-2023-essalud-incor-1-unilene-s-a-c",
+   "fecha": "2024-12-12",
+   "ambito": "Nacional",
+   "organismo": "EsSalud – Instituto Nacional Cardiovascular (INCOR)",
+   "procedimiento": "Adjudicación Simplificada AS-SM-48-2023-ESSALUD-INCOR-1",
+   "objeto": "Hilo de marcapaso",
+   "rubro": "cardiovascular",
+   "proveedor": "UNILENE S.A.C.",
+   "monto": 46170.0,
+   "moneda": "PEN",
+   "detalle": "Hilo de marcapaso: 2850 u. por S/ 46.170 (S/ 16,20 c/u) – contrato firmado. El precio unitario se calcula dividiendo el monto adjudicado de cada ítem por su cantidad. Oferentes en el proceso: 8.",
+   "vence": "2026-01-07",
+   "precios": [
+    {
+     "item": "Hilo de marcapaso",
+     "precio": 16.2,
+     "cantidad": 2850,
+     "trad": {
+      "en": {
+       "item": "Pacing wire"
+      }
+     }
+    }
+   ],
+   "oferentes": 8,
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – AS-SM-48-2023-ESSALUD-INCOR-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-2023-2543-511/contratacion-de-material-medico-suministro-hilo-de-marcapasotorniquete-vascular-varios-para-el-instituto-nacional-cardiovascular-incor"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Pacing wire",
+     "detalle": "Pacing wire: 2850 units for S/ 46,170 (S/ 16.20 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 8."
+    }
+   }
+  }
+ ]
 }
