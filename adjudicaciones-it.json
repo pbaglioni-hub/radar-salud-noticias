@@ -1,6 +1,31 @@
 {
- "actualizado": "2026-12-09",
+ "actualizado": "2026-12-10",
  "adjudicaciones": [
+  {
+   "id": "it-ted-832347-2026-philips-spa",
+   "fecha": "2026-10-19",
+   "ambito": "Veneto",
+   "organismo": "Azienda Ospedale-Università Padova",
+   "procedimiento": "Avviso de adjudicación TED 832347-2026 – Fornitura di angiografo per la UOSD Emodinamica e Cardiologia Interventistica",
+   "objeto": "Angiógrafo para la Unidad de Hemodinamia y Cardiología Intervencionista",
+   "rubro": "cardiovascular",
+   "proveedor": "PHILIPS SPA",
+   "monto": 476798.0,
+   "moneda": "EUR",
+   "detalle": "1 lote adjudicado a este proveedor (nombre de lote tal como figura en el aviso, en italiano): lote único «ID 25A139 Fornitura di angiografo per la UOSD Emodinamica e Cardiologia Interventistica»: 476.798 € (1 oferta recibida). Importe adjudicado según el aviso de resultados publicado en TED (valor total del contrato); la fuente no publica precio unitario.",
+   "vence": null,
+   "oferentes": 1,
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – aviso de adjudicación 832347-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/832347-2026"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Angiography system for the Hemodynamics and Interventional Cardiology Unit",
+     "detalle": "1 lot awarded to this supplier (lot name as published in the notice, in Italian): single lot «ID 25A139 Fornitura di angiografo per la UOSD Emodinamica e Cardiologia Interventistica»: €476,798 (1 bid received). Awarded amount as published in the TED contract award notice (total contract value); the source does not publish a unit price."
+    }
+   }
+  },
   {
    "id": "it-ted-708429-2026-aptiva-medical-srl",
    "fecha": "2026-10-06",
