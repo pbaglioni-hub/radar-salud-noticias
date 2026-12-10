@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09",
+ "actualizado": "2026-12-10",
  "noticias": [
   {
    "id": "anmat-fentanilo-larjan-lote-p16618-dic-2026",
@@ -252,6 +252,29 @@
    }
   },
   {
+   "id": "anmat-consulta-publica-software-dispositivo-medico-dic-2026",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "dispositivos",
+   "fecha": "2026-12-04",
+   "ambito": "Nación",
+   "organismo": "ANMAT",
+   "titulo": "ANMAT abre a consulta pública un proyecto de normativa sobre software como producto médico (SaMD)",
+   "resumen": "ANMAT incorporó a su espacio de \"Proyectos de Normativa para la Opinión Pública\" (opinionpublica.anmat.gob.ar) un nuevo documento en consulta: el proyecto ANMAT-PME-SME 001-00, sobre software considerado producto médico (Software as a Medical Device, SaMD). El organismo invita a los interesados a revisar el documento y enviar comentarios hasta el 14 de diciembre de 2026.",
+   "accion": "Fabricantes e importadores de software médico y dispositivos con software embebido: revisar el proyecto ANMAT-PME-SME 001-00 en opinionpublica.anmat.gob.ar y enviar comentarios antes del 14/12/2026.",
+   "fuente": {
+    "nombre": "ANMAT – Nuevos proyectos de consulta para la opinión pública",
+    "url": "https://www.argentina.gob.ar/noticias/nuevos-proyectos-de-consulta-para-la-opinion-publica-19"
+   },
+   "trad": {
+    "en": {
+     "titulo": "ANMAT opens public consultation on a draft regulation for software as a medical device (SaMD)",
+     "resumen": "ANMAT added a new document for comment to its \"Proyectos de Normativa para la Opinión Pública\" space (opinionpublica.anmat.gob.ar): draft ANMAT-PME-SME 001-00, on software considered a medical device (Software as a Medical Device, SaMD). The agency invites stakeholders to review the document and submit comments until December 14, 2026.",
+     "accion": "Medical software makers and importers of devices with embedded software: review draft ANMAT-PME-SME 001-00 at opinionpublica.anmat.gob.ar and submit comments before 2026-12-14."
+    }
+   }
+  },
+  {
    "id": "anmat-prohibe-hanshi-magnetic-tape-dic-2026",
    "nivel": "rojo",
    "tipo": "prohibicion",
@@ -294,6 +317,29 @@
      "titulo": "ANMAT extends ban on Bioplas BIOEQUIP suction catheters over dirt found inside the catheter",
      "resumen": "Following a technovigilance report that found dirt inside the catheter, ANMAT extended the ban on the use, sale and distribution of BIOEQUIP suction catheters made by Bioplas S.R.L., adding lot 112/25 to the banned lots (89/24, 126/24, 89/25 and 112/25). The measure was published in the Boletín Oficial on December 3, 2026.",
      "accion": "Hospitals, clinics and distributors should check BIOEQUIP suction catheter stock, quarantine lots 89/24, 126/24, 89/25 and 112/25, and report any adverse event to ANMAT Technovigilance."
+    }
+   }
+  },
+  {
+   "id": "anmat-suspende-certificado-vikingo-productos-medicos-dic-2026",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "dispositivos",
+   "fecha": "2026-12-01",
+   "ambito": "Santa Fe",
+   "organismo": "ANMAT",
+   "titulo": "ANMAT suspende el certificado de tránsito interjurisdiccional de productos médicos de la firma VIKINGO (Santa Fe)",
+   "resumen": "Mediante Disposición N° 7640/2026, ANMAT suspendió el certificado para realizar tránsito interjurisdiccional de Productos Médicos y Productos para Diagnóstico de Uso In Vitro de la firma VIKINGO, de Santa Fe. La medida se originó tras detectarse productos médicos falsificados comercializados bajo el nombre de la firma, lo que motivó una nueva inspección: el establecimiento no coincidía con el plano aprobado, el área de almacenamiento de productos médicos presentaba problemas de humedad, el termohigrómetro de monitoreo ambiental estaba fuera de servicio, no había zona de cuarentena para producto no conforme y la firma no pudo acreditar registros de entrada y salida de algunos productos, impidiendo establecer su trazabilidad.",
+   "accion": "Distribuidores y efectores de salud: verificar que los productos médicos y de diagnóstico in vitro de VIKINGO en stock cuenten con trazabilidad verificable; suspender el tránsito interjurisdiccional de la firma hasta nueva disposición de ANMAT.",
+   "fuente": {
+    "nombre": "ANMAT – Suspendió el certificado para realizar tránsito interjurisdiccional de productos de la firma VIKINGO",
+    "url": "https://www.argentina.gob.ar/noticias/anmat-suspendio-el-certificado-para-realizar-transito-interjurisdiccional-de-productos"
+   },
+   "trad": {
+    "en": {
+     "titulo": "ANMAT suspends VIKINGO's (Santa Fe) interjurisdictional transit certificate for medical products",
+     "resumen": "Through Disposición N° 7640/2026, ANMAT suspended the interjurisdictional transit certificate for Medical Products and In Vitro Diagnostic Products of the firm VIKINGO, based in Santa Fe province. The measure followed the detection of counterfeit medical products sold under the firm's name, which triggered a new inspection: the premises did not match the approved floor plan, the medical-product storage area had humidity problems, the ambient-monitoring thermo-hygrometer was out of service, there was no quarantine area for non-compliant product, and the firm could not produce entry and exit records for some products, making traceability impossible to establish.",
+     "accion": "Distributors and health providers: verify that VIKINGO medical and IVD products in stock have verifiable traceability; suspend the firm's interjurisdictional transit until ANMAT issues a new ruling."
     }
    }
   },

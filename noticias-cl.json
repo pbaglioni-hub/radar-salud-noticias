@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09",
+ "actualizado": "2026-12-10",
  "noticias": [
   {
    "id": "cl-minsal-lista-espera-quirurgica-oct-2026",
@@ -113,6 +113,29 @@
      "titulo": "New Hospital del Salvador postpones its opening to Q2 2027",
      "resumen": "Undersecretary Julio Montt said the new Hospital del Salvador, planned for late 2026, will open in the second quarter of 2027. It will have 525 beds and 26 operating rooms; the concession totals 641 beds with the National Geriatrics Institute over about 172,500 m². Equipment testing began on November 10 with about 250 staff.",
      "accion": "Suppliers with equipment or supply contracts for the new Salvador: reschedule deliveries and commissioning for 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-hospital-salvador-posterga-apertura-2027-nov-2026",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "otros",
+   "fecha": "2026-11-30",
+   "ambito": "Metropolitana",
+   "organismo": "Ministerio de Salud / MOP (concesión Hospital del Salvador)",
+   "titulo": "El nuevo Hospital del Salvador posterga su apertura al segundo trimestre de 2027",
+   "resumen": "Tras más de una década de obras, el Gobierno confirmó que el nuevo Hospital del Salvador e Instituto Nacional de Geriatría (concesión del MOP) posterga su apertura al segundo trimestre de 2027, nueva fecha que reemplaza el estreno previsto para 2026. Entre los motivos citados figuran hallazgos arqueológicos durante la construcción, problemas de permisos y demoras asociadas a la pandemia; la subsecretaria de Redes Asistenciales reconoció que surgieron más problemas de los detectados inicialmente. El Gobierno adelantó que aplicará multas al concesionario por los atrasos, aunque el monto aún no está definido.",
+   "accion": "Proveedores de equipamiento médico y servicios para el nuevo Hospital del Salvador: la puesta en marcha y las eventuales licitaciones de equipamiento se postergan hasta el segundo trimestre de 2027.",
+   "fuente": {
+    "nombre": "Emol – Estreno Hospital Salvador se posterga",
+    "url": "https://www.emol.com/noticias/Nacional/2026/11/30/1218559/estreno-hospital-salvador-se-posterga.html"
+   },
+   "trad": {
+    "en": {
+     "titulo": "New Hospital del Salvador postpones its opening to the second quarter of 2027",
+     "resumen": "After more than a decade of construction, the Government confirmed that the new Hospital del Salvador and National Geriatrics Institute (an MOP concession) postpones its opening to the second quarter of 2027, replacing the opening originally planned for 2026. Cited reasons include archaeological findings during construction, permitting problems and pandemic-related delays; the Undersecretary of Care Networks acknowledged more problems arose than initially detected. The Government said it will fine the concessionaire over the delays, though the amount has not yet been set.",
+     "accion": "Medical equipment and service providers for the new Hospital del Salvador: commissioning and any related equipment tenders are postponed until Q2 2027."
     }
    }
   },

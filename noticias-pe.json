@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09",
+ "actualizado": "2026-12-10",
  "noticias": [
   {
    "id": "pe-essalud-almanzor-aguinaga-unidad-cuidados-criticos-dengue-dic-2026",
@@ -67,6 +67,29 @@
      "titulo": "Government guarantees budget for the new Antonio Lorena Hospital in Cusco (487 beds, linear accelerator, 3T MRI)",
      "resumen": "Minsa handed the new Antonio Lorena Hospital (category III-1) to the Cusco Regional Government on November 20, and a supreme decree guarantees its operating budget. It has 487 beds, 36 incubators and 19,141 pieces of equipment, including a linear accelerator, brachytherapy, 13 chemotherapy chairs, a 3-tesla MRI, a 320-slice CT scanner and a mammography unit with tomosynthesis. The source gives no amount.",
      "accion": "Oncology, imaging and supply vendors: commissioning will open purchases of supplies, maintenance and services by the Cusco Regional Government; track them on SEACE."
+    }
+   }
+  },
+  {
+   "id": "pe-sis-fissal-transferencia-diciembre-2026",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "otros",
+   "fecha": "2026-12-05",
+   "ambito": "Nacional",
+   "organismo": "Seguro Integral de Salud (SIS) – FISSAL",
+   "titulo": "El SIS aprueba una transferencia de S/ 8,03 millones del FISSAL para cubrir enfermedades de alto costo en diciembre",
+   "resumen": "Mediante Resolución Jefatural N° 000181-2026-SIS/J, el Seguro Integral de Salud aprobó una transferencia de hasta S/ 8.028.876,00 desde el Fondo Intangible Solidario de Salud (FISSAL, Unidad Ejecutora 002, financiada con Recursos Ordinarios) para el calendario de diciembre de 2026, destinada a unidades ejecutoras detalladas en los Anexos 1 a 3. Los fondos cubren prestaciones de salud (enfermedades de alto costo, enfermedades raras o huérfanas, procedimientos de alto costo) y gastos administrativos para los asegurados del SIS cubiertos por el FISSAL, en el marco de convenios y adendas vigentes.",
+   "accion": "IPRESS y proveedores que atienden enfermedades de alto costo y raras bajo convenios FISSAL: verificar la asignación de diciembre 2026 por unidad ejecutora en los anexos de la resolución.",
+   "fuente": {
+    "nombre": "El Peruano – Resolución Jefatural N° 000181-2026-SIS/J",
+    "url": "https://busquedas.elperuano.pe/dispositivo/NL/2582026-1"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Peru's SIS approves a S/ 8.03 million FISSAL transfer to fund high-cost diseases in December",
+     "resumen": "Through Resolución Jefatural N° 000181-2026-SIS/J, Peru's Seguro Integral de Salud approved a transfer of up to S/ 8,028,876.00 from the Fondo Intangible Solidario de Salud (FISSAL, Executing Unit 002, funded with Recursos Ordinarios) for the December 2026 calendar, to executing units detailed in Annexes 1-3. The funds cover health benefits (high-cost diseases, rare or orphan diseases, high-cost procedures) and administrative expenses for SIS-insured patients covered by FISSAL, under existing agreements and addenda.",
+     "accion": "IPRESS and providers treating high-cost and rare diseases under FISSAL agreements: check the December 2026 allocation by executing unit in the resolution's annexes."
     }
    }
   },
@@ -322,6 +345,29 @@
      "titulo": "DIGEMID alert 137-2026: counterfeit Apronax, Dolo Neurobion and Dioxaflex in Chiclayo drugstores",
      "resumen": "DIGEMID alert 137-2026 warns about lots that do not match those sold by the registration holder: Apronax 550 mg tablets (lots 20702534 and 20302555), Dolo Neurobion NF capsules (lot 2120353), Dolo Neurobion Forte (lots M52725-1, M32936 and 160057901) and Dioxaflex CB Plus softgels. They were found in drugstores in Lagunas, Pomalca and José Leonardo Ortiz (Chiclayo).",
      "accion": "Pharmacies and distributors: check lots before buying and buy only from authorized wholesalers; do not sell products without health registration."
+    }
+   }
+  },
+  {
+   "id": "pe-minsa-nts-guillain-barre-vigilancia-nov-2026",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "otros",
+   "fecha": "2026-11-19",
+   "ambito": "Nacional",
+   "organismo": "MINSA",
+   "titulo": "Minsa aprueba nueva Norma Técnica de Salud para la vigilancia del síndrome de Guillain-Barré y deroga la de 2021",
+   "resumen": "Mediante Resolución Ministerial N° 1020-2026/MINSA (13/11/2026), el Ministerio de Salud aprobó la NTS N° 252-MINSA/CDC-2026, Norma Técnica de Salud para la vigilancia en salud pública del síndrome de Guillain-Barré en el Perú, elaborada por el CDC. La resolución deroga la RM N° 675-2021/MINSA, que aprobaba la norma anterior (NTS N° 175-MINSA/2021/CDC) sobre vigilancia epidemiológica y diagnóstico de laboratorio del síndrome.",
+   "accion": "Establecimientos de salud y laboratorios: adecuar los protocolos de vigilancia y notificación de Guillain-Barré a la NTS N° 252-MINSA/CDC-2026, vigente desde su publicación.",
+   "fuente": {
+    "nombre": "Infobae Perú – El Perú aprueba nueva norma para vigilar casos de síndrome de Guillain-Barré",
+    "url": "https://www.infobae.com/peru/2026/11/19/el-peru-aprueba-nueva-norma-para-vigilar-casos-de-sindrome-de-guillain-barre-minsa-derogo-regulacion-de-2021/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Minsa approves new Health Technical Standard for Guillain-Barré surveillance, repealing the 2021 one",
+     "resumen": "Through Resolución Ministerial N° 1020-2026/MINSA (2026-11-13), Peru's Ministry of Health approved NTS N° 252-MINSA/CDC-2026, the Health Technical Standard for public-health surveillance of Guillain-Barré syndrome in Peru, drafted by the CDC. The resolution repeals RM N° 675-2021/MINSA, which had approved the previous standard (NTS N° 175-MINSA/2021/CDC) on epidemiological surveillance and laboratory diagnosis of the syndrome.",
+     "accion": "Health facilities and laboratories: align Guillain-Barré surveillance and reporting protocols with NTS N° 252-MINSA/CDC-2026, in force since publication."
     }
    }
   },
