@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04",
+ "actualizado": "2026-12-10",
  "adjudicaciones": [
   {
    "id": "ar-fernandez-hemodinamia-1177-26-femani",
@@ -202,6 +202,44 @@
     "en": {
      "objeto": "One multiprogrammable pacemaker",
      "detalle": "Award published in the Buenos Aires City Official Gazette on 04/30/2026: 1 multiprogrammable pacemaker for ARS 2,100,000.00. The notice does not report brand/model or other bids."
+    }
+   }
+  },
+  {
+   "id": "ar-hgnrg-biotronik-marcapasos-420-2026",
+   "fecha": "2026-04-30",
+   "ambito": "Ciudad de Buenos Aires",
+   "organismo": "Hospital General de Niños \"Dr. Ricardo Gutiérrez\" (GCABA)",
+   "procedimiento": "DISFC-2026-190-DGAHGNRG – Contratación Directa N° 420-0340-CDI26 (Expediente N° 15672678/HGNRG/2026)",
+   "objeto": "Adquisición de un (1) marcapasos multiprogramable",
+   "rubro": "cardiovascular",
+   "proveedor": "Biotronik Argentina S.R.L.",
+   "monto": 2100000.0,
+   "moneda": "ARS",
+   "comentario": "Marcapasos multiprogramable para el Hospital General de Niños \"Dr. Ricardo Gutiérrez\".",
+   "detalle": "Adjudicación publicada en el Boletín Oficial de la Ciudad de Buenos Aires N° 7357 del 30/04/2026: renglón único, 1 unidad de marcapasos multiprogramable, por un total de $2.100.000,00. Firmantes: Oscar Pablo Neira (Director Médico) y Gonzalo D. Ponce (Director Adjunto de Gestión Administrativa).",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Marcapasos multiprogramable",
+     "precio": 2100000.0,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "Multiprogrammable pacemaker"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "Boletín Oficial de la Ciudad de Buenos Aires N° 7357 – adjudicación",
+    "url": "https://documentosboletinoficial.buenosaires.gob.ar/publico/ck_LIC-CD-ADJU-MSGC-HGNRG-0340-26-7357.pdf"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Acquisition of one (1) multiprogrammable pacemaker",
+     "comentario": "Multiprogrammable pacemaker for the \"Dr. Ricardo Gutiérrez\" Children's General Hospital.",
+     "detalle": "Award published in the Buenos Aires City Official Gazette No. 7357 of 04/30/2026: single line item, 1 unit of multiprogrammable pacemaker, for a total of ARS 2,100,000.00. Signed by Oscar Pablo Neira (Medical Director) and Gonzalo D. Ponce (Deputy Director of Administrative Management)."
     }
    }
   },
