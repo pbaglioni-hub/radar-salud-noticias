@@ -2,6 +2,82 @@
  "actualizado": "2026-12-10",
  "noticias": [
   {
+   "id": "it-neuromed-ecografo-cardiovascular-ia-2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "imagenes",
+   "fecha": "2026-12-11",
+   "ambito": "Molise",
+   "organismo": "I.R.C.C.S. Neuromed",
+   "titulo": "IRCCS Neuromed licita un ecógrafo cardiovascular multidisciplinario de alta gama con análisis asistido por IA",
+   "resumen": "El IRCCS Neuromed (Molise) convocó, dentro del proyecto \"Italian network of excellence for advanced diagnosis – INNOVA\", la compra de un ecógrafo cardiovascular multidisciplinario de alta gama para diagnóstico 2D, 3D/4D y análisis avanzados asistidos por algoritmos de inteligencia artificial, por 300.000 €.",
+   "accion": "Proveedores de ecocardiógrafos de alta gama: oferta cierra el 14/1/2027.",
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – aviso 862743-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/862743-2026"
+   },
+   "licitaciones": [
+    {
+     "numero": "TED 862743-2026",
+     "objeto": "Ecógrafo cardiovascular multidisciplinario de alta gama, diagnóstico 2D/3D/4D con análisis asistido por IA",
+     "apertura": "2027-01-14",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "300.000,00 €",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "High-end multidisciplinary cardiovascular ultrasound system, 2D/3D/4D diagnostics with AI-assisted analysis"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "IRCCS Neuromed tenders a high-end multidisciplinary cardiovascular ultrasound system with AI-assisted analysis",
+     "resumen": "IRCCS Neuromed (Molise), under the \"Italian network of excellence for advanced diagnosis – INNOVA\" project, launched a tender for a high-end multidisciplinary cardiovascular ultrasound system for 2D, 3D/4D diagnostics and AI-assisted advanced analysis, worth €300,000.",
+     "accion": "High-end echocardiography suppliers: bids close 14/1/2027."
+    }
+   }
+  },
+  {
+   "id": "it-asl-asti-tomografo-simulador-radioterapia-2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "imagenes",
+   "fecha": "2026-12-07",
+   "ambito": "Piemonte",
+   "organismo": "Azienda Sanitaria Locale ASTI (ASL AT)",
+   "titulo": "ASL de Asti licita en alquiler un tomógrafo computarizado simulador para radioterapia del hospital Cardinal Massaia",
+   "resumen": "La ASL AT de Asti convocó el alquiler \"llave en mano\" de un tomógrafo computarizado simulador para la unidad de Radioterapia y Radiología del P.O. Cardinal Massaia de Asti, por 1.354.920 €. El aviso reemplaza/extiende un llamado anterior por el mismo objeto y proveedor (TED 804046-2026, cuyo plazo cerraba el 9/12/2026).",
+   "accion": "Proveedores de tomógrafos simuladores de radioterapia: oferta cierra el 11/1/2027.",
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – aviso 847055-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/847055-2026"
+   },
+   "licitaciones": [
+    {
+     "numero": "TED 847055-2026",
+     "objeto": "Tomógrafo computarizado simulador para radioterapia, en alquiler llave en mano",
+     "apertura": "2027-01-11",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "1.354.920,00 €",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "Turnkey-lease CT simulator scanner for radiotherapy"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "ASL Asti tenders a turnkey-lease CT simulator for radiotherapy at Cardinal Massaia hospital",
+     "resumen": "ASL AT (Asti) launched a turnkey-lease tender for a CT simulator scanner for the Radiotherapy and Radiology unit of Cardinal Massaia hospital in Asti, worth €1,354,920. The notice replaces/extends an earlier call for the same item (TED 804046-2026, whose deadline was 9/12/2026).",
+     "accion": "Radiotherapy CT simulator suppliers: bids close 11/1/2027."
+    }
+   }
+  },
+  {
    "id": "it-san-benedetto-ospedale-comunita-19-letti-dic-2026",
    "nivel": "verde",
    "tipo": "otro",
@@ -21,6 +97,44 @@
      "titulo": "San Benedetto del Tronto opens its 19-bed Community Hospital, partly funded by the NRRP",
      "resumen": "AST Ascoli Piceno opened on 4/12/2026 the Ospedale di Comunità in San Benedetto del Tronto: 19 beds over 925 m² (seven double and five single rooms, with oxygen and suction), an investment of about €2.7 million, of which €2 million from the PNRR. It will have six nurses and six social-health workers; half the beds will serve Madonna del Soccorso hospital to ease emergency-department crowding and host post-acute patients. First patients are expected in January 2027.",
      "accion": "Intermediate-care equipment suppliers in Marche: new facility operating from January 2027."
+    }
+   }
+  },
+  {
+   "id": "it-gom-reggio-calabria-contenedores-esterilizacion-2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cirugia",
+   "fecha": "2026-12-04",
+   "ambito": "Calabria",
+   "organismo": "Grande Ospedale Metropolitano Bianchi Melacrino Morelli (Reggio Calabria)",
+   "titulo": "GOM de Reggio Calabria licita contenedores de esterilización a vapor por 1,58 millones de euros",
+   "resumen": "El Grande Ospedale Metropolitano Bianchi Melacrino Morelli de Reggio Calabria convocó el suministro de contenedores de esterilización a vapor para instrumental quirúrgico, por 1.584.000 €.",
+   "accion": "Proveedores de contenedores de esterilización: oferta cierra el 15/1/2027.",
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – aviso 844837-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/844837-2026"
+   },
+   "licitaciones": [
+    {
+     "numero": "TED 844837-2026",
+     "objeto": "Contenedores de esterilización a vapor para instrumental quirúrgico",
+     "apertura": "2027-01-15",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "1.584.000,00 €",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Steam sterilization containers for surgical instruments"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "GOM Reggio Calabria tenders steam sterilization containers worth €1.58 million",
+     "resumen": "Grande Ospedale Metropolitano Bianchi Melacrino Morelli (Reggio Calabria) launched a tender for steam sterilization containers for surgical instruments, worth €1,584,000.",
+     "accion": "Sterilization container suppliers: bids close 15/1/2027."
     }
    }
   },
@@ -94,6 +208,42 @@
    }
   },
   {
+   "id": "it-umbria1-biopsia-mamaria-estereotactica-2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "imagenes",
+   "fecha": "2026-12-03",
+   "ambito": "Umbria",
+   "organismo": "Azienda USL Umbria 1",
+   "titulo": "USL Umbria 1 licita dos sistemas de biopsia mamaria guiada por estereotaxia para Senología",
+   "resumen": "La Azienda USL Umbria 1 convocó un procedimiento restringido telemático para el suministro en service de 2 sistemas de biopsia mamaria con guía estereotáctica, con el material de consumo dedicado, para el servicio de Senología de los policlínicos de Piazzale Europa y P.O. Gubbio-Gualdo Tadino, por 843.370 €. La fuente no da fecha de cierre de ofertas.",
+   "accion": "Proveedores de sistemas de biopsia mamaria estereotáctica: seguir el proceso restringido.",
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – aviso 842120-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/842120-2026"
+   },
+   "licitaciones": [
+    {
+     "numero": "TED 842120-2026",
+     "objeto": "Sistemas de biopsia mamaria con guía estereotáctica, en service, con material de consumo",
+     "monto": "843.370,00 €",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "Stereotactic-guided breast biopsy systems, managed service, with consumables"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "USL Umbria 1 tenders two stereotactic-guided breast biopsy systems for its Senology service",
+     "resumen": "Azienda USL Umbria 1 launched a restricted electronic procedure for a managed-service supply of 2 stereotactic-guided breast biopsy systems, with dedicated consumables, for the Senology service at the Piazzale Europa and Gubbio-Gualdo Tadino outpatient clinics, worth €843,370. The source gives no bid-closing date.",
+     "accion": "Stereotactic breast biopsy system suppliers: follow the restricted procedure."
+    }
+   }
+  },
+  {
    "id": "it-ospedale-comunita-mombaroccio-dic-2026",
    "nivel": "verde",
    "tipo": "otro",
@@ -113,6 +263,158 @@
      "titulo": "Mombaroccio Community Hospital opens (15 beds, €4.8M from the PNRR)",
      "resumen": "AST Pesaro Urbino opened the new Mombaroccio Community Hospital on December 2: 15 beds, 756 m², a rehabilitation gym and telemedicine equipment for teleconsultations, funded with €4.8 million from the PNRR (€840,000 from the Region). It will take protected hospital discharges and low-intensity patients referred from the emergency room.",
      "accion": "Bed, rehabilitation and telemedicine suppliers: PNRR community hospitals are opening across Italy and generate equipment and maintenance purchases by the ASL/AST."
+    }
+   }
+  },
+  {
+   "id": "it-sette-laghi-robots-cirugia-mini-invasiva-2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cirugia",
+   "fecha": "2026-11-30",
+   "ambito": "Lombardia",
+   "organismo": "ASST dei Sette Laghi",
+   "titulo": "ASST dei Sette Laghi licita dos sistemas robóticos de cirugía mini-invasiva de última generación por 16,1 millones de euros",
+   "resumen": "La ASST dei Sette Laghi convocó el suministro de 2 sistemas robóticos de última generación para cirugía mini-invasiva de acceso único (single-port), con el material de consumo correspondiente, por 16.109.491,20 €.",
+   "accion": "Proveedores de plataformas robóticas quirúrgicas: oferta cierra el 28/12/2026.",
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – aviso 829809-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/829809-2026"
+   },
+   "licitaciones": [
+    {
+     "numero": "TED 829809-2026",
+     "objeto": "Sistemas robóticos de última generación para cirugía mini-invasiva de acceso único (single-port), con material de consumo",
+     "apertura": "2026-12-28",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "16.109.491,20 €",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Latest-generation single-port minimally invasive surgical robotic systems, with related consumables"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "ASST dei Sette Laghi tenders two latest-generation single-port surgical robots worth €16.1 million",
+     "resumen": "ASST dei Sette Laghi launched a tender for 2 latest-generation robotic systems for single-port minimally invasive surgery, with related consumables, worth €16,109,491.20.",
+     "accion": "Surgical robotic platform suppliers: bids close 28/12/2026."
+    }
+   }
+  },
+  {
+   "id": "it-asp-reggio-calabria-tomografo-rm-2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "imagenes",
+   "fecha": "2026-11-24",
+   "ambito": "Calabria",
+   "organismo": "Azienda Sanitaria Provinciale di Reggio Calabria",
+   "titulo": "ASP de Reggio Calabria licita un tomógrafo de resonancia magnética con accesorios y servicios conexos",
+   "resumen": "La Azienda Sanitaria Provinciale di Reggio Calabria convocó la provisión de un tomógrafo de resonancia magnética completo con accesorios y servicios conexos, por 799.077,48 €.",
+   "accion": "Proveedores de resonadores magnéticos: oferta cierra el 23/12/2026.",
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – aviso 816567-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/816567-2026"
+   },
+   "licitaciones": [
+    {
+     "numero": "TED 816567-2026",
+     "objeto": "Tomógrafo de resonancia magnética completo con accesorios y servicios conexos",
+     "apertura": "2026-12-23",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "799.077,48 €",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "Complete magnetic resonance imaging system with accessories and related services"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "ASP Reggio Calabria tenders a magnetic resonance imaging scanner with accessories and related services",
+     "resumen": "Azienda Sanitaria Provinciale di Reggio Calabria launched a tender for a complete MRI system with accessories and related services, worth €799,077.48.",
+     "accion": "MRI suppliers: bids close 23/12/2026."
+    }
+   }
+  },
+  {
+   "id": "it-asl-umbria2-tomografo-norcia-2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "imagenes",
+   "fecha": "2026-11-23",
+   "ambito": "Umbria",
+   "organismo": "Azienda Unità Sanitaria Locale Umbria n. 2",
+   "titulo": "ASU Umbria 2 licita un tomógrafo axial computarizado para el hospital de Norcia",
+   "resumen": "La Azienda Unità Sanitaria Locale Umbria n. 2 convocó un procedimiento abierto para la provisión de un tomógrafo axial computarizado destinado a la estructura de Radiología del hospital de Norcia, por 450.000 €.",
+   "accion": "Proveedores de tomógrafos: oferta cierra el 11/1/2027.",
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – aviso 813762-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/813762-2026"
+   },
+   "licitaciones": [
+    {
+     "numero": "TED 813762-2026",
+     "objeto": "Tomógrafo axial computarizado",
+     "apertura": "2027-01-11",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "450.000,00 €",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "Computed axial tomography scanner"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "ASU Umbria 2 tenders a CT scanner for Norcia hospital",
+     "resumen": "Azienda Unità Sanitaria Locale Umbria n. 2 launched an open procedure for a computed tomography scanner for the Radiology unit of Norcia hospital, worth €450,000.",
+     "accion": "CT scanner suppliers: bids close 11/1/2027."
+    }
+   }
+  },
+  {
+   "id": "it-asl-roma6-sistemas-ris-pacs-2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "imagenes",
+   "fecha": "2026-11-20",
+   "ambito": "Lazio",
+   "organismo": "ASL Roma 6",
+   "titulo": "ASL Roma 6 licita sistemas RIS-PACS por 9,1 millones de euros",
+   "resumen": "La ASL Roma 6 convocó el suministro de sistemas RIS-PACS (gestión y archivo de imágenes radiológicas) por 9.102.510 €.",
+   "accion": "Proveedores de sistemas RIS-PACS: oferta cierra el 18/12/2026.",
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – aviso 807684-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/807684-2026"
+   },
+   "licitaciones": [
+    {
+     "numero": "TED 807684-2026",
+     "objeto": "Sistemas RIS-PACS de gestión y archivo de imágenes radiológicas",
+     "apertura": "2026-12-18",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "9.102.510,00 €",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "RIS-PACS radiology image management and archiving systems"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "ASL Roma 6 tenders RIS-PACS systems worth €9.1 million",
+     "resumen": "ASL Roma 6 launched a tender for RIS-PACS (radiology image management and archiving) systems worth €9,102,510.",
+     "accion": "RIS-PACS system suppliers: bids close 18/12/2026."
     }
    }
   },
@@ -168,6 +470,133 @@
      "resumen": "The Grande Ospedale Metropolitano \"Bianchi Melacrino Morelli\" of Reggio Calabria published on TED (notice 790631-2026, 13/11/2026) a three-year consignment supply procedure for leadless pacemakers with their introducers for the Cardiology unit. It has 2 lots of €1,710,000 each: lot 1 \"Pacemaker Micra\" and lot 2 \"Pacemaker Aveir\" (total value €3,420,000, 36 months). Bid deadline: 4/1/2027 at 12:00.",
      "accion": "Leadless pacemaker manufacturers and distributors: the deadline is 4/1/2027; review the tender documents on the hospital platform.",
      "comentario": "Two product-named lots (Micra and Aveir) of equal value suggest the hospital wants to keep both leadless platforms in parallel for three years."
+    }
+   }
+  },
+  {
+   "id": "it-ausl-romagna-sistemas-diseccion-aspiracion-2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cirugia",
+   "fecha": "2026-11-13",
+   "ambito": "Emilia-Romagna",
+   "organismo": "AUSL della Romagna",
+   "titulo": "AUSL della Romagna licita sistemas de disección y aspiración quirúrgica para Neurocirugía y Cirugía General por 3,5 millones de euros",
+   "resumen": "AUSL della Romagna convocó un procedimiento abierto con dos lotes: sistemas completos de disección y aspiración quirúrgica para las Unidades de Neurocirugía (ámbito de Cesena, 2.509.500,01 €) y para Cirugía General (ámbitos de Forlì y Rímini, 1.021.649,99 €).",
+   "accion": "Proveedores de sistemas de disección/aspiración quirúrgica: oferta cierra el 17/12/2026 en ambos lotes.",
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – aviso 789649-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/789649-2026"
+   },
+   "licitaciones": [
+    {
+     "numero": "Lotto 1 (TED 789649-2026)",
+     "objeto": "Sistemas completos de disección y aspiración quirúrgica para Neurocirugía (Cesena)",
+     "apertura": "2026-12-17",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "2.509.500,01 €",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Complete surgical dissection and aspiration systems for Neurosurgery (Cesena)"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 2 (TED 789649-2026)",
+     "objeto": "Sistemas completos de disección y aspiración quirúrgica para Cirugía General (Forlì y Rímini)",
+     "apertura": "2026-12-17",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "1.021.649,99 €",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Complete surgical dissection and aspiration systems for General Surgery (Forlì and Rimini)"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "AUSL della Romagna tenders surgical dissection and aspiration systems for Neurosurgery and General Surgery worth €3.5 million",
+     "resumen": "AUSL della Romagna launched an open procedure with two lots: complete surgical dissection and aspiration systems for the Neurosurgery units (Cesena area, €2,509,500.01) and for General Surgery (Forlì and Rimini areas, €1,021,649.99).",
+     "accion": "Surgical dissection/aspiration system suppliers: bids close 17/12/2026 for both lots."
+    }
+   }
+  },
+  {
+   "id": "it-bari-rmn-3-tesla-pos-puglia-2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "imagenes",
+   "fecha": "2026-11-13",
+   "ambito": "Puglia",
+   "organismo": "Università degli Studi di Bari",
+   "titulo": "Universidad de Bari licita un resonador magnético de 3 Teslas por 3,3 millones de euros, financiado con fondos POS",
+   "resumen": "La Universidad de Bari convocó una licitación europea para el suministro, instalación y puesta en marcha de un sistema avanzado de resonancia magnética de 3 Teslas, para el proyecto LSH-Puglia financiado con fondos POS (FSC 2014-2020, Trayectoria 4 Acción 4.1), por 3.279.220,14 €.",
+   "accion": "Proveedores de resonadores magnéticos: oferta cierra el 21/12/2026.",
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – aviso 790821-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/790821-2026"
+   },
+   "licitaciones": [
+    {
+     "numero": "TED 790821-2026",
+     "objeto": "Sistema avanzado de resonancia magnética (RMN) de 3 Teslas",
+     "apertura": "2026-12-21",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "3.279.220,14 €",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "Advanced 3 Tesla magnetic resonance imaging (MRI) system"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "University of Bari tenders a 3 Tesla MRI scanner worth €3.3 million, funded by POS funds",
+     "resumen": "The University of Bari launched a European tender for the supply, installation and commissioning of an advanced 3 Tesla MRI system, for the POS-funded LSH-Puglia project (FSC 2014-2020, Trajectory 4 Action 4.1), worth €3,279,220.14.",
+     "accion": "MRI suppliers: bids close 21/12/2026."
+    }
+   }
+  },
+  {
+   "id": "it-asl-pescara-motores-quirurgicos-ortopedicos-2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "traumatologia",
+   "fecha": "2026-11-13",
+   "ambito": "Abruzzo",
+   "organismo": "ASL 3 – Pescara",
+   "titulo": "ASL de Pescara licita un acuerdo marco de motores quirúrgicos a batería y eléctricos para ortopedia",
+   "resumen": "La ASL 3 de Pescara convocó un acuerdo marco para la provisión de motores quirúrgicos a batería y eléctricos de uso ortopédico, por 596.250 €.",
+   "accion": "Proveedores de instrumental motorizado de ortopedia: oferta cierra el 17/12/2026.",
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – aviso 790839-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/790839-2026"
+   },
+   "licitaciones": [
+    {
+     "numero": "TED 790839-2026",
+     "objeto": "Motores quirúrgicos a batería y eléctricos de uso ortopédico (acuerdo marco)",
+     "apertura": "2026-12-17",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "596.250,00 €",
+     "rubro": "traumatologia",
+     "trad": {
+      "en": {
+       "objeto": "Battery-powered and electric orthopedic surgical motors (framework agreement)"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "ASL Pescara tenders a framework agreement for battery-powered and electric orthopedic surgical motors",
+     "resumen": "ASL 3 Pescara launched a framework-agreement tender for battery-powered and electric orthopedic surgical motors, worth €596,250.",
+     "accion": "Orthopedic motorized instrument suppliers: bids close 17/12/2026."
     }
    }
   },
@@ -304,6 +733,108 @@
      "titulo": "Lombardy tenders €62M for vascular access devices (PICC, midline, ports): ARIA, 27 lots, bids due 21/12",
      "resumen": "ARIA, the Lombardy central purchasing body, published on TED (notice 782912-2026, 11/11/2026) tender ARIA_2026_005 for cardiocirculatory medical devices (CND C0101 and C0102): midlines, long peripheral catheters, PICCs, totally implantable venous access devices (TIVAD) and accessories. It has 27 lots worth €62,006,502.70. Bid deadline: 21/12/2026 at 16:00.",
      "accion": "Vascular access manufacturers: the deadline is 21/12/2026; review the tender documents on ARIA's Sintel platform."
+    }
+   }
+  },
+  {
+   "id": "it-ausl-bologna-ecotomografo-neurocirugia-2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "imagenes",
+   "fecha": "2026-11-09",
+   "ambito": "Emilia-Romagna",
+   "organismo": "AUSL di Bologna",
+   "titulo": "AUSL de Bolonia licita un ecotomógrafo intraoperatorio para neurocirugía pediátrica del IRCCS Istituto delle Scienze Neurologiche",
+   "resumen": "La AUSL de Bolonia convocó un procedimiento abierto para la provisión de un ecotomógrafo intraoperatorio destinado a la Neurocirugía Pediátrica del IRCCS Istituto delle Scienze Neurologiche, por 242.242 €.",
+   "accion": "Proveedores de ecógrafos intraoperatorios: oferta cierra el 16/12/2026.",
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – aviso 778226-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/778226-2026"
+   },
+   "licitaciones": [
+    {
+     "numero": "TED 778226-2026",
+     "objeto": "Ecotomógrafo intraoperatorio para neurocirugía pediátrica",
+     "apertura": "2026-12-16",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "242.242,00 €",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "Intraoperative ultrasound scanner for pediatric neurosurgery"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "AUSL Bologna tenders an intraoperative ultrasound scanner for pediatric neurosurgery at IRCCS Istituto delle Scienze Neurologiche",
+     "resumen": "AUSL Bologna launched an open procedure for an intraoperative ultrasound scanner for the Pediatric Neurosurgery unit of IRCCS Istituto delle Scienze Neurologiche, worth €242,242.",
+     "accion": "Intraoperative ultrasound suppliers: bids close 16/12/2026."
+    }
+   }
+  },
+  {
+   "id": "it-estar-toscana-mamografos-2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "imagenes",
+   "fecha": "2026-11-05",
+   "ambito": "Toscana",
+   "organismo": "ESTAR – Ente di Supporto Tecnico Amministrativo Regionale (Toscana)",
+   "titulo": "ESTAR (Toscana) licita mamógrafos digitales con tomosíntesis 3D por casi 37 millones de euros",
+   "resumen": "ESTAR convocó un procedimiento abierto para la compra y el alquiler operativo de mamógrafos digitales para los centros de salud de la Región Toscana (acuerdo marco, CUI 2025-022-0009): Lote 1, mamógrafos Dual Energy con módulo de tomosíntesis (3D) y biopsia estereotáctica (23.521.800 €); Lote 2, mamógrafos con módulo de tomosíntesis (3D) (12.144.839 €); Lote 3, mamógrafos con tomosíntesis (3D) para instalación en unidad móvil de cribado (1.423.471,50 €). Vigencia de 1.460 días (4 años) por lote.",
+   "accion": "Proveedores de mamógrafos digitales: oferta cierra el 15/12/2026 en los tres lotes.",
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – aviso 769793-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/769793-2026"
+   },
+   "licitaciones": [
+    {
+     "numero": "Lotto 1 (TED 769793-2026)",
+     "objeto": "Mamógrafos digitales Dual Energy con módulo de tomosíntesis (3D), módulo de biopsia estereotáctica y consola de adquisición dedicada",
+     "apertura": "2026-12-15",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "23.521.800,00 €",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "Dual Energy digital mammography units with tomosynthesis (3D) module, stereotactic biopsy module and dedicated acquisition console"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 2 (TED 769793-2026)",
+     "objeto": "Mamógrafos digitales con módulo de tomosíntesis (3D) y consola de adquisición dedicada",
+     "apertura": "2026-12-15",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "12.144.839,00 €",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "Digital mammography units with tomosynthesis (3D) module and dedicated acquisition console"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 3 (TED 769793-2026)",
+     "objeto": "Mamógrafos digitales con tomosíntesis (3D) y detector digital directo flat panel, para unidad móvil de cribado",
+     "apertura": "2026-12-15",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "1.423.471,50 €",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "Digital mammography units with tomosynthesis (3D) and direct flat-panel detector, for mobile screening unit"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "ESTAR (Tuscany) tenders digital mammography units with 3D tomosynthesis worth nearly €37 million",
+     "resumen": "ESTAR launched an open procedure for the purchase and operating lease of digital mammography units for Tuscany Region health facilities (framework agreement, CUI 2025-022-0009): Lot 1, Dual Energy units with tomosynthesis (3D) module and stereotactic biopsy (€23,521,800); Lot 2, units with tomosynthesis (3D) module (€12,144,839); Lot 3, units with tomosynthesis (3D) for a mobile screening unit (€1,423,471.50). 1,460-day (4-year) term per lot.",
+     "accion": "Digital mammography suppliers: bids close 15/12/2026 for all three lots."
     }
    }
   },

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07",
+ "actualizado": "2026-12-11",
  "adjudicaciones": [
   {
    "id": "cl-hlh-1057544-351-lp26-medtronic",
@@ -954,6 +954,42 @@
    ]
   },
   {
+   "id": "cl-sotero-1057501-746-lp25-articulos-medicina",
+   "fecha": "2026-01-12",
+   "ambito": "Región Metropolitana de Santiago",
+   "organismo": "Complejo Asistencial Dr. Sótero del Río",
+   "procedimiento": "Licitación Pública 1057501-746-LP25",
+   "objeto": "Válvula cardíaca pulmonar humana (código 21-460-500-007-00), convenio de suministro",
+   "rubro": "cardiovascular",
+   "proveedor": "Artículos, Equipos y Productos para la Medicina, Laboratorios y la Industria (nombre truncado por la fuente)",
+   "monto": 285000000,
+   "moneda": "CLP",
+   "detalle": "10 unidades de válvula cardíaca pulmonar humana a $28.500.000 unitario = $285.000.000 total. Participaron 2 empresas. Publicación: 12-01-2026; cierre de ofertas: 02-02-2026. La fuente no publica la fecha exacta del acto de adjudicación; se usa la fecha de publicación.",
+   "vence": null,
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público) / Mercado Público",
+    "url": "https://www.todolicitaciones.cl/licitacion/1057501-746-LP25/convenio-de-valvula-cardiaca-pulmonar-humana"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Human pulmonary heart valve (code 21-460-500-007-00), supply agreement",
+     "detalle": "10 units of human pulmonary heart valve at $28,500,000 CLP each = $285,000,000 CLP total. 2 companies bid. Published: 01/12/2026; bid closing: 02/02/2026. The source does not publish the exact award date; the publication date is used instead."
+    }
+   },
+   "precios": [
+    {
+     "item": "Válvula cardíaca pulmonar humana",
+     "precio": 28500000,
+     "cantidad": 10,
+     "trad": {
+      "en": {
+       "item": "Human pulmonary heart valve"
+      }
+     }
+    }
+   ]
+  },
+  {
    "id": "cl-hjnc-1075963-91-lr25-sandoz",
    "fecha": "2025-10-07",
    "ambito": "Región de Arica y Parinacota",
@@ -1168,6 +1204,42 @@
      "detalle": "Total estimated tender value: $73,000,000 CLP. The reported amount is the sum of 10 purchase orders issued. Confirmed line items (no unit price given): Y-shaped (DLP) coronary perfusion adaptor 10004 Sarns 7263, 420 units; aortic punch 4.5 mm, 900 units; intracoronary shunt 2.0 mm, 90 units; intracoronary shunt 2.5 mm, 90 units; intracoronary shunt 1.5 mm, 90 units. Single bidder, single awardee."
     }
    }
+  },
+  {
+   "id": "cl-hcm-1057402-53-le25-arquimed",
+   "fecha": "2025-03-18",
+   "ambito": "Región de Magallanes y de la Antártica Chilena",
+   "organismo": "Hospital Clínico de Magallanes Dr. Lautaro Navarro Avaria",
+   "procedimiento": "Licitación Pública 1057402-53-LE25",
+   "objeto": "Válvula biológica aórtica cardíaca (prótesis) con stent y pericardio de bovino, tamaños 19 a 29 mm, para contrato de suministro HCM 2025-2026",
+   "rubro": "cardiovascular",
+   "proveedor": "Importadora y Distribuidora Arquimed Ltda.",
+   "monto": 55080000,
+   "moneda": "CLP",
+   "detalle": "34 unidades de válvula biológica aórtica cardíaca (prótesis) a $1.620.000 unitario = $55.080.000 total. Participaron 4 empresas. Publicación de la licitación: 18-03-2025; cierre de ofertas: 28-03-2025. La fuente (mirror de Mercado Público) no publica la fecha exacta del acto de adjudicación, solo el estado 'Adjudicada'; se usa la fecha de publicación de la licitación.",
+   "vence": null,
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público) / Mercado Público",
+    "url": "https://www.todolicitaciones.cl/licitacion/1057402-53-LE25/valvula-aortica-cardiaca-protesis-hcm-2025-2026"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Bovine pericardium aortic biological heart valve (stented prosthesis), sizes 19 to 29 mm, for the HCM 2025-2026 supply contract",
+     "detalle": "34 units of bovine pericardium aortic biological heart valve prosthesis at $1,620,000 CLP each = $55,080,000 CLP total. 4 companies bid. Tender published: 03/18/2025; bid closing: 03/28/2025. The source (a Mercado Público mirror) does not publish the exact award date, only the 'Awarded' status; the tender publication date is used instead."
+    }
+   },
+   "precios": [
+    {
+     "item": "Válvula biológica aórtica cardíaca (prótesis)",
+     "precio": 1620000,
+     "cantidad": 34,
+     "trad": {
+      "en": {
+       "item": "Bovine pericardium aortic biological heart valve prosthesis"
+      }
+     }
+    }
+   ]
   }
  ]
 }

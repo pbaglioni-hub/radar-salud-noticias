@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10",
+ "actualizado": "2026-12-11",
  "adjudicaciones": [
   {
    "id": "mx-imss-philips-angiografos-nov2026",
@@ -190,6 +190,30 @@
     "es": {
      "objeto": "Servicio integral de extracción de electrodos de marcapasos, incluyendo estiletes, vainas dilatadoras y lazos (snares)",
      "detalle": "Contrato abierto: mínimo MXN 720,725.00 + IVA, máximo MXN 1,364,426.00 + MXN 218,308.16 de IVA (MXN 1,582,734.16 total). Vigente del 3 de julio al 30 de septiembre de 2026 según la cláusula principal; un anexo indica el 30 de junio de 2026."
+    }
+   }
+  },
+  {
+   "id": "mx-imss-sonora-endomedica-marcapasos-electrodos-jul2026",
+   "fecha": "2026-07-23",
+   "ambito": "nacional",
+   "organismo": "IMSS - UMAE Hospital de Especialidades No. 2 \"Lic. Luis Donaldo Colosio Murrieta\", Centro Medico Nacional del Noroeste (Ciudad Obregon, Sonora)",
+   "procedimiento": "Contrato abierto 050GYR037N08026-119-00 (AA-50-GYR-050GYR037-N-80-2026) - Servicio Medico Integral para Extraccion de Electrodos de Marcapasos",
+   "objeto": "Integrated medical service for pacemaker lead extraction",
+   "rubro": "cardiovascular",
+   "proveedor": "Endomedica, S.A. de C.V.",
+   "monto": 1582734.16,
+   "moneda": "MXN",
+   "detalle": "Minimum amount $720,725.00 MXN plus tax ($115,316.00); maximum amount $1,364,426.00 MXN plus tax ($218,308.16), maximum total with tax $1,582,734.16 MXN. Fixed unit prices per Annex 4 (economic proposal), not legible in the published PDF (table not OCR-extractable).",
+   "vence": "2026-09-30",
+   "fuente": {
+    "nombre": "IMSS - repositorio de obligaciones de transparencia (reposipot.imss.gob.mx)",
+    "url": "https://reposipot.imss.gob.mx/OOAD/UMAE/UMAE2-SONORA/2026/050GYR037N08026-0119-00%20FINAT%20SEIA26EO10190057.pdf"
+   },
+   "trad": {
+    "es": {
+     "objeto": "Servicio médico integral para extracción de electrodos de marcapasos",
+     "detalle": "Monto mínimo $720.725,00 MXN más impuestos ($115.316,00); monto máximo $1.364.426,00 MXN más impuestos ($218.308,16), total máximo con impuestos $1.582.734,16 MXN. Precios unitarios fijos según Anexo 4 (propuesta económica), no legibles en el PDF publicado (tabla no extraíble por OCR)."
     }
    }
   },
@@ -574,6 +598,30 @@
     "es": {
      "objeto": "Servicio médico integral para hemodinamia y radiología intervencionista (procedimientos de cateterismo diagnóstico y terapéutico más insumos asociados: balones recubiertos, balón de contrapulsación, stents medicados, catéteres de extracción de trombos e imagen, electrodos de marcapaso), del 16 de febrero al 30 de abril de 2026",
      "detalle": "Acta de fallo fechada el 23 de enero de 2026 (contrato 050GYR012N02626-025-00), único licitante, vigencia del 16 de febrero al 30 de abril de 2026. Los precios cubren procedimientos diagnósticos/terapéuticos y una larga lista de insumos de cateterismo; aquí se incluye una muestra representativa de 13 partidas con precio. Montos antes de IVA (16%)."
+    }
+   }
+  },
+  {
+   "id": "mx-imss-oaxaca-vitalmex-pmi-ene2026",
+   "fecha": "2026-01-21",
+   "ambito": "estatal",
+   "organismo": "IMSS - Hospital General de Zona No. 1 (Oaxaca)",
+   "procedimiento": "Licitacion Publica Nacional LA-50-GYR-050GYR013-N-20-2026 (ComprasMX) - contrato 050GYR013N02026-002-00",
+   "objeto": "Comprehensive supply service for minimally invasive procedures (hemodynamics / interventional cardiology), period January 1 to June 30, 2026",
+   "rubro": "cardiovascular",
+   "proveedor": "Vitalmex Internacional, S.A. de C.V. (joint venture with MK Humana, S.A. de C.V. and Medical Scope, S.A. de C.V.)",
+   "monto": 5714580.0,
+   "moneda": "MXN",
+   "detalle": "Minimum amount $2,401,033.71 MXN before tax; maximum exercisable amount $5,714,580.00 MXN before tax. Fixed unit price per Annex 1 (technical specifications), not broken down by item in the published PDF.",
+   "vence": "2026-06-30",
+   "fuente": {
+    "nombre": "IMSS - repositorio de obligaciones de transparencia (reposipot.imss.gob.mx)",
+    "url": "https://reposipot.imss.gob.mx/OOAD/OAXACA/ADQUISICIONES%202026/CONTRATOS%20Y%20CONVENIOS/1ER%20TRIMESTRE/050GYR013N02026-002-00%20VITALMEX%20INTERNACIONAL%20PART.%20CONJ.%20MK%20HUMANA%20Y%20MEDICAL%20SCOPE.pdf"
+   },
+   "trad": {
+    "es": {
+     "objeto": "Servicio integral de suministro para procedimientos de mínima invasión (hemodinamia/cardiología intervencionista), periodo 01 enero al 30 junio 2026",
+     "detalle": "Monto mínimo $2.401.033,71 MXN antes de impuestos; monto máximo susceptible de ejercerse $5.714.580,00 MXN antes de impuestos. Precio unitario fijo según Anexo 1 (características técnicas), no desglosado por ítem en el PDF publicado."
     }
    }
   },

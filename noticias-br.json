@@ -94,6 +94,29 @@
    }
   },
   {
+   "id": "br-anvisa-rf-medical-surgical-line-dic2026",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "dispositivos",
+   "fecha": "2026-12-07",
+   "ambito": "Nacional",
+   "organismo": "ANVISA",
+   "titulo": "ANVISA suspends eight imported RF Medical devices sold by Surgical Line over GMP non-compliance",
+   "resumen": "Through Resolution RE No. 4.742/2026, published in the Official Gazette (DOU), ANVISA suspended the import, distribution, marketing and use of eight medical devices made by South Korea's RF Medical Co., Ltd. and sold in Brazil by Surgical Line - Comercio de Produtos Hospitalares Ltda. (CNPJ 07.330.175/0001-06), covering lots manufactured since 2026-08-27: the VeinClear multipolar radiofrequency endovenous ablation catheter, biopsy cannulas, type A and type I cannulated introducers, VP and VPT cannula kits, a radiofrequency ablation system and the V-Guide device. The measure followed an inspection that found non-compliance with Good Manufacturing Practices (GMP), leading to the cancellation of the manufacturer's GMP certificate.",
+   "accion": "Distributors and hospitals using RF Medical / Surgical Line devices (VeinClear, cannulas, introducers, ablation system, V-Guide): halt use and distribution of lots made since 2026-08-27 and check inventory.",
+   "fuente": {
+    "nombre": "Sincofarma SP - Dispositivos medicos importados sao suspensos pela Anvisa",
+    "url": "https://sincofarmasp.com.br/2026/12/07/dispositivos-medicos-importados-sao-suspensos-pela-anvisa/"
+   },
+   "trad": {
+    "es": {
+     "titulo": "ANVISA suspende ocho dispositivos importados de RF Medical comercializados por Surgical Line por incumplimiento de BPF",
+     "resumen": "Mediante la Resolución RE N.° 4.742/2026, publicada en el Diario Oficial (DOU), ANVISA suspendió la importación, distribución, comercialización y uso de ocho dispositivos médicos fabricados por la surcoreana RF Medical Co., Ltd. y comercializados en Brasil por Surgical Line - Comércio de Produtos Hospitalares Ltda. (CNPJ 07.330.175/0001-06), abarcando lotes fabricados desde el 27/08/2026: el catéter multipolar de ablación endovenosa por radiofrecuencia VeinClear, cánulas de biopsia, introductores canulados tipo A y tipo I, kits de cánulas VP y VPT, un sistema de ablación por radiofrecuencia y el dispositivo V-Guide. La medida se tomó tras una inspección que constató incumplimiento de las Buenas Prácticas de Fabricación (BPF), lo que derivó en la cancelación del certificado de BPF del fabricante.",
+     "accion": "Distribuidores y hospitales que usan dispositivos RF Medical / Surgical Line (VeinClear, cánulas, introductores, sistema de ablación, V-Guide): suspender el uso y la distribución de los lotes fabricados desde el 27/08/2026 y revisar stock."
+    }
+   }
+  },
+  {
    "id": "br-ms-dlog-medicamentos-pregoes-dez2026",
    "nivel": "amarillo",
    "tipo": "licitacion",

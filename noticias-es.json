@@ -2,6 +2,43 @@
  "actualizado": "2026-12-10",
  "noticias": [
   {
+   "id": "es-ted-ics-implantes-cardiacos-agregado-dic2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-12-10",
+   "ambito": "España (Cataluña)",
+   "organismo": "Institut Català de la Salut (ICS) - Gerència de compres",
+   "titulo": "El ICS licita el suministro agregado de implantes cardíacos para sus centros",
+   "resumen": "El Institut Català de la Salut publicó en TED el expediente 1101488226 para el suministro agregado de implantes cardíacos destinado a sus centros dependientes, con fecha límite de ofertas el 15 de enero de 2027.",
+   "accion": "Proveedores de implantes cardíacos: presentar oferta antes del 15/1/2027.",
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – aviso 860442-2026",
+    "url": "https://ted.europa.eu/es/notice/-/detail/860442-2026"
+   },
+   "licitaciones": [
+    {
+     "numero": "TED 860442-2026 – Expediente 1101488226",
+     "objeto": "Suministro agregado de implantes cardíacos",
+     "apertura": "2027-01-15",
+     "lugar": "· cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Aggregated supply of cardiac implants"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "ICS tenders aggregated supply of cardiac implants for its centers",
+     "resumen": "Institut Català de la Salut published tender file 1101488226 on TED for the aggregated supply of cardiac implants for its network of centers, with a bid deadline of 15 January 2027.",
+     "accion": "Cardiac implant suppliers: submit a bid before 15/1/2027."
+    }
+   }
+  },
+  {
    "id": "es-aemps-ps-51-2026-consejo-ue-reglamento-productos-sanitarios-dic-2026",
    "nivel": "amarillo",
    "tipo": "otro",
@@ -44,6 +81,117 @@
      "titulo": "Castilla-La Mancha opens the €3.94 million Manzanares II health center and announces a new delivery room for 2027",
      "resumen": "Castilla-La Mancha President Emiliano García-Page, with Health Councillor Jesús Fernández Sanz, opened on 7/12/2026 the Manzanares II health center (Ciudad Real), a €3.94 million investment serving 15,544 health cards. It has seven general-practice and seven nursing consulting rooms, two treatment rooms, a multipurpose emergency room and pediatric and rehabilitation areas. García-Page also announced a new delivery room at Manzanares' Virgen de Altagracia Hospital during 2027.",
      "accion": "Primary-care and obstetric equipment suppliers in Ciudad Real: new center in operation and a delivery room planned for 2027."
+    }
+   }
+  },
+  {
+   "id": "es-ted-gregorio-maranon-valvulas-cardiacas-dic2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-12-07",
+   "ambito": "España (Madrid)",
+   "organismo": "H.G.U. Gregorio Marañón",
+   "titulo": "El Gregorio Marañón licita 21 lotes de prótesis y anillos valvulares cardíacos",
+   "resumen": "El Hospital General Universitario Gregorio Marañón de Madrid publicó en la Plataforma de Contratación del Sector Público (vía TED) una licitación dividida en 21 lotes de prótesis valvulares biológicas y metálicas (aórticas y mitrales), conductos valvulados, y anillos de anuloplastia mitral y tricúspide, con fecha límite de presentación de ofertas el 8 de enero de 2027.",
+   "accion": "Fabricantes y distribuidores de válvulas cardíacas quirúrgicas y de anillos de anuloplastia: evaluar oferta por lote antes del 8/1/2027.",
+   "comentario": "Licitación de gran volumen y alcance (21 lotes) que cubre casi todo el espectro de prótesis valvulares quirúrgicas y anillos de reconstrucción mitral/tricúspide; una referencia de precio relevante para el segmento estructural quirúrgico en España.",
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – aviso 847087-2026",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847087-2026"
+   },
+   "licitaciones": [
+    {
+     "numero": "TED 847087-2026 – Lote 1",
+     "objeto": "Prótesis valvular aórtica biológica de pericardio bovino con conservación en medio seco",
+     "apertura": "2027-01-08",
+     "lugar": "· cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Biological aortic valve prosthesis, bovine pericardium, dry storage"
+      }
+     }
+    },
+    {
+     "numero": "TED 847087-2026 – Lote 2",
+     "objeto": "Prótesis aórtica biológica bovina para paciente con compatibilidad mitro/aórtica",
+     "apertura": "2027-01-08",
+     "lugar": "· cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Biological bovine aortic prosthesis for mitral/aortic compatibility"
+      }
+     }
+    },
+    {
+     "numero": "TED 847087-2026 – Lote 3",
+     "objeto": "Válvula aórtica biológica sin sutura",
+     "apertura": "2027-01-08",
+     "lugar": "· cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Sutureless biological aortic valve"
+      }
+     }
+    },
+    {
+     "numero": "TED 847087-2026 – Lote 4",
+     "objeto": "Prótesis aórtica biológica supra-anular de tres valvas con armazón de peek radiopaco",
+     "apertura": "2027-01-08",
+     "lugar": "· cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Supra-annular tri-leaflet biological aortic prosthesis, radiopaque PEEK frame"
+      }
+     }
+    },
+    {
+     "numero": "TED 847087-2026 – Lote 5",
+     "objeto": "Conducto aórtico valvulado biológico preensamblado",
+     "apertura": "2027-01-08",
+     "lugar": "· cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Pre-assembled biological valved aortic conduit"
+      }
+     }
+    },
+    {
+     "numero": "TED 847087-2026 – Lote 9",
+     "objeto": "Prótesis mitral biológica de pericardio bovino, almacenada en seco o de larga duración",
+     "apertura": "2027-01-08",
+     "lugar": "· cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Biological mitral prosthesis, bovine pericardium, dry/long-term storage"
+      }
+     }
+    },
+    {
+     "numero": "TED 847087-2026 – Lote 18",
+     "objeto": "Anillo semirrígido para cirugía de reconstrucción valvular tricúspide",
+     "apertura": "2027-01-08",
+     "lugar": "· cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Semi-rigid annuloplasty ring for tricuspid valve reconstruction surgery"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "Gregorio Marañón hospital tenders 21 lots of heart valve prostheses and annuloplasty rings",
+     "resumen": "Madrid's Hospital General Universitario Gregorio Marañón published, on the Public Sector Procurement Platform (via TED), a tender split into 21 lots of biological and mechanical valve prostheses (aortic and mitral), valved conduits, and mitral/tricuspid annuloplasty rings, with a tender deadline of 8 January 2027.",
+     "accion": "Manufacturers and distributors of surgical heart valves and annuloplasty rings: evaluate bidding per lot before 8/1/2027.",
+     "comentario": "A large-scope tender (21 lots) covering almost the full range of surgical valve prostheses and mitral/tricuspid repair rings; a relevant pricing reference for the structural surgical segment in Spain."
     }
    }
   },
@@ -113,6 +261,143 @@
      "titulo": "New Puertollano University Hospital (€140M) to open in the coming weeks",
      "resumen": "Castilla-La Mancha president Emiliano García-Page announced that the King and Queen will attend \"in the coming weeks\" the imminent opening of the new Puertollano University Hospital, a €140 million investment with more inpatient capacity, a larger critical-care and surgical area and new diagnostic spaces.",
      "accion": "Equipment and supply vendors: commissioning the new hospital will open SESCAM supply and maintenance contracts; track them on PLACSP."
+    }
+   }
+  },
+  {
+   "id": "es-ted-hospital-clinic-barcelona-marcapasos-dic2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-12-03",
+   "ambito": "España (Cataluña)",
+   "organismo": "Consorci Hospital Clínic de Barcelona (HCB)",
+   "titulo": "El Hospital Clínic de Barcelona licita el suministro de marcapasos cardíacos monitorizables",
+   "resumen": "El Consorci Hospital Clínic de Barcelona publicó en TED el expediente 2026-156 para el suministro de marcapasos cardíacos monitorizables remotamente con destino al Institut Clínic Cardiovascular del hospital, con fecha límite de ofertas el 11 de enero de 2027.",
+   "accion": "Proveedores de marcapasos con telemonitorización: presentar oferta antes del 11/1/2027.",
+   "comentario": "Confirma que el Clínic sigue migrando su parque de estimulación cardíaca hacia dispositivos con monitorización remota, una tendencia que condiciona las especificaciones técnicas exigidas a los oferentes.",
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – aviso 841456-2026",
+    "url": "https://ted.europa.eu/es/notice/-/detail/841456-2026"
+   },
+   "licitaciones": [
+    {
+     "numero": "TED 841456-2026 – Expediente 2026-156",
+     "objeto": "Marcapasos cardíacos monitorizables remotamente",
+     "apertura": "2027-01-11",
+     "lugar": "· cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Remotely monitorable cardiac pacemakers"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "Hospital Clínic de Barcelona tenders remotely monitorable cardiac pacemakers",
+     "resumen": "Consorci Hospital Clínic de Barcelona published tender file 2026-156 on TED for the supply of remotely monitorable cardiac pacemakers for its Cardiovascular Institute, with a bid deadline of 11 January 2027.",
+     "accion": "Pacemaker suppliers with remote-monitoring capability: submit a bid before 11/1/2027.",
+     "comentario": "Confirms the Clínic continues shifting its pacing device fleet toward remote-monitoring devices, a trend shaping the technical specifications demanded of bidders."
+    }
+   }
+  },
+  {
+   "id": "es-ted-fremap-artroscopia-dic2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cirugia",
+   "fecha": "2026-12-03",
+   "ambito": "España",
+   "organismo": "FREMAP, Mutua Colaboradora con la Seguridad Social nº 61",
+   "titulo": "FREMAP licita material de artroscopia de hombro y rodilla para sus hospitales",
+   "resumen": "FREMAP publicó en TED tres expedientes de suministro para artroscopia: anclajes para artroscopia de hombro (dos lotes, con y sin nudos) y sistemas de fijación para ligamento cruzado anterior y posterior en artroscopia de rodilla, con cierre de ofertas entre el 7 y el 8 de enero de 2027.",
+   "accion": "Proveedores de anclajes de sutura e implantes de fijación ligamentaria para artroscopia: presentar oferta antes del 7-8/1/2027.",
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – avisos 840501-2026, 840857-2026 y 842264-2026",
+    "url": "https://ted.europa.eu/es/notice/-/detail/840501-2026"
+   },
+   "licitaciones": [
+    {
+     "numero": "TED 840501-2026 – Lote único",
+     "objeto": "Anclaje todo sutura, anclaje de peek, anclaje peek sin nudos y anclaje de polietileno de alto peso molecular para artroscopia de hombro",
+     "apertura": "2027-01-07",
+     "lugar": "· cierre de ofertas",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "All-suture, PEEK, knotless PEEK and UHMWPE anchors for shoulder arthroscopy"
+      }
+     }
+    },
+    {
+     "numero": "TED 842264-2026 – Lote único",
+     "objeto": "Sistemas de fijación para ligamento cruzado anterior/posterior para artroscopia de rodilla",
+     "apertura": "2027-01-08",
+     "lugar": "· cierre de ofertas",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Fixation systems for anterior/posterior cruciate ligament knee arthroscopy"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "FREMAP tenders shoulder and knee arthroscopy supplies for its hospitals",
+     "resumen": "FREMAP published three TED tender files for arthroscopy supplies: shoulder arthroscopy anchors (two lots, knotted and knotless) and anterior/posterior cruciate ligament fixation systems for knee arthroscopy, closing between 7 and 8 January 2027.",
+     "accion": "Suppliers of suture anchors and ligament fixation implants for arthroscopy: submit a bid before 7-8/1/2027."
+    }
+   }
+  },
+  {
+   "id": "es-ted-12octubre-pinzas-energia-dic2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cirugia",
+   "fecha": "2026-12-03",
+   "ambito": "España (Madrid)",
+   "organismo": "Servicio Madrileño de Salud - Hospital Universitario 12 de Octubre",
+   "titulo": "El Hospital 12 de Octubre licita pinzas de energía bipolar y ultrasonido para cirugía",
+   "resumen": "El Hospital Universitario 12 de Octubre publicó en TED una licitación de pinzas de energía bipolar de punta recta y curva (adulto y pediátrica, tipo Maryland) y pinzas de energía por ultrasonido, con fecha límite de ofertas el 11 de enero de 2027.",
+   "accion": "Proveedores de instrumental de energía para cirugía abierta y laparoscópica: presentar oferta antes del 11/1/2027.",
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – aviso 842451-2026",
+    "url": "https://ted.europa.eu/es/notice/-/detail/842451-2026"
+   },
+   "licitaciones": [
+    {
+     "numero": "TED 842451-2026 – Pinza energía bipolar punta recta",
+     "objeto": "Pinza de energía bipolar de punta recta",
+     "apertura": "2027-01-11",
+     "lugar": "· cierre de ofertas",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Straight-tip bipolar energy forceps"
+      }
+     }
+    },
+    {
+     "numero": "TED 842451-2026 – Pinzas energía ultrasonido",
+     "objeto": "Pinzas de energía por ultrasonido",
+     "apertura": "2027-01-11",
+     "lugar": "· cierre de ofertas",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Ultrasonic energy forceps"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "Hospital 12 de Octubre tenders bipolar and ultrasonic energy forceps for surgery",
+     "resumen": "Hospital Universitario 12 de Octubre published on TED a tender for straight- and curved-tip bipolar energy forceps (adult and pediatric, Maryland-type) and ultrasonic energy forceps, with a bid deadline of 11 January 2027.",
+     "accion": "Suppliers of open and laparoscopic surgical energy instruments: submit a bid before 11/1/2027."
     }
    }
   },
@@ -188,6 +473,29 @@
    }
   },
   {
+   "id": "es-aemps-r41-2026-formulas-magistrales-valencia",
+   "nivel": "rojo",
+   "tipo": "otro",
+   "rubro": "medicamentos",
+   "fecha": "2026-11-30",
+   "ambito": "España",
+   "organismo": "AEMPS",
+   "titulo": "La AEMPS ordena retirar todas las fórmulas magistrales estériles de una farmacia de Valencia",
+   "resumen": "La AEMPS ordenó, mediante la alerta farmacéutica R_41/2026, la retirada del mercado de todas las unidades de fórmulas magistrales estériles elaboradas por la oficina de farmacia Luis Corbí (Valencia), tras detectar en una inspección graves deficiencias en las condiciones de elaboración y control de calidad que impiden garantizar la esterilidad de los preparados (inyectables, pomadas y colirios oftálmicos, entre otros). La medida sigue a las alertas previas R_35/2026, R_39/2026 y R_40/2026 por contaminación microbiológica de un lote de betametasona inyectable elaborado en la misma farmacia.",
+   "accion": "Centros sanitarios que dispongan de fórmulas magistrales estériles de esta farmacia: dejar de usarlas y devolverlas a la oficina de farmacia elaboradora.",
+   "fuente": {
+    "nombre": "AEMPS – Alerta farmacéutica R_41/2026",
+    "url": "https://www.aemps.gob.es/informa/la-aemps-retira-todas-las-formulas-magistrales-esteriles-elaboradas-por-una-oficina-de-farmacia-en-valencia/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "AEMPS orders withdrawal of all sterile compounded preparations from a Valencia pharmacy",
+     "resumen": "AEMPS ordered, through pharmaceutical alert R_41/2026, the market withdrawal of all units of sterile compounded preparations made by the Luis Corbí pharmacy (Valencia), after an inspection found serious deficiencies in manufacturing and quality-control conditions that cannot guarantee the sterility of the preparations (injectables, ophthalmic ointments and eye drops, among others). The measure follows earlier alerts R_35/2026, R_39/2026 and R_40/2026 over microbiological contamination of a batch of injectable betamethasone made at the same pharmacy.",
+     "accion": "Healthcare facilities holding sterile compounded preparations from this pharmacy: stop using them and return them to the compounding pharmacy."
+    }
+   }
+  },
+  {
    "id": "es-aemps-recops-fin-transitorio-nov2026",
    "nivel": "amarillo",
    "tipo": "otro",
@@ -213,6 +521,67 @@
    }
   },
   {
+   "id": "es-ted-ingesa-resonadores-dic2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "imagenes",
+   "fecha": "2026-11-27",
+   "ambito": "España (Ceuta y Melilla)",
+   "organismo": "Instituto Nacional de Gestión Sanitaria (INGESA)",
+   "titulo": "INGESA licita cinco equipos de resonancia magnética para sus hospitales",
+   "resumen": "El Instituto Nacional de Gestión Sanitaria (INGESA) publicó en TED una licitación dividida en cinco lotes de equipos de resonancia magnética (1.5T y 3T, incluyendo un equipo de bajo campo), con fecha límite de ofertas el 30 de diciembre de 2026.",
+   "accion": "Fabricantes y distribuidores de equipos de RM: presentar oferta antes del 30/12/2026.",
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – aviso 825403-2026",
+    "url": "https://ted.europa.eu/es/notice/-/detail/825403-2026"
+   },
+   "licitaciones": [
+    {
+     "numero": "TED 825403-2026 – Equipo RM 1.5T Tipo 1",
+     "objeto": "Equipo de resonancia magnética 1.5 Tesla, Tipo 1",
+     "apertura": "2026-12-30",
+     "lugar": "· cierre de ofertas",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "1.5 Tesla MRI system, Type 1"
+      }
+     }
+    },
+    {
+     "numero": "TED 825403-2026 – Equipo RM 3T Tipo 3",
+     "objeto": "Equipo de resonancia magnética 3 Tesla, Tipo 3",
+     "apertura": "2026-12-30",
+     "lugar": "· cierre de ofertas",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "3 Tesla MRI system, Type 3"
+      }
+     }
+    },
+    {
+     "numero": "TED 825403-2026 – Equipo de bajo campo Tipo 5",
+     "objeto": "Equipo de resonancia magnética de bajo campo, Tipo 5",
+     "apertura": "2026-12-30",
+     "lugar": "· cierre de ofertas",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "Low-field MRI system, Type 5"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "INGESA tenders five MRI systems for its hospitals",
+     "resumen": "Instituto Nacional de Gestión Sanitaria (INGESA) published on TED a tender split into five lots of MRI systems (1.5T and 3T, including a low-field unit), with a bid deadline of 30 December 2026.",
+     "accion": "MRI manufacturers and distributors: submit a bid before 30/12/2026."
+    }
+   }
+  },
+  {
    "id": "es-aemps-ps-49-2026-minimed-go-android15",
    "nivel": "rojo",
    "tipo": "prohibicion",
@@ -232,6 +601,43 @@
      "titulo": "AEMPS reports a problem in the MiniMed Go diabetes app on Android 15 devices affecting audible alerts",
      "resumen": "AEMPS published Medical Device Information Note 49/2026: the MiniMed Go diabetes app (Medtronic, model MMT-8601, UDI 00199150038961), on Android 15 phones running a software version earlier than 1.3.0, may fail to play alert sounds when the app runs in the background after a phone restart, although visual and vibration alerts keep working. This could delay detection of hypoglycemia or hyperglycemia, for example during sleep. Apple devices are not affected.",
      "accion": "Android 15 patients: update the MiniMed Go app to version 1.3.0 or later via Google Play Store; for questions, contact Minimed Technical Support (900 120 330, option 1). Healthcare professionals: inform patients using MiniMed Go about the issue and the need to update."
+    }
+   }
+  },
+  {
+   "id": "es-ted-sant-pau-ecografos-dic2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "imagenes",
+   "fecha": "2026-11-26",
+   "ambito": "España (Cataluña)",
+   "organismo": "Fundació de Gestió Sanitària de l'Hospital de la Santa Creu i Sant Pau",
+   "titulo": "El Hospital de Sant Pau licita el suministro de cuatro ecógrafos",
+   "resumen": "El Hospital de la Santa Creu i Sant Pau de Barcelona publicó en TED el suministro de cuatro equipos de ecografía, con fecha límite de ofertas el 28 de diciembre de 2026.",
+   "accion": "Proveedores de equipos de ecografía: presentar oferta antes del 28/12/2026.",
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – aviso 823753-2026",
+    "url": "https://ted.europa.eu/es/notice/-/detail/823753-2026"
+   },
+   "licitaciones": [
+    {
+     "numero": "TED 823753-2026 – Lote único",
+     "objeto": "Suministro de 4 ecógrafos",
+     "apertura": "2026-12-28",
+     "lugar": "· cierre de ofertas",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "Supply of 4 ultrasound systems"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "Sant Pau hospital tenders supply of four ultrasound systems",
+     "resumen": "Hospital de la Santa Creu i Sant Pau (Barcelona) published on TED the supply of four ultrasound systems, with a bid deadline of 28 December 2026.",
+     "accion": "Ultrasound equipment suppliers: submit a bid before 28/12/2026."
     }
    }
   },
@@ -424,6 +830,81 @@
    }
   },
   {
+   "id": "es-ted-miguel-servet-zaragoza-electrofisiologia-dic2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-11-19",
+   "ambito": "España (Aragón)",
+   "organismo": "Gerencia Sector Sanitario de Zaragoza 2 (Hospital Universitario Miguel Servet)",
+   "titulo": "Zaragoza licita catéteres de electrofisiología y dispositivos de aterectomía para el Miguel Servet",
+   "resumen": "La Gerencia Sector Sanitario de Zaragoza 2 publicó en TED dos expedientes para el Servicio de Cirugía Cardiaca y la Unidad de Hemodinámica del Hospital Universitario Miguel Servet: catorce lotes de catéteres de ablación y diagnóstico (tetrapolares, decapolares, de crioablación e irrigados) y un lote de dispositivos para extracción de electrodos y vainas para procedimientos de aterectomía, ambos con cierre de ofertas el 21 de diciembre de 2026.",
+   "accion": "Proveedores de catéteres de electrofisiología e introductores, y de sistemas de extracción de electrodos: presentar oferta antes del 21/12/2026.",
+   "comentario": "Dos procesos paralelos del mismo hospital para electrofisiología y extracción de electrodos muestran una renovación simultánea del instrumental de hemodinámica cardíaca en Zaragoza.",
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – avisos 804602-2026 y 804139-2026",
+    "url": "https://ted.europa.eu/es/notice/-/detail/804602-2026"
+   },
+   "licitaciones": [
+    {
+     "numero": "TED 804602-2026 – Catéter ablación tetrapolar",
+     "objeto": "Catéter ablación tetrapolar",
+     "apertura": "2026-12-21",
+     "lugar": "· cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Tetrapolar ablation catheter"
+      }
+     }
+    },
+    {
+     "numero": "TED 804602-2026 – Catéter ablación irrigado",
+     "objeto": "Catéter ablación irrigado",
+     "apertura": "2026-12-21",
+     "lugar": "· cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Irrigated ablation catheter"
+      }
+     }
+    },
+    {
+     "numero": "TED 804602-2026 – Catéter crioablación",
+     "objeto": "Catéter crioablación",
+     "apertura": "2026-12-21",
+     "lugar": "· cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Cryoablation catheter"
+      }
+     }
+    },
+    {
+     "numero": "TED 804139-2026 – Lote único",
+     "objeto": "Dispositivos para extracción de electrodos y vainas para procedimientos de aterectomía",
+     "apertura": "2026-12-21",
+     "lugar": "· cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Lead-extraction devices and sheaths for atherectomy procedures"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "Zaragoza tenders electrophysiology catheters and atherectomy devices for Miguel Servet hospital",
+     "resumen": "Zaragoza's Gerencia Sector Sanitario 2 published two TED tender files for the Cardiac Surgery and Hemodynamics units of Hospital Universitario Miguel Servet: fourteen lots of ablation/diagnostic catheters (tetrapolar, decapolar, cryoablation and irrigated) and one lot of lead-extraction devices and sheaths for atherectomy procedures, both closing on 21 December 2026.",
+     "accion": "Suppliers of electrophysiology catheters/introducers and lead-extraction systems: submit a bid before 21/12/2026.",
+     "comentario": "Two parallel processes from the same hospital for electrophysiology and lead extraction show a simultaneous renewal of cardiac hemodynamics equipment in Zaragoza."
+    }
+   }
+  },
+  {
    "id": "es-gaap-aparataje-clinico-acuerdo-marco-licitacion-dic2026",
    "nivel": "amarillo",
    "tipo": "licitacion",
@@ -488,6 +969,94 @@
    }
   },
   {
+   "id": "es-ted-sant-pau-terrassa-althaia-ritmo-cardiaco-dic2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-11-16",
+   "ambito": "España (Cataluña)",
+   "organismo": "Servicio Mancomunado de Cardiología Sant Pau – Hospital Universitari Mútua Terrassa – Althaia",
+   "titulo": "Tres hospitales catalanes licitan en conjunto el servicio integral de dispositivos para arritmias",
+   "resumen": "La Fundació de Gestió Sanitària de l'Hospital de la Santa Creu i Sant Pau, la Fundació Assistencial de Mútua de Terrassa y Althaia (Xarxa Assistencial Universitària de Manresa) publicaron en TED una licitación mancomunada de servicios de apoyo para un abordaje integral de pacientes con patologías del ritmo cardíaco que requieren terapias avanzadas basadas en dispositivos (marcapasos, desfibriladores y resincronizadores), con cierre de ofertas el 16 de diciembre de 2026.",
+   "accion": "Proveedores de dispositivos de estimulación/desfibrilación con modelo de servicio integral: presentar oferta antes del 16/12/2026.",
+   "comentario": "La fórmula de contratación mancomunada entre tres centros y orientada a 'servicio integral' (no solo el dispositivo) es una tendencia a seguir de cerca para el segmento de marcapasos y desfibriladores en Cataluña.",
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – aviso 795912-2026",
+    "url": "https://ted.europa.eu/es/notice/-/detail/795912-2026"
+   },
+   "licitaciones": [
+    {
+     "numero": "TED 795912-2026 – Lote único",
+     "objeto": "Servicios de apoyo para el abordaje integral de pacientes con patologías del ritmo cardíaco con terapias avanzadas basadas en dispositivos",
+     "apertura": "2026-12-16",
+     "lugar": "· cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Support services for the comprehensive management of patients with rhythm disorders requiring advanced device-based therapies"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "Three Catalan hospitals jointly tender a comprehensive arrhythmia-device service",
+     "resumen": "Hospital de la Santa Creu i Sant Pau, Hospital Universitari Mútua de Terrassa and Althaia (Manresa) jointly published on TED a tender for support services for comprehensive management of patients with rhythm disorders requiring advanced device-based therapies (pacemakers, defibrillators and resynchronization devices), closing 16 December 2026.",
+     "accion": "Suppliers of pacing/defibrillation devices offering a comprehensive service model: submit a bid before 16/12/2026.",
+     "comentario": "The joint-procurement approach across three centers, framed as a 'comprehensive service' rather than just the device, is a trend worth tracking for the pacemaker/defibrillator segment in Catalonia."
+    }
+   }
+  },
+  {
+   "id": "es-ted-scs-protesis-rodilla-dic2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "traumatologia",
+   "fecha": "2026-11-16",
+   "ambito": "España (Cantabria)",
+   "organismo": "Servicio Cántabro de Salud",
+   "titulo": "El Servicio Cántabro de Salud licita cinco lotes de prótesis de rodilla",
+   "resumen": "El Servicio Cántabro de Salud publicó en TED una licitación de prótesis de rodilla primaria dividida en cinco lotes según indicación clínica (patología degenerativa, inflamatoria, necrosis avascular, postraumática y con sistema de navegación y robótica), con fecha límite de ofertas el 17 de diciembre de 2026.",
+   "accion": "Proveedores de prótesis de rodilla e instrumental de navegación/robótica ortopédica: presentar oferta antes del 17/12/2026.",
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – aviso 795827-2026",
+    "url": "https://ted.europa.eu/es/notice/-/detail/795827-2026"
+   },
+   "licitaciones": [
+    {
+     "numero": "TED 795827-2026 – Lote 1",
+     "objeto": "Prótesis de rodilla primaria. Patología degenerativa",
+     "apertura": "2026-12-17",
+     "lugar": "· cierre de ofertas",
+     "rubro": "traumatologia",
+     "trad": {
+      "en": {
+       "objeto": "Primary knee prosthesis. Degenerative pathology"
+      }
+     }
+    },
+    {
+     "numero": "TED 795827-2026 – Lote 5",
+     "objeto": "Prótesis de rodilla primaria. Sistema navegación y robótica",
+     "apertura": "2026-12-17",
+     "lugar": "· cierre de ofertas",
+     "rubro": "traumatologia",
+     "trad": {
+      "en": {
+       "objeto": "Primary knee prosthesis. Navigation and robotic system"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "Servicio Cántabro de Salud tenders five lots of knee prostheses",
+     "resumen": "Servicio Cántabro de Salud published on TED a tender for primary knee prostheses split into five lots by clinical indication (degenerative, inflammatory, avascular necrosis, post-traumatic, and navigation/robotic system), with a bid deadline of 17 December 2026.",
+     "accion": "Suppliers of knee prostheses and orthopedic navigation/robotic instrumentation: submit a bid before 17/12/2026."
+    }
+   }
+  },
+  {
    "id": "es-vithas-vigo-instituto-cardiovascular-inversion-nov2026",
    "nivel": "verde",
    "tipo": "otro",
@@ -509,6 +1078,66 @@
      "resumen": "Vithas Hospital Vigo presented an investment plan of up to EUR 6 million for 2026-2027, including the expansion and reorganization of facilities and the addition of new technology: a second state-of-the-art MRI scanner, a Rehabilitation area with Sports and Regenerative Medicine and a Pain Unit, and a Women's Health area. The hospital already rolled out three robotic surgery platforms this year (Da Vinci, Mako and Mazor) and completed the expansion and reorganization of the Vithas Cardiovascular Institute (ICV), which concentrates all non-invasive, outpatient and diagnostic cardiology activity in 350 sqm: two non-invasive testing areas with 4 ultrasound scanners, 3 stress-test systems and 30 Holter monitors, two interventional cardiology rooms (hemodynamics, catheterization and electrophysiology) and a cardiac rehabilitation area, with 18 cardiology specialists.",
      "accion": "Suppliers of cardiology, hemodynamics and cardiac rehabilitation equipment: Vithas Vigo is an active private buyer in cardiovascular technology renewal; track its upcoming equipment tenders.",
      "comentario": "The consolidation of the Vithas Cardiovascular Institute with its own two hemodynamics and electrophysiology rooms and 18 cardiologists confirms Vithas Vigo as a private reference center for interventional cardiology in Galicia, with potential for new short-term purchases of hemodynamics consumables and equipment."
+    }
+   }
+  },
+  {
+   "id": "es-ted-la-paz-bomba-circulacion-extracorporea-dic2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-11-13",
+   "ambito": "España (Madrid)",
+   "organismo": "Servicio Madrileño de Salud - Hospital Universitario La Paz",
+   "titulo": "La Paz licita una bomba de circulación extracorpórea para cirugía cardiovascular infantil",
+   "resumen": "El Hospital Universitario La Paz publicó en TED el suministro, instalación y puesta en funcionamiento de una bomba de circulación extracorpórea para el Servicio de Cirugía Cardiovascular Infantil, con fecha límite de ofertas el 14 de diciembre de 2026.",
+   "accion": "Proveedores de equipos de circulación extracorpórea pediátrica: presentar oferta antes del 14/12/2026.",
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – aviso 791875-2026",
+    "url": "https://ted.europa.eu/es/notice/-/detail/791875-2026"
+   },
+   "licitaciones": [
+    {
+     "numero": "TED 791875-2026 – Lote único",
+     "objeto": "Bomba de circulación extracorpórea para cirugía cardiovascular infantil",
+     "apertura": "2026-12-14",
+     "lugar": "· cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Cardiopulmonary bypass pump for pediatric cardiovascular surgery"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "La Paz hospital tenders a cardiopulmonary bypass pump for pediatric cardiovascular surgery",
+     "resumen": "Hospital Universitario La Paz published on TED the supply, installation and commissioning of a cardiopulmonary bypass pump for its Pediatric Cardiovascular Surgery unit, with a bid deadline of 14 December 2026.",
+     "accion": "Suppliers of pediatric cardiopulmonary bypass equipment: submit a bid before 14/12/2026."
+    }
+   }
+  },
+  {
+   "id": "es-sanidad-consulta-publica-instrucciones-ets-nov2026",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "otros",
+   "fecha": "2026-11-13",
+   "ambito": "España",
+   "organismo": "Ministerio de Sanidad",
+   "titulo": "Sanidad abre consulta pública sobre las instrucciones normativas para evaluar tecnologías sanitarias",
+   "resumen": "El Ministerio de Sanidad publicó una consulta pública previa sobre el proyecto de orden que aprobará las instrucciones normativas para la evaluación de tecnologías sanitarias en España (que desarrolla el Real Decreto 415/2026), con plazo de comentarios hasta el 30 de noviembre de 2026. La orden regulará la estructura de los expedientes de evaluación, el análisis económico y presupuestario, la participación de pacientes y profesionales, las consultas científicas, la publicación de informes y los conflictos de interés del Sistema de Evaluación de Tecnologías Sanitarias (Sistema de ETS).",
+   "accion": "Fabricantes de tecnologías sanitarias (incluidos dispositivos médicos de alto impacto presupuestario): seguir la tramitación de esta orden, que fijará los requisitos de los expedientes de evaluación para financiación, precio y reembolso.",
+   "fuente": {
+    "nombre": "Ministerio de Sanidad – Consulta pública previa",
+    "url": "https://www.sanidad.gob.es/normativa/docs/2026.11.13_CPP_POM_instrucciones_normativas_evaluacion_de_tecnologias_sanitarias.pdf"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Health Ministry opens public consultation on health-technology-assessment rules",
+     "resumen": "Spain's Ministry of Health published a preliminary public consultation on the draft order that will approve the regulatory instructions for health technology assessment in Spain (implementing Royal Decree 415/2026), with comments accepted until 30 November 2026. The order will govern the structure of assessment files, economic/budgetary analysis, patient and professional participation, scientific consultations, publication of assessment reports, and conflicts of interest within the Health Technology Assessment System.",
+     "accion": "Health-technology manufacturers (including high-budget-impact medical devices): track this order, which will set the assessment-file requirements for funding, pricing and reimbursement decisions."
     }
    }
   },
