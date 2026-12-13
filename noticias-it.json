@@ -1,6 +1,45 @@
 {
- "actualizado": "2026-12-11",
+ "actualizado": "2026-12-13",
  "noticias": [
+  {
+   "id": "it-policlinico-milano-circolazione-extracorporea-2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-12-11",
+   "ambito": "Lombardía",
+   "organismo": "Fondazione IRCCS Ca' Granda Ospedale Maggiore Policlinico (Milán)",
+   "titulo": "Cirugía cardíaca: el Policlínico de Milán licita 3 equipos de circulación extracorpórea por 6,86 M€ (con el San Gerardo de Monza); ofertas hasta el 21/1/2027",
+   "resumen": "La Fondazione IRCCS Ca' Granda Ospedale Maggiore Policlinico de Milán publicó en TED (aviso 862420-2026, 11/12/2026) un procedimiento abierto para un acuerdo marco de suministro de 2 equipos de circulación extracorpórea para su servicio de Cirugía Cardíaca y 1 equipo para la Fondazione IRCCS San Gerardo dei Tintori de Monza: un lote por 6.860.000 €. Plazo de ofertas: 21/1/2027 a las 12:00.",
+   "accion": "Fabricantes de máquinas de circulación extracorpórea (bomba de perfusión) y sus insumos: ofertar antes del 21/1/2027.",
+   "licitaciones": [
+    {
+     "numero": "Lotto 1 (TED 862420-2026)",
+     "objeto": "Equipos de circulación extracorpórea (máquina corazón-pulmón) para cirugía cardíaca",
+     "apertura": "2027-01-21",
+     "hora": "12:00",
+     "monto": "6.860.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Extracorporeal circulation equipment (heart-lung machine) for cardiac surgery"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – aviso 862420-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/862420-2026"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Cardiac surgery: Milan Policlinico tenders 3 extracorporeal circulation systems worth €6.86M (with San Gerardo, Monza); bids due 21/1/2027",
+     "resumen": "Fondazione IRCCS Ca' Granda Ospedale Maggiore Policlinico of Milan published on TED (notice 862420-2026, 11/12/2026) an open procedure for a framework agreement for 2 extracorporeal circulation systems for its Cardiac Surgery unit and 1 system for Fondazione IRCCS San Gerardo dei Tintori of Monza: one lot worth €6,860,000. Bid deadline: 21/1/2027 at 12:00.",
+     "accion": "Extracorporeal circulation (perfusion pump) manufacturers and their consumables: bid before 21/1/2027."
+    }
+   }
+  },
   {
    "id": "it-neuromed-ecografo-cardiovascular-ia-2026",
    "nivel": "amarillo",
@@ -40,6 +79,143 @@
    }
   },
   {
+   "id": "it-ptv-tor-vergata-emodinamica-8-lotti-2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-12-10",
+   "ambito": "Lacio",
+   "organismo": "Azienda Ospedaliera Universitaria Policlinico Tor Vergata (Roma)",
+   "titulo": "Policlínico Tor Vergata (Roma) licita 8 lotes de hemodinamia por 2,26 M€: IVUS, OCT, balones liberadores de fármaco y denervación renal; ofertas hasta el 20/1/2027",
+   "resumen": "El Policlínico Universitario Tor Vergata publicó en TED (aviso 858273-2026, 10/12/2026) un procedimiento abierto para el suministro trienal de dispositivos de hemodinamia en 8 lotes por 2.263.125 €: catéter IVUS mecánico (663.000 €), denervación simpática renal por radiofrecuencia (382.500 €), tomografía de coherencia óptica (367.200 €), balón liberador de fármaco de la familia limus (367.200 €), balón liberador de paclitaxel (336.600 €), scoring balloon, cutting balloon y extensión de catéter guía. Plazo de ofertas: 20/1/2027 a las 12:00.",
+   "accion": "Proveedores de imagen intravascular, balones liberadores de fármaco y denervación renal: ofertar antes del 20/1/2027.",
+   "licitaciones": [
+    {
+     "numero": "Lotto 1 (TED 858273-2026)",
+     "objeto": "Catéter IVUS mecánico (ecografía intravascular)",
+     "apertura": "2027-01-20",
+     "hora": "12:00",
+     "monto": "663.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Mechanical IVUS catheter (intravascular ultrasound)"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 2 (TED 858273-2026)",
+     "objeto": "Tomografía de coherencia óptica (OCT) intravascular",
+     "apertura": "2027-01-20",
+     "hora": "12:00",
+     "monto": "367.200 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Intravascular optical coherence tomography (OCT)"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 3 (TED 858273-2026)",
+     "objeto": "Balón liberador de fármaco de la familia limus",
+     "apertura": "2027-01-20",
+     "hora": "12:00",
+     "monto": "367.200 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Limus-family drug-coated balloon"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 8 (TED 858273-2026)",
+     "objeto": "Balón liberador de paclitaxel",
+     "apertura": "2027-01-20",
+     "hora": "12:00",
+     "monto": "336.600 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Paclitaxel-coated balloon"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 4 (TED 858273-2026)",
+     "objeto": "Scoring balloon",
+     "apertura": "2027-01-20",
+     "hora": "12:00",
+     "monto": "70.125 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Scoring balloon"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 5 (TED 858273-2026)",
+     "objeto": "Cutting balloon",
+     "apertura": "2027-01-20",
+     "hora": "12:00",
+     "monto": "38.250 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Cutting balloon"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 6 (TED 858273-2026)",
+     "objeto": "Extensión de catéter guía de lumen amplio",
+     "apertura": "2027-01-20",
+     "hora": "12:00",
+     "monto": "38.250 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Wide-lumen guide catheter extension"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 7 (TED 858273-2026)",
+     "objeto": "Denervación simpática renal percutánea por radiofrecuencia",
+     "apertura": "2027-01-20",
+     "hora": "12:00",
+     "monto": "382.500 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Percutaneous radiofrequency renal sympathetic denervation"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – aviso 858273-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/858273-2026"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Tor Vergata University Hospital (Rome) tenders 8 cath lab lots worth €2.26M: IVUS, OCT, drug-coated balloons and renal denervation; bids due 20/1/2027",
+     "resumen": "Tor Vergata University Hospital published on TED (notice 858273-2026, 10/12/2026) an open procedure for the three-year supply of cath lab devices in 8 lots worth €2,263,125: mechanical IVUS catheter (€663,000), radiofrequency renal sympathetic denervation (€382,500), optical coherence tomography (€367,200), limus-family drug-coated balloon (€367,200), paclitaxel-coated balloon (€336,600), scoring balloon, cutting balloon and guide catheter extension. Bid deadline: 20/1/2027 at 12:00.",
+     "accion": "Intravascular imaging, drug-coated balloon and renal denervation suppliers: bid before 20/1/2027."
+    }
+   }
+  },
+  {
    "id": "it-asl-asti-tomografo-simulador-radioterapia-2026",
    "nivel": "amarillo",
    "tipo": "licitacion",
@@ -74,6 +250,243 @@
      "titulo": "ASL Asti tenders a turnkey-lease CT simulator for radiotherapy at Cardinal Massaia hospital",
      "resumen": "ASL AT (Asti) launched a turnkey-lease tender for a CT simulator scanner for the Radiotherapy and Radiology unit of Cardinal Massaia hospital in Asti, worth €1,354,920. The notice replaces/extends an earlier call for the same item (TED 804046-2026, whose deadline was 9/12/2026).",
      "accion": "Radiotherapy CT simulator suppliers: bids close 11/1/2027."
+    }
+   }
+  },
+  {
+   "id": "it-basilicata-sua-emodinamica-potenza-matera-2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-12-04",
+   "ambito": "Basilicata",
+   "organismo": "Regione Basilicata – Stazione Unica Appaltante (para la AOR San Carlo de Potenza y la ASL de Matera)",
+   "titulo": "Hemodinamia en Basilicata: licitación de 112,7 M€ con TAVI, stents, MitraClip y válvula tricuspídea transcatéter (101 lotes); ofertas hasta el 26/1/2027",
+   "resumen": "La Stazione Unica Appaltante de la Región Basilicata publicó en TED (aviso 843629-2026, 4/12/2026) un procedimiento abierto para un acuerdo marco trienal de dispositivos médicos de hemodinamia para la Azienda Ospedaliera Regionale San Carlo de Potenza y la ASL de Matera: 101 lotes por 112.722.693,34 €. Los lotes más grandes son las bioprótesis aórticas transcatéter (TAVI) autoexpandibles (15.456.000 €) y balón-expandibles (17.388.000 €), el balón de litotricia intravascular (7.360.000 €), la asistencia ventricular izquierda percutánea (5.796.000 €), el sistema percutáneo para insuficiencia mitral (4.140.000 €) y la prótesis transcatéter tricuspídea (4.140.000 €). Incluye también stents coronarios liberadores de fármaco, OCT, IVUS, FFR, oclusión de orejuela y protección embólica cerebral para TAVI. Plazo de ofertas: 26/1/2027 a las 12:00.",
+   "accion": "Proveedores de TAVI, estructural, stents y accesorios de hemodinamia: preparar la oferta antes del 26/1/2027 y revisar los pliegos en la plataforma de la SUA de Basilicata.",
+   "comentario": "Con más de 32 M€ en dos lotes de TAVI separados por tecnología (autoexpandible y balón-expandible), la región asegura dos proveedores de válvula aórtica transcatéter durante tres años.",
+   "licitaciones": [
+    {
+     "numero": "Lotto 89 (TED 843629-2026)",
+     "objeto": "Bioprótesis valvular aórtica transcatéter (TAVI) autoexpandible, implante percutáneo y/o transapical",
+     "apertura": "2027-01-26",
+     "hora": "12:00",
+     "monto": "15.456.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Self-expanding transcatheter aortic bioprosthesis (TAVI), percutaneous and/or transapical"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 90 (TED 843629-2026)",
+     "objeto": "Bioprótesis valvular aórtica transcatéter (TAVI) balón-expandible",
+     "apertura": "2027-01-26",
+     "hora": "12:00",
+     "monto": "17.388.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Balloon-expandable transcatheter aortic bioprosthesis (TAVI)"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 92 (TED 843629-2026)",
+     "objeto": "Sistema percutáneo para la insuficiencia de la válvula mitral",
+     "apertura": "2027-01-26",
+     "hora": "12:00",
+     "monto": "4.140.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Percutaneous system for mitral valve regurgitation"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 93 (TED 843629-2026)",
+     "objeto": "Prótesis biológica transcatéter transvenosa para insuficiencia de la válvula tricúspide",
+     "apertura": "2027-01-26",
+     "hora": "12:00",
+     "monto": "4.140.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Transcatheter transvenous biological prosthesis for tricuspid valve regurgitation"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 91 (TED 843629-2026)",
+     "objeto": "Bioprótesis valvular pulmonar transcatéter",
+     "apertura": "2027-01-26",
+     "hora": "12:00",
+     "monto": "1.016.600 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Transcatheter pulmonary valve bioprosthesis"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 55 (TED 843629-2026)",
+     "objeto": "Dispositivo de protección embólica cerebral durante TAVI",
+     "apertura": "2027-01-26",
+     "hora": "12:00",
+     "monto": "368.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Cerebral embolic protection device for TAVI"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 41 (TED 843629-2026)",
+     "objeto": "Sistema percutáneo de oclusión de orejuela izquierda",
+     "apertura": "2027-01-26",
+     "hora": "12:00",
+     "monto": "805.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Percutaneous left atrial appendage occlusion system"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 42 (TED 843629-2026)",
+     "objeto": "Dispositivo autoexpandible percutáneo para cierre de leak paravalvular",
+     "apertura": "2027-01-26",
+     "hora": "12:00",
+     "monto": "92.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Self-expanding percutaneous paravalvular leak closure device"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 71 (TED 843629-2026)",
+     "objeto": "Catéter balón de litotricia intravascular",
+     "apertura": "2027-01-26",
+     "hora": "12:00",
+     "monto": "7.360.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Intravascular lithotripsy balloon catheter"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 52 (TED 843629-2026)",
+     "objeto": "Sistema de asistencia ventricular izquierda percutánea con bomba",
+     "apertura": "2027-01-26",
+     "hora": "12:00",
+     "monto": "5.796.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Percutaneous left ventricular assist pump system"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 80 (TED 843629-2026)",
+     "objeto": "Stent coronario liberador de fármaco (análogos de la rapamicina)",
+     "apertura": "2027-01-26",
+     "hora": "12:00",
+     "monto": "805.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Drug-eluting coronary stent (rapamycin analogues)"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 79 (TED 843629-2026)",
+     "objeto": "Scaffold coronario bioabsorbible de PLLA liberador de fármaco",
+     "apertura": "2027-01-26",
+     "hora": "12:00",
+     "monto": "322.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Drug-eluting fully bioresorbable PLLA coronary scaffold"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 67 (TED 843629-2026)",
+     "objeto": "Sondas de tomografía de coherencia óptica (OCT) intravascular",
+     "apertura": "2027-01-26",
+     "hora": "12:00",
+     "monto": "4.416.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Intravascular optical coherence tomography (OCT) probes"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 68 (TED 843629-2026)",
+     "objeto": "Dispositivos de valoración fisiológica intravascular de estenosis coronarias (FFR)",
+     "apertura": "2027-01-26",
+     "hora": "12:00",
+     "monto": "3.864.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Intravascular physiological assessment devices for coronary stenoses (FFR)"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 65 (TED 843629-2026)",
+     "objeto": "Sondas de ecografía intravascular (IVUS)",
+     "apertura": "2027-01-26",
+     "hora": "12:00",
+     "monto": "2.208.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Intravascular ultrasound (IVUS) probes"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – aviso 843629-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/843629-2026"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Cath lab devices in Basilicata: €112.7M tender including TAVI, stents, MitraClip-type and transcatheter tricuspid valve (101 lots); bids due 26/1/2027",
+     "resumen": "The Single Contracting Authority of the Basilicata Region published on TED (notice 843629-2026, 4/12/2026) an open procedure for a three-year framework agreement for interventional cardiology (cath lab) medical devices for the San Carlo Regional Hospital of Potenza and ASL Matera: 101 lots worth €112,722,693.34. The largest lots are self-expanding (€15,456,000) and balloon-expandable (€17,388,000) transcatheter aortic bioprostheses (TAVI), the intravascular lithotripsy balloon (€7,360,000), percutaneous left ventricular assist (€5,796,000), the percutaneous mitral regurgitation system (€4,140,000) and the transcatheter tricuspid prosthesis (€4,140,000). It also includes drug-eluting coronary stents, OCT, IVUS, FFR, left atrial appendage occlusion and cerebral embolic protection for TAVI. Bid deadline: 26/1/2027 at 12:00.",
+     "accion": "TAVI, structural heart, stent and cath lab accessory suppliers: prepare the bid before 26/1/2027 and review the tender documents on the Basilicata contracting authority's platform.",
+     "comentario": "With more than €32M in two TAVI lots split by technology (self-expanding and balloon-expandable), the region secures two transcatheter aortic valve suppliers for three years."
     }
    }
   },
@@ -135,6 +548,242 @@
      "titulo": "GOM Reggio Calabria tenders steam sterilization containers worth €1.58 million",
      "resumen": "Grande Ospedale Metropolitano Bianchi Melacrino Morelli (Reggio Calabria) launched a tender for steam sterilization containers for surgical instruments, worth €1,584,000.",
      "accion": "Sterilization container suppliers: bids close 15/1/2027."
+    }
+   }
+  },
+  {
+   "id": "it-areacom-abruzzo-pacemaker-defibrillatori-ted-2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-12-03",
+   "ambito": "Abruzos",
+   "organismo": "AreaCom – Agenzia regionale dell'Abruzzo per la Committenza",
+   "titulo": "Abruzos: marcapasos, desfibriladores implantables y ablación por 428,3 M€ (68 lotes) en TED; ofertas hasta el 19/1/2027",
+   "resumen": "AreaCom publicó en TED (aviso 839590-2026, 3/12/2026) la licitación comunitaria centralizada para un acuerdo marco multiproveedor de marcapasos, desfibriladores implantables, otros dispositivos, material y servicios accesorios para las empresas sanitarias de Abruzos: 68 lotes por 428.282.556 €. Los lotes más grandes son los desfibriladores biventriculares de alta gama (34.125.000 €), los bicamerales de alta gama (30.300.000 €), la modulación de la contractilidad cardíaca con DAI (29.406.000 €), el catéter de ablación de campo pulsado tipo balón (20.196.000 €) y los marcapasos leadless (13.770.000 € el lote VVI). Incluye también resincronización, DAI subcutáneo, loop recorders, mapeo electroanatómico y oclusión de orejuela. Plazo de ofertas según el aviso de TED: 19/1/2027 a las 12:00.",
+   "accion": "Fabricantes de dispositivos de estimulación, DAI y electrofisiología: revisar los 68 lotes en G.I.A.D.A. y ofertar antes del 19/1/2027.",
+   "comentario": "Es la mayor licitación cardiovascular italiana del último mes: con 428 M€ y lotes separados para leadless, DAI subcutáneo, CCM y PFA, define por varios años el reparto de la estimulación y la electrofisiología en Abruzos.",
+   "licitaciones": [
+    {
+     "numero": "Lotto 1 (TED 839590-2026)",
+     "objeto": "Marcapasos leadless transcatéter monocameral compatible con RM (VVI)",
+     "apertura": "2027-01-19",
+     "hora": "12:00",
+     "monto": "13.770.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "MRI-compatible single-chamber transcatheter leadless pacemaker (VVI)"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 2 (TED 839590-2026)",
+     "objeto": "Marcapasos leadless transcatéter compatible con RM VDD",
+     "apertura": "2027-01-19",
+     "hora": "12:00",
+     "monto": "12.480.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "MRI-compatible VDD transcatheter leadless pacemaker"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 7 (TED 839590-2026)",
+     "objeto": "Marcapasos bicameral de alta gama compatible con RM con electrocatéteres",
+     "apertura": "2027-01-19",
+     "hora": "12:00",
+     "monto": "14.400.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "High-end MRI-compatible dual-chamber pacemaker with leads"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 8 (TED 839590-2026)",
+     "objeto": "Marcapasos biventricular (resincronización) compatible con RM",
+     "apertura": "2027-01-19",
+     "hora": "12:00",
+     "monto": "3.240.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "MRI-compatible biventricular pacemaker (resynchronization)"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 12 (TED 839590-2026)",
+     "objeto": "Desfibrilador implantable bicameral de alta gama compatible con RM",
+     "apertura": "2027-01-19",
+     "hora": "12:00",
+     "monto": "30.300.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "High-end MRI-compatible dual-chamber implantable defibrillator"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 14 (TED 839590-2026)",
+     "objeto": "Desfibrilador implantable biventricular (resincronización) de alta gama compatible con RM",
+     "apertura": "2027-01-19",
+     "hora": "12:00",
+     "monto": "34.125.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "High-end MRI-compatible biventricular implantable defibrillator (resynchronization)"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 18 (TED 839590-2026)",
+     "objeto": "Desfibrilador implantable sin catéter transvenoso (DAI subcutáneo)",
+     "apertura": "2027-01-19",
+     "hora": "12:00",
+     "monto": "12.768.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Implantable defibrillator without transvenous lead (subcutaneous ICD)"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 16 (TED 839590-2026)",
+     "objeto": "Dispositivo de modulación de la contractilidad cardíaca para insuficiencia cardíaca con DAI",
+     "apertura": "2027-01-19",
+     "hora": "12:00",
+     "monto": "29.406.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Cardiac contractility modulation device for heart failure with ICD"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 19 (TED 839590-2026)",
+     "objeto": "Loop recorder inyectable",
+     "apertura": "2027-01-19",
+     "hora": "12:00",
+     "monto": "11.160.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Injectable loop recorder"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 50 (TED 839590-2026)",
+     "objeto": "Catéter de ablación de campo pulsado (PFA) tipo balón",
+     "apertura": "2027-01-19",
+     "hora": "12:00",
+     "monto": "20.196.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Balloon-type pulsed field ablation (PFA) catheter"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 49 (TED 839590-2026)",
+     "objeto": "Catéter de ablación one shot circular",
+     "apertura": "2027-01-19",
+     "hora": "12:00",
+     "monto": "10.647.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Circular single-shot ablation catheter"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 65 (TED 839590-2026)",
+     "objeto": "Sistema de oclusión percutánea de la orejuela izquierda",
+     "apertura": "2027-01-19",
+     "hora": "12:00",
+     "monto": "5.280.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Percutaneous left atrial appendage occlusion system"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – aviso 839590-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/839590-2026"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Abruzzo: pacemakers, implantable defibrillators and ablation worth €428.3M (68 lots) on TED; bids due 19/1/2027",
+     "resumen": "AreaCom published on TED (notice 839590-2026, 3/12/2026) the centralized EU tender for a multi-supplier framework agreement for pacemakers, implantable defibrillators, other devices, accessory material and services for Abruzzo's health authorities: 68 lots worth €428,282,556. The largest lots are high-end biventricular defibrillators (€34,125,000), high-end dual-chamber defibrillators (€30,300,000), cardiac contractility modulation with ICD (€29,406,000), the balloon-type pulsed field ablation catheter (€20,196,000) and leadless pacemakers (€13,770,000 for the VVI lot). It also includes resynchronization, subcutaneous ICD, loop recorders, electroanatomic mapping and left atrial appendage occlusion. Bid deadline per the TED notice: 19/1/2027 at 12:00.",
+     "accion": "Pacing, ICD and electrophysiology manufacturers: review the 68 lots on G.I.A.D.A. and bid before 19/1/2027.",
+     "comentario": "It is the largest Italian cardiovascular tender of the past month: at €428M and with separate lots for leadless, subcutaneous ICD, CCM and PFA, it sets the share of pacing and electrophysiology in Abruzzo for several years."
+    }
+   }
+  },
+  {
+   "id": "it-asl-cn1-emodinamica-savigliano-service-2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-12-03",
+   "ambito": "Piamonte",
+   "organismo": "ASL CN1 (Cuneo)",
+   "titulo": "ASL CN1 (Cuneo) licita por 30,2 M€ un sistema completo en service para la hemodinamia de Savigliano por 84 meses; ofertas hasta el 29/1/2027",
+   "resumen": "La ASL CN1 de Cuneo publicó en TED (aviso 842619-2026, 3/12/2026) un procedimiento abierto para el suministro en modalidad service de un sistema completo para procedimientos diagnósticos e intervencionistas cardiológicos en la S.S. de Hemodinamia del Hospital de Savigliano, por 84 meses: un lote por 30.194.268,57 €. Plazo de ofertas: 29/1/2027 a las 16:00.",
+   "accion": "Empresas con oferta integral de hemodinamia (equipamiento, angiografía e insumos): revisar los pliegos y ofertar antes del 29/1/2027.",
+   "comentario": "Un único lote en service por siete años concentra el equipamiento y los insumos del laboratorio en un solo adjudicatario: favorece a proveedores capaces de armar una oferta integral o en agrupación temporal de empresas.",
+   "licitaciones": [
+    {
+     "numero": "Lotto 1 (TED 842619-2026)",
+     "objeto": "Sistema completo en service para procedimientos diagnósticos e intervencionistas de hemodinamia cardiológica (84 meses)",
+     "apertura": "2027-01-29",
+     "hora": "16:00",
+     "monto": "30.194.268,57 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Complete service-based system for diagnostic and interventional cardiology cath lab procedures (84 months)"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – aviso 842619-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/842619-2026"
+   },
+   "trad": {
+    "en": {
+     "titulo": "ASL CN1 (Cuneo) tenders €30.2M for a complete service-based system for the Savigliano cath lab over 84 months; bids due 29/1/2027",
+     "resumen": "ASL CN1 of Cuneo published on TED (notice 842619-2026, 3/12/2026) an open procedure for the service-based supply of a complete system for diagnostic and interventional cardiology procedures at the Hemodynamics unit of Savigliano Hospital, for 84 months: one lot worth €30,194,268.57. Bid deadline: 29/1/2027 at 16:00.",
+     "accion": "Companies with a full cath lab offering (equipment, angiography and consumables): review the tender documents and bid before 29/1/2027.",
+     "comentario": "A single seven-year service lot puts the lab's equipment and consumables with one supplier: it favors vendors able to build a full offering or a temporary consortium."
     }
    }
   },
@@ -305,6 +954,338 @@
    }
   },
   {
+   "id": "it-asl-asti-aic5-emodinamica-2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-11-26",
+   "ambito": "Piamonte",
+   "organismo": "ASL AT (Asti) – Área Interempresarial de Coordinación 5",
+   "titulo": "Piamonte (AIC 5): licitación de dispositivos de hemodinamia por 55 M€ en 63 lotes, con MitraClip, tricúspide percutánea e Impella; ofertas hasta el 14/12/2026",
+   "resumen": "La ASL de Asti, por el Área Interempresarial de Coordinación 5 del Piamonte, publicó en TED (aviso 823191-2026, 26/11/2026) la licitación \"Gara AIC 5 dispositivi emodinamica 2026\": 63 lotes por 55.002.220 €. Los lotes más grandes son el sistema percutáneo transcatéter para insuficiencia mitral severa (6.160.000 €), la asistencia ventricular izquierda percutánea (5.390.000 € y 3.696.000 €), el catéter de angioplastia con balón (3.584.000 €), los dos sistemas transcatéter para insuficiencia tricuspídea severa (2.156.000 € y 2.100.000 €) y la tromboaspiración mecánica (1.764.000 €); incluye también oclusores de FOP, CIA y orejuela izquierda, cierre de leaks paravalvulares y balones de valvuloplastia. Plazo de ofertas: 14/12/2026 a las 10:00.",
+   "accion": "Plazo inminente: los proveedores que ya preparan la oferta deben presentarla antes del 14/12/2026 a las 10:00.",
+   "licitaciones": [
+    {
+     "numero": "Lotto 56 (TED 823191-2026)",
+     "objeto": "Sistema percutáneo transcatéter para insuficiencia mitral severa",
+     "apertura": "2026-12-14",
+     "hora": "10:00",
+     "monto": "6.160.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Transcatheter percutaneous system for severe mitral regurgitation"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 61 (TED 823191-2026)",
+     "objeto": "Sistema percutáneo transcatéter para insuficiencia tricuspídea severa",
+     "apertura": "2026-12-14",
+     "hora": "10:00",
+     "monto": "2.156.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Transcatheter percutaneous system for severe tricuspid regurgitation"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 55 (TED 823191-2026)",
+     "objeto": "Sistema percutáneo transcatéter para insuficiencia tricuspídea severa",
+     "apertura": "2026-12-14",
+     "hora": "10:00",
+     "monto": "2.100.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Transcatheter percutaneous system for severe tricuspid regurgitation"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 53 (TED 823191-2026)",
+     "objeto": "Sistema de asistencia ventricular izquierda completamente percutánea",
+     "apertura": "2026-12-14",
+     "hora": "10:00",
+     "monto": "5.390.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Fully percutaneous left ventricular assist system"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 36 (TED 823191-2026)",
+     "objeto": "Catéter balón para angioplastia monorail o coaxial",
+     "apertura": "2026-12-14",
+     "hora": "10:00",
+     "monto": "3.584.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Monorail or coaxial balloon angioplasty catheter"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 47 (TED 823191-2026)",
+     "objeto": "Sistema percutáneo de cierre de orejuela izquierda",
+     "apertura": "2026-12-14",
+     "hora": "10:00",
+     "monto": "1.400.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Percutaneous left atrial appendage closure system"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 41 (TED 823191-2026)",
+     "objeto": "Dispositivo percutáneo de cierre de foramen oval permeable",
+     "apertura": "2026-12-14",
+     "hora": "10:00",
+     "monto": "1.747.200 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Percutaneous patent foramen ovale closure device"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 45 (TED 823191-2026)",
+     "objeto": "Dispositivo percutáneo de cierre de leaks paravalvulares mitrales y aórticos",
+     "apertura": "2026-12-14",
+     "hora": "10:00",
+     "monto": "1.176.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Percutaneous mitral and aortic paravalvular leak closure device"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 49 (TED 823191-2026)",
+     "objeto": "Balón no complaciente para valvuloplastia aórtica",
+     "apertura": "2026-12-14",
+     "hora": "10:00",
+     "monto": "809.200 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Non-compliant aortic valvuloplasty balloon"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 60 (TED 823191-2026)",
+     "objeto": "Scaffold coronario bioadaptador liberador de novolimus",
+     "apertura": "2026-12-14",
+     "hora": "10:00",
+     "monto": "896.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Novolimus-eluting coronary bioadaptor scaffold"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – aviso 823191-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/823191-2026"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Piedmont (AIC 5): €55M cath lab device tender in 63 lots, including MitraClip-type, percutaneous tricuspid and Impella-type support; bids due 14/12/2026",
+     "resumen": "ASL Asti, on behalf of Piedmont's Inter-company Coordination Area 5, published on TED (notice 823191-2026, 26/11/2026) the \"Gara AIC 5 dispositivi emodinamica 2026\" tender: 63 lots worth €55,002,220. The largest lots are the transcatheter percutaneous system for severe mitral regurgitation (€6,160,000), percutaneous left ventricular assist (€5,390,000 and €3,696,000), the balloon angioplasty catheter (€3,584,000), the two transcatheter systems for severe tricuspid regurgitation (€2,156,000 and €2,100,000) and mechanical thrombus aspiration (€1,764,000); it also includes PFO, ASD and left atrial appendage occluders, paravalvular leak closure and valvuloplasty balloons. Bid deadline: 14/12/2026 at 10:00.",
+     "accion": "Imminent deadline: suppliers already preparing a bid must submit it before 14/12/2026 at 10:00."
+    }
+   }
+  },
+  {
+   "id": "it-ao-cosenza-chirurgia-vascolare-endoprotesi-2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-11-24",
+   "ambito": "Calabria",
+   "organismo": "Azienda Ospedaliera di Cosenza",
+   "titulo": "Endoprótesis aórticas y material endovascular: la AO de Cosenza licita 28,1 M€ en 123 lotes; ofertas hasta el 11/1/2027",
+   "resumen": "La Azienda Ospedaliera di Cosenza publicó en TED (aviso 815813-2026, 24/11/2026) un procedimiento abierto para un acuerdo marco multiproveedor de tres años de material para la UOC de Cirugía Vascular: 123 lotes por 28.098.067,50 €. Incluye endoprótesis aórticas abdominales y torácicas (la torácica conformable de PTFE, 1.836.000 €; la toraco-abdominal off the shelf con branches, 1.606.500 €), endoprótesis custom made y de arco aórtico, stents, balones liberadores de paclitaxel y sirolimus, guías, catéteres, introductores, coils, protección cerebral y litotricia intravascular periférica. Plazo de ofertas: 11/1/2027 a las 12:00.",
+   "accion": "Proveedores de endovascular aórtico y periférico: revisar los 123 lotes y ofertar antes del 11/1/2027.",
+   "comentario": "Con más de 20 lotes de endoprótesis, incluidas custom made y de arco, es una oportunidad concentrada para las compañías de aorta en el sur de Italia.",
+   "licitaciones": [
+    {
+     "numero": "Lotto 12 (TED 815813-2026)",
+     "objeto": "Endoprótesis torácica conformable de PTFE",
+     "apertura": "2027-01-11",
+     "hora": "12:00",
+     "monto": "1.836.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Conformable PTFE thoracic endograft"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 21 (TED 815813-2026)",
+     "objeto": "Endoprótesis torácica off the shelf con branch o fenestración",
+     "apertura": "2027-01-11",
+     "hora": "12:00",
+     "monto": "1.606.500 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Off-the-shelf thoracic endograft with branch or fenestration"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 14 (TED 815813-2026)",
+     "objeto": "Endoprótesis torácica de bajo perfil con ganchos",
+     "apertura": "2027-01-11",
+     "hora": "12:00",
+     "monto": "1.530.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Low-profile thoracic endograft with hooks"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 5 (TED 815813-2026)",
+     "objeto": "Endoprótesis aórtica abdominal bi o trimodular con anclaje infrarrenal",
+     "apertura": "2027-01-11",
+     "hora": "12:00",
+     "monto": "1.275.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Bi- or tri-modular abdominal aortic endograft with infrarenal fixation"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 1 (TED 815813-2026)",
+     "objeto": "Endoprótesis aórtica abdominal bi o trimodular con anclaje suprarrenal",
+     "apertura": "2027-01-11",
+     "hora": "12:00",
+     "monto": "1.020.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Bi- or tri-modular abdominal aortic endograft with suprarenal fixation"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 20 (TED 815813-2026)",
+     "objeto": "Endoprótesis custom made para aneurismas pararrenales",
+     "apertura": "2027-01-11",
+     "hora": "12:00",
+     "monto": "1.326.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Custom-made endograft for pararenal aneurysms"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 25 (TED 815813-2026)",
+     "objeto": "Endoprótesis de arco aórtico con branches internos dobles y triples",
+     "apertura": "2027-01-11",
+     "hora": "12:00",
+     "monto": "765.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Aortic arch endograft with double and triple inner branches"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 64 (TED 815813-2026)",
+     "objeto": "Catéteres balón liberadores de paclitaxel compatibles 0,035\"",
+     "apertura": "2027-01-11",
+     "hora": "12:00",
+     "monto": "178.500 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Paclitaxel-coated balloon catheters, 0.035\" compatible"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 119 (TED 815813-2026)",
+     "objeto": "Balón de litotricia intravascular periférica",
+     "apertura": "2027-01-11",
+     "hora": "12:00",
+     "monto": "459.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Peripheral intravascular lithotripsy balloon"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 100 (TED 815813-2026)",
+     "objeto": "Stent premontado en balón para FEVAR",
+     "apertura": "2027-01-11",
+     "hora": "12:00",
+     "monto": "267.750 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Balloon-mounted stent for FEVAR"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – aviso 815813-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/815813-2026"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Aortic endografts and endovascular devices: AO Cosenza tenders €28.1M in 123 lots; bids due 11/1/2027",
+     "resumen": "Azienda Ospedaliera di Cosenza published on TED (notice 815813-2026, 24/11/2026) an open procedure for a three-year multi-supplier framework agreement for Vascular Surgery unit supplies: 123 lots worth €28,098,067.50. It includes abdominal and thoracic aortic endografts (conformable PTFE thoracic, €1,836,000; off-the-shelf thoraco-abdominal with branches, €1,606,500), custom-made and aortic arch endografts, stents, paclitaxel- and sirolimus-coated balloons, guidewires, catheters, introducers, coils, cerebral protection and peripheral intravascular lithotripsy. Bid deadline: 11/1/2027 at 12:00.",
+     "accion": "Aortic and peripheral endovascular suppliers: review the 123 lots and bid before 11/1/2027.",
+     "comentario": "With more than 20 endograft lots, including custom-made and arch devices, it is a concentrated opportunity for aortic companies in southern Italy."
+    }
+   }
+  },
+  {
    "id": "it-asp-reggio-calabria-tomografo-rm-2026",
    "nivel": "amarillo",
    "tipo": "licitacion",
@@ -415,6 +1396,271 @@
      "titulo": "ASL Roma 6 tenders RIS-PACS systems worth €9.1 million",
      "resumen": "ASL Roma 6 launched a tender for RIS-PACS (radiology image management and archiving) systems worth €9,102,510.",
      "accion": "RIS-PACS system suppliers: bids close 18/12/2026."
+    }
+   }
+  },
+  {
+   "id": "it-areacom-abruzzo-emodinamica-2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-11-18",
+   "ambito": "Abruzos",
+   "organismo": "AreaCom – Agenzia regionale dell'Abruzzo per la Committenza",
+   "titulo": "Abruzos licita dispositivos de hemodinamia por 257,4 M€ (122 lotes): reparación mitral y TriClip, litotricia, Impella y balones coronarios; ofertas hasta el 18/1/2027",
+   "resumen": "AreaCom, la central de compras de la Región Abruzos, publicó en TED (aviso 802167-2026, 18/11/2026) una licitación comunitaria centralizada para un acuerdo marco multiproveedor de dispositivos médicos de hemodinamia para todas las empresas sanitarias de la región: 122 lotes por 257.350.147,20 €. Entre los lotes más grandes están la asistencia ventricular izquierda percutánea (29.743.200 €), la reparación mitral transcatéter borde a borde (15.544.224 €), el balón de litotricia intravascular (14.094.000 €), la reparación mitral y tricuspídea edge-to-space (12.387.492 €), la reparación tricuspídea borde a borde tipo TriClip (9.683.388 €) y los balones coronarios semicomplacientes (6.674.400 €). Incluye además balones liberadores de fármaco, introductores, guías, microcatéteres, IVUS, OCT, FFR, aterectomía y oclusores de FOP/CIA. Plazo de ofertas: 18/1/2027 a las 12:00.",
+   "accion": "Proveedores de dispositivos de hemodinamia y estructural: revisar los 122 lotes en la plataforma G.I.A.D.A. de AreaCom y ofertar antes del 18/1/2027.",
+   "comentario": "Al ser un acuerdo marco multiproveedor regional, quedar adjudicado en cada lote define el acceso a todos los laboratorios de hemodinamia de Abruzos durante la vigencia del contrato.",
+   "licitaciones": [
+    {
+     "numero": "Lotto 103 (TED 802167-2026)",
+     "objeto": "Sistema de reparación transcatéter borde a borde (edge-to-edge) de la insuficiencia mitral",
+     "apertura": "2027-01-18",
+     "hora": "12:00",
+     "monto": "15.544.224 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Transcatheter edge-to-edge mitral regurgitation repair system"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 104 (TED 802167-2026)",
+     "objeto": "Sistema de reparación de la válvula mitral y de la válvula tricúspide edge-to-space",
+     "apertura": "2027-01-18",
+     "hora": "12:00",
+     "monto": "12.387.492 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Edge-to-space mitral and tricuspid valve repair system"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 105 (TED 802167-2026)",
+     "objeto": "Sistema de reparación tricuspídea borde a borde tipo TriClip",
+     "apertura": "2027-01-18",
+     "hora": "12:00",
+     "monto": "9.683.388 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "TriClip-type edge-to-edge tricuspid repair system"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 121 (TED 802167-2026)",
+     "objeto": "Sistema percutáneo de remodelado del anillo mitral",
+     "apertura": "2027-01-18",
+     "hora": "12:00",
+     "monto": "2.880.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Percutaneous mitral annulus remodeling system"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 106 (TED 802167-2026)",
+     "objeto": "Balón para valvuloplastia aórtica tipo Klevar",
+     "apertura": "2027-01-18",
+     "hora": "12:00",
+     "monto": "2.954.880 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Klevar-type aortic valvuloplasty balloon"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 107 (TED 802167-2026)",
+     "objeto": "Balón coaxial semicomplaciente para valvuloplastia aórtica",
+     "apertura": "2027-01-18",
+     "hora": "12:00",
+     "monto": "3.162.240 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Coaxial semi-compliant aortic valvuloplasty balloon"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 31 (TED 802167-2026)",
+     "objeto": "Catéter balón para valvuloplastia mitral tipo Inoue",
+     "apertura": "2027-01-18",
+     "hora": "12:00",
+     "monto": "405.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Inoue-type mitral valvuloplasty balloon catheter"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 11 (TED 802167-2026)",
+     "objeto": "Guías preformadas para valvuloplastia aórtica y TAVI",
+     "apertura": "2027-01-18",
+     "hora": "12:00",
+     "monto": "515.160 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Preshaped guidewires for aortic valvuloplasty and TAVI"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 87 (TED 802167-2026)",
+     "objeto": "Sistema de asistencia ventricular izquierda percutánea con equipo en comodato",
+     "apertura": "2027-01-18",
+     "hora": "12:00",
+     "monto": "29.743.200 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Percutaneous left ventricular assist system with equipment on loan"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 86 (TED 802167-2026)",
+     "objeto": "Catéter balón de litotricia intravascular coronaria y periférica con generador",
+     "apertura": "2027-01-18",
+     "hora": "12:00",
+     "monto": "14.094.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Coronary and peripheral intravascular lithotripsy balloon catheter with generator"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 18 (TED 802167-2026)",
+     "objeto": "Catéteres balón coronarios monorail semicomplacientes (angioplastia)",
+     "apertura": "2027-01-18",
+     "hora": "12:00",
+     "monto": "6.674.400 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Semi-compliant monorail coronary balloon catheters (angioplasty)"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 19 (TED 802167-2026)",
+     "objeto": "Catéteres balón coronarios monorail no complacientes (angioplastia)",
+     "apertura": "2027-01-18",
+     "hora": "12:00",
+     "monto": "4.082.400 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Non-compliant monorail coronary balloon catheters (angioplasty)"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 25 (TED 802167-2026)",
+     "objeto": "Catéter balón liberador de paclitaxel para angioplastia coronaria",
+     "apertura": "2027-01-18",
+     "hora": "12:00",
+     "monto": "4.438.800 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Paclitaxel-eluting coronary angioplasty balloon catheter"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 27 (TED 802167-2026)",
+     "objeto": "Catéter balón liberador de sirolimus para angioplastia coronaria",
+     "apertura": "2027-01-18",
+     "hora": "12:00",
+     "monto": "3.453.840 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Sirolimus-eluting coronary angioplasty balloon catheter"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 110 (TED 802167-2026)",
+     "objeto": "Oclusores de FOP y CIA con catéter e introductor",
+     "apertura": "2027-01-18",
+     "hora": "12:00",
+     "monto": "2.916.000 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "PFO and ASD occluders with catheter and introducer"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 112 (TED 802167-2026)",
+     "objeto": "Stents recubiertos de PTFE",
+     "apertura": "2027-01-18",
+     "hora": "12:00",
+     "monto": "207.360 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "PTFE-covered stents"
+      }
+     }
+    },
+    {
+     "numero": "Lotto 1 (TED 802167-2026)",
+     "objeto": "Introductores radiales hidrofílicos 5F y 6F",
+     "apertura": "2027-01-18",
+     "hora": "12:00",
+     "monto": "3.713.040 €",
+     "lugar": "TED · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Hydrophilic radial introducers 5F and 6F"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – aviso 802167-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/802167-2026"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Abruzzo tenders €257.4M in cath lab devices (122 lots): mitral repair and TriClip, lithotripsy, Impella-type support and coronary balloons; bids due 18/1/2027",
+     "resumen": "AreaCom, the Abruzzo Region purchasing agency, published on TED (notice 802167-2026, 18/11/2026) a centralized EU tender for a multi-supplier framework agreement for interventional cardiology (cath lab) medical devices for all health authorities in the region: 122 lots worth €257,350,147.20. Among the largest lots are percutaneous left ventricular assist (€29,743,200), transcatheter edge-to-edge mitral repair (€15,544,224), the intravascular lithotripsy balloon (€14,094,000), edge-to-space mitral and tricuspid repair (€12,387,492), TriClip-type edge-to-edge tricuspid repair (€9,683,388) and semi-compliant coronary balloons (€6,674,400). It also includes drug-coated balloons, introducers, guidewires, microcatheters, IVUS, OCT, FFR, atherectomy and PFO/ASD occluders. Bid deadline: 18/1/2027 at 12:00.",
+     "accion": "Cath lab and structural heart device suppliers: review the 122 lots on AreaCom's G.I.A.D.A. platform and bid before 18/1/2027.",
+     "comentario": "As a regional multi-supplier framework agreement, winning each lot determines access to every cath lab in Abruzzo for the life of the contract."
     }
    }
   },
