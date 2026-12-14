@@ -62,6 +62,45 @@
    }
   },
   {
+   "id": "es-ted-hospital-clinic-barcelona-hemodinamica-dic2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-12-10",
+   "ambito": "España (Cataluña)",
+   "organismo": "Consorci Hospital Clínic de Barcelona (HCB)",
+   "titulo": "El Hospital Clínic de Barcelona licita material fungible de hemodinámica y catéteres",
+   "resumen": "El Consorci Hospital Clínic de Barcelona publicó en TED el expediente 2026-145 para el suministro de material fungible de hemodinámica y catéteres. Un primer aviso (TED 842430-2026, 3/12/2026) fijaba como fecha límite de ofertas el 11/1/2027; una rectificación posterior (TED 860205-2026, 10/12/2026) amplió el plazo al 18/1/2027, fecha vigente.",
+   "accion": "Proveedores de material fungible de hemodinámica (catéteres, guías, introductores) presentar oferta antes del 18/1/2027.",
+   "comentario": "Es una licitación recurrente de insumos fungibles de hemodinamia de un centro de referencia cardiovascular español; la ampliación del plazo de ofertas suele anticipar un pliego técnico más exigente o una revisión de lotes antes de la adjudicación.",
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – aviso 860205-2026 (rectificación de 842430-2026)",
+    "url": "https://ted.europa.eu/es/notice/-/detail/860205-2026"
+   },
+   "licitaciones": [
+    {
+     "numero": "TED 860205-2026 – Expediente 2026-145",
+     "objeto": "Material fungible de hemodinámica y catéteres",
+     "apertura": "2027-01-18",
+     "lugar": "· cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Hemodynamics consumables and catheters"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "Hospital Clínic de Barcelona tenders hemodynamics consumables and catheters",
+     "resumen": "Consorci Hospital Clínic de Barcelona published tender file 2026-145 on TED for the supply of hemodynamics consumables and catheters. An initial notice (TED 842430-2026, 12/3/2026) set a bid deadline of 1/11/2027; a later rectification (TED 860205-2026, 12/10/2026) extended the deadline to 1/18/2027, which is the deadline now in force.",
+     "accion": "Suppliers of hemodynamics consumables (catheters, guidewires, introducers): submit a bid before 1/18/2027.",
+     "comentario": "A recurring tender for hemodynamics consumables at a leading Spanish cardiovascular referral center; the deadline extension often precedes a more demanding technical specification or a lot revision before award."
+    }
+   }
+  },
+  {
    "id": "es-aemps-ps-51-2026-consejo-ue-reglamento-productos-sanitarios-dic-2026",
    "nivel": "amarillo",
    "tipo": "otro",
