@@ -1363,6 +1363,52 @@
      "accion": "Transcatheter valve manufacturers: the agreement expires around 12/21/2026 (calculated: signing + 12 months) unless extended; watch for the extension or a new tender, and for the void lots 7 and 11, which may be re-tendered."
     }
    }
+  },
+  {
+   "id": "es-sescam-resonancia-mancha-centro-dic2026",
+   "nivel": "verde",
+   "tipo": "otro",
+   "rubro": "imagenes",
+   "fecha": "2026-12-14",
+   "ambito": "España (Castilla-La Mancha)",
+   "organismo": "SESCAM - Hospital Universitario Mancha Centro (Alcázar de San Juan)",
+   "titulo": "El SESCAM instala una nueva resonancia magnética de 1,5 teslas en el Hospital Mancha Centro",
+   "resumen": "El Hospital Universitario Mancha Centro, de Alcázar de San Juan (Ciudad Real), recibió e instaló en su sala el imán de la nueva resonancia magnética de 1,5 teslas con herramientas de inteligencia artificial que mejoran la calidad de imagen y reducen el tiempo de adquisición, y que funciona sin recargas de helio. La inversión total es de 1.545.774,99 euros (973.547 euros en el equipo, 332.163 euros en obras de acondicionamiento de la sala y 240.063 euros en mantenimiento durante tres años). El montaje y las pruebas durarán entre 15 y 20 días, con puesta en marcha prevista a mediados de enero de 2027. El equipo sustituye a la resonancia anterior, con la que se realizaron unas 12.000 exploraciones en 2025; mientras tanto sigue operativa una resonancia móvil junto al Servicio de Rehabilitación.",
+   "accion": "Proveedores de equipamiento y mantenimiento de diagnóstico por imágenes: seguimiento de futuras renovaciones similares en la red del SESCAM.",
+   "fuente": {
+    "nombre": "CLMPress (Gobierno de Castilla-La Mancha)",
+    "url": "https://clmpress.com/n/2026/12/el-gobierno-regional-ultima-la-instalacion-de-la-nueva-resonancia-magnetica-del-hospital-universitario-mancha-centro-en-la-que-ha-invertido-mas-de-15-millones-de-euros/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "SESCAM installs a new 1.5-tesla MRI scanner at Mancha Centro Hospital",
+     "resumen": "The Mancha Centro University Hospital in Alcázar de San Juan (Ciudad Real) received and installed the magnet of its new 1.5-tesla MRI scanner, which includes AI tools that improve image quality and cut acquisition time and runs without helium refills. Total investment is 1,545,774.99 euros (973,547 euros for the equipment, 332,163 euros for room conditioning works and 240,063 euros for three years of maintenance). Assembly and testing will take 15 to 20 days, with commissioning expected in mid-January 2027. The unit replaces the previous scanner, which performed about 12,000 exams in 2025; a mobile MRI remains in operation next to the Rehabilitation Service in the meantime.",
+     "accion": "Imaging equipment and maintenance suppliers: watch for similar renewals across the SESCAM network."
+    }
+   }
+  },
+  {
+   "id": "es-aemps-retirada-esenta-stomahesive-nov2026",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "dispositivos",
+   "fecha": "2026-11-23",
+   "ambito": "España",
+   "organismo": "AEMPS",
+   "titulo": "La AEMPS ordena la retirada de determinadas pastas Esenta Stomahesive",
+   "resumen": "La AEMPS informó de la retirada de determinadas pastas Esenta Stomahesive (producto sanitario para el cuidado de estomas) debido a la posibilidad de contaminación con material extraño (Nota Informativa PS, 48/2026, con etiqueta de seguridad).",
+   "accion": "Centros, farmacias y pacientes con ostomía: comprobar lotes de Esenta Stomahesive y retirar las unidades afectadas según la nota de la AEMPS.",
+   "fuente": {
+    "nombre": "AEMPS - Notas informativas de productos sanitarios",
+    "url": "https://www.aemps.gob.es/informa/la-aemps-informa-de-la-retirada-de-determinadas-pastas-esenta-stomahesive-debido-a-la-posibilidad-de-contaminacion-con-material-extrano/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "AEMPS orders recall of certain Esenta Stomahesive pastes",
+     "resumen": "AEMPS reported the recall of certain Esenta Stomahesive pastes (a stoma-care medical device) due to possible contamination with foreign material (Safety Information Note PS, 48/2026, tagged Safety).",
+     "accion": "Centers, pharmacies and ostomy patients: check Esenta Stomahesive lots and remove affected units per the AEMPS notice."
+    }
+   }
   }
  ]
 }
