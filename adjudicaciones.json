@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10",
+ "actualizado": "2026-12-14",
  "adjudicaciones": [
   {
    "id": "ar-fernandez-hemodinamia-1177-26-femani",
@@ -242,6 +242,98 @@
      "detalle": "Award published in the Buenos Aires City Official Gazette No. 7357 of 04/30/2026: single line item, 1 unit of multiprogrammable pacemaker, for a total of ARS 2,100,000.00. Signed by Oscar Pablo Neira (Medical Director) and Gonzalo D. Ponce (Deputy Director of Administrative Management)."
     }
    }
+  },
+  {
+   "id": "ar-pami-ca-74-2026-unifarma",
+   "fecha": "2026-03-30",
+   "ambito": "Nación",
+   "organismo": "Instituto Nacional de Servicios Sociales para Jubilados y Pensionados (PAMI)",
+   "procedimiento": "Compulsa Abreviada por Vías de Excepción N° 74/2026 (Expediente EX-2025-135701479-INSSJP-GAEI#INSSJP) – Disposición DI-2026-225-INSSJP-GAEI#INSSJP",
+   "objeto": "Sistema para reparación valvular mitral, set de punción transeptal y dispositivo de cierre vascular percutáneo",
+   "rubro": "cardiovascular",
+   "proveedor": "Unifarma S.A.",
+   "monto": 87600000,
+   "moneda": "ARS",
+   "detalle": "Adjudicado el 30/03/2026 a Unifarma S.A. (CUIT 30-56828209-0) por un total de $87.600.000. Renglón 1: sistema para reparación valvular mitral, 1 unidad, $82.800.000; renglón 2: set de punción transeptal, 1 unidad, $2.000.000; renglón 3: dispositivo de cierre vascular percutáneo, 1 unidad, $2.800.000. Se presentaron tres oferentes: Sedesa S.A. (declarada inadmisible), Unifarma S.A. (adjudicataria) y Epione S.A. (desestimada por no convenencia económica).",
+   "vence": null,
+   "oferentes": 3,
+   "ofertas": [
+    {
+     "proveedor": "Sedesa S.A.",
+     "item": "Sistema para reparación valvular mitral / set de punción transeptal / dispositivo de cierre vascular percutáneo",
+     "precio": null,
+     "gano": false,
+     "trad": {
+      "en": {
+       "item": "Mitral valve repair system / transseptal puncture set / percutaneous vascular closure device"
+      }
+     }
+    },
+    {
+     "proveedor": "Unifarma S.A.",
+     "item": "Sistema para reparación valvular mitral / set de punción transeptal / dispositivo de cierre vascular percutáneo",
+     "precio": 87600000,
+     "gano": true,
+     "trad": {
+      "en": {
+       "item": "Mitral valve repair system / transseptal puncture set / percutaneous vascular closure device"
+      }
+     }
+    },
+    {
+     "proveedor": "Epione S.A.",
+     "item": "Sistema para reparación valvular mitral / set de punción transeptal / dispositivo de cierre vascular percutáneo",
+     "precio": null,
+     "gano": false,
+     "trad": {
+      "en": {
+       "item": "Mitral valve repair system / transseptal puncture set / percutaneous vascular closure device"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "Disposición DI-2026-225-INSSJP-GAEI#INSSJP, Boletín del Instituto PAMI",
+    "url": "http://institucional.pami.org.ar/files/boletines_inssjp/DI-2026-225-INSSJP-GAEI-INSSJP.pdf"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Mitral valve repair system, transseptal puncture set and percutaneous vascular closure device",
+     "detalle": "Awarded 03/30/2026 to Unifarma S.A. (CUIT 30-56828209-0) for a total of ARS 87,600,000. Line 1: mitral valve repair system, 1 unit, ARS 82,800,000; line 2: transseptal puncture set, 1 unit, ARS 2,000,000; line 3: percutaneous vascular closure device, 1 unit, ARS 2,800,000. Three bidders: Sedesa S.A. (declared inadmissible), Unifarma S.A. (awarded) and Epione S.A. (rejected for not being economically advantageous)."
+    }
+   },
+   "precios": [
+    {
+     "item": "Sistema para reparación valvular mitral",
+     "precio": 82800000,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "Mitral valve repair system"
+      }
+     }
+    },
+    {
+     "item": "Set de punción transeptal",
+     "precio": 2000000,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "Transseptal puncture set"
+      }
+     }
+    },
+    {
+     "item": "Dispositivo de cierre vascular percutáneo",
+     "precio": 2800000,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "Percutaneous vascular closure device"
+      }
+     }
+    }
+   ]
   },
   {
    "id": "ar-durand-hemodinamia-0223-26-biosud",
@@ -690,6 +782,118 @@
      "detalle": "The notice reports only the total amount, without a breakdown by line item."
     }
    }
+  },
+  {
+   "id": "ar-pami-resol-156-2025-boston-scientific",
+   "fecha": "2025-02-04",
+   "ambito": "Nación",
+   "organismo": "Instituto Nacional de Servicios Sociales para Jubilados y Pensionados (PAMI)",
+   "procedimiento": "Resolución RESOL-2025-156-INSSJP-DE#INSSJP (Expediente EX-2023-06130891-INSSJP-GPM#INSSJP) – ampliación de la Licitación Pública N° 5/23",
+   "objeto": "Provisión de insumos de hemodinamia a nivel nacional – ampliación del contrato (stent vascular periférico autoexpandible liberador de drogas)",
+   "rubro": "cardiovascular",
+   "proveedor": "Boston Scientific Argentina S.A.",
+   "monto": 204445944,
+   "moneda": "ARS",
+   "detalle": "Ampliación (Anexo I) de la Licitación Pública N° 5/23 (provisión de insumos de hemodinamia en todo el país, adjudicada originalmente por RESOL-2023-528), resuelta por RESOL-2025-156-INSSJP-DE#INSSJP del 04/02/2025, con vigencia para el período 24/08/2024 al 23/02/2025: 90 unidades de stent vascular periférico autoexpandible liberador de drogas a $2.271.621,60 cada una, total $204.445.944.",
+   "vence": "2025-02-23",
+   "fuente": {
+    "nombre": "Resolución RESOL-2025-156-INSSJP-DE#INSSJP, Boletín del Instituto PAMI",
+    "url": "http://institucional.pami.org.ar/files/boletines_inssjp/RESOL-2025-156-INSSJP-DE-INSSJP.pdf"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Nationwide supply of hemodynamics materials – contract extension (drug-eluting self-expanding peripheral vascular stent)",
+     "detalle": "Extension (Annex I) of Public Tender N° 5/23 (nationwide supply of hemodynamics materials, originally awarded under RESOL-2023-528), resolved by RESOL-2025-156-INSSJP-DE#INSSJP on 02/04/2025, valid for the 08/24/2024-02/23/2025 period: 90 units of drug-eluting self-expanding peripheral vascular stent at ARS 2,271,621.60 each, total ARS 204,445,944."
+    }
+   },
+   "precios": [
+    {
+     "item": "Stent vascular periférico autoexpandible liberador de drogas",
+     "precio": 2271621.6,
+     "cantidad": 90,
+     "trad": {
+      "en": {
+       "item": "Drug-eluting self-expanding peripheral vascular stent"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "ar-pami-resol-156-2025-mtg-group",
+   "fecha": "2025-02-04",
+   "ambito": "Nación",
+   "organismo": "Instituto Nacional de Servicios Sociales para Jubilados y Pensionados (PAMI)",
+   "procedimiento": "Resolución RESOL-2025-156-INSSJP-DE#INSSJP (Expediente EX-2023-06130891-INSSJP-GPM#INSSJP) – prórroga extraordinaria de la Licitación Pública N° 5/23",
+   "objeto": "Provisión de insumos de hemodinamia a nivel nacional – prórroga extraordinaria (stent coronario con droga y endoprótesis aórticas abdominales)",
+   "rubro": "cardiovascular",
+   "proveedor": "MTG Group S.R.L.",
+   "monto": 6447839674.69,
+   "moneda": "ARS",
+   "detalle": "Prórroga extraordinaria (Anexo II) de la Licitación Pública N° 5/23, resuelta por RESOL-2025-156-INSSJP-DE#INSSJP del 04/02/2025, vigente 24/02/2025-23/05/2025 o hasta que se adjudique el nuevo procedimiento: stent coronario con liberación de droga (limus o paclitaxel), 10.000 u. a $295.394,11 ($2.953.941.100); endoprótesis de aorta abdominal autoexpandible para cuellos angulados >60°, 51 u. a $24.788.417,53 ($1.264.209.294,03) más extensión, 100 u. a $5.760.479,58 ($576.047.958,00); endoprótesis de aorta abdominal autoexpandible de bajo perfil, 51 u. a $26.605.079,64 ($1.356.859.061,64) más extensión, 51 u. a $5.819.260,02 ($296.782.261,02). Total MTG Group en la prórroga: $6.447.839.674,69.",
+   "vence": "2025-05-23",
+   "fuente": {
+    "nombre": "Resolución RESOL-2025-156-INSSJP-DE#INSSJP, Boletín del Instituto PAMI",
+    "url": "http://institucional.pami.org.ar/files/boletines_inssjp/RESOL-2025-156-INSSJP-DE-INSSJP.pdf"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Nationwide supply of hemodynamics materials – extraordinary extension (drug-eluting coronary stent and abdominal aortic endoprostheses)",
+     "detalle": "Extraordinary extension (Annex II) of Public Tender N° 5/23, resolved by RESOL-2025-156-INSSJP-DE#INSSJP on 02/04/2025, valid 02/24/2025-05/23/2025 or until the new selection procedure is awarded: drug-eluting coronary stent (limus or paclitaxel), 10,000 units at ARS 295,394.11 (ARS 2,953,941,100); self-expanding abdominal aortic endoprosthesis for necks angled >60°, 51 units at ARS 24,788,417.53 (ARS 1,264,209,294.03) plus extension, 100 units at ARS 5,760,479.58 (ARS 576,047,958.00); low-profile self-expanding abdominal aortic endoprosthesis, 51 units at ARS 26,605,079.64 (ARS 1,356,859,061.64) plus extension, 51 units at ARS 5,819,260.02 (ARS 296,782,261.02). MTG Group's total in the extension: ARS 6,447,839,674.69."
+    }
+   },
+   "precios": [
+    {
+     "item": "Stent coronario con liberación de droga (limus o paclitaxel)",
+     "precio": 295394.11,
+     "cantidad": 10000,
+     "trad": {
+      "en": {
+       "item": "Drug-eluting coronary stent (limus or paclitaxel)"
+      }
+     }
+    },
+    {
+     "item": "Endoprótesis de aorta abdominal autoexpandible para cuellos angulados >60°",
+     "precio": 24788417.53,
+     "cantidad": 51,
+     "trad": {
+      "en": {
+       "item": "Self-expanding abdominal aortic endoprosthesis for necks angled >60°"
+      }
+     }
+    },
+    {
+     "item": "Extensión para endoprótesis aórtica (cuellos angulados >60°)",
+     "precio": 5760479.58,
+     "cantidad": 100,
+     "trad": {
+      "en": {
+       "item": "Extension for aortic endoprosthesis (necks angled >60°)"
+      }
+     }
+    },
+    {
+     "item": "Endoprótesis de aorta abdominal autoexpandible de bajo perfil",
+     "precio": 26605079.64,
+     "cantidad": 51,
+     "trad": {
+      "en": {
+       "item": "Low-profile self-expanding abdominal aortic endoprosthesis"
+      }
+     }
+    },
+    {
+     "item": "Extensión para endoprótesis aórtica (bajo perfil)",
+     "precio": 5819260.02,
+     "cantidad": 51,
+     "trad": {
+      "en": {
+       "item": "Extension for aortic endoprosthesis (low-profile)"
+      }
+     }
+    }
+   ]
   },
   {
    "id": "ar-hgajaf-angioplastia-femanimedical-106-20",

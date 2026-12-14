@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01",
+ "actualizado": "2026-12-14",
  "adjudicaciones": [
   {
    "id": "co-candelaria-11227007-caribe-osteosintesis",
@@ -146,6 +146,30 @@
    }
   },
   {
+   "id": "co-subred-centro-oriente-10716888-hospiclinic-angiografo-biplano",
+   "fecha": "2026-10-14",
+   "ambito": "Bogotá",
+   "organismo": "Subred Integrada de Servicios de Salud Centro Oriente E.S.E. – USS Santa Clara",
+   "procedimiento": "Contratación régimen especial con ofertas, ref. 02 BS 0097 2026 (id_contrato CO1.PCCNTR.10053664)",
+   "objeto": "Adquisición, reposición y renovación de un angiógrafo biplano para el servicio de Hemodinamia",
+   "rubro": "cardiovascular",
+   "proveedor": "Hospiclinic de Colombia S.A.S.",
+   "monto": 6333775000,
+   "moneda": "COP",
+   "detalle": "Contrato para la adquisición, reposición y renovación de un angiógrafo biplano para fortalecer el servicio de Hemodinamia de la Unidad de Servicios de Salud Santa Clara, en cumplimiento de la Resolución 000339/2026 del Ministerio de Salud, con vigencia del 26/10/2026 al 24/04/2027. El dataset abierto no desglosa ítems ni precios unitarios.",
+   "vence": "2027-04-24",
+   "fuente": {
+    "nombre": "datos.gov.co – SECOP II Contratos Electrónicos (réplica abierta de SECOP II)",
+    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10716888&isFromPublicArea=True&isModal=true&asPopupView=true"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Acquisition, replacement and renewal of a biplane angiograph for the Hemodynamics service",
+     "detalle": "Contract for the acquisition, replacement and renewal of a biplane angiograph to strengthen the Hemodynamics service at the Santa Clara Health Services Unit, in compliance with Ministry of Health Resolution 000339/2026, valid 10/26/2026 to 04/24/2027. The open dataset does not break down items or unit prices."
+    }
+   }
+  },
+  {
    "id": "co-rases8-10701869-medipohds-oncologiaintegral",
    "fecha": "2026-10-09",
    "ambito": "Atlántico (Soledad)",
@@ -166,6 +190,30 @@
     "en": {
      "objeto": "Comprehensive oncology health services: early detection, diagnosis, treatment and rehabilitation, chemotherapy administration, radiotherapy, and outpatient oncology medicines",
      "detalle": "This is a comprehensive, package-style oncology care services contract, not an award for a specific oncology drug with a unit price."
+    }
+   }
+  },
+  {
+   "id": "co-fllera-ibague-11002641-medtronic-hemodinamia-ecmo",
+   "fecha": "2026-10-02",
+   "ambito": "Tolima",
+   "organismo": "Hospital Federico Lleras Acosta de Ibagué E.S.E.",
+   "procedimiento": "Contratación régimen especial ref. 2026-0648 (id_contrato CO1.PCCNTR.10028533)",
+   "objeto": "Suministro de dispositivos médicos especializados para los servicios de hemodinamia, neurointervencionismo, radiología intervencionista, insuficiencia cardiopulmonar y terapia ECMO",
+   "rubro": "cardiovascular",
+   "proveedor": "Medtronic Colombia S.A.",
+   "monto": 237000000,
+   "moneda": "COP",
+   "detalle": "Contrato de suministro de dispositivos médicos especializados para la atención integral de pacientes de hemodinamia, neurointervencionismo, radiología intervencionista, insuficiencia cardiopulmonar y terapia ECMO, con vigencia del 05/10/2026 al 04/02/2027. El dataset abierto no desglosa ítems ni precios unitarios.",
+   "vence": "2027-02-04",
+   "fuente": {
+    "nombre": "datos.gov.co – SECOP II Contratos Electrónicos (réplica abierta de SECOP II)",
+    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11002641&isFromPublicArea=True&isModal=true&asPopupView=true"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Supply of specialized medical devices for hemodynamics, neurointervention, interventional radiology, cardiopulmonary failure and ECMO therapy services",
+     "detalle": "Supply contract for specialized medical devices for comprehensive care of hemodynamics, neurointervention, interventional radiology, cardiopulmonary failure and ECMO therapy patients, valid 10/05/2026 to 02/04/2027. The open dataset does not break down items or unit prices."
     }
    }
   },
@@ -192,6 +240,42 @@
      "detalle": "This is a comprehensive, package-style services contract, not an award for a specific oncology drug with a unit price."
     }
    }
+  },
+  {
+   "id": "co-julio-mendez-barreneche-10779125-invermedica-angiografo",
+   "fecha": "2026-09-04",
+   "ambito": "Magdalena",
+   "organismo": "E.S.E. Hospital Universitario Julio Méndez Barreneche, Santa Marta",
+   "procedimiento": "Contratación régimen especial ref. CDSAF20260090 (id_contrato CO1.PCCNTR.9861691)",
+   "objeto": "Adquisición, instalación y puesta en funcionamiento de un angiógrafo para el área de Cardiología",
+   "rubro": "cardiovascular",
+   "proveedor": "Invermedica S.A.S.",
+   "monto": 2240770000,
+   "moneda": "COP",
+   "detalle": "Contrato para la adquisición, instalación y puesta en funcionamiento de un (1) angiógrafo destinado al área de Cardiología del hospital, con vigencia del 10/09/2026 al 09/12/2026. El dataset abierto registra un único ítem (el equipo) sin desglose adicional de precio.",
+   "vence": "2026-12-09",
+   "fuente": {
+    "nombre": "datos.gov.co – SECOP II Contratos Electrónicos (réplica abierta de SECOP II)",
+    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10779125&isFromPublicArea=True&isModal=true&asPopupView=true"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Acquisition, installation and commissioning of an angiograph for the Cardiology department",
+     "detalle": "Contract for the acquisition, installation and commissioning of one (1) angiograph for the hospital's Cardiology department, valid 09/10/2026 to 12/09/2026. The open dataset records a single line item (the equipment) with no further price breakdown."
+    }
+   },
+   "precios": [
+    {
+     "item": "Angiógrafo para Cardiología",
+     "precio": 2240770000,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "Angiograph for Cardiology"
+      }
+     }
+    }
+   ]
   },
   {
    "id": "co-uniatlantico-10537733-osteonorte-osteosintesis",
@@ -416,6 +500,30 @@
     "en": {
      "objeto": "Purchase of biomedical equipment: defibrillator and external pacemaker",
      "detalle": "The contracts dataset does not report unit prices or per-item quantities."
+    }
+   }
+  },
+  {
+   "id": "co-fllera-ibague-10261870-abbott-hemodinamia-mayo",
+   "fecha": "2026-05-06",
+   "ambito": "Tolima",
+   "organismo": "Hospital Federico Lleras Acosta de Ibagué E.S.E.",
+   "procedimiento": "Contratación régimen especial ref. 2026-0365 (id_contrato CO1.PCCNTR.9492616)",
+   "objeto": "Suministro de dispositivos médicos para la atención de pacientes en los servicios de hemodinamia, neurointervencionismo y radiología intervencionista",
+   "rubro": "cardiovascular",
+   "proveedor": "Abbott Laboratories de Colombia S.A.S.",
+   "monto": 300000000,
+   "moneda": "COP",
+   "detalle": "Contrato de suministro de dispositivos médicos especializados para hemodinamia, neurointervencionismo y radiología intervencionista, con vigencia del 20/05/2026 al 19/10/2026. El dataset abierto no desglosa ítems ni precios unitarios.",
+   "vence": "2026-10-19",
+   "fuente": {
+    "nombre": "datos.gov.co – SECOP II Contratos Electrónicos (réplica abierta de SECOP II)",
+    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10261870&isFromPublicArea=True&isModal=true&asPopupView=true"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Supply of medical devices for patient care in hemodynamics, neurointervention and interventional radiology services",
+     "detalle": "Supply contract for specialized medical devices for hemodynamics, neurointervention and interventional radiology, valid 05/20/2026 to 10/19/2026. The open dataset does not break down items or unit prices."
     }
    }
   },
