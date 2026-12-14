@@ -1,6 +1,29 @@
 {
- "actualizado": "2026-12-11",
+ "actualizado": "2026-12-14",
  "noticias": [
+  {
+   "id": "mx-senado-imss-bienestar-ley-aprobada-dic-2026",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "otros",
+   "fecha": "2026-12-09",
+   "ambito": "Federal",
+   "organismo": "Senado de la República / IMSS-Bienestar",
+   "titulo": "Mexican Senate gives final floor approval to new IMSS-Bienestar health services law",
+   "resumen": "Mexico's Senate approved, in a final floor vote of 76-36 (general) and 75-36 (in particular), the new \"Ley de Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar,\" replacing the 2022 administrative decree with a full law. This follows the Senate committees' earlier 26-6-2 approval on December 7. The law makes IMSS-Bienestar the body legally responsible for providing free health services, medicines and medical supplies to over 50 million people without social security, creates a Consejo General de Coordinación chaired by the federal executive, and restructures state funding obligations.",
+   "accion": "The bill was sent to the Federal Executive to continue the constitutional enactment process after the Chamber of Deputies passed it on December 4 and the Senate approved it on December 9, 2026.",
+   "fuente": {
+    "nombre": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/09/senado-aprueba-nueva-ley-del-imss-bienestar-para-garantizar-servicios-medicos-gratuitos/"
+   },
+   "trad": {
+    "es": {
+     "titulo": "El Senado mexicano da la aprobación final en el pleno a la nueva ley del IMSS-Bienestar",
+     "resumen": "El Senado de México aprobó, en votación final de pleno de 76-36 (en lo general) y 75-36 (en lo particular), la nueva \"Ley de Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar\", que reemplaza el decreto administrativo de 2022 por una ley completa. Esto sigue a la aprobación previa en comisiones del Senado por 26-6-2 el 7 de diciembre. La ley convierte al IMSS-Bienestar en el organismo legalmente responsable de brindar servicios de salud, medicamentos e insumos médicos gratuitos a más de 50 millones de personas sin seguridad social, crea un Consejo General de Coordinación presidido por el Ejecutivo federal, y reestructura las obligaciones de financiamiento estatal.",
+     "accion": "El proyecto fue enviado al Ejecutivo Federal para continuar el proceso de promulgación constitucional, tras la aprobación de la Cámara de Diputados el 4 de diciembre y del Senado el 9 de diciembre de 2026."
+    }
+   }
+  },
   {
    "id": "mx-cofepris-biktarvy-venta-ilegal-lotes-dic-2026",
    "nivel": "rojo",
@@ -67,6 +90,29 @@
      "titulo": "Comisiones del Senado aprueban la nueva ley del IMSS-Bienestar (votación 26-6-2), que crea un organismo público descentralizado para la atención gratuita",
      "resumen": "Las Comisiones Unidas de Salud y de Estudios Legislativos Primera del Senado de México aprobaron, por 26 votos a favor, 6 en contra y 2 abstenciones, la nueva Ley del IMSS-Bienestar, que sustituye al decreto administrativo de agosto de 2022. La iniciativa de la presidenta Claudia Sheinbaum convierte al IMSS-Bienestar en un organismo público descentralizado con personalidad jurídica y presupuesto propio, mantiene a la Secretaría de Salud como rectora, y fija aportaciones anuales obligatorias de los estados (con descuento de participaciones federales en caso de incumplimiento) y una transición mínima de diez años para los estados que salgan del esquema. Cubre atención médica, medicamentos e insumos gratuitos para población sin seguridad social. Se esperaba que la iniciativa llegara al pleno del Senado el 8 de diciembre.",
      "accion": "Distribuidores de medicamentos e insumos médicos que venden al IMSS-Bienestar: seguir la votación en el pleno y las reglas de financiamiento estatal, que afectan la previsibilidad presupuestaria del programa de medicamentos e insumos gratuitos."
+    }
+   }
+  },
+  {
+   "id": "mx-cofepris-tirzepatide-mounjaro-zepbound-dic-2026",
+   "nivel": "rojo",
+   "tipo": "otro",
+   "rubro": "medicamentos",
+   "fecha": "2026-12-07",
+   "ambito": "Federal",
+   "organismo": "COFEPRIS",
+   "titulo": "COFEPRIS and Profeco warn of counterfeit tirzepatide (Mounjaro, Zepbound) sold online in Mexico",
+   "resumen": "COFEPRIS and Profeco issued a joint warning about products claiming to contain tirzepatide (the active ingredient in Mounjaro and Zepbound) being sold without sanitary registration through social media, e-commerce platforms and apps, as injectable solutions, prefilled pens, drops and patches. The agencies said the products' origin is unknown and they may not actually contain tirzepatide or may contain other harmful substances, and warned that Eli Lilly y Compañía de México is the only authorized importer/distributor of tirzepatide in Mexico.",
+   "accion": "COFEPRIS/Profeco advise against buying from unauthorized online sellers, tianguis or informal markets, and tell consumers to verify sellers have a physical establishment in Mexico and valid sanitary authorization (Aviso de Funcionamiento/Licencia Sanitaria).",
+   "fuente": {
+    "nombre": "El Independiente (México)",
+    "url": "https://elindependiente.mx/estados/2026/12/07/advierten-por-medicamentos-falsificados-para-diabetes-y-obesidad-en-mexico/"
+   },
+   "trad": {
+    "es": {
+     "titulo": "COFEPRIS y Profeco alertan sobre tirzepatida falsificada (Mounjaro, Zepbound) vendida en línea en México",
+     "resumen": "COFEPRIS y Profeco emitieron una advertencia conjunta sobre productos que dicen contener tirzepatida (el principio activo de Mounjaro y Zepbound) vendidos sin registro sanitario a través de redes sociales, plataformas de comercio electrónico y aplicaciones, en forma de soluciones inyectables, plumas prellenadas, gotas y parches. Las agencias señalaron que se desconoce el origen de estos productos y que podrían no contener realmente tirzepatida o contener otras sustancias nocivas, y advirtieron que Eli Lilly y Compañía de México es el único importador/distribuidor autorizado de tirzepatida en el país.",
+     "accion": "COFEPRIS/Profeco recomiendan no comprar a vendedores en línea no autorizados, tianguis o mercados informales, y verificar que los vendedores tengan un establecimiento físico en México y autorización sanitaria vigente (Aviso de Funcionamiento/Licencia Sanitaria)."
     }
    }
   },

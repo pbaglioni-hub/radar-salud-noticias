@@ -1,6 +1,75 @@
 {
- "actualizado": "2026-12-11",
+ "actualizado": "2026-12-14",
  "noticias": [
+  {
+   "id": "minsal-cenabast-eficiencia-hospitalaria-dic-2026",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "otros",
+   "fecha": "2026-12-13",
+   "ambito": "Nacional",
+   "organismo": "Ministerio de Salud (Minsal)",
+   "titulo": "Minsal anuncia política de compras públicas hospitalarias centrada en Cenabast y evaluación por desempeño",
+   "resumen": "La ministra May Chomalí anunció que los hospitales públicos iniciarán 2027 sin deuda de arrastre del año anterior, gracias a un nuevo Consejo de Eficiencia Hospitalaria (integrado por académicos, exdirectores de hospitales y representantes públicos/privados) que asesora a los hospitales con mayores brechas presupuestarias. Las compras se canalizarán preferentemente vía licitaciones a través de Cenabast en lugar de compra directa, y la próxima Ley de Presupuesto evaluará a los hospitales por producción (consultas, cirugías, exámenes) en vez de por ejecución presupuestaria. También se anunció un segundo prestador oncológico automático antes del 11/03/2027 para reducir a cero los atrasos en garantías GES de cáncer.",
+   "accion": "Los hospitales deberán migrar compras a Cenabast priorizando licitaciones; nueva evaluación por desempeño en el Presupuesto 2027; implementación de referencia automática a segundo prestador oncológico antes de marzo de 2027.",
+   "fuente": {
+    "nombre": "Está Pasando / 24Horas",
+    "url": "https://estapasando.cl/politica/ministra-may-chomali-anuncia-cambio-radical-en-la-salud-publica/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Minsal announces hospital public-procurement policy centered on Cenabast and performance evaluation",
+     "resumen": "Health Minister May Chomalí announced that public hospitals will start 2027 without carryover debt from the previous year, thanks to a new Hospital Efficiency Council (made up of academics, former hospital directors and public/private representatives) that advises hospitals with the largest budget gaps. Procurement will be channeled preferentially through Cenabast tenders instead of direct purchases, and the upcoming Budget Law will evaluate hospitals by output (consultations, surgeries, tests) rather than by budget execution. A second automatic oncology provider was also announced for before 3/11/2027 to bring cancer GES guarantee delays down to zero.",
+     "accion": "Hospitals will have to migrate purchases to Cenabast, prioritizing tenders; new performance-based evaluation in the 2027 Budget; implementation of automatic referral to a second oncology provider before March 2027."
+    }
+   }
+  },
+  {
+   "id": "minsal-ebola-rdc-restricciones-viajeros-dic-2026",
+   "nivel": "rojo",
+   "tipo": "otro",
+   "rubro": "otros",
+   "fecha": "2026-12-10",
+   "ambito": "Nacional",
+   "organismo": "Ministerio de Salud (Minsal)",
+   "titulo": "Chile restringe el ingreso de viajeros procedentes de la República Democrática del Congo por brote de ébola",
+   "resumen": "Mediante la Resolución Exenta N.º 1.404 (24/11/2026), Minsal estableció medidas excepcionales de ingreso vigentes hasta el 31/01/2027: extranjeros sin residencia que estuvieron en la RD Congo en los 21 días previos no pueden ingresar (salvo autorización humanitaria), y chilenos/residentes que estuvieron allí deben cumplir cuarentena de 21 días. Viajeros de otros 9 países de riesgo (Angola, Burundi, República Centroafricana, Congo, Ruanda, Sudán del Sur, Tanzania, Uganda, Zambia) reciben seguimiento epidemiológico diario. Según la OMS, al 3/11/2026 había 10.668 casos confirmados y 5.198 muertes en la RD Congo (letalidad 48,7%) por el virus ébola Bundibugyo, sin vacuna ni tratamiento específico aprobado; Chile no reporta transmisión local.",
+   "accion": "Los viajeros deben declarar itinerario; quienes vinieron de la RD Congo deben cumplir cuarentena domiciliaria de 21 días; los viajeros de los 9 países de riesgo reciben evaluación epidemiológica y seguimiento diario.",
+   "fuente": {
+    "nombre": "Portal Red Salud",
+    "url": "https://portalredsalud.cl/2026/12/10/chile-refuerza-la-vigilancia-sanitaria-ante-el-brote-de-ebola-en-africa-y-establece-medidas-excepcionales-de-ingreso/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Chile restricts entry of travelers from the Democratic Republic of Congo over Ebola outbreak",
+     "resumen": "Through Exempt Resolution No. 1,404 (11/24/2026), Minsal set exceptional entry measures in force until 1/31/2027: non-resident foreigners who were in the DR Congo in the previous 21 days cannot enter (except for humanitarian authorization), and Chilean citizens/residents who were there must undergo a 21-day quarantine. Travelers from 9 other at-risk countries (Angola, Burundi, Central African Republic, Congo, Rwanda, South Sudan, Tanzania, Uganda, Zambia) receive daily epidemiological follow-up. According to the WHO, as of 11/3/2026 there were 10,668 confirmed cases and 5,198 deaths in the DR Congo (48.7% fatality rate) from Bundibugyo ebolavirus, with no approved vaccine or specific treatment; Chile reports no local transmission.",
+     "accion": "Travelers must declare their itinerary; those coming from the DR Congo must undergo 21-day home quarantine; travelers from the 9 at-risk countries receive epidemiological evaluation and daily follow-up."
+    }
+   }
+  },
+  {
+   "id": "isp-despidos-35-funcionarios-dic-2026",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "otros",
+   "fecha": "2026-12-09",
+   "ambito": "Nacional",
+   "organismo": "ISP",
+   "titulo": "ISP despide a 35 funcionarios en medio de ajuste presupuestario e irregularidades institucionales",
+   "resumen": "El Instituto de Salud Pública (ISP) desvinculó o notificó término de contrato a 35 funcionarios, una cifra muy superior a años previos (máximo 7). El mayor grupo (5 personas) proviene del área de Tecnologías de la Información, pese a que esa unidad recibió una inversión superior a 5.000 millones de pesos. Fuentes internas señalan que las apelaciones de los trabajadores no se estarían tramitando según protocolo y hay preocupación por una eventual externalización de funciones que podría traspasar información sensible a privados.",
+   "accion": "Los trabajadores afectados están presentando apelaciones internas; la situación está bajo observación de gremios del sector público.",
+   "fuente": {
+    "nombre": "El Ciudadano",
+    "url": "https://www.elciudadano.com/en/35-employees-laid-off-at-public-health-institute-amid-institutional-irregularities/12/09/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "ISP lays off 35 employees amid budget adjustment and institutional irregularities",
+     "resumen": "Chile's Public Health Institute (ISP) dismissed or notified contract termination to 35 employees, a figure far higher than in previous years (maximum of 7). The largest group (5 people) comes from the Information Technology area, even though that unit received an investment of over 5 billion pesos. Internal sources say workers' appeals are reportedly not being processed per protocol, and there is concern about possible outsourcing that could transfer sensitive information to private parties.",
+     "accion": "Affected workers are filing internal appeals; the situation is being watched by public-sector unions."
+    }
+   }
+  },
   {
    "id": "cl-tocopilla-ecografo-sqm-dic-2026",
    "nivel": "verde",

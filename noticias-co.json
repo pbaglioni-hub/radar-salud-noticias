@@ -1,6 +1,54 @@
 {
- "actualizado": "2026-12-11",
+ "actualizado": "2026-12-14",
  "noticias": [
+  {
+   "id": "co-huc-uci-recuperacion-posquirurgica-dic-2026",
+   "nivel": "verde",
+   "tipo": "otro",
+   "rubro": "otros",
+   "fecha": "2026-12-11",
+   "ambito": "Bolívar (Cartagena)",
+   "organismo": "Hospital Universitario del Caribe",
+   "titulo": "Gobernación de Bolívar inaugura nueva UCI y área de recuperación posquirúrgica en el Hospital Universitario del Caribe",
+   "resumen": "La Gobernación de Bolívar entregó la remodelación de nueve habitaciones de cuidados intensivos (UCI) y 14 camas de recuperación posquirúrgica en el tercer piso del Hospital Universitario del Caribe (HUC), en Cartagena, con una inversión cercana a los 900 millones de pesos colombianos. El gobernador Yamil Arana Padauí y el gerente del HUC, Rodrigo Arzuza Jiménez, entregaron las nuevas áreas el 11 de diciembre de 2026.",
+   "accion": "Habilitación de infraestructura hospitalaria remodelada que amplía la capacidad de cuidados intensivos y recuperación posquirúrgica en un hospital público de tercer nivel.",
+   "fuente": {
+    "nombre": "Revista Metro",
+    "url": "https://revistametro.co/2026/12/gobernacion-inaugura-nueva-uci-y-area-de-recuperacion-posquirurgica-en-el-hospital-universitario-del-caribe/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Bolívar's regional government opens new ICU and post-surgical recovery area at Hospital Universitario del Caribe",
+     "resumen": "The Bolívar regional government delivered the remodeling of nine intensive care unit (ICU) rooms and 14 post-surgical recovery beds on the third floor of Hospital Universitario del Caribe (HUC), in Cartagena, with an investment of close to 900 million Colombian pesos. Governor Yamil Arana Padauí and HUC manager Rodrigo Arzuza Jiménez delivered the new areas on December 11, 2026.",
+     "accion": "Commissioning of remodeled hospital infrastructure that expands intensive-care and post-surgical recovery capacity at a public tertiary-level hospital."
+    }
+   }
+  },
+  {
+   "id": "co-invima-422-2026-medtronic-selectsecure-omniasecure",
+   "nivel": "rojo",
+   "tipo": "otro",
+   "rubro": "cardiovascular",
+   "fecha": "2026-12-10",
+   "ambito": "Nacional",
+   "organismo": "INVIMA",
+   "titulo": "INVIMA alerta por posible falla de fijación en electrodo de desfibrilación de Medtronic (SelectSecure/OmniaSecure MRI SureScan)",
+   "resumen": "Alerta sanitaria No. 422-2026 (Tecnovigilancia), publicada el 10/12/2026, sobre el electrodo de desfibrilación SelectSecure MRI SureScan, modelo OmniaSecure 3930M, de Medtronic Inc. (registro sanitario 2017DM-0000561-R1). Medtronic identificó que algunas unidades pasaron por un paso de manufactura que requiere evaluación técnica adicional; esto podría debilitar la fijación del electrodo durante el implante, generar dificultades de colocación o causar trauma tisular por intentos repetidos de implante. La alerta cita como fuente original a la ANSM de Francia y está clasificada \"en seguimiento\".",
+   "accion": "INVIMA pide a las instituciones trazar el producto afectado, contactar al importador/distribuidor para conocer el plan de acción correctivo del fabricante, y a los profesionales de salud e IPS reportar eventos o incidentes relacionados al programa de Tecnovigilancia.",
+   "fuente": {
+    "nombre": "INVIMA – Alertas sanitarias",
+    "url": "https://www.invima.gov.co/alertas-sanitarias/cable-de-desfibrilacion"
+   },
+   "comentario": "Una falla de fijación en un electrodo de desfibrilación de un fabricante líder puede derivar en trazabilidad reforzada y reemplazo preventivo de stock en los centros de electrofisiología que lo tengan implantado o en inventario, abriendo una ventana comercial puntual para proveedores alternativos de electrodos compatibles.",
+   "trad": {
+    "en": {
+     "titulo": "INVIMA warns of possible fixation issue in a Medtronic defibrillation lead (SelectSecure/OmniaSecure MRI SureScan)",
+     "resumen": "Health alert No. 422-2026 (Technovigilance), published on 12/10/2026, concerns the SelectSecure MRI SureScan defibrillation lead, model OmniaSecure 3930M, from Medtronic Inc. (sanitary registration 2017DM-0000561-R1). Medtronic identified that some units went through a manufacturing step that requires additional technical evaluation; this could weaken lead fixation during implant, cause placement difficulties, or cause tissue trauma from repeated implant attempts. The alert cites France's ANSM as the original source and is classified as \"under follow-up.\"",
+     "accion": "INVIMA asks institutions to trace the affected product, contact the importer/distributor for the manufacturer's corrective action plan, and asks health professionals and IPS to report related events or incidents to the Technovigilance program.",
+     "comentario": "A fixation issue in a leading manufacturer's defibrillation lead could lead to reinforced traceability and preventive stock replacement at electrophysiology centers that implanted or stock it, opening a narrow commercial window for alternative compatible-lead suppliers."
+    }
+   }
+  },
   {
    "id": "co-minsalud-upc-2027-consulta-publica-dic-2026",
    "nivel": "amarillo",

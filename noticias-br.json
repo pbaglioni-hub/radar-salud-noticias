@@ -1,6 +1,29 @@
 {
- "actualizado": "2026-12-11",
+ "actualizado": "2026-12-14",
  "noticias": [
+  {
+   "id": "br-acarape-hospital-municipal-dez-2026",
+   "nivel": "verde",
+   "tipo": "otro",
+   "rubro": "otros",
+   "fecha": "2026-12-11",
+   "ambito": "Municipal (Ceará)",
+   "organismo": "Prefeitura Municipal de Acarape / Governo do Estado do Ceará",
+   "titulo": "Acarape opens its first municipal hospital in Ceará state, Brazil",
+   "resumen": "The city of Acarape, in Ceará state, inaugurated the Hospital Municipal de Acarape on December 11, 2026 — the city's first-ever municipal hospital, built on the site of the former basic health unit. The roughly R$2 million facility (partly funded by the Ceará state government), covering nearly 1,000 m², has 7 inpatient beds, 2 observation beds and a 2-bed stabilization room with mechanical ventilators. It operates 24/7, with an estimated 4,500 visits/month, offering urgent/emergency care, general medicine, lab tests, ultrasound, and specialist appointments including cardiology, gynecology and obstetrics.",
+   "accion": "The hospital is now operational and open to the public for emergency and outpatient care, including cardiology consultations.",
+   "fuente": {
+    "nombre": "Repórter Ceará",
+    "url": "https://reporterceara.com.br/2026/12/11/acarape-inaugura-nesta-sexta-11-o-primeiro-hospital-municipal-da-sua-historia/"
+   },
+   "trad": {
+    "es": {
+     "titulo": "Acarape inaugura su primer hospital municipal en el estado de Ceará, Brasil",
+     "resumen": "La ciudad de Acarape, en el estado de Ceará, inauguró el 11 de diciembre de 2026 el Hospital Municipal de Acarape, el primer hospital municipal de su historia, construido en el predio de la antigua unidad básica de salud. El establecimiento, de unos R$2 millones (financiado en parte por el gobierno del estado de Ceará) y casi 1.000 m², cuenta con 7 camas de internación, 2 camas de observación y una sala de estabilización de 2 camas con ventiladores mecánicos. Funciona las 24 horas, con un estimado de 4.500 atenciones mensuales, y ofrece atención de urgencia/emergencia, medicina general, análisis de laboratorio, ecografía y consultas de especialidades, incluida cardiología, ginecología y obstetricia.",
+     "accion": "El hospital ya está operativo y abierto al público para atención de emergencia y ambulatoria, incluidas consultas de cardiología."
+    }
+   }
+  },
   {
    "id": "br-forca-nacional-sus-base-fortaleza-dez-2026",
    "nivel": "verde",

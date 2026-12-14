@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13",
+ "actualizado": "2026-12-14",
  "noticias": [
   {
    "id": "it-policlinico-milano-circolazione-extracorporea-2026",
@@ -75,6 +75,29 @@
      "titulo": "IRCCS Neuromed tenders a high-end multidisciplinary cardiovascular ultrasound system with AI-assisted analysis",
      "resumen": "IRCCS Neuromed (Molise), under the \"Italian network of excellence for advanced diagnosis – INNOVA\" project, launched a tender for a high-end multidisciplinary cardiovascular ultrasound system for 2D, 3D/4D diagnostics and AI-assisted advanced analysis, worth €300,000.",
      "accion": "High-end echocardiography suppliers: bids close 14/1/2027."
+    }
+   }
+  },
+  {
+   "id": "it-manovra-2027-stabilizzazioni-sanita-militare-dic",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "otros",
+   "fecha": "2026-12-11",
+   "ambito": "Nacional",
+   "organismo": "Parlamento italiano – Legge di Bilancio 2027",
+   "titulo": "Ley de presupuesto 2027: prórroga de estabilizaciones de personal sanitario hasta 2027 y cambios en inversiones farmacéuticas",
+   "resumen": "Los relatores de la ley de presupuesto presentaron tres enmiendas: prorrogar hasta el 31/12/2027 los procedimientos de estabilización de médicos, enfermeros y personal sociosanitario del SSN (art. 20, decreto legislativo 75/2017); crear un fondo de 2 millones de euros anuales (2027-2028) para reorganizar la Sanidad Militar; y ampliar las inversiones que cuentan para incentivos de innovación farmacéutica, incluyendo investigación preclínica y actividades subcontratadas.",
+   "accion": "Las enmiendas deben aprobarse en la Comisión de Presupuesto y luego en el pleno de la Cámara.",
+   "fuente": {
+    "nombre": "Quotidiano Sanità",
+    "url": "https://quotidianosanita.it/governo-e-parlamento/manovra-dai-relatori-proroga-per-le-stabilizzazioni-nella-sanita-e-riordino-della-sanita-militare-modifiche-anche-agli-investimenti-farmaceutici/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "2027 budget law: health-staff stabilization extended to 2027 and changes to pharmaceutical investment rules",
+     "resumen": "The budget-law rapporteurs filed three amendments: extending to December 31, 2027 the stabilization procedures for doctors, nurses and socio-health staff in the National Health Service (Article 20, decree-law 75/2017); creating a €2 million annual fund (2027-2028) to reorganize Military Health; and broadening the investments that count toward pharmaceutical-innovation incentives, including preclinical research and work outsourced to third parties.",
+     "accion": "The amendments must be approved in the Budget Committee and then in the full Chamber."
     }
    }
   },
@@ -212,6 +235,75 @@
      "titulo": "Tor Vergata University Hospital (Rome) tenders 8 cath lab lots worth €2.26M: IVUS, OCT, drug-coated balloons and renal denervation; bids due 20/1/2027",
      "resumen": "Tor Vergata University Hospital published on TED (notice 858273-2026, 10/12/2026) an open procedure for the three-year supply of cath lab devices in 8 lots worth €2,263,125: mechanical IVUS catheter (€663,000), radiofrequency renal sympathetic denervation (€382,500), optical coherence tomography (€367,200), limus-family drug-coated balloon (€367,200), paclitaxel-coated balloon (€336,600), scoring balloon, cutting balloon and guide catheter extension. Bid deadline: 20/1/2027 at 12:00.",
      "accion": "Intravascular imaging, drug-coated balloon and renal denervation suppliers: bid before 20/1/2027."
+    }
+   }
+  },
+  {
+   "id": "it-lazio-rems-ceccano-hospital-comunidad-dic-2026",
+   "nivel": "verde",
+   "tipo": "otro",
+   "rubro": "otros",
+   "fecha": "2026-12-10",
+   "ambito": "Regione Lazio (Frosinone)",
+   "organismo": "Regione Lazio",
+   "titulo": "Lacio inaugura la REMS \"Augusto Tamburini\" y el nuevo Hospital de Comunidad de Ceccano",
+   "resumen": "El presidente de la Región Lacio, Francesco Rocca, inauguró en Ceccano (Frosinone) la REMS \"Augusto Tamburini\", con 40 camas en dos módulos (20 ya operativas), financiada con 6,2 millones de euros del Ministerio de Salud y del Ministerio de Economía. El mismo día se inauguró el nuevo Hospital de Comunidad de Ceccano, con 20 camas para estancias cortas de hasta 30 días, financiado con más de 2,7 millones de euros de fondos PNRR.",
+   "accion": "El segundo módulo de 20 camas de la REMS se activará de forma gradual a medida que se complete el personal.",
+   "fuente": {
+    "nombre": "Regione Lazio (comunicado oficial)",
+    "url": "https://regione.lazio.it/notizie/Inaugurata-nuova-Residenza-Esecuzione-Misure-Sicurezza-REMS-Ceccano"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Lazio inaugurates the \"Augusto Tamburini\" REMS and the new Ceccano Community Hospital",
+     "resumen": "Lazio Region president Francesco Rocca inaugurated the \"Augusto Tamburini\" REMS (secure residential mental-health facility) in Ceccano (Frosinone), with 40 beds in two modules (20 already operational), funded with €6.2 million from the Ministry of Health and the Ministry of Economy. The new Ceccano Community Hospital was inaugurated the same day, with 20 beds for short stays of up to 30 days, funded with over €2.7 million in PNRR (recovery-plan) funds.",
+     "accion": "The REMS's second 20-bed module will open gradually as staffing is completed."
+    }
+   }
+  },
+  {
+   "id": "it-aifa-rapporto-ispettivo-farmacovigilanza-2025-dic",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "medicamentos",
+   "fecha": "2026-12-10",
+   "ambito": "Nacional",
+   "organismo": "AIFA",
+   "titulo": "AIFA publica el informe de inspecciones de farmacovigilancia 2025: 104 no conformidades detectadas",
+   "resumen": "AIFA realizó 16 inspecciones de rutina a 29 titulares de autorización de comercialización en 2025, detectando 104 no conformidades (9 críticas, 37 mayores, 58 menores). Los principales hallazgos incluyeron deficiencias en los sistemas de calidad y auditorías internas, retrasos en la actualización de información de producto tras recomendaciones del PRAC, y errores en la notificación de reacciones adversas sospechadas en 10 de las 16 inspecciones.",
+   "accion": "AIFA continuará su programa de inspecciones de farmacovigilancia; las empresas con no conformidades críticas o mayores deberán implementar planes correctivos.",
+   "fuente": {
+    "nombre": "RIFday",
+    "url": "https://www.rifday.it/2026/12/10/farmacovigilanza-pubblicato-rapporto-aifa-su-attivita-ispettiva-2025-rilevate-104-criticita/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "AIFA publishes 2025 pharmacovigilance inspection report: 104 non-conformities found",
+     "resumen": "AIFA carried out 16 routine inspections of 29 marketing-authorization holders in 2025, finding 104 non-conformities (9 critical, 37 major, 58 minor). Key findings included weaknesses in quality systems and internal audits, delays updating product information after PRAC recommendations, and errors reporting suspected adverse reactions in 10 of the 16 inspections.",
+     "accion": "AIFA will continue its pharmacovigilance inspection program; companies with critical/major non-conformities must implement corrective action plans."
+    }
+   }
+  },
+  {
+   "id": "it-manovra-2027-organismo-controllo-sanitario-dic",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "otros",
+   "fecha": "2026-12-10",
+   "ambito": "Nacional",
+   "organismo": "Parlamento italiano – Legge di Bilancio 2027",
+   "titulo": "La ley de presupuesto 2027 convierte al organismo de control sanitario en estructura de primer nivel del Ministerio de Salud",
+   "resumen": "Una enmienda gubernamental a la ley de presupuesto 2027, presentada en la Comisión de Presupuesto de la Cámara, convierte al \"Organismo di verifica e controllo sull'assistenza sanitaria\" (creado en 2024, reformado por el decreto-ley 144/2026) en estructura de primer nivel del Ministero della Salute, dependiendo directamente del Ministro. El organismo supervisa el Plan Nacional de Salud, reconoce y revoca el carácter científico de los IRCCS y coordina la prevención sanitaria. El informe técnico indica que no implica nuevos costos para las finanzas públicas.",
+   "accion": "La enmienda debe aprobarse junto con la ley de presupuesto 2027 en el Parlamento.",
+   "fuente": {
+    "nombre": "Quotidiano Sanità",
+    "url": "https://quotidianosanita.it/governo-e-parlamento/manovra-lorganismo-di-controllo-diventa-una-struttura-di-primo-livello-del-ministero-della-salute/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "2027 budget law makes the healthcare oversight body a first-level Ministry of Health structure",
+     "resumen": "A government amendment to the 2027 budget law, filed in the Chamber's Budget Committee, turns the \"Organismo di verifica e controllo sull'assistenza sanitaria\" (created in 2024, reshaped by decree-law 144/2026) into a first-level structure of the Ministry of Health, reporting directly to the Minister. The body oversees the National Health Plan, grants/revokes IRCCS scientific recognition, and coordinates disease prevention. Its technical report states there are no new costs to public finances.",
+     "accion": "The amendment must be approved along with the 2027 budget law in Parliament."
     }
    }
   },

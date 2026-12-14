@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11",
+ "actualizado": "2026-12-14",
  "noticias": [
   {
    "id": "es-ted-ics-implantes-cardiacos-agregado-dic2026",
@@ -35,6 +35,29 @@
      "titulo": "ICS tenders aggregated supply of cardiac implants for its centers",
      "resumen": "Institut Català de la Salut published tender file 1101488226 on TED for the aggregated supply of cardiac implants for its network of centers, with a bid deadline of 15 January 2027.",
      "accion": "Cardiac implant suppliers: submit a bid before 15/1/2027."
+    }
+   }
+  },
+  {
+   "id": "sanidad-rd-1094-2026-comite-cuidados-dic",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "otros",
+   "fecha": "2026-12-10",
+   "ambito": "Nacional",
+   "organismo": "Ministerio de Sanidad",
+   "titulo": "Nuevo Real Decreto regula el Comité de Cuidados en Salud como órgano interministerial",
+   "resumen": "El Real Decreto 1094/2026, de 10 de diciembre, transforma el Comité de Cuidados en Salud —creado en 2024 como grupo de trabajo del Ministerio de Sanidad— en un órgano colegiado interministerial de la Administración General del Estado. Lo preside la Secretaría de Estado de Sanidad, con vicepresidencias del Instituto de Salud Carlos III y de la Comisión Interministerial para la Transformación y Sostenibilidad de los Cuidados de Larga Duración, e incluye representación de los Ministerios de Derechos Sociales, Ciencia, Igualdad y Defensa. El decreto regula por primera vez el nombramiento de la Directora de Cuidados en España (vinculada a la OMS) y de la Coordinadora Ejecutiva, y da seguimiento al Marco Estratégico para los Cuidados de Enfermería 2025-2027.",
+   "accion": "El comité analizará las necesidades asistenciales, propondrá mejoras normativas, evaluará los cuidados con criterios de calidad, seguridad y equidad, y asesorará sobre planificación de plantillas de enfermería.",
+   "fuente": {
+    "nombre": "Ministerio de Sanidad (nota de prensa)",
+    "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=7019"
+   },
+   "trad": {
+    "en": {
+     "titulo": "New Royal Decree regulates the Health Care Committee as an inter-ministerial body",
+     "resumen": "Royal Decree 1094/2026, of December 10, turns the Health Care Committee — created in 2024 as a Ministry of Health working group — into an inter-ministerial collegiate body of the General State Administration. It is chaired by the State Secretariat for Health, with vice-chairs from the Carlos III Health Institute and the Inter-ministerial Commission for the Transformation and Sustainability of Long-Term Care, and includes representation from the Ministries of Social Rights, Science, Equality and Defense. The decree regulates for the first time the appointment of Spain's Director of Nursing/Care (linked to the WHO) and an Executive Coordinator, and follows up on the 2025-2027 Strategic Framework for Nursing Care.",
+     "accion": "The committee will analyze care needs, propose regulatory improvements, evaluate care using quality, safety and equity criteria, and advise on nursing staffing planning."
     }
    }
   },

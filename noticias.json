@@ -1,6 +1,75 @@
 {
- "actualizado": "2026-12-11",
+ "actualizado": "2026-12-14",
  "noticias": [
+  {
+   "id": "anmat-7787-2026-alcohol-sanicol-dic",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "otros",
+   "fecha": "2026-12-14",
+   "ambito": "Nación",
+   "organismo": "ANMAT",
+   "titulo": "ANMAT prohíbe un alcohol etílico Sanicol sin registro sanitario",
+   "resumen": "Mediante la Disposición 7787/2026, ANMAT prohibió en todo el país el uso, la comercialización, la distribución y la publicidad (incluida la venta online) del \"Alcohol etílico 70° - Desinfectante de superficies\" marca Sanicol, elaborado por Alcofrac S.A., en todos sus lotes. La investigación comenzó por denuncias de olor extraño, irritación en las manos y fallas de cierre/llenado de los envases; se detectó que el producto no tenía registro nacional, que el certificado provincial de inscripción (N° 028194) estaba vencido, y que la empresa no estaba habilitada ante ANMAT como elaboradora, fraccionadora o importadora.",
+   "accion": "Verificar si el producto \"Alcohol etílico 70° Sanicol\" (Alcofrac S.A.) está en inventario de insumos de limpieza/desinfección institucional y retirarlo de circulación hasta su regularización.",
+   "fuente": {
+    "nombre": "El Once",
+    "url": "https://elonce.com/sociedad/anmat-prohibio-un-alcohol-etilico-tras-detectar-irregularidades-en-su-comercializacion.htm"
+   },
+   "trad": {
+    "en": {
+     "titulo": "ANMAT bans a Sanicol ethyl alcohol product with no sanitary registration",
+     "resumen": "Through Disposition 7787/2026, ANMAT banned nationwide the use, sale, distribution and advertising (including online sales) of the \"70° Ethyl Alcohol - Surface Disinfectant\" Sanicol brand, made by Alcofrac S.A., across all lots. The investigation began after complaints of an unusual odor, hand irritation and sealing/filling defects in the containers; the product was found to lack national registration, its provincial registration certificate (No. 028194) had expired, and the company was not authorized by ANMAT as a manufacturer, packager or importer.",
+     "accion": "Check whether the \"70° Ethyl Alcohol Sanicol\" product (Alcofrac S.A.) is part of institutional cleaning/disinfection stock and withdraw it from circulation until it is regularized."
+    }
+   }
+  },
+  {
+   "id": "msal-131-dependencias-nacion-dic-2026",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "otros",
+   "fecha": "2026-12-12",
+   "ambito": "Nación",
+   "organismo": "Ministerio de Salud de la Nación",
+   "titulo": "Salud elimina 131 dependencias y proyecta un ahorro de $23.000 millones",
+   "resumen": "El Ministerio de Salud, a cargo de Mario Lugones, eliminó 131 dependencias dentro de su estructura (que afecta a la Administración Nacional de Establecimientos de Salud, ANES) por superposición de funciones. La cartera proyecta un ahorro anual de $23.000 millones a partir de esta reestructuración administrativa.",
+   "accion": "Si se gestionan trámites o relaciones institucionales con reparticiones de ANES/Ministerio de Salud, verificar si la dependencia con la que se interactúa fue eliminada o fusionada, para reencauzar gestiones.",
+   "fuente": {
+    "nombre": "BAE Negocios",
+    "url": "https://www.baenegocios.com/saludybienestar/salud-elimino-131-dependencias-y-proyecta-un-ahorro-anual-de-23-000-millones/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Health Ministry eliminates 131 units, projecting $23 billion in annual savings",
+     "resumen": "Argentina's Ministry of Health, led by Mario Lugones, eliminated 131 units within its structure (affecting the National Administration of Health Establishments, ANES) due to overlapping functions. The ministry projects annual savings of $23 billion pesos from this administrative restructuring.",
+     "accion": "Anyone handling procedures or institutional relations with ANES/Ministry of Health units should check whether the unit they deal with was eliminated or merged, to redirect their procedures."
+    }
+   }
+  },
+  {
+   "id": "san-luis-hospital-union-dic-2026",
+   "nivel": "verde",
+   "tipo": "otro",
+   "rubro": "otros",
+   "fecha": "2026-12-09",
+   "ambito": "Provincia de San Luis",
+   "organismo": "Gobierno de San Luis – Ministerio de Salud",
+   "titulo": "Inauguran un nuevo hospital en Unión (San Luis) que reemplaza un edificio de 70 años",
+   "resumen": "El gobernador Claudio Poggi, junto a la ministra de Salud Teresa Nigra, inauguró el miércoles 9/12/2026 el nuevo hospital de la localidad de Unión (departamento Dupuy, San Luis), que reemplaza un edificio sanitario con más de 70 años de uso. La obra, adjudicada en 2025 por $3.552 millones, terminó costando más de $4.200 millones tras más de 460 días de construcción. Tiene 1.455 m² cubiertos, sector de internación, shock room, 12 consultorios externos, vacunatorio, laboratorio, farmacia y sala de rayos X; cubre un área de unos 3.800 pacientes y más de 30.000 atenciones anuales, con 66 trabajadores.",
+   "accion": "Registrar la nueva infraestructura sanitaria en San Luis como referencia de capacidad regional ampliada (atención primaria y diagnóstico por imágenes básico) en la zona de Unión/Dupuy.",
+   "fuente": {
+    "nombre": "Prensa Mercosur",
+    "url": "https://prensamercosur.org/2026/12/10/argentina-en-union-poggi-inauguro-un-hospital-que-costo-mas-de-4-200-millones-y-reemplaza-un-edificio-de-70-anos/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "New hospital inaugurated in Unión (San Luis), replacing a 70-year-old building",
+     "resumen": "Governor Claudio Poggi, together with Health Minister Teresa Nigra, inaugurated on Wednesday 12/9/2026 the new hospital in the town of Unión (Dupuy department, San Luis province), replacing a health facility that had been in use for over 70 years. The project, awarded in 2025 for $3.552 billion pesos, ended up costing more than $4.2 billion pesos after over 460 days of construction. It has 1,455 m² of covered space, an inpatient ward, a shock room, 12 outpatient offices, a vaccination room, a laboratory, a pharmacy and an X-ray room; it covers an area of about 3,800 patients and over 30,000 visits per year, with 66 staff.",
+     "accion": "Register the new health infrastructure in San Luis as expanded regional capacity (primary care and basic imaging diagnostics) in the Unión/Dupuy area."
+    }
+   }
+  },
   {
    "id": "anmat-fentanilo-larjan-lote-p16618-dic-2026",
    "nivel": "rojo",

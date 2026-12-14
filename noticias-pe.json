@@ -1,6 +1,75 @@
 {
- "actualizado": "2026-12-11",
+ "actualizado": "2026-12-14",
  "noticias": [
+  {
+   "id": "digemid-senares-suero-fisiologico-12-lotes-dic-2026",
+   "nivel": "rojo",
+   "tipo": "otro",
+   "rubro": "otros",
+   "fecha": "2026-12-14",
+   "ambito": "Nacional",
+   "organismo": "DIGEMID",
+   "titulo": "Fiscalía recibe denuncia por 12 lotes defectuosos de suero fisiológico tras compra millonaria del Estado",
+   "resumen": "DIGEMID informó al Congreso que son 12 los lotes observados (antes se reportaban 4) del suero fisiológico de la marca Alkofarma, por fallas en los tapones de inoculación que podían romperse o abrirse durante su uso en hospitales. Senares (CENARES) había comprado más de S/ 7 millones adicionales de este proveedor en 2026 pese a quejas previas, y ahora inmovilizó los productos observados (unas 26.000 unidades) y activó protocolo de retiro. Se presentó una denuncia por negociación incompatible contra la jefa de Senares, Patricia Suárez Bellotas, y una denuncia penal ante el Ministerio Público contra seis funcionarios por presuntos delitos contra la salud pública; DIGEMID además reevalúa el registro sanitario del producto por falta de documentación técnica de control de calidad.",
+   "accion": "DIGEMID reevalúa el registro sanitario del producto; Senares mantiene inmovilizados los lotes observados y aplica protocolo de retiro; el caso está en investigación fiscal, sin cargos ni resolución aún.",
+   "fuente": {
+    "nombre": "Infobae Perú",
+    "url": "https://www.infobae.com/peru/2026/12/14/caso-del-suero-chino-fiscalia-recibe-denuncia-por-12-lotes-defectuosos-y-cuestionan-millonaria-compra/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Prosecutors receive complaint over 12 defective lots of saline solution after multimillion-sol state purchase",
+     "resumen": "DIGEMID told Congress that 12 lots (up from 4 initially reported) of saline solution from the Alkofarma brand had problems with inoculation-cap seals that could break or open during hospital use. Senares (CENARES) had purchased more than S/ 7 million worth of additional product from this supplier in 2026 despite prior complaints, and has now immobilized the observed units (about 26,000) under a withdrawal protocol. A complaint for improper negotiation was filed against Senares chief Patricia Suárez Bellotas, and a criminal complaint naming six officials for alleged crimes against public health was filed with the Public Prosecutor's Office; DIGEMID is also re-evaluating the product's sanitary registration for missing quality-control documentation.",
+     "accion": "DIGEMID is re-evaluating the product's sanitary registration; Senares keeps the observed lots immobilized under a withdrawal protocol; the case is under prosecutorial investigation, with no charges or ruling yet."
+    }
+   }
+  },
+  {
+   "id": "minsa-ds-021-2026-emergencia-sanitaria-dengue-dic",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "otros",
+   "fecha": "2026-12-13",
+   "ambito": "Nacional",
+   "organismo": "MINSA",
+   "titulo": "Perú declara emergencia sanitaria nacional por 90 días ante dengue, leptospirosis y sarampión en el marco de El Niño 2026-2027",
+   "resumen": "El Gobierno publicó el Decreto Supremo N.° 021-2026-SA, que declara emergencia sanitaria nacional por 90 días calendario ante el aumento de dengue (125.811 casos, +250,9% vs. 2025), leptospirosis (hospitalizaciones triplicadas) y sarampión (3.193 casos confirmados en 23 departamentos y Callao), agravado por el fenómeno El Niño. La ocupación de camas UCI para adultos llega a 89% a nivel nacional y 100% en Tumbes, Ica, Callao, Tacna y Moquegua. La norma involucra a Minsa, INS, SIS, EsSalud, gobiernos regionales y la Sanidad de la PNP, bajo el reglamento del Decreto Legislativo N.° 1156.",
+   "accion": "Las entidades responsables deben ejecutar de inmediato el Plan de Acción (Anexo I), adquirir únicamente los bienes/servicios listados en el Anexo II para fines de la emergencia, y presentar un informe final de resultados al cumplirse los 90 días.",
+   "fuente": {
+    "nombre": "Infobae Perú",
+    "url": "https://www.infobae.com/peru/2026/12/13/peru-declara-emergencia-sanitaria-nacional-por-90-dias-ante-aumento-del-dengue-leptospirosis-y-sarampion-en-medio-del-fenomeno-el-nino/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Peru declares 90-day national health emergency over dengue, leptospirosis and measles amid El Niño 2026-2027",
+     "resumen": "The government published Supreme Decree N.° 021-2026-SA declaring a 90-calendar-day national health emergency over rising dengue (125,811 cases, +250.9% vs. 2025), leptospirosis (hospitalizations tripled) and measles (3,193 confirmed cases across 23 departments and Callao), worsened by the El Niño phenomenon. Adult ICU bed occupancy stands at 89% nationally and 100% in Tumbes, Ica, Callao, Tacna and Moquegua. The decree involves Minsa, INS, SIS, EsSalud, regional governments and the national police health service, under Legislative Decree N.° 1156's regulations.",
+     "accion": "Responsible entities must immediately carry out the Action Plan (Annex I), procure only the goods/services listed in Annex II for emergency purposes, and submit a final results report once the 90 days end."
+    }
+   }
+  },
+  {
+   "id": "minsa-reunis-poblacion-migrante-dic-2026",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "otros",
+   "fecha": "2026-12-11",
+   "ambito": "Nacional",
+   "organismo": "MINSA",
+   "titulo": "Perú actualiza su sistema nacional de información en salud (REUNIS) para incluir datos de población migrante y refugiada",
+   "resumen": "El Minsa, con apoyo de la OPS/OMS y la agencia coreana KOICA, incorporó al Repositorio Único Nacional de Información en Salud (REUNIS) las variables de país de nacimiento, nacionalidad y residencia, dentro del proyecto \"Mejorando la inclusión social y el acceso a la salud de población migrante y refugiada en Perú\". Los nuevos campos se añadieron a seis tableros (etapas de vida adolescente, adulta y adulto mayor; atendidos y atenciones; emergencias hospitalarias; egresos). Entre el 13 de noviembre y el 4 de diciembre se capacitó a personal de REUNIS en Lima Metropolitana, Callao, Tumbes, La Libertad y Tacna sobre la versión actualizada.",
+   "accion": "El cambio ya está implementado en los tableros de REUNIS y el personal regional ya fue capacitado; no se indica fecha formal de entrada en vigor.",
+   "fuente": {
+    "nombre": "OPS/OMS",
+    "url": "https://www.paho.org/es/noticias/11-12-2026-peru-fortalece-sus-sistemas-informacion-salud-con-inclusion-datos-poblacion"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Peru updates its national health information system (REUNIS) to include migrant and refugee population data",
+     "resumen": "Minsa, with support from PAHO/WHO and South Korea's KOICA agency, added country-of-birth, nationality and residence variables to the National Health Information Repository (REUNIS), under the project \"Improving social inclusion and health access for migrant and refugee populations in Peru.\" The new fields were added to six dashboards (adolescent, adult and older-adult life stages; patients seen and visits; hospital emergencies; discharges). Between November 13 and December 4, REUNIS staff in Metropolitan Lima, Callao, Tumbes, La Libertad and Tacna were trained on the updated version.",
+     "accion": "The change is already implemented in REUNIS dashboards and regional staff have already been trained; no formal effective date is given."
+    }
+   }
+  },
   {
    "id": "pe-essalud-almanzor-aguinaga-unidad-cuidados-criticos-dengue-dic-2026",
    "nivel": "verde",
