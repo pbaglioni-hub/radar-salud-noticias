@@ -2,6 +2,29 @@
  "actualizado": "2026-12-14",
  "noticias": [
   {
+   "id": "es-sescam-resonancia-mancha-centro-dic2026",
+   "nivel": "verde",
+   "tipo": "otro",
+   "rubro": "imagenes",
+   "fecha": "2026-12-14",
+   "ambito": "España (Castilla-La Mancha)",
+   "organismo": "SESCAM - Hospital Universitario Mancha Centro (Alcázar de San Juan)",
+   "titulo": "El SESCAM instala una nueva resonancia magnética de 1,5 teslas en el Hospital Mancha Centro",
+   "resumen": "El Hospital Universitario Mancha Centro, de Alcázar de San Juan (Ciudad Real), recibió e instaló en su sala el imán de la nueva resonancia magnética de 1,5 teslas con herramientas de inteligencia artificial que mejoran la calidad de imagen y reducen el tiempo de adquisición, y que funciona sin recargas de helio. La inversión total es de 1.545.774,99 euros (973.547 euros en el equipo, 332.163 euros en obras de acondicionamiento de la sala y 240.063 euros en mantenimiento durante tres años). El montaje y las pruebas durarán entre 15 y 20 días, con puesta en marcha prevista a mediados de enero de 2027. El equipo sustituye a la resonancia anterior, con la que se realizaron unas 12.000 exploraciones en 2025; mientras tanto sigue operativa una resonancia móvil junto al Servicio de Rehabilitación.",
+   "accion": "Proveedores de equipamiento y mantenimiento de diagnóstico por imágenes: seguimiento de futuras renovaciones similares en la red del SESCAM.",
+   "fuente": {
+    "nombre": "CLMPress (Gobierno de Castilla-La Mancha)",
+    "url": "https://clmpress.com/n/2026/12/el-gobierno-regional-ultima-la-instalacion-de-la-nueva-resonancia-magnetica-del-hospital-universitario-mancha-centro-en-la-que-ha-invertido-mas-de-15-millones-de-euros/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "SESCAM installs a new 1.5-tesla MRI scanner at Mancha Centro Hospital",
+     "resumen": "The Mancha Centro University Hospital in Alcázar de San Juan (Ciudad Real) received and installed the magnet of its new 1.5-tesla MRI scanner, which includes AI tools that improve image quality and cut acquisition time and runs without helium refills. Total investment is 1,545,774.99 euros (973,547 euros for the equipment, 332,163 euros for room conditioning works and 240,063 euros for three years of maintenance). Assembly and testing will take 15 to 20 days, with commissioning expected in mid-January 2027. The unit replaces the previous scanner, which performed about 12,000 exams in 2025; a mobile MRI remains in operation next to the Rehabilitation Service in the meantime.",
+     "accion": "Imaging equipment and maintenance suppliers: watch for similar renewals across the SESCAM network."
+    }
+   }
+  },
+  {
    "id": "es-ted-ics-implantes-cardiacos-agregado-dic2026",
    "nivel": "amarillo",
    "tipo": "licitacion",
@@ -487,6 +510,29 @@
    }
   },
   {
+   "id": "es-aemps-2026-589-datascope-cardiosave-balon-intraortico",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-12-01",
+   "ambito": "Nacional",
+   "organismo": "AEMPS",
+   "titulo": "AEMPS: alerta 2026-589 sobre las bombas de balón intraaórtico Cardiosave Hybrid y Cardiosave Rescue de Datascope (Getinge)",
+   "resumen": "La AEMPS publicó el 1/12/2026 la alerta de vigilancia 2026-589 sobre las bombas de balón intraaórtico Cardiosave Hybrid y Cardiosave Rescue del fabricante Datascope Corp. (EE. UU., grupo Getinge). Los códigos de producto y UDI afectados figuran en la nota de aviso de la empresa, que se adjunta junto con la información de la AEMPS.",
+   "accion": "Unidades coronarias, hemodinamia, cirugía cardíaca y UCI con contrapulsadores Cardiosave: revisar si sus equipos figuran en la nota de aviso de Datascope y aplicar las medidas indicadas. Distribuidores: contactar a los centros a los que suministraron equipos.",
+   "fuente": {
+    "nombre": "AEMPS – Alertas de productos sanitarios",
+    "url": "https://alertasps.aemps.es/alertasps/alertas"
+   },
+   "trad": {
+    "en": {
+     "titulo": "AEMPS: alert 2026-589 on Datascope (Getinge) Cardiosave Hybrid and Cardiosave Rescue intra-aortic balloon pumps",
+     "resumen": "On 1/12/2026 AEMPS published vigilance alert 2026-589 on the Cardiosave Hybrid and Cardiosave Rescue intra-aortic balloon pumps made by Datascope Corp. (USA, Getinge group). The affected product codes and UDIs are listed in the company's field safety notice, attached together with AEMPS's information.",
+     "accion": "Coronary units, cath labs, cardiac surgery and ICUs using Cardiosave pumps: check whether your units are listed in Datascope's notice and apply the stated measures. Distributors: contact the centres you supplied."
+    }
+   }
+  },
+  {
    "id": "es-aemps-sevoflurano-ascendencia-venezolana-nov2026",
    "nivel": "rojo",
    "tipo": "prohibicion",
@@ -704,6 +750,29 @@
    }
   },
   {
+   "id": "es-aemps-2026-584-physio-control-lifepak-35",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-11-26",
+   "ambito": "Nacional",
+   "organismo": "AEMPS",
+   "titulo": "AEMPS: alerta 2026-584 sobre el monitor/desfibrilador LIFEPAK 35 de Physio-Control",
+   "resumen": "La AEMPS publicó el 26/11/2026 la alerta de vigilancia 2026-584 sobre el monitor/desfibrilador LIFEPAK 35 (referencia 70335-000XXXX, UDI-DI 08858251006948UP) de Physio-Control Inc. (EE. UU.). Las medidas a aplicar están en la nota de aviso de la empresa adjunta a la alerta.",
+   "accion": "Servicios de urgencias, UCI, cardiología y emergencias extrahospitalarias con LIFEPAK 35: revisar la nota de aviso de Physio-Control y aplicar sus indicaciones.",
+   "fuente": {
+    "nombre": "AEMPS – Alertas de productos sanitarios",
+    "url": "https://alertasps.aemps.es/alertasps/alertas"
+   },
+   "trad": {
+    "en": {
+     "titulo": "AEMPS: alert 2026-584 on Physio-Control's LIFEPAK 35 monitor/defibrillator",
+     "resumen": "On 26/11/2026 AEMPS published vigilance alert 2026-584 on the LIFEPAK 35 monitor/defibrillator (reference 70335-000XXXX, UDI-DI 08858251006948UP) from Physio-Control Inc. (USA). The measures to apply are in the company's field safety notice attached to the alert.",
+     "accion": "Emergency, ICU, cardiology and pre-hospital services using LIFEPAK 35: review Physio-Control's notice and follow its instructions."
+    }
+   }
+  },
+  {
    "id": "es-aemps-nuevo-estatuto-nov2026",
    "nivel": "verde",
    "tipo": "otro",
@@ -746,6 +815,29 @@
      "titulo": "AEMPS: recall of certain Esenta Stomahesive pastes due to possible contamination with foreign material",
      "resumen": "AEMPS published Medical Device Information Note 48/2026 reporting the withdrawal of certain Esenta Stomahesive pastes due to possible contamination with foreign material.",
      "accion": "Hospitals, pharmacies and distributors: check the affected products and lots in the AEMPS note, withdraw them and follow its instructions."
+    }
+   }
+  },
+  {
+   "id": "es-aemps-retirada-esenta-stomahesive-nov2026",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "dispositivos",
+   "fecha": "2026-11-23",
+   "ambito": "España",
+   "organismo": "AEMPS",
+   "titulo": "La AEMPS ordena la retirada de determinadas pastas Esenta Stomahesive",
+   "resumen": "La AEMPS informó de la retirada de determinadas pastas Esenta Stomahesive (producto sanitario para el cuidado de estomas) debido a la posibilidad de contaminación con material extraño (Nota Informativa PS, 48/2026, con etiqueta de seguridad).",
+   "accion": "Centros, farmacias y pacientes con ostomía: comprobar lotes de Esenta Stomahesive y retirar las unidades afectadas según la nota de la AEMPS.",
+   "fuente": {
+    "nombre": "AEMPS - Notas informativas de productos sanitarios",
+    "url": "https://www.aemps.gob.es/informa/la-aemps-informa-de-la-retirada-de-determinadas-pastas-esenta-stomahesive-debido-a-la-posibilidad-de-contaminacion-con-material-extrano/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "AEMPS orders recall of certain Esenta Stomahesive pastes",
+     "resumen": "AEMPS reported the recall of certain Esenta Stomahesive pastes (a stoma-care medical device) due to possible contamination with foreign material (Safety Information Note PS, 48/2026, tagged Safety).",
+     "accion": "Centers, pharmacies and ostomy patients: check Esenta Stomahesive lots and remove affected units per the AEMPS notice."
     }
    }
   },
@@ -1361,52 +1453,6 @@
      "titulo": "Cardiovascular: SERMAS transcatheter valve framework agreement (TAVI, mitral, tricuspid and pulmonary) results, in force until December 2026",
      "resumen": "Framework agreement AM PA SUM 13/2025 for transcatheter valve replacement and repair implants (estimated value EUR 137,358,826 excl. tax; 11 lots; 12 months) was signed on 12/22/2025. Awardees per the record: lot 1 (balloon-expandable aortic) Edwards and CathMedical; lot 2 (self-expanding aortic, bovine pericardium) Biosensors, Palex, Epycardio, Abbott and SMT Iberia; lot 3 (self-expanding aortic, porcine pericardium) Medtronic; lots 4–5 (pulmonary) Edwards, Medtronic and Izasa; lot 6 (mitral) Edwards; lot 8 (tricuspid) Edwards; lot 9 (mitral repair) Abbott and Edwards; lot 10 (tricuspid edge-to-edge repair) Abbott. Lots 7 and 11 received no bids. The record does not publish amounts per awardee.",
      "accion": "Transcatheter valve manufacturers: the agreement expires around 12/21/2026 (calculated: signing + 12 months) unless extended; watch for the extension or a new tender, and for the void lots 7 and 11, which may be re-tendered."
-    }
-   }
-  },
-  {
-   "id": "es-sescam-resonancia-mancha-centro-dic2026",
-   "nivel": "verde",
-   "tipo": "otro",
-   "rubro": "imagenes",
-   "fecha": "2026-12-14",
-   "ambito": "España (Castilla-La Mancha)",
-   "organismo": "SESCAM - Hospital Universitario Mancha Centro (Alcázar de San Juan)",
-   "titulo": "El SESCAM instala una nueva resonancia magnética de 1,5 teslas en el Hospital Mancha Centro",
-   "resumen": "El Hospital Universitario Mancha Centro, de Alcázar de San Juan (Ciudad Real), recibió e instaló en su sala el imán de la nueva resonancia magnética de 1,5 teslas con herramientas de inteligencia artificial que mejoran la calidad de imagen y reducen el tiempo de adquisición, y que funciona sin recargas de helio. La inversión total es de 1.545.774,99 euros (973.547 euros en el equipo, 332.163 euros en obras de acondicionamiento de la sala y 240.063 euros en mantenimiento durante tres años). El montaje y las pruebas durarán entre 15 y 20 días, con puesta en marcha prevista a mediados de enero de 2027. El equipo sustituye a la resonancia anterior, con la que se realizaron unas 12.000 exploraciones en 2025; mientras tanto sigue operativa una resonancia móvil junto al Servicio de Rehabilitación.",
-   "accion": "Proveedores de equipamiento y mantenimiento de diagnóstico por imágenes: seguimiento de futuras renovaciones similares en la red del SESCAM.",
-   "fuente": {
-    "nombre": "CLMPress (Gobierno de Castilla-La Mancha)",
-    "url": "https://clmpress.com/n/2026/12/el-gobierno-regional-ultima-la-instalacion-de-la-nueva-resonancia-magnetica-del-hospital-universitario-mancha-centro-en-la-que-ha-invertido-mas-de-15-millones-de-euros/"
-   },
-   "trad": {
-    "en": {
-     "titulo": "SESCAM installs a new 1.5-tesla MRI scanner at Mancha Centro Hospital",
-     "resumen": "The Mancha Centro University Hospital in Alcázar de San Juan (Ciudad Real) received and installed the magnet of its new 1.5-tesla MRI scanner, which includes AI tools that improve image quality and cut acquisition time and runs without helium refills. Total investment is 1,545,774.99 euros (973,547 euros for the equipment, 332,163 euros for room conditioning works and 240,063 euros for three years of maintenance). Assembly and testing will take 15 to 20 days, with commissioning expected in mid-January 2027. The unit replaces the previous scanner, which performed about 12,000 exams in 2025; a mobile MRI remains in operation next to the Rehabilitation Service in the meantime.",
-     "accion": "Imaging equipment and maintenance suppliers: watch for similar renewals across the SESCAM network."
-    }
-   }
-  },
-  {
-   "id": "es-aemps-retirada-esenta-stomahesive-nov2026",
-   "nivel": "rojo",
-   "tipo": "prohibicion",
-   "rubro": "dispositivos",
-   "fecha": "2026-11-23",
-   "ambito": "España",
-   "organismo": "AEMPS",
-   "titulo": "La AEMPS ordena la retirada de determinadas pastas Esenta Stomahesive",
-   "resumen": "La AEMPS informó de la retirada de determinadas pastas Esenta Stomahesive (producto sanitario para el cuidado de estomas) debido a la posibilidad de contaminación con material extraño (Nota Informativa PS, 48/2026, con etiqueta de seguridad).",
-   "accion": "Centros, farmacias y pacientes con ostomía: comprobar lotes de Esenta Stomahesive y retirar las unidades afectadas según la nota de la AEMPS.",
-   "fuente": {
-    "nombre": "AEMPS - Notas informativas de productos sanitarios",
-    "url": "https://www.aemps.gob.es/informa/la-aemps-informa-de-la-retirada-de-determinadas-pastas-esenta-stomahesive-debido-a-la-posibilidad-de-contaminacion-con-material-extrano/"
-   },
-   "trad": {
-    "en": {
-     "titulo": "AEMPS orders recall of certain Esenta Stomahesive pastes",
-     "resumen": "AEMPS reported the recall of certain Esenta Stomahesive pastes (a stoma-care medical device) due to possible contamination with foreign material (Safety Information Note PS, 48/2026, tagged Safety).",
-     "accion": "Centers, pharmacies and ostomy patients: check Esenta Stomahesive lots and remove affected units per the AEMPS notice."
     }
    }
   }
