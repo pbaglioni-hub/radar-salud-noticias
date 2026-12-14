@@ -1008,6 +1008,29 @@
    }
   },
   {
+   "id": "it-bentley-beflow-stent-iliaco-richiamo-dic-2026",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-12-02",
+   "ambito": "Nacional",
+   "organismo": "Bentley InnoMed GmbH (aviso de seguridad)",
+   "titulo": "Retiro de dos lotes del stent ilíaco recubierto BeFlow de Bentley (7 x 37 mm) por posible desprendimiento del stent del balón",
+   "resumen": "Bentley InnoMed GmbH dispuso el retiro de los lotes 251401 y 252601 del stent ilíaco recubierto BeFlow de 7 x 37 mm con catéter de 75 cm (código 965823077 en Italia), por un posible desprendimiento del stent del balón durante el avance hacia la lesión. La empresa pide identificar, poner en cuarentena y devolver los lotes afectados según el aviso de seguridad. Lo difundió el distribuidor farmacéutico So.Farma.Morra en su actualización técnica del 2/12/2026.",
+   "accion": "Servicios de cirugía vascular y radiología intervencionista: revisar el stock de BeFlow 7 x 37 mm, separar los lotes 251401 y 252601 y devolverlos siguiendo el aviso de seguridad de Bentley.",
+   "fuente": {
+    "nombre": "So.Farma.Morra – Aggiornamento tecnico 2 dicembre 2026",
+    "url": "https://sofarmamorra.it/aggiornamento-tecnico-2-dicembre-2026/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Recall of two lots of Bentley's BeFlow iliac covered stent (7 x 37 mm) over possible stent detachment from the balloon",
+     "resumen": "Bentley InnoMed GmbH ordered the recall of lots 251401 and 252601 of the 7 x 37 mm BeFlow iliac covered stent with 75 cm catheter (code 965823077 in Italy), due to possible detachment of the stent from the balloon while advancing to the target lesion. The company asks customers to identify, quarantine and return the affected lots per the safety notice. Pharmaceutical distributor So.Farma.Morra reported it in its technical update of 2/12/2026.",
+     "accion": "Vascular surgery and interventional radiology departments: check BeFlow 7 x 37 mm stock, set aside lots 251401 and 252601 and return them following Bentley's safety notice."
+    }
+   }
+  },
+  {
    "id": "it-sette-laghi-robots-cirugia-mini-invasiva-2026",
    "nivel": "amarillo",
    "tipo": "licitacion",
