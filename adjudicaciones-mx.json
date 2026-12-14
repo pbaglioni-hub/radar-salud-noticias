@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11",
+ "actualizado": "2026-12-14",
  "adjudicaciones": [
   {
    "id": "mx-imss-philips-angiografos-nov2026",
@@ -881,6 +881,31 @@
     "es": {
      "objeto": "Servicio médico integral de hemodinamia y radiología intervencionista (stents, balones, catéteres, guías, introductores, electrodos de marcapasos temporales)",
      "detalle": "Contrato abierto firmado el 2025-01-23 (fallo 2025-01-08), vigente del 2025-01-09 al 2025-04-30. Mínimo MXN 19.175.137 y máximo MXN 48.462.758 sin IVA, de 2.794 a 7.089 piezas/procedimientos en 150 renglones. Precios unitarios sin IVA: stent coronario medicado (everolimus) MXN 21.881 (160–400 unidades); stent con polímero bioabsorbible MXN 24.000 (120–300); electrodo de marcapasos con globo distal MXN 10.000 (48–120); balón de contrapulsación MXN 40.000 (17–43); cateterismo diagnóstico adulto femoral MXN 2.900 (41–105). La fuente no indica marcas."
+    }
+   }
+  },
+  {
+   "id": "mx-imss-queretaro-marques-hemodinamia-bioscientia-nov2024",
+   "fecha": "2024-11-22",
+   "ambito": "Querétaro",
+   "organismo": "IMSS (Órgano de Operación Administrativa Desconcentrada Estatal Querétaro) – Hospital General Regional No. 2 (El Marqués)",
+   "procedimiento": "Adjudicación Directa Internacional bajo cobertura de tratados AA-50-GYR-050GYR075-T-168-2024",
+   "objeto": "Comprehensive hemodynamics / interventional-radiology service (equipment, maintenance, staff training and consumables) for 17 cardiovascular and endovascular procedure types: diagnostic catheterization, coronary angioplasty, septal/PDA occluder closure, electrophysiology including 3D mapping and cryoablation, percutaneous pulmonary valve, among others",
+   "rubro": "cardiovascular",
+   "proveedor": "Bioscientia Distribuidora, S.A. de C.V.",
+   "monto": 8189655.17,
+   "moneda": "MXN",
+   "detalle": "Open contract signed 2024-12-06 (award 2024-11-22), valid 2024-11-22 to 2024-12-31. Minimum MXN 3,275,862.07 + VAT MXN 524,137.93 / maximum MXN 8,189,655.17 + VAT MXN 1,310,344.82 (pre-tax maximum used as 'monto'). The procedure catalog lists min/max quantity ranges for 17 cardiovascular/endovascular procedure types but no item-level unit prices are visible in the published contract.",
+   "vence": "2024-12-31",
+   "oferentes": null,
+   "fuente": {
+    "nombre": "IMSS – reposipot.imss.gob.mx (contrato 050GYR075T16824-001-00)",
+    "url": "https://reposipot.imss.gob.mx/OOAD/QUERETARO/4to%20Trimestre%202024/Adjudicaciones%20Directas/AA-50-GYR-050GYR075-T-168-2024/SEIA242304240114%20Hemodinamica_Testado_b.pdf"
+   },
+   "trad": {
+    "es": {
+     "objeto": "Servicio integral de hemodinamia / radiología intervencionista (equipo, mantenimiento, capacitación de personal e insumos) para 17 tipos de procedimientos cardiovasculares y endovasculares: cateterismo diagnóstico, angioplastia coronaria, cierre con oclusor de defectos septales/PCA, electrofisiología incluyendo mapeo 3D y crioablación, válvula pulmonar percutánea, entre otros",
+     "detalle": "Contrato abierto firmado el 2024-12-06 (fallo 2024-11-22), vigente del 2024-11-22 al 2024-12-31. Mínimo MXN 3.275.862,07 + IVA MXN 524.137,93 / máximo MXN 8.189.655,17 + IVA MXN 1.310.344,82 (se usa el máximo sin IVA como \"monto\"). El catálogo de procedimientos lista rangos de cantidad mínima/máxima para los 17 tipos de procedimientos cardiovasculares/endovasculares, pero el contrato publicado no muestra precios unitarios por ítem."
     }
    }
   }
