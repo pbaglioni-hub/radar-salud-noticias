@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09",
+ "actualizado": "2026-12-14",
  "adjudicaciones": [
   {
    "id": "pe-lp-sm-21-2026-essalud-rpr-1-dispositivos-medicos-e-i-r-l",
@@ -917,6 +917,43 @@
     "en": {
      "objeto": "Percutaneous patent ductus arteriosus occluder 10 × 8 mm; Percutaneous patent ductus arteriosus occluder 8 × 6 mm",
      "detalle": "Percutaneous patent ductus arteriosus occluder 10 × 8 mm: 20 units for S/ 75,000 (S/ 3,750 each) – contract signed; Percutaneous patent ductus arteriosus occluder 8 × 6 mm: 20 units for S/ 75,000 (S/ 3,750 each) – contract signed. Unit price calculated by dividing each item's awarded amount by its quantity. Bidders in the procedure: 6."
+    }
+   }
+  },
+  {
+   "id": "pe-seace-2026-2543-22-divcom",
+   "fecha": "2026-07-22",
+   "ambito": "Lima",
+   "organismo": "EsSalud – Hospital Nacional Guillermo Almenara Irigoyen",
+   "procedimiento": "Licitación Pública LP-SM-8-2026-ESSALUD-RPA-1 – contratado",
+   "objeto": "Sonda de estimulación bipolar reutilizable para equipo de monitoreo intraoperatorio (set de monitoreo hemodinámico sin domo)",
+   "rubro": "dispositivos",
+   "proveedor": "DIVCOM S.A.C.",
+   "monto": 628800,
+   "moneda": "PEN",
+   "detalle": "1 ítem contratado: «Sonda de estimulación bipolar reutilizable recta 19 cm para equipo de monitoreo intraoperatorio», 9.600 unidades por 628.800 PEN (precio unitario calculado: 628.800 ÷ 9.600 = 65,50 PEN/unidad). 4 postores (ADAP Perú S.A.C., Hampi Kallpa E.I.R.L., DIVCOM S.A.C., Signomed S.A.C.).",
+   "vence": "2027-09-23",
+   "oferentes": 4,
+   "precios": [
+    {
+     "item": "Sonda de estimulación bipolar reutilizable para equipo de monitoreo intraoperatorio",
+     "precio": 65.5,
+     "cantidad": 9600,
+     "trad": {
+      "en": {
+       "item": "Reusable bipolar stimulation probe for intraoperative monitoring equipment"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "SEACE (datos OCDS del OECE), vía TodoLicitaciones.pe – LP-SM-8-2026-ESSALUD-RPA-1",
+    "url": "https://www.todolicitaciones.pe/licitacion/ocds-dgv273-seacev3-2026-2543-22"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Reusable bipolar stimulation probe for intraoperative monitoring equipment (hemodynamic monitoring set without dome)",
+     "detalle": "1 item contracted: \"Reusable bipolar stimulation probe for intraoperative monitoring equipment, straight 19 cm\", 9,600 units for PEN 628,800 (calculated unit price: 628,800 / 9,600 = PEN 65.50/unit). 4 bidders (ADAP Perú S.A.C., Hampi Kallpa E.I.R.L., DIVCOM S.A.C., Signomed S.A.C.)."
     }
    }
   },
