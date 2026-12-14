@@ -142,6 +142,29 @@
    }
   },
   {
+   "id": "co-invima-417-2026-statstrip-xpress-ket",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "dispositivos",
+   "fecha": "2026-12-04",
+   "ambito": "Nacional",
+   "organismo": "INVIMA",
+   "titulo": "INVIMA alerta por fallas de control de calidad en tiras de cetonas StatStrip Xpress Ket de Nova Biomedical (alerta 417-2026)",
+   "resumen": "El INVIMA publicó el 4/12/2026 la alerta sanitaria 417-2026 (producto defectuoso, en seguimiento) sobre las tiras reactivas StatStrip Xpress Ket para la determinación de cetonas, registro INVIMA 2024RD-0008521, titular Annar Diagnóstica Import S.A.S., lote 2224344249. El fabricante Nova Biomedical Corporation informó que algunos lotes presentan una frecuencia de fallas mayor a la esperada durante las pruebas de control de calidad.",
+   "accion": "IPS, laboratorios y servicios que usan StatStrip: verificar si tienen el lote 2224344249, seguir las indicaciones del importador y reportar al Programa Nacional de Tecnovigilancia cualquier incidente.",
+   "fuente": {
+    "nombre": "INVIMA – Alerta sanitaria 417-2026 StatStrip Xpress Ket - Test Strips",
+    "url": "https://www.invima.gov.co/alertas-sanitarias/statstrip-xpress-ket-test-strips"
+   },
+   "trad": {
+    "en": {
+     "titulo": "INVIMA warns of quality-control failures in Nova Biomedical StatStrip Xpress Ket ketone strips (alert 417-2026)",
+     "resumen": "On 4/12/2026 INVIMA published health alert 417-2026 (defective product, under follow-up) on StatStrip Xpress Ket test strips for ketone measurement, registration INVIMA 2024RD-0008521, holder Annar Diagnóstica Import S.A.S., lot 2224344249. The manufacturer Nova Biomedical Corporation reported that some lots show a higher-than-expected failure rate during quality-control testing.",
+     "accion": "Hospitals, labs and services using StatStrip: check for lot 2224344249, follow the importer's instructions and report any incident to the National Technovigilance Program."
+    }
+   }
+  },
+  {
    "id": "co-huc-cartagena-pediatria-34-camas-uci-dic-2026",
    "nivel": "verde",
    "tipo": "otro",
