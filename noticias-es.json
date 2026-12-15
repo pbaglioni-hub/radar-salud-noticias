@@ -124,6 +124,29 @@
    }
   },
   {
+   "id": "es-aemps-2026-598-olympus-asas-diatermicas-dic-2026",
+   "nivel": "rojo",
+   "tipo": "otro",
+   "rubro": "cirugia",
+   "fecha": "2026-12-10",
+   "ambito": "Nacional",
+   "organismo": "AEMPS",
+   "titulo": "AEMPS: alerta 2026-598 sobre la retirada del mercado de las asas diatermicas reutilizables Olympus (series SD, MA y MAJ)",
+   "resumen": "La AEMPS publico el 10/12/2026 la alerta de vigilancia 2026-598 sobre la retirada del mercado de las series SD, MA y MAJ de asas diatermicas reutilizables de Olympus Medical Systems Corporation (Japon), por un posible desalineamiento y deformacion de la bobina interna del tubo que puede impedir que las asas se abran o cierren correctamente. Los nombres de producto, modelos, referencias y codigos UDI-DI afectados figuran en el anexo 1 de la nota de aviso de la empresa adjunta a la alerta.",
+   "accion": "Servicios de endoscopia digestiva y quirofanos que usen estas asas diatermicas Olympus: identificar si disponen de unidades de las series SD, MA o MAJ (ver anexo 1 de la nota de aviso), retirarlas de uso segun las instrucciones de la AEMPS/Olympus y contactar al proveedor para su reposicion.",
+   "fuente": {
+    "nombre": "AEMPS - Alertas de productos sanitarios",
+    "url": "https://alertasps.aemps.es/alertasps/alertas"
+   },
+   "trad": {
+    "en": {
+     "titulo": "AEMPS: alert 2026-598 on the market withdrawal of Olympus reusable diathermic snares (SD, MA and MAJ series)",
+     "resumen": "On December 10, 2026, AEMPS published vigilance alert 2026-598 on the market withdrawal of Olympus Medical Systems Corporation's (Japan) SD, MA and MAJ series of reusable diathermic snares, over a possible misalignment and deformation of the tube's internal coil that could prevent the snares from opening or closing correctly. The affected product names, models, catalog numbers and UDI-DI codes are listed in annex 1 of the company's notice attached to the alert.",
+     "accion": "Digestive endoscopy services and operating rooms using these Olympus diathermic snares should check whether they hold units from the SD, MA or MAJ series (see annex 1 of the notice), withdraw them from use per AEMPS/Olympus instructions, and contact the supplier for replacement."
+    }
+   }
+  },
+  {
    "id": "es-aemps-ps-51-2026-consejo-ue-reglamento-productos-sanitarios-dic-2026",
    "nivel": "amarillo",
    "tipo": "otro",

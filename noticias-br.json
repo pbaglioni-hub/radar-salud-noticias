@@ -2,6 +2,29 @@
  "actualizado": "2026-12-14",
  "noticias": [
   {
+   "id": "br-anvisa-consulta-dirigida-15-2026-celulas-tecidos-dez",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "otros",
+   "fecha": "2026-12-12",
+   "ambito": "Nacional",
+   "organismo": "Agencia Nacional de Vigilancia Sanitaria (ANVISA)",
+   "titulo": "ANVISA opens targeted consultation to revise good-practice rules for human cells and tissues (RDC 836/2023)",
+   "resumen": "ANVISA opened Consulta Dirigida 15/2026, proposing amendments to RDC 836/2023, which sets good manufacturing and handling practices for human cells and tissues used in health services. The public comment period runs from December 12, 2026 to January 31, 2027, as reported in ANVISA's December 11, 2026 regulatory update, which also notes ANVISA extended, the same week, the comment deadline for its separate Regulatory Sandbox consultation (CP 1.427/2026) to March 11, 2027.",
+   "accion": "Blood and tissue banks, cell-therapy and transplant services should review the draft revision text and submit comments before the January 31, 2027 deadline, since the change could alter compliance requirements for cell/tissue handling facilities.",
+   "fuente": {
+    "nombre": "LegisMap (regulatory digest citing ANVISA DOU publication)",
+    "url": "https://legismap.com.br/conteudos/artigos-e-noticias/noticias-anvisa-em-11-12-2026"
+   },
+   "trad": {
+    "es": {
+     "titulo": "ANVISA abre consulta dirigida para revisar las buenas practicas de celulas y tejidos humanos (RDC 836/2023)",
+     "resumen": "ANVISA abrio la Consulta Dirigida 15/2026, que propone modificaciones a la RDC 836/2023, norma de buenas practicas de fabricacion y manejo de celulas y tejidos humanos usados en servicios de salud. El periodo de comentarios publicos va del 12 de diciembre de 2026 al 31 de enero de 2027, segun la actualizacion regulatoria de ANVISA del 11 de diciembre de 2026, que tambien senala que ANVISA extendio, esa misma semana, el plazo de comentarios de su consulta separada sobre Sandbox Regulatorio (CP 1.427/2026) hasta el 11 de marzo de 2027.",
+     "accion": "Los bancos de sangre y tejidos y los servicios de terapia celular y trasplante deben revisar el texto de la revision propuesta y enviar comentarios antes del 31 de enero de 2027, ya que el cambio podria modificar los requisitos de cumplimiento para los centros que manejan celulas y tejidos."
+    }
+   }
+  },
+  {
    "id": "br-acarape-hospital-municipal-dez-2026",
    "nivel": "verde",
    "tipo": "otro",
@@ -21,6 +44,56 @@
      "titulo": "Acarape opens its first municipal hospital in Ceará state, Brazil",
      "resumen": "The city of Acarape, in Ceará state, inaugurated the Hospital Municipal de Acarape on December 11, 2026 — the city's first-ever municipal hospital, built on the site of the former basic health unit. The roughly R$2 million facility (partly funded by the Ceará state government), covering nearly 1,000 m², has 7 inpatient beds, 2 observation beds and a 2-bed stabilization room with mechanical ventilators. It operates 24/7, with an estimated 4,500 visits/month, offering urgent/emergency care, general medicine, lab tests, ultrasound, and specialist appointments including cardiology, gynecology and obstetrics.",
      "accion": "The hospital is now operational and open to the public for emergency and outpatient care, including cardiology consultations."
+    }
+   }
+  },
+  {
+   "id": "br-anvisa-farapulse-catheters-alerta-5411-dez-2026",
+   "nivel": "rojo",
+   "tipo": "otro",
+   "rubro": "cardiovascular",
+   "fecha": "2026-12-10",
+   "ambito": "Nacional",
+   "organismo": "Agencia Nacional de Vigilancia Sanitaria (ANVISA)",
+   "titulo": "ANVISA issues Class IV field safety alert for Boston Scientific Farapulse ablation catheters over sterile packaging defects",
+   "resumen": "On December 10, 2026, ANVISA published technovigilance alert 5411 (Risk Class IV) for Boston Scientific's Farapulse pulsed-field ablation system, including Farawave 1.0 and 2.0 catheters (registration 10341351034). Lots packaged between August 2024 and August 3, 2026 may have defects in the Tyvek sterile packaging (holes, cuts, tears) that could compromise sterility; the field action (code 97686318, under RDC 551/2021) instructs hospitals to visually inspect packaging before each use and not use devices with damaged packaging.",
+   "accion": "Cath labs and electrophysiology services using Farawave catheters for AFib ablation should check affected lot/serial numbers against Boston Scientific's customer letter, inspect sterile packaging integrity before every use, and quarantine and report any compromised units instead of using them.",
+   "comentario": "A Class IV packaging-integrity alert on Farapulse pulsed-field ablation catheters may temporarily slow usage in electrophysiology labs while hospitals inspect lot packaging, a device category several cardiovascular suppliers are counting on for growth in Brazil's AFib ablation market.",
+   "fuente": {
+    "nombre": "LegisMap (regulatory digest citing ANVISA Alerta de Tecnovigilancia 5411)",
+    "url": "https://legismap.com.br/conteudos/artigos-e-noticias/alertas-anvisa-em-10-12-2026"
+   },
+   "trad": {
+    "es": {
+     "titulo": "ANVISA emite alerta de Clase IV para los cateteres de ablacion Farapulse de Boston Scientific por defectos en el empaque esteril",
+     "resumen": "El 10 de diciembre de 2026 ANVISA publico la alerta de tecnovigilancia 5411 (Clase de riesgo IV) para el sistema de ablacion por campo pulsado Farapulse de Boston Scientific, incluidos los cateteres Farawave 1.0 y 2.0 (registro 10341351034). Los lotes empacados entre agosto de 2024 y el 3 de agosto de 2026 podrian tener defectos en el empaque esteril de Tyvek (agujeros, cortes, rasgaduras) que comprometan la esterilidad; la accion de campo (codigo 97686318, bajo la RDC 551/2021) indica a los hospitales inspeccionar visualmente el empaque antes de cada uso y no usar los dispositivos con empaque danado.",
+     "accion": "Los laboratorios de hemodinamia/electrofisiologia que usan cateteres Farawave para ablacion de FA deben verificar los numeros de lote/serie afectados contra la carta de Boston Scientific, inspeccionar la integridad del empaque esteril antes de cada uso, y poner en cuarentena y reportar cualquier unidad comprometida en vez de usarla.",
+     "comentario": "Una alerta de Clase IV sobre la integridad del empaque de los cateteres de ablacion por campo pulsado Farapulse puede ralentizar temporalmente su uso en los laboratorios de electrofisiologia mientras se inspeccionan los lotes, una categoria de dispositivo en la que varios proveedores cardiovasculares apuestan para crecer en el mercado brasileno de ablacion de FA."
+    }
+   }
+  },
+  {
+   "id": "br-anvisa-biotronik-acticor-rivacor-alerta-5412-dez-2026",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "cardiovascular",
+   "fecha": "2026-12-10",
+   "ambito": "Nacional",
+   "organismo": "Agencia Nacional de Vigilancia Sanitaria (ANVISA)",
+   "titulo": "ANVISA updates field safety notice for Biotronik Acticor/Rivacor implantable defibrillators over possible battery issue",
+   "resumen": "ANVISA published an updated Class IV technovigilance alert (5412, action code BIO-LQC) on December 10, 2026 for Biotronik's Acticor and Rivacor cardioverter-defibrillators (single-, dual- and triple-chamber models, six registration numbers), warning of possible lithium metallization in the battery that could accelerate drain and shorten device life below the labeled estimate. Biotronik, which identified the issue on November 12, 2026, recommends no action until the device reaches its elective replacement indicator (ERI), after which the generator should be replaced promptly, immediately for pacing-dependent patients.",
+   "accion": "Cardiology/electrophysiology services following patients with affected Acticor/Rivacor devices should increase monitoring of battery status and plan generator replacement as soon as ERI is reached, prioritizing pacing-dependent patients.",
+   "comentario": "The battery-drain warning on Acticor/Rivacor defibrillators does not require immediate replacement, but competing CRM vendors can expect a bump in replacement and monitoring volume for Biotronik's pacing-dependent patients as affected units reach their elective replacement indicator.",
+   "fuente": {
+    "nombre": "LegisMap (regulatory digest citing ANVISA Alerta de Tecnovigilancia 5412)",
+    "url": "https://legismap.com.br/conteudos/artigos-e-noticias/alertas-anvisa-em-10-12-2026"
+   },
+   "trad": {
+    "es": {
+     "titulo": "ANVISA actualiza el aviso de seguridad de los desfibriladores implantables Acticor/Rivacor de Biotronik por posible falla de bateria",
+     "resumen": "ANVISA publico el 10 de diciembre de 2026 una alerta de tecnovigilancia de Clase IV actualizada (5412, codigo de accion BIO-LQC) para los cardiodesfibriladores Acticor y Rivacor de Biotronik (modelos uni, bi y tricamerales, seis numeros de registro), por una posible metalizacion de litio en la bateria que podria acelerar su descarga y acortar la vida util por debajo de lo indicado en el rotulado. Biotronik, que identifico el problema el 12 de noviembre de 2026, recomienda no tomar accion hasta que el dispositivo alcance su indicador electivo de reemplazo (ERI), momento en el que el generador debe reemplazarse con prontitud, de forma inmediata en pacientes dependientes de estimulacion.",
+     "accion": "Los servicios de cardiologia/electrofisiologia que siguen a pacientes con dispositivos Acticor/Rivacor afectados deben aumentar el monitoreo del estado de la bateria y planificar el reemplazo del generador apenas se alcance el ERI, priorizando a los pacientes dependientes de estimulacion.",
+     "comentario": "La advertencia sobre descarga de bateria en los desfibriladores Acticor/Rivacor no exige reemplazo inmediato, pero los competidores en manejo de ritmo cardiaco pueden esperar un repunte en volumen de reemplazo y monitoreo de pacientes dependientes de estimulacion de Biotronik a medida que las unidades afectadas alcancen su indicador electivo de reemplazo."
     }
    }
   },

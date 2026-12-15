@@ -2136,6 +2136,29 @@
    }
   },
   {
+   "id": "it-kls-martin-recos-placas-radio-retiro-nov-2026",
+   "nivel": "rojo",
+   "tipo": "otro",
+   "rubro": "traumatologia",
+   "fecha": "2026-11-09",
+   "ambito": "Nacional",
+   "organismo": "Ministero della Salute - Dispositivovigilanza / Farmadati Italia",
+   "titulo": "Retiro de placas de reconstruccion de radio Recos (KLS Martin) por manguitos de perforacion que no pueden extraerse",
+   "resumen": "El fabricante aleman KLS Martin emitio el 9 de noviembre de 2026 un Aviso Urgente de Seguridad (FSN/FSCA ref. 200081025) para las placas de reconstruccion de radio Recos (referencias 26-166-40-09, 26-166-41-09, 26-166-42-09 y 26-166-43-09, todos los lotes), por un defecto que impide extraer los manguitos de perforacion como estaba previsto. Esto puede obligar a suspender o posponer la cirugia y, en algunos casos, a una segunda intervencion. El retiro llego a Italia a traves de la red de distribucion farmaceutica (Farmadati Italia / So.Farma.Morra), que lo publico como retiro de todos los lotes el 2 de diciembre de 2026 (difundido en linea el 7 de diciembre).",
+   "accion": "Los gerentes de dispositivos medicos en hospitales y centros de cirugia traumatologica/de mano deben identificar y poner en cuarentena el stock de las referencias afectadas, devolverlas al fabricante completando el formulario de confirmacion, y revisar cirugias programadas que dependan de estas placas para coordinar reemplazos antes de la intervencion.",
+   "fuente": {
+    "nombre": "KLS Martin SE & Co. KG - Field Safety Notice (FSN/FSCA Ref. 200081025), relayado en Italia por Farmadati Italia / So.Farma.Morra",
+    "url": "https://sofarmamorra.it/aggiornamento-tecnico-2-dicembre-2026/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Recall of KLS Martin Recos radius reconstruction plates over non-removable drill sleeves",
+     "resumen": "German manufacturer KLS Martin issued a Field Safety Notice (FSN/FSCA ref. 200081025) on November 9, 2026 for Recos radius reconstruction plates (catalog numbers 26-166-40-09, 26-166-41-09, 26-166-42-09 and 26-166-43-09, all batches), due to a defect preventing removal of the drill sleeves as intended. This can force surgery to be aborted or postponed, and in some cases require a second intervention. The recall reached Italy through the pharmaceutical distribution network (Farmadati Italia / So.Farma.Morra), which listed it as an all-lots recall on December 2, 2026 (published online December 7).",
+     "accion": "Medical device managers at hospitals and trauma/hand surgery centers should identify and quarantine stock of the affected catalog numbers, return them to the manufacturer with the completed acknowledgement form, and review any scheduled surgeries relying on these plates to arrange replacements beforehand."
+    }
+   }
+  },
+  {
    "id": "it-estar-toscana-mamografos-2026",
    "nivel": "amarillo",
    "tipo": "licitacion",
