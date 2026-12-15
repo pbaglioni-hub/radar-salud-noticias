@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14",
+ "actualizado": "2026-12-15",
  "noticias": [
   {
    "id": "mx-dof-sus-lineamientos-acceso-dic-2026",
@@ -9,18 +9,18 @@
    "fecha": "2026-12-11",
    "ambito": "Federal",
    "organismo": "Secretaria de Salud (Mexico) - Servicio Universal de Salud (SUS)",
-   "titulo": "Mexico's Health Ministry publishes access and operating rules for the new Universal Health Service (SUS)",
-   "resumen": "On December 11, 2026, the evening edition of the Diario Oficial de la Federacion published the \"Lineamientos para el acceso y la operacion del Servicio Universal de Salud,\" signed by Health Secretary David Kershenobich on December 8, 2026, under the decree that created the SUS (DOF, April 17, 2026). The rules set access routes (urgent, walk-in, scheduled, and continuity of care for cancer, HIV, transplant, hemophilia or chronic kidney disease patients), cross-institution navigation (IMSS, ISSSTE, IMSS-Bienestar, PEMEX, national health institutes and high-specialty hospitals), a single fee schedule, and a financial clearinghouse between institutions run by the Ministry itself. The first implementation phase is set for January 1, 2027.",
-   "accion": "Health-sector and medical device managers should review the single fee schedule and the inter-institutional clearinghouse mechanism, which will shape how services and supplies used at SUS first-contact clinics are paid and audited, and watch for the complementary rules due before December 31, 2026 ahead of the SUS rollout on January 1, 2027.",
+   "titulo": "La Secretaria de Salud de Mexico publica los Lineamientos de acceso y operacion del Servicio Universal de Salud",
+   "resumen": "El 11 de diciembre de 2026 el DOF (edicion vespertina) publico los \"Lineamientos para el acceso y la operacion del Servicio Universal de Salud\", firmados por el secretario David Kershenobich el 8 de diciembre de 2026, con fundamento en el decreto que creo el SUS (DOF 17/04/2026). Los lineamientos fijan las reglas de acceso (urgente, espontanea, programada y de permanencia para pacientes con cancer, VIH, trasplante, hemofilia o insuficiencia renal cronica), la navegacion entre instituciones (IMSS, ISSSTE, IMSS-Bienestar, PEMEX, Institutos Nacionales de Salud y hospitales de alta especialidad), un Tabulador de Tarifas unico y una Camara de compensacion financiera entre instituciones operada por la propia Secretaria. La primera etapa de implementacion esta prevista para el 1 de enero de 2027.",
+   "accion": "Un gerente del sector salud/dispositivos medicos deberia revisar el Tabulador de Tarifas unico y el mecanismo de compensacion entre instituciones (afecta como se pagan y auditan los servicios e insumos usados en los Consultorios de Primer Contacto del SUS), y vigilar los instrumentos complementarios que deben emitirse antes del 31/12/2026 antes del arranque del SUS el 1/1/2027.",
    "fuente": {
     "nombre": "Diario Oficial de la Federacion (DOF), via SIDOF",
     "url": "https://sidof.segob.gob.mx/notas/docFuente/5807501"
    },
    "trad": {
-    "es": {
-     "titulo": "La Secretaria de Salud de Mexico publica los Lineamientos de acceso y operacion del Servicio Universal de Salud",
-     "resumen": "El 11 de diciembre de 2026 el DOF (edicion vespertina) publico los \"Lineamientos para el acceso y la operacion del Servicio Universal de Salud\", firmados por el secretario David Kershenobich el 8 de diciembre de 2026, con fundamento en el decreto que creo el SUS (DOF 17/04/2026). Los lineamientos fijan las reglas de acceso (urgente, espontanea, programada y de permanencia para pacientes con cancer, VIH, trasplante, hemofilia o insuficiencia renal cronica), la navegacion entre instituciones (IMSS, ISSSTE, IMSS-Bienestar, PEMEX, Institutos Nacionales de Salud y hospitales de alta especialidad), un Tabulador de Tarifas unico y una Camara de compensacion financiera entre instituciones operada por la propia Secretaria. La primera etapa de implementacion esta prevista para el 1 de enero de 2027.",
-     "accion": "Un gerente del sector salud/dispositivos medicos deberia revisar el Tabulador de Tarifas unico y el mecanismo de compensacion entre instituciones (afecta como se pagan y auditan los servicios e insumos usados en los Consultorios de Primer Contacto del SUS), y vigilar los instrumentos complementarios que deben emitirse antes del 31/12/2026 antes del arranque del SUS el 1/1/2027."
+    "en": {
+     "titulo": "Mexico's Health Ministry publishes access and operating rules for the new Universal Health Service (SUS)",
+     "resumen": "On December 11, 2026, the evening edition of the Diario Oficial de la Federacion published the \"Lineamientos para el acceso y la operacion del Servicio Universal de Salud,\" signed by Health Secretary David Kershenobich on December 8, 2026, under the decree that created the SUS (DOF, April 17, 2026). The rules set access routes (urgent, walk-in, scheduled, and continuity of care for cancer, HIV, transplant, hemophilia or chronic kidney disease patients), cross-institution navigation (IMSS, ISSSTE, IMSS-Bienestar, PEMEX, national health institutes and high-specialty hospitals), a single fee schedule, and a financial clearinghouse between institutions run by the Ministry itself. The first implementation phase is set for January 1, 2027.",
+     "accion": "Health-sector and medical device managers should review the single fee schedule and the inter-institutional clearinghouse mechanism, which will shape how services and supplies used at SUS first-contact clinics are paid and audited, and watch for the complementary rules due before December 31, 2026 ahead of the SUS rollout on January 1, 2027."
     }
    }
   },
@@ -226,13 +226,13 @@
    "licitaciones": [
     {
      "numero": "LA-50-GYR-050GYR026-T-9-2027",
-     "objeto": "Custom manufacture of orthotic and prosthetic devices for fiscal year 2027",
+     "objeto": "Manufactura de aparatos de órtesis y prótesis para el ejercicio fiscal 2027",
      "apertura": "2026-12-21",
      "rubro": "traumatologia",
      "lugar": "IMSS · ComprasMX",
      "trad": {
-      "es": {
-       "objeto": "Manufactura de aparatos de órtesis y prótesis para el ejercicio fiscal 2027"
+      "en": {
+       "objeto": "Custom manufacture of orthotic and prosthetic devices for fiscal year 2027"
       }
      }
     }
@@ -355,37 +355,37 @@
    "licitaciones": [
     {
      "numero": "LA-63-O39-904037996-N-35-2026",
-     "objeto": "Installation, repair and maintenance of medical and laboratory equipment and instruments",
+     "objeto": "Instalación, reparación y mantenimiento de equipo e instrumental médico y de laboratorio",
      "apertura": "2026-11-30",
      "rubro": "dispositivos",
      "lugar": "INDESALUD (Durango) · ComprasMX",
      "trad": {
-      "es": {
-       "objeto": "Instalación, reparación y mantenimiento de equipo e instrumental médico y de laboratorio"
+      "en": {
+       "objeto": "Installation, repair and maintenance of medical and laboratory equipment and instruments"
       }
      }
     },
     {
      "numero": "IA-84-W47-925006998-N-8-2026",
-     "objeto": "Acquisition of medical and laboratory equipment",
+     "objeto": "Adquisición de equipo médico y de laboratorio",
      "apertura": "2026-11-30",
      "rubro": "dispositivos",
      "lugar": "SALUDSINALOA · ComprasMX",
      "trad": {
-      "es": {
-       "objeto": "Adquisición de equipo médico y de laboratorio"
+      "en": {
+       "objeto": "Acquisition of medical and laboratory equipment"
       }
      }
     },
     {
      "numero": "IA-60-N56-901026999-T-103-2026",
-     "objeto": "Acquisition of medical and laboratory equipment",
+     "objeto": "Adquisición de equipo médico y de laboratorio",
      "apertura": "2026-12-02",
      "rubro": "dispositivos",
      "lugar": "ISSEA (Aguascalientes) · ComprasMX",
      "trad": {
-      "es": {
-       "objeto": "Adquisición de equipo médico y de laboratorio"
+      "en": {
+       "objeto": "Acquisition of medical and laboratory equipment"
       }
      }
     }
@@ -438,10 +438,20 @@
    },
    "licitaciones": [
     {
-     "objeto": "Suministro de material de osteosíntesis para el ejercicio 2026"
+     "objeto": "Suministro de material de osteosíntesis para el ejercicio 2026",
+     "trad": {
+      "en": {
+       "objeto": "Supply of osteosynthesis material for fiscal year 2026"
+      }
+     }
     },
     {
-     "objeto": "Adquisición, dotación, reparación o suministro de órtesis y prótesis (2027)"
+     "objeto": "Adquisición, dotación, reparación o suministro de órtesis y prótesis (2027)",
+     "trad": {
+      "en": {
+       "objeto": "Acquisition, provision, repair or supply of orthoses and prostheses (2027)"
+      }
+     }
     }
    ],
    "trad": {
@@ -469,7 +479,12 @@
    },
    "licitaciones": [
     {
-     "objeto": "Servicio Médico Integral para Hemodinamia y Radiología Intervencionista (SMI para HERI) 2027-2031"
+     "objeto": "Servicio Médico Integral para Hemodinamia y Radiología Intervencionista (SMI para HERI) 2027-2031",
+     "trad": {
+      "en": {
+       "objeto": "Integral Medical Service for Hemodynamics and Interventional Radiology (SMI for HERI) 2027-2031"
+      }
+     }
     }
    ],
    "trad": {
@@ -543,10 +558,20 @@
    },
    "licitaciones": [
     {
-     "objeto": "Kits para procedimientos de angiografía y angioplastia coronaria"
+     "objeto": "Kits para procedimientos de angiografía y angioplastia coronaria",
+     "trad": {
+      "en": {
+       "objeto": "Kits for coronary angiography and angioplasty procedures"
+      }
+     }
     },
     {
-     "objeto": "Kits para procedimientos de terapia endovascular neurológica"
+     "objeto": "Kits para procedimientos de terapia endovascular neurológica",
+     "trad": {
+      "en": {
+       "objeto": "Kits for neurological endovascular therapy procedures"
+      }
+     }
     }
    ],
    "trad": {
@@ -597,7 +622,12 @@
    },
    "licitaciones": [
     {
-     "objeto": "Servicio médico integral mínimamente invasivo para procedimientos de artroscopia (834 servicios, ejercicio fiscal 2027)"
+     "objeto": "Servicio médico integral mínimamente invasivo para procedimientos de artroscopia (834 servicios, ejercicio fiscal 2027)",
+     "trad": {
+      "en": {
+       "objeto": "Minimally invasive integral medical service for arthroscopy procedures (834 services, fiscal year 2027)"
+      }
+     }
     }
    ],
    "trad": {
@@ -625,7 +655,12 @@
    },
    "licitaciones": [
     {
-     "objeto": "Servicio Médico Integral para Oftalmología 2027-2030"
+     "objeto": "Servicio Médico Integral para Oftalmología 2027-2030",
+     "trad": {
+      "en": {
+       "objeto": "Integral Medical Service for Ophthalmology 2027-2030"
+      }
+     }
     }
    ],
    "trad": {
@@ -653,7 +688,12 @@
    },
    "licitaciones": [
     {
-     "objeto": "Servicio Médico Integral para Trasplantes 2027-2031"
+     "objeto": "Servicio Médico Integral para Trasplantes 2027-2031",
+     "trad": {
+      "en": {
+       "objeto": "Integral Medical Service for Transplants 2027-2031"
+      }
+     }
     }
    ],
    "trad": {
@@ -704,22 +744,52 @@
    },
    "licitaciones": [
     {
-     "objeto": "Equipo, instrumental y accesorios médicos del grupo 379"
+     "objeto": "Equipo, instrumental y accesorios médicos del grupo 379",
+     "trad": {
+      "en": {
+       "objeto": "Medical equipment, instruments and accessories, group 379"
+      }
+     }
     },
     {
-     "objeto": "Arrendamiento de equipo médico para unidades médicas"
+     "objeto": "Arrendamiento de equipo médico para unidades médicas",
+     "trad": {
+      "en": {
+       "objeto": "Leasing of medical equipment for medical units"
+      }
+     }
     },
     {
-     "objeto": "Instrumental médico, 5ª sección del Hospital Central Militar (2ª ronda)"
+     "objeto": "Instrumental médico, 5ª sección del Hospital Central Militar (2ª ronda)",
+     "trad": {
+      "en": {
+       "objeto": "Medical instruments, 5th section of the Central Military Hospital (2nd round)"
+      }
+     }
     },
     {
-     "objeto": "Material de curación y otros consumibles (procedimiento I)"
+     "objeto": "Material de curación y otros consumibles (procedimiento I)",
+     "trad": {
+      "en": {
+       "objeto": "Wound-care material and other consumables (procedure I)"
+      }
+     }
     },
     {
-     "objeto": "Refacciones y accesorios para equipo médico y de laboratorio"
+     "objeto": "Refacciones y accesorios para equipo médico y de laboratorio",
+     "trad": {
+      "en": {
+       "objeto": "Spare parts and accessories for medical and laboratory equipment"
+      }
+     }
     },
     {
-     "objeto": "Mantenimiento de equipo de endoscopía, HGZ 1, 2, 6 y 50 (San Luis Potosí)"
+     "objeto": "Mantenimiento de equipo de endoscopía, HGZ 1, 2, 6 y 50 (San Luis Potosí)",
+     "trad": {
+      "en": {
+       "objeto": "Maintenance of endoscopy equipment, HGZ 1, 2, 6 and 50 (San Luis Potosi)"
+      }
+     }
     }
    ],
    "trad": {
@@ -837,7 +907,12 @@
    },
    "licitaciones": [
     {
-     "objeto": "Adquisición Consolidada Complementaria de Medicamentos e Insumos para la Salud 2027-2028"
+     "objeto": "Adquisición Consolidada Complementaria de Medicamentos e Insumos para la Salud 2027-2028",
+     "trad": {
+      "en": {
+       "objeto": "Complementary Consolidated Acquisition of Medicines and Health Supplies 2027-2028"
+      }
+     }
     }
    ],
    "trad": {
@@ -930,7 +1005,12 @@
    },
    "licitaciones": [
     {
-     "objeto": "Adquisición de medicamentos para escalones sanitarios de 1o., 2o. y 3er. nivel de atención médica (Procedimiento III)"
+     "objeto": "Adquisición de medicamentos para escalones sanitarios de 1o., 2o. y 3er. nivel de atención médica (Procedimiento III)",
+     "trad": {
+      "en": {
+       "objeto": "Acquisition of medicines for 1st, 2nd and 3rd level healthcare echelons (Procedure III)"
+      }
+     }
     }
    ],
    "trad": {
@@ -1084,10 +1164,20 @@
    },
    "licitaciones": [
     {
-     "objeto": "Adquisición, colocación y retiro de material de osteosíntesis y endoprótesis"
+     "objeto": "Adquisición, colocación y retiro de material de osteosíntesis y endoprótesis",
+     "trad": {
+      "en": {
+       "objeto": "Acquisition, placement and removal of osteosynthesis material and endoprostheses"
+      }
+     }
     },
     {
-     "objeto": "Dotación o reparación de prótesis, órtesis y ayudas funcionales"
+     "objeto": "Dotación o reparación de prótesis, órtesis y ayudas funcionales",
+     "trad": {
+      "en": {
+       "objeto": "Provision or repair of prostheses, orthoses and functional aids"
+      }
+     }
     }
    ],
    "trad": {
@@ -1201,13 +1291,28 @@
    },
    "licitaciones": [
     {
-     "objeto": "Prótesis, órtesis y ayudas funcionales (dotación o reparación)"
+     "objeto": "Prótesis, órtesis y ayudas funcionales (dotación o reparación)",
+     "trad": {
+      "en": {
+       "objeto": "Prostheses, orthoses and functional aids (provision or repair)"
+      }
+     }
     },
     {
-     "objeto": "Material de osteosíntesis y endoprótesis"
+     "objeto": "Material de osteosíntesis y endoprótesis",
+     "trad": {
+      "en": {
+       "objeto": "Osteosynthesis material and endoprostheses"
+      }
+     }
     },
     {
-     "objeto": "Órtesis, prótesis y ayudas técnicas funcionales (inventario cero)"
+     "objeto": "Órtesis, prótesis y ayudas técnicas funcionales (inventario cero)",
+     "trad": {
+      "en": {
+       "objeto": "Orthoses, prostheses and functional technical aids (zero inventory)"
+      }
+     }
     }
    ],
    "trad": {
@@ -1320,7 +1425,12 @@
    },
    "licitaciones": [
     {
-     "objeto": "Dotación de prótesis auditivas"
+     "objeto": "Dotación de prótesis auditivas",
+     "trad": {
+      "en": {
+       "objeto": "Provision of hearing prostheses"
+      }
+     }
     }
    ],
    "trad": {

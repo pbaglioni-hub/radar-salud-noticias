@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14",
+ "actualizado": "2026-12-15",
  "noticias": [
   {
    "id": "br-anvisa-consulta-dirigida-15-2026-celulas-tecidos-dez",
@@ -9,18 +9,18 @@
    "fecha": "2026-12-12",
    "ambito": "Nacional",
    "organismo": "Agencia Nacional de Vigilancia Sanitaria (ANVISA)",
-   "titulo": "ANVISA opens targeted consultation to revise good-practice rules for human cells and tissues (RDC 836/2023)",
-   "resumen": "ANVISA opened Consulta Dirigida 15/2026, proposing amendments to RDC 836/2023, which sets good manufacturing and handling practices for human cells and tissues used in health services. The public comment period runs from December 12, 2026 to January 31, 2027, as reported in ANVISA's December 11, 2026 regulatory update, which also notes ANVISA extended, the same week, the comment deadline for its separate Regulatory Sandbox consultation (CP 1.427/2026) to March 11, 2027.",
-   "accion": "Blood and tissue banks, cell-therapy and transplant services should review the draft revision text and submit comments before the January 31, 2027 deadline, since the change could alter compliance requirements for cell/tissue handling facilities.",
+   "titulo": "ANVISA abre consulta dirigida para revisar las buenas practicas de celulas y tejidos humanos (RDC 836/2023)",
+   "resumen": "ANVISA abrio la Consulta Dirigida 15/2026, que propone modificaciones a la RDC 836/2023, norma de buenas practicas de fabricacion y manejo de celulas y tejidos humanos usados en servicios de salud. El periodo de comentarios publicos va del 12 de diciembre de 2026 al 31 de enero de 2027, segun la actualizacion regulatoria de ANVISA del 11 de diciembre de 2026, que tambien senala que ANVISA extendio, esa misma semana, el plazo de comentarios de su consulta separada sobre Sandbox Regulatorio (CP 1.427/2026) hasta el 11 de marzo de 2027.",
+   "accion": "Los bancos de sangre y tejidos y los servicios de terapia celular y trasplante deben revisar el texto de la revision propuesta y enviar comentarios antes del 31 de enero de 2027, ya que el cambio podria modificar los requisitos de cumplimiento para los centros que manejan celulas y tejidos.",
    "fuente": {
     "nombre": "LegisMap (regulatory digest citing ANVISA DOU publication)",
     "url": "https://legismap.com.br/conteudos/artigos-e-noticias/noticias-anvisa-em-11-12-2026"
    },
    "trad": {
-    "es": {
-     "titulo": "ANVISA abre consulta dirigida para revisar las buenas practicas de celulas y tejidos humanos (RDC 836/2023)",
-     "resumen": "ANVISA abrio la Consulta Dirigida 15/2026, que propone modificaciones a la RDC 836/2023, norma de buenas practicas de fabricacion y manejo de celulas y tejidos humanos usados en servicios de salud. El periodo de comentarios publicos va del 12 de diciembre de 2026 al 31 de enero de 2027, segun la actualizacion regulatoria de ANVISA del 11 de diciembre de 2026, que tambien senala que ANVISA extendio, esa misma semana, el plazo de comentarios de su consulta separada sobre Sandbox Regulatorio (CP 1.427/2026) hasta el 11 de marzo de 2027.",
-     "accion": "Los bancos de sangre y tejidos y los servicios de terapia celular y trasplante deben revisar el texto de la revision propuesta y enviar comentarios antes del 31 de enero de 2027, ya que el cambio podria modificar los requisitos de cumplimiento para los centros que manejan celulas y tejidos."
+    "en": {
+     "titulo": "ANVISA opens targeted consultation to revise good-practice rules for human cells and tissues (RDC 836/2023)",
+     "resumen": "ANVISA opened Consulta Dirigida 15/2026, proposing amendments to RDC 836/2023, which sets good manufacturing and handling practices for human cells and tissues used in health services. The public comment period runs from December 12, 2026 to January 31, 2027, as reported in ANVISA's December 11, 2026 regulatory update, which also notes ANVISA extended, the same week, the comment deadline for its separate Regulatory Sandbox consultation (CP 1.427/2026) to March 11, 2027.",
+     "accion": "Blood and tissue banks, cell-therapy and transplant services should review the draft revision text and submit comments before the January 31, 2027 deadline, since the change could alter compliance requirements for cell/tissue handling facilities."
     }
    }
   },
@@ -55,20 +55,20 @@
    "fecha": "2026-12-10",
    "ambito": "Nacional",
    "organismo": "Agencia Nacional de Vigilancia Sanitaria (ANVISA)",
-   "titulo": "ANVISA issues Class IV field safety alert for Boston Scientific Farapulse ablation catheters over sterile packaging defects",
-   "resumen": "On December 10, 2026, ANVISA published technovigilance alert 5411 (Risk Class IV) for Boston Scientific's Farapulse pulsed-field ablation system, including Farawave 1.0 and 2.0 catheters (registration 10341351034). Lots packaged between August 2024 and August 3, 2026 may have defects in the Tyvek sterile packaging (holes, cuts, tears) that could compromise sterility; the field action (code 97686318, under RDC 551/2021) instructs hospitals to visually inspect packaging before each use and not use devices with damaged packaging.",
-   "accion": "Cath labs and electrophysiology services using Farawave catheters for AFib ablation should check affected lot/serial numbers against Boston Scientific's customer letter, inspect sterile packaging integrity before every use, and quarantine and report any compromised units instead of using them.",
-   "comentario": "A Class IV packaging-integrity alert on Farapulse pulsed-field ablation catheters may temporarily slow usage in electrophysiology labs while hospitals inspect lot packaging, a device category several cardiovascular suppliers are counting on for growth in Brazil's AFib ablation market.",
+   "titulo": "ANVISA emite alerta de Clase IV para los cateteres de ablacion Farapulse de Boston Scientific por defectos en el empaque esteril",
+   "resumen": "El 10 de diciembre de 2026 ANVISA publico la alerta de tecnovigilancia 5411 (Clase de riesgo IV) para el sistema de ablacion por campo pulsado Farapulse de Boston Scientific, incluidos los cateteres Farawave 1.0 y 2.0 (registro 10341351034). Los lotes empacados entre agosto de 2024 y el 3 de agosto de 2026 podrian tener defectos en el empaque esteril de Tyvek (agujeros, cortes, rasgaduras) que comprometan la esterilidad; la accion de campo (codigo 97686318, bajo la RDC 551/2021) indica a los hospitales inspeccionar visualmente el empaque antes de cada uso y no usar los dispositivos con empaque danado.",
+   "accion": "Los laboratorios de hemodinamia/electrofisiologia que usan cateteres Farawave para ablacion de FA deben verificar los numeros de lote/serie afectados contra la carta de Boston Scientific, inspeccionar la integridad del empaque esteril antes de cada uso, y poner en cuarentena y reportar cualquier unidad comprometida en vez de usarla.",
+   "comentario": "Una alerta de Clase IV sobre la integridad del empaque de los cateteres de ablacion por campo pulsado Farapulse puede ralentizar temporalmente su uso en los laboratorios de electrofisiologia mientras se inspeccionan los lotes, una categoria de dispositivo en la que varios proveedores cardiovasculares apuestan para crecer en el mercado brasileno de ablacion de FA.",
    "fuente": {
     "nombre": "LegisMap (regulatory digest citing ANVISA Alerta de Tecnovigilancia 5411)",
     "url": "https://legismap.com.br/conteudos/artigos-e-noticias/alertas-anvisa-em-10-12-2026"
    },
    "trad": {
-    "es": {
-     "titulo": "ANVISA emite alerta de Clase IV para los cateteres de ablacion Farapulse de Boston Scientific por defectos en el empaque esteril",
-     "resumen": "El 10 de diciembre de 2026 ANVISA publico la alerta de tecnovigilancia 5411 (Clase de riesgo IV) para el sistema de ablacion por campo pulsado Farapulse de Boston Scientific, incluidos los cateteres Farawave 1.0 y 2.0 (registro 10341351034). Los lotes empacados entre agosto de 2024 y el 3 de agosto de 2026 podrian tener defectos en el empaque esteril de Tyvek (agujeros, cortes, rasgaduras) que comprometan la esterilidad; la accion de campo (codigo 97686318, bajo la RDC 551/2021) indica a los hospitales inspeccionar visualmente el empaque antes de cada uso y no usar los dispositivos con empaque danado.",
-     "accion": "Los laboratorios de hemodinamia/electrofisiologia que usan cateteres Farawave para ablacion de FA deben verificar los numeros de lote/serie afectados contra la carta de Boston Scientific, inspeccionar la integridad del empaque esteril antes de cada uso, y poner en cuarentena y reportar cualquier unidad comprometida en vez de usarla.",
-     "comentario": "Una alerta de Clase IV sobre la integridad del empaque de los cateteres de ablacion por campo pulsado Farapulse puede ralentizar temporalmente su uso en los laboratorios de electrofisiologia mientras se inspeccionan los lotes, una categoria de dispositivo en la que varios proveedores cardiovasculares apuestan para crecer en el mercado brasileno de ablacion de FA."
+    "en": {
+     "titulo": "ANVISA issues Class IV field safety alert for Boston Scientific Farapulse ablation catheters over sterile packaging defects",
+     "resumen": "On December 10, 2026, ANVISA published technovigilance alert 5411 (Risk Class IV) for Boston Scientific's Farapulse pulsed-field ablation system, including Farawave 1.0 and 2.0 catheters (registration 10341351034). Lots packaged between August 2024 and August 3, 2026 may have defects in the Tyvek sterile packaging (holes, cuts, tears) that could compromise sterility; the field action (code 97686318, under RDC 551/2021) instructs hospitals to visually inspect packaging before each use and not use devices with damaged packaging.",
+     "accion": "Cath labs and electrophysiology services using Farawave catheters for AFib ablation should check affected lot/serial numbers against Boston Scientific's customer letter, inspect sterile packaging integrity before every use, and quarantine and report any compromised units instead of using them.",
+     "comentario": "A Class IV packaging-integrity alert on Farapulse pulsed-field ablation catheters may temporarily slow usage in electrophysiology labs while hospitals inspect lot packaging, a device category several cardiovascular suppliers are counting on for growth in Brazil's AFib ablation market."
     }
    }
   },
@@ -80,20 +80,20 @@
    "fecha": "2026-12-10",
    "ambito": "Nacional",
    "organismo": "Agencia Nacional de Vigilancia Sanitaria (ANVISA)",
-   "titulo": "ANVISA updates field safety notice for Biotronik Acticor/Rivacor implantable defibrillators over possible battery issue",
-   "resumen": "ANVISA published an updated Class IV technovigilance alert (5412, action code BIO-LQC) on December 10, 2026 for Biotronik's Acticor and Rivacor cardioverter-defibrillators (single-, dual- and triple-chamber models, six registration numbers), warning of possible lithium metallization in the battery that could accelerate drain and shorten device life below the labeled estimate. Biotronik, which identified the issue on November 12, 2026, recommends no action until the device reaches its elective replacement indicator (ERI), after which the generator should be replaced promptly, immediately for pacing-dependent patients.",
-   "accion": "Cardiology/electrophysiology services following patients with affected Acticor/Rivacor devices should increase monitoring of battery status and plan generator replacement as soon as ERI is reached, prioritizing pacing-dependent patients.",
-   "comentario": "The battery-drain warning on Acticor/Rivacor defibrillators does not require immediate replacement, but competing CRM vendors can expect a bump in replacement and monitoring volume for Biotronik's pacing-dependent patients as affected units reach their elective replacement indicator.",
+   "titulo": "ANVISA actualiza el aviso de seguridad de los desfibriladores implantables Acticor/Rivacor de Biotronik por posible falla de bateria",
+   "resumen": "ANVISA publico el 10 de diciembre de 2026 una alerta de tecnovigilancia de Clase IV actualizada (5412, codigo de accion BIO-LQC) para los cardiodesfibriladores Acticor y Rivacor de Biotronik (modelos uni, bi y tricamerales, seis numeros de registro), por una posible metalizacion de litio en la bateria que podria acelerar su descarga y acortar la vida util por debajo de lo indicado en el rotulado. Biotronik, que identifico el problema el 12 de noviembre de 2026, recomienda no tomar accion hasta que el dispositivo alcance su indicador electivo de reemplazo (ERI), momento en el que el generador debe reemplazarse con prontitud, de forma inmediata en pacientes dependientes de estimulacion.",
+   "accion": "Los servicios de cardiologia/electrofisiologia que siguen a pacientes con dispositivos Acticor/Rivacor afectados deben aumentar el monitoreo del estado de la bateria y planificar el reemplazo del generador apenas se alcance el ERI, priorizando a los pacientes dependientes de estimulacion.",
+   "comentario": "La advertencia sobre descarga de bateria en los desfibriladores Acticor/Rivacor no exige reemplazo inmediato, pero los competidores en manejo de ritmo cardiaco pueden esperar un repunte en volumen de reemplazo y monitoreo de pacientes dependientes de estimulacion de Biotronik a medida que las unidades afectadas alcancen su indicador electivo de reemplazo.",
    "fuente": {
     "nombre": "LegisMap (regulatory digest citing ANVISA Alerta de Tecnovigilancia 5412)",
     "url": "https://legismap.com.br/conteudos/artigos-e-noticias/alertas-anvisa-em-10-12-2026"
    },
    "trad": {
-    "es": {
-     "titulo": "ANVISA actualiza el aviso de seguridad de los desfibriladores implantables Acticor/Rivacor de Biotronik por posible falla de bateria",
-     "resumen": "ANVISA publico el 10 de diciembre de 2026 una alerta de tecnovigilancia de Clase IV actualizada (5412, codigo de accion BIO-LQC) para los cardiodesfibriladores Acticor y Rivacor de Biotronik (modelos uni, bi y tricamerales, seis numeros de registro), por una posible metalizacion de litio en la bateria que podria acelerar su descarga y acortar la vida util por debajo de lo indicado en el rotulado. Biotronik, que identifico el problema el 12 de noviembre de 2026, recomienda no tomar accion hasta que el dispositivo alcance su indicador electivo de reemplazo (ERI), momento en el que el generador debe reemplazarse con prontitud, de forma inmediata en pacientes dependientes de estimulacion.",
-     "accion": "Los servicios de cardiologia/electrofisiologia que siguen a pacientes con dispositivos Acticor/Rivacor afectados deben aumentar el monitoreo del estado de la bateria y planificar el reemplazo del generador apenas se alcance el ERI, priorizando a los pacientes dependientes de estimulacion.",
-     "comentario": "La advertencia sobre descarga de bateria en los desfibriladores Acticor/Rivacor no exige reemplazo inmediato, pero los competidores en manejo de ritmo cardiaco pueden esperar un repunte en volumen de reemplazo y monitoreo de pacientes dependientes de estimulacion de Biotronik a medida que las unidades afectadas alcancen su indicador electivo de reemplazo."
+    "en": {
+     "titulo": "ANVISA updates field safety notice for Biotronik Acticor/Rivacor implantable defibrillators over possible battery issue",
+     "resumen": "ANVISA published an updated Class IV technovigilance alert (5412, action code BIO-LQC) on December 10, 2026 for Biotronik's Acticor and Rivacor cardioverter-defibrillators (single-, dual- and triple-chamber models, six registration numbers), warning of possible lithium metallization in the battery that could accelerate drain and shorten device life below the labeled estimate. Biotronik, which identified the issue on November 12, 2026, recommends no action until the device reaches its elective replacement indicator (ERI), after which the generator should be replaced promptly, immediately for pacing-dependent patients.",
+     "accion": "Cardiology/electrophysiology services following patients with affected Acticor/Rivacor devices should increase monitoring of battery status and plan generator replacement as soon as ERI is reached, prioritizing pacing-dependent patients.",
+     "comentario": "The battery-drain warning on Acticor/Rivacor defibrillators does not require immediate replacement, but competing CRM vendors can expect a bump in replacement and monitoring volume for Biotronik's pacing-dependent patients as affected units reach their elective replacement indicator."
     }
    }
   },
@@ -229,13 +229,28 @@
    },
    "licitaciones": [
     {
-     "objeto": "Adquisición de ustekinumab 90 mg/mL y 5 mg/mL, solución inyectable"
+     "objeto": "Adquisición de ustekinumab 90 mg/mL y 5 mg/mL, solución inyectable",
+     "trad": {
+      "en": {
+       "objeto": "Acquisition of ustekinumab 90 mg/mL and 5 mg/mL, injectable solution"
+      }
+     }
     },
     {
-     "objeto": "Adquisición de alendronato de sodio, dexclorfeniramina maleato, ibuprofeno, permanganato de potasio y prometazina clorhidrato (comprimidos)"
+     "objeto": "Adquisición de alendronato de sodio, dexclorfeniramina maleato, ibuprofeno, permanganato de potasio y prometazina clorhidrato (comprimidos)",
+     "trad": {
+      "en": {
+       "objeto": "Acquisition of sodium alendronate, dexchlorpheniramine maleate, ibuprofen, potassium permanganate and promethazine hydrochloride (tablets)"
+      }
+     }
     },
     {
-     "objeto": "Adquisición de adalimumab 40 mg, solución inyectable (1.918.919 dosis)"
+     "objeto": "Adquisición de adalimumab 40 mg, solución inyectable (1.918.919 dosis)",
+     "trad": {
+      "en": {
+       "objeto": "Acquisition of adalimumab 40 mg, injectable solution (1,918,919 doses)"
+      }
+     }
     }
    ],
    "trad": {
@@ -264,14 +279,14 @@
    "licitaciones": [
     {
      "numero": "Pregao Eletronico 90137/2026",
-     "objeto": "Aquisicao de Olaparibe 100 mg e 150 mg, comprimido revestido",
+     "objeto": "Adquisición de olaparib 100 mg y 150 mg, comprimido recubierto",
      "apertura": "2026-12-15",
      "hora": "10:00",
      "lugar": "Ministerio da Saude - DLOG (federal)",
      "rubro": "oncologia",
      "trad": {
-      "es": {
-       "objeto": "Adquisición de olaparib 100 mg y 150 mg, comprimido recubierto"
+      "en": {
+       "objeto": "Acquisition of olaparib 100 mg and 150 mg, film-coated tablets"
       }
      }
     }
@@ -357,15 +372,15 @@
    "licitaciones": [
     {
      "numero": "Contratacao Direta (Dispensa) no 202636610/2026",
-     "objeto": "Aquisicao de Material Medico Hospitalar (Pulseira Pneumatica, Introdutor Curto, Extensor de Cateter Guia, Cateter Balao)",
+     "objeto": "Adquisición de material médico hospitalario (brazalete neumático, introductor corto, extensor de catéter guía, catéter balón)",
      "apertura": "2026-12-02",
      "hora": "08:00",
      "monto": "R$ 3.734.487,00",
      "lugar": "Hospital Messejana, Fortaleza (CE)",
      "rubro": "cardiovascular",
      "trad": {
-      "es": {
-       "objeto": "Adquisición de material médico hospitalario (brazalete neumático, introductor corto, extensor de catéter guía, catéter balón)"
+      "en": {
+       "objeto": "Acquisition of hospital medical material (pneumatic cuff, short introducer, guide catheter extender, balloon catheter)"
       }
      }
     }
@@ -396,15 +411,15 @@
    "licitaciones": [
     {
      "numero": "Edital 144/2026 (Pregao Eletronico)",
-     "objeto": "Aquisicao de Material Hospitalar: PICC de Alta Pressao",
+     "objeto": "Adquisición de material hospitalario: PICC de alta presión",
      "apertura": "2026-12-02",
      "hora": "08:29",
      "monto": "R$ 17.097.490,00",
      "lugar": "Vitoria (ES)",
      "rubro": "dispositivos",
      "trad": {
-      "es": {
-       "objeto": "Adquisición de material hospitalario: PICC de alta presión"
+      "en": {
+       "objeto": "Acquisition of hospital material: high-pressure PICC"
       }
      }
     }
@@ -435,15 +450,15 @@
    "licitaciones": [
     {
      "numero": "Edital 145/2026 (Pregao Eletronico)",
-     "objeto": "Aquisicao de Material Hospitalar: Materiais e EPIs especificos para o setor de Oncologia",
+     "objeto": "Adquisición de material hospitalario: materiales y EPP específicos para el sector de Oncología",
      "apertura": "2026-12-02",
      "hora": "08:59",
      "monto": "R$ 2.879.553,00",
      "lugar": "Vitoria (ES)",
      "rubro": "oncologia",
      "trad": {
-      "es": {
-       "objeto": "Adquisición de material hospitalario: materiales y EPP específicos para el sector de Oncología"
+      "en": {
+       "objeto": "Acquisition of hospital material: materials and PPE specific to the Oncology sector"
       }
      }
     }
@@ -591,14 +606,14 @@
    "licitaciones": [
     {
      "numero": "Pregao Eletronico 90127/2026",
-     "objeto": "Aquisicao de Carfilzomibe 60 mg, po liofilizado injetavel (59.416 frascos-ampola) - AF-ONCO",
+     "objeto": "Adquisición de Carfilzomib 60 mg, polvo liofilizado inyectable (59.416 frascos-ampolla) - AF-ONCO",
      "apertura": "2026-11-26",
      "hora": "09:00",
      "lugar": "Ministerio da Saude - DLOG (federal)",
      "rubro": "oncologia",
      "trad": {
-      "es": {
-       "objeto": "Adquisición de Carfilzomib 60 mg, polvo liofilizado inyectable (59.416 frascos-ampolla) - AF-ONCO"
+      "en": {
+       "objeto": "Acquisition of Carfilzomib 60 mg, lyophilized powder for injection (59,416 vials) - AF-ONCO"
       }
      }
     }
@@ -629,14 +644,14 @@
    "licitaciones": [
     {
      "numero": "Pregao Eletronico 90128/2026",
-     "objeto": "Registro de precos para aquisicao de 1.000 aparelhos de Raios-X Movel Digital",
+     "objeto": "Registro de precios para la adquisición de 1.000 aparatos de rayos X móviles digitales",
      "apertura": "2026-12-02",
      "hora": "09:00",
      "lugar": "Ministerio da Saude - DLOG (federal)",
      "rubro": "dispositivos",
      "trad": {
-      "es": {
-       "objeto": "Registro de precios para la adquisición de 1.000 aparatos de rayos X móviles digitales"
+      "en": {
+       "objeto": "Price registry for the acquisition of 1,000 mobile digital X-ray machines"
       }
      }
     }
@@ -682,10 +697,20 @@
    "rubro": "cardiovascular",
    "licitaciones": [
     {
-     "objeto": "Adquisición de stent venoso autoexpandible"
+     "objeto": "Adquisición de stent venoso autoexpandible",
+     "trad": {
+      "en": {
+       "objeto": "Acquisition of self-expanding venous stent"
+      }
+     }
     },
     {
-     "objeto": "Material médico-hospitalario para hemodinamia, cardiología intervencionista y tratamiento de malformaciones arteriovenosas (MAV) cerebrales (Parte II)"
+     "objeto": "Material médico-hospitalario para hemodinamia, cardiología intervencionista y tratamiento de malformaciones arteriovenosas (MAV) cerebrales (Parte II)",
+     "trad": {
+      "en": {
+       "objeto": "Medical-hospital material for hemodynamics, interventional cardiology and treatment of cerebral arteriovenous malformations (AVM) (Part II)"
+      }
+     }
     }
    ],
    "comentario": "Son dos aperturas de hemodinamia separadas y de alcance relativamente acotado, en lugar de una gran compra consolidada, pero funcionan como señales útiles de demanda a corto plazo en los mercados públicos de San Pablo y Rio Grande do Norte para insumos de cardiología intervencionista.",
@@ -715,7 +740,12 @@
    "rubro": "oncologia",
    "licitaciones": [
     {
-     "objeto": "Registro de precios - Medicamentos del Grupo IX (Oncológicos)"
+     "objeto": "Registro de precios - Medicamentos del Grupo IX (Oncológicos)",
+     "trad": {
+      "en": {
+       "objeto": "Price registry - Group IX Medicines (Oncology)"
+      }
+     }
     }
    ],
    "trad": {
@@ -743,7 +773,12 @@
    "rubro": "traumatologia",
    "licitaciones": [
     {
-     "objeto": "Material médico-hospitalario para procedimientos quirúrgicos de ortopedia oncológica"
+     "objeto": "Material médico-hospitalario para procedimientos quirúrgicos de ortopedia oncológica",
+     "trad": {
+      "en": {
+       "objeto": "Medical-hospital material for oncologic orthopedic surgical procedures"
+      }
+     }
     }
    ],
    "trad": {
@@ -1372,7 +1407,12 @@
    "rubro": "medicamentos",
    "licitaciones": [
     {
-     "objeto": "Registro de precios de medicamentos"
+     "objeto": "Registro de precios de medicamentos",
+     "trad": {
+      "en": {
+       "objeto": "Price registry of medicines"
+      }
+     }
     }
    ],
    "trad": {
@@ -1463,7 +1503,12 @@
    "rubro": "oncologia",
    "licitaciones": [
     {
-     "objeto": "Medicamentos oncológicos con equipos suministrados en comodato, 142 ítems"
+     "objeto": "Medicamentos oncológicos con equipos suministrados en comodato, 142 ítems",
+     "trad": {
+      "en": {
+       "objeto": "Oncology medicines with equipment provided on loan, 142 items"
+      }
+     }
     }
    ],
    "trad": {
@@ -1556,7 +1601,12 @@
    "rubro": "medicamentos",
    "licitaciones": [
     {
-     "objeto": "Productos de cannabis registrados ante ANVISA para tratamientos por orden judicial"
+     "objeto": "Productos de cannabis registrados ante ANVISA para tratamientos por orden judicial",
+     "trad": {
+      "en": {
+       "objeto": "ANVISA-registered cannabis products for court-ordered treatments"
+      }
+     }
     }
    ],
    "trad": {
@@ -2053,13 +2103,13 @@
    "licitaciones": [
     {
      "numero": "PE 11/2026 (Processo 18/2026)",
-     "objeto": "Electric surgical table for general and orthopedic surgical procedures",
+     "objeto": "Mesa quirúrgica eléctrica para procedimientos quirúrgicos generales y ortopédicos",
      "apertura": "2026-08-05",
      "rubro": "cirugia",
      "lugar": "Fundação Hospitalar Dr. José Athanazio · PNCP",
      "trad": {
-      "es": {
-       "objeto": "Mesa quirúrgica eléctrica para procedimientos quirúrgicos generales y ortopédicos"
+      "en": {
+       "objeto": "Electric surgical table for general and orthopedic surgical procedures"
       }
      }
     }
