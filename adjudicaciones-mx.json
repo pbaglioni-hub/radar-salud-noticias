@@ -415,6 +415,96 @@
    }
   },
   {
+   "id": "mx-imss-sinaloa-hemodinamica-sincronia-medica-2026",
+   "fecha": "2026-02-19",
+   "ambito": "Sinaloa (Federal - IMSS)",
+   "organismo": "IMSS (OOAD Sinaloa)",
+   "procedimiento": "Adjudicacion directa electronica AA-50-GYR-050GYR029N-81-2026, Contrato 050GYR029N08126-071-00",
+   "objeto": "Servicio Medico Integral de Hemodinamica para Culiacan y Mazatlan",
+   "rubro": "cardiovascular",
+   "proveedor": "Sincronia Medica Aplicada, S.A. de C.V.",
+   "monto": 7000000.0,
+   "moneda": "MXN",
+   "detalle": "Contrato abierto: monto minimo $2,800,000.00 y maximo (techo) $7,000,000.00 MXN. Vigencia del contrato: 01 al 28 de febrero de 2026. Precios unitarios del Anexo 15 (cotizacion del proveedor, 17/09/2025) por clave CUCOP, sin marca ni cantidad discriminada: stent liberador de farmaco $19,000; stent desnudo $5,358.69; stent auto-expandible $30,100; balon coronario con medicamento $10,055.55; cateter de trombectomia mecanica $116,000; introductor femoral 4-8Fr $700; electrodo de marcapaso temporal $2,542.85.",
+   "vence": "2026-02-28",
+   "oferentes": null,
+   "precios": [
+    {
+     "item": "Stent coronario liberador de farmaco",
+     "precio": 19000,
+     "trad": {
+      "en": {
+       "item": "Drug-eluting coronary stent"
+      }
+     }
+    },
+    {
+     "item": "Stent coronario desnudo (bare-metal)",
+     "precio": 5358.69,
+     "trad": {
+      "en": {
+       "item": "Bare-metal coronary stent"
+      }
+     }
+    },
+    {
+     "item": "Stent auto-expandible",
+     "precio": 30100,
+     "trad": {
+      "en": {
+       "item": "Self-expanding stent"
+      }
+     }
+    },
+    {
+     "item": "Balon coronario con medicamento",
+     "precio": 10055.55,
+     "trad": {
+      "en": {
+       "item": "Drug-coated coronary balloon"
+      }
+     }
+    },
+    {
+     "item": "Cateter de trombectomia mecanica",
+     "precio": 116000,
+     "trad": {
+      "en": {
+       "item": "Mechanical thrombectomy catheter"
+      }
+     }
+    },
+    {
+     "item": "Introductor femoral 4-8Fr",
+     "precio": 700,
+     "trad": {
+      "en": {
+       "item": "4-8Fr femoral introducer"
+      }
+     }
+    },
+    {
+     "item": "Electrodo de marcapaso temporal",
+     "precio": 2542.85,
+     "trad": {
+      "en": {
+       "item": "Temporary pacemaker electrode"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "IMSS - Repositorio institucional (reposipot.imss.gob.mx)",
+    "url": "https://reposipot.imss.gob.mx/OOAD/SINALOA/2026/1er%20trimestre%202026/050GYR029N08126-071-00-SINCRONIA%20MEDICA%20APLICADA,%20S.A.%20DE%20C.V._redacted.pdf"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Comprehensive Hemodynamics Medical Service for Culiacan and Mazatlan",
+     "detalle": "Open-ceiling contract: minimum $2,800,000.00 and maximum (ceiling) $7,000,000.00 MXN. Contract term: February 1-28, 2026. Unit prices from Annex 15 (supplier quote, 09/17/2025) by CUCOP code, without brand or quantity breakdown: drug-eluting stent $19,000; bare-metal stent $5,358.69; self-expanding stent $30,100; drug-coated coronary balloon $10,055.55; mechanical thrombectomy catheter $116,000; 4-8Fr femoral introducer $700; temporary pacemaker electrode $2,542.85."
+    }
+   }
+  },
+  {
    "id": "mx-imss-umae-onco-siglo21-radioterapia-imrt-2026",
    "fecha": "2026-01-26",
    "ambito": "Ciudad de México",
@@ -666,6 +756,96 @@
     "es": {
      "objeto": "Servicio subrogado de angioplastia (intervencionismo coronario percutáneo terapéutico) para 2026, incluye tratamiento endovascular mediante fibrinólisis",
      "detalle": "Acta de fallo fechada el 27 de noviembre de 2025 (contrato 050GYR075N00526-001-00), único licitante, vigencia del 1 de enero al 31 de diciembre de 2026. Dos partidas con precio: intervencionismo coronario percutáneo terapéutico (de 10 a 25 procedimientos) y tratamiento endovascular mediante fibrinólisis (de 1 a 3 procedimientos). Montos antes de IVA (16%); garantía de cumplimiento 10% (MXN 304,990)."
+    }
+   }
+  },
+  {
+   "id": "mx-imss-bcs-hemodinamia-diseno-desarrollo-2025",
+   "fecha": "2025-03-18",
+   "ambito": "Baja California Sur (Federal - IMSS)",
+   "organismo": "IMSS (OOAD Baja California Sur)",
+   "procedimiento": "Convenio modificatorio al contrato 050GYR030N01325-001-00 (Servicio Medico Integral de Hemodinamia)",
+   "objeto": "Servicio Medico Integral de Hemodinamia (equipo en comodato mas consumibles) para cateterismo/angioplastia",
+   "rubro": "cardiovascular",
+   "proveedor": "Diseno y Desarrollo Medico, S.A. de C.V.",
+   "monto": 5480865.6,
+   "moneda": "MXN",
+   "detalle": "Contrato abierto: monto minimo $1,826,955.20 y maximo (techo, con convenio modificatorio) $5,480,865.60 MXN (el contrato original sin el convenio tenia techo de $4,567,388.00). Precios unitarios por renglon, sin IVA, sin marca ni cantidad discriminada en el anexo: stent liberador de everolimus platino-cromo $24,443; stent bioabsorbible $27,060; balon con farmaco $18,931; cateter guia 5-8Fr $2,441; introductor 5-7Fr $1,590; guia 0.014\" $5,684; electrodo de marcapaso temporal $2,890.",
+   "vence": null,
+   "oferentes": null,
+   "precios": [
+    {
+     "item": "Stent coronario liberador de everolimus, platino-cromo",
+     "precio": 24443,
+     "trad": {
+      "en": {
+       "item": "Everolimus-eluting platinum-chromium coronary stent"
+      }
+     }
+    },
+    {
+     "item": "Stent coronario bioabsorbible",
+     "precio": 27060,
+     "trad": {
+      "en": {
+       "item": "Bioresorbable coronary stent"
+      }
+     }
+    },
+    {
+     "item": "Balon de angioplastia liberador de farmaco",
+     "precio": 18931,
+     "trad": {
+      "en": {
+       "item": "Drug-eluting angioplasty balloon"
+      }
+     }
+    },
+    {
+     "item": "Cateter guia 5-8Fr",
+     "precio": 2441,
+     "trad": {
+      "en": {
+       "item": "5-8Fr guide catheter"
+      }
+     }
+    },
+    {
+     "item": "Introductor 5-7Fr",
+     "precio": 1590,
+     "trad": {
+      "en": {
+       "item": "5-7Fr introducer sheath"
+      }
+     }
+    },
+    {
+     "item": "Guia de angioplastia 0.014\"",
+     "precio": 5684,
+     "trad": {
+      "en": {
+       "item": "0.014\" angioplasty guidewire"
+      }
+     }
+    },
+    {
+     "item": "Electrodo de marcapaso temporal",
+     "precio": 2890,
+     "trad": {
+      "en": {
+       "item": "Temporary pacemaker electrode"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "IMSS - Repositorio institucional (reposipot.imss.gob.mx)",
+    "url": "https://reposipot.imss.gob.mx/OOAD/BAJACALIFORNIASUR/01_TRIMESTRE_2025/AA-50-GYR-050GYR030-N-13-2025/(PUBLICO)%20PRIMER%20CONVENIO%20SEIA250304240002%20DISE%C3%91O%20Y%20DESARROLLO%20MEDICO,%20S.A.%20DE%20C.V..pdf"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Comprehensive hemodynamics medical service (equipment on loan plus consumables) for catheterization/angioplasty",
+     "detalle": "Open-ceiling contract: minimum $1,826,955.20 and maximum (ceiling, with amendment) $5,480,865.60 MXN (the original contract without the amendment had a $4,567,388.00 ceiling). Unit prices per line item, before VAT, without brand or quantity breakdown in the annex: everolimus-eluting platinum-chromium stent $24,443; bioresorbable stent $27,060; drug-eluting balloon $18,931; 5-8Fr guide catheter $2,441; 5-7Fr introducer $1,590; 0.014\" guidewire $5,684; temporary pacemaker electrode $2,890."
     }
    }
   },

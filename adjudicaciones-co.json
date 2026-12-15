@@ -194,6 +194,43 @@
    }
   },
   {
+   "id": "co-subred-centro-oriente-bogota-hospiclinic-angiografo-biplano",
+   "fecha": "2026-10-09",
+   "ambito": "Distrito Capital de Bogota",
+   "organismo": "Subred Integrada de Servicios de Salud Centro Oriente E.S.E.",
+   "procedimiento": "Contratacion regimen especial (con ofertas), proceso CO1.BDOS.10670179, ref. CP-006-2026, contrato 02 BS 0097 2026",
+   "objeto": "Adquisicion, reposicion y renovacion de un angiografo biplano para el servicio de hemodinamia de la Unidad de Servicios de Salud Santa Clara",
+   "rubro": "cardiovascular",
+   "proveedor": "HOSPICLINIC DE COLOMBIA S.A.S",
+   "monto": 6333775000,
+   "moneda": "COP",
+   "detalle": "Equipo unico (1 angiografo biplano); la fuente da solo el valor total del contrato, sin desglose de precios unitarios adicionales.",
+   "vence": "2027-04-24",
+   "oferentes": 1,
+   "precios": [
+    {
+     "item": "Angiografo biplano (equipo completo, hemodinamia)",
+     "precio": 6333775000,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "Biplane angiography system (complete unit, hemodynamics)"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "SECOP II - Colombia Compra Eficiente (datos.gov.co)",
+    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10716888"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Acquisition, replacement and renewal of a biplane angiography system for the hemodynamics service of the Santa Clara Health Services Unit",
+     "detalle": "Single unit (1 biplane angiography system); the source only gives the contract's total value, with no further unit-price breakdown."
+    }
+   }
+  },
+  {
    "id": "co-fllera-ibague-11002641-medtronic-hemodinamia-ecmo",
    "fecha": "2026-10-02",
    "ambito": "Tolima",
@@ -620,6 +657,43 @@
     "en": {
      "objeto": "Supply of osteosynthesis material, bone grafts and medical-surgical devices for the orthopedics and traumatology specialties",
      "detalle": "The dataset does not report unit prices or per-item quantities."
+    }
+   }
+  },
+  {
+   "id": "co-hospital-villamaria-caldas-caldasmedicas-desfibrilador",
+   "fecha": "2026-04-06",
+   "ambito": "Caldas",
+   "organismo": "E.S.E. Hospital Departamental San Antonio de Villamaria (Caldas)",
+   "procedimiento": "Contratacion regimen especial (Decreto 092 de 2017), proceso CO1.BDOS.10143042, ref. 269-2026",
+   "objeto": "Suministro de un desfibrilador con monitor multiparametro, tecnologia bifasica, marcapasos externo, impresora termica integrada y accesorios",
+   "rubro": "cardiovascular",
+   "proveedor": "CALDAS MEDICAS SAS",
+   "monto": 22312500,
+   "moneda": "COP",
+   "detalle": "Equipo unico (1 unidad); precio total = precio unitario; sin desglose adicional en la fuente. El plazo formal del contrato es de 15 dias; el dataset abierto no permite calcular con certeza la fecha de vencimiento, por eso se deja en null.",
+   "vence": null,
+   "oferentes": null,
+   "precios": [
+    {
+     "item": "Desfibrilador con monitor multiparametro, marcapasos externo e impresora termica (equipo completo)",
+     "precio": 22312500,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "Defibrillator with multiparameter monitor, external pacemaker and thermal printer (complete unit)"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "SECOP II - Colombia Compra Eficiente (datos.gov.co)",
+    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10171821"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Supply of a defibrillator with multiparameter monitor, biphasic technology, external pacemaker, built-in thermal printer and accessories",
+     "detalle": "Single unit; total price equals unit price; no further breakdown in the source. The contract's formal term is 15 days; the open dataset does not allow a reliable end date to be calculated, so it is left as null."
     }
    }
   },

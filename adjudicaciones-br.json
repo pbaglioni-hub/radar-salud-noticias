@@ -846,6 +846,31 @@
    }
   },
   {
+   "id": "br-arp163-2026-stjude-marcapasso-materiais-cirurgia",
+   "fecha": "2026-06-02",
+   "ambito": "Federal",
+   "organismo": "Governo Federal (Ministerio da Saude)",
+   "procedimiento": "Pregao Eletronico No. 90.112/2025 - Ata de Registro de Precos No. 163/2026 (Processo 33409.008531/2025-73)",
+   "objeto": "Hospital surgical materials including pacemakers (items 03 to 22)",
+   "rubro": "cardiovascular",
+   "proveedor": "St. Jude Medical Brasil Ltda",
+   "monto": 5074361.48,
+   "moneda": "BRL",
+   "detalle": "Total value R$5,074,361.4796 for items 03-22 (pacemaker/cardiac surgery materials). The source (DOU extract, via Atlas Publico summary) does not give unit prices, quantities or the exact purchasing unit within the Ministry.",
+   "vence": "2027-06-03",
+   "oferentes": null,
+   "fuente": {
+    "nombre": "Atlas Publico (summary citing DOU extrato de registro de precos 710304778)",
+    "url": "https://atlaspublico.com.br/noticias/governo-registra-contrato-de-rs-5-07-mi-para-materiais-52891"
+   },
+   "trad": {
+    "es": {
+     "objeto": "Materiales hospitalarios de cirugia, incluidos marcapasos (items 03 a 22)",
+     "detalle": "Valor total R$5.074.361,4796 para los items 03-22 (marcapasos/materiales de cirugia cardiaca). La fuente (extracto del DOU, via resumen de Atlas Publico) no da precios unitarios, cantidades ni la unidad compradora exacta dentro del Ministerio."
+    }
+   }
+  },
+  {
    "id": "br-goias-ata57-2026-atamedical-pembrolizumabe",
    "fecha": "2026-05-21",
    "ambito": "estadual (Goias)",
@@ -927,6 +952,45 @@
     "es": {
      "objeto": "Kits de prótesis valvular aórtica transcatéter (TAVI), ítem 2",
      "detalle": "Ítem 2: 24 unidades x R$62.990,00 = R$1.511.760,00."
+    }
+   }
+  },
+  {
+   "id": "br-fundacao-saude-rj-contrato190-2025-bfm-stent",
+   "fecha": "2025-12-02",
+   "ambito": "Estado de Rio de Janeiro",
+   "organismo": "Fundacao Saude do Estado do Rio de Janeiro",
+   "procedimiento": "Pregao Eletronico No. 96/2025 - Contrato No. 190/2025 (Processo SEI-080002/006723/2024)",
+   "objeto": "Balloon-expandable bare-metal vascular stent, 20-100mm length, 5-16mm diameter, for 5F-12F catheters (Lot 4, vascular surgery materials)",
+   "rubro": "cardiovascular",
+   "proveedor": "BFM Medical Ltda",
+   "monto": 1331180.0,
+   "moneda": "BRL",
+   "detalle": "202 units at R$6,590.00 each = R$1,331,180.00 (first commitment/empenho covers 54 units). Brand: Cordis.",
+   "vence": null,
+   "marca": "Cordis",
+   "oferentes": null,
+   "precios": [
+    {
+     "item": "Balloon-expandable bare-metal vascular stent 20-100mm/5-16mm (Cordis)",
+     "precio": 6590.0,
+     "cantidad": 202,
+     "marca": "Cordis",
+     "trad": {
+      "es": {
+       "item": "Stent/endoprotesis vascular balon-expandible 20-100mm/5-16mm (Cordis)"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "Fundacao Saude do Estado do Rio de Janeiro - Contrato 190/2025",
+    "url": "https://www.rj.gov.br/fundacaosaude/sites/default/files/arquivos-paginas/Contrato%20190%202025%20Proc%206723%202024%20BFM%20MEDICAL%20LTDA.pdf"
+   },
+   "trad": {
+    "es": {
+     "objeto": "Stent/endoprotesis vascular balon-expandible de acero sin recubrimiento, 20-100mm de largo, 5-16mm de diametro, para cateteres 5F-12F (Lote 4, material de cirugia vascular)",
+     "detalle": "202 unidades a R$6.590,00 cada una = R$1.331.180,00 (el primer empenho cubre 54 unidades). Marca: Cordis."
     }
    }
   }
