@@ -38,3 +38,9 @@ En licitaciones cardiovasculares el título suele ser genérico ("Adquisición d
    - En el "objeto" de cada renglón de "licitaciones", agregá las medidas clave en forma compacta (por ejemplo "Stent coronario liberador de everolimus, polímero biodegradable, Ø 2,25–4,0 mm x 8–38 mm, perfil ≤ 1,0 mm"), con su trad.en.objeto.
    - En el "resumen", 1 o 2 frases con los requisitos excluyentes más importantes y el nombre del documento de donde salen (por ejemplo "según el Anexo Técnico N° 1").
    - No inventes medidas: si el anexo no las trae, no las pongas.
+
+## Países y rubros que salieron de la app (16/12/2026, a pedido de Pablo)
+
+- Perú y Colombia ya no están en la app (versión 2.5.2). Desde ahora NO actualices noticias-pe.json, noticias-co.json, adjudicaciones-pe/co ni predicciones-pe/co. No los borres: quedan como están por si vuelven.
+- Oncología (medicamentos oncológicos, radioterapia, aceleradores lineales, quimioterapia) se ocultó en la app hasta que haya clientes interesados. NO cargues noticias, licitaciones ni adjudicaciones nuevas de oncología en ningún país. Lo ya cargado no se borra.
+- Si una licitación mezcla renglones de oncología con otros rubros, cargá solo los renglones que no son de oncología.
