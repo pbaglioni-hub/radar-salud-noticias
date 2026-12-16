@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14",
+ "actualizado": "2026-12-16",
  "adjudicaciones": [
   {
    "id": "co-candelaria-11227007-caribe-osteosintesis",
@@ -142,6 +142,30 @@
     "en": {
      "objeto": "Comprehensive oncology health service (specialist consultations, radiotherapy, brachytherapy, chemotherapy and palliative care) for members of SENA Regional Bolívar's medical assistance service",
      "detalle": "This is a comprehensive, package-style oncology care services contract, not an award for a specific oncology drug or supply with a unit price."
+    }
+   }
+  },
+  {
+   "id": "co-hosp-lleras-ibague-10146267-abbott-hemodinamia",
+   "fecha": "2026-11-05",
+   "ambito": "Tolima (Ibagué)",
+   "organismo": "Hospital Federico Lleras Acosta E.S.E. de Ibagué",
+   "procedimiento": "Proceso de contratación CO1.PCCNTR.10146267 (ref. 2026-0700)",
+   "objeto": "Suministro de dispositivos médicos especializados para los servicios de hemodinamia, neurointervencionismo y radiología intervencionista del Hospital Federico Lleras Acosta E.S.E.",
+   "rubro": "cardiovascular",
+   "proveedor": "Abbott Laboratories de Colombia S.A.S.",
+   "monto": 150000000,
+   "moneda": "COP",
+   "detalle": "El dataset no informa precios unitarios ni cantidades por ítem. Contrato firmado el 5 de noviembre de 2026, con inicio el 18/11/2026.",
+   "vence": "2027-03-17",
+   "fuente": {
+    "nombre": "Datos Abiertos SECOP II (Colombia Compra Eficiente)",
+    "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Supply of specialized medical devices for the hemodynamics, neurointervention and interventional radiology services of Hospital Federico Lleras Acosta E.S.E.",
+     "detalle": "The dataset does not report unit prices or per-item quantities. Contract signed November 5, 2026, starting November 18, 2026."
     }
    }
   },
@@ -772,6 +796,30 @@
    }
   },
   {
+   "id": "co-hosp-santa-sofia-caldas-8895564-boston-scientific-cardioritmo",
+   "fecha": "2026-01-23",
+   "ambito": "Caldas (Manizales)",
+   "organismo": "Hospital Departamental Universitario Santa Sofía de Caldas",
+   "procedimiento": "Proceso de contratación CO1.PCCNTR.8895564 (ref. 0133-2026)",
+   "objeto": "Consignación de material médico-quirúrgico en las líneas de cardioritmo, hemodinamia, vascular periférico y electrofisiología",
+   "rubro": "cardiovascular",
+   "proveedor": "Boston Scientific Colombia Ltda",
+   "monto": 375000000,
+   "moneda": "COP",
+   "detalle": "El dataset no informa precios unitarios ni cantidades por ítem (modalidad de consignación de material médico-quirúrgico). Contrato firmado el 23 de enero de 2026.",
+   "vence": "2026-12-31",
+   "fuente": {
+    "nombre": "Datos Abiertos SECOP II (Colombia Compra Eficiente)",
+    "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Consignment of surgical/medical material for the cardiac rhythm management, hemodynamics, peripheral vascular and electrophysiology lines",
+     "detalle": "The dataset does not report unit prices or per-item quantities (consignment-type supply arrangement). Contract signed January 23, 2026."
+    }
+   }
+  },
+  {
    "id": "co-magdalenamedio-9393734-lh-osteosintesis",
    "fecha": "2026-01-08",
    "ambito": "Santander (Barrancabermeja)",
@@ -864,6 +912,30 @@
     "en": {
      "objeto": "Supply of endovascular-procedure supplies and devices for vital emergencies — lots 3 to 6",
      "detalle": "The contracts dataset does not report unit prices or per-item quantities; that detail is only in the process's technical attachments on SECOP II."
+    }
+   }
+  },
+  {
+   "id": "co-subred-suroccidente-8587461-abbott-angiografia-hemodinamia",
+   "fecha": "2025-11-24",
+   "ambito": "Distrito Capital de Bogotá",
+   "organismo": "Subred Integrada de Servicios de Salud Sur Occidente E.S.E.",
+   "procedimiento": "Proceso de contratación CO1.PCCNTR.8587461 (ref. 7485-2025)",
+   "objeto": "Suministro de insumos y dispositivos médico-quirúrgicos especializados para la operación y servicio de angiografía, hemodinamia y radiología intervencionista",
+   "rubro": "cardiovascular",
+   "proveedor": "Abbott Laboratories de Colombia S.A.S.",
+   "monto": 171165000,
+   "moneda": "COP",
+   "detalle": "El dataset no informa precios unitarios ni cantidades por ítem. Contrato firmado el 24 de noviembre de 2025, con inicio el 3/12/2025.",
+   "vence": "2026-12-15",
+   "fuente": {
+    "nombre": "Datos Abiertos SECOP II (Colombia Compra Eficiente)",
+    "url": "https://www.datos.gov.co/resource/jbjy-vk9h.json"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Supply of specialized medical-surgical supplies and devices for the operation of the angiography, hemodynamics and interventional radiology service",
+     "detalle": "The dataset does not report unit prices or per-item quantities. Contract signed November 24, 2025, starting December 3, 2025."
     }
    }
   },

@@ -1,6 +1,29 @@
 {
- "actualizado": "2026-12-15",
+ "actualizado": "2026-12-16",
  "noticias": [
+  {
+   "id": "br-anvisa-botox-falsificado-oxigeno-fenix-2026-12",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "medicamentos",
+   "fecha": "2026-12-14",
+   "ambito": "Nacional",
+   "organismo": "Agencia Nacional de Vigilancia Sanitaria (ANVISA)",
+   "titulo": "ANVISA prohíbe dos lotes falsificados de toxina botulínica Letybo, suspende el ácido hialurónico del Instituto Fenix y recoge lotes de oxígeno medicinal de White Martins por falla en válvulas",
+   "resumen": "El lunes 14 de diciembre de 2026, ANVISA prohibió la venta, distribución y uso de dos lotes falsificados de la toxina botulínica Letybo 200 UI (lotes HGB25045 y HGA25094), detectados por la propia fabricante Global Regulatory Partners Brasil Ltda. por diferencias en el tamaño y tipo de letra de la fecha de vencimiento y el número de lote, y en el color de la tapa y el aspecto del tapón de goma. La misma medida recogió tres lotes de oxígeno medicinal en cilindro de White Martins (25/42, 25/44 y 25/49) por falla en las válvulas de la marca Drava, y suspendió todo el ácido hialurónico inyectable fabricado desde 2020 por el Instituto Fenix, por no contar la empresa con Autorización de Funcionamiento (AFE) ante ANVISA.",
+   "accion": "Farmacias, clínicas estéticas, hospitales y distribuidores de oxígeno medicinal deben dejar de vender, distribuir o usar los lotes mencionados y verificar su stock contra esos números de lote; los servicios que usan ácido hialurónico del Instituto Fenix deben suspender su aplicación.",
+   "fuente": {
+    "nombre": "BPM Money (citando la resolución de ANVISA)",
+    "url": "https://bpmoney.com.br/brasil/anvisa-suspende-lotes-botox-acido-hialuronico-oxigenio/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "ANVISA bans two counterfeit lots of Letybo botulinum toxin, suspends Instituto Fenix hyaluronic acid and recalls White Martins medicinal oxygen lots over valve failure",
+     "resumen": "On Monday, December 14, 2026, ANVISA banned the sale, distribution and use of two counterfeit lots of Letybo 200 UI botulinum toxin (lots HGB25045 and HGA25094), flagged by manufacturer Global Regulatory Partners Brasil Ltda. itself over differences in the font size and style used for the expiration date and lot number, and in the cap color and rubber stopper appearance. The same measure recalled three batches of White Martins medicinal oxygen cylinders (25/42, 25/44 and 25/49) over valve failures in Drava-brand valves, and suspended all injectable hyaluronic acid made since 2020 by Instituto Fenix, because the company lacks an Operating Authorization (AFE) from ANVISA.",
+     "accion": "Pharmacies, aesthetic clinics, hospitals and medicinal-oxygen distributors should stop selling, distributing or using the named lots and check their stock against these lot numbers; providers using Instituto Fenix hyaluronic acid should halt its use."
+    }
+   }
+  },
   {
    "id": "br-anvisa-consulta-dirigida-15-2026-celulas-tecidos-dez",
    "nivel": "amarillo",

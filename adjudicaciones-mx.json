@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14",
+ "actualizado": "2026-12-16",
  "adjudicaciones": [
   {
    "id": "mx-imss-philips-angiografos-nov2026",
@@ -266,6 +266,30 @@
    }
   },
   {
+   "id": "mx-imss-sinaloa-hemodinamica-sincronia-mar2026",
+   "fecha": "2026-03-13",
+   "ambito": "Sinaloa (Culiacán y Mazatlán)",
+   "organismo": "IMSS - Órgano de Operación Administrativa Desconcentrada Estatal Sinaloa",
+   "procedimiento": "Bases AA-50-GYR-050GYR029-N-125-2026 - Contrato abierto 050GYR029N12526-124-00",
+   "objeto": "Comprehensive hemodynamics medical service (cardiac catheterization lab) for Culiacan and Mazatlan - diagnostic catheterization and coronary angioplasty procedures, high-demand package",
+   "rubro": "cardiovascular",
+   "proveedor": "Sincronía Médica Aplicada, S.A. de C.V.",
+   "monto": 10000000,
+   "moneda": "MXN",
+   "detalle": "Open contract (contrato abierto), effective 13/03/2026 to 30/04/2026 (follow-on contract to 050GYR029N08126-071-00, same provider and service). Minimum amount MXN 4,000,000 (incl. VAT), maximum amount MXN 10,000,000 (incl. VAT); monto field uses the maximum total. 'Paquete 1 de Alta Demanda' covers between 85 and 140 procedures: diagnostic catheterization (adult femoral, pediatric, radial technique), balloon angioplasty (ACTP) and direct angioplasty (radial and femoral technique). The source document did not show a separate unit-price table for this specific contract (it references the same fixed unit prices as the prior contract), so unit prices are not loaded here to avoid assuming figures not explicitly shown in this document.",
+   "vence": "2026-04-30",
+   "fuente": {
+    "nombre": "IMSS - Portal de Obligaciones de Transparencia (reposipot.imss.gob.mx), OOAD Sinaloa",
+    "url": "https://reposipot.imss.gob.mx/OOAD/SINALOA/2026/1er%20trimestre%202026/050GYR029N12526-124-00-SINCRONIA%20MEDICA%20APLICADA,%20S.A.%20DE%20C.V._redacted.pdf"
+   },
+   "trad": {
+    "es": {
+     "objeto": "Servicio médico integral de hemodinámica (laboratorio de cateterismo cardíaco) para Culiacán y Mazatlán - procedimientos de cateterismo diagnóstico y angioplastia coronaria, paquete de alta demanda",
+     "detalle": "Contrato abierto, vigente del 13/03/2026 al 30/04/2026 (contrato sucesivo al 050GYR029N08126-071-00, mismo proveedor y servicio). Monto mínimo MXN 4.000.000 (con IVA), monto máximo MXN 10.000.000 (con IVA); el campo monto usa el total máximo. El 'Paquete 1 de Alta Demanda' cubre entre 85 y 140 procedimientos: cateterismo diagnóstico (adulto femoral, pediátrico, técnica radial), angioplastia con balón (ACTP) y angioplastia directa (técnica radial y femoral). El documento fuente no mostró una tabla de precios unitarios separada para este contrato especifico (hace referencia a los mismos precios unitarios fijos del contrato anterior), por lo que no se cargan precios unitarios aquí para no asumir cifras no mostradas explícitamente en este documento."
+    }
+   }
+  },
+  {
    "id": "mx-isste-sjmedical-marcapasos-ia51gyn059-2026",
    "fecha": "2026-02-20",
    "ambito": "Nacional (ISSSTE)",
@@ -501,6 +525,86 @@
     "es": {
      "objeto": "Servicio Medico Integral de Hemodinamica para Culiacan y Mazatlan",
      "detalle": "Contrato abierto: monto minimo $2,800,000.00 y maximo (techo) $7,000,000.00 MXN. Vigencia del contrato: 01 al 28 de febrero de 2026. Precios unitarios del Anexo 15 (cotizacion del proveedor, 17/09/2025) por clave CUCOP, sin marca ni cantidad discriminada: stent liberador de farmaco $19,000; stent desnudo $5,358.69; stent auto-expandible $30,100; balon coronario con medicamento $10,055.55; cateter de trombectomia mecanica $116,000; introductor femoral 4-8Fr $700; electrodo de marcapaso temporal $2,542.85."
+    }
+   }
+  },
+  {
+   "id": "mx-imss-sinaloa-hemodinamica-sincronia-feb2026",
+   "fecha": "2026-02-01",
+   "ambito": "Sinaloa (Culiacán y Mazatlán)",
+   "organismo": "IMSS - Órgano de Operación Administrativa Desconcentrada Estatal Sinaloa",
+   "procedimiento": "Adjudicación Directa Electrónica Nacional AA-50-GYR-050GYR029-N-81-2026 - Contrato abierto 050GYR029N08126-071-00",
+   "objeto": "Comprehensive hemodynamics medical service (cardiac catheterization lab) for Culiacan and Mazatlan - diagnostic catheterization and coronary angioplasty procedures",
+   "rubro": "cardiovascular",
+   "proveedor": "Sincronía Médica Aplicada, S.A. de C.V.",
+   "monto": 7000000,
+   "moneda": "MXN",
+   "detalle": "Open contract (contrato abierto), effective 01/02/2026 to 28/02/2026. Minimum amount MXN 2,800,000 (incl. VAT), maximum amount MXN 7,000,000 (incl. VAT); monto field uses the maximum total. Unit prices (fixed, per procedure, before VAT): adult femoral diagnostic catheterization MXN 2,861.00; pediatric diagnostic catheterization MXN 5,464.53; radial-technique diagnostic catheterization MXN 3,900.00; balloon angioplasty (ACTP) MXN 13,106.95; direct angioplasty via radial technique MXN 9,231.13; direct angioplasty via femoral technique MXN 7,230.83. Prices taken from the contract's quotation request sample invoice (subtotal MXN 41,794.44 + VAT).",
+   "vence": "2026-02-28",
+   "precios": [
+    {
+     "item": "Diagnostic catheterization procedure, adult, femoral access",
+     "precio": 2861.0,
+     "trad": {
+      "es": {
+       "item": "Procedimiento de cateterismo diagnóstico adulto, acceso femoral"
+      }
+     }
+    },
+    {
+     "item": "Diagnostic catheterization procedure, pediatric",
+     "precio": 5464.53,
+     "trad": {
+      "es": {
+       "item": "Procedimiento de cateterismo diagnóstico pediátrico"
+      }
+     }
+    },
+    {
+     "item": "Diagnostic catheterization procedure, radial technique",
+     "precio": 3900.0,
+     "trad": {
+      "es": {
+       "item": "Procedimiento de cateterismo diagnóstico por técnica radial"
+      }
+     }
+    },
+    {
+     "item": "Balloon angioplasty (ACTP) procedure",
+     "precio": 13106.95,
+     "trad": {
+      "es": {
+       "item": "Procedimiento de ACTP (angioplastia) con balón"
+      }
+     }
+    },
+    {
+     "item": "Direct angioplasty procedure, radial technique",
+     "precio": 9231.13,
+     "trad": {
+      "es": {
+       "item": "Procedimiento de angioplastia directa por técnica radial"
+      }
+     }
+    },
+    {
+     "item": "Direct angioplasty procedure, femoral technique",
+     "precio": 7230.83,
+     "trad": {
+      "es": {
+       "item": "Procedimiento de angioplastia directa por técnica femoral"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "IMSS - Portal de Obligaciones de Transparencia (reposipot.imss.gob.mx), OOAD Sinaloa",
+    "url": "https://reposipot.imss.gob.mx/OOAD/SINALOA/2026/1er%20trimestre%202026/050GYR029N08126-071-00-SINCRONIA%20MEDICA%20APLICADA,%20S.A.%20DE%20C.V._redacted.pdf"
+   },
+   "trad": {
+    "es": {
+     "objeto": "Servicio médico integral de hemodinámica (laboratorio de cateterismo cardíaco) para Culiacán y Mazatlán - procedimientos de cateterismo diagnóstico y angioplastia coronaria",
+     "detalle": "Contrato abierto, vigente del 01/02/2026 al 28/02/2026. Monto mínimo MXN 2.800.000 (con IVA), monto máximo MXN 7.000.000 (con IVA); el campo monto usa el total máximo. Precios unitarios (fijos, por procedimiento, antes de IVA): cateterismo diagnóstico adulto femoral $2.861,00; cateterismo diagnóstico pediátrico $5.464,53; cateterismo diagnóstico técnica radial $3.900,00; angioplastia con balón (ACTP) $13.106,95; angioplastia directa técnica radial $9.231,13; angioplastia directa técnica femoral $7.230,83. Precios tomados de la factura de muestra de la solicitud de cotización del contrato (subtotal $41.794,44 + IVA)."
     }
    }
   },
