@@ -18,3 +18,23 @@ curl -sS https://api.ted.europa.eu/v3/notices/search -H 'Content-Type: applicati
 - BT-21-Procedure y BT-24-Procedure vienen como texto, no como lista.
 - Descartá los avisos que no son cardiovasculares (urología, endoscopia, oftalmología, neurocirugía, anestesia) leyendo el título y los nombres de lote, y no repitas avisos ya cargados: buscá el número de aviso en noticias-it.json / noticias-es.json antes de agregar.
 - Las licitaciones grandes (hemodinamia regional de 60 a 120 lotes) van en UNA sola noticia, con los lotes principales en "licitaciones" (TAVI, mitral, tricúspide, marcapasos/DAI, stents, balones, litotricia, asistencia ventricular, oclusores, endoprótesis; "numero" = "Lotto N (TED NUMERO)", "lugar" = "TED · cierre de ofertas") y el resto resumido en el "resumen". Ejemplo de formato: las noticias it-areacom-abruzzo-emodinamica-2026 y it-basilicata-sua-emodinamica-potenza-matera-2026.
+
+## Lectura de anexos técnicos en licitaciones cardiovasculares (agregado 16/12/2026 a pedido de Pablo)
+
+En licitaciones cardiovasculares el título suele ser genérico ("Adquisición de insumos médicos", "Material de curación", "Suministro de dispositivos médicos"). Las medidas recién aparecen en el Anexo Técnico, Pliego de Especificaciones Técnicas, Ficha Técnica o Capitolato Tecnico, que viene en PDF o Excel. En CADA corrida, antes de publicar una licitación cardiovascular (o una de título genérico que pueda serlo):
+
+1. Abrí los documentos adjuntos del aviso (anexo técnico, pliego, ficha técnica, capitolato tecnico, lista de lotes o renglones). Usá WebFetch para PDF y páginas. Si el archivo es Excel o ZIP y se puede bajar desde Bash, bajalo a una carpeta propia y leelo con Python (openpyxl o pandas). Si el portal pide login o bloquea la descarga, seguí sin el anexo y aclará en el "resumen" que no se pudo leer.
+2. Si el título es genérico, usá el anexo para decidir si la licitación es cardiovascular y con qué rubro va. Si el anexo muestra que no es cardiovascular, no la cargues como cardiovascular.
+3. Sacá del anexo las especificaciones que le sirven a un proveedor para saber si su producto entra:
+   - Stents coronarios y periféricos: diámetros y longitudes, plataforma (cromo-cobalto, platino-cromo, nitinol), droga y polímero (biodegradable, durable o sin polímero), perfil de cruce.
+   - Balones: tipo (semicompliante, no compliante, liberador de droga, de corte o scoring), diámetros y longitudes, presión nominal y de ruptura.
+   - Introductores, catéteres guía y diagnósticos: French, longitud, curvas.
+   - Guías: diámetro (0,014", 0,035"), longitud, punta.
+   - Válvulas (TAVI, mitral, tricúspide): tamaños, autoexpandible o balón-expandible, vía de acceso, perfil del sistema de liberación.
+   - Marcapasos, cardiodesfibriladores y resincronizadores: cámaras, compatibilidad con resonancia magnética, telemonitoreo, longevidad.
+   - Endoprótesis y oclusores: diámetros, longitudes, configuración, compatibilidad con introductor.
+   - Cualquier otro requisito excluyente: compatibilidad con resonancia, certificación, comodato de equipos, consignación, plazo de entrega.
+4. Volcá eso en la noticia:
+   - En el "objeto" de cada renglón de "licitaciones", agregá las medidas clave en forma compacta (por ejemplo "Stent coronario liberador de everolimus, polímero biodegradable, Ø 2,25–4,0 mm x 8–38 mm, perfil ≤ 1,0 mm"), con su trad.en.objeto.
+   - En el "resumen", 1 o 2 frases con los requisitos excluyentes más importantes y el nombre del documento de donde salen (por ejemplo "según el Anexo Técnico N° 1").
+   - No inventes medidas: si el anexo no las trae, no las pongas.
