@@ -197,3 +197,27 @@ Sirven para distribuidores que venden a proyectos de organismos multilaterales. 
 - The Global Fund compra sobre todo medicamentos y pruebas para VIH, tuberculosis y malaria: cargalo solo si hay algo de dispositivos o equipamiento para uno de los 6 países (es raro).
 - No repitas: compará el número de referencia del aviso (UNGM ref., WB project ID + número de paquete, BID número de operación) con lo ya cargado.
 - En "fuente" poné el nombre del portal y la URL del aviso concreto.
+
+## Filtros cardiovasculares: términos, marcas y códigos (agregado 16/12/2026 a pedido de Pablo)
+
+Para no perder licitaciones, en CADA corrida y en TODOS los países buscá por estas especialidades usando sinónimos en español, portugués, italiano e inglés, marcas y códigos de clasificación. Un aviso con título genérico que contenga cualquiera de estos términos en sus lotes o anexos es cardiovascular (rubro "cardiovascular").
+
+| Especialidad | Términos (ES / PT / IT / EN) | Marcas que delatan el producto |
+|---|---|---|
+| TAVI | TAVI, TAVR, válvula aórtica transcatéter / válvula aórtica transcateter / valvola aortica transcatetere / transcatheter aortic valve, implante valvular aórtico percutáneo | SAPIEN, Evolut, CoreValve, ACURATE, Navitor, Myval, Allegra, Portico |
+| Intervencionismo mitral | TEER mitral, reparación borde a borde / reparo borda a borda / riparazione edge-to-edge, clip mitral | MitraClip, PASCAL, Tendyne, Intrepid |
+| Intervencionismo tricuspídeo | reparación tricuspídea, TEER tricuspídeo, reemplazo tricuspídeo transcatéter | TriClip, PASCAL, EVOQUE, TricValve |
+| Hemodinamia | stent coronario, DES / stent farmacológico / stent medicato, balón de angioplastia / cateter balão / palloncino, balón liberador de droga (DCB), catéter guía y diagnóstico, guía 0,014", introductor, litotricia intravascular, aterectomía, IVUS, OCT, FFR | Xience, Synergy, Onyx, Resolute, Orsiro, Ultimaster, Shockwave, Rotablator |
+| Electrofisiología | catéter de ablación / cateter de ablação / catetere ablazione, crioablación, ablación por campo pulsado (PFA), mapeo electroanatómico, introductor transeptal | CARTO, EnSite, Rhythmia, Arctic Front, FARAPULSE, PulseSelect, Affera |
+| Marcapasos | marcapasos unicameral / bicameral, marca-passo / pacemaker / stimolatore cardiaco mono/bicamerale, leadless, electrodos de estimulación | Micra, AVEIR, Azure, Assurity, Edora, Accolade |
+| Desfibriladores | cardiodesfibrilador implantable, CDI, DAI, ICD, S-ICD, desfibrilador / cardioversor-desfibrilador / defibrillatore impiantabile | EMBLEM S-ICD, Cobalt, Gallant, Intica |
+| Resincronización | CRT-P, CRT-D, resincronizador / ressincronizador / resincronizzazione | (mismas marcas que marcapasos y DAI) |
+| Cirugía cardiovascular | prótesis valvular mecánica o biológica / prótese valvar / protesi valvolare, anillo de anuloplastia, injerto o prótesis vascular / enxerto vascular / protesi vascolare, oxigenador, circulación extracorpórea | Perceval, Inspiris, Magna, On-X, Hemashield, Gelweave |
+| Soporte circulatorio | ECMO, Impella, balón de contrapulsación intraaórtico / balão intra-aórtico / contropulsatore, asistencia ventricular (LVAD) | Impella, Cardiosave, CardioHelp, Rotaflow, HeartMate |
+
+Códigos de clasificación (buscá también por estos, además de las palabras):
+- UE (TED, PLACSP, ANAC): CPV 33182000 (dispositivos de apoyo cardíaco) y sus subcódigos 33182100 (desfibrilador), 33182200 y 33182210 (marcapasos), 33182300 (cirugía cardíaca); 33141200 y 33141210 (catéteres y balones); 33184000 (prótesis); 33111720 (angiografía); 33190000 (material médico diverso, revisar lotes).
+- Brasil (PNCP): buscá en "objetoCompra" y en los ítems las palabras en portugués de la tabla; OPME cardiovascular suele venir como "órteses, próteses e materiais especiais".
+- México (Compras MX): las palabras en español de la tabla dentro de la descripción de partidas.
+- Usá cada término por separado (una búsqueda por término), como en la búsqueda de TED.
+- La app ya clasifica estos productos por sí sola (versión 2.5.2 en adelante incluye Electrofisiología, Soporte circulatorio y Cirugía cardiovascular): poné "rubro": "cardiovascular" y en el "objeto" de cada renglón el nombre del producto con sus términos, para que la app lo reconozca.
