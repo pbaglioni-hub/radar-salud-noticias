@@ -1,0 +1,151 @@
+// Brasil — PNCP (Portal Nacional de Contratações Públicas).
+// 1) Captura de compras nuevas  2) Anexos  3) Seguimiento (resultados, atas, cambios)  4) Claves para duplicados.
+import { pedir } from '../lib/http.mjs';
+import { clasificarRenglon, esDeSalud } from '../lib/cardio.mjs';
+
+const CONSULTA = 'https://pncp.gov.br/api/consulta/v1';
+const API = 'https://pncp.gov.br/api/pncp/v1';
+// 6 pregão eletrônico, 8 dispensa, 4 concorrência eletrônica, 9 inexigibilidade, 12 credenciamento
+const MODALIDADES = [6, 8, 4, 9];
+
+const ymd = (d) => d.toISOString().slice(0, 10).replace(/-/g, '');
+const ruta = (c) => `${c.orgaoEntidade.cnpj}/compras/${c.anoCompra}/${c.sequencialCompra}`;
+const linkPublico = (c) => `https://pncp.gov.br/app/editais/${c.orgaoEntidade.cnpj}/${c.anoCompra}/${c.sequencialCompra}`;
+
+function etapaDe(compra, renglones) {
+  if (renglones.some((r) => r.adjudicado)) return 'adjudicacion';
+  return 'nueva';
+}
+
+async function renglonesDe(rutaCompra, log) {
+  const todos = [];
+  for (let pag = 1; pag <= 20; pag++) {
+    const lote = await pedir(`${API}/orgaos/${rutaCompra}/itens?pagina=${pag}&tamanhoPagina=500`).catch((e) => (log(e.message), null));
+    if (!Array.isArray(lote) || !lote.length) break;
+    todos.push(...lote);
+    if (lote.length < 500) break;
+  }
+  return todos;
+}
+
+async function resultadoDe(rutaCompra, numeroItem) {
+  const r = await pedir(`${API}/orgaos/${rutaCompra}/itens/${numeroItem}/resultados`).catch(() => null);
+  const x = Array.isArray(r) ? r[0] : null;
+  if (!x) return null;
+  return {
+    proveedor: x.nomeRazaoSocialFornecedor || x.niFornecedor || null,
+    valorUnitario: x.valorUnitarioHomologado ?? null,
+    valorTotal: x.valorTotalHomologado ?? null,
+    fecha: (x.dataResultado || x.dataInclusao || '').slice(0, 10) || null,
+  };
+}
+
+async function procesarCompra(c, store, log, { forzar = false } = {}) {
+  const r = ruta(c);
+  const items = await renglonesDe(r, log);
+  if (!items.length) return null;
+  const cardio = [];
+  const contexto = c.objetoCompra || '';
+  for (const it of items) {
+    const texto = `${it.descricao || ''} ${it.ncmNbsDescricao || ''}`;
+    const esp = clasificarRenglon(texto, contexto);
+    if (!esp) continue;
+    const ren = {
+      numero: `Item ${it.numeroItem}`,
+      descripcion: (it.descricao || '').trim().slice(0, 400),
+      especialidad: esp,
+      cantidad: it.quantidade ?? null,
+      unidad: it.unidadeMedida || null,
+      valorUnitarioEstimado: it.valorUnitarioEstimado ?? null,
+      valorTotalEstimado: it.valorTotal ?? null,
+      estado: it.situacaoCompraItemNome || null,
+    };
+    if (it.temResultado) {
+      const res = await resultadoDe(r, it.numeroItem);
+      if (res) ren.adjudicado = res;
+    }
+    cardio.push(ren);
+  }
+  if (!cardio.length && !forzar) return null;
+  // Anexos (edital, termo de referência…): se guardan los enlaces, no los archivos.
+  const arch = await pedir(`${API}/orgaos/${r}/arquivos`).catch(() => null);
+  const anexos = (Array.isArray(arch) ? arch : [])
+    .filter((a) => a.statusAtivo !== false)
+    .map((a) => ({ titulo: a.titulo || a.tipoDocumentoNome, tipo: a.tipoDocumentoNome, url: a.url || a.uri, fecha: (a.dataPublicacaoPncp || '').slice(0, 10) }));
+  // Atas de registro de preços = orden de compra / contrato.
+  const atas = await pedir(`${API}/orgaos/${r}/atas`).catch(() => null);
+  const hayAta = Array.isArray(atas) && atas.length > 0;
+  const ganadores = [...new Set(cardio.map((x) => x.adjudicado?.proveedor).filter(Boolean))];
+  const proc = {
+    id: `br-pncp-${c.numeroControlePNCP.replace(/[^\w]+/g, '-').toLowerCase()}`,
+    pais: 'br',
+    fuentes: ['PNCP'],
+    claves: [`pncp:${c.numeroControlePNCP}`, c.processo ? `proc:${c.orgaoEntidade.cnpj}:${c.processo}` : null].filter(Boolean),
+    titulo: (c.objetoCompra || '').trim().slice(0, 500),
+    comprador: c.unidadeOrgao?.nomeUnidade || c.orgaoEntidade?.razaoSocial,
+    organismo: c.orgaoEntidade?.razaoSocial,
+    lugar: [c.unidadeOrgao?.municipioNome, c.unidadeOrgao?.ufSigla].filter(Boolean).join(' - '),
+    modalidad: c.modalidadeNome,
+    situacion: c.situacaoCompraNome,
+    fechaPublicacion: (c.dataPublicacaoPncp || '').slice(0, 10),
+    fechaApertura: (c.dataAberturaProposta || '').slice(0, 16) || null,
+    fechaCierre: (c.dataEncerramentoProposta || '').slice(0, 16) || null,
+    montoEstimado: c.valorTotalEstimado ?? null,
+    moneda: 'BRL',
+    url: linkPublico(c),
+    renglonesTotal: items.length,
+    renglones: cardio,
+    anexos,
+    ganadores,
+    etapa: hayAta ? 'orden_compra' : etapaDe(c, cardio),
+    actualizacionFuente: c.dataAtualizacaoGlobal || c.dataAtualizacao || null,
+  };
+  return proc;
+}
+
+// Proceso 1 + 2 + 4: compras publicadas en los últimos `dias` días.
+export async function capturar(store, { dias = 2, log = console.log, maxPorModalidad = 60 } = {}) {
+  const fin = new Date();
+  const ini = new Date(Date.now() - (dias - 1) * 86400000);
+  let revisadas = 0, deSalud = 0, conCardio = 0;
+  for (const mod of MODALIDADES) {
+    for (let pag = 1; pag <= maxPorModalidad; pag++) {
+      const url = `${CONSULTA}/contratacoes/publicacao?dataInicial=${ymd(ini)}&dataFinal=${ymd(fin)}&codigoModalidadeContratacao=${mod}&pagina=${pag}&tamanhoPagina=50`;
+      const d = await pedir(url).catch((e) => (log(`PNCP mod ${mod} pág ${pag}: ${e.message}`), null));
+      if (!d?.data?.length) break;
+      for (const c of d.data) {
+        revisadas++;
+        const ya = store.buscar([`pncp:${c.numeroControlePNCP}`]);
+        if (ya && ya.actualizacionFuente === (c.dataAtualizacaoGlobal || c.dataAtualizacao)) continue;
+        if (!esDeSalud(c.objetoCompra, c.orgaoEntidade?.razaoSocial, c.unidadeOrgao?.nomeUnidade, c.informacaoComplementar) && !clasificarRenglon(c.objetoCompra)) continue;
+        deSalud++;
+        const proc = await procesarCompra(c, store, log).catch((e) => (log(`PNCP ${c.numeroControlePNCP}: ${e.message}`), null));
+        if (!proc) continue;
+        if (ya && ya.actualizacionFuente && ya.actualizacionFuente !== proc.actualizacionFuente) proc.detalleCambio = 'Modificación publicada en PNCP';
+        if (store.guardar(proc)) conCardio++;
+      }
+      if (!d.paginasRestantes) break;
+    }
+  }
+  log(`PNCP captura: ${revisadas} compras revisadas, ${deSalud} de salud abiertas por renglón, ${conCardio} con renglones cardiovasculares nuevos o cambiados`);
+}
+
+// Proceso 3: seguimiento de lo que ya tenemos (resultados, atas, cambios) hasta 180 días.
+export async function seguir(store, { log = console.log } = {}) {
+  const limite = new Date(Date.now() - 180 * 86400000).toISOString().slice(0, 10);
+  const abiertos = store.abiertos('br', 'PNCP').filter((p) => (p.fechaPublicacion || p.detectado) >= limite);
+  let cambios = 0;
+  for (const p of abiertos) {
+    const ctrl = p.claves.find((k) => k.startsWith('pncp:'))?.slice(5);
+    const m = ctrl?.match(/^(\d{14})-\d+-(\d+)\/(\d{4})$/);
+    if (!m) continue;
+    const [, cnpj, seq, ano] = m;
+    const c = await pedir(`${CONSULTA}/orgaos/${cnpj}/compras/${ano}/${Number(seq)}`).catch(() => null);
+    if (!c) continue;
+    const proc = await procesarCompra(c, store, log, { forzar: true }).catch(() => null);
+    if (!proc) continue;
+    if (p.actualizacionFuente && proc.actualizacionFuente !== p.actualizacionFuente && proc.etapa === p.etapa) proc.detalleCambio = 'Modificación publicada en PNCP';
+    if (store.guardar(proc)) cambios++;
+  }
+  log(`PNCP seguimiento: ${abiertos.length} procesos revisados, ${cambios} con cambios`);
+}

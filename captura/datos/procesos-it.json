@@ -1,0 +1,2765 @@
+{
+ "actualizado": "2026-12-16",
+ "procesos": [
+  {
+   "id": "it-ted-521f68c1-1a7d-486b-9885-f50ba8cf6825",
+   "pais": "it",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:830423-2026",
+    "tedproc:521f68c1-1a7d-486b-9885-f50ba8cf6825"
+   ],
+   "titulo": "AVVISO PUBBLICO URGENTE DI INDAGINE DI MERCATO PROCEDURA NEGOZIATA SOTTOSOGLIA ART. 50, COMMA 1, LETT. E), D.LGS. 36/2023 FORNITURA PONTE URGENTE DI DISPOSITIVI MEDICI PER LE ATTIVITA' DI EMODINAMICA DEI PRESIDI OSPEDALIERI DI CASTROVILLARI E PAOLA.",
+   "comprador": "ASP Cosenza - Ufficio Provveditorato",
+   "lugar": "Cosenza (CS)",
+   "modalidad": "pin-cfc-standard",
+   "fechaPublicacion": "2026-11-30",
+   "fechaCierre": null,
+   "montoEstimado": 200655,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/it/notice/-/detail/830423-2026",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "AVVISO PUBBLICO URGENTE DI INDAGINE DI MERCATO PROCEDURA NEGOZIATA SOTTOSOGLIA ART. 50, COMMA 1, LETT. E), D.LGS. 36/2023 FORNITURA PONTE URGENTE DI DISPOSITIVI MEDICI PER LE ATTIVITA' DI EMODINAMICA DEI PRESIDI OSPEDALIERI DI CASTROVILLARI E PAOLA.",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 200655,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 830423-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/830423-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-16"
+  },
+  {
+   "id": "it-ted-69a34f99-c98e-45e1-9c37-b687e3842338",
+   "pais": "it",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:832347-2026",
+    "tedproc:69a34f99-c98e-45e1-9c37-b687e3842338"
+   ],
+   "titulo": "ID 25A139 Fornitura di angiografo per la UOSD Emodinamica e Cardiologia Interventistica",
+   "comprador": "Azienda Ospedale-Università Padova",
+   "lugar": "PADOVA",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-01",
+   "fechaCierre": null,
+   "montoEstimado": 812000,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/it/notice/-/detail/832347-2026",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "ID 25A139 Fornitura di angiografo per la UOSD Emodinamica e Cardiologia Interventistica",
+     "especialidad": "hemodinamia",
+     "cpv": "33111720",
+     "valorTotalEstimado": 812000,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 832347-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/832347-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "PHILIPS SPA"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 832347-2026: PHILIPS SPA",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-16"
+  },
+  {
+   "id": "it-ted-ef26b85f-07d0-479b-ae99-5657d2cd522e",
+   "pais": "it",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:833724-2026",
+    "tedproc:ef26b85f-07d0-479b-ae99-5657d2cd522e"
+   ],
+   "titulo": "Procedura aperta finalizzata alla conclusione di un accordo quadro per la fornitura, per somministrazione, di materiale specialistico di neuroradiologia, in gara centralizzata per bacino orientale ,per un periodo di anni quattro.",
+   "comprador": "AZIENDA OSPEDALIERA CANNIZZARO",
+   "lugar": "CATANIA",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-01",
+   "fechaCierre": null,
+   "montoEstimado": 181446588,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/it/notice/-/detail/833724-2026",
+   "renglonesTotal": 259,
+   "renglones": [
+    {
+     "numero": "Lote 49",
+     "descripcion": "INTRODUTTORE FEMORALE",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 116853,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 81",
+     "descripcion": "INTRODUTTORE VASCOLARE DIREZIONABILE VALVOLATO RIVESTITO DA EPTFE",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 189641,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 90",
+     "descripcion": "INTRODUTTORE FEMORALE",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 38646,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 122",
+     "descripcion": "STENT INTRACRANICO, SUPPORTO INTRALUME DI ASSISTENZA PER IL TRATTAMENTO DELLE PATOLOGIE NEUROVASCOLARI, IN COMBINAZIONE CON SPIRALI",
+     "especialidad": "stent",
+     "cpv": "33190000",
+     "valorTotalEstimado": 776229,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 148",
+     "descripcion": "Kit monouso per ablazione",
+     "especialidad": "electrofisiologia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 247333,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 182",
+     "descripcion": "MICROCATETERE PER RILASCIO DEVICE NEUROVASCOLARI",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 1230483,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 262",
+     "descripcion": "SISTEMA PER RADIOABLAZIONE DI METASTASI VERTEBRALI",
+     "especialidad": "electrofisiologia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 776781,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 264",
+     "descripcion": "SISTEMA PER LA STIMOLAZIONE PERIDURALE A RADIOFREQUENZA PULSATA (Pacemakers compatibile)",
+     "especialidad": "marcapasos",
+     "cpv": "33190000",
+     "valorTotalEstimado": 1029028,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 266",
+     "descripcion": "STENT RETRIEVER A ZONE MULTIFUNZIONALI PER LA RIMOZIONE DI TROMBI OCCLUSIVI PER USO ENDOVASCOLARE TEMPORANEO NEL DISTRETTO CEREBRALE E CORONARICO (IFU)",
+     "especialidad": "stent",
+     "cpv": "33190000",
+     "valorTotalEstimado": 942075,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 271",
+     "descripcion": "SISTEMA PER ESEGUIRE PROCEDURE INTRADISCALI ABLAZIONE RF/MW/CRIO",
+     "especialidad": "electrofisiologia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 359517,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 272",
+     "descripcion": "AGHI DA RADIOFREQUENZA ABLAZIONE RF/MW/CRIO",
+     "especialidad": "electrofisiologia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 155688,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 273",
+     "descripcion": "ABLAZIONE RF/MW/CRIO",
+     "especialidad": "electrofisiologia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 482300,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 274",
+     "descripcion": "ABLAZIONE RF/MW/CRIO",
+     "especialidad": "electrofisiologia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 286200,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 276",
+     "descripcion": "ABLAZIONE RF/MW/CRIO",
+     "especialidad": "electrofisiologia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 238500,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 277",
+     "descripcion": "ABLAZIONE RF/MW/CRIO",
+     "especialidad": "electrofisiologia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 272950,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 291",
+     "descripcion": "AGO PER CRIOABLAZIONE",
+     "especialidad": "electrofisiologia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 531656,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 298",
+     "descripcion": "KIT TELO ANGIOGRAFIA PER INTERVENTISTICA NEUROVASCOLARE",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 182188,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 833724-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/833724-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "STRYKER ITALIA SRL",
+    "STRYKER ITALIA SRL",
+    "STRYKER ITALIA SRL",
+    "STRYKER ITALIA SRL",
+    "STRYKER ITALIA SRL",
+    "STRYKER ITALIA SRL",
+    "STRYKER ITALIA SRL",
+    "STRYKER ITALIA SRL",
+    "STRYKER ITALIA SRL",
+    "STRYKER ITALIA SRL",
+    "STRYKER ITALIA SRL",
+    "STRYKER ITALIA SRL",
+    "STRYKER ITALIA SRL",
+    "STRYKER ITALIA SRL",
+    "STRYKER ITALIA SRL",
+    "STRYKER ITALIA SRL",
+    "STRYKER ITALIA SRL",
+    "BALT",
+    "BALT",
+    "BALT",
+    "BALT",
+    "BALT",
+    "BALT",
+    "BALT",
+    "BALT",
+    "BALT",
+    "BALT",
+    "BALT",
+    "BALT",
+    "BALT",
+    "BALT",
+    "BALT",
+    "BALT",
+    "BALT",
+    "STRYKER ITALIA SRL",
+    "STRYKER ITALIA SRL",
+    "MEDICAL SERVICE",
+    "BIODEVICES",
+    "BIODEVICES",
+    "BIODEVICES",
+    "BIOQUANTEK",
+    "BIODEVICES",
+    "E.F.M. EMANUELE FIORE MANCINI",
+    "E.F.M. EMANUELE FIORE MANCINI",
+    "E.F.M. EMANUELE FIORE MANCINI",
+    "BIODEVICES",
+    "BIODEVICES",
+    "BIODEVICES",
+    "BIODEVICES",
+    "Manfre Medical srl",
+    "Manfre Medical srl",
+    "BIODEVICES",
+    "BIODEVICES",
+    "BIODEVICES",
+    "BIODEVICES",
+    "BIODEVICES",
+    "BIODEVICES",
+    "BIODEVICES",
+    "BIODEVICES",
+    "BIODEVICES",
+    "SEDA ITALY SPA",
+    "BIODEVICES",
+    "Manfre Medical srl",
+    "BIODEVICES",
+    "MED ITALIA BIOMEDICA",
+    "Manfre Medical srl",
+    "Manfre Medical srl",
+    "BIODEVICES",
+    "BIODEVICES",
+    "BIODEVICES",
+    "3P MEDICAL SRL",
+    "3P MEDICAL SRL",
+    "3P MEDICAL SRL",
+    "3P MEDICAL SRL",
+    "3P MEDICAL SRL",
+    "3P MEDICAL SRL",
+    "3P MEDICAL SRL",
+    "3P MEDICAL SRL",
+    "3P MEDICAL SRL",
+    "3P MEDICAL SRL",
+    "3P MEDICAL SRL",
+    "3P MEDICAL SRL",
+    "3P MEDICAL SRL",
+    "3P MEDICAL SRL",
+    "3P MEDICAL SRL",
+    "3P MEDICAL SRL",
+    "3P MEDICAL SRL",
+    "3P MEDICAL SRL",
+    "3P MEDICAL SRL",
+    "3P MEDICAL SRL",
+    "3P MEDICAL SRL",
+    "MG MEDICA SRL UNIPERSONALE",
+    "3P MEDICAL SRL",
+    "MED ITALIA BIOMEDICA",
+    "3P MEDICAL SRL",
+    "3P MEDICAL SRL",
+    "Becton Dickinson Italia S.p.A.",
+    "MICROVENTION ITALIA S.R.L.",
+    "MICROVENTION ITALIA S.R.L.",
+    "MICROVENTION ITALIA S.R.L.",
+    "MICROVENTION ITALIA S.R.L.",
+    "MICROVENTION ITALIA S.R.L.",
+    "MICROVENTION ITALIA S.R.L.",
+    "MICROVENTION ITALIA S.R.L.",
+    "MICROVENTION ITALIA S.R.L.",
+    "MICROVENTION ITALIA S.R.L.",
+    "MICROVENTION ITALIA S.R.L.",
+    "MICROVENTION ITALIA S.R.L.",
+    "MICROVENTION ITALIA S.R.L.",
+    "MICROVENTION ITALIA S.R.L.",
+    "MICROVENTION ITALIA S.R.L.",
+    "MICROVENTION ITALIA S.R.L.",
+    "MICROVENTION ITALIA S.R.L.",
+    "AS MEDICALI SRL",
+    "C. MEDICA",
+    "ESPO ESSERRE PRODOTTI OSPEDALIERI",
+    "C. MEDICA",
+    "C. MEDICA",
+    "C. MEDICA",
+    "C. MEDICA",
+    "C. MEDICA",
+    "C. MEDICA",
+    "C. MEDICA",
+    "C. MEDICA",
+    "ECHOS ITALIA",
+    "C. MEDICA",
+    "BIOQUANTEK",
+    "PRESIFARM",
+    "PRESIFARM",
+    "PRESIFARM",
+    "MEDICAL SERVICE",
+    "PRESIFARM",
+    "E.F.M. EMANUELE FIORE MANCINI",
+    "MERIT MEDICAL",
+    "MEDTRONIC ITALIA",
+    "MEDTRONIC ITALIA",
+    "MEDTRONIC ITALIA",
+    "MEDTRONIC ITALIA",
+    "MEDTRONIC ITALIA",
+    "MEDTRONIC ITALIA",
+    "MEDTRONIC ITALIA",
+    "MEDTRONIC ITALIA",
+    "MEDTRONIC ITALIA",
+    "MEDTRONIC ITALIA",
+    "MEDTRONIC ITALIA",
+    "MEDTRONIC ITALIA",
+    "MEDTRONIC ITALIA",
+    "MEDTRONIC ITALIA",
+    "MEDTRONIC ITALIA",
+    "MEDTRONIC ITALIA",
+    "MEDTRONIC ITALIA",
+    "MEDTRONIC ITALIA",
+    "MED ITALIA BIOMEDICA",
+    "MEDTRONIC ITALIA",
+    "MV MEDICAL",
+    "MV MEDICAL",
+    "MV MEDICAL",
+    "MV MEDICAL",
+    "MV MEDICAL",
+    "MV MEDICAL",
+    "MV MEDICAL",
+    "MV MEDICAL",
+    "MV MEDICAL",
+    "MV MEDICAL",
+    "MEDTRONIC ITALIA",
+    "MEDTRONIC ITALIA",
+    "MV MEDICAL",
+    "MV MEDICAL",
+    "MV MEDICAL",
+    "BIOQUANTEK",
+    "G&V HOSPITAL",
+    "SERVIMEDICA",
+    "G&V HOSPITAL",
+    "SERVIMEDICA",
+    "G&V HOSPITAL",
+    "SERVIMEDICA",
+    "G&V HOSPITAL",
+    "SERVIMEDICA",
+    "G&V HOSPITAL",
+    "SERVIMEDICA",
+    "G&V HOSPITAL",
+    "SERVIMEDICA",
+    "G&V HOSPITAL",
+    "SERVIMEDICA",
+    "G&V HOSPITAL",
+    "SERVIMEDICA",
+    "G&V HOSPITAL",
+    "SERVIMEDICA",
+    "G&V HOSPITAL",
+    "SERVIMEDICA",
+    "G&V HOSPITAL",
+    "SERVIMEDICA",
+    "G&V HOSPITAL",
+    "SERVIMEDICA",
+    "G&V HOSPITAL",
+    "SERVIMEDICA",
+    "G&V HOSPITAL",
+    "SERVIMEDICA",
+    "G&V HOSPITAL",
+    "SERVIMEDICA",
+    "G&V HOSPITAL",
+    "SERVIMEDICA",
+    "G&V HOSPITAL",
+    "SERVIMEDICA",
+    "G&V HOSPITAL",
+    "SERVIMEDICA",
+    "G&V HOSPITAL",
+    "SERVIMEDICA",
+    "G&V HOSPITAL",
+    "SERVIMEDICA",
+    "G&V HOSPITAL",
+    "SERVIMEDICA",
+    "G&V HOSPITAL",
+    "SERVIMEDICA",
+    "G&V HOSPITAL",
+    "SERVIMEDICA",
+    "G&V HOSPITAL",
+    "SERVIMEDICA",
+    "G&V HOSPITAL",
+    "SERVIMEDICA",
+    "G&V HOSPITAL",
+    "SERVIMEDICA",
+    "G&V HOSPITAL",
+    "SERVIMEDICA",
+    "MDM",
+    "MDM",
+    "MDM",
+    "MDM",
+    "MDM",
+    "BIOPSYBELL SRL",
+    "MDM",
+    "MDM",
+    "PRESIFARM",
+    "MED ITALIA BIOMEDICA",
+    "B. Braun Milano S.p.A",
+    "BIOPSYBELL SRL",
+    "NEUROSPINE",
+    "NEXUS",
+    "NEXUS",
+    "NEXUS",
+    "NEXUS",
+    "NEXUS",
+    "NEXUS",
+    "MEDTRONIC ITALIA",
+    "NEXUS",
+    "NEXUS",
+    "NEXUS",
+    "KEY MEDICAL CARE",
+    "NEXUS",
+    "BIOMEDICA ITALIA",
+    "BIOPSYBELL SRL",
+    "STRYKER ITALIA SRL",
+    "ECHOS ITALIA",
+    "ECHOS ITALIA",
+    "ECHOS ITALIA",
+    "MEDICAL SERVICE",
+    "C. MEDICA",
+    "ECHOS ITALIA",
+    "ARCHIGEN",
+    "Boston Scientific S.p.A.",
+    "ARCHIGEN",
+    "ARCHIGEN",
+    "MEDICAL SERVICE",
+    "Boston Scientific S.p.A.",
+    "Boston Scientific S.p.A.",
+    "Boston Scientific S.p.A.",
+    "Boston Scientific S.p.A.",
+    "MEDICAL SERVICE",
+    "ARCHIGEN",
+    "SERVIMEDICA",
+    "ARCHIGEN",
+    "Boston Scientific S.p.A.",
+    "GIOVANNI SCIBILIA E FIGLIO SPA",
+    "Boston Scientific S.p.A.",
+    "ARCHIGEN",
+    "MED ITALIA BIOMEDICA",
+    "NEW SOLUTION MEDICALE S.R.L.",
+    "NEW SOLUTION MEDICALE S.R.L.",
+    "NEW SOLUTION MEDICALE S.R.L.",
+    "U. JET",
+    "MED ITALIA BIOMEDICA",
+    "U. JET",
+    "MED ITALIA BIOMEDICA",
+    "MED ITALIA BIOMEDICA",
+    "PRESIFARM",
+    "PRESIFARM",
+    "PRESIFARM",
+    "DIAMEDICA",
+    "ECHOS ITALIA"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 833724-2026: STRYKER ITALIA SRL, STRYKER ITALIA SRL, STRYKER ITALIA SRL, STRYKER ITALIA SRL, STRYKER ITALIA SRL, STRYKER ITALIA SRL (valor 173.734.880,19 EUR)",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-16"
+  },
+  {
+   "id": "it-ted-d543467e-616e-4408-a9da-c58108e82243",
+   "pais": "it",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:837556-2026",
+    "tedproc:d543467e-616e-4408-a9da-c58108e82243"
+   ],
+   "titulo": "AVVISO PUBBLICO URGENTE DI INDAGINE DI MERCATO PROCEDURA NEGOZIATA SOTTOSOGLIA ART. 50, COMMA 1, LETT. E), D.LGS. 36/2023 FORNITURA PONTE URGENTE DI DISPOSITIVI MEDICI PER LE ATTIVITA' DI EMODINAMICA DEI PRESIDI OSPEDALIERI DI CASTROVILLARI E PAOLA.",
+   "comprador": "ASP Cosenza - Ufficio Provveditorato",
+   "lugar": "Cosenza (CS)",
+   "modalidad": "pin-cfc-standard",
+   "fechaPublicacion": "2026-12-02",
+   "fechaCierre": null,
+   "montoEstimado": 200655,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/it/notice/-/detail/837556-2026",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "AVVISO PUBBLICO URGENTE DI INDAGINE DI MERCATO PROCEDURA NEGOZIATA SOTTOSOGLIA ART. 50, COMMA 1, LETT. E), D.LGS. 36/2023 FORNITURA PONTE URGENTE DI DISPOSITIVI MEDICI PER LE ATTIVITA' DI EMODINAMICA DEI PRESIDI OSPEDALIERI DI CASTROVILLARI E PAOLA.",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 200655,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 837556-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/837556-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-16"
+  },
+  {
+   "id": "it-ted-bf575f7a-eba7-4a5d-8de1-36e8f6b85935",
+   "pais": "it",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:838752-2026",
+    "tedproc:bf575f7a-eba7-4a5d-8de1-36e8f6b85935"
+   ],
+   "titulo": "Procedura aperta telematica per la fornitura di n. 3 sistemi di circolazione extracorporea, bypass cardiopolmonare, chirurgia mininvasiva per l’U.O.C. di Cardiochirurgia del P.O. di Mestre con relativo consumabile.",
+   "comprador": "AZIENDA ULSS N. 3 SERENISSIMA",
+   "lugar": "VENEZIA",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-02",
+   "fechaCierre": null,
+   "montoEstimado": 1615000,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/it/notice/-/detail/838752-2026",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Procedura aperta telematica per la fornitura di n. 3 sistemi di circolazione extracorporea, bypass cardiopolmonare, chirurgia mininvasiva per l’U.O.C. di Cardiochirurgia del P.O. di Mestre con relativo consumabile.",
+     "especialidad": "soporte",
+     "cpv": "33100000",
+     "valorTotalEstimado": 1615000,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 838752-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/838752-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "SPECTRUM MEDICAL SRL"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 838752-2026: SPECTRUM MEDICAL SRL",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-16"
+  },
+  {
+   "id": "it-ted-ffd403a6-7872-47f9-b289-00853d8f5e7d",
+   "pais": "it",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:841114-2026",
+    "tedproc:ffd403a6-7872-47f9-b289-00853d8f5e7d"
+   ],
+   "titulo": "PROCEDURA APERTA",
+   "comprador": "Azienda Sanitaria Provinciale di Ragusa",
+   "lugar": "RAGUSA",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-03",
+   "fechaCierre": null,
+   "montoEstimado": 1755774.49,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/it/notice/-/detail/841114-2026",
+   "renglonesTotal": 43,
+   "renglones": [
+    {
+     "numero": "Lote 6",
+     "descripcion": "Apparecchio in dotazione ad emodinamica del P.O di Ragusa",
+     "especialidad": "hemodinamia",
+     "cpv": "33141624",
+     "valorTotalEstimado": 33847.2,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 841114-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/841114-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "HALSA SRL",
+    "ANGIO MEDICA SAS",
+    "ULTRAMED SRL",
+    "HALSA SRL",
+    "Advanced Sterilization Products Italia S.r.l.",
+    "BURKE & BURKE S.p.A.",
+    "HOLOGIC ITALIA SRL (SOCIETA’ UNIPERSONALE",
+    "ANGIO MEDICA SAS",
+    "Getinge Italia Srl",
+    "MEDICAIR SUD S.R.L.",
+    "LABOINDUSTRIA S.p.A.",
+    "BETA DIAGNOSTICI S.A.S.",
+    "AB ANALITICA SRL",
+    "BETA DIAGNOSTICI S.A.S.",
+    "Advanced Sterilization Products Italia S.r.l.",
+    "BURKE & BURKE S.p.A.",
+    "NONAME SRL",
+    "Mi.Co. Medical S.r.l. Unipersonale",
+    "KALTEK srl",
+    "KALTEK srl",
+    "BIO OPTICA MILANO SPA",
+    "KALTEK srl",
+    "Histoline Laboratories Srl",
+    "Diapath S.p.A.",
+    "BIO OPTICA MILANO SPA",
+    "Diapath S.p.A.",
+    "KALTEK srl",
+    "BIO OPTICA MILANO SPA",
+    "BIO OPTICA MILANO SPA",
+    "BIO OPTICA MILANO SPA",
+    "CARLO ERBA REAGENTS S.r.l.",
+    "KALTEK srl",
+    "Diapath S.p.A.",
+    "Histoline Laboratories Srl",
+    "HALSA SRL"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 841114-2026: HALSA SRL, ANGIO MEDICA SAS, ULTRAMED SRL, HALSA SRL, Advanced Sterilization Products Italia S.r.l., BURKE & BURKE S.p.A.",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-16"
+  },
+  {
+   "id": "it-ted-6748f13e-7505-4a15-bbf3-206f49412dc4",
+   "pais": "it",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:842619-2026",
+    "tedproc:6748f13e-7505-4a15-bbf3-206f49412dc4"
+   ],
+   "titulo": "FORNITURA IN SERVICE DI UN SISTEMA COMPLETO PER PROCEDURE DIAGNOSTICHE E INTERVENTISTICHE CARDIOLOGICHE PRESSO LA S.S. EMODINAMICA DEL P.O. DI SAVIGLIANO PER UN PERIODO DI 84 MESI",
+   "comprador": "Asl Cn1",
+   "lugar": "CUNEO",
+   "modalidad": "cn-standard",
+   "fechaPublicacion": "2026-12-03",
+   "fechaCierre": "2027-01-29",
+   "montoEstimado": 30194268.57,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/it/notice/-/detail/842619-2026",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "FORNITURA IN SERVICE DI UN SISTEMA COMPLETO PER PROCEDURE DIAGNOSTICHE E INTERVENTISTICHE CARDIOLOGICHE PRESSO LA S.S. EMODINAMICA DEL P.O. DI SAVIGLIANO PER UN PERIODO DI 84 MESI",
+     "especialidad": "hemodinamia",
+     "cpv": "33141620",
+     "valorTotalEstimado": 30194268.57,
+     "cierre": "2027-01-29"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 842619-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/842619-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-16"
+  },
+  {
+   "id": "it-ted-811c1975-1c74-41b8-8989-67f8da534b43",
+   "pais": "it",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:839590-2026",
+    "tedproc:811c1975-1c74-41b8-8989-67f8da534b43",
+    "exp:it:I0000– Iniziativa Generica",
+    "ted:869996-2026",
+    "tedproc:6b32e691-f7fd-4678-86b4-658ecaafbe39"
+   ],
+   "titulo": "PROCEDURA APERTA CND P07 STENT VASCOLARI E BILIARI",
+   "comprador": "PuntoZero s.c.a.r.l.",
+   "lugar": "Perugia",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-03",
+   "fechaCierre": "2027-01-19",
+   "montoEstimado": 19040794.56,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/it/notice/-/detail/869996-2026",
+   "renglonesTotal": 68,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Stent autoespandibili per aorta toraco addominale, in nitinolo",
+     "especialidad": "stent",
+     "cpv": "33190000",
+     "valorTotalEstimado": 51840,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 2",
+     "descripcion": "Stent autoespandibili per arterie iliache e femorali distretto prossimale, a celle aperte, in nitinolo",
+     "especialidad": "stent",
+     "cpv": "33190000",
+     "valorTotalEstimado": 295200,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 3",
+     "descripcion": "Stent autoespandibili per arterie iliache, a celle chiuse, in lega metallica",
+     "especialidad": "stent",
+     "cpv": "33190000",
+     "valorTotalEstimado": 16320,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 4",
+     "descripcion": "Stent autoespandibili per arteria femorale superficiale distale - poplitea, a celle aperte o multiple, in nitinolo, piattaforma 0,035",
+     "especialidad": "stent",
+     "cpv": "33190000",
+     "valorTotalEstimado": 223200,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 5",
+     "descripcion": "Stent autoespandibili per arterie femorale superficiale distale – poplitea - tibiale, a celle aperte o multiple, in nitinolo, piattaforma ≤ 0,018",
+     "especialidad": "stent",
+     "cpv": "33190000",
+     "valorTotalEstimado": 238464,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 6",
+     "descripcion": "Stent autoespandibili biomimetrico ad alta copertura di placca",
+     "especialidad": "stent",
+     "cpv": "33190000",
+     "valorTotalEstimado": 374400,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 7",
+     "descripcion": "Stent autoespandibili per arterie periferiche in distretti anatomici ad alta flessibilità, a maglie aperte, in nitinolo",
+     "especialidad": "stent",
+     "cpv": "33190000",
+     "valorTotalEstimado": 272160,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 8",
+     "descripcion": "Stent autoespandibili per arterie periferiche, a fili intrecciati e maglie chiuse, in nitinolo",
+     "especialidad": "stent",
+     "cpv": "33190000",
+     "valorTotalEstimado": 580800,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 9",
+     "descripcion": "Stent premontati per arterie iliache",
+     "especialidad": "stent",
+     "cpv": "33190000",
+     "valorTotalEstimado": 90720,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 10",
+     "descripcion": "Stent premontati per arterie renali",
+     "especialidad": "stent",
+     "cpv": "33190000",
+     "valorTotalEstimado": 97920,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 11",
+     "descripcion": "Stent graft autoespandibili per distretto arterioso, in nitinolo/ptfe",
+     "especialidad": "endoprotesis",
+     "cpv": "33190000",
+     "valorTotalEstimado": 1320000,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 12",
+     "descripcion": "Stent graft autoespandibili con superficie bioattiva eparinata, in nitinolo",
+     "especialidad": "endoprotesis",
+     "cpv": "33190000",
+     "valorTotalEstimado": 4799919.36,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 13",
+     "descripcion": "Stent graft premontati per grandi vasi, in lega metallica/ptfe",
+     "especialidad": "endoprotesis",
+     "cpv": "33190000",
+     "valorTotalEstimado": 182400,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 14",
+     "descripcion": "Stent graft premontato con superficie bioattiva eparinata, in acciaio",
+     "especialidad": "endoprotesis",
+     "cpv": "33190000",
+     "valorTotalEstimado": 4660675.2,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 15",
+     "descripcion": "Stent autoespandibili carotidei, a celle aperte, in lega metallica",
+     "especialidad": "stent",
+     "cpv": "33190000",
+     "valorTotalEstimado": 48576,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 16",
+     "descripcion": "Stent autoespandibili carotidei, a celle chiuse, in lega metallica",
+     "especialidad": "stent",
+     "cpv": "33190000",
+     "valorTotalEstimado": 96720,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 17",
+     "descripcion": "Stent autoespandibili carotidei, a multistrato, in lega metallica",
+     "especialidad": "stent",
+     "cpv": "33190000",
+     "valorTotalEstimado": 633600,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 18",
+     "descripcion": "Stent autoespandibili a rilascio di farmaco per arterie periferiche, in nitinolo",
+     "especialidad": "stent",
+     "cpv": "33190000",
+     "valorTotalEstimado": 216480,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 21",
+     "descripcion": "Endoprotesi vascolari per shunt portosistemico intraepatico transgiugulare",
+     "especialidad": "endoprotesis",
+     "cpv": "33190000",
+     "valorTotalEstimado": 844800,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 26",
+     "descripcion": "Stent graft espanbili con pallone in cromo cobalto/ptfe per distretto arterioso",
+     "especialidad": "endoprotesis",
+     "cpv": "33190000",
+     "valorTotalEstimado": 1978368,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 27",
+     "descripcion": "Stent espandibili con pallone a rilascio di farmaco per arterie periferiche, in cromo cobalto",
+     "especialidad": "stent",
+     "cpv": "33190000",
+     "valorTotalEstimado": 50400,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 40",
+     "descripcion": "Cateteri studio elettrofisiologico e mappaggio HD (alta densità)",
+     "especialidad": "electrofisiologia",
+     "cpv": "33123000",
+     "valorTotalEstimado": 1954800,
+     "cierre": "2027-01-19"
+    },
+    {
+     "numero": "Lote 44",
+     "descripcion": "Kit dotato di ablatore irrigato e patch di mappaggio ed ablazione con sistema elettroanatomico per aritmie complesse (elettrodo rigido in punta)",
+     "especialidad": "electrofisiologia",
+     "cpv": "33123000",
+     "valorTotalEstimado": 8436000,
+     "cierre": "2027-01-19"
+    },
+    {
+     "numero": "Lote 45",
+     "descripcion": "Kit dotato di ablatore irrigato e patch di mappaggio ed ablazione con sistema elettroanatomico per aritmie complesse (elettrodo flessibile in punta)",
+     "especialidad": "electrofisiologia",
+     "cpv": "33123000",
+     "valorTotalEstimado": 9744000,
+     "cierre": "2027-01-19"
+    },
+    {
+     "numero": "Lote 46",
+     "descripcion": "Kit di mappaggio ed ablazione con sistema elettroanatomico per aritmie complesse ventricolari",
+     "especialidad": "electrofisiologia",
+     "cpv": "33123000",
+     "valorTotalEstimado": 6408000,
+     "cierre": "2027-01-19"
+    },
+    {
+     "numero": "Lote 47",
+     "descripcion": "Kit mappaggio ed ablazione dotato di catetere ablatore irrigato con punta a sfera integrato con sistema elettroanatomico per aritmie complesse",
+     "especialidad": "electrofisiologia",
+     "cpv": "33123000",
+     "valorTotalEstimado": 9672000,
+     "cierre": "2027-01-19"
+    },
+    {
+     "numero": "Lote 49",
+     "descripcion": "Cateteri ablazione TC one shot forma circolare",
+     "especialidad": "electrofisiologia",
+     "cpv": "33123000",
+     "valorTotalEstimado": 10647000,
+     "cierre": "2027-01-19"
+    },
+    {
+     "numero": "Lote 50",
+     "descripcion": "Cateteri ablazione TC one shot forma Pallone PFA",
+     "especialidad": "electrofisiologia",
+     "cpv": "33123000",
+     "valorTotalEstimado": 20196000,
+     "cierre": "2027-01-19"
+    },
+    {
+     "numero": "Lote 52",
+     "descripcion": "Cateteri ablazione TC one shot forma multi splines",
+     "especialidad": "electrofisiologia",
+     "cpv": "33123000",
+     "valorTotalEstimado": 534000,
+     "cierre": "2027-01-19"
+    },
+    {
+     "numero": "Lote 53",
+     "descripcion": "Cateteri ablazione TC one shot forma pallone Crio Energia",
+     "especialidad": "electrofisiologia",
+     "cpv": "33123000",
+     "valorTotalEstimado": 6156000,
+     "cierre": "2027-01-19"
+    },
+    {
+     "numero": "Lote 54",
+     "descripcion": "Cateteri ablazione Quadripolo non irrigati",
+     "especialidad": "electrofisiologia",
+     "cpv": "33123000",
+     "valorTotalEstimado": 1965600,
+     "cierre": "2027-01-19"
+    },
+    {
+     "numero": "Lote 55",
+     "descripcion": "Cateteri ablazione Quadripolo irrigati",
+     "especialidad": "electrofisiologia",
+     "cpv": "33123000",
+     "valorTotalEstimado": 2476800,
+     "cierre": "2027-01-19"
+    },
+    {
+     "numero": "Lote 56",
+     "descripcion": "Introduttori curva fissa per puntura transettale",
+     "especialidad": "hemodinamia",
+     "cpv": "33123000",
+     "valorTotalEstimado": 397440,
+     "cierre": "2027-01-19"
+    },
+    {
+     "numero": "Lote 58",
+     "descripcion": "Introduttori transettali curva mobile",
+     "especialidad": "hemodinamia",
+     "cpv": "33123000",
+     "valorTotalEstimado": 1597440,
+     "cierre": "2027-01-19"
+    },
+    {
+     "numero": "Lote 61",
+     "descripcion": "Introduttori valvolati per accesso venoso ed arterioso",
+     "especialidad": "hemodinamia",
+     "cpv": "33123000",
+     "valorTotalEstimado": 417600,
+     "cierre": "2027-01-19"
+    },
+    {
+     "numero": "Lote 66",
+     "descripcion": "Catetere lineare bidirezionale per l'ablazione PFA delle aritmie cardiache dotato di sensore magnetico",
+     "especialidad": "electrofisiologia",
+     "cpv": "33123000",
+     "valorTotalEstimado": 5832000,
+     "cierre": "2027-01-19"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 839590-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/839590-2026/pdf"
+    },
+    {
+     "titulo": "Aviso TED 869996-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/869996-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "SEDA S.P.A.",
+    "NEOVASC",
+    "BECTON DICKINSON ITALIA",
+    "VIOLATECH SRL",
+    "Studio Pacinotti S.r.l.",
+    "Abbott Medical Italia S.r.l.",
+    "MEDTRONIC ITALIA SPA",
+    "NEW TECH",
+    "GADA ITALIA S.P.A.",
+    "BOSTON SCIENTIFIC S.P.A.",
+    "W.L. GORE & ASSOCIATI S.R.L.",
+    "ALTEC MD S.R.L.",
+    "MED-ITALIA BIOMEDICA S.r.l.",
+    "ENDOVASCULAR SERVICE",
+    "EU KON S.R.L.",
+    "COOK ITALIA SRL"
+   ],
+   "etapa": "adjudicacion",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-16",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en TED 869996-2026: SEDA S.P.A., NEOVASC, BECTON DICKINSON ITALIA, VIOLATECH SRL, Studio Pacinotti S.r.l., Abbott Medical Italia S.r.l. (valor 16.036.448,8 EUR)"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-16"
+  },
+  {
+   "id": "it-ted-4a105097-5abe-4804-bbea-a784b3f632b2",
+   "pais": "it",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:845702-2026",
+    "tedproc:4a105097-5abe-4804-bbea-a784b3f632b2"
+   ],
+   "titulo": "Procedura aperta per la fornitura di dispositivi per supporto circolatorio (cannule) in fabbisogno alle Aziende Sanitarie della Regione del Veneto, all’Azienda Sanitaria Universitaria Integrata del Trentino e all’Azienda Sanitaria dell’Alto Adige di Bolzano.",
+   "comprador": "Azienda Zero",
+   "lugar": "PADOVA",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-04",
+   "fechaCierre": null,
+   "montoEstimado": 13869117,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/it/notice/-/detail/845702-2026",
+   "renglonesTotal": 15,
+   "renglones": [
+    {
+     "numero": "Lote 2",
+     "descripcion": "Cannule da ECMO venose giugulari a doppio lume",
+     "especialidad": "soporte",
+     "cpv": "33141220",
+     "valorTotalEstimado": 243000,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 3",
+     "descripcion": "Cannule a due stadi per assistenza ventricolare destra con accesso percutaneo giugulare",
+     "especialidad": "soporte",
+     "cpv": "33141220",
+     "valorTotalEstimado": 808920,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 6",
+     "descripcion": "Cannule da ECMO adulte",
+     "especialidad": "soporte",
+     "cpv": "33141220",
+     "valorTotalEstimado": 2604960,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 19",
+     "descripcion": "Cannula arteriosa mandrinata con introduttore",
+     "especialidad": "hemodinamia",
+     "cpv": "33141220",
+     "valorTotalEstimado": 299700,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 845702-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/845702-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "MEDTRONIC ITALIA S.P.A.",
+    "MEDTRONIC ITALIA S.P.A.",
+    "SORIN GROUP ITALIA S.R.L.",
+    "MEDTRONIC ITALIA S.P.A.",
+    "EUROSETS SRL",
+    "PROMED",
+    "MEDTRONIC ITALIA S.P.A.",
+    "MEDTRONIC ITALIA S.P.A.",
+    "MEDTRONIC ITALIA S.P.A.",
+    "MEDTRONIC ITALIA S.P.A.",
+    "SORIN GROUP ITALIA S.R.L.",
+    "SORIN GROUP ITALIA S.R.L.",
+    "MEDTRONIC ITALIA S.P.A.",
+    "MEDTRONIC ITALIA S.P.A.",
+    "MEDTRONIC ITALIA S.P.A.",
+    "MEDTRONIC ITALIA S.P.A.",
+    "Aptiva Medical S.r.l."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 845702-2026: MEDTRONIC ITALIA S.P.A., MEDTRONIC ITALIA S.P.A., SORIN GROUP ITALIA S.R.L., MEDTRONIC ITALIA S.P.A., EUROSETS SRL, PROMED (valor 9.620.224 EUR)",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-16"
+  },
+  {
+   "id": "it-ted-5968c94e-a434-4b84-975d-7dc12ec42139",
+   "pais": "it",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:843629-2026",
+    "tedproc:5968c94e-a434-4b84-975d-7dc12ec42139"
+   ],
+   "titulo": "PROCEDURA APERTA FINALIZZATA ALLA CONCLUSIONE DI UN ACCORDO QUADRO PER LA FORNITURA TRIENNALE DI DISPOSITIVI MEDICI PER EMODINAMICA OCCORRENTI ALL'AZIENDA OSPEDALIERA REGIONALE SAN CARLO DI POTENZA E ALL'AZIENDA SANITARIA LOCALE DI MATERA",
+   "comprador": "DIREZIONE GENERALE PER LA SALUTE E LE POLITICHE DELLA PERSONA - UFFICIO STAZIONE UNICA APPALTANTE",
+   "lugar": "POTENZA (PZ)",
+   "modalidad": "cn-standard",
+   "fechaPublicacion": "2026-12-04",
+   "fechaCierre": "2027-01-26",
+   "montoEstimado": 112722693.34,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/it/notice/-/detail/843629-2026",
+   "renglonesTotal": 101,
+   "renglones": [
+    {
+     "numero": "Lote 2",
+     "descripcion": "Aghi angiografici per puntura femorale",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 207000,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 5",
+     "descripcion": "Introduttore vascolare per accesso arterioso radiale",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 805000,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 6",
+     "descripcion": "Introduttori vascolari per accesso femorale",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 73600,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 7",
+     "descripcion": "Introduttore Femorale lungo",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 64400,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 8",
+     "descripcion": "Introduttori transettali cardiaci a curva fissa",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 36800,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 9",
+     "descripcion": "Introduttori transettali cardiaci a curva flettente tipo Mullins",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 36800,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 10",
+     "descripcion": "Introduttori vascolari arteriosi per accesso femorale di grosso calibro",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 109633.33,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 11",
+     "descripcion": "Guida angiografica non idrofilica",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 138000,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 12",
+     "descripcion": "Guida angiografica idrofilica",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 276000,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 13",
+     "descripcion": "Guide Angiografica ad alto supporto",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 122666.67,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 14",
+     "descripcion": "Guide angiografiche preformate ad alto supporto specifiche per TAVR o valvuloplastica aortica",
+     "especialidad": "tavi",
+     "cpv": "33190000",
+     "valorTotalEstimado": 122666.67,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 17",
+     "descripcion": "Cateteri angiografici diagnostici non idrofilici",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 460000,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 18",
+     "descripcion": "Cateteri angiografici diagnostici non idrofilici centimetrati",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 19166.67,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 19",
+     "descripcion": "Cateteri angiografici diagnostici idrofilici",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 331200,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 22",
+     "descripcion": "Estensione catetere guida.",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 920000,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 23",
+     "descripcion": "Estensione coassiale del catetere guida monorail con palloncino integrato",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 69000,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 24",
+     "descripcion": "Microcatetere coronarico a lume singolo",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 345000,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 25",
+     "descripcion": "Microcateteri coronarici a doppio lume",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 386400,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 27",
+     "descripcion": "Cateteri a palloncino per angioplastica coronarica non complianti",
+     "especialidad": "balon",
+     "cpv": "33190000",
+     "valorTotalEstimado": 805000,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 28",
+     "descripcion": "Cateteri a palloncino per angioplastica coronarica semi complianti",
+     "especialidad": "balon",
+     "cpv": "33190000",
+     "valorTotalEstimado": 805000,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 29",
+     "descripcion": "Cateteri a palloncino Modificato per angioplastica coronarica e periferica,",
+     "especialidad": "balon",
+     "cpv": "33190000",
+     "valorTotalEstimado": 414000,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 31",
+     "descripcion": "Cateteri a palloncino per angioplastica coronarica con specifica indicazione al trattamento delle CTO",
+     "especialidad": "balon",
+     "cpv": "33190000",
+     "valorTotalEstimado": 230000,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 32",
+     "descripcion": "Cateteri a palloncino per angioplastica coronarica a rilascio di rapamicina o analogo della rapamicina",
+     "especialidad": "balon",
+     "cpv": "33190000",
+     "valorTotalEstimado": 920000,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 33",
+     "descripcion": "Cateteri a palloncino per angioplastica coronarica a rilascio di Taxolo o analogo del taxolo",
+     "especialidad": "balon",
+     "cpv": "33190000",
+     "valorTotalEstimado": 736000,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 34",
+     "descripcion": "Catetere a palloncino dedicato alla valvuloplastica mitralica tipo Inoue e kit di utilizzo",
+     "especialidad": "balon",
+     "cpv": "33190000",
+     "valorTotalEstimado": 48300,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 35",
+     "descripcion": "Cateteri a palloncino per valvuloplastica aortica",
+     "especialidad": "balon",
+     "cpv": "33190000",
+     "valorTotalEstimado": 241500,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 36",
+     "descripcion": "Cateteri a palloncino per valvuloplastica aortica Non compliante",
+     "especialidad": "balon",
+     "cpv": "33190000",
+     "valorTotalEstimado": 156400,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 37",
+     "descripcion": "Sistema percutaneo per la chiusura del Forame Ovale Pervio (PFO)",
+     "especialidad": "oclusor",
+     "cpv": "33190000",
+     "valorTotalEstimado": 2024000,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 41",
+     "descripcion": "Sistema percutaneo per obliterazione dell'auricola sinistra.",
+     "especialidad": "oclusor",
+     "cpv": "33190000",
+     "valorTotalEstimado": 805000,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 44",
+     "descripcion": "Kit Introduzione e orientamento filo guida per angioplastica coronarica",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 241500,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 51",
+     "descripcion": "Cateteri per contropulsatore aortico",
+     "especialidad": "soporte",
+     "cpv": "33190000",
+     "valorTotalEstimado": 345000,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 52",
+     "descripcion": "Sistema di assistenza ventricolare sinistra a pompa completamente percutaneo",
+     "especialidad": "soporte",
+     "cpv": "33190000",
+     "valorTotalEstimado": 5796000,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 71",
+     "descripcion": "Catetere a palloncino per litotrissia intravascolare con ultrasuoni",
+     "especialidad": "balon",
+     "cpv": "33190000",
+     "valorTotalEstimado": 7360000,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 72",
+     "descripcion": "Kit angiografico per iniezione automatica di mezzo di contrasto",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 1159200,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 80",
+     "descripcion": "Stent Coronarico premontato a rilascio di farmaco antiproliferativo della famiglia degli analogi della rapamicina mediante matrice polimerica riassorbibile.",
+     "especialidad": "stent",
+     "cpv": "33190000",
+     "valorTotalEstimado": 805000,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 81",
+     "descripcion": "Stent premontato a rilascio di farmaco antiproliferativo della famiglia degli analoghi della rapamicina mediante matrice polimerica non riassorbibile.",
+     "especialidad": "stent",
+     "cpv": "33190000",
+     "valorTotalEstimado": 805000,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 82",
+     "descripcion": "Stent premontato a rilascio di farmaco antiproliferativo della famiglia degli analoghi della rapamicina senza matrice polimerica",
+     "especialidad": "stent",
+     "cpv": "33190000",
+     "valorTotalEstimado": 805000,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 83",
+     "descripcion": "Stent coronarico in lega di nitinolo autoespandibile a rilascio di farmaco antiproliferativo.",
+     "especialidad": "stent",
+     "cpv": "33190000",
+     "valorTotalEstimado": 805000,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 84",
+     "descripcion": "Stent premontato in lega di cromocobalto/nitinol o equivalente con rivestimento in PTFE",
+     "especialidad": "stent",
+     "cpv": "33190000",
+     "valorTotalEstimado": 220800,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 85",
+     "descripcion": "Endoprotesi autoespandibile carotidea",
+     "especialidad": "endoprotesis",
+     "cpv": "33190000",
+     "valorTotalEstimado": 193200,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 86",
+     "descripcion": "Stent arterioso autoespandibile",
+     "especialidad": "stent",
+     "cpv": "33190000",
+     "valorTotalEstimado": 248400,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 87",
+     "descripcion": "Stent arterioso autoespandibile a rilascio di farmaco",
+     "especialidad": "stent",
+     "cpv": "33190000",
+     "valorTotalEstimado": 257600,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 88",
+     "descripcion": "Stent premontato in lega di cromocobalto/nitinol o equivalente",
+     "especialidad": "stent",
+     "cpv": "33190000",
+     "valorTotalEstimado": 450800,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 89",
+     "descripcion": "Bioprotesi valvolare aortica impiantabile per via percutanea e/o transapicale autoespandibile.",
+     "especialidad": "valvula_quirurgica",
+     "cpv": "33190000",
+     "valorTotalEstimado": 15456000,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 90",
+     "descripcion": "Bioprotesi valvolare aortica impiantabile per via percutanea e/o transapicale espandibile con pallone.",
+     "especialidad": "valvula_quirurgica",
+     "cpv": "33190000",
+     "valorTotalEstimado": 17388000,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 91",
+     "descripcion": "Bioprotesi valvolare polmonare transcatetere.",
+     "especialidad": "valvula_quirurgica",
+     "cpv": "33190000",
+     "valorTotalEstimado": 1016600,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 93",
+     "descripcion": "Protesi biologica per il trattamento percutaneo transvenoso dell'insufficienza della valvola tricuspide",
+     "especialidad": "tricuspide",
+     "cpv": "33190000",
+     "valorTotalEstimado": 4140000,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 97",
+     "descripcion": "Sistema per aterectomia coronarica rotazionale.",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 1035000,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 98",
+     "descripcion": "Sistema per aterectomia rotazionale dei vasi periferici.",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 690000,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 99",
+     "descripcion": "Sistema per aterectomia coronarica direzionale.",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 1035000,
+     "cierre": "2027-01-26"
+    },
+    {
+     "numero": "Lote 100",
+     "descripcion": "Sistema per aterectomia direzionale dei vasi periferici.",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 690000,
+     "cierre": "2027-01-26"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 843629-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/843629-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-16"
+  },
+  {
+   "id": "it-ted-844484-2026",
+   "pais": "it",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:844484-2026"
+   ],
+   "titulo": "Avviso di consultazione preliminare di mercato per la fornitura di sistemi per la circolazione extracorporea da destinare alla U.O. di Cardiochirurgia del Presidio Ospedaliero S. Chiara di Trento: Lotto 1, n. 2 Macchine per circolazione extracorporea e Lotto 2, n. 2 scambiatori di calore per circolazione extracorporea), con opzione di ulteriore acquisto nei successivi 24 mesi",
+   "comprador": "AZIENDA SANITARIA UNIVERSITARIA INTEGRATA DEL TRENTINO",
+   "lugar": null,
+   "modalidad": "pmc",
+   "fechaPublicacion": "2026-12-04",
+   "fechaCierre": null,
+   "montoEstimado": null,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/it/notice/-/detail/844484-2026",
+   "renglonesTotal": 2,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Avviso di consultazione preliminare di mercato per la fornitura di sistemi per la circolazione extracorporea da destinare alla U.O. di Cardiochirurgia del Presidio Ospedaliero S. Chiara di Trento: Lotto 1, n. 2 Macchine per circolazione extracorporea",
+     "especialidad": "soporte",
+     "cpv": "33000000",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 2",
+     "descripcion": "Avviso di consultazione preliminare di mercato per la fornitura di sistemi per la circolazione extracorporea da destinare alla U.O. di Cardiochirurgia del Presidio Ospedaliero S. Chiara di Trento: Lotto 2, n. 2 scambiatori di calore per circolazione extracorporea",
+     "especialidad": "soporte",
+     "cpv": "33000000",
+     "valorTotalEstimado": null,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 844484-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/844484-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "plan",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "plan",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-16"
+  },
+  {
+   "id": "it-ted-2616328a-88dc-4663-a4b2-dfa6a9305c8c",
+   "pais": "it",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:858273-2026",
+    "tedproc:2616328a-88dc-4663-a4b2-dfa6a9305c8c"
+   ],
+   "titulo": "Fornitura triennale di Dispositivi medici per Emodinamica suddivisa in 8 lotti",
+   "comprador": "Azienda Ospedaliera Universitaria Policlinico Tor Vergata",
+   "lugar": "Roma",
+   "modalidad": "cn-standard",
+   "fechaPublicacion": "2026-12-10",
+   "fechaCierre": "2027-01-20",
+   "montoEstimado": 2263125,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/it/notice/-/detail/858273-2026",
+   "renglonesTotal": 8,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "CATETERE IVUS MECCANICO",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 663000,
+     "cierre": "2027-01-20"
+    },
+    {
+     "numero": "Lote 4",
+     "descripcion": "DEVICE SPECIALI: SCORING BALLOON",
+     "especialidad": "balon",
+     "cpv": "33190000",
+     "valorTotalEstimado": 70125,
+     "cierre": "2027-01-20"
+    },
+    {
+     "numero": "Lote 5",
+     "descripcion": "DEVICE SPECIALI: CUTTING BALLOON",
+     "especialidad": "balon",
+     "cpv": "33190000",
+     "valorTotalEstimado": 38250,
+     "cierre": "2027-01-20"
+    },
+    {
+     "numero": "Lote 6",
+     "descripcion": "ESTENSIONE DI CATETERE GUIDA CON AMPIO LUME INTERNO",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 38250,
+     "cierre": "2027-01-20"
+    },
+    {
+     "numero": "Lote 7",
+     "descripcion": "TRATTAMENTO PERCUTANEO DI ABLAZIONE DEL SISTEMA SIMPATICO RENALE A RADIOFREQUENZA",
+     "especialidad": "electrofisiologia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 382500,
+     "cierre": "2027-01-20"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 858273-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/858273-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-16"
+  },
+  {
+   "id": "it-ted-a3d62566-29c2-48bd-96eb-91bbf457a69f",
+   "pais": "it",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:862420-2026",
+    "tedproc:a3d62566-29c2-48bd-96eb-91bbf457a69f"
+   ],
+   "titulo": "GARA EUROPEA A PROCEDURA APERTA, AI SENSI DELL’ART. 71 DEL D.LGS. 36/2023, FINALIZZATA ALL’ATTIVAZIONE, DI UN ACCORDO QUADRO PER LA FORNITURA DI N. 2 APPARECCHIATURE PER CIRCOLAZIONE EXTRACORPOREA PER LA SC CARDIOCHIRURGIA DELLA FONDAZIONE IRCCS “CA’ GRANDA – OSPEDALE MAGGIORE POLICLINICO” E N. 1 APPARECCHIATURA PER CIRCOLAZIONE EXTRACORPOREA PER FONDAZIONE IRCCS SAN GERARDO DEI TINTORI DI MONZA",
+   "comprador": "Fondazione IRCCS Ca Granda Ospedale Maggiore Policlinico",
+   "lugar": "Milano",
+   "modalidad": "cn-standard",
+   "fechaPublicacion": "2026-12-11",
+   "fechaCierre": "2027-01-21",
+   "montoEstimado": 6860000,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/it/notice/-/detail/862420-2026",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "GARA EUROPEA A PROCEDURA APERTA, AI SENSI DELL’ART. 71 DEL D.LGS. 36/2023, FINALIZZATA ALL’ATTIVAZIONE, DI UN ACCORDO QUADRO PER LA FORNITURA DI N. 2 APPARECCHIATURE PER CIRCOLAZIONE EXTRACORPOREA PER LA SC CARDIOCHIRURGIA DELLA FONDAZIONE IRCCS “CA’ GRANDA – OSPEDALE MAGGIORE POLICLINICO” E N. 1 APPARECCHIATURA PER CIRCOLAZIONE EXTRACORPOREA PER FONDAZIONE IRCCS SAN GERARDO DEI TINTORI DI MONZA",
+     "especialidad": "soporte",
+     "cpv": "38434540",
+     "valorTotalEstimado": 6860000,
+     "cierre": "2027-01-21"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 862420-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/862420-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-16"
+  },
+  {
+   "id": "it-ted-1bbb2929-35fb-47ea-a611-0cc7a980b379",
+   "pais": "it",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:877581-2026",
+    "tedproc:1bbb2929-35fb-47ea-a611-0cc7a980b379"
+   ],
+   "titulo": "Procedura aperta, finalizzata alla conclusione di accordo quadro, per l’affidamento della fornitura di materiale di consumo per iniettori di mezzo di contrasto da fornire in uso gratuito service full",
+   "comprador": "ASL 4 - TERAMO",
+   "lugar": "Teramo",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-17",
+   "fechaCierre": null,
+   "montoEstimado": 2825430,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/it/notice/-/detail/877581-2026",
+   "renglonesTotal": 4,
+   "renglones": [
+    {
+     "numero": "Lote 4",
+     "descripcion": "Fornitura di materiale di consumo monouso per iniettori da fornire in service per Angiografia Emodinamica",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 848000,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 877581-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/877581-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "BAYER S.p.A.",
+    "BAYER S.p.A.",
+    "BRACCO IMAGING S.P.A.",
+    "INTERMEDIX SRL"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 877581-2026: BAYER S.p.A., BAYER S.p.A., BRACCO IMAGING S.P.A., INTERMEDIX SRL (valor 2.825.430 EUR)",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-16"
+  },
+  {
+   "id": "it-ted-115d3aa4-572e-4888-9e07-00d9972326e8",
+   "pais": "it",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:878179-2026",
+    "tedproc:115d3aa4-572e-4888-9e07-00d9972326e8"
+   ],
+   "titulo": "GARA AIC 5 DISPOSITIVI EMODINAMICA 2026",
+   "comprador": "AZIENDA SANITARIA LOCALE ASTI - ASL AT",
+   "lugar": "ASTI",
+   "modalidad": "cn-standard",
+   "fechaPublicacion": "2026-12-17",
+   "fechaCierre": "2027-01-20",
+   "montoEstimado": 55002220,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/it/notice/-/detail/878179-2026",
+   "renglonesTotal": 63,
+   "renglones": [
+    {
+     "numero": "Lote 2",
+     "descripcion": "Introduttore arterioso di diverso calibro, (French) monouso sterile, con valvola emostatica, sistema di bloccaggio a vite (per pace-maker temporaneo/guida/catetere inserito), anello di ancoraggio, compatibile con guida 0,038 in J, con catetere laterale e rubinetto a tre vie, di lunghezza variabile",
+     "especialidad": "marcapasos",
+     "cpv": "33190000",
+     "valorTotalEstimado": 84000,
+     "cierre": "2027-01-20"
+    },
+    {
+     "numero": "Lote 3",
+     "descripcion": "Introduttore arterioso rivestito in PTFE e con punta tapered e morbida, disponibile in calibri da 5 a 8 French, con valvola emostatica, con anello di ancoraggio e rubinetto a tre vie, compatibile con guida .038 in J, di lunghezza fino a 45 cm, monouso, sterile",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 487200,
+     "cierre": "2027-01-20"
+    },
+    {
+     "numero": "Lote 4",
+     "descripcion": "Introduttore arterioso rivestito in PTFE e con punta tapered e morbida, disponibile in calibri da 5 a 8 French, con valvola emostatica, con anello di ancoraggio e rubinetto a tre vie, compatibile con guida .038 in J, di lunghezza superiore a 45 cm, monouso, sterile",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 295680,
+     "cierre": "2027-01-20"
+    },
+    {
+     "numero": "Lote 5",
+     "descripcion": "Introduttore arterioso armato in materiale metallico rivestito in PTFE e con punta tapered di diverso calibro (French), con valvola emostatica, anello di ancoraggio e rubinetto a tre vie, compatibile con guida .038 in J, di lunghezza inferiore a 45 cm, monouso, sterile",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 55440,
+     "cierre": "2027-01-20"
+    },
+    {
+     "numero": "Lote 6",
+     "descripcion": "Introduttore arterioso con rivestimento in PTFE, punta tapered, calibro fino a 18 F, valvola emostatica, con comprovato utilizzo in procedure di interventistica strutturale, rubinetto a tre vie, compatibile con guida 0.038, disponibile in diverse lunghezze (almeno 45 cm. per misure > 12F), monouso, sterile",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 285600,
+     "cierre": "2027-01-20"
+    },
+    {
+     "numero": "Lote 7",
+     "descripcion": "Introduttore arterioso con copertura idrofilica, punta tapered, dotato di valvola emostatica a gonfiaggio con soluzione salina attraverso una siringa dedicata (compresa nel kit), elevata flessibilità e resistenza al kinking, calibri fino a 26 F, lunghezze fino a 65 cm., monouso, sterile",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 246400,
+     "cierre": "2027-01-20"
+    },
+    {
+     "numero": "Lote 8",
+     "descripcion": "Kit introduttore per accesso femorale, disponibile nelle misure da 4 a 11F e lunghezza 10 e 25cm con punta rastremata e transizione liscia tra guaina e dilatatore. Disponibile con miniguida metallica/doppia punta (dritta e a J) da 0,035” e 0,038”",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 196560,
+     "cierre": "2027-01-20"
+    },
+    {
+     "numero": "Lote 9",
+     "descripcion": "Catetere guida steerable bi-direzioneale, disponibile con curve della porzione distale inferiori a 25mm (in posizione di massimo bending), lume interno fino a 12F, lunghezza fino a 75cm, adatto per procedure intracardiache, in atrio sx e sulla valvola mitralica. Comprensivo di dilatatore dedicato, monouso, sterile",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 344960,
+     "cierre": "2027-01-20"
+    },
+    {
+     "numero": "Lote 20",
+     "descripcion": "Catetere guida sheatless per procedure radiali complesse con minima invasività ed ampio lume interno anche per procedure con doppio stent simultaneo",
+     "especialidad": "stent",
+     "cpv": "33190000",
+     "valorTotalEstimado": 87360,
+     "cierre": "2027-01-20"
+    },
+    {
+     "numero": "Lote 21",
+     "descripcion": "Filo guida con punta diritta ed in J, 0.014” con rivestimento idrofilo, in diversi tipi di flessibilità e supporto ed in differenti lunghezze (almeno fino a 260cm, monouso, sterile",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 618800,
+     "cierre": "2027-01-20"
+    },
+    {
+     "numero": "Lote 22",
+     "descripcion": "Filo guida per angioplastica coronarica 0.014” con anima in nitinolo distale e acciaio prossimale con giunzione diretta tra i materiali; punta atraumatica; disponibilità sia con punta idrofilica non polimerica per vasi calcifici sia con punta idrofobica atraumatica in silicone. Punta core to tip. Coating dello shaft idrofilico per miglior scorrimento nei vasi. Disponibile in diversi gradi di rigi",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 901600,
+     "cierre": "2027-01-20"
+    },
+    {
+     "numero": "Lote 23",
+     "descripcion": "Filo guida per angioplastica coronarica 0.014” dedicato al trattamento di lesioni complesse e occlusioni coronariche croniche. Struttura di punta con doppio coil unito a tip attraverso intreccio di fili guida. Coil esterno idrofilico. Distalità radio-opaca per garantire migliore visibilità. Disponibilità di estensione per utilizzo con microcateteri coronarici",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 896000,
+     "cierre": "2027-01-20"
+    },
+    {
+     "numero": "Lote 24",
+     "descripcion": "Filo guida per angioplastica coronarica 0.014” dedicato al trattamento di lesioni complesse e occlusioni coronariche croniche con particolare capacità di navigazione ed attraversamento dei microcanali presenti nell'occlusione. Punta rastremata a 0.009/0.0010”. Coating polimerico, idrofilico",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 856800,
+     "cierre": "2027-01-20"
+    },
+    {
+     "numero": "Lote 25",
+     "descripcion": "Filo guida 0.014” disponibile in lunghezze 185 e 300 cm, con curva distale preformata ed estremità distale inferiore a 0.004” per puntura da spazio subintimale e rientro in lume coronarico. Disponibilità di estensione per utilizzo con microcatetere",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 40320,
+     "cierre": "2027-01-20"
+    },
+    {
+     "numero": "Lote 26",
+     "descripcion": "Microcatetere con profilo rastremato, diametro esterno pari a 1.7 Fr a livello della punta, shaft distale flessibile, rivestimento con polimero idrofilo sulla porzionale distale per un utilizzo nelle anatomia tortuose, circoli collaterali epicardici e rami settali. Disponibile in lunghezze 130 cm e 150 cm.",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 369600,
+     "cierre": "2027-01-20"
+    },
+    {
+     "numero": "Lote 27",
+     "descripcion": "Microcatetere a basso profilo, tip distale rastremato, rivestimento con polimero idrofilico esterno per un utilizzo nelle anatomie tortuose, vasi calcifici, approccio anterogrado di occlusioni coronariche. Rivestimento in PTFE interno, shaft stainless-steel braided. Disponibile in lunghezze 130 cm e 150 cm.",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 1344000,
+     "cierre": "2027-01-20"
+    },
+    {
+     "numero": "Lote 29",
+     "descripcion": "Catetere a palloncino a basso profilo con forma asimmetrica per preciso posizionamento subintimale lungo l'asse del vaso, compatibile con guida 0.014” dedicato al rientro controllato nel vero lume distale durante intervento di angioplastica per occlusione coronarica cronica. Il sistema deve essere utilizzabile non solo con guida dedicata",
+     "especialidad": "balon",
+     "cpv": "33190000",
+     "valorTotalEstimado": 154000,
+     "cierre": "2027-01-20"
+    },
+    {
+     "numero": "Lote 30",
+     "descripcion": "Microcatetere a basso profilo con punta atraumatica per il superamento di occlusioni coronariche croniche all'interno del vero lume o in alternativa tramite il passaggio controllato subintimale, compatibile con guide 0.014”",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 156800,
+     "cierre": "2027-01-20"
+    },
+    {
+     "numero": "Lote 31",
+     "descripcion": "Sistema di embolizzazione vascolare a rilascio di coil con formazione di aggregati compatibili con il distretto coronarico particolarmente adatte ad emostasi d'emergenza in caso di perforazione coronarica; l'emostasi deve essere ottenibile anche prima della formazione del trombo. Estrema precisione nel rilascio (distacco controllato elettrolitico) e compatibilità con lume interno dei microcateter",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 383040,
+     "cierre": "2027-01-20"
+    },
+    {
+     "numero": "Lote 35",
+     "descripcion": "Sistema monorail coassiale flessibile da introdurre in catetere guida per angioplastica con lume interno ampio per supporto passivo per delivery di palloni/stent in vasi tortuosi o calcifici. Utilizzo per esternalizzazione di guida retrograda nelle procedute di CTO. Compatibilità con cateteri guida 6,7 e 8F",
+     "especialidad": "stent",
+     "cpv": "33190000",
+     "valorTotalEstimado": 372400,
+     "cierre": "2027-01-20"
+    },
+    {
+     "numero": "Lote 41",
+     "descripcion": "Dispositivo percutaneo di chiusura di forame ovale pervio in grado di garantire la chiusura di difetti anche molto ampi; autoespandibile, recuperabile e riposizionabile. Dotato di tutti gli accessori necessari per una corretta scelta della protesi e per un corretto posizionamento, monouso sterile",
+     "especialidad": "oclusor",
+     "cpv": "33190000",
+     "valorTotalEstimado": 1747200,
+     "cierre": "2027-01-20"
+    },
+    {
+     "numero": "Lote 42",
+     "descripcion": "Sistema completo di chiusura del forame ovale pervio, doppio disco con dispositivo a maglie metalliche compatte ricoperte in platino, adatto all'utilizzo in pazienti con allergia/ipersensibilità al nickel, comprensivo di sistema di rilascio a cavo filettato ed introduttore lungo dedicato, compatibilità 8-9 Fr",
+     "especialidad": "oclusor",
+     "cpv": "33190000",
+     "valorTotalEstimado": 1512000,
+     "cierre": "2027-01-20"
+    },
+    {
+     "numero": "Lote 45",
+     "descripcion": "Dispositivo percutaneo per la chiusura transcatetere di leaks paravalvolari mitralici ed aortici, (adatto sia per valvole meccaniche sia per valvole biologiche), autoespandibile, con architettura in nitinolo, riposizionabile, ricatturabile. Disponibile vasta gamma di misure e geometrie. Comprensivo di sistema di rilascio",
+     "especialidad": "tavi",
+     "cpv": "33190000",
+     "valorTotalEstimado": 1176000,
+     "cierre": "2027-01-20"
+    },
+    {
+     "numero": "Lote 48",
+     "descripcion": "Palloni non complianti per valvuloplastica percutanea mitralica, di basso profilo, di differenti diametri e differenti lunghezze con disegno del pallone atto a facilitare il posizionamento transvalvolare, monouso, sterili",
+     "especialidad": "balon",
+     "cpv": "33190000",
+     "valorTotalEstimado": 245000,
+     "cierre": "2027-01-20"
+    },
+    {
+     "numero": "Lote 49",
+     "descripcion": "Pallone non compliante per valvuloplastica aortica caratterizzato da basso profilo compatibili con introduttore femorale di piccolo diametro (massimo 9 Fr per diametri fino a 26mm) al fine di poter eseguire la procedura in pazienti con importante vasculopatia periferica e/o calibri arteriosi femorali ridotti, con vasta gamma di diametri, sterili, monouso",
+     "especialidad": "balon",
+     "cpv": "33190000",
+     "valorTotalEstimado": 809200,
+     "cierre": "2027-01-20"
+    },
+    {
+     "numero": "Lote 51",
+     "descripcion": "Catetere per contropulsazione aortica compatibile con macchine Arrow, diametro da 7.5 french, disponibile in taglie da 34ml a 50ml, comprensivo di adattatore, monouso, sterile",
+     "especialidad": "soporte",
+     "cpv": "33190000",
+     "valorTotalEstimado": 1489600,
+     "cierre": "2027-01-20"
+    },
+    {
+     "numero": "Lote 52",
+     "descripcion": "Sistema di assistenza ventricolare sx completamente percutanea che comporti il solo accesso arterioso e sia in grado di garantire fino a 2 l/min di portata cardiaca, dotato di tutti gli accessori necessari per un corretto impianto ed un corretto funzionamento, monouso, sterile",
+     "especialidad": "soporte",
+     "cpv": "33190000",
+     "valorTotalEstimado": 3696000,
+     "cierre": "2027-01-20"
+    },
+    {
+     "numero": "Lote 53",
+     "descripcion": "Sistema di assistenza ventricolare sx completamente percutanea che comporti il solo accesso arterioso e sia in grado di garantire oltre 2 l/min di portata cardiaca, dotato di tutti gli accessori necessari per un corretto impianto ed un corretto funzionamento, monouso, sterile",
+     "especialidad": "soporte",
+     "cpv": "33190000",
+     "valorTotalEstimado": 5390000,
+     "cierre": "2027-01-20"
+    },
+    {
+     "numero": "Lote 55",
+     "descripcion": "Sistema percutaneo transcatetere per il trattamento dell'insufficienza tricuspidalica severa sintomatica costituito da due stent valvolati autoespandibili da posizionare in vena cava superiore ed inferiore. Architettura in nitinol. Valvola in pericardio bovino. Disponibile in diverse misure. Comprensivo di sistema di rilascio e di tutti gli accessori necessari",
+     "especialidad": "stent",
+     "cpv": "33190000",
+     "valorTotalEstimado": 2100000,
+     "cierre": "2027-01-20"
+    },
+    {
+     "numero": "Lote 56",
+     "descripcion": "Sistema percutaneo transcatetere dedicato al trattamento dell'insufficienza mitralica severa con tecnica “edge to edge” (TEER). Comprensivo di tutti gli accessori necessari. Monouso, sterile",
+     "especialidad": "mitral",
+     "cpv": "33190000",
+     "valorTotalEstimado": 6160000,
+     "cierre": "2027-01-20"
+    },
+    {
+     "numero": "Lote 57",
+     "descripcion": "Sistema automatico AI-assisted per la valutazione funzionale della stenosi coronarica e del microcircolo tramite singola proiezione angiografica, che non necessiti l’uso di fili guida intracoronarici o di farmaci vasodilatatori",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 840000,
+     "cierre": "2027-01-20"
+    },
+    {
+     "numero": "Lote 58",
+     "descripcion": "Sistema per aterectomia coronarica laser composto da catetere e generatore dedicato (soggetto a canone di noleggio annuale) adatto per il trattamento di lesioni coronariche complesse, utilizzabile con qualsiasi filoguida da 0,014\", con potenza di erogazione selezionabile dall'operatore, in grado di asportare e modificare la placca di più morfologie, approvato per ampia gamma di indicazioni coron",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 1120000,
+     "cierre": "2027-01-20"
+    },
+    {
+     "numero": "Lote 63",
+     "descripcion": "Sistema di litotrissia intravascolare coronarico/periferico indicato in pazienti che presentano stenosi coronariche non trattabili con sistemi di aterectomia rotazionale/orbitale caratterizzato da rilascio di energia meccanica pulsatile attraverso un catetere a palloncino di diverse misure",
+     "especialidad": "balon",
+     "cpv": "33190000",
+     "valorTotalEstimado": 1243200,
+     "cierre": "2027-01-20"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 878179-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/878179-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-16"
+  },
+  {
+   "id": "it-ted-14f48265-495e-4822-b04c-b25b41ca9afd",
+   "pais": "it",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:878479-2026",
+    "tedproc:14f48265-495e-4822-b04c-b25b41ca9afd"
+   ],
+   "titulo": "FORNITURA DI DEVICE PER RADIOLOGIA INTERVENTISTICA VASCOLARE ED EXTRAVASCOLARE, PER INTERVENTISTICA ENDOVASCOLARE, PER NEURORADIOLOGIA INTERVENTISTICA VASCOLARE E SPINALE E PER CHIRURGIA VASCOLARE",
+   "comprador": "ASL Viterbo",
+   "lugar": "Viterbo",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-17",
+   "fechaCierre": null,
+   "montoEstimado": 50047805.84,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/it/notice/-/detail/878479-2026",
+   "renglonesTotal": 174,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "INTRODUTTORI VASCOLARI IDROFILI",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 671000,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 2",
+     "descripcion": "INTRODUTTORI VASCOLARI PER ACCESSO FEMORALE CONTROLATERALE",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 118950,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 3",
+     "descripcion": "INTRODUTTORI VASCOLARI PER ACCESSO FEMORALE CONTROLATERALE",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 137250,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 4",
+     "descripcion": "INTRODUTTORI VASCOLARI GRANDI DIAMETRI",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 265350,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 6",
+     "descripcion": "INTRODUTTORE VASCOLARE PER ENDOPROTESI",
+     "especialidad": "endoprotesis",
+     "cpv": "33190000",
+     "valorTotalEstimado": 219600,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 57",
+     "descripcion": "Catetere a palloncino per litotrissia ad ultrasuoni endovascolare",
+     "especialidad": "balon",
+     "cpv": "33190000",
+     "valorTotalEstimado": 427000,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 63",
+     "descripcion": "ENDOPROTESI AORTICHE ADDOMINALI MODULARI SOTTORENALI",
+     "especialidad": "endoprotesis",
+     "cpv": "33190000",
+     "valorTotalEstimado": 1982500,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 64",
+     "descripcion": "ENDOPROTESI AORTICA ADDOMINALE CONFORMABILE",
+     "especialidad": "endoprotesis",
+     "cpv": "33190000",
+     "valorTotalEstimado": 427000,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 65",
+     "descripcion": "ENDOPROTESI AORTA ADDOMINALE",
+     "especialidad": "endoprotesis",
+     "cpv": "33190000",
+     "valorTotalEstimado": 1708000,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 66",
+     "descripcion": "ENDOPROTESI AORTICHE ADDOMINALI MODULARI A BASSO PROFILO",
+     "especialidad": "endoprotesis",
+     "cpv": "33190000",
+     "valorTotalEstimado": 793000,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 67",
+     "descripcion": "ENDOPROTESI AORTICHE ADDOMINALI MODULARI SOPRARENALI CON STENT IN NITINOLO",
+     "especialidad": "endoprotesis",
+     "cpv": "33190000",
+     "valorTotalEstimado": 854000,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 68",
+     "descripcion": "ENDOPROTESI AORTA ADDOMINALE",
+     "especialidad": "endoprotesis",
+     "cpv": "33190000",
+     "valorTotalEstimado": 427000,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 69",
+     "descripcion": "ENDOPROTESI PER ANEURISMA ARTERIA ILIACA",
+     "especialidad": "endoprotesis",
+     "cpv": "33190000",
+     "valorTotalEstimado": 1006500,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 70",
+     "descripcion": "ENDOPROTESI AORTICHE TORACICHE CONFORMABILI",
+     "especialidad": "endoprotesis",
+     "cpv": "33190000",
+     "valorTotalEstimado": 561200,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 75",
+     "descripcion": "ENDOPROTESI AORTICHE TORACICHE E TORACO-ADDOMINALI CON STENT IN ACCIAIO/NITINOL",
+     "especialidad": "endoprotesis",
+     "cpv": "33190000",
+     "valorTotalEstimado": 683200,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 77",
+     "descripcion": "ENDOPROTESI PER IL TRATTAMENTO DELL’ARCO AORTICO/AORTA TORACICA DISCENDENTE CON BRANCH PER LA SUCCLAVIA",
+     "especialidad": "endoprotesis",
+     "cpv": "33190000",
+     "valorTotalEstimado": 439200,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 78",
+     "descripcion": "SISTEMA PER FISSAGGIO DI ENDOPROTESI AORTICHE",
+     "especialidad": "endoprotesis",
+     "cpv": "33190000",
+     "valorTotalEstimado": 213500,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 105",
+     "descripcion": "SISTEMA PER ABLAZIONE A MICROONDE",
+     "especialidad": "electrofisiologia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 76250,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 106",
+     "descripcion": "SISTEMA PER TERMOABLAZIONE A RADIOFREQUENZA",
+     "especialidad": "electrofisiologia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 61000,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 107",
+     "descripcion": "AGO ELETTRODO A RADIOFREQUENZA PER ABLAZIONE TIROIDE E TESSUTO OSSEO",
+     "especialidad": "electrofisiologia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 183000,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 120",
+     "descripcion": "INTRODUTTORI RADIALI PER PROCEDURE NEUROVASCOLARI",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 152500,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 198",
+     "descripcion": "PROTESI VASCOLARI RETTE CORTE",
+     "especialidad": "valvula_quirurgica",
+     "cpv": "33190000",
+     "valorTotalEstimado": 7320,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 199",
+     "descripcion": "PROTESI VASCOLARI RETTE LUNGHE",
+     "especialidad": "valvula_quirurgica",
+     "cpv": "33190000",
+     "valorTotalEstimado": 14640,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 200",
+     "descripcion": "PROTESI VASCOLARI BIFORCATE",
+     "especialidad": "valvula_quirurgica",
+     "cpv": "33190000",
+     "valorTotalEstimado": 24400,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 205",
+     "descripcion": "PROTESI VASCOLARI IN e-PTFE PER DIALISI",
+     "especialidad": "valvula_quirurgica",
+     "cpv": "33190000",
+     "valorTotalEstimado": 59475,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 208",
+     "descripcion": "Protesi vascolari rette in Dacron Knitted",
+     "especialidad": "valvula_quirurgica",
+     "cpv": "33190000",
+     "valorTotalEstimado": 61000,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 209",
+     "descripcion": "Protesi vascolari biforcata in Dacron Knitted",
+     "especialidad": "valvula_quirurgica",
+     "cpv": "33190000",
+     "valorTotalEstimado": 61000,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 878479-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/878479-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "ab medica spa",
+    "H.D. HEALTH DEFENCE S.r.l.",
+    "KASTER S.R.L.",
+    "COOK ITALIA SRL",
+    "MICROVENTION ITALIA S.R.L.",
+    "TECNOSTIM",
+    "COOK ITALIA SRL",
+    "B.BRAUN MILANO SPA",
+    "ASSUT EUROPE SPA",
+    "ab medica spa",
+    "TECNOSTIM",
+    "GADA ITALIA S.P.A.",
+    "TECNOSTIM",
+    "TMD TALENT MEDICAL DEVICES SRL",
+    "M.V.S. S.r.l.",
+    "TECNOSTIM",
+    "Betamed",
+    "TECNOSTIM",
+    "TECNOSTIM",
+    "JOHNSON & JOHNSON MEDICAL SPA",
+    "KASTER S.R.L.",
+    "MICROVENTION ITALIA S.R.L.",
+    "ENDOVASCULAR SERVICE",
+    "BALT ITALY",
+    "BALT ITALY",
+    "ab medica spa",
+    "ALSE MEDICA",
+    "TECNOSTIM",
+    "KASTER S.R.L.",
+    "TMD TALENT MEDICAL DEVICES SRL",
+    "Abbott Medical Italia S.r.l.",
+    "TMD TALENT MEDICAL DEVICES SRL",
+    "KASTER S.R.L.",
+    "ab medica spa",
+    "BALT ITALY",
+    "COOK ITALIA SRL",
+    "Cordis Italy srl",
+    "MICROVENTION ITALIA S.R.L.",
+    "TECNOSTIM",
+    "KARDIA Srl",
+    "TECNOSTIM",
+    "GADA ITALIA S.P.A.",
+    "HD Hospital Device S.r.l.",
+    "H.D. HEALTH DEFENCE S.r.l.",
+    "ALSE MEDICA",
+    "Abbott Medical Italia S.r.l.",
+    "ESSEDUE GROUP S.R.L.",
+    "KASTER S.R.L.",
+    "H.D. HEALTH DEFENCE S.r.l.",
+    "TECNOSTIM",
+    "VIOLATECH SRL",
+    "M.V.S. S.r.l.",
+    "TMD TALENT MEDICAL DEVICES SRL",
+    "COOK ITALIA SRL",
+    "KASTER S.R.L.",
+    "JOHNSON & JOHNSON MEDICAL SPA",
+    "KASTER S.R.L.",
+    "KASTER S.R.L.",
+    "MICROVENTION ITALIA S.R.L.",
+    "H.D. HEALTH DEFENCE S.r.l.",
+    "BALT ITALY",
+    "KASTER S.R.L.",
+    "H.D. HEALTH DEFENCE S.r.l.",
+    "Serom Medical Technology Srl",
+    "Cordis Italy srl",
+    "TMD TALENT MEDICAL DEVICES SRL",
+    "ab medica spa",
+    "TMD TALENT MEDICAL DEVICES SRL",
+    "H.S. SRL",
+    "ENDOVASCULAR SERVICE",
+    "Cordis Italy srl",
+    "ENDOVASCULAR SERVICE",
+    "VIOLATECH SRL",
+    "KASTER S.R.L.",
+    "KASTER S.R.L.",
+    "H.S. HOSPITAL SERVICE",
+    "MEDTRONIC ITALIA SPA",
+    "KASTER S.R.L.",
+    "M.V.S. S.r.l.",
+    "BALT ITALY",
+    "MEDTRONIC ITALIA SPA",
+    "KASTER S.R.L.",
+    "TECNOSTIM",
+    "H.D. HEALTH DEFENCE S.r.l.",
+    "KASTER S.R.L.",
+    "ALSE MEDICA",
+    "ab medica spa",
+    "KASTER S.R.L.",
+    "GADA ITALIA S.P.A.",
+    "TECNOSTIM",
+    "KASTER S.R.L.",
+    "TMD TALENT MEDICAL DEVICES SRL",
+    "ENDOVASCULAR SERVICE",
+    "TECNOSTIM",
+    "KASTER S.R.L.",
+    "TECNOSTIM",
+    "TECNOSTIM",
+    "KASTER S.R.L.",
+    "MEDTRONIC ITALIA SPA",
+    "A.D. MEDICAL",
+    "MICROVENTION ITALIA S.R.L.",
+    "JOHNSON & JOHNSON MEDICAL SPA",
+    "MEDTRONIC ITALIA SPA",
+    "KASTER S.R.L.",
+    "BALT ITALY",
+    "M.V.S. S.r.l.",
+    "JOHNSON & JOHNSON MEDICAL SPA",
+    "COOK ITALIA SRL",
+    "Cordis Italy srl",
+    "KASTER S.R.L.",
+    "GADA ITALIA S.P.A.",
+    "VIOLATECH SRL",
+    "KASTER S.R.L.",
+    "GADA ITALIA S.P.A.",
+    "KASTER S.R.L.",
+    "TECNOSTIM",
+    "M.V.S. S.r.l.",
+    "NEOVASC",
+    "Cordis Italy srl",
+    "BECTON DICKINSON ITALIA",
+    "Abbott Medical Italia S.r.l.",
+    "JOHNSON & JOHNSON MEDICAL SPA",
+    "M.V.S. S.r.l.",
+    "KASTER S.R.L.",
+    "GADA ITALIA S.P.A.",
+    "Bioquantek",
+    "MICROVENTION ITALIA S.R.L.",
+    "MEDTRONIC ITALIA SPA",
+    "M.V.S. S.r.l.",
+    "ab medica spa",
+    "ASSUT EUROPE SPA",
+    "KASTER S.R.L.",
+    "ab medica spa",
+    "TECNOSTIM",
+    "KASTER S.R.L.",
+    "TMD TALENT MEDICAL DEVICES SRL",
+    "KASTER S.R.L.",
+    "TMD TALENT MEDICAL DEVICES SRL",
+    "VIOLATECH SRL",
+    "M.V.S. S.r.l.",
+    "ab medica spa",
+    "MED-ITALIA BIOMEDICA S.r.l.",
+    "GADA ITALIA S.P.A.",
+    "ab medica spa",
+    "TMD TALENT MEDICAL DEVICES SRL",
+    "MICROVENTION ITALIA S.R.L.",
+    "JOHNSON & JOHNSON MEDICAL SPA",
+    "Bioquantek",
+    "TECNOSTIM",
+    "MEDTRONIC ITALIA SPA",
+    "MEDTRONIC ITALIA SPA",
+    "KASTER S.R.L.",
+    "HIGH TECH SCREW SRL UNIPERSONALE",
+    "ALSE MEDICA",
+    "LEMAITRE VASCULAR SRL",
+    "ab medica spa",
+    "KASTER S.R.L.",
+    "GADA ITALIA S.P.A.",
+    "TMD TALENT MEDICAL DEVICES SRL",
+    "BECTON DICKINSON ITALIA",
+    "VIOLATECH SRL",
+    "A.D. MEDICAL",
+    "VIOLATECH SRL",
+    "M.V.S. S.r.l.",
+    "ab medica spa",
+    "ab medica spa",
+    "COOK ITALIA SRL",
+    "M.V.S. S.r.l.",
+    "KASTER S.R.L.",
+    "KASTER S.R.L.",
+    "GADA ITALIA S.P.A.",
+    "GADA ITALIA S.P.A.",
+    "GADA ITALIA S.P.A.",
+    "M.V.S. S.r.l.",
+    "Bioquantek",
+    "Abbott Medical Italia S.r.l.",
+    "VIOLATECH SRL",
+    "GADA ITALIA S.P.A.",
+    "BECTON DICKINSON ITALIA",
+    "BECTON DICKINSON ITALIA",
+    "TMD TALENT MEDICAL DEVICES SRL",
+    "TECNOSTIM",
+    "M.V.S. S.r.l.",
+    "MEDLINE INTERNATIONAL ITALY SRL UNIP.",
+    "KASTER S.R.L.",
+    "H.S. HOSPITAL SERVICE",
+    "H.D. HEALTH DEFENCE S.r.l.",
+    "KASTER S.R.L.",
+    "Cordis Italy srl",
+    "GADA ITALIA S.P.A.",
+    "ENDOVASCULAR SERVICE",
+    "MICROVENTION ITALIA S.R.L.",
+    "JOHNSON & JOHNSON MEDICAL SPA",
+    "Cardiovascular Devices Srl",
+    "BALT ITALY",
+    "LEMAITRE VASCULAR SRL",
+    "ALSE MEDICA",
+    "GADA ITALIA S.P.A.",
+    "TMD TALENT MEDICAL DEVICES SRL",
+    "ab medica spa",
+    "BALT ITALY",
+    "TMD TALENT MEDICAL DEVICES SRL",
+    "ENDOVASCULAR SERVICE",
+    "VIOLATECH SRL",
+    "VIOLATECH SRL",
+    "Betamed",
+    "GADA ITALIA S.P.A.",
+    "BIOPSYBELL",
+    "TECNOSTIM",
+    "MEDTRONIC ITALIA SPA",
+    "KASTER S.R.L.",
+    "MEDTRONIC ITALIA SPA",
+    "TECNOSTIM",
+    "KASTER S.R.L.",
+    "BIOPSYBELL",
+    "Serom Medical Technology Srl",
+    "ALSE MEDICA",
+    "COOK ITALIA SRL",
+    "KASTER S.R.L.",
+    "BECTON DICKINSON ITALIA",
+    "H.S. SRL",
+    "VIOLATECH SRL",
+    "KASTER S.R.L.",
+    "TECNOSTIM",
+    "VIOLATECH SRL",
+    "M.V.S. S.r.l.",
+    "B.BRAUN MILANO SPA",
+    "BIOPSYBELL",
+    "KASTER S.R.L.",
+    "KASTER S.R.L.",
+    "TECNOSTIM",
+    "MEDTRONIC ITALIA SPA",
+    "JOHNSON & JOHNSON MEDICAL SPA",
+    "BALT ITALY",
+    "JOHNSON & JOHNSON MEDICAL SPA",
+    "M.V.S. S.r.l.",
+    "Cordis Italy srl",
+    "JOHNSON & JOHNSON MEDICAL SPA",
+    "Serom Medical Technology Srl",
+    "ALSE MEDICA",
+    "TMD TALENT MEDICAL DEVICES SRL",
+    "KASTER S.R.L.",
+    "TMD TALENT MEDICAL DEVICES SRL",
+    "BECTON DICKINSON ITALIA",
+    "KASTER S.R.L.",
+    "VIOLATECH SRL",
+    "M.V.S. S.r.l.",
+    "H.D. HEALTH DEFENCE S.r.l.",
+    "ab medica spa",
+    "B.BRAUN MILANO SPA"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 878479-2026: ab medica spa, H.D. HEALTH DEFENCE S.r.l., KASTER S.R.L., COOK ITALIA SRL, MICROVENTION ITALIA S.R.L., TECNOSTIM (valor 20.854.544,34 EUR)",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-16"
+  }
+ ]
+}
