@@ -44,3 +44,34 @@ En licitaciones cardiovasculares el título suele ser genérico ("Adquisición d
 - Perú y Colombia ya no están en la app (versión 2.5.2). Desde ahora NO actualices noticias-pe.json, noticias-co.json, adjudicaciones-pe/co ni predicciones-pe/co. No los borres: quedan como están por si vuelven.
 - Oncología (medicamentos oncológicos, radioterapia, aceleradores lineales, quimioterapia) se ocultó en la app hasta que haya clientes interesados. NO cargues noticias, licitaciones ni adjudicaciones nuevas de oncología en ningún país. Lo ya cargado no se borra.
 - Si una licitación mezcla renglones de oncología con otros rubros, cargá solo los renglones que no son de oncología.
+
+## Fuentes de licitaciones de Argentina (agregado 16/12/2026 a pedido de Pablo)
+
+En CADA corrida, para Argentina (noticias.json), revisá además estas fuentes buscando licitaciones y compras de salud (hospitales, ministerios de salud, obras sociales provinciales), con prioridad cardiovascular. Usá WebFetch; si un portal no carga, pide login o no tiene buscador público, buscá con WebSearch "licitación <provincia> hospital <rubro>" limitado a su dominio y seguí con la siguiente fuente. No repitas avisos ya cargados (buscá el número de expediente o proceso en noticias.json).
+
+| Fuente | Cobertura | URL |
+|---|---|---|
+| COMPR.AR | Nación (y provincias adheridas: Mendoza, Río Negro, Catamarca) | https://comprar.gob.ar/ |
+| Boletín Oficial nacional, 3.ª sección | Nación | https://www.boletinoficial.gob.ar/seccion/tercera |
+| PBAC | Provincia de Buenos Aires | https://pbac.cgp.gba.gov.ar/ |
+| BAC | CABA | https://www.buenosairescompras.gob.ar/ |
+| Santa Fe Compras | Santa Fe | https://www.santafe.gov.ar/gestionesdecompras/ |
+| Boletín Oficial Santa Fe | Santa Fe | https://www.santafe.gov.ar/boletinoficial/ |
+| Córdoba Compras | Córdoba | https://webecommerce.cba.gov.ar/ |
+| Mendoza Compras | Mendoza | https://www.mendoza.gov.ar/ (sección compras) |
+| San Luis Compras | San Luis | https://compras.sanluis.gov.ar/ |
+| Salta Compra | Salta | https://compras.salta.gov.ar/ |
+| CO.DI.NEU | Neuquén | https://www.neuquen.gov.ar/ (sección compras / contrataciones) |
+| Tucumán Compras | Tucumán | https://compras.tucuman.gov.ar/ |
+| Entre Ríos Compras | Entre Ríos | https://www.entrerios.gov.ar/ (sección compras) |
+| Compras Públicas San Juan | San Juan | https://www.sanjuan.gob.ar/ (sección compras) |
+| Compras Gobierno Chaco | Chaco | https://chaco.gov.ar/ (sección compras) |
+| Corrientes | Corrientes | https://www.corrientes.gob.ar/ (sección compras / licitaciones) |
+| Licitaciones Chubut | Chubut | https://www.chubut.gov.ar/ (sección licitaciones) |
+| Compras Tierra del Fuego | Tierra del Fuego | https://www.tierradelfuego.gob.ar/ (sección compras) |
+| Contrataciones Santa Cruz | Santa Cruz | https://www.santacruz.gob.ar/ (sección contrataciones) |
+
+- Varias URLs son la página general del gobierno: la primera vez que entres, buscá dentro del sitio la sección de compras o licitaciones y anotá la dirección exacta en este archivo (reemplazá la de la tabla) para las próximas corridas.
+- Si una dirección no existe o no corresponde a compras del gobierno, anotalo en este archivo con la fecha y dejá de consultarla, así Pablo puede corregirla.
+- En "fuente" de cada noticia poné el nombre del portal de esta tabla y la URL del aviso concreto (no la portada).
+- Aplicá la lectura de anexos técnicos de arriba también a estas licitaciones.
