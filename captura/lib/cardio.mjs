@@ -27,17 +27,20 @@ export const ESPECIALIDADES = [
 ];
 
 // Productos que comparten palabras pero NO son cardiovasculares.
-const EXCLUIR = /artroplast|quadril|joelho|cadera|rodilla|ginocchio|\banca\b|femur|tibia\b|ombro|hombro|spalla|uretral|uretera|uretrale|uteretal|ureteral|esofag|acalasia|uterin|nelaton|intracran|cerebral|neuroradio|retriever|retriver|coiling|\bcoils?\b|ginecol|ostetr|post-?partum|colecist|hemodialis|dialis|terapia renal|venoso central|cateter central|cvc\b|picc\b|cateter venoso|venoclise|vesical|uretral|foley|urolog|ureter|nefrostom|biliar|endoscop|gastr|traque|aspiracao|aspiracion|aspirazione|oxigenoterap|nasal|ortoped|ortopet|traumat|coluna|columna|odont|dental|oftalm|intraocular|mamar|maxilo|craneo|cranio|neuro|ventriculoperitoneal|derivacao|cateter epidural|epidural|perifer\w* venos|venosa perifer|jelco|scalp|seringa|jeringa|siringa|equipo (de )?soro|insulina/;
+// Nunca cardiovascular, aunque diga "femoral" o "vascular" (prótesis de cadera, rodilla, columna, odontología, ojos).
+const DURO = /artroplast|quadril|joelho|cadera|rodilla|ginocchio|\banca\b|ombro|hombro|spalla|coluna|columna|vertebr|odont|dental|oftalm|intraocular|osteossint|osteosint|osteosint/;
+const EXCLUIR = /monitor\w*[^.;]{0,25}hemodinam|monitoriza\w*[^.;]{0,25}hemodinam|parametros hemodinam|debito cardiac|gasto cardiac|sinais vitais|signos vitales|multiparamet|anestes|artroplast|quadril|joelho|cadera|rodilla|ginocchio|\banca\b|femur|tibia\b|ombro|hombro|spalla|uretral|uretera|uretrale|uteretal|ureteral|esofag|acalasia|uterin|nelaton|intracran|cerebral|neuroradio|retriever|retriver|coiling|\bcoils?\b|ginecol|ostetr|post-?partum|colecist|hemodialis|dialis|terapia renal|venoso central|cateter central|cvc\b|picc\b|cateter venoso|venoclise|vesical|uretral|foley|urolog|ureter|nefrostom|biliar|endoscop|gastr|traque|aspiracao|aspiracion|aspirazione|oxigenoterap|nasal|ortoped|ortopet|traumat|coluna|columna|odont|dental|oftalm|intraocular|mamar|maxilo|craneo|cranio|neuro|ventriculoperitoneal|derivacao|cateter epidural|epidural|perifer\w* venos|venosa perifer|jelco|scalp|seringa|jeringa|siringa|equipo (de )?soro|insulina/;
 
 // Para "stent" y "balón" hay usos no cardiovasculares (biliar, ureteral, esofágico...).
 // Contexto del proceso (título general): si es de otra especialidad, el renglón tiene que decir explícitamente algo cardiovascular.
-const OTRA_AREA = /ortop|artroplast|quadril|joelho|cadera|rodilla|limpeza|limpieza|higien|lixo|escritorio|alimentic|generos aliment|urologendoscop|oftalm|oculist|ginecol|ostetr|gastroenter|digestiv|neuroradiol|neurochir|neurocir|otorin|odont|ortoped|dermat|pneumolog|broncoscop|fisioterap|riabilit|rehabilit/;
+const OTRA_AREA = /anestes|ortop|artroplast|quadril|joelho|cadera|rodilla|limpeza|limpieza|higien|lixo|escritorio|alimentic|generos aliment|urologendoscop|oftalm|oculist|ginecol|ostetr|gastroenter|digestiv|neuroradiol|neurochir|neurocir|otorin|odont|ortoped|dermat|pneumolog|broncoscop|fisioterap|riabilit|rehabilit/;
 const EXPLICITO = /coronar|cardi|aort|valv|arteri|femoral|iliac|poplit|tibial|vascol|vascular|hemodinam|emodinam|tavi|tavr|marcapas|pacemaker|desfibril|defibril|ablac|ablaz/;
 
 export function clasificarRenglon(texto, contexto = '') {
   const t = normalizar(texto);
   if (!t) return null;
   if (contexto && OTRA_AREA.test(normalizar(contexto)) && !EXPLICITO.test(t)) return null;
+  if (DURO.test(t)) return null;
   if (EXCLUIR.test(t)) {
     // Solo dejamos pasar si dice explícitamente coronario/cardíaco/vascular.
     if (!/coronar|cardi|vascular|vascol|aort|valv|arteri|femoral|iliac|poplit/.test(t)) return null;

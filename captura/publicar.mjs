@@ -1,0 +1,194 @@
+// Convierte lo capturado (captura/datos/procesos-XX.json) en noticias y adjudicaciones de la app,
+// sin usar IA: textos armados con plantillas en español + inglés. Así la tarea diaria de Claude
+// no tiene que buscar ni escribir estas licitaciones (ahorro de tokens).
+// Uso: node captura/publicar.mjs [--dias 21]
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { nombreEspecialidad } from './lib/cardio.mjs';
+
+const RAIZ = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
+const DATOS = path.join(RAIZ, 'captura', 'datos');
+const ARCH = { br: ['noticias-br.json', 'adjudicaciones-br.json'], it: ['noticias-it.json', 'adjudicaciones-it.json'], es: ['noticias-es.json', 'adjudicaciones-es.json'] };
+const PAIS_ES = { br: 'Brasil', it: 'Italia', es: 'España' };
+const ESP_EN = { tavi: 'TAVI', mitral: 'mitral interventions', tricuspide: 'tricuspid interventions', soporte: 'circulatory support', electrofisiologia: 'electrophysiology', cdi: 'defibrillators / CRT-D', marcapasos: 'pacemakers / CRT-P', valvula_quirurgica: 'cardiac surgery', endoprotesis: 'endografts / aorta', oclusor: 'occluders', stent: 'stents', balon: 'balloons', hemodinamia: 'cath lab supplies' };
+const ETAPA_ES = { nueva: 'licita', modificacion: 'modifica la licitación de', plan: 'anuncia la compra de', adjudicacion: 'adjudica', orden_compra: 'firma acta/contrato de', prorroga: 'prorroga el contrato de' };
+const ETAPA_EN = { nueva: 'tenders', modificacion: 'amends its tender for', plan: 'announces a future purchase of', adjudicacion: 'awards', orden_compra: 'signs a price-registration/contract for', prorroga: 'extends the contract for' };
+
+const args = process.argv.slice(2);
+const DIAS = Number(args.includes('--dias') ? args[args.indexOf('--dias') + 1] : 21);
+const hoy = new Date().toISOString().slice(0, 10);
+const desde = new Date(Date.now() - DIAS * 86400000).toISOString().slice(0, 10);
+
+const leer = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
+const escribir = (f, d) => fs.writeFileSync(f, JSON.stringify(d, null, 1) + '\n');
+const moneda = (v, m) => (v == null || !Number(v) ? null : m === 'EUR' ? `${Number(v).toLocaleString('es-ES', { maximumFractionDigits: 0 })} €` : `R$ ${Number(v).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`);
+const fechaDMA = (iso) => (iso ? `${+iso.slice(8, 10)}/${+iso.slice(5, 7)}/${iso.slice(0, 4)}` : '');
+const corto = (t, n = 90) => (t.length > n ? t.slice(0, n - 1).trim() + '…' : t);
+const listaEsp = (ids, en) => {
+  const u = [...new Set(ids)].map((e) => (en ? ESP_EN[e] || e : nombreEspecialidad(e).replace(/^([A-ZÁÉÍÓÚ])(?=[a-záéíóú])/, (c) => c.toLowerCase())));
+  return u.length > 3 ? u.slice(0, 3).join(', ') + (en ? ' and more' : ' y más') : u.join(', ');
+};
+// Corrige texto con doble codificación (UTF-8 leído como Windows-1252), por ejemplo "SAÃšDE".
+const CP1252 = { 0x20ac: 0x80, 0x201a: 0x82, 0x192: 0x83, 0x201e: 0x84, 0x2026: 0x85, 0x2020: 0x86, 0x2021: 0x87, 0x2c6: 0x88, 0x2030: 0x89, 0x160: 0x8a, 0x2039: 0x8b, 0x152: 0x8c, 0x17d: 0x8e, 0x2018: 0x91, 0x2019: 0x92, 0x201c: 0x93, 0x201d: 0x94, 0x2022: 0x95, 0x2013: 0x96, 0x2014: 0x97, 0x2dc: 0x98, 0x2122: 0x99, 0x161: 0x9a, 0x203a: 0x9b, 0x153: 0x9c, 0x17e: 0x9e, 0x178: 0x9f };
+const arreglar = (t) => {
+  if (!t || !/Ã|Â/.test(t)) return t;
+  const bytes = [];
+  for (const ch of t) {
+    const c = ch.codePointAt(0);
+    if (c < 0x100) bytes.push(c);
+    else if (CP1252[c]) bytes.push(CP1252[c]);
+    else return t;
+  }
+  const r = Buffer.from(bytes).toString('utf8');
+  return r.includes('\ufffd') ? t : r;
+};
+
+function noticiaDe(p) {
+  const futuras = p.fechaCierre && p.fechaCierre.slice(0, 10) >= hoy;
+  const esps = p.renglones.map((r) => r.especialidad);
+  const n = p.renglones.length;
+  const parte = p.renglonesTotal > n ? ` (${n} de ${p.renglonesTotal} renglones son cardiovasculares)` : ` (${n} ${n === 1 ? 'renglón' : 'renglones'})`;
+  const parteEn = p.renglonesTotal > n ? ` (${n} of ${p.renglonesTotal} items are cardiovascular)` : ` (${n} ${n === 1 ? 'item' : 'items'})`;
+  const fuenteNombre = p.fuentes.includes('TED') ? `TED (Diario Oficial de la UE) – ${p.claves.find((c) => c.startsWith('ted:'))?.slice(4) || ''}` : `PNCP (Portal Nacional de Contratações Públicas) – ${p.claves.find((c) => c.startsWith('pncp:'))?.slice(5) || ''}`;
+  const cierre = futuras ? ` Cierre de ofertas: ${fechaDMA(p.fechaCierre.slice(0, 10))}${p.fechaCierre.length > 10 ? ' ' + p.fechaCierre.slice(11, 16) : ''}.` : '';
+  const cierreEn = futuras ? ` Bid deadline: ${fechaDMA(p.fechaCierre.slice(0, 10))}${p.fechaCierre.length > 10 ? ' ' + p.fechaCierre.slice(11, 16) : ''}.` : '';
+  p.comprador = arreglar(p.comprador);
+  p.titulo = arreglar(p.titulo);
+  const sumaCardio = p.renglones.reduce((s, r) => s + (Number(r.valorTotalEstimado) || 0), 0);
+  const monto = moneda(p.renglonesTotal > n ? sumaCardio || null : p.montoEstimado, p.moneda);
+  if (p.renglonesTotal > n) p.ganadores = [];
+  const gan = p.ganadores?.length ? ` Adjudicatarios: ${p.ganadores.slice(0, 8).join(', ')}.` : '';
+  const ganEn = p.ganadores?.length ? ` Awarded to: ${p.ganadores.slice(0, 8).join(', ')}.` : '';
+  const licitaciones = p.renglones.slice(0, 60).map((r) => {
+    const l = {
+      numero: `${r.numero} (${p.fuentes.includes('TED') ? 'TED ' + (p.claves.find((c) => c.startsWith('ted:'))?.slice(4) || '') : 'PNCP ' + (p.claves.find((c) => c.startsWith('pncp:'))?.slice(5) || '')})`,
+      objeto: corto(r.descripcion, 220),
+      rubro: 'cardiovascular',
+      trad: { en: { objeto: corto(r.descripcion, 220) } },
+    };
+    const ap = (r.cierre || p.fechaCierre || '').slice(0, 10);
+    if (ap && ap >= hoy && ['nueva', 'modificacion'].includes(p.etapa)) {
+      l.apertura = ap;
+      if (!r.cierre && p.fechaCierre?.length > 10) l.hora = p.fechaCierre.slice(11, 16);
+      l.lugar = p.fuentes.includes('TED') ? 'TED · cierre de ofertas' : 'PNCP · encerramento das propostas';
+    }
+    const m = moneda(r.valorTotalEstimado, p.moneda);
+    if (m) l.monto = m;
+    return l;
+  });
+  const tituloEs = `${listaEsp(esps).replace(/^./, (c) => c.toUpperCase())}: ${corto(p.comprador || 'comprador público', 70)} ${ETAPA_ES[p.etapa] || 'licita'} ${n} ${n === 1 ? 'renglón cardiovascular' : 'renglones cardiovasculares'}${monto ? ' por ' + monto : ''}`;
+  const tituloEn = `${listaEsp(esps, true).replace(/^./, (c) => c.toUpperCase())}: ${corto(p.comprador || 'public buyer', 70)} ${ETAPA_EN[p.etapa] || 'tenders'} ${n} cardiovascular ${n === 1 ? 'item' : 'items'}${monto ? ' worth ' + monto : ''}`;
+  return {
+    id: p.id,
+    nivel: p.etapa === 'plan' ? 'amarillo' : 'amarillo',
+    tipo: 'licitacion',
+    rubro: 'cardiovascular',
+    etapa: p.etapa,
+    fecha: p.fechaPublicacion || p.detectado || hoy,
+    ambito: p.lugar || PAIS_ES[p.pais],
+    organismo: p.comprador || p.organismo || '',
+    titulo: tituloEs,
+    resumen: `${p.comprador || 'El comprador'} publicó "${corto(p.titulo, 220)}"${parte}. Productos: ${listaEsp(esps)}.${monto ? ' Valor estimado de los renglones cardiovasculares: ' + monto + '.' : ''}${cierre}${gan} Detectado automáticamente en ${p.fuentes.join(' y ')}.`,
+    accion: futuras ? `Proveedores de ${listaEsp(esps)}: revisar los renglones y los anexos y ofertar antes del ${fechaDMA(p.fechaCierre.slice(0, 10))}.` : `Revisar los renglones y los anexos del proceso.`,
+    licitaciones,
+    renglones_total: p.renglonesTotal,
+    claves: p.claves,
+    anexos: p.anexos?.slice(0, 10),
+    fuente: { nombre: fuenteNombre, url: p.url },
+    automatica: true,
+    trad: {
+      en: {
+        titulo: tituloEn,
+        resumen: `${p.comprador || 'The buyer'} published "${corto(p.titulo, 220)}"${parteEn}. Products: ${listaEsp(esps, true)}.${monto ? ' Estimated value of the cardiovascular items: ' + monto + '.' : ''}${cierreEn}${ganEn} Detected automatically on ${p.fuentes.join(' and ')}.`,
+        accion: futuras ? `Suppliers of ${listaEsp(esps, true)}: review the items and attachments and bid before ${fechaDMA(p.fechaCierre.slice(0, 10))}.` : 'Review the items and attachments of the procedure.',
+      },
+    },
+  };
+}
+
+// Adjudicaciones con precio por ítem (PNCP trae proveedor y precio homologado por ítem).
+function adjudicacionesDe(p) {
+  const porProv = new Map();
+  for (const r of p.renglones) {
+    const a = r.adjudicado;
+    if (!a?.proveedor || !(a.valorTotal > 0)) continue;
+    if (!porProv.has(a.proveedor)) porProv.set(a.proveedor, []);
+    porProv.get(a.proveedor).push(r);
+  }
+  const ctrl = p.claves.find((c) => c.startsWith('pncp:'))?.slice(5) || p.id;
+  return [...porProv.entries()].map(([prov, rs]) => {
+    const monto = Math.round(rs.reduce((s, r) => s + r.adjudicado.valorTotal, 0) * 100) / 100;
+    const precios = rs
+      .filter((r) => r.adjudicado.valorUnitario > 0)
+      .map((r) => ({ item: corto(r.descripcion, 120), precio: r.adjudicado.valorUnitario, ...(r.cantidad ? { cantidad: r.cantidad } : {}), trad: { en: { item: corto(r.descripcion, 120) } } }));
+    const detalle = rs.map((r) => `${r.numero}: ${r.cantidad ?? '?'} x ${moneda(r.adjudicado.valorUnitario, p.moneda) || '?'} = ${moneda(r.adjudicado.valorTotal, p.moneda)} (${corto(r.descripcion, 80)})`).join('; ');
+    return {
+      id: `${p.id}-${prov.toLowerCase().normalize('NFD').replace(/[^\w]+/g, '-').slice(0, 40)}`,
+      fecha: rs.map((r) => r.adjudicado.fecha).filter(Boolean).sort().pop() || p.actualizado || hoy,
+      ambito: p.lugar || PAIS_ES[p.pais],
+      organismo: p.comprador || p.organismo || '',
+      procedimiento: `${p.modalidad || 'Compra'} (PNCP ${ctrl})`,
+      objeto: corto(p.titulo, 200),
+      rubro: 'cardiovascular',
+      proveedor: prov,
+      monto,
+      moneda: p.moneda,
+      detalle,
+      vence: null,
+      ...(precios.length ? { precios } : {}),
+      fuente: { nombre: 'PNCP (Portal Nacional de Contratações Públicas)', url: p.url },
+      automatica: true,
+      trad: { en: { objeto: corto(p.titulo, 200), detalle } },
+    };
+  });
+}
+
+const resumen = {};
+for (const [pais, [fNot, fAdj]] of Object.entries(ARCH)) {
+  const fp = path.join(DATOS, `procesos-${pais}.json`);
+  if (!fs.existsSync(fp)) continue;
+  const procs = leer(fp).procesos.filter((p) => (p.actualizado || '') >= desde && p.renglones?.length);
+  const not = leer(path.join(RAIZ, fNot));
+  const adj = leer(path.join(RAIZ, fAdj));
+  const textoNot = JSON.stringify(not.noticias);
+  const textoAdj = JSON.stringify(adj.adjudicaciones);
+  let nuevas = 0, actualizadas = 0, adjNuevas = 0;
+  for (const p of procs) {
+    const n = noticiaDe(p);
+    const i = not.noticias.findIndex((x) => x.id === n.id);
+    if (i >= 0) {
+      if (not.noticias[i].automatica && JSON.stringify(not.noticias[i]) !== JSON.stringify(n)) {
+        not.noticias[i] = n;
+        actualizadas++;
+      }
+    } else {
+      // Duplicado con algo cargado a mano por la tarea diaria: se reconoce por el número TED / PNCP.
+      const numeros = p.claves.map((c) => c.split(':').slice(1).join(':')).filter((c) => c.length > 6 && !c.includes('-0000-'));
+      if (!numeros.some((c) => textoNot.includes(c))) {
+        not.noticias.push(n);
+        nuevas++;
+      }
+    }
+    if (p.pais === 'br' && ['adjudicacion', 'orden_compra'].includes(p.etapa)) {
+      for (const a of adjudicacionesDe(p)) {
+        if (adj.adjudicaciones.some((x) => x.id === a.id)) continue;
+        const ctrl = p.claves.find((c) => c.startsWith('pncp:'))?.slice(5);
+        if (ctrl && textoAdj.includes(ctrl) && textoAdj.includes(a.proveedor)) continue;
+        adj.adjudicaciones.push(a);
+        adjNuevas++;
+      }
+    }
+  }
+  if (nuevas || actualizadas) {
+    not.noticias.sort((a, b) => (b.fecha || '').localeCompare(a.fecha || ''));
+    escribir(path.join(RAIZ, fNot), not);
+  }
+  if (adjNuevas) {
+    adj.adjudicaciones.sort((a, b) => (b.fecha || '').localeCompare(a.fecha || ''));
+    adj.actualizado = hoy;
+    escribir(path.join(RAIZ, fAdj), adj);
+  }
+  resumen[pais] = { nuevas, actualizadas, adjNuevas };
+}
+console.log('Publicado:', JSON.stringify(resumen));

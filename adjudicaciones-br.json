@@ -1,6 +1,90 @@
 {
- "actualizado": "2026-12-04",
+ "actualizado": "2026-12-16",
  "adjudicaciones": [
+  {
+   "id": "br-pncp-82951245000169-1-000129-2026-cathlab-comercio-de-produtos-medicos-ltd",
+   "fecha": "2026-12-16",
+   "ambito": "Florianópolis - SC",
+   "organismo": "ESC-SECRETARIA DE ESTADO DA SAÚDE DE SC",
+   "procedimiento": "Pregão - Eletrônico (PNCP 82951245000169-1-000129/2026)",
+   "objeto": "Registro de Preços de OPME",
+   "rubro": "cardiovascular",
+   "proveedor": "CATHLAB COMERCIO DE PRODUTOS MEDICOS LTDA",
+   "monto": 340000,
+   "moneda": "BRL",
+   "detalle": "Item 1: 10 x R$ 34.000,00 = R$ 340.000,00 (Sistema para fechamento perc.de defeito de septo ventricular)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Sistema para fechamento perc.de defeito de septo ventricular",
+     "precio": 34000,
+     "cantidad": 10,
+     "trad": {
+      "en": {
+       "item": "Sistema para fechamento perc.de defeito de septo ventricular"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/82951245000169/2026/129"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Registro de Preços de OPME",
+     "detalle": "Item 1: 10 x R$ 34.000,00 = R$ 340.000,00 (Sistema para fechamento perc.de defeito de septo ventricular)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-46854998000192-1-000804-2026-medicsolution-produtos-medico-hospitalar",
+   "fecha": "2026-12-16",
+   "ambito": "São Paulo - SP",
+   "organismo": "PMSP - HOSPITAL DO SERVIDOR PÚBLICO MUNICIPAL",
+   "procedimiento": "Dispensa (PNCP 46854998000192-1-000804/2026)",
+   "objeto": "Stent Periférico Autoexpansível de Nitinol ou liga metálica compatível 8,0 mm x 60 mm // Cateter Balão para Angioplastia Periférica (PTA) 8,0 mm x 60 mm",
+   "rubro": "cardiovascular",
+   "proveedor": "MEDICSOLUTION PRODUTOS MEDICO HOSPITALARES LTDA",
+   "monto": 2648.39,
+   "moneda": "BRL",
+   "detalle": "Item 1: 1 x R$ 2.034,50 = R$ 2.034,50 (Endoprótese Vascular Periférica tipo: stent não farmacológico, material platafo…); Item 2: 1 x R$ 613,89 = R$ 613,89 (Cateter Balão P/ Angioplastia Periférica material: semi complacente, diâmetro b…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Endoprótese Vascular Periférica tipo: stent não farmacológico, material plataforma: liga metálica, diâmetro: cerca de 8…",
+     "precio": 2034.5,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "Endoprótese Vascular Periférica tipo: stent não farmacológico, material plataforma: liga metálica, diâmetro: cerca de 8…"
+      }
+     }
+    },
+    {
+     "item": "Cateter Balão P/ Angioplastia Periférica material: semi complacente, diâmetro balão: cerca de 6,5 até 10, comprimento b…",
+     "precio": 613.89,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "Cateter Balão P/ Angioplastia Periférica material: semi complacente, diâmetro balão: cerca de 6,5 até 10, comprimento b…"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/46854998000192/2026/804"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Stent Periférico Autoexpansível de Nitinol ou liga metálica compatível 8,0 mm x 60 mm // Cateter Balão para Angioplastia Periférica (PTA) 8,0 mm x 60 mm",
+     "detalle": "Item 1: 1 x R$ 2.034,50 = R$ 2.034,50 (Endoprótese Vascular Periférica tipo: stent não farmacológico, material platafo…); Item 2: 1 x R$ 613,89 = R$ 613,89 (Cateter Balão P/ Angioplastia Periférica material: semi complacente, diâmetro b…)"
+    }
+   }
+  },
   {
    "id": "br-unicamp-ata00824-2026-gadali-cateter-balao",
    "fecha": "2026-11-18",
@@ -712,7 +796,7 @@
    "objeto": "Price registration for the oncology drug pazopanib hydrochloride 200 mg",
    "rubro": "oncologia",
    "proveedor": "Costa Camargo Comercio de Produtos Hospitalares Ltda",
-   "monto": 564840.0,
+   "monto": 564840,
    "moneda": "BRL",
    "detalle": "Item 1: pazopanib hydrochloride 200 mg film-coated tablets (generic, manufactured by Eurofarma, ANVISA registration 1004315470011), 10,800 units at R$52.30 = R$564,840.00. The ata text is dated June 16, 2026, with electronic signatures recorded June 25 and July 7, 2026; the underlying Pregao Eletronico 63/2026 was published April 15, 2026. Validity is one year from the first business day after PNCP publication (publication date not given in the document), extendable for an equal period.",
    "vence": null,
@@ -825,7 +909,7 @@
    "precios": [
     {
      "item": "SpeediCath hydrophilic-coated male urinary catheter, CH10",
-     "precio": 10.0,
+     "precio": 10,
      "cantidad": 3600,
      "trad": {
       "es": {
@@ -964,7 +1048,7 @@
    "objeto": "Balloon-expandable bare-metal vascular stent, 20-100mm length, 5-16mm diameter, for 5F-12F catheters (Lot 4, vascular surgery materials)",
    "rubro": "cardiovascular",
    "proveedor": "BFM Medical Ltda",
-   "monto": 1331180.0,
+   "monto": 1331180,
    "moneda": "BRL",
    "detalle": "202 units at R$6,590.00 each = R$1,331,180.00 (first commitment/empenho covers 54 units). Brand: Cordis.",
    "vence": null,
@@ -973,7 +1057,7 @@
    "precios": [
     {
      "item": "Balloon-expandable bare-metal vascular stent 20-100mm/5-16mm (Cordis)",
-     "precio": 6590.0,
+     "precio": 6590,
      "cantidad": 202,
      "marca": "Cordis",
      "trad": {

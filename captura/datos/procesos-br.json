@@ -246,26 +246,6 @@
      "estado": "Em andamento"
     },
     {
-     "numero": "Item 26",
-     "descripcion": "Cateter P/ Hemodinâmica Cateter P/ Hemodinâmica, Material:Polímero, Tipo Curva:Vertebral, Dimensões:Cerca De 5 Fr X 100 CM, Esterilidade:Estéril, Uso Único",
-     "especialidad": "hemodinamia",
-     "cantidad": 100,
-     "unidad": "Unidade",
-     "valorUnitarioEstimado": 0,
-     "valorTotalEstimado": 0,
-     "estado": "Em andamento"
-    },
-    {
-     "numero": "Item 27",
-     "descripcion": "Cateter P/ Hemodinâmica Cateter P/ Hemodinâmica, Material:Polímero, Tipo Curva:Vertebral, Dimensões:Cerca De 5 Fr X 100 CM, Esterilidade:Estéril, Uso Único",
-     "especialidad": "hemodinamia",
-     "cantidad": 600,
-     "unidad": "Unidade",
-     "valorUnitarioEstimado": 0,
-     "valorTotalEstimado": 0,
-     "estado": "Em andamento"
-    },
-    {
      "numero": "Item 28",
      "descripcion": "Cateter P/ Hemodinâmica Cateter P/ Hemodinâmica, Material:Polímero, C/ Traçado Em Aço Inoxidável, Tipo Curva:Berenstein, Dimensões:Cerca De 5 Fr X 100 CM, Componente 2:C/ Kit Introdutor, Esterilidade:Estéril, Uso Único",
      "especialidad": "hemodinamia",
@@ -1240,22 +1220,6 @@
      "valorUnitarioEstimado": 22988.74,
      "valorTotalEstimado": 68966.22,
      "estado": "Em andamento"
-    },
-    {
-     "numero": "Item 102",
-     "descripcion": "Monitor de Sinais Vitais e Multiparâmetros com ECG, SpO2, PNI, Respiração e temperatura. Deve ser Compacto e leve. Tela com display digital colorido, de 12  a 15 , com opcional de tela touchscreen (sensível ao toque). Deve possuir as funções de Cálculo de Drogas, Cálculos, Respiratórios/Oxigenação e Cálculos Hemodinâmicos. Deve apresentar idioma em português e possuir regulagem de luminosidade do ",
-     "especialidad": "hemodinamia",
-     "cantidad": 15,
-     "unidad": "UNIDADE",
-     "valorUnitarioEstimado": 15633.33,
-     "valorTotalEstimado": 234499.95,
-     "estado": "Homologado",
-     "adjudicado": {
-      "proveedor": "CIRURGICA SAO FELIPE PRODUTOS PARA SAUDE LTDA",
-      "valorUnitario": 4600,
-      "valorTotal": 69000,
-      "fecha": "2026-12-15"
-     }
     }
    ],
    "anexos": [
@@ -1333,130 +1297,6 @@
    "ganadores": [],
    "etapa": "nueva",
    "actualizacionFuente": "2026-12-16T16:04:28",
-   "historial": [
-    {
-     "fecha": "2026-12-16",
-     "etapa": "nueva",
-     "detalle": "Detectado"
-    }
-   ],
-   "detectado": "2026-12-16",
-   "actualizado": "2026-12-16"
-  },
-  {
-   "id": "br-pncp-60747318000162-1-001749-2026",
-   "pais": "br",
-   "fuentes": [
-    "PNCP"
-   ],
-   "claves": [
-    "pncp:60747318000162-1-001749/2026",
-    "proc:60747318000162:147.00014765/2026-91"
-   ],
-   "titulo": "PRÓTESE DE QUADRIL - OPME FORNECIDOS EM REGIME DE CONSIGNAÇÃO, COM FORNECIMENTO DE INSTRUMENTAL E INSTRUMENTADOR",
-   "comprador": "ESP-INST. ASSIST. MEDICA SERV. PUB. ESTADUAL",
-   "organismo": "INSTITUTO DE ASSISTENCIA MEDICA AO SERVIDOR PUBLICO ESTADUAL",
-   "lugar": "São Paulo - SP",
-   "modalidad": "Pregão - Eletrônico",
-   "situacion": "Divulgada no PNCP",
-   "fechaPublicacion": "2026-12-16",
-   "fechaApertura": "2026-12-18T08:00",
-   "fechaCierre": "2027-01-05T09:00",
-   "montoEstimado": 0,
-   "moneda": "BRL",
-   "url": "https://pncp.gov.br/app/editais/60747318000162/2026/1749",
-   "renglonesTotal": 19,
-   "renglones": [
-    {
-     "numero": "Item 15",
-     "descripcion": "Sistema P/ Artroplastia Não Convencional Sistema P/ Artroplastia Não Convencional, Tipo:Endoprótese De Quadril, Componente:Componente Femoral Modular Proximal, Material:Titânio, Aço Inoxidável E Polietileno, Tipo Uso:Estéril, Uso Único, Apresentação:Embalagem Individual",
-     "especialidad": "endoprotesis",
-     "cantidad": 48,
-     "unidad": "Unidade",
-     "valorUnitarioEstimado": 0,
-     "valorTotalEstimado": 0,
-     "estado": "Em andamento"
-    }
-   ],
-   "anexos": [
-    {
-     "titulo": "EDITAL_532101-001663-2026.zip",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/60747318000162/compras/2026/1749/arquivos/1",
-     "fecha": "2026-12-16"
-    },
-    {
-     "titulo": "TR532101_001092_2026.pdf",
-     "tipo": "Termo de Referência",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/60747318000162/compras/2026/1749/arquivos/2",
-     "fecha": "2026-12-16"
-    }
-   ],
-   "ganadores": [],
-   "etapa": "nueva",
-   "actualizacionFuente": "2026-12-16T16:24:50",
-   "historial": [
-    {
-     "fecha": "2026-12-16",
-     "etapa": "nueva",
-     "detalle": "Detectado"
-    }
-   ],
-   "detectado": "2026-12-16",
-   "actualizado": "2026-12-16"
-  },
-  {
-   "id": "br-pncp-60747318000162-1-001753-2026",
-   "pais": "br",
-   "fuentes": [
-    "PNCP"
-   ],
-   "claves": [
-    "pncp:60747318000162-1-001753/2026",
-    "proc:60747318000162:147.00029753/2024-08"
-   ],
-   "titulo": "ENDOPROTESE ORTOP PARA TRATAMENTO",
-   "comprador": "ESP-INST. ASSIST. MEDICA SERV. PUB. ESTADUAL",
-   "organismo": "INSTITUTO DE ASSISTENCIA MEDICA AO SERVIDOR PUBLICO ESTADUAL",
-   "lugar": "São Paulo - SP",
-   "modalidad": "Pregão - Eletrônico",
-   "situacion": "Divulgada no PNCP",
-   "fechaPublicacion": "2026-12-16",
-   "fechaApertura": "2026-12-18T08:00",
-   "fechaCierre": "2027-01-05T09:00",
-   "montoEstimado": 0,
-   "moneda": "BRL",
-   "url": "https://pncp.gov.br/app/editais/60747318000162/2026/1753",
-   "renglonesTotal": 1,
-   "renglones": [
-    {
-     "numero": "Item 1",
-     "descripcion": "Sistema P/ Artroplastia Não Convencional tipo: endoprótese de quadril, componente: componente femoral modular proximal, material: titânio, aço inoxidável e polietileno, tipo uso: estéril, uso único, apresentação: embalagem individual",
-     "especialidad": "endoprotesis",
-     "cantidad": 24,
-     "unidad": "Unidade",
-     "valorUnitarioEstimado": 0,
-     "valorTotalEstimado": 0,
-     "estado": "Em andamento"
-    }
-   ],
-   "anexos": [
-    {
-     "titulo": "EDITAL_532101-001644-2026.zip",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/60747318000162/compras/2026/1753/arquivos/1",
-     "fecha": "2026-12-16"
-    },
-    {
-     "titulo": "01 - TR1068_2024.pdf",
-     "tipo": "Termo de Referência",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/60747318000162/compras/2026/1753/arquivos/2",
-     "fecha": "2026-12-16"
-    }
-   ],
-   "ganadores": [],
-   "etapa": "nueva",
-   "actualizacionFuente": "2026-12-16T16:31:48",
    "historial": [
     {
      "fecha": "2026-12-16",

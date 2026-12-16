@@ -2,6 +2,72 @@
  "actualizado": "2026-12-16",
  "noticias": [
   {
+   "id": "es-ted-1127d0d0-324e-490e-beb2-45a8c20c2534",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-17",
+   "ambito": "Santa Cruz de Tenerife",
+   "organismo": "Dirección Gerencia del Complejo Hospitalario Universitario de Canarias",
+   "titulo": "Soporte circulatorio: Dirección Gerencia del Complejo Hospitalario Universitario de Canarias licita 2 renglones cardiovasculares por 866.750 €",
+   "resumen": "Dirección Gerencia del Complejo Hospitalario Universitario de Canarias publicó \"Suministro de oxigenadores de membrana para el Servicio de Cirugia Cardiaca\" (2 renglones). Productos: soporte circulatorio. Valor estimado de los renglones cardiovasculares: 866.750 €. Cierre de ofertas: 18/1/2027. Detectado automáticamente en TED.",
+   "accion": "Proveedores de soporte circulatorio: revisar los renglones y los anexos y ofertar antes del 18/1/2027.",
+   "licitaciones": [
+    {
+     "numero": "Lote 1 (TED 878837-2026)",
+     "objeto": "Oxigenador membra...dulto superficie 2m2",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Oxigenador membra...dulto superficie 2m2"
+      }
+     },
+     "apertura": "2027-01-18",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "608.750 €"
+    },
+    {
+     "numero": "Lote 2 (TED 878837-2026)",
+     "objeto": "Oxigenador membra...lto superficie 2,4m2",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Oxigenador membra...lto superficie 2,4m2"
+      }
+     },
+     "apertura": "2027-01-18",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "258.000 €"
+    }
+   ],
+   "renglones_total": 2,
+   "claves": [
+    "ted:878837-2026",
+    "tedproc:1127d0d0-324e-490e-beb2-45a8c20c2534",
+    "exp:es:SUM/2026/0000205605"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 878837-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/878837-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 878837-2026",
+    "url": "https://ted.europa.eu/es/notice/-/detail/878837-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Circulatory support: Dirección Gerencia del Complejo Hospitalario Universitario de Canarias tenders 2 cardiovascular items worth 866.750 €",
+     "resumen": "Dirección Gerencia del Complejo Hospitalario Universitario de Canarias published \"Suministro de oxigenadores de membrana para el Servicio de Cirugia Cardiaca\" (2 items). Products: circulatory support. Estimated value of the cardiovascular items: 866.750 €. Bid deadline: 18/1/2027. Detected automatically on TED.",
+     "accion": "Suppliers of circulatory support: review the items and attachments and bid before 18/1/2027."
+    }
+   }
+  },
+  {
    "id": "es-riojano-salud-san-pedro-cardiologia-electrofisiologia-cirugia-cardiaca-dic-2026",
    "nivel": "amarillo",
    "tipo": "licitacion",
@@ -123,6 +189,222 @@
      "resumen": "The Servicio Riojano de Salud published on TED (notice 871832-2026, 16/12/2026) an open procedure for consumable material, sutures and implants for the Cardiology Department and the Electrophysiology and Cardiac Surgery Sections of Hospital Universitario San Pedro (Logrono), structured in 15 independent lots worth an estimated EUR 2,837,626.34 in total. It includes an adult cardiopulmonary bypass set with dual oxygenator and cardioplegia, an ECMO system for cardiopulmonary support, two atrial fibrillation ablation systems, a valved conduit with a mechanical aortic valve prosthesis, a biological mitral valve prosthesis, catheters and sheath for cardiac electrophysiology compatible with Abbott's 3D cardiac mapping system, thermodilution catheters for cardiac output, PTFE sutures, arterial cannulas, guidewires and vascular introducer systems. The contract also includes the provision of the necessary electrosurgical equipment and training for its use. Bid submission deadline: 30/12/2026 at 14:00.",
      "accion": "Suppliers of ECMO, atrial fibrillation ablation systems, valve prostheses (mechanical aortic and biological mitral) and electrophysiology/hemodynamics catheters: submit a bid before 30/12/2026; review the specific lot of interest in the TED tender documents.",
      "comentario": "A EUR 2.84M tender across 15 lots combining ECMO, atrial fibrillation ablation, aortic and mitral valve prostheses and electrophysiology (integrated with the hospital's existing Abbott 3D mapping system) is a relevant opportunity for structural heart, electrophysiology and circulatory support manufacturers competing for Hospital San Pedro's supply in Logrono."
+    }
+   }
+  },
+  {
+   "id": "es-ted-32d26019-e5b6-4681-b9b0-c2604d018d57",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-16",
+   "ambito": "Madrid",
+   "organismo": "Hospital General Universitario Gregorio Marañón",
+   "titulo": "Soporte circulatorio: Hospital General Universitario Gregorio Marañón licita 1 renglón cardiovascular por 1.189.166 €",
+   "resumen": "Hospital General Universitario Gregorio Marañón publicó \"Suministro de Corazón Extracorpóreo univentricular para el Servicio de Cirugía Cardíaca del Hospital General Universitario Gregorio Marañón\" (1 renglón). Productos: soporte circulatorio. Valor estimado de los renglones cardiovasculares: 1.189.166 €. Cierre de ofertas: 15/1/2027. Detectado automáticamente en TED.",
+   "accion": "Proveedores de soporte circulatorio: revisar los renglones y los anexos y ofertar antes del 15/1/2027.",
+   "licitaciones": [
+    {
+     "numero": "Lote 1 (TED 874476-2026)",
+     "objeto": "Sistema de asistencia ventricular extracorpórea",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Sistema de asistencia ventricular extracorpórea"
+      }
+     },
+     "apertura": "2027-01-15",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "1.189.166 €"
+    }
+   ],
+   "renglones_total": 1,
+   "claves": [
+    "ted:874476-2026",
+    "tedproc:32d26019-e5b6-4681-b9b0-c2604d018d57",
+    "exp:es:A/SUM-052798/2026"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 874476-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/874476-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 874476-2026",
+    "url": "https://ted.europa.eu/es/notice/-/detail/874476-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Circulatory support: Hospital General Universitario Gregorio Marañón tenders 1 cardiovascular item worth 1.189.166 €",
+     "resumen": "Hospital General Universitario Gregorio Marañón published \"Suministro de Corazón Extracorpóreo univentricular para el Servicio de Cirugía Cardíaca del Hospital General Universitario Gregorio Marañón\" (1 item). Products: circulatory support. Estimated value of the cardiovascular items: 1.189.166 €. Bid deadline: 15/1/2027. Detected automatically on TED.",
+     "accion": "Suppliers of circulatory support: review the items and attachments and bid before 15/1/2027."
+    }
+   }
+  },
+  {
+   "id": "es-ted-9a38816d-2265-43cf-a31d-7e0bb03bd285",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-16",
+   "ambito": "Valencia",
+   "organismo": "Departamento de Salud La Fe. Dirección Económica-Gerencia",
+   "titulo": "Electrofisiología: Departamento de Salud La Fe. Dirección Económica-Gerencia licita 1 renglón cardiovascular",
+   "resumen": "Departamento de Salud La Fe. Dirección Económica-Gerencia publicó \"servicio de mantenimiento del equipamiento de diagnóstico por imagen Sistema de electrofisiología Artis Zee Floor Eco con Pure\" (1 renglón). Productos: electrofisiología. Cierre de ofertas: 19/1/2027. Detectado automáticamente en TED.",
+   "accion": "Proveedores de electrofisiología: revisar los renglones y los anexos y ofertar antes del 19/1/2027.",
+   "licitaciones": [
+    {
+     "numero": "Lote  (TED 872170-2026)",
+     "objeto": "servicio de mantenimiento del equipamiento de diagnóstico por imagen Sistema de electrofisiología Artis Zee Floor Eco con Pure",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "servicio de mantenimiento del equipamiento de diagnóstico por imagen Sistema de electrofisiología Artis Zee Floor Eco con Pure"
+      }
+     },
+     "apertura": "2027-01-19",
+     "lugar": "TED · cierre de ofertas"
+    }
+   ],
+   "renglones_total": 1,
+   "claves": [
+    "ted:872170-2026",
+    "tedproc:9a38816d-2265-43cf-a31d-7e0bb03bd285",
+    "exp:es:1475/2026"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 872170-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/872170-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 872170-2026",
+    "url": "https://ted.europa.eu/es/notice/-/detail/872170-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Electrophysiology: Departamento de Salud La Fe. Dirección Económica-Gerencia tenders 1 cardiovascular item",
+     "resumen": "Departamento de Salud La Fe. Dirección Económica-Gerencia published \"servicio de mantenimiento del equipamiento de diagnóstico por imagen Sistema de electrofisiología Artis Zee Floor Eco con Pure\" (1 item). Products: electrophysiology. Bid deadline: 19/1/2027. Detected automatically on TED.",
+     "accion": "Suppliers of electrophysiology: review the items and attachments and bid before 19/1/2027."
+    }
+   }
+  },
+  {
+   "id": "es-ted-c1928ad2-45ca-4172-b1d2-7eb26ba21322",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "adjudicacion",
+   "fecha": "2026-12-16",
+   "ambito": "Madrid",
+   "organismo": "Hospital Central de la Cruz Roja",
+   "titulo": "Electrofisiología: Hospital Central de la Cruz Roja adjudica 2 renglones cardiovasculares por 937.500 €",
+   "resumen": "Hospital Central de la Cruz Roja publicó \"Suministro de fibras y catéteres y adhesivo para la ablición de venas varicosas, vendajes y apósitos con destino al Hospital Central de la Cruz Roja\" (2 de 10 renglones son cardiovasculares). Productos: electrofisiología. Valor estimado de los renglones cardiovasculares: 937.500 €. Detectado automáticamente en TED.",
+   "accion": "Revisar los renglones y los anexos del proceso.",
+   "licitaciones": [
+    {
+     "numero": "Lote 1 (TED 872717-2026)",
+     "objeto": "SISTEMA DE ABLACION MEDIANTE RADIOFRECUENCIA",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "SISTEMA DE ABLACION MEDIANTE RADIOFRECUENCIA"
+      }
+     },
+     "monto": "915.000 €"
+    },
+    {
+     "numero": "Lote 2 (TED 872717-2026)",
+     "objeto": "CIANOCRILATO ADHESIVO ABLACIÓN ENDOLUMINAL",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "CIANOCRILATO ADHESIVO ABLACIÓN ENDOLUMINAL"
+      }
+     },
+     "monto": "22.500 €"
+    }
+   ],
+   "renglones_total": 10,
+   "claves": [
+    "ted:872717-2026",
+    "tedproc:c1928ad2-45ca-4172-b1d2-7eb26ba21322"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 872717-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/872717-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 872717-2026",
+    "url": "https://ted.europa.eu/es/notice/-/detail/872717-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Electrophysiology: Hospital Central de la Cruz Roja awards 2 cardiovascular items worth 937.500 €",
+     "resumen": "Hospital Central de la Cruz Roja published \"Suministro de fibras y catéteres y adhesivo para la ablición de venas varicosas, vendajes y apósitos con destino al Hospital Central de la Cruz Roja\" (2 of 10 items are cardiovascular). Products: electrophysiology. Estimated value of the cardiovascular items: 937.500 €. Detected automatically on TED.",
+     "accion": "Review the items and attachments of the procedure."
+    }
+   }
+  },
+  {
+   "id": "es-ted-7ddbd720-004b-46d3-b421-bd512490d04e",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "adjudicacion",
+   "fecha": "2026-12-16",
+   "ambito": "Cáceres",
+   "organismo": "Gerencia del Área de Salud de Cáceres",
+   "titulo": "Hemodinamia: Gerencia del Área de Salud de Cáceres adjudica 1 renglón cardiovascular",
+   "resumen": "Gerencia del Área de Salud de Cáceres publicó \"Adquisición de un angiógrafo para el complejo hospitalario universitario de Cáceres del área de salud de Cáceres, mediante contrato basado en el lote 1, variante 3, del AM para el suministro, respetuoso con el medio amb…\" (1 renglón). Productos: hemodinamia. Adjudicatarios: PHILIPS IBÉRICA SAU. Detectado automáticamente en TED.",
+   "accion": "Revisar los renglones y los anexos del proceso.",
+   "licitaciones": [
+    {
+     "numero": "Lote  (TED 871932-2026)",
+     "objeto": "Adquisición de un angiógrafo para el complejo hospitalario universitario de Cáceres del área de salud de Cáceres, mediante contrato basado en el lote 1, variante 3, del AM para el suministro, respetuoso con el medio amb…",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Adquisición de un angiógrafo para el complejo hospitalario universitario de Cáceres del área de salud de Cáceres, mediante contrato basado en el lote 1, variante 3, del AM para el suministro, respetuoso con el medio amb…"
+      }
+     }
+    }
+   ],
+   "renglones_total": 1,
+   "claves": [
+    "ted:871932-2026",
+    "tedproc:7ddbd720-004b-46d3-b421-bd512490d04e",
+    "exp:es:CS/05/1126079887/26/EAM"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 871932-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/871932-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 871932-2026",
+    "url": "https://ted.europa.eu/es/notice/-/detail/871932-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Cath lab supplies: Gerencia del Área de Salud de Cáceres awards 1 cardiovascular item",
+     "resumen": "Gerencia del Área de Salud de Cáceres published \"Adquisición de un angiógrafo para el complejo hospitalario universitario de Cáceres del área de salud de Cáceres, mediante contrato basado en el lote 1, variante 3, del AM para el suministro, respetuoso con el medio amb…\" (1 item). Products: cath lab supplies. Awarded to: PHILIPS IBÉRICA SAU. Detected automatically on TED.",
+     "accion": "Review the items and attachments of the procedure."
     }
    }
   },
@@ -476,6 +758,86 @@
    }
   },
   {
+   "id": "es-ted-59135516-9ddb-4c03-a99e-1d81255d2b85",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "adjudicacion",
+   "fecha": "2026-12-15",
+   "ambito": "Bilbao",
+   "organismo": "OSAKIDETZA - Servicio Vasco de Salud - OSI Bilbao-Basurto",
+   "titulo": "Hemodinamia, electrofisiología: OSAKIDETZA - Servicio Vasco de Salud - OSI Bilbao-Basurto adjudica 4 renglones cardiovasculares",
+   "resumen": "OSAKIDETZA - Servicio Vasco de Salud - OSI Bilbao-Basurto publicó \"Suministro de materiales para el servicio de electrofisiología y arritmias con cesión de equipamiento para la OSI BilbaoBasurto\" (4 de 6 renglones son cardiovasculares). Productos: hemodinamia, electrofisiología. Detectado automáticamente en TED.",
+   "accion": "Revisar los renglones y los anexos del proceso.",
+   "licitaciones": [
+    {
+     "numero": "Lote 2 (TED 868902-2026)",
+     "objeto": "9 - Introductores vasculares valvulados hemostáticos de 12 cm en diferentes medidas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "9 - Introductores vasculares valvulados hemostáticos de 12 cm en diferentes medidas"
+      }
+     }
+    },
+    {
+     "numero": "Lote 3 (TED 868902-2026)",
+     "objeto": "26 - Catéter diagnostico electrofisiológico seno coronario decapolar 252MM",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "26 - Catéter diagnostico electrofisiológico seno coronario decapolar 252MM"
+      }
+     }
+    },
+    {
+     "numero": "Lote 5 (TED 868902-2026)",
+     "objeto": "34 - Catéter para ablación irrigado 8F 115 diferentes curvas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "34 - Catéter para ablación irrigado 8F 115 diferentes curvas"
+      }
+     }
+    },
+    {
+     "numero": "Lote 6 (TED 868902-2026)",
+     "objeto": "38 - Introductor percutáneo pelable de electrodos 7F y 9F",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "38 - Introductor percutáneo pelable de electrodos 7F y 9F"
+      }
+     }
+    }
+   ],
+   "renglones_total": 6,
+   "claves": [
+    "ted:868902-2026",
+    "tedproc:59135516-9ddb-4c03-a99e-1d81255d2b85",
+    "exp:es:2024/02208"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 868902-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/868902-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 868902-2026",
+    "url": "https://ted.europa.eu/es/notice/-/detail/868902-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Cath lab supplies, electrophysiology: OSAKIDETZA - Servicio Vasco de Salud - OSI Bilbao-Basurto awards 4 cardiovascular items",
+     "resumen": "OSAKIDETZA - Servicio Vasco de Salud - OSI Bilbao-Basurto published \"Suministro de materiales para el servicio de electrofisiología y arritmias con cesión de equipamiento para la OSI BilbaoBasurto\" (4 of 6 items are cardiovascular). Products: cath lab supplies, electrophysiology. Detected automatically on TED.",
+     "accion": "Review the items and attachments of the procedure."
+    }
+   }
+  },
+  {
    "id": "es-sescam-resonancia-mancha-centro-dic2026",
    "nivel": "verde",
    "tipo": "otro",
@@ -778,6 +1140,329 @@
    }
   },
   {
+   "id": "es-ted-7f224f67-3de5-40aa-afe1-6eaa7ed3c71d",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "adjudicacion",
+   "fecha": "2026-12-04",
+   "ambito": "Bilbao",
+   "organismo": "OSAKIDETZA - Servicio Vasco de Salud - OSI Bilbao-Basurto",
+   "titulo": "Hemodinamia, soporte circulatorio, oclusores: OSAKIDETZA - Servicio Vasco de Salud - OSI Bilbao-Basurto adjudica 21 renglones cardiovasculares",
+   "resumen": "OSAKIDETZA - Servicio Vasco de Salud - OSI Bilbao-Basurto publicó \"Suministro de materiales para el servicio de Hemodinámica de la OSI Bilbao-Basurto\" (21 de 54 renglones son cardiovasculares). Productos: hemodinamia, soporte circulatorio, oclusores. Detectado automáticamente en TED.",
+   "accion": "Revisar los renglones y los anexos del proceso.",
+   "licitaciones": [
+    {
+     "numero": "Lote 1 (TED 843115-2026)",
+     "objeto": "1 - Introductor vascular valvulado para acceso femoral",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "1 - Introductor vascular valvulado para acceso femoral"
+      }
+     }
+    },
+    {
+     "numero": "Lote 2 (TED 843115-2026)",
+     "objeto": "2 - Introductor vascular valvulado para acceso radial",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "2 - Introductor vascular valvulado para acceso radial"
+      }
+     }
+    },
+    {
+     "numero": "Lote 3 (TED 843115-2026)",
+     "objeto": "3 - Aguja angiográfica",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "3 - Aguja angiográfica"
+      }
+     }
+    },
+    {
+     "numero": "Lote 22 (TED 843115-2026)",
+     "objeto": "23 - Pinza de biopsia endomiocárdica para acceso femoral con introductor valvulado",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "23 - Pinza de biopsia endomiocárdica para acceso femoral con introductor valvulado"
+      }
+     }
+    },
+    {
+     "numero": "Lote 23 (TED 843115-2026)",
+     "objeto": "24 - Extensión de catéter guía compatible con catéteres 5F, 5.5F, 6F, 7F y 8F",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "24 - Extensión de catéter guía compatible con catéteres 5F, 5.5F, 6F, 7F y 8F"
+      }
+     }
+    },
+    {
+     "numero": "Lote 29 (TED 843115-2026)",
+     "objeto": "30 - Guía intracoronaria para determinación de IFR y FFR de conexión alámbrica",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "30 - Guía intracoronaria para determinación de IFR y FFR de conexión alámbrica"
+      }
+     }
+    },
+    {
+     "numero": "Lote 31 (TED 843115-2026)",
+     "objeto": "32 - Guía intracoronaria para determinación de IFR y FFR (conexión inalámbrica)",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "32 - Guía intracoronaria para determinación de IFR y FFR (conexión inalámbrica)"
+      }
+     }
+    },
+    {
+     "numero": "Lote 33 (TED 843115-2026)",
+     "objeto": "34 - Microcatéter hidrofílico coaxial",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "34 - Microcatéter hidrofílico coaxial"
+      }
+     }
+    },
+    {
+     "numero": "Lote 34 (TED 843115-2026)",
+     "objeto": "35 - Microcatéter de perfusión compatible con catéter guía 6F",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "35 - Microcatéter de perfusión compatible con catéter guía 6F"
+      }
+     }
+    },
+    {
+     "numero": "Lote 35 (TED 843115-2026)",
+     "objeto": "36 - Microcatéter de punta deflectable",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "36 - Microcatéter de punta deflectable"
+      }
+     }
+    },
+    {
+     "numero": "Lote 36 (TED 843115-2026)",
+     "objeto": "37 - Microcatéter de punta angulada",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "37 - Microcatéter de punta angulada"
+      }
+     }
+    },
+    {
+     "numero": "Lote 37 (TED 843115-2026)",
+     "objeto": "38 - Microcatéter de acceso doble",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "38 - Microcatéter de acceso doble"
+      }
+     }
+    },
+    {
+     "numero": "Lote 38 (TED 843115-2026)",
+     "objeto": "39 - Microcatéter para oclusión crónica",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "39 - Microcatéter para oclusión crónica"
+      }
+     }
+    },
+    {
+     "numero": "Lote 39 (TED 843115-2026)",
+     "objeto": "40 - Microcatéter para oclusión crónica de diseño multicapa",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "40 - Microcatéter para oclusión crónica de diseño multicapa"
+      }
+     }
+    },
+    {
+     "numero": "Lote 40 (TED 843115-2026)",
+     "objeto": "41 - Microcatéter para aspiración de trombos intracoronarios 6F",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "41 - Microcatéter para aspiración de trombos intracoronarios 6F"
+      }
+     }
+    },
+    {
+     "numero": "Lote 41 (TED 843115-2026)",
+     "objeto": "42 - Microcatéter para aspiración de trombos intracoronarios (Doble guía)",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "42 - Microcatéter para aspiración de trombos intracoronarios (Doble guía)"
+      }
+     }
+    },
+    {
+     "numero": "Lote 45 (TED 843115-2026)",
+     "objeto": "48 - Dispositivo de aterectomía rotacional",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "48 - Dispositivo de aterectomía rotacional"
+      }
+     }
+    },
+    {
+     "numero": "Lote 46 (TED 843115-2026)",
+     "objeto": "49 - Balón intraaórtico de contrapulsación",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "49 - Balón intraaórtico de contrapulsación"
+      }
+     }
+    },
+    {
+     "numero": "Lote 48 (TED 843115-2026)",
+     "objeto": "52 - Dispositivo de cierre de foramen oval permeable de doble disco",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "52 - Dispositivo de cierre de foramen oval permeable de doble disco"
+      }
+     }
+    },
+    {
+     "numero": "Lote 49 (TED 843115-2026)",
+     "objeto": "53 - Dispositivo de cierre de foramen oval permeable con sutura telescópica",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "53 - Dispositivo de cierre de foramen oval permeable con sutura telescópica"
+      }
+     }
+    },
+    {
+     "numero": "Lote 50 (TED 843115-2026)",
+     "objeto": "54 - Dispositivo de cierre de leaks paraprotésicos, ductus y CIV",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "54 - Dispositivo de cierre de leaks paraprotésicos, ductus y CIV"
+      }
+     }
+    }
+   ],
+   "renglones_total": 54,
+   "claves": [
+    "ted:843115-2026",
+    "tedproc:7f224f67-3de5-40aa-afe1-6eaa7ed3c71d",
+    "exp:es:2021/01959"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 843115-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/843115-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 843115-2026",
+    "url": "https://ted.europa.eu/es/notice/-/detail/843115-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Cath lab supplies, circulatory support, occluders: OSAKIDETZA - Servicio Vasco de Salud - OSI Bilbao-Basurto awards 21 cardiovascular items",
+     "resumen": "OSAKIDETZA - Servicio Vasco de Salud - OSI Bilbao-Basurto published \"Suministro de materiales para el servicio de Hemodinámica de la OSI Bilbao-Basurto\" (21 of 54 items are cardiovascular). Products: cath lab supplies, circulatory support, occluders. Detected automatically on TED.",
+     "accion": "Review the items and attachments of the procedure."
+    }
+   }
+  },
+  {
+   "id": "es-ted-84b17262-8650-4e0b-afb3-6be6000d7e94",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "adjudicacion",
+   "fecha": "2026-12-04",
+   "ambito": "Logroño",
+   "organismo": "Servicio Riojano de Salud",
+   "titulo": "Cirugía cardiovascular, soporte circulatorio: Servicio Riojano de Salud adjudica 3 renglones cardiovasculares por 111.540 €",
+   "resumen": "Servicio Riojano de Salud publicó \"Suministro de material fungible, suturas, implantes para el Servicio de Cardiología y Cirugía Cardíaca del Hospital Universitario San Pedro del Servicio Riojano de Salud.\" (3 de 22 renglones son cardiovasculares). Productos: cirugía cardiovascular, soporte circulatorio. Valor estimado de los renglones cardiovasculares: 111.540 €. Detectado automáticamente en TED.",
+   "accion": "Revisar los renglones y los anexos del proceso.",
+   "licitaciones": [
+    {
+     "numero": "Lote 3 (TED 845524-2026)",
+     "objeto": "3 - Punch quirúrgico rotatorio para cirugía cardiaca.",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "3 - Punch quirúrgico rotatorio para cirugía cardiaca."
+      }
+     },
+     "monto": "7026 €"
+    },
+    {
+     "numero": "Lote 4 (TED 845524-2026)",
+     "objeto": "4 - Difusor de gas, para cirugía cardiaca.",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "4 - Difusor de gas, para cirugía cardiaca."
+      }
+     },
+     "monto": "73.075 €"
+    },
+    {
+     "numero": "Lote 7 (TED 845524-2026)",
+     "objeto": "7 - Customs packs para circulación extracorpórea en cirugía cardiaca.",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "7 - Customs packs para circulación extracorpórea en cirugía cardiaca."
+      }
+     },
+     "monto": "31.439 €"
+    }
+   ],
+   "renglones_total": 22,
+   "claves": [
+    "ted:845524-2026",
+    "tedproc:84b17262-8650-4e0b-afb3-6be6000d7e94",
+    "exp:es:15-3-2.01-0069/2026"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 845524-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/845524-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 845524-2026",
+    "url": "https://ted.europa.eu/es/notice/-/detail/845524-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Cardiac surgery, circulatory support: Servicio Riojano de Salud awards 3 cardiovascular items worth 111.540 €",
+     "resumen": "Servicio Riojano de Salud published \"Suministro de material fungible, suturas, implantes para el Servicio de Cardiología y Cirugía Cardíaca del Hospital Universitario San Pedro del Servicio Riojano de Salud.\" (3 of 22 items are cardiovascular). Products: cardiac surgery, circulatory support. Estimated value of the cardiovascular items: 111.540 €. Detected automatically on TED.",
+     "accion": "Review the items and attachments of the procedure."
+    }
+   }
+  },
+  {
    "id": "es-aemps-r42-r43-2026-vacunas-alergia-diater",
    "nivel": "rojo",
    "tipo": "prohibicion",
@@ -984,6 +1669,697 @@
    }
   },
   {
+   "id": "es-ted-49ddd6df-646c-48d9-beff-120521bb5afd",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "adjudicacion",
+   "fecha": "2026-12-03",
+   "ambito": "Vitoria-Gasteiz",
+   "organismo": "OSAKIDETZA - Servicio Vasco de Salud - Organización Central",
+   "titulo": "Stents, balones, intervencionismo mitral: OSAKIDETZA - Servicio Vasco de Salud - Organización Central adjudica 89 renglones cardiovasculares",
+   "resumen": "OSAKIDETZA - Servicio Vasco de Salud - Organización Central publicó \"Suministro de material hemodinámica (Stent coronario, catéter dilatación coronaria, sistema de reparación de válvula mitral y material de valvuloplastia para las OO.SS de Osakidetza\" (89 de 101 renglones son cardiovasculares). Productos: stents, balones, intervencionismo mitral. Detectado automáticamente en TED.",
+   "accion": "Revisar los renglones y los anexos del proceso.",
+   "licitaciones": [
+    {
+     "numero": "Lote 1 (TED 842889-2026)",
+     "objeto": "1 - Stent coronario con recubrimiento de ZOTAROLIMUS. En cromo-níquel. Polímero acrílico",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "1 - Stent coronario con recubrimiento de ZOTAROLIMUS. En cromo-níquel. Polímero acrílico"
+      }
+     }
+    },
+    {
+     "numero": "Lote 2 (TED 842889-2026)",
+     "objeto": "2 - Stent coronario con recubrimiento de EVEROLIMUS. En cromo-platino. Polímero biodegradable abluminal de PLGA de 4 micras.",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "2 - Stent coronario con recubrimiento de EVEROLIMUS. En cromo-platino. Polímero biodegradable abluminal de PLGA de 4 micras."
+      }
+     }
+    },
+    {
+     "numero": "Lote 3 (TED 842889-2026)",
+     "objeto": "3 - Stent coronario con recubrimiento de EVEROLIMUS.En cromo-platino. Polímero biodegradable abluminal de PLGA. Para grandes vasos con capacidad de so",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "3 - Stent coronario con recubrimiento de EVEROLIMUS.En cromo-platino. Polímero biodegradable abluminal de PLGA. Para grandes vasos con capacidad de so"
+      }
+     }
+    },
+    {
+     "numero": "Lote 4 (TED 842889-2026)",
+     "objeto": "4 - Stent coronario con recubrimiento de EVEROLIMUS. En cromo-cobalto. Polímero fluorado",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "4 - Stent coronario con recubrimiento de EVEROLIMUS. En cromo-cobalto. Polímero fluorado"
+      }
+     }
+    },
+    {
+     "numero": "Lote 5 (TED 842889-2026)",
+     "objeto": "5 - Stent coronario con recubrimiento de BIOLIMUS. En cromo-cobalto. Polímero biodegradable",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "5 - Stent coronario con recubrimiento de BIOLIMUS. En cromo-cobalto. Polímero biodegradable"
+      }
+     }
+    },
+    {
+     "numero": "Lote 6 (TED 842889-2026)",
+     "objeto": "6 - Stent coronario con recubrimiento de BIOLIMUS. En acero inoxidable o cromo-cobalto. Sin polímero",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "6 - Stent coronario con recubrimiento de BIOLIMUS. En acero inoxidable o cromo-cobalto. Sin polímero"
+      }
+     }
+    },
+    {
+     "numero": "Lote 7 (TED 842889-2026)",
+     "objeto": "8 - Stent coronario con recubrimiento de SIROLIMUS / PROBUCOL. En cromo-cobalto. Sin Polímero",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "8 - Stent coronario con recubrimiento de SIROLIMUS / PROBUCOL. En cromo-cobalto. Sin Polímero"
+      }
+     }
+    },
+    {
+     "numero": "Lote 8 (TED 842889-2026)",
+     "objeto": "9 - Stent coronario con recubrimiento de RIDAFOROLIMUS. En cromo-cobalto. Polímero elastomérico permanente.",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "9 - Stent coronario con recubrimiento de RIDAFOROLIMUS. En cromo-cobalto. Polímero elastomérico permanente."
+      }
+     }
+    },
+    {
+     "numero": "Lote 9 (TED 842889-2026)",
+     "objeto": "10 - Stent coronario con recubrimiento de SIROLIMUS. En cromo-cobalto. Diseño conificado. Longitud hasta 60mm. Polímero biodegradable. Grosor de strut",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "10 - Stent coronario con recubrimiento de SIROLIMUS. En cromo-cobalto. Diseño conificado. Longitud hasta 60mm. Polímero biodegradable. Grosor de strut"
+      }
+     }
+    },
+    {
+     "numero": "Lote 10 (TED 842889-2026)",
+     "objeto": "11 - Stent coronario con recubrimiento de SIROLIMUS. En cromo-cobalto. Celda semicerrada. Polímero biodegradable",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "11 - Stent coronario con recubrimiento de SIROLIMUS. En cromo-cobalto. Celda semicerrada. Polímero biodegradable"
+      }
+     }
+    },
+    {
+     "numero": "Lote 11 (TED 842889-2026)",
+     "objeto": "12 - Stent coronario con recubrimiento de SIROLIMUS. En cromo-cobalto. Polímero fluorado bioestable",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "12 - Stent coronario con recubrimiento de SIROLIMUS. En cromo-cobalto. Polímero fluorado bioestable"
+      }
+     }
+    },
+    {
+     "numero": "Lote 12 (TED 842889-2026)",
+     "objeto": "13 - Stent coronario con recubrimiento de SIROLIMUS.En cromo-cobalto. Montado sobre balón de baja distensibilidad. Diseño celda abierta con dos enlace",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "13 - Stent coronario con recubrimiento de SIROLIMUS.En cromo-cobalto. Montado sobre balón de baja distensibilidad. Diseño celda abierta con dos enlace"
+      }
+     }
+    },
+    {
+     "numero": "Lote 13 (TED 842889-2026)",
+     "objeto": "14 - Stent coronario con recubrimiento de SIROLIMUS. En cromo-cobalto. Polímero biodegradable. Diseño híbrido de celda. Balón impregnado de SIROLIMUS",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "14 - Stent coronario con recubrimiento de SIROLIMUS. En cromo-cobalto. Polímero biodegradable. Diseño híbrido de celda. Balón impregnado de SIROLIMUS"
+      }
+     }
+    },
+    {
+     "numero": "Lote 14 (TED 842889-2026)",
+     "objeto": "15 - Stent coronario con recubrimiento de SIROLIMUS. En cromo-cobalto con recubrimiento inerte de carburo de silicio. Polímero biodegradable",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "15 - Stent coronario con recubrimiento de SIROLIMUS. En cromo-cobalto con recubrimiento inerte de carburo de silicio. Polímero biodegradable"
+      }
+     }
+    },
+    {
+     "numero": "Lote 15 (TED 842889-2026)",
+     "objeto": "16 - Stent coronario con recubrimiento de SIROLIMUS. En cromo-cobalto. Polímero biodegradable de PGLA conformal. Grosor de strut de 70 micras.",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "16 - Stent coronario con recubrimiento de SIROLIMUS. En cromo-cobalto. Polímero biodegradable de PGLA conformal. Grosor de strut de 70 micras."
+      }
+     }
+    },
+    {
+     "numero": "Lote 16 (TED 842889-2026)",
+     "objeto": "17 - Stent coronario con recubrimiento de SIROLIMUS. En cromo-cobalto. Polímero biodegradable. Grosor de strut de 60 micras.",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "17 - Stent coronario con recubrimiento de SIROLIMUS. En cromo-cobalto. Polímero biodegradable. Grosor de strut de 60 micras."
+      }
+     }
+    },
+    {
+     "numero": "Lote 17 (TED 842889-2026)",
+     "objeto": "18 - Stent coronario con recubrimiento de SIROLIMUS y ACIDO GRASO. En cromo-cobalto. Con depósitos abluminosos. Sin polímero y con recubrimiento de ca",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "18 - Stent coronario con recubrimiento de SIROLIMUS y ACIDO GRASO. En cromo-cobalto. Con depósitos abluminosos. Sin polímero y con recubrimiento de ca"
+      }
+     }
+    },
+    {
+     "numero": "Lote 18 (TED 842889-2026)",
+     "objeto": "19 - Stent coronario con recubrimiento de SIROLIMUS. En cromo-cobalto. Con estructura tubular coarrugada y superficie microporosa. Polímero biodegrada",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "19 - Stent coronario con recubrimiento de SIROLIMUS. En cromo-cobalto. Con estructura tubular coarrugada y superficie microporosa. Polímero biodegrada"
+      }
+     }
+    },
+    {
+     "numero": "Lote 19 (TED 842889-2026)",
+     "objeto": "20 - Stent coronario con recubrimiento de SIROLIMUS. En Acero Inoxidable. Con estructura tubular coarrugada y superficie microporosa. Polímero biodegr",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "20 - Stent coronario con recubrimiento de SIROLIMUS. En Acero Inoxidable. Con estructura tubular coarrugada y superficie microporosa. Polímero biodegr"
+      }
+     }
+    },
+    {
+     "numero": "Lote 20 (TED 842889-2026)",
+     "objeto": "21 - Stent coronario con recubrimiento de SIROLIMUS. En cromo-cobalto. Polímero bioabsorbible de PLLA*",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "21 - Stent coronario con recubrimiento de SIROLIMUS. En cromo-cobalto. Polímero bioabsorbible de PLLA*"
+      }
+     }
+    },
+    {
+     "numero": "Lote 21 (TED 842889-2026)",
+     "objeto": "22 - Stent coronario con recubrimiento de EVEROLIMUS. En cromo-cobalto. Polímero bioabsorbible de PLLA+PLGA . Grosor de strut de 50 micras.",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "22 - Stent coronario con recubrimiento de EVEROLIMUS. En cromo-cobalto. Polímero bioabsorbible de PLLA+PLGA . Grosor de strut de 50 micras."
+      }
+     }
+    },
+    {
+     "numero": "Lote 22 (TED 842889-2026)",
+     "objeto": "23 - Stent coronario con recubrimiento de RAPAMICINA. En Acero inoxidable y con iones de carbono implantados en superficie. Polímero bioabsorbible de",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "23 - Stent coronario con recubrimiento de RAPAMICINA. En Acero inoxidable y con iones de carbono implantados en superficie. Polímero bioabsorbible de"
+      }
+     }
+    },
+    {
+     "numero": "Lote 23 (TED 842889-2026)",
+     "objeto": "24 - Stent coronario metálico sin recubrimiento de fármaco. En cromo-cobalto recubierto aleación titanio y óxido nítrico",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "24 - Stent coronario metálico sin recubrimiento de fármaco. En cromo-cobalto recubierto aleación titanio y óxido nítrico"
+      }
+     }
+    },
+    {
+     "numero": "Lote 24 (TED 842889-2026)",
+     "objeto": "25 - Stent coronario metálico sin recubrimiento de fármaco. En acero inoxidable, aleaciones especiales, acero recubierto de carbono, cromo-platino, cr",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "25 - Stent coronario metálico sin recubrimiento de fármaco. En acero inoxidable, aleaciones especiales, acero recubierto de carbono, cromo-platino, cr"
+      }
+     }
+    },
+    {
+     "numero": "Lote 25 (TED 842889-2026)",
+     "objeto": "26 - Stent coronario fabricado en Magnesio reabsorbible, con recubrimiento de polímero de PLLA con liberación de SIROLIMUS.",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "26 - Stent coronario fabricado en Magnesio reabsorbible, con recubrimiento de polímero de PLLA con liberación de SIROLIMUS."
+      }
+     }
+    },
+    {
+     "numero": "Lote 26 (TED 842889-2026)",
+     "objeto": "27 - Stent coronario fabricado en material reabsorbible con bajo grosor puntal ± 100 micras. Polímero bioabsorbible de PDLLA liberador de SIROLIMUS.",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "27 - Stent coronario fabricado en material reabsorbible con bajo grosor puntal ± 100 micras. Polímero bioabsorbible de PDLLA liberador de SIROLIMUS."
+      }
+     }
+    },
+    {
+     "numero": "Lote 27 (TED 842889-2026)",
+     "objeto": "28 - Stent coronario de cromo - cobalto, con recubrimiento, diseñado para reparación de fugas coronarias debidas a perforación arterial.",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "28 - Stent coronario de cromo - cobalto, con recubrimiento, diseñado para reparación de fugas coronarias debidas a perforación arterial."
+      }
+     }
+    },
+    {
+     "numero": "Lote 28 (TED 842889-2026)",
+     "objeto": "29 - Stent de cromo cobalto, para tratamiento de la rama principal de bifurcaciones coronarias Stents provistos de fármaco antiproliferativo.Con polím",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "29 - Stent de cromo cobalto, para tratamiento de la rama principal de bifurcaciones coronarias Stents provistos de fármaco antiproliferativo.Con polím"
+      }
+     }
+    },
+    {
+     "numero": "Lote 29 (TED 842889-2026)",
+     "objeto": "30 - Stent de cromo cobalto, para tratamiento de la rama principal hacia la rama lateral de bifurcaciones coronarias. Polímero bioabsorbible y liberad",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "30 - Stent de cromo cobalto, para tratamiento de la rama principal hacia la rama lateral de bifurcaciones coronarias. Polímero bioabsorbible y liberad"
+      }
+     }
+    },
+    {
+     "numero": "Lote 30 (TED 842889-2026)",
+     "objeto": "31 - Catéter balón de poliamida. Punta conificada con perfil de entrada de 0,016\" y perfil de cruce de 0,021\". Dos marcadores radiopacos de 0,7 mm. P",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "31 - Catéter balón de poliamida. Punta conificada con perfil de entrada de 0,016\" y perfil de cruce de 0,021\". Dos marcadores radiopacos de 0,7 mm. P"
+      }
+     }
+    },
+    {
+     "numero": "Lote 32 (TED 842889-2026)",
+     "objeto": "33 - Catéter balón de nylon, con pleglado triple. Punta conificada con perfil de entrada de 0,016\". Dos marcadores radiopacos. Recubrimiento hidrofíli",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "33 - Catéter balón de nylon, con pleglado triple. Punta conificada con perfil de entrada de 0,016\". Dos marcadores radiopacos. Recubrimiento hidrofíli"
+      }
+     }
+    },
+    {
+     "numero": "Lote 34 (TED 842889-2026)",
+     "objeto": "35 - Catéter balón de nylon para tratamiento de oclusiones coronarias crónicas. Punta conificada atraumática con perfil de entrada de 0,016\" y perfil",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "35 - Catéter balón de nylon para tratamiento de oclusiones coronarias crónicas. Punta conificada atraumática con perfil de entrada de 0,016\" y perfil"
+      }
+     }
+    },
+    {
+     "numero": "Lote 35 (TED 842889-2026)",
+     "objeto": "36 - Catéter balón de Pebax, con plegado hasta 4 pliegues. Recubrimiento de ptfe. Perfil de entrada 0,018\" y perfil de cruce de 0,035\". Puerta de sali",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "36 - Catéter balón de Pebax, con plegado hasta 4 pliegues. Recubrimiento de ptfe. Perfil de entrada 0,018\" y perfil de cruce de 0,035\". Puerta de sali"
+      }
+     }
+    },
+    {
+     "numero": "Lote 36 (TED 842889-2026)",
+     "objeto": "37 - Cateter balón de Poliamida y nylon. Perfil de entrada 0,016\" y perfil de cruce 0,024\". Dos marcas radiopacas de platino/iridio. Vaina pelable pro",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "37 - Cateter balón de Poliamida y nylon. Perfil de entrada 0,016\" y perfil de cruce 0,024\". Dos marcas radiopacas de platino/iridio. Vaina pelable pro"
+      }
+     }
+    },
+    {
+     "numero": "Lote 37 (TED 842889-2026)",
+     "objeto": "38 - Cateter Balón de Poliamida y Grilamid. Punta cónica con perfil de entrada de 0,016 y perfil de cruce de 0,036 (0,025 - 0,047). Dos marcadores rad",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "38 - Cateter Balón de Poliamida y Grilamid. Punta cónica con perfil de entrada de 0,016 y perfil de cruce de 0,036 (0,025 - 0,047). Dos marcadores rad"
+      }
+     }
+    },
+    {
+     "numero": "Lote 38 (TED 842889-2026)",
+     "objeto": "39 - Catéter balón de poliamida. Perfil de cruce de 0,026\". Catéter con eje proximal de acero inoxidable de 1,9F y eje distal de poliamida de de 2,6F.",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "39 - Catéter balón de poliamida. Perfil de cruce de 0,026\". Catéter con eje proximal de acero inoxidable de 1,9F y eje distal de poliamida de de 2,6F."
+      }
+     }
+    },
+    {
+     "numero": "Lote 39 (TED 842889-2026)",
+     "objeto": "40 - Catéter balón de poliamida de alta resistencia. Punta conificada con perfil de entrada de 0,019\" y perfil de cruce de 0,031\". Dos marcadores radi",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "40 - Catéter balón de poliamida de alta resistencia. Punta conificada con perfil de entrada de 0,019\" y perfil de cruce de 0,031\". Dos marcadores radi"
+      }
+     }
+    },
+    {
+     "numero": "Lote 41 (TED 842889-2026)",
+     "objeto": "42 - Catéter balón de Pebax indicado para oclusiones crónicas de perfil ultrabajo, con diseño de triple plegado. Perfil de entrada 0,016 y perfil de c",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "42 - Catéter balón de Pebax indicado para oclusiones crónicas de perfil ultrabajo, con diseño de triple plegado. Perfil de entrada 0,016 y perfil de c"
+      }
+     }
+    },
+    {
+     "numero": "Lote 42 (TED 842889-2026)",
+     "objeto": "43 - Catéter balón de Comax de intercambio rápido. Hipotubo reducido en zona distal ± 1,9 F. Con recubrimiento hidrofílico extendido.Perfil de entrada",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "43 - Catéter balón de Comax de intercambio rápido. Hipotubo reducido en zona distal ± 1,9 F. Con recubrimiento hidrofílico extendido.Perfil de entrada"
+      }
+     }
+    },
+    {
+     "numero": "Lote 43 (TED 842889-2026)",
+     "objeto": "44 - Catéter balón de Pebax con protector de PTFE. Construcción del hipotubo con dos componentes tubulares de diferente rigidez, con recubrimiento hid",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "44 - Catéter balón de Pebax con protector de PTFE. Construcción del hipotubo con dos componentes tubulares de diferente rigidez, con recubrimiento hid"
+      }
+     }
+    },
+    {
+     "numero": "Lote 44 (TED 842889-2026)",
+     "objeto": "45 - Catéter balón, material del balón Co-polímero semicristalino. Perfil de entrada 0,017. Marcadores radiopacos de platino/iridio. Recubrimiento hid",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "45 - Catéter balón, material del balón Co-polímero semicristalino. Perfil de entrada 0,017. Marcadores radiopacos de platino/iridio. Recubrimiento hid"
+      }
+     }
+    },
+    {
+     "numero": "Lote 45 (TED 842889-2026)",
+     "objeto": "46 - 46 - Catéter balón con plegado de 3 a 6 pliegues. Material del balón Grilamid. Recubrimiento hidrofílico. Punta cónica con*",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "46 - 46 - Catéter balón con plegado de 3 a 6 pliegues. Material del balón Grilamid. Recubrimiento hidrofílico. Punta cónica con*"
+      }
+     }
+    },
+    {
+     "numero": "Lote 46 (TED 842889-2026)",
+     "objeto": "47 - Catéter balón de Pebax, con sistema de liberación de diseño conificado con punta de alta visibilidad. Perfil de entrada de 0,016\". Recubrimiento",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "47 - Catéter balón de Pebax, con sistema de liberación de diseño conificado con punta de alta visibilidad. Perfil de entrada de 0,016\". Recubrimiento"
+      }
+     }
+    },
+    {
+     "numero": "Lote 47 (TED 842889-2026)",
+     "objeto": "48 - Catéter balón con plegado 2-3 pliegues. Perfil de entrada 0,016\" y perfil de cruce 0,022\". Recubrimiento hidrofílico. Presión nominal 6 atm, pres",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "48 - Catéter balón con plegado 2-3 pliegues. Perfil de entrada 0,016\" y perfil de cruce 0,022\". Recubrimiento hidrofílico. Presión nominal 6 atm, pres"
+      }
+     }
+    },
+    {
+     "numero": "Lote 48 (TED 842889-2026)",
+     "objeto": "49 - Catéter balón con plegado en tres capas. Perfil de cruce 0,031\". Recubrimiento hidrofílico externo e hidrofóbico en el lumen. Presión nominal 6 a",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "49 - Catéter balón con plegado en tres capas. Perfil de cruce 0,031\". Recubrimiento hidrofílico externo e hidrofóbico en el lumen. Presión nominal 6 a"
+      }
+     }
+    },
+    {
+     "numero": "Lote 49 (TED 842889-2026)",
+     "objeto": "50 - Catéter balón de Nylon con plegado 2-3 pliegues con distensibilidad controlada. Perfil de entrada 0,016\", perfil de cruce 0,023. Recubrimiento hi",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "50 - Catéter balón de Nylon con plegado 2-3 pliegues con distensibilidad controlada. Perfil de entrada 0,016\", perfil de cruce 0,023. Recubrimiento hi"
+      }
+     }
+    },
+    {
+     "numero": "Lote 50 (TED 842889-2026)",
+     "objeto": "51 - Catéter balón de tres pliegues, posibilidad de trabajar en rango de presiones de los balones semi-distensibles. Perfil de entrada 0,016\", perfil",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "51 - Catéter balón de tres pliegues, posibilidad de trabajar en rango de presiones de los balones semi-distensibles. Perfil de entrada 0,016\", perfil"
+      }
+     }
+    },
+    {
+     "numero": "Lote 51 (TED 842889-2026)",
+     "objeto": "52 - Catéter balón de intercambio rápido con recubrimiento hidrofílico externo e hidrofóbico interno. Perfil de entrada 0,0154\". Presión media de rotu",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "52 - Catéter balón de intercambio rápido con recubrimiento hidrofílico externo e hidrofóbico interno. Perfil de entrada 0,0154\". Presión media de rotu"
+      }
+     }
+    },
+    {
+     "numero": "Lote 52 (TED 842889-2026)",
+     "objeto": "53 - Catéter balón de Pebax con plegado triple. Punta conificada con perfil de entrada de 0,017\" y perfil de cruce de 0,021\". Marcadores radiopacos fl",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "53 - Catéter balón de Pebax con plegado triple. Punta conificada con perfil de entrada de 0,017\" y perfil de cruce de 0,021\". Marcadores radiopacos fl"
+      }
+     }
+    },
+    {
+     "numero": "Lote 53 (TED 842889-2026)",
+     "objeto": "54 - Catéter balón de nylon con perfil de cruce de 0,26 mm y perfil de entrada de 0,40 - 0,42 mm. Presión nominal 6 atm, presión de rotura 14 atm. Diá",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "54 - Catéter balón de nylon con perfil de cruce de 0,26 mm y perfil de entrada de 0,40 - 0,42 mm. Presión nominal 6 atm, presión de rotura 14 atm. Diá"
+      }
+     }
+    },
+    {
+     "numero": "Lote 54 (TED 842889-2026)",
+     "objeto": "56 - Catéter balón de poliamida, diseño de intercambio rápido. Punta conificada de perfil ahusado con perfil de entrada de 0,016\" y perfil de cruce 0,",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "56 - Catéter balón de poliamida, diseño de intercambio rápido. Punta conificada de perfil ahusado con perfil de entrada de 0,016\" y perfil de cruce 0,"
+      }
+     }
+    },
+    {
+     "numero": "Lote 56 (TED 842889-2026)",
+     "objeto": "58 - Catéter balón de nylon, diseño de intercambio rápido. Punta conificada con perfil de entrada de 0,016\". Recubrimiento hidrofílico. Hipotubo dotad",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "58 - Catéter balón de nylon, diseño de intercambio rápido. Punta conificada con perfil de entrada de 0,016\". Recubrimiento hidrofílico. Hipotubo dotad"
+      }
+     }
+    },
+    {
+     "numero": "Lote 57 (TED 842889-2026)",
+     "objeto": "59 - Catéter balón de nylon, con diseño de intercambio rápido con sistema de plegado triple. Perfil de entrada de 0,018\". Recubrimiento hidrofílico. H",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "59 - Catéter balón de nylon, con diseño de intercambio rápido con sistema de plegado triple. Perfil de entrada de 0,018\". Recubrimiento hidrofílico. H"
+      }
+     }
+    },
+    {
+     "numero": "Lote 61 (TED 842889-2026)",
+     "objeto": "63 - Catéter balón de poliamida de alta resistencia, punta conificada, distensibilidad menor de 4%, perfil de cruce 0,031\". Dos marcas radiopacas de p",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "63 - Catéter balón de poliamida de alta resistencia, punta conificada, distensibilidad menor de 4%, perfil de cruce 0,031\". Dos marcas radiopacas de p"
+      }
+     }
+    },
+    {
+     "numero": "Lote 62 (TED 842889-2026)",
+     "objeto": "64 - Catéter balón de Pebax. Perfil de entrada 0,017 y perfil de cruce 0,033\". Recubrimiento hidrofílico. Marcadores radiopacos de platino/iridio enga",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "64 - Catéter balón de Pebax. Perfil de entrada 0,017 y perfil de cruce 0,033\". Recubrimiento hidrofílico. Marcadores radiopacos de platino/iridio enga"
+      }
+     }
+    },
+    {
+     "numero": "Lote 63 (TED 842889-2026)",
+     "objeto": "65 - Catéter balón de doble capa con construcción del hipotubo con dos componentes tubulares de diferente rigidez, con recubrimiento hidrofóbico. Perf",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "65 - Catéter balón de doble capa con construcción del hipotubo con dos componentes tubulares de diferente rigidez, con recubrimiento hidrofóbico. Perf"
+      }
+     }
+    },
+    {
+     "numero": "Lote 65 (TED 842889-2026)",
+     "objeto": "67 - 67 - Catéter balón con plegado de 3 a 6 pliegues. Material del balón Grilamid. Recubrimiento hidrofílico.*",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "67 - 67 - Catéter balón con plegado de 3 a 6 pliegues. Material del balón Grilamid. Recubrimiento hidrofílico.*"
+      }
+     }
+    },
+    {
+     "numero": "Lote 66 (TED 842889-2026)",
+     "objeto": "68 - Catéter balón de intercambio rápido, de Nylon y Plasticizer, con sistema de liberación de diseño conificado. Perfil de entrada 0,015\" y perfil de",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "68 - Catéter balón de intercambio rápido, de Nylon y Plasticizer, con sistema de liberación de diseño conificado. Perfil de entrada 0,015\" y perfil de"
+      }
+     }
+    },
+    {
+     "numero": "Lote 67 (TED 842889-2026)",
+     "objeto": "69 - Catéter balón de intercambio rápido, con diseño de tres pliegues. Recubrimiento hidrofílico externo e interno de PTFE. Perfil de entrada 0,018\",",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "69 - Catéter balón de intercambio rápido, con diseño de tres pliegues. Recubrimiento hidrofílico externo e interno de PTFE. Perfil de entrada 0,018\","
+      }
+     }
+    },
+    {
+     "numero": "Lote 68 (TED 842889-2026)",
+     "objeto": "70 - Catéter balón, material del balón doble capa de Nylon. Perfil de cruce 0,0347\". Recubrimiento hidrofílico e hidrofóbico. Presión nominal 14 atm,",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "70 - Catéter balón, material del balón doble capa de Nylon. Perfil de cruce 0,0347\". Recubrimiento hidrofílico e hidrofóbico. Presión nominal 14 atm,"
+      }
+     }
+    }
+   ],
+   "renglones_total": 101,
+   "claves": [
+    "ted:842889-2026",
+    "tedproc:49ddd6df-646c-48d9-beff-120521bb5afd",
+    "exp:es:2021/00560"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 842889-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/842889-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 842889-2026",
+    "url": "https://ted.europa.eu/es/notice/-/detail/842889-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Stents, balloons, mitral interventions: OSAKIDETZA - Servicio Vasco de Salud - Organización Central awards 89 cardiovascular items",
+     "resumen": "OSAKIDETZA - Servicio Vasco de Salud - Organización Central published \"Suministro de material hemodinámica (Stent coronario, catéter dilatación coronaria, sistema de reparación de válvula mitral y material de valvuloplastia para las OO.SS de Osakidetza\" (89 of 101 items are cardiovascular). Products: stents, balloons, mitral interventions. Detected automatically on TED.",
+     "accion": "Review the items and attachments of the procedure."
+    }
+   }
+  },
+  {
+   "id": "es-ted-15d32156-d094-444a-abb1-51ae8da49e6f",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "adjudicacion",
+   "fecha": "2026-12-03",
+   "ambito": "A Coruña",
+   "organismo": "Área Sanitaria da Coruña e Cee - Servicio Gallego de Salud",
+   "titulo": "Soporte circulatorio: Área Sanitaria da Coruña e Cee - Servicio Gallego de Salud adjudica 1 renglón cardiovascular por 644.000 €",
+   "resumen": "Área Sanitaria da Coruña e Cee - Servicio Gallego de Salud publicó \"Suministro Sucesivo de dispositivos de asistencia ventricular izquierda implantable de larga duración, para los servicios de cardiología y cirugía cardíaca del Área Sanitaria da Coruña e Cee.\" (1 renglón). Productos: soporte circulatorio. Valor estimado de los renglones cardiovasculares: 644.000 €. Adjudicatarios: VITACOR MEDICAL, S.L.. Detectado automáticamente en TED.",
+   "accion": "Revisar los renglones y los anexos del proceso.",
+   "licitaciones": [
+    {
+     "numero": "Lote 1 (TED 839317-2026)",
+     "objeto": "Suministro de dispositivos de asistencia ventricular izquierda implantable de larga duración",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Suministro de dispositivos de asistencia ventricular izquierda implantable de larga duración"
+      }
+     },
+     "monto": "644.000 €"
+    }
+   ],
+   "renglones_total": 1,
+   "claves": [
+    "ted:839317-2026",
+    "tedproc:15d32156-d094-444a-abb1-51ae8da49e6f",
+    "exp:es:NA-ASC1-26-056"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 839317-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/839317-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 839317-2026",
+    "url": "https://ted.europa.eu/es/notice/-/detail/839317-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Circulatory support: Área Sanitaria da Coruña e Cee - Servicio Gallego de Salud awards 1 cardiovascular item worth 644.000 €",
+     "resumen": "Área Sanitaria da Coruña e Cee - Servicio Gallego de Salud published \"Suministro Sucesivo de dispositivos de asistencia ventricular izquierda implantable de larga duración, para los servicios de cardiología y cirugía cardíaca del Área Sanitaria da Coruña e Cee.\" (1 item). Products: circulatory support. Estimated value of the cardiovascular items: 644.000 €. Awarded to: VITACOR MEDICAL, S.L.. Detected automatically on TED.",
+     "accion": "Review the items and attachments of the procedure."
+    }
+   }
+  },
+  {
    "id": "es-listas-espera-quirurgicas-record-jun-2026",
    "nivel": "amarillo",
    "tipo": "otro",
@@ -1003,6 +2379,186 @@
      "titulo": "Surgical waiting lists hit a record: 897,259 patients and an average 124-day wait",
      "resumen": "According to Ministry of Health statistics with data to June 2026, 897,259 patients are waiting for surgery in the National Health System, 64,531 more than in June 2025, with the average wait rising from 118 to 124 days and 20.9% waiting more than six months. Plastic Surgery (263 days), Neurosurgery (176) and Angiology and Vascular Surgery (162) have the longest waits; Cardiac Surgery the shortest (57 days). The average wait for a specialist consultation is 97 days.",
      "accion": "Implant and surgical-supply providers and contracted centers: list pressure drives regional catch-up plans and referrals; follow contracts by specialty."
+    }
+   }
+  },
+  {
+   "id": "es-ted-1efe612f-59cc-4b66-a267-6d0d0a59ef6b",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "adjudicacion",
+   "fecha": "2026-12-02",
+   "ambito": "Barakaldo",
+   "organismo": "OSAKIDETZA - Servicio Vasco de Salud - Hospital Universitario Cruces (Impulsora)",
+   "titulo": "Electrofisiología, hemodinamia, marcapasos / CRT-P: OSAKIDETZA - Servicio Vasco de Salud - Hospital Universitario Cruces… adjudica 14 renglones cardiovasculares",
+   "resumen": "OSAKIDETZA - Servicio Vasco de Salud - Hospital Universitario Cruces (Impulsora) publicó \"Suministro de Material para el Servicio de Electrofisiología de la OSI Ezkerraldea Enkarterri Cruces\" (14 de 16 renglones son cardiovasculares). Productos: electrofisiología, hemodinamia, marcapasos / CRT-P. Detectado automáticamente en TED.",
+   "accion": "Revisar los renglones y los anexos del proceso.",
+   "licitaciones": [
+    {
+     "numero": "Lote 1 (TED 837594-2026)",
+     "objeto": "2 - AGUJA TRANSEPTAL TIPO BRK 18G ±98CM DIFERENTES CURVAS",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "2 - AGUJA TRANSEPTAL TIPO BRK 18G ±98CM DIFERENTES CURVAS"
+      }
+     }
+    },
+    {
+     "numero": "Lote 2 (TED 837594-2026)",
+     "objeto": "3 - CATÉTER ABLACIÓN ELECTROFISIOLOGÍA CON IRRIGACIÓN PUNTA F 7F ±4MM",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "3 - CATÉTER ABLACIÓN ELECTROFISIOLOGÍA CON IRRIGACIÓN PUNTA F 7F ±4MM"
+      }
+     }
+    },
+    {
+     "numero": "Lote 3 (TED 837594-2026)",
+     "objeto": "4 - CATÉTER DIAGNÓSTICO ELECTROFISIOLÓGICO 4 POLOS DIFERENTES CURVAS 6F ±115CM",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "4 - CATÉTER DIAGNÓSTICO ELECTROFISIOLÓGICO 4 POLOS DIFERENTES CURVAS 6F ±115CM"
+      }
+     }
+    },
+    {
+     "numero": "Lote 4 (TED 837594-2026)",
+     "objeto": "5 - CATÉTER ABLACIÓN ESTÁNDAR ELECTROFISIOLOGÍA 7F",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "5 - CATÉTER ABLACIÓN ESTÁNDAR ELECTROFISIOLOGÍA 7F"
+      }
+     }
+    },
+    {
+     "numero": "Lote 5 (TED 837594-2026)",
+     "objeto": "6 - CATÉTER ABLACIÓN PEDIÁTRICO ELECTROFISIOLOGÍA 6F",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "6 - CATÉTER ABLACIÓN PEDIÁTRICO ELECTROFISIOLOGÍA 6F"
+      }
+     }
+    },
+    {
+     "numero": "Lote 6 (TED 837594-2026)",
+     "objeto": "7 - CATÉTER DIAGNÓSTICO ELECTROFISIOLÓGICO FLUTTER 7F",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "7 - CATÉTER DIAGNÓSTICO ELECTROFISIOLÓGICO FLUTTER 7F"
+      }
+     }
+    },
+    {
+     "numero": "Lote 7 (TED 837594-2026)",
+     "objeto": "8 - CATÉTER DIAGNÓSTICO ELECTROFISIOLÓGICO SENO CORONARIO 5F",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "8 - CATÉTER DIAGNÓSTICO ELECTROFISIOLÓGICO SENO CORONARIO 5F"
+      }
+     }
+    },
+    {
+     "numero": "Lote 8 (TED 837594-2026)",
+     "objeto": "9 - CATÉTER DIAGNÓSTICO ELECTROFISIOLÓGICO SENO CORONARIO UNIDIRECCIONAL CURVA D 10 ELECTRODOS ±2MM 6F ±115CM",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "9 - CATÉTER DIAGNÓSTICO ELECTROFISIOLÓGICO SENO CORONARIO UNIDIRECCIONAL CURVA D 10 ELECTRODOS ±2MM 6F ±115CM"
+      }
+     }
+    },
+    {
+     "numero": "Lote 9 (TED 837594-2026)",
+     "objeto": "10 - CATÉTERES DE ABLACIÓN Y DIAGNÓSTICO PARA EL TRATAMIENTO DE ARRITMIAS CON NAVEGADOR ELECTROANATÓMICO",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "10 - CATÉTERES DE ABLACIÓN Y DIAGNÓSTICO PARA EL TRATAMIENTO DE ARRITMIAS CON NAVEGADOR ELECTROANATÓMICO"
+      }
+     }
+    },
+    {
+     "numero": "Lote 10 (TED 837594-2026)",
+     "objeto": "11 - CATÉTERES DE ABLACIÓN Y/O DIAGNÓSTICO PARA DIVERSOS PROCEDIMIENTOS ELECTROSIFIOLÓGICOS",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "11 - CATÉTERES DE ABLACIÓN Y/O DIAGNÓSTICO PARA DIVERSOS PROCEDIMIENTOS ELECTROSIFIOLÓGICOS"
+      }
+     }
+    },
+    {
+     "numero": "Lote 11 (TED 837594-2026)",
+     "objeto": "12 - INTRODUCTOR TRANSEPTAL 10F ±6067CM",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "12 - INTRODUCTOR TRANSEPTAL 10F ±6067CM"
+      }
+     }
+    },
+    {
+     "numero": "Lote 12 (TED 837594-2026)",
+     "objeto": "13 - INTRODUCTOR VASCULAR DEFLECTABLE 8,5F",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "13 - INTRODUCTOR VASCULAR DEFLECTABLE 8,5F"
+      }
+     }
+    },
+    {
+     "numero": "Lote 13 (TED 837594-2026)",
+     "objeto": "14 - INTRODUCTOR VASCULAR SUBCLAVIA PARA MARCAPASOS DIFERENTES F",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "14 - INTRODUCTOR VASCULAR SUBCLAVIA PARA MARCAPASOS DIFERENTES F"
+      }
+     }
+    },
+    {
+     "numero": "Lote 14 (TED 837594-2026)",
+     "objeto": "15 - INTRODUCTOR VASCULAR VALVULADO MULLINS 8,5F ±60CM",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "15 - INTRODUCTOR VASCULAR VALVULADO MULLINS 8,5F ±60CM"
+      }
+     }
+    }
+   ],
+   "renglones_total": 16,
+   "claves": [
+    "ted:837594-2026",
+    "tedproc:1efe612f-59cc-4b66-a267-6d0d0a59ef6b",
+    "exp:es:2023/01485"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 837594-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/837594-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 837594-2026",
+    "url": "https://ted.europa.eu/es/notice/-/detail/837594-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Electrophysiology, cath lab supplies, pacemakers / CRT-P: OSAKIDETZA - Servicio Vasco de Salud - Hospital Universitario Cruces… awards 14 cardiovascular items",
+     "resumen": "OSAKIDETZA - Servicio Vasco de Salud - Hospital Universitario Cruces (Impulsora) published \"Suministro de Material para el Servicio de Electrofisiología de la OSI Ezkerraldea Enkarterri Cruces\" (14 of 16 items are cardiovascular). Products: electrophysiology, cath lab supplies, pacemakers / CRT-P. Detected automatically on TED.",
+     "accion": "Review the items and attachments of the procedure."
     }
    }
   },
@@ -1097,6 +2653,78 @@
      "titulo": "AEMPS orders withdrawal of all sterile compounded preparations from a Valencia pharmacy",
      "resumen": "AEMPS ordered, through pharmaceutical alert R_41/2026, the market withdrawal of all units of sterile compounded preparations made by the Luis Corbí pharmacy (Valencia), after an inspection found serious deficiencies in manufacturing and quality-control conditions that cannot guarantee the sterility of the preparations (injectables, ophthalmic ointments and eye drops, among others). The measure follows earlier alerts R_35/2026, R_39/2026 and R_40/2026 over microbiological contamination of a batch of injectable betamethasone made at the same pharmacy.",
      "accion": "Healthcare facilities holding sterile compounded preparations from this pharmacy: stop using them and return them to the compounding pharmacy."
+    }
+   }
+  },
+  {
+   "id": "es-ted-1243a057-acbf-44e2-aec5-1c76b3f01973",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "adjudicacion",
+   "fecha": "2026-11-30",
+   "ambito": "Zaragoza",
+   "organismo": "Gerencia Sector Sanitario de Zaragoza 2",
+   "titulo": "Hemodinamia: Gerencia Sector Sanitario de Zaragoza 2 adjudica 2 renglones cardiovasculares",
+   "resumen": "Gerencia Sector Sanitario de Zaragoza 2 publicó \"Diverso material para la realización de Intervenciones Diagnósticas o Terapéuticas en Patologías Congénitas en la Unidad de Hemodinámica del Hospital Universitario Miguel Servet de Zaragoza\" (2 renglones). Productos: hemodinamia. Detectado automáticamente en TED.",
+   "accion": "Revisar los renglones y los anexos del proceso.",
+   "licitaciones": [
+    {
+     "numero": "Lote 2 (TED 828838-2026)",
+     "objeto": "Lote 2: Cód. 11253",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Lote 2: Cód. 11253"
+      }
+     }
+    },
+    {
+     "numero": "Lote 6 (TED 828838-2026)",
+     "objeto": "Lote 6: Cód. 62360",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Lote 6: Cód. 62360"
+      }
+     }
+    }
+   ],
+   "renglones_total": 1,
+   "claves": [
+    "ted:828838-2026",
+    "tedproc:1243a057-acbf-44e2-aec5-1c76b3f01973",
+    "exp:es:SAS_Z2_2025_PA_113",
+    "ted:829998-2026",
+    "ted:831534-2026"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 828838-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/828838-2026/pdf"
+    },
+    {
+     "titulo": "Aviso TED 829998-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/829998-2026/pdf"
+    },
+    {
+     "titulo": "Aviso TED 831534-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/831534-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 828838-2026",
+    "url": "https://ted.europa.eu/es/notice/-/detail/831534-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Cath lab supplies: Gerencia Sector Sanitario de Zaragoza 2 awards 2 cardiovascular items",
+     "resumen": "Gerencia Sector Sanitario de Zaragoza 2 published \"Diverso material para la realización de Intervenciones Diagnósticas o Terapéuticas en Patologías Congénitas en la Unidad de Hemodinámica del Hospital Universitario Miguel Servet de Zaragoza\" (2 items). Products: cath lab supplies. Detected automatically on TED.",
+     "accion": "Review the items and attachments of the procedure."
     }
    }
   },

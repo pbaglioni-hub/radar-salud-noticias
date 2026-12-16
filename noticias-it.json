@@ -2,6 +2,860 @@
  "actualizado": "2026-12-16",
  "noticias": [
   {
+   "id": "it-ted-1bbb2929-35fb-47ea-a611-0cc7a980b379",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "adjudicacion",
+   "fecha": "2026-12-17",
+   "ambito": "Teramo",
+   "organismo": "ASL 4 - TERAMO",
+   "titulo": "Hemodinamia: ASL 4 - TERAMO adjudica 1 renglón cardiovascular por 848.000 €",
+   "resumen": "ASL 4 - TERAMO publicó \"Procedura aperta, finalizzata alla conclusione di accordo quadro, per l’affidamento della fornitura di materiale di consumo per iniettori di mezzo di contrasto da fornire in uso gratuito service full\" (1 de 4 renglones son cardiovasculares). Productos: hemodinamia. Valor estimado de los renglones cardiovasculares: 848.000 €. Detectado automáticamente en TED.",
+   "accion": "Revisar los renglones y los anexos del proceso.",
+   "licitaciones": [
+    {
+     "numero": "Lote 4 (TED 877581-2026)",
+     "objeto": "Fornitura di materiale di consumo monouso per iniettori da fornire in service per Angiografia Emodinamica",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Fornitura di materiale di consumo monouso per iniettori da fornire in service per Angiografia Emodinamica"
+      }
+     },
+     "monto": "848.000 €"
+    }
+   ],
+   "renglones_total": 4,
+   "claves": [
+    "ted:877581-2026",
+    "tedproc:1bbb2929-35fb-47ea-a611-0cc7a980b379"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 877581-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/877581-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 877581-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/877581-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Cath lab supplies: ASL 4 - TERAMO awards 1 cardiovascular item worth 848.000 €",
+     "resumen": "ASL 4 - TERAMO published \"Procedura aperta, finalizzata alla conclusione di accordo quadro, per l’affidamento della fornitura di materiale di consumo per iniettori di mezzo di contrasto da fornire in uso gratuito service full\" (1 of 4 items are cardiovascular). Products: cath lab supplies. Estimated value of the cardiovascular items: 848.000 €. Detected automatically on TED.",
+     "accion": "Review the items and attachments of the procedure."
+    }
+   }
+  },
+  {
+   "id": "it-ted-115d3aa4-572e-4888-9e07-00d9972326e8",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-17",
+   "ambito": "ASTI",
+   "organismo": "AZIENDA SANITARIA LOCALE ASTI - ASL AT",
+   "titulo": "Marcapasos / CRT-P, hemodinamia, stents y más: AZIENDA SANITARIA LOCALE ASTI - ASL AT licita 33 renglones cardiovasculares por 35.704.760 €",
+   "resumen": "AZIENDA SANITARIA LOCALE ASTI - ASL AT publicó \"GARA AIC 5 DISPOSITIVI EMODINAMICA 2026\" (33 de 63 renglones son cardiovasculares). Productos: marcapasos / CRT-P, hemodinamia, stents y más. Valor estimado de los renglones cardiovasculares: 35.704.760 €. Cierre de ofertas: 20/1/2027. Detectado automáticamente en TED.",
+   "accion": "Proveedores de marcapasos / CRT-P, hemodinamia, stents y más: revisar los renglones y los anexos y ofertar antes del 20/1/2027.",
+   "licitaciones": [
+    {
+     "numero": "Lote 2 (TED 878179-2026)",
+     "objeto": "Introduttore arterioso di diverso calibro, (French) monouso sterile, con valvola emostatica, sistema di bloccaggio a vite (per pace-maker temporaneo/guida/catetere inserito), anello di ancoraggio, compatibile con guida…",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Introduttore arterioso di diverso calibro, (French) monouso sterile, con valvola emostatica, sistema di bloccaggio a vite (per pace-maker temporaneo/guida/catetere inserito), anello di ancoraggio, compatibile con guida…"
+      }
+     },
+     "apertura": "2027-01-20",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "84.000 €"
+    },
+    {
+     "numero": "Lote 3 (TED 878179-2026)",
+     "objeto": "Introduttore arterioso rivestito in PTFE e con punta tapered e morbida, disponibile in calibri da 5 a 8 French, con valvola emostatica, con anello di ancoraggio e rubinetto a tre vie, compatibile con guida .038 in J, di…",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Introduttore arterioso rivestito in PTFE e con punta tapered e morbida, disponibile in calibri da 5 a 8 French, con valvola emostatica, con anello di ancoraggio e rubinetto a tre vie, compatibile con guida .038 in J, di…"
+      }
+     },
+     "apertura": "2027-01-20",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "487.200 €"
+    },
+    {
+     "numero": "Lote 4 (TED 878179-2026)",
+     "objeto": "Introduttore arterioso rivestito in PTFE e con punta tapered e morbida, disponibile in calibri da 5 a 8 French, con valvola emostatica, con anello di ancoraggio e rubinetto a tre vie, compatibile con guida .038 in J, di…",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Introduttore arterioso rivestito in PTFE e con punta tapered e morbida, disponibile in calibri da 5 a 8 French, con valvola emostatica, con anello di ancoraggio e rubinetto a tre vie, compatibile con guida .038 in J, di…"
+      }
+     },
+     "apertura": "2027-01-20",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "295.680 €"
+    },
+    {
+     "numero": "Lote 5 (TED 878179-2026)",
+     "objeto": "Introduttore arterioso armato in materiale metallico rivestito in PTFE e con punta tapered di diverso calibro (French), con valvola emostatica, anello di ancoraggio e rubinetto a tre vie, compatibile con guida .038 in J…",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Introduttore arterioso armato in materiale metallico rivestito in PTFE e con punta tapered di diverso calibro (French), con valvola emostatica, anello di ancoraggio e rubinetto a tre vie, compatibile con guida .038 in J…"
+      }
+     },
+     "apertura": "2027-01-20",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "55.440 €"
+    },
+    {
+     "numero": "Lote 6 (TED 878179-2026)",
+     "objeto": "Introduttore arterioso con rivestimento in PTFE, punta tapered, calibro fino a 18 F, valvola emostatica, con comprovato utilizzo in procedure di interventistica strutturale, rubinetto a tre vie, compatibile con guida 0.…",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Introduttore arterioso con rivestimento in PTFE, punta tapered, calibro fino a 18 F, valvola emostatica, con comprovato utilizzo in procedure di interventistica strutturale, rubinetto a tre vie, compatibile con guida 0.…"
+      }
+     },
+     "apertura": "2027-01-20",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "285.600 €"
+    },
+    {
+     "numero": "Lote 7 (TED 878179-2026)",
+     "objeto": "Introduttore arterioso con copertura idrofilica, punta tapered, dotato di valvola emostatica a gonfiaggio con soluzione salina attraverso una siringa dedicata (compresa nel kit), elevata flessibilità e resistenza al kin…",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Introduttore arterioso con copertura idrofilica, punta tapered, dotato di valvola emostatica a gonfiaggio con soluzione salina attraverso una siringa dedicata (compresa nel kit), elevata flessibilità e resistenza al kin…"
+      }
+     },
+     "apertura": "2027-01-20",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "246.400 €"
+    },
+    {
+     "numero": "Lote 8 (TED 878179-2026)",
+     "objeto": "Kit introduttore per accesso femorale, disponibile nelle misure da 4 a 11F e lunghezza 10 e 25cm con punta rastremata e transizione liscia tra guaina e dilatatore. Disponibile con miniguida metallica/doppia punta (dritt…",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Kit introduttore per accesso femorale, disponibile nelle misure da 4 a 11F e lunghezza 10 e 25cm con punta rastremata e transizione liscia tra guaina e dilatatore. Disponibile con miniguida metallica/doppia punta (dritt…"
+      }
+     },
+     "apertura": "2027-01-20",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "196.560 €"
+    },
+    {
+     "numero": "Lote 9 (TED 878179-2026)",
+     "objeto": "Catetere guida steerable bi-direzioneale, disponibile con curve della porzione distale inferiori a 25mm (in posizione di massimo bending), lume interno fino a 12F, lunghezza fino a 75cm, adatto per procedure intracardia…",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Catetere guida steerable bi-direzioneale, disponibile con curve della porzione distale inferiori a 25mm (in posizione di massimo bending), lume interno fino a 12F, lunghezza fino a 75cm, adatto per procedure intracardia…"
+      }
+     },
+     "apertura": "2027-01-20",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "344.960 €"
+    },
+    {
+     "numero": "Lote 20 (TED 878179-2026)",
+     "objeto": "Catetere guida sheatless per procedure radiali complesse con minima invasività ed ampio lume interno anche per procedure con doppio stent simultaneo",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Catetere guida sheatless per procedure radiali complesse con minima invasività ed ampio lume interno anche per procedure con doppio stent simultaneo"
+      }
+     },
+     "apertura": "2027-01-20",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "87.360 €"
+    },
+    {
+     "numero": "Lote 21 (TED 878179-2026)",
+     "objeto": "Filo guida con punta diritta ed in J, 0.014” con rivestimento idrofilo, in diversi tipi di flessibilità e supporto ed in differenti lunghezze (almeno fino a 260cm, monouso, sterile",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Filo guida con punta diritta ed in J, 0.014” con rivestimento idrofilo, in diversi tipi di flessibilità e supporto ed in differenti lunghezze (almeno fino a 260cm, monouso, sterile"
+      }
+     },
+     "apertura": "2027-01-20",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "618.800 €"
+    },
+    {
+     "numero": "Lote 22 (TED 878179-2026)",
+     "objeto": "Filo guida per angioplastica coronarica 0.014” con anima in nitinolo distale e acciaio prossimale con giunzione diretta tra i materiali; punta atraumatica; disponibilità sia con punta idrofilica non polimerica per vasi…",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Filo guida per angioplastica coronarica 0.014” con anima in nitinolo distale e acciaio prossimale con giunzione diretta tra i materiali; punta atraumatica; disponibilità sia con punta idrofilica non polimerica per vasi…"
+      }
+     },
+     "apertura": "2027-01-20",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "901.600 €"
+    },
+    {
+     "numero": "Lote 23 (TED 878179-2026)",
+     "objeto": "Filo guida per angioplastica coronarica 0.014” dedicato al trattamento di lesioni complesse e occlusioni coronariche croniche. Struttura di punta con doppio coil unito a tip attraverso intreccio di fili guida. Coil este…",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Filo guida per angioplastica coronarica 0.014” dedicato al trattamento di lesioni complesse e occlusioni coronariche croniche. Struttura di punta con doppio coil unito a tip attraverso intreccio di fili guida. Coil este…"
+      }
+     },
+     "apertura": "2027-01-20",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "896.000 €"
+    },
+    {
+     "numero": "Lote 24 (TED 878179-2026)",
+     "objeto": "Filo guida per angioplastica coronarica 0.014” dedicato al trattamento di lesioni complesse e occlusioni coronariche croniche con particolare capacità di navigazione ed attraversamento dei microcanali presenti nell'occl…",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Filo guida per angioplastica coronarica 0.014” dedicato al trattamento di lesioni complesse e occlusioni coronariche croniche con particolare capacità di navigazione ed attraversamento dei microcanali presenti nell'occl…"
+      }
+     },
+     "apertura": "2027-01-20",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "856.800 €"
+    },
+    {
+     "numero": "Lote 25 (TED 878179-2026)",
+     "objeto": "Filo guida 0.014” disponibile in lunghezze 185 e 300 cm, con curva distale preformata ed estremità distale inferiore a 0.004” per puntura da spazio subintimale e rientro in lume coronarico. Disponibilità di estensione p…",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Filo guida 0.014” disponibile in lunghezze 185 e 300 cm, con curva distale preformata ed estremità distale inferiore a 0.004” per puntura da spazio subintimale e rientro in lume coronarico. Disponibilità di estensione p…"
+      }
+     },
+     "apertura": "2027-01-20",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "40.320 €"
+    },
+    {
+     "numero": "Lote 26 (TED 878179-2026)",
+     "objeto": "Microcatetere con profilo rastremato, diametro esterno pari a 1.7 Fr a livello della punta, shaft distale flessibile, rivestimento con polimero idrofilo sulla porzionale distale per un utilizzo nelle anatomia tortuose,…",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Microcatetere con profilo rastremato, diametro esterno pari a 1.7 Fr a livello della punta, shaft distale flessibile, rivestimento con polimero idrofilo sulla porzionale distale per un utilizzo nelle anatomia tortuose,…"
+      }
+     },
+     "apertura": "2027-01-20",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "369.600 €"
+    },
+    {
+     "numero": "Lote 27 (TED 878179-2026)",
+     "objeto": "Microcatetere a basso profilo, tip distale rastremato, rivestimento con polimero idrofilico esterno per un utilizzo nelle anatomie tortuose, vasi calcifici, approccio anterogrado di occlusioni coronariche. Rivestimento…",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Microcatetere a basso profilo, tip distale rastremato, rivestimento con polimero idrofilico esterno per un utilizzo nelle anatomie tortuose, vasi calcifici, approccio anterogrado di occlusioni coronariche. Rivestimento…"
+      }
+     },
+     "apertura": "2027-01-20",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "1.344.000 €"
+    },
+    {
+     "numero": "Lote 29 (TED 878179-2026)",
+     "objeto": "Catetere a palloncino a basso profilo con forma asimmetrica per preciso posizionamento subintimale lungo l'asse del vaso, compatibile con guida 0.014” dedicato al rientro controllato nel vero lume distale durante interv…",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Catetere a palloncino a basso profilo con forma asimmetrica per preciso posizionamento subintimale lungo l'asse del vaso, compatibile con guida 0.014” dedicato al rientro controllato nel vero lume distale durante interv…"
+      }
+     },
+     "apertura": "2027-01-20",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "154.000 €"
+    },
+    {
+     "numero": "Lote 30 (TED 878179-2026)",
+     "objeto": "Microcatetere a basso profilo con punta atraumatica per il superamento di occlusioni coronariche croniche all'interno del vero lume o in alternativa tramite il passaggio controllato subintimale, compatibile con guide 0.…",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Microcatetere a basso profilo con punta atraumatica per il superamento di occlusioni coronariche croniche all'interno del vero lume o in alternativa tramite il passaggio controllato subintimale, compatibile con guide 0.…"
+      }
+     },
+     "apertura": "2027-01-20",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "156.800 €"
+    },
+    {
+     "numero": "Lote 31 (TED 878179-2026)",
+     "objeto": "Sistema di embolizzazione vascolare a rilascio di coil con formazione di aggregati compatibili con il distretto coronarico particolarmente adatte ad emostasi d'emergenza in caso di perforazione coronarica; l'emostasi de…",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Sistema di embolizzazione vascolare a rilascio di coil con formazione di aggregati compatibili con il distretto coronarico particolarmente adatte ad emostasi d'emergenza in caso di perforazione coronarica; l'emostasi de…"
+      }
+     },
+     "apertura": "2027-01-20",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "383.040 €"
+    },
+    {
+     "numero": "Lote 35 (TED 878179-2026)",
+     "objeto": "Sistema monorail coassiale flessibile da introdurre in catetere guida per angioplastica con lume interno ampio per supporto passivo per delivery di palloni/stent in vasi tortuosi o calcifici. Utilizzo per esternalizzazi…",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Sistema monorail coassiale flessibile da introdurre in catetere guida per angioplastica con lume interno ampio per supporto passivo per delivery di palloni/stent in vasi tortuosi o calcifici. Utilizzo per esternalizzazi…"
+      }
+     },
+     "apertura": "2027-01-20",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "372.400 €"
+    },
+    {
+     "numero": "Lote 41 (TED 878179-2026)",
+     "objeto": "Dispositivo percutaneo di chiusura di forame ovale pervio in grado di garantire la chiusura di difetti anche molto ampi; autoespandibile, recuperabile e riposizionabile. Dotato di tutti gli accessori necessari per una c…",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Dispositivo percutaneo di chiusura di forame ovale pervio in grado di garantire la chiusura di difetti anche molto ampi; autoespandibile, recuperabile e riposizionabile. Dotato di tutti gli accessori necessari per una c…"
+      }
+     },
+     "apertura": "2027-01-20",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "1.747.200 €"
+    },
+    {
+     "numero": "Lote 42 (TED 878179-2026)",
+     "objeto": "Sistema completo di chiusura del forame ovale pervio, doppio disco con dispositivo a maglie metalliche compatte ricoperte in platino, adatto all'utilizzo in pazienti con allergia/ipersensibilità al nickel, comprensivo d…",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Sistema completo di chiusura del forame ovale pervio, doppio disco con dispositivo a maglie metalliche compatte ricoperte in platino, adatto all'utilizzo in pazienti con allergia/ipersensibilità al nickel, comprensivo d…"
+      }
+     },
+     "apertura": "2027-01-20",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "1.512.000 €"
+    },
+    {
+     "numero": "Lote 45 (TED 878179-2026)",
+     "objeto": "Dispositivo percutaneo per la chiusura transcatetere di leaks paravalvolari mitralici ed aortici, (adatto sia per valvole meccaniche sia per valvole biologiche), autoespandibile, con architettura in nitinolo, riposizion…",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Dispositivo percutaneo per la chiusura transcatetere di leaks paravalvolari mitralici ed aortici, (adatto sia per valvole meccaniche sia per valvole biologiche), autoespandibile, con architettura in nitinolo, riposizion…"
+      }
+     },
+     "apertura": "2027-01-20",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "1.176.000 €"
+    },
+    {
+     "numero": "Lote 48 (TED 878179-2026)",
+     "objeto": "Palloni non complianti per valvuloplastica percutanea mitralica, di basso profilo, di differenti diametri e differenti lunghezze con disegno del pallone atto a facilitare il posizionamento transvalvolare, monouso, steri…",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Palloni non complianti per valvuloplastica percutanea mitralica, di basso profilo, di differenti diametri e differenti lunghezze con disegno del pallone atto a facilitare il posizionamento transvalvolare, monouso, steri…"
+      }
+     },
+     "apertura": "2027-01-20",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "245.000 €"
+    },
+    {
+     "numero": "Lote 49 (TED 878179-2026)",
+     "objeto": "Pallone non compliante per valvuloplastica aortica caratterizzato da basso profilo compatibili con introduttore femorale di piccolo diametro (massimo 9 Fr per diametri fino a 26mm) al fine di poter eseguire la procedura…",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Pallone non compliante per valvuloplastica aortica caratterizzato da basso profilo compatibili con introduttore femorale di piccolo diametro (massimo 9 Fr per diametri fino a 26mm) al fine di poter eseguire la procedura…"
+      }
+     },
+     "apertura": "2027-01-20",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "809.200 €"
+    },
+    {
+     "numero": "Lote 51 (TED 878179-2026)",
+     "objeto": "Catetere per contropulsazione aortica compatibile con macchine Arrow, diametro da 7.5 french, disponibile in taglie da 34ml a 50ml, comprensivo di adattatore, monouso, sterile",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Catetere per contropulsazione aortica compatibile con macchine Arrow, diametro da 7.5 french, disponibile in taglie da 34ml a 50ml, comprensivo di adattatore, monouso, sterile"
+      }
+     },
+     "apertura": "2027-01-20",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "1.489.600 €"
+    },
+    {
+     "numero": "Lote 52 (TED 878179-2026)",
+     "objeto": "Sistema di assistenza ventricolare sx completamente percutanea che comporti il solo accesso arterioso e sia in grado di garantire fino a 2 l/min di portata cardiaca, dotato di tutti gli accessori necessari per un corret…",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Sistema di assistenza ventricolare sx completamente percutanea che comporti il solo accesso arterioso e sia in grado di garantire fino a 2 l/min di portata cardiaca, dotato di tutti gli accessori necessari per un corret…"
+      }
+     },
+     "apertura": "2027-01-20",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "3.696.000 €"
+    },
+    {
+     "numero": "Lote 53 (TED 878179-2026)",
+     "objeto": "Sistema di assistenza ventricolare sx completamente percutanea che comporti il solo accesso arterioso e sia in grado di garantire oltre 2 l/min di portata cardiaca, dotato di tutti gli accessori necessari per un corrett…",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Sistema di assistenza ventricolare sx completamente percutanea che comporti il solo accesso arterioso e sia in grado di garantire oltre 2 l/min di portata cardiaca, dotato di tutti gli accessori necessari per un corrett…"
+      }
+     },
+     "apertura": "2027-01-20",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "5.390.000 €"
+    },
+    {
+     "numero": "Lote 55 (TED 878179-2026)",
+     "objeto": "Sistema percutaneo transcatetere per il trattamento dell'insufficienza tricuspidalica severa sintomatica costituito da due stent valvolati autoespandibili da posizionare in vena cava superiore ed inferiore. Architettura…",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Sistema percutaneo transcatetere per il trattamento dell'insufficienza tricuspidalica severa sintomatica costituito da due stent valvolati autoespandibili da posizionare in vena cava superiore ed inferiore. Architettura…"
+      }
+     },
+     "apertura": "2027-01-20",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "2.100.000 €"
+    },
+    {
+     "numero": "Lote 56 (TED 878179-2026)",
+     "objeto": "Sistema percutaneo transcatetere dedicato al trattamento dell'insufficienza mitralica severa con tecnica “edge to edge” (TEER). Comprensivo di tutti gli accessori necessari. Monouso, sterile",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Sistema percutaneo transcatetere dedicato al trattamento dell'insufficienza mitralica severa con tecnica “edge to edge” (TEER). Comprensivo di tutti gli accessori necessari. Monouso, sterile"
+      }
+     },
+     "apertura": "2027-01-20",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "6.160.000 €"
+    },
+    {
+     "numero": "Lote 57 (TED 878179-2026)",
+     "objeto": "Sistema automatico AI-assisted per la valutazione funzionale della stenosi coronarica e del microcircolo tramite singola proiezione angiografica, che non necessiti l’uso di fili guida intracoronarici o di farmaci vasodi…",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Sistema automatico AI-assisted per la valutazione funzionale della stenosi coronarica e del microcircolo tramite singola proiezione angiografica, che non necessiti l’uso di fili guida intracoronarici o di farmaci vasodi…"
+      }
+     },
+     "apertura": "2027-01-20",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "840.000 €"
+    },
+    {
+     "numero": "Lote 58 (TED 878179-2026)",
+     "objeto": "Sistema per aterectomia coronarica laser composto da catetere e generatore dedicato (soggetto a canone di noleggio annuale) adatto per il trattamento di lesioni coronariche complesse, utilizzabile con qualsiasi filoguid…",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Sistema per aterectomia coronarica laser composto da catetere e generatore dedicato (soggetto a canone di noleggio annuale) adatto per il trattamento di lesioni coronariche complesse, utilizzabile con qualsiasi filoguid…"
+      }
+     },
+     "apertura": "2027-01-20",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "1.120.000 €"
+    },
+    {
+     "numero": "Lote 63 (TED 878179-2026)",
+     "objeto": "Sistema di litotrissia intravascolare coronarico/periferico indicato in pazienti che presentano stenosi coronariche non trattabili con sistemi di aterectomia rotazionale/orbitale caratterizzato da rilascio di energia me…",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Sistema di litotrissia intravascolare coronarico/periferico indicato in pazienti che presentano stenosi coronariche non trattabili con sistemi di aterectomia rotazionale/orbitale caratterizzato da rilascio di energia me…"
+      }
+     },
+     "apertura": "2027-01-20",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "1.243.200 €"
+    }
+   ],
+   "renglones_total": 63,
+   "claves": [
+    "ted:878179-2026",
+    "tedproc:115d3aa4-572e-4888-9e07-00d9972326e8"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 878179-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/878179-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 878179-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/878179-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Pacemakers / CRT-P, cath lab supplies, stents and more: AZIENDA SANITARIA LOCALE ASTI - ASL AT tenders 33 cardiovascular items worth 35.704.760 €",
+     "resumen": "AZIENDA SANITARIA LOCALE ASTI - ASL AT published \"GARA AIC 5 DISPOSITIVI EMODINAMICA 2026\" (33 of 63 items are cardiovascular). Products: pacemakers / CRT-P, cath lab supplies, stents and more. Estimated value of the cardiovascular items: 35.704.760 €. Bid deadline: 20/1/2027. Detected automatically on TED.",
+     "accion": "Suppliers of pacemakers / CRT-P, cath lab supplies, stents and more: review the items and attachments and bid before 20/1/2027."
+    }
+   }
+  },
+  {
+   "id": "it-ted-14f48265-495e-4822-b04c-b25b41ca9afd",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "adjudicacion",
+   "fecha": "2026-12-17",
+   "ambito": "Viterbo",
+   "organismo": "ASL Viterbo",
+   "titulo": "Hemodinamia, endoprótesis / aorta, balones y más: ASL Viterbo adjudica 27 renglones cardiovasculares por 11.634.835 €",
+   "resumen": "ASL Viterbo publicó \"FORNITURA DI DEVICE PER RADIOLOGIA INTERVENTISTICA VASCOLARE ED EXTRAVASCOLARE, PER INTERVENTISTICA ENDOVASCOLARE, PER NEURORADIOLOGIA INTERVENTISTICA VASCOLARE E SPINALE E PER CHIRURGIA VASCOLARE\" (27 de 174 renglones son cardiovasculares). Productos: hemodinamia, endoprótesis / aorta, balones y más. Valor estimado de los renglones cardiovasculares: 11.634.835 €. Detectado automáticamente en TED.",
+   "accion": "Revisar los renglones y los anexos del proceso.",
+   "licitaciones": [
+    {
+     "numero": "Lote 1 (TED 878479-2026)",
+     "objeto": "INTRODUTTORI VASCOLARI IDROFILI",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "INTRODUTTORI VASCOLARI IDROFILI"
+      }
+     },
+     "monto": "671.000 €"
+    },
+    {
+     "numero": "Lote 2 (TED 878479-2026)",
+     "objeto": "INTRODUTTORI VASCOLARI PER ACCESSO FEMORALE CONTROLATERALE",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "INTRODUTTORI VASCOLARI PER ACCESSO FEMORALE CONTROLATERALE"
+      }
+     },
+     "monto": "118.950 €"
+    },
+    {
+     "numero": "Lote 3 (TED 878479-2026)",
+     "objeto": "INTRODUTTORI VASCOLARI PER ACCESSO FEMORALE CONTROLATERALE",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "INTRODUTTORI VASCOLARI PER ACCESSO FEMORALE CONTROLATERALE"
+      }
+     },
+     "monto": "137.250 €"
+    },
+    {
+     "numero": "Lote 4 (TED 878479-2026)",
+     "objeto": "INTRODUTTORI VASCOLARI GRANDI DIAMETRI",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "INTRODUTTORI VASCOLARI GRANDI DIAMETRI"
+      }
+     },
+     "monto": "265.350 €"
+    },
+    {
+     "numero": "Lote 6 (TED 878479-2026)",
+     "objeto": "INTRODUTTORE VASCOLARE PER ENDOPROTESI",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "INTRODUTTORE VASCOLARE PER ENDOPROTESI"
+      }
+     },
+     "monto": "219.600 €"
+    },
+    {
+     "numero": "Lote 57 (TED 878479-2026)",
+     "objeto": "Catetere a palloncino per litotrissia ad ultrasuoni endovascolare",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Catetere a palloncino per litotrissia ad ultrasuoni endovascolare"
+      }
+     },
+     "monto": "427.000 €"
+    },
+    {
+     "numero": "Lote 63 (TED 878479-2026)",
+     "objeto": "ENDOPROTESI AORTICHE ADDOMINALI MODULARI SOTTORENALI",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "ENDOPROTESI AORTICHE ADDOMINALI MODULARI SOTTORENALI"
+      }
+     },
+     "monto": "1.982.500 €"
+    },
+    {
+     "numero": "Lote 64 (TED 878479-2026)",
+     "objeto": "ENDOPROTESI AORTICA ADDOMINALE CONFORMABILE",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "ENDOPROTESI AORTICA ADDOMINALE CONFORMABILE"
+      }
+     },
+     "monto": "427.000 €"
+    },
+    {
+     "numero": "Lote 65 (TED 878479-2026)",
+     "objeto": "ENDOPROTESI AORTA ADDOMINALE",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "ENDOPROTESI AORTA ADDOMINALE"
+      }
+     },
+     "monto": "1.708.000 €"
+    },
+    {
+     "numero": "Lote 66 (TED 878479-2026)",
+     "objeto": "ENDOPROTESI AORTICHE ADDOMINALI MODULARI A BASSO PROFILO",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "ENDOPROTESI AORTICHE ADDOMINALI MODULARI A BASSO PROFILO"
+      }
+     },
+     "monto": "793.000 €"
+    },
+    {
+     "numero": "Lote 67 (TED 878479-2026)",
+     "objeto": "ENDOPROTESI AORTICHE ADDOMINALI MODULARI SOPRARENALI CON STENT IN NITINOLO",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "ENDOPROTESI AORTICHE ADDOMINALI MODULARI SOPRARENALI CON STENT IN NITINOLO"
+      }
+     },
+     "monto": "854.000 €"
+    },
+    {
+     "numero": "Lote 68 (TED 878479-2026)",
+     "objeto": "ENDOPROTESI AORTA ADDOMINALE",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "ENDOPROTESI AORTA ADDOMINALE"
+      }
+     },
+     "monto": "427.000 €"
+    },
+    {
+     "numero": "Lote 69 (TED 878479-2026)",
+     "objeto": "ENDOPROTESI PER ANEURISMA ARTERIA ILIACA",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "ENDOPROTESI PER ANEURISMA ARTERIA ILIACA"
+      }
+     },
+     "monto": "1.006.500 €"
+    },
+    {
+     "numero": "Lote 70 (TED 878479-2026)",
+     "objeto": "ENDOPROTESI AORTICHE TORACICHE CONFORMABILI",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "ENDOPROTESI AORTICHE TORACICHE CONFORMABILI"
+      }
+     },
+     "monto": "561.200 €"
+    },
+    {
+     "numero": "Lote 75 (TED 878479-2026)",
+     "objeto": "ENDOPROTESI AORTICHE TORACICHE E TORACO-ADDOMINALI CON STENT IN ACCIAIO/NITINOL",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "ENDOPROTESI AORTICHE TORACICHE E TORACO-ADDOMINALI CON STENT IN ACCIAIO/NITINOL"
+      }
+     },
+     "monto": "683.200 €"
+    },
+    {
+     "numero": "Lote 77 (TED 878479-2026)",
+     "objeto": "ENDOPROTESI PER IL TRATTAMENTO DELL’ARCO AORTICO/AORTA TORACICA DISCENDENTE CON BRANCH PER LA SUCCLAVIA",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "ENDOPROTESI PER IL TRATTAMENTO DELL’ARCO AORTICO/AORTA TORACICA DISCENDENTE CON BRANCH PER LA SUCCLAVIA"
+      }
+     },
+     "monto": "439.200 €"
+    },
+    {
+     "numero": "Lote 78 (TED 878479-2026)",
+     "objeto": "SISTEMA PER FISSAGGIO DI ENDOPROTESI AORTICHE",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "SISTEMA PER FISSAGGIO DI ENDOPROTESI AORTICHE"
+      }
+     },
+     "monto": "213.500 €"
+    },
+    {
+     "numero": "Lote 105 (TED 878479-2026)",
+     "objeto": "SISTEMA PER ABLAZIONE A MICROONDE",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "SISTEMA PER ABLAZIONE A MICROONDE"
+      }
+     },
+     "monto": "76.250 €"
+    },
+    {
+     "numero": "Lote 106 (TED 878479-2026)",
+     "objeto": "SISTEMA PER TERMOABLAZIONE A RADIOFREQUENZA",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "SISTEMA PER TERMOABLAZIONE A RADIOFREQUENZA"
+      }
+     },
+     "monto": "61.000 €"
+    },
+    {
+     "numero": "Lote 107 (TED 878479-2026)",
+     "objeto": "AGO ELETTRODO A RADIOFREQUENZA PER ABLAZIONE TIROIDE E TESSUTO OSSEO",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "AGO ELETTRODO A RADIOFREQUENZA PER ABLAZIONE TIROIDE E TESSUTO OSSEO"
+      }
+     },
+     "monto": "183.000 €"
+    },
+    {
+     "numero": "Lote 120 (TED 878479-2026)",
+     "objeto": "INTRODUTTORI RADIALI PER PROCEDURE NEUROVASCOLARI",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "INTRODUTTORI RADIALI PER PROCEDURE NEUROVASCOLARI"
+      }
+     },
+     "monto": "152.500 €"
+    },
+    {
+     "numero": "Lote 198 (TED 878479-2026)",
+     "objeto": "PROTESI VASCOLARI RETTE CORTE",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "PROTESI VASCOLARI RETTE CORTE"
+      }
+     },
+     "monto": "7320 €"
+    },
+    {
+     "numero": "Lote 199 (TED 878479-2026)",
+     "objeto": "PROTESI VASCOLARI RETTE LUNGHE",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "PROTESI VASCOLARI RETTE LUNGHE"
+      }
+     },
+     "monto": "14.640 €"
+    },
+    {
+     "numero": "Lote 200 (TED 878479-2026)",
+     "objeto": "PROTESI VASCOLARI BIFORCATE",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "PROTESI VASCOLARI BIFORCATE"
+      }
+     },
+     "monto": "24.400 €"
+    },
+    {
+     "numero": "Lote 205 (TED 878479-2026)",
+     "objeto": "PROTESI VASCOLARI IN e-PTFE PER DIALISI",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "PROTESI VASCOLARI IN e-PTFE PER DIALISI"
+      }
+     },
+     "monto": "59.475 €"
+    },
+    {
+     "numero": "Lote 208 (TED 878479-2026)",
+     "objeto": "Protesi vascolari rette in Dacron Knitted",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Protesi vascolari rette in Dacron Knitted"
+      }
+     },
+     "monto": "61.000 €"
+    },
+    {
+     "numero": "Lote 209 (TED 878479-2026)",
+     "objeto": "Protesi vascolari biforcata in Dacron Knitted",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Protesi vascolari biforcata in Dacron Knitted"
+      }
+     },
+     "monto": "61.000 €"
+    }
+   ],
+   "renglones_total": 174,
+   "claves": [
+    "ted:878479-2026",
+    "tedproc:14f48265-495e-4822-b04c-b25b41ca9afd"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 878479-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/878479-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 878479-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/878479-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Cath lab supplies, endografts / aorta, balloons and more: ASL Viterbo awards 27 cardiovascular items worth 11.634.835 €",
+     "resumen": "ASL Viterbo published \"FORNITURA DI DEVICE PER RADIOLOGIA INTERVENTISTICA VASCOLARE ED EXTRAVASCOLARE, PER INTERVENTISTICA ENDOVASCOLARE, PER NEURORADIOLOGIA INTERVENTISTICA VASCOLARE E SPINALE E PER CHIRURGIA VASCOLARE\" (27 of 174 items are cardiovascular). Products: cath lab supplies, endografts / aorta, balloons and more. Estimated value of the cardiovascular items: 11.634.835 €. Detected automatically on TED.",
+     "accion": "Review the items and attachments of the procedure."
+    }
+   }
+  },
+  {
    "id": "it-policlinico-milano-circolazione-extracorporea-2026",
    "nivel": "amarillo",
    "tipo": "licitacion",
@@ -644,6 +1498,136 @@
    }
   },
   {
+   "id": "it-ted-4a105097-5abe-4804-bbea-a784b3f632b2",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "adjudicacion",
+   "fecha": "2026-12-04",
+   "ambito": "PADOVA",
+   "organismo": "Azienda Zero",
+   "titulo": "Soporte circulatorio: Azienda Zero adjudica 3 renglones cardiovasculares por 3.656.880 €",
+   "resumen": "Azienda Zero publicó \"Procedura aperta per la fornitura di dispositivi per supporto circolatorio (cannule) in fabbisogno alle Aziende Sanitarie della Regione del Veneto, all’Azienda Sanitaria Universitaria Integrata del Trentino e all’Aziend…\" (3 de 15 renglones son cardiovasculares). Productos: soporte circulatorio. Valor estimado de los renglones cardiovasculares: 3.656.880 €. Detectado automáticamente en TED.",
+   "accion": "Revisar los renglones y los anexos del proceso.",
+   "licitaciones": [
+    {
+     "numero": "Lote 2 (TED 845702-2026)",
+     "objeto": "Cannule da ECMO venose giugulari a doppio lume",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Cannule da ECMO venose giugulari a doppio lume"
+      }
+     },
+     "monto": "243.000 €"
+    },
+    {
+     "numero": "Lote 3 (TED 845702-2026)",
+     "objeto": "Cannule a due stadi per assistenza ventricolare destra con accesso percutaneo giugulare",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Cannule a due stadi per assistenza ventricolare destra con accesso percutaneo giugulare"
+      }
+     },
+     "monto": "808.920 €"
+    },
+    {
+     "numero": "Lote 6 (TED 845702-2026)",
+     "objeto": "Cannule da ECMO adulte",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Cannule da ECMO adulte"
+      }
+     },
+     "monto": "2.604.960 €"
+    }
+   ],
+   "renglones_total": 15,
+   "claves": [
+    "ted:845702-2026",
+    "tedproc:4a105097-5abe-4804-bbea-a784b3f632b2"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 845702-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/845702-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 845702-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/845702-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Circulatory support: Azienda Zero awards 3 cardiovascular items worth 3.656.880 €",
+     "resumen": "Azienda Zero published \"Procedura aperta per la fornitura di dispositivi per supporto circolatorio (cannule) in fabbisogno alle Aziende Sanitarie della Regione del Veneto, all’Azienda Sanitaria Universitaria Integrata del Trentino e all’Aziend…\" (3 of 15 items are cardiovascular). Products: circulatory support. Estimated value of the cardiovascular items: 3.656.880 €. Detected automatically on TED.",
+     "accion": "Review the items and attachments of the procedure."
+    }
+   }
+  },
+  {
+   "id": "it-ted-844484-2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "plan",
+   "fecha": "2026-12-04",
+   "ambito": "Italia",
+   "organismo": "AZIENDA SANITARIA UNIVERSITARIA INTEGRATA DEL TRENTINO",
+   "titulo": "Soporte circulatorio: AZIENDA SANITARIA UNIVERSITARIA INTEGRATA DEL TRENTINO anuncia la compra de 2 renglones cardiovasculares",
+   "resumen": "AZIENDA SANITARIA UNIVERSITARIA INTEGRATA DEL TRENTINO publicó \"Avviso di consultazione preliminare di mercato per la fornitura di sistemi per la circolazione extracorporea da destinare alla U.O. di Cardiochirurgia del Presidio Ospedaliero S. Chiara di Trento: Lotto 1, n. 2 Macchine…\" (2 renglones). Productos: soporte circulatorio. Detectado automáticamente en TED.",
+   "accion": "Revisar los renglones y los anexos del proceso.",
+   "licitaciones": [
+    {
+     "numero": "Lote 1 (TED 844484-2026)",
+     "objeto": "Avviso di consultazione preliminare di mercato per la fornitura di sistemi per la circolazione extracorporea da destinare alla U.O. di Cardiochirurgia del Presidio Ospedaliero S. Chiara di Trento: Lotto 1, n. 2 Macchine…",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Avviso di consultazione preliminare di mercato per la fornitura di sistemi per la circolazione extracorporea da destinare alla U.O. di Cardiochirurgia del Presidio Ospedaliero S. Chiara di Trento: Lotto 1, n. 2 Macchine…"
+      }
+     }
+    },
+    {
+     "numero": "Lote 2 (TED 844484-2026)",
+     "objeto": "Avviso di consultazione preliminare di mercato per la fornitura di sistemi per la circolazione extracorporea da destinare alla U.O. di Cardiochirurgia del Presidio Ospedaliero S. Chiara di Trento: Lotto 2, n. 2 scambiat…",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Avviso di consultazione preliminare di mercato per la fornitura di sistemi per la circolazione extracorporea da destinare alla U.O. di Cardiochirurgia del Presidio Ospedaliero S. Chiara di Trento: Lotto 2, n. 2 scambiat…"
+      }
+     }
+    }
+   ],
+   "renglones_total": 2,
+   "claves": [
+    "ted:844484-2026"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 844484-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/844484-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 844484-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/844484-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Circulatory support: AZIENDA SANITARIA UNIVERSITARIA INTEGRATA DEL TRENTINO announces a future purchase of 2 cardiovascular items",
+     "resumen": "AZIENDA SANITARIA UNIVERSITARIA INTEGRATA DEL TRENTINO published \"Avviso di consultazione preliminare di mercato per la fornitura di sistemi per la circolazione extracorporea da destinare alla U.O. di Cardiochirurgia del Presidio Ospedaliero S. Chiara di Trento: Lotto 1, n. 2 Macchine…\" (2 items). Products: circulatory support. Detected automatically on TED.",
+     "accion": "Review the items and attachments of the procedure."
+    }
+   }
+  },
+  {
    "id": "it-areacom-abruzzo-pacemaker-defibrillatori-ted-2026",
    "nivel": "amarillo",
    "tipo": "licitacion",
@@ -985,6 +1969,56 @@
    }
   },
   {
+   "id": "it-ted-ffd403a6-7872-47f9-b289-00853d8f5e7d",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "adjudicacion",
+   "fecha": "2026-12-03",
+   "ambito": "RAGUSA",
+   "organismo": "Azienda Sanitaria Provinciale di Ragusa",
+   "titulo": "Hemodinamia: Azienda Sanitaria Provinciale di Ragusa adjudica 1 renglón cardiovascular por 33.847 €",
+   "resumen": "Azienda Sanitaria Provinciale di Ragusa publicó \"PROCEDURA APERTA\" (1 de 43 renglones son cardiovasculares). Productos: hemodinamia. Valor estimado de los renglones cardiovasculares: 33.847 €. Detectado automáticamente en TED.",
+   "accion": "Revisar los renglones y los anexos del proceso.",
+   "licitaciones": [
+    {
+     "numero": "Lote 6 (TED 841114-2026)",
+     "objeto": "Apparecchio in dotazione ad emodinamica del P.O di Ragusa",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Apparecchio in dotazione ad emodinamica del P.O di Ragusa"
+      }
+     },
+     "monto": "33.847 €"
+    }
+   ],
+   "renglones_total": 43,
+   "claves": [
+    "ted:841114-2026",
+    "tedproc:ffd403a6-7872-47f9-b289-00853d8f5e7d"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 841114-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/841114-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 841114-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/841114-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Cath lab supplies: Azienda Sanitaria Provinciale di Ragusa awards 1 cardiovascular item worth 33.847 €",
+     "resumen": "Azienda Sanitaria Provinciale di Ragusa published \"PROCEDURA APERTA\" (1 of 43 items are cardiovascular). Products: cath lab supplies. Estimated value of the cardiovascular items: 33.847 €. Detected automatically on TED.",
+     "accion": "Review the items and attachments of the procedure."
+    }
+   }
+  },
+  {
    "id": "it-ospedale-comunita-mombaroccio-dic-2026",
    "nivel": "verde",
    "tipo": "otro",
@@ -1056,6 +2090,382 @@
    }
   },
   {
+   "id": "it-ted-d543467e-616e-4408-a9da-c58108e82243",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-02",
+   "ambito": "Cosenza (CS)",
+   "organismo": "ASP Cosenza - Ufficio Provveditorato",
+   "titulo": "Hemodinamia: ASP Cosenza - Ufficio Provveditorato licita 1 renglón cardiovascular por 200.655 €",
+   "resumen": "ASP Cosenza - Ufficio Provveditorato publicó \"AVVISO PUBBLICO URGENTE DI INDAGINE DI MERCATO PROCEDURA NEGOZIATA SOTTOSOGLIA ART. 50, COMMA 1, LETT. E), D.LGS. 36/2023 FORNITURA PONTE URGENTE DI DISPOSITIVI MEDICI PER LE ATTIVITA' DI EMODINAMICA DEI PRESIDI OSPEDAL…\" (1 renglón). Productos: hemodinamia. Valor estimado de los renglones cardiovasculares: 200.655 €. Detectado automáticamente en TED.",
+   "accion": "Revisar los renglones y los anexos del proceso.",
+   "licitaciones": [
+    {
+     "numero": "Lote 1 (TED 837556-2026)",
+     "objeto": "AVVISO PUBBLICO URGENTE DI INDAGINE DI MERCATO PROCEDURA NEGOZIATA SOTTOSOGLIA ART. 50, COMMA 1, LETT. E), D.LGS. 36/2023 FORNITURA PONTE URGENTE DI DISPOSITIVI MEDICI PER LE ATTIVITA' DI EMODINAMICA DEI PRESIDI OSPEDAL…",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "AVVISO PUBBLICO URGENTE DI INDAGINE DI MERCATO PROCEDURA NEGOZIATA SOTTOSOGLIA ART. 50, COMMA 1, LETT. E), D.LGS. 36/2023 FORNITURA PONTE URGENTE DI DISPOSITIVI MEDICI PER LE ATTIVITA' DI EMODINAMICA DEI PRESIDI OSPEDAL…"
+      }
+     },
+     "monto": "200.655 €"
+    }
+   ],
+   "renglones_total": 1,
+   "claves": [
+    "ted:837556-2026",
+    "tedproc:d543467e-616e-4408-a9da-c58108e82243"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 837556-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/837556-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 837556-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/837556-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Cath lab supplies: ASP Cosenza - Ufficio Provveditorato tenders 1 cardiovascular item worth 200.655 €",
+     "resumen": "ASP Cosenza - Ufficio Provveditorato published \"AVVISO PUBBLICO URGENTE DI INDAGINE DI MERCATO PROCEDURA NEGOZIATA SOTTOSOGLIA ART. 50, COMMA 1, LETT. E), D.LGS. 36/2023 FORNITURA PONTE URGENTE DI DISPOSITIVI MEDICI PER LE ATTIVITA' DI EMODINAMICA DEI PRESIDI OSPEDAL…\" (1 item). Products: cath lab supplies. Estimated value of the cardiovascular items: 200.655 €. Detected automatically on TED.",
+     "accion": "Review the items and attachments of the procedure."
+    }
+   }
+  },
+  {
+   "id": "it-ted-bf575f7a-eba7-4a5d-8de1-36e8f6b85935",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "adjudicacion",
+   "fecha": "2026-12-02",
+   "ambito": "VENEZIA",
+   "organismo": "AZIENDA ULSS N. 3 SERENISSIMA",
+   "titulo": "Soporte circulatorio: AZIENDA ULSS N. 3 SERENISSIMA adjudica 1 renglón cardiovascular por 1.615.000 €",
+   "resumen": "AZIENDA ULSS N. 3 SERENISSIMA publicó \"Procedura aperta telematica per la fornitura di n. 3 sistemi di circolazione extracorporea, bypass cardiopolmonare, chirurgia mininvasiva per l’U.O.C. di Cardiochirurgia del P.O. di Mestre con relativo consumabile.\" (1 renglón). Productos: soporte circulatorio. Valor estimado de los renglones cardiovasculares: 1.615.000 €. Adjudicatarios: SPECTRUM MEDICAL SRL. Detectado automáticamente en TED.",
+   "accion": "Revisar los renglones y los anexos del proceso.",
+   "licitaciones": [
+    {
+     "numero": "Lote 1 (TED 838752-2026)",
+     "objeto": "Procedura aperta telematica per la fornitura di n. 3 sistemi di circolazione extracorporea, bypass cardiopolmonare, chirurgia mininvasiva per l’U.O.C. di Cardiochirurgia del P.O. di Mestre con relativo consumabile.",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Procedura aperta telematica per la fornitura di n. 3 sistemi di circolazione extracorporea, bypass cardiopolmonare, chirurgia mininvasiva per l’U.O.C. di Cardiochirurgia del P.O. di Mestre con relativo consumabile."
+      }
+     },
+     "monto": "1.615.000 €"
+    }
+   ],
+   "renglones_total": 1,
+   "claves": [
+    "ted:838752-2026",
+    "tedproc:bf575f7a-eba7-4a5d-8de1-36e8f6b85935"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 838752-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/838752-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 838752-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/838752-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Circulatory support: AZIENDA ULSS N. 3 SERENISSIMA awards 1 cardiovascular item worth 1.615.000 €",
+     "resumen": "AZIENDA ULSS N. 3 SERENISSIMA published \"Procedura aperta telematica per la fornitura di n. 3 sistemi di circolazione extracorporea, bypass cardiopolmonare, chirurgia mininvasiva per l’U.O.C. di Cardiochirurgia del P.O. di Mestre con relativo consumabile.\" (1 item). Products: circulatory support. Estimated value of the cardiovascular items: 1.615.000 €. Awarded to: SPECTRUM MEDICAL SRL. Detected automatically on TED.",
+     "accion": "Review the items and attachments of the procedure."
+    }
+   }
+  },
+  {
+   "id": "it-ted-69a34f99-c98e-45e1-9c37-b687e3842338",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "adjudicacion",
+   "fecha": "2026-12-01",
+   "ambito": "PADOVA",
+   "organismo": "Azienda Ospedale-Università Padova",
+   "titulo": "Hemodinamia: Azienda Ospedale-Università Padova adjudica 1 renglón cardiovascular por 812.000 €",
+   "resumen": "Azienda Ospedale-Università Padova publicó \"ID 25A139 Fornitura di angiografo per la UOSD Emodinamica e Cardiologia Interventistica\" (1 renglón). Productos: hemodinamia. Valor estimado de los renglones cardiovasculares: 812.000 €. Adjudicatarios: PHILIPS SPA. Detectado automáticamente en TED.",
+   "accion": "Revisar los renglones y los anexos del proceso.",
+   "licitaciones": [
+    {
+     "numero": "Lote 1 (TED 832347-2026)",
+     "objeto": "ID 25A139 Fornitura di angiografo per la UOSD Emodinamica e Cardiologia Interventistica",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "ID 25A139 Fornitura di angiografo per la UOSD Emodinamica e Cardiologia Interventistica"
+      }
+     },
+     "monto": "812.000 €"
+    }
+   ],
+   "renglones_total": 1,
+   "claves": [
+    "ted:832347-2026",
+    "tedproc:69a34f99-c98e-45e1-9c37-b687e3842338"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 832347-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/832347-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 832347-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/832347-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Cath lab supplies: Azienda Ospedale-Università Padova awards 1 cardiovascular item worth 812.000 €",
+     "resumen": "Azienda Ospedale-Università Padova published \"ID 25A139 Fornitura di angiografo per la UOSD Emodinamica e Cardiologia Interventistica\" (1 item). Products: cath lab supplies. Estimated value of the cardiovascular items: 812.000 €. Awarded to: PHILIPS SPA. Detected automatically on TED.",
+     "accion": "Review the items and attachments of the procedure."
+    }
+   }
+  },
+  {
+   "id": "it-ted-ef26b85f-07d0-479b-ae99-5657d2cd522e",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "adjudicacion",
+   "fecha": "2026-12-01",
+   "ambito": "CATANIA",
+   "organismo": "AZIENDA OSPEDALIERA CANNIZZARO",
+   "titulo": "Hemodinamia, stents, electrofisiología y más: AZIENDA OSPEDALIERA CANNIZZARO adjudica 17 renglones cardiovasculares por 7.856.068 €",
+   "resumen": "AZIENDA OSPEDALIERA CANNIZZARO publicó \"Procedura aperta finalizzata alla conclusione di un accordo quadro per la fornitura, per somministrazione, di materiale specialistico di neuroradiologia, in gara centralizzata per bacino orientale ,per un periodo di ann…\" (17 de 259 renglones son cardiovasculares). Productos: hemodinamia, stents, electrofisiología y más. Valor estimado de los renglones cardiovasculares: 7.856.068 €. Detectado automáticamente en TED.",
+   "accion": "Revisar los renglones y los anexos del proceso.",
+   "licitaciones": [
+    {
+     "numero": "Lote 49 (TED 833724-2026)",
+     "objeto": "INTRODUTTORE FEMORALE",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "INTRODUTTORE FEMORALE"
+      }
+     },
+     "monto": "116.853 €"
+    },
+    {
+     "numero": "Lote 81 (TED 833724-2026)",
+     "objeto": "INTRODUTTORE VASCOLARE DIREZIONABILE VALVOLATO RIVESTITO DA EPTFE",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "INTRODUTTORE VASCOLARE DIREZIONABILE VALVOLATO RIVESTITO DA EPTFE"
+      }
+     },
+     "monto": "189.641 €"
+    },
+    {
+     "numero": "Lote 90 (TED 833724-2026)",
+     "objeto": "INTRODUTTORE FEMORALE",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "INTRODUTTORE FEMORALE"
+      }
+     },
+     "monto": "38.646 €"
+    },
+    {
+     "numero": "Lote 122 (TED 833724-2026)",
+     "objeto": "STENT INTRACRANICO, SUPPORTO INTRALUME DI ASSISTENZA PER IL TRATTAMENTO DELLE PATOLOGIE NEUROVASCOLARI, IN COMBINAZIONE CON SPIRALI",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "STENT INTRACRANICO, SUPPORTO INTRALUME DI ASSISTENZA PER IL TRATTAMENTO DELLE PATOLOGIE NEUROVASCOLARI, IN COMBINAZIONE CON SPIRALI"
+      }
+     },
+     "monto": "776.229 €"
+    },
+    {
+     "numero": "Lote 148 (TED 833724-2026)",
+     "objeto": "Kit monouso per ablazione",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Kit monouso per ablazione"
+      }
+     },
+     "monto": "247.333 €"
+    },
+    {
+     "numero": "Lote 182 (TED 833724-2026)",
+     "objeto": "MICROCATETERE PER RILASCIO DEVICE NEUROVASCOLARI",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "MICROCATETERE PER RILASCIO DEVICE NEUROVASCOLARI"
+      }
+     },
+     "monto": "1.230.483 €"
+    },
+    {
+     "numero": "Lote 262 (TED 833724-2026)",
+     "objeto": "SISTEMA PER RADIOABLAZIONE DI METASTASI VERTEBRALI",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "SISTEMA PER RADIOABLAZIONE DI METASTASI VERTEBRALI"
+      }
+     },
+     "monto": "776.781 €"
+    },
+    {
+     "numero": "Lote 264 (TED 833724-2026)",
+     "objeto": "SISTEMA PER LA STIMOLAZIONE PERIDURALE A RADIOFREQUENZA PULSATA (Pacemakers compatibile)",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "SISTEMA PER LA STIMOLAZIONE PERIDURALE A RADIOFREQUENZA PULSATA (Pacemakers compatibile)"
+      }
+     },
+     "monto": "1.029.028 €"
+    },
+    {
+     "numero": "Lote 266 (TED 833724-2026)",
+     "objeto": "STENT RETRIEVER A ZONE MULTIFUNZIONALI PER LA RIMOZIONE DI TROMBI OCCLUSIVI PER USO ENDOVASCOLARE TEMPORANEO NEL DISTRETTO CEREBRALE E CORONARICO (IFU)",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "STENT RETRIEVER A ZONE MULTIFUNZIONALI PER LA RIMOZIONE DI TROMBI OCCLUSIVI PER USO ENDOVASCOLARE TEMPORANEO NEL DISTRETTO CEREBRALE E CORONARICO (IFU)"
+      }
+     },
+     "monto": "942.075 €"
+    },
+    {
+     "numero": "Lote 271 (TED 833724-2026)",
+     "objeto": "SISTEMA PER ESEGUIRE PROCEDURE INTRADISCALI ABLAZIONE RF/MW/CRIO",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "SISTEMA PER ESEGUIRE PROCEDURE INTRADISCALI ABLAZIONE RF/MW/CRIO"
+      }
+     },
+     "monto": "359.517 €"
+    },
+    {
+     "numero": "Lote 272 (TED 833724-2026)",
+     "objeto": "AGHI DA RADIOFREQUENZA ABLAZIONE RF/MW/CRIO",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "AGHI DA RADIOFREQUENZA ABLAZIONE RF/MW/CRIO"
+      }
+     },
+     "monto": "155.688 €"
+    },
+    {
+     "numero": "Lote 273 (TED 833724-2026)",
+     "objeto": "ABLAZIONE RF/MW/CRIO",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "ABLAZIONE RF/MW/CRIO"
+      }
+     },
+     "monto": "482.300 €"
+    },
+    {
+     "numero": "Lote 274 (TED 833724-2026)",
+     "objeto": "ABLAZIONE RF/MW/CRIO",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "ABLAZIONE RF/MW/CRIO"
+      }
+     },
+     "monto": "286.200 €"
+    },
+    {
+     "numero": "Lote 276 (TED 833724-2026)",
+     "objeto": "ABLAZIONE RF/MW/CRIO",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "ABLAZIONE RF/MW/CRIO"
+      }
+     },
+     "monto": "238.500 €"
+    },
+    {
+     "numero": "Lote 277 (TED 833724-2026)",
+     "objeto": "ABLAZIONE RF/MW/CRIO",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "ABLAZIONE RF/MW/CRIO"
+      }
+     },
+     "monto": "272.950 €"
+    },
+    {
+     "numero": "Lote 291 (TED 833724-2026)",
+     "objeto": "AGO PER CRIOABLAZIONE",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "AGO PER CRIOABLAZIONE"
+      }
+     },
+     "monto": "531.656 €"
+    },
+    {
+     "numero": "Lote 298 (TED 833724-2026)",
+     "objeto": "KIT TELO ANGIOGRAFIA PER INTERVENTISTICA NEUROVASCOLARE",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "KIT TELO ANGIOGRAFIA PER INTERVENTISTICA NEUROVASCOLARE"
+      }
+     },
+     "monto": "182.188 €"
+    }
+   ],
+   "renglones_total": 259,
+   "claves": [
+    "ted:833724-2026",
+    "tedproc:ef26b85f-07d0-479b-ae99-5657d2cd522e"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 833724-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/833724-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 833724-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/833724-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Cath lab supplies, stents, electrophysiology and more: AZIENDA OSPEDALIERA CANNIZZARO awards 17 cardiovascular items worth 7.856.068 €",
+     "resumen": "AZIENDA OSPEDALIERA CANNIZZARO published \"Procedura aperta finalizzata alla conclusione di un accordo quadro per la fornitura, per somministrazione, di materiale specialistico di neuroradiologia, in gara centralizzata per bacino orientale ,per un periodo di ann…\" (17 of 259 items are cardiovascular). Products: cath lab supplies, stents, electrophysiology and more. Estimated value of the cardiovascular items: 7.856.068 €. Detected automatically on TED.",
+     "accion": "Review the items and attachments of the procedure."
+    }
+   }
+  },
+  {
    "id": "it-sette-laghi-robots-cirugia-mini-invasiva-2026",
    "nivel": "amarillo",
    "tipo": "licitacion",
@@ -1090,6 +2500,56 @@
      "titulo": "ASST dei Sette Laghi tenders two latest-generation single-port surgical robots worth €16.1 million",
      "resumen": "ASST dei Sette Laghi launched a tender for 2 latest-generation robotic systems for single-port minimally invasive surgery, with related consumables, worth €16,109,491.20.",
      "accion": "Surgical robotic platform suppliers: bids close 28/12/2026."
+    }
+   }
+  },
+  {
+   "id": "it-ted-521f68c1-1a7d-486b-9885-f50ba8cf6825",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-11-30",
+   "ambito": "Cosenza (CS)",
+   "organismo": "ASP Cosenza - Ufficio Provveditorato",
+   "titulo": "Hemodinamia: ASP Cosenza - Ufficio Provveditorato licita 1 renglón cardiovascular por 200.655 €",
+   "resumen": "ASP Cosenza - Ufficio Provveditorato publicó \"AVVISO PUBBLICO URGENTE DI INDAGINE DI MERCATO PROCEDURA NEGOZIATA SOTTOSOGLIA ART. 50, COMMA 1, LETT. E), D.LGS. 36/2023 FORNITURA PONTE URGENTE DI DISPOSITIVI MEDICI PER LE ATTIVITA' DI EMODINAMICA DEI PRESIDI OSPEDAL…\" (1 renglón). Productos: hemodinamia. Valor estimado de los renglones cardiovasculares: 200.655 €. Detectado automáticamente en TED.",
+   "accion": "Revisar los renglones y los anexos del proceso.",
+   "licitaciones": [
+    {
+     "numero": "Lote 1 (TED 830423-2026)",
+     "objeto": "AVVISO PUBBLICO URGENTE DI INDAGINE DI MERCATO PROCEDURA NEGOZIATA SOTTOSOGLIA ART. 50, COMMA 1, LETT. E), D.LGS. 36/2023 FORNITURA PONTE URGENTE DI DISPOSITIVI MEDICI PER LE ATTIVITA' DI EMODINAMICA DEI PRESIDI OSPEDAL…",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "AVVISO PUBBLICO URGENTE DI INDAGINE DI MERCATO PROCEDURA NEGOZIATA SOTTOSOGLIA ART. 50, COMMA 1, LETT. E), D.LGS. 36/2023 FORNITURA PONTE URGENTE DI DISPOSITIVI MEDICI PER LE ATTIVITA' DI EMODINAMICA DEI PRESIDI OSPEDAL…"
+      }
+     },
+     "monto": "200.655 €"
+    }
+   ],
+   "renglones_total": 1,
+   "claves": [
+    "ted:830423-2026",
+    "tedproc:521f68c1-1a7d-486b-9885-f50ba8cf6825"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 830423-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/830423-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 830423-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/830423-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Cath lab supplies: ASP Cosenza - Ufficio Provveditorato tenders 1 cardiovascular item worth 200.655 €",
+     "resumen": "ASP Cosenza - Ufficio Provveditorato published \"AVVISO PUBBLICO URGENTE DI INDAGINE DI MERCATO PROCEDURA NEGOZIATA SOTTOSOGLIA ART. 50, COMMA 1, LETT. E), D.LGS. 36/2023 FORNITURA PONTE URGENTE DI DISPOSITIVI MEDICI PER LE ATTIVITA' DI EMODINAMICA DEI PRESIDI OSPEDAL…\" (1 item). Products: cath lab supplies. Estimated value of the cardiovascular items: 200.655 €. Detected automatically on TED.",
+     "accion": "Review the items and attachments of the procedure."
     }
    }
   },

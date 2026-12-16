@@ -34,14 +34,6 @@
      "cierre": null
     },
     {
-     "numero": "Lote 5",
-     "descripcion": "Lote 5: Cód. 90005889",
-     "especialidad": "hemodinamia",
-     "cpv": "33100000",
-     "valorTotalEstimado": null,
-     "cierre": null
-    },
-    {
      "numero": "Lote 6",
      "descripcion": "Lote 6: Cód. 62360",
      "especialidad": "hemodinamia",
@@ -306,59 +298,6 @@
    "ganadores": [],
    "etapa": "adjudicacion",
    "detalleCambio": "Adjudicación publicada en TED 837594-2026",
-   "historial": [
-    {
-     "fecha": "2026-12-16",
-     "etapa": "adjudicacion",
-     "detalle": "Detectado"
-    }
-   ],
-   "detectado": "2026-12-16",
-   "actualizado": "2026-12-16"
-  },
-  {
-   "id": "es-ted-a0c93345-0d41-4ed1-8c10-3c7a0d8f197b",
-   "pais": "es",
-   "fuentes": [
-    "TED"
-   ],
-   "claves": [
-    "ted:835865-2026",
-    "tedproc:a0c93345-0d41-4ed1-8c10-3c7a0d8f197b",
-    "exp:es:CONTR 2026 0000344342"
-   ],
-   "titulo": "CORDOBA 1er CBAM AM4005/2023 (963/2023) JOHNSON",
-   "comprador": "SERVICIO ANDALUZ DE SALUD. HOSPITAL UNIVERSITARIO REINA SOFÍA",
-   "lugar": "Cordoba",
-   "modalidad": "can-standard",
-   "fechaPublicacion": "2026-12-02",
-   "fechaCierre": null,
-   "montoEstimado": 830020,
-   "moneda": "EUR",
-   "url": "https://ted.europa.eu/es/notice/-/detail/835865-2026",
-   "renglonesTotal": 1,
-   "renglones": [
-    {
-     "numero": "Lote 1",
-     "descripcion": "CORDOBA 1er CBAM AM4005/2023 (963/2023) JOHNSON",
-     "especialidad": "electrofisiologia",
-     "cpv": "33141000",
-     "valorTotalEstimado": 830020,
-     "cierre": null
-    }
-   ],
-   "anexos": [
-    {
-     "titulo": "Aviso TED 835865-2026 (PDF)",
-     "tipo": "aviso",
-     "url": "https://ted.europa.eu/es/notice/835865-2026/pdf"
-    }
-   ],
-   "ganadores": [
-    "JOHNSON & JOHNSON, S.A."
-   ],
-   "etapa": "adjudicacion",
-   "detalleCambio": "Adjudicación publicada en TED 835865-2026: JOHNSON & JOHNSON, S.A.",
    "historial": [
     {
      "fecha": "2026-12-16",
@@ -1482,14 +1421,6 @@
      "cpv": "33140000",
      "valorTotalEstimado": 31438.85,
      "cierre": null
-    },
-    {
-     "numero": "Lote 8",
-     "descripcion": "8 - Sistemas para la medición de parámetros hemodinámicos y para la predicción de la inestabilidad hemodinámica compatibles con una plataforma de monitorización hemodinámica, con software basado en I.A.",
-     "especialidad": "hemodinamia",
-     "cpv": "33140000",
-     "valorTotalEstimado": 27250,
-     "cierre": null
     }
    ],
    "anexos": [
@@ -1522,59 +1453,6 @@
    ],
    "etapa": "adjudicacion",
    "detalleCambio": "Adjudicación publicada en TED 845524-2026: MEDTRONIC IBERICA, S.A., CIRCINORMED S.L, MEDTRONIC IBERICA, S.A., CARDIOLINK SL, GESTION INTERGRAL DE CLINICAS, S.L., BECTON DICKINSON , S.A.",
-   "historial": [
-    {
-     "fecha": "2026-12-16",
-     "etapa": "adjudicacion",
-     "detalle": "Detectado"
-    }
-   ],
-   "detectado": "2026-12-16",
-   "actualizado": "2026-12-16"
-  },
-  {
-   "id": "es-ted-ca16f52e-6794-45c2-8b84-ebce9158699b",
-   "pais": "es",
-   "fuentes": [
-    "TED"
-   ],
-   "claves": [
-    "ted:849579-2026",
-    "tedproc:ca16f52e-6794-45c2-8b84-ebce9158699b",
-    "exp:es:ALMERIA 2º CBAM CONTR 2025 0000620509_2"
-   ],
-   "titulo": "ALMERIA 2º CBAM CONTR 2025 0000620509_2",
-   "comprador": "Servicio Andaluz de Salud. Complejo Hospitalario Torrecárdenas.",
-   "lugar": "Almería",
-   "modalidad": "can-standard",
-   "fechaPublicacion": "2026-12-07",
-   "fechaCierre": null,
-   "montoEstimado": 413223.14,
-   "moneda": "EUR",
-   "url": "https://ted.europa.eu/es/notice/-/detail/849579-2026",
-   "renglonesTotal": 1,
-   "renglones": [
-    {
-     "numero": "Lote 1",
-     "descripcion": "ALMERIA 2º CBAM CONTR 2025 0000620509_2",
-     "especialidad": "electrofisiologia",
-     "cpv": "33141000",
-     "valorTotalEstimado": 413223.14,
-     "cierre": null
-    }
-   ],
-   "anexos": [
-    {
-     "titulo": "Aviso TED 849579-2026 (PDF)",
-     "tipo": "aviso",
-     "url": "https://ted.europa.eu/es/notice/849579-2026/pdf"
-    }
-   ],
-   "ganadores": [
-    "Abbott Medical España, S.A."
-   ],
-   "etapa": "adjudicacion",
-   "detalleCambio": "Adjudicación publicada en TED 849579-2026: Abbott Medical España, S.A.",
    "historial": [
     {
      "fecha": "2026-12-16",
@@ -2236,61 +2114,6 @@
    ],
    "etapa": "adjudicacion",
    "detalleCambio": "Adjudicación publicada en TED 871932-2026: PHILIPS IBÉRICA SAU",
-   "historial": [
-    {
-     "fecha": "2026-12-16",
-     "etapa": "adjudicacion",
-     "detalle": "Detectado"
-    }
-   ],
-   "detectado": "2026-12-16",
-   "actualizado": "2026-12-16"
-  },
-  {
-   "id": "es-ted-592f070a-6b23-486f-8af3-91918679fcb8",
-   "pais": "es",
-   "fuentes": [
-    "TED"
-   ],
-   "claves": [
-    "ted:878809-2026",
-    "tedproc:592f070a-6b23-486f-8af3-91918679fcb8",
-    "exp:es:A/SUM-037843/2026"
-   ],
-   "titulo": "Suministro, instalación y puesta en marcha de trece equipos de anestesia de gama alta y media con monitorización para el Servicio de Anestesia y reanimación del Hospital General Universitario Gregorio Marañón",
-   "comprador": "Hospital General Universitario Gregorio Marañón",
-   "lugar": "Madrid",
-   "modalidad": "can-standard",
-   "fechaPublicacion": "2026-12-17",
-   "fechaCierre": null,
-   "montoEstimado": 645000,
-   "moneda": "EUR",
-   "url": "https://ted.europa.eu/es/notice/-/detail/878809-2026",
-   "renglonesTotal": 3,
-   "renglones": [
-    {
-     "numero": "Lote 3",
-     "descripcion": "Monitor Hemodinámico",
-     "especialidad": "hemodinamia",
-     "cpv": "33195100",
-     "valorTotalEstimado": 130000,
-     "cierre": null
-    }
-   ],
-   "anexos": [
-    {
-     "titulo": "Aviso TED 878809-2026 (PDF)",
-     "tipo": "aviso",
-     "url": "https://ted.europa.eu/es/notice/878809-2026/pdf"
-    }
-   ],
-   "ganadores": [
-    "General Electric Healthcare España S.A.U.",
-    "DRAGER HISPANIA SAU",
-    "General Electric Healthcare España S.A.U."
-   ],
-   "etapa": "adjudicacion",
-   "detalleCambio": "Adjudicación publicada en TED 878809-2026: General Electric Healthcare España S.A.U., DRAGER HISPANIA SAU, General Electric Healthcare España S.A.U.",
    "historial": [
     {
      "fecha": "2026-12-16",
