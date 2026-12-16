@@ -136,3 +136,44 @@ En CADA corrida, para México (noticias-mx.json y adjudicaciones-mx.json), revis
 - Secretaría de Salud: solo cuando haya una contratación o una regla nueva concreta.
 - Aplicá la lectura de anexos técnicos (anexo técnico, cédula de especificaciones, propuesta técnica) a estas licitaciones.
 - En "fuente" de cada noticia poné el nombre del portal y la URL del aviso concreto.
+
+## Fuentes de España — prioridad alta (agregado 16/12/2026 a pedido de Pablo)
+
+En CADA corrida, para España (noticias-es.json y adjudicaciones-es.json), además de la búsqueda en TED de arriba, revisá estas fuentes con prioridad cardiovascular (stent, marcapasos, desfibrilador, válvula cardíaca/TAVI, endoprótesis, hemodinámica, electrofisiología):
+
+| Fuente | Para qué | URL |
+|---|---|---|
+| PLACSP – Plataforma de Contratación del Sector Público | Plataforma nacional (incluye la mayoría de hospitales y servicios de salud) | https://contrataciondelestado.es/ |
+| TED | Licitaciones europeas (ya cubierto arriba) | https://ted.europa.eu/ |
+| Plataforma de Contratación Pública de Cataluña | Contrataciones catalanas (ICS, CatSalut, consorcios) | https://contractaciopublica.cat/ |
+| Contratación Euskadi | País Vasco (Osakidetza) | https://www.contratacion.euskadi.eus/ |
+| Contratación Andalucía | Andalucía (SAS) | https://www.juntadeandalucia.es/contratacion/ |
+| Ministerio de Hacienda | Datos abiertos nacionales de contratación | https://www.hacienda.gob.es/ |
+
+- PLACSP publica datos abiertos (sindicación ATOM) que difunde Hacienda. Si podés bajarlos desde Bash, filtrá por CPV 33100000-33199999 y 33180000 y por palabras cardiovasculares; si no, usá WebFetch/WebSearch con site:contrataciondelestado.es.
+- Cataluña, Euskadi y Andalucía tienen plataforma propia y muchas licitaciones de sus servicios de salud no están en PLACSP: revisalas aparte.
+- Los contratos grandes también salen en TED: compará el número de expediente y el número TED antes de agregar, para no duplicar.
+- Aplicá la lectura de anexos técnicos (Pliego de Prescripciones Técnicas, PPT) a estas licitaciones.
+- En "fuente" de cada noticia poné el nombre del portal y la URL del anuncio concreto.
+
+## Fuentes de Italia — prioridad máxima (agregado 16/12/2026 a pedido de Pablo)
+
+En CADA corrida, para Italia (noticias-it.json y adjudicaciones-it.json), además de TED, revisá estas fuentes antes que las demás, con prioridad cardiovascular (stent, pacemaker, defibrillatori, valvole cardiache/TAVI, endoprotesi, emodinamica, elettrofisiologia, occlusori):
+
+| Fuente | Alcance | Para qué | URL |
+|---|---|---|---|
+| ANAC – BDNCP | Nacional | Base de datos nacional de contratos públicos | https://pubblicitalegale.anticorruzione.it/bdncp |
+| Consip – Acquistinretepa | Nacional | Acuerdos marco y convenciones | https://www.acquistinretepa.it/ |
+| ARIA / SINTEL | Lombardía | Dispositivos cardiovasculares | https://www.ariaspa.it/ |
+| Intercent-ER / SATER | Emilia-Romaña | Material de hemodinamia | https://intercenter.regione.emilia-romagna.it/ |
+| START | Toscana | Contrataciones regionales (ESTAR) | https://start.toscana.it/ |
+| So.Re.Sa. | Campania | Compras sanitarias | https://www.soresa.it/ |
+| EmPULIA | Apulia | Compras regionales | https://www.empulia.it/ |
+| SardegnaCAT | Cerdeña | Contrataciones electrónicas | https://www.sardegnacat.it/ |
+
+- ANAC BDNCP (pubblicità legale): es la base nacional obligatoria desde 2024; usala para encontrar bandi nuevos y esiti/aggiudicazioni (adjudicaciones-it.json). Buscá por CIG para no duplicar.
+- Las centrales regionales (ARIA, Intercent-ER, START/ESTAR, So.Re.Sa., EmPULIA, SardegnaCAT) hacen las grandes gare aggregate de hemodinamia y dispositivos: revisá sus "bandi e avvisi" y "esiti". Muchas también salen en TED: compará el número TED y el CIG antes de agregar.
+- Consip: solo cuando haya una convenzione o accordo quadro nuevo de dispositivos cardiovasculares.
+- Seguí el formato de las licitaciones grandes descrito arriba (una noticia por gara, lotes principales en "licitaciones").
+- Aplicá la lectura de anexos técnicos (capitolato tecnico, allegato lotti) a estas licitaciones.
+- En "fuente" de cada noticia poné el nombre del portal y la URL del bando concreto.
