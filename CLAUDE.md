@@ -75,3 +75,23 @@ En CADA corrida, para Argentina (noticias.json), revisá además estas fuentes b
 - Si una dirección no existe o no corresponde a compras del gobierno, anotalo en este archivo con la fecha y dejá de consultarla, así Pablo puede corregirla.
 - En "fuente" de cada noticia poné el nombre del portal de esta tabla y la URL del aviso concreto (no la portada).
 - Aplicá la lectura de anexos técnicos de arriba también a estas licitaciones.
+
+## Fuentes de Brasil — prioridad máxima (agregado 16/12/2026 a pedido de Pablo)
+
+En CADA corrida, para Brasil (noticias-br.json y adjudicaciones-br.json), revisá estas fuentes antes que las demás, con prioridad cardiovascular (stent, cateter, marca-passo, cardiodesfibrilador, válvula cardíaca/TAVI, endoprótese, hemodinâmica, OPME cardiovascular):
+
+| Fuente | Para qué | URL |
+|---|---|---|
+| PNCP – Portal Nacional de Contratações Públicas | Licitaciones federales, estaduales y municipales | https://pncp.gov.br/ |
+| Compras.gov.br | Contrataciones federales | https://www.gov.br/compras/pt-br |
+| EBSERH | Hospitales universitarios federales | https://www.gov.br/ebserh/pt-br |
+| Ministério da Saúde | Compras y programas nacionales | https://www.gov.br/saude/pt-br |
+| BPS – Banco de Preços em Saúde | Precios pagados y compras de dispositivos médicos | https://dadosabertos.saude.gov.br/dataset/bps |
+| Dados Abertos SUS | Datos sanitarios de apoyo | https://dadosabertos.saude.gov.br/ |
+
+- PNCP tiene API pública de consulta (sin login): https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao?dataInicial=AAAAMMDD&dataFinal=AAAAMMDD&codigoModalidadeContratacao=6&pagina=1 (6 = pregão eletrônico; probá también 8 = dispensa y 4 = concorrência eletrônica). Filtrá por "objetoCompra" con las palabras cardiovasculares de arriba. Si la API no responde desde Bash, usá WebFetch o WebSearch con site:pncp.gov.br.
+- EBSERH y Ministério da Saúde: buscá pregões y atas de registro de preços de insumos cardiovasculares; los avisos suelen terminar publicados en PNCP, así que no dupliques (compará el número de controle PNCP).
+- BPS: usalo para adjudicaciones y precios (adjudicaciones-br.json): precio unitario pagado, comprador y proveedor ganador de dispositivos cardiovasculares. No es fuente de licitaciones abiertas.
+- Dados Abertos SUS: solo de apoyo (contexto, volúmenes); no generes noticias a partir de ahí salvo que haya una novedad concreta.
+- Aplicá la lectura de anexos técnicos (Termo de Referência / Edital, anexo de especificações) a estas licitaciones.
+- En "fuente" de cada noticia poné el nombre del portal y la URL del aviso concreto.
