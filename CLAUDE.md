@@ -221,3 +221,18 @@ Códigos de clasificación (buscá también por estos, además de las palabras):
 - México (Compras MX): las palabras en español de la tabla dentro de la descripción de partidas.
 - Usá cada término por separado (una búsqueda por término), como en la búsqueda de TED.
 - La app ya clasifica estos productos por sí sola (desde la versión siguiente a la 2.5.2 suma Electrofisiología, Soporte circulatorio y Cirugía cardiovascular): poné "rubro": "cardiovascular" y en el "objeto" de cada renglón el nombre del producto con sus términos, para que la app lo reconozca.
+
+## Renglones, etapas y duplicados (agregado 16/12/2026 a pedido de Pablo)
+
+**Renglones por separado.** Una licitación hospitalaria puede tener 200 renglones y solo 3 cardiovasculares. No te quedes con el título: abrí la lista de renglones/lotes/ítems (anexo, planilla de ítems, PNCP itens, allegato lotti) y cargá en "licitaciones" SOLO los renglones cardiovasculares, cada uno por separado ("numero" = "Renglón N" / "Lote N" / "Item N" + número del proceso). Agregá a la noticia el campo "renglones_total" (número total de renglones del proceso) y poné en el "resumen" algo como "3 de 200 renglones son cardiovasculares". Si el proceso tiene 0 renglones cardiovasculares, no lo cargues como cardiovascular.
+
+**Etapa del proceso.** Toda noticia de tipo "licitacion" lleva el campo "etapa" con uno de estos valores:
+- "nueva": licitación o convocatoria nueva.
+- "modificacion": aclaración, circular, enmienda, prórroga de la fecha de apertura o cambio de pliego de un proceso ya publicado.
+- "adjudicacion": adjudicación, fallo, preadjudicación, dictamen de evaluación.
+- "orden_compra": orden de compra, contrato firmado, ata de registro de preços firmada.
+- "prorroga": renovación o prórroga de un contrato vigente.
+- "plan": plan anual de compras, programa de adquisiciones, aviso previo (PIN, General Procurement Notice).
+Para "modificacion" y "adjudicacion" de un proceso que ya está cargado, actualizá la noticia existente (cambiá "etapa", sumá lo nuevo al "resumen" y actualizá "fecha") en vez de crear otra; si además tenés precio y ganador, cargalo también en adjudicaciones-XX.json. "plan" va en nivel "amarillo".
+
+**Duplicados entre portales.** Agregá a cada noticia de licitación el campo "claves": lista de todos los identificadores del proceso que encuentres (número de expediente o proceso del portal nacional, número TED, CIG en Italia, número de controle PNCP en Brasil, código de Mercado Público, número de procedimiento de Compras MX, referencia UNGM/BM/BID). Antes de agregar una licitación, buscá cada una de sus claves en el archivo del país; si alguna coincide, es el mismo proceso: actualizá el existente y sumá las claves nuevas, no lo dupliques.
