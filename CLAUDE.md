@@ -177,3 +177,23 @@ En CADA corrida, para Italia (noticias-it.json y adjudicaciones-it.json), ademá
 - Seguí el formato de las licitaciones grandes descrito arriba (una noticia por gara, lotes principales en "licitaciones").
 - Aplicá la lectura de anexos técnicos (capitolato tecnico, allegato lotti) a estas licitaciones.
 - En "fuente" de cada noticia poné el nombre del portal y la URL del bando concreto.
+
+## Fuentes internacionales / multilaterales (agregado 16/12/2026 a pedido de Pablo)
+
+Sirven para distribuidores que venden a proyectos de organismos multilaterales. Revisalas en CADA corrida, después de las fuentes de cada país:
+
+| Fuente | Qué aporta | URL |
+|---|---|---|
+| UNGM | Compras de Naciones Unidas (OPS/PAHO, UNOPS, UNICEF, PNUD) | https://www.ungm.org/ |
+| World Bank Procurement | Proyectos sanitarios financiados por el Banco Mundial | https://projects.worldbank.org/en/projects-operations/procurement |
+| The Global Fund | Compras para programas de salud | https://www.theglobalfund.org/en/business-opportunities/ |
+| BID – Project Procurement | Proyectos de salud en Latinoamérica financiados por el BID | https://www.iadb.org/en/project-procurement |
+| TED | Contrataciones europeas (ya cubierto en España e Italia) | https://ted.europa.eu/ |
+
+- Cargá solo avisos de salud (equipamiento hospitalario, dispositivos médicos, cardiovascular primero) cuyo país beneficiario o comprador sea uno de los 6 países de la app: Argentina, Brasil, Chile, España, Italia o México. Lo de otros países no se carga.
+- Cada aviso va en el archivo del país beneficiario (por ejemplo un préstamo BID para hospitales de Argentina va en noticias.json), con "ambito": "Internacional", "organismo": el multilateral y la agencia ejecutora del país (por ejemplo "BID · Ministerio de Salud de la Nación"), y "rubro" según lo que se compra.
+- Si un aviso es regional y cubre varios de los 6 países, cargalo una vez en cada país afectado, con el mismo id base más el código del país.
+- UNGM y World Bank: priorizá "Invitation for Bids", "Request for Quotation" y "General Procurement Notice" de proyectos de salud; un General Procurement Notice va como nivel "amarillo" (anuncia compras futuras), una licitación abierta según la regla habitual.
+- The Global Fund compra sobre todo medicamentos y pruebas para VIH, tuberculosis y malaria: cargalo solo si hay algo de dispositivos o equipamiento para uno de los 6 países (es raro).
+- No repitas: compará el número de referencia del aviso (UNGM ref., WB project ID + número de paquete, BID número de operación) con lo ya cargado.
+- En "fuente" poné el nombre del portal y la URL del aviso concreto.
