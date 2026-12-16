@@ -95,3 +95,23 @@ En CADA corrida, para Brasil (noticias-br.json y adjudicaciones-br.json), revis�
 - Dados Abertos SUS: solo de apoyo (contexto, volúmenes); no generes noticias a partir de ahí salvo que haya una novedad concreta.
 - Aplicá la lectura de anexos técnicos (Termo de Referência / Edital, anexo de especificações) a estas licitaciones.
 - En "fuente" de cada noticia poné el nombre del portal y la URL del aviso concreto.
+
+## Fuentes de Chile — prioridad alta (agregado 16/12/2026 a pedido de Pablo)
+
+En CADA corrida, para Chile (noticias-cl.json y adjudicaciones-cl.json), revisá estas fuentes con prioridad cardiovascular (stent, catéter, marcapaso, desfibrilador, válvula cardíaca/TAVI, endoprótesis, hemodinamia, insumos de pabellón cardiovascular):
+
+| Fuente | Para qué | URL |
+|---|---|---|
+| Mercado Público | Licitaciones | https://www.mercadopublico.cl/ |
+| API Mercado Público | Consulta automatizada de licitaciones y órdenes de compra | https://api.mercadopublico.cl/ |
+| Datos Abiertos ChileCompra | Historial, adjudicaciones y órdenes de compra | https://datos-abiertos.chilecompra.cl/ |
+| ChileCompra | Convenios marco y compras públicas | https://www.chilecompra.cl/ |
+| CENABAST | Abastecimiento sanitario (compras centralizadas para hospitales) | https://www.cenabast.cl/ |
+| Ministerio de Salud | Compras y programas de salud | https://www.minsal.cl/ |
+
+- La API de Mercado Público pide un "ticket" (clave gratuita que se saca con ClaveÚnica a nombre de una persona). No hay ticket configurado todavía: no lo inventes ni intentes registrarte. Mientras tanto, usá WebFetch/WebSearch sobre mercadopublico.cl (fichas de licitación con su código, por ejemplo 1234-56-LE26) y avisá en el resumen de la corrida que con un ticket se podría automatizar. Si en el futuro Pablo agrega la variable MERCADOPUBLICO_TICKET al entorno, usala: https://api.mercadopublico.cl/servicios/v1/publico/licitaciones.json?fecha=DDMMAAAA&ticket=...
+- Datos Abiertos ChileCompra: usalo para adjudicaciones-cl.json (quién ganó, a qué precio, qué hospital compró). No es fuente de licitaciones abiertas.
+- CENABAST: buscá licitaciones e intermediaciones de dispositivos médicos e insumos cardiovasculares; suelen estar también en Mercado Público, así que compará el código antes de agregar.
+- ChileCompra (convenios marco) y Minsal: solo cuando haya una novedad concreta (convenio nuevo, cambio de reglas, programa con compras asociadas).
+- Aplicá la lectura de anexos técnicos (bases técnicas, especificaciones técnicas) a estas licitaciones.
+- En "fuente" de cada noticia poné el nombre del portal y la URL de la ficha concreta.
