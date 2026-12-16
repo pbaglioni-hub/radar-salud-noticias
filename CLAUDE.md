@@ -220,4 +220,4 @@ Códigos de clasificación (buscá también por estos, además de las palabras):
 - Brasil (PNCP): buscá en "objetoCompra" y en los ítems las palabras en portugués de la tabla; OPME cardiovascular suele venir como "órteses, próteses e materiais especiais".
 - México (Compras MX): las palabras en español de la tabla dentro de la descripción de partidas.
 - Usá cada término por separado (una búsqueda por término), como en la búsqueda de TED.
-- La app ya clasifica estos productos por sí sola (versión 2.5.2 en adelante incluye Electrofisiología, Soporte circulatorio y Cirugía cardiovascular): poné "rubro": "cardiovascular" y en el "objeto" de cada renglón el nombre del producto con sus términos, para que la app lo reconozca.
+- La app ya clasifica estos productos por sí sola (desde la versión siguiente a la 2.5.2 suma Electrofisiología, Soporte circulatorio y Cirugía cardiovascular): poné "rubro": "cardiovascular" y en el "objeto" de cada renglón el nombre del producto con sus términos, para que la app lo reconozca.
