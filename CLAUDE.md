@@ -115,3 +115,24 @@ En CADA corrida, para Chile (noticias-cl.json y adjudicaciones-cl.json), revisá
 - ChileCompra (convenios marco) y Minsal: solo cuando haya una novedad concreta (convenio nuevo, cambio de reglas, programa con compras asociadas).
 - Aplicá la lectura de anexos técnicos (bases técnicas, especificaciones técnicas) a estas licitaciones.
 - En "fuente" de cada noticia poné el nombre del portal y la URL de la ficha concreta.
+
+## Fuentes de México — prioridad máxima (agregado 16/12/2026 a pedido de Pablo)
+
+En CADA corrida, para México (noticias-mx.json y adjudicaciones-mx.json), revisá estas fuentes antes que las demás, con prioridad cardiovascular (stent, catéter, marcapasos, desfibrilador, válvula cardíaca/TAVI, endoprótesis, hemodinamia):
+
+| Fuente | Para qué | URL |
+|---|---|---|
+| Compras MX | Contrataciones federales vigentes | https://comprasmx.buengobierno.gob.mx/ |
+| CompraNet histórico | Historial de procedimientos y fallos | https://historico-compranet.buengobierno.gob.mx/ |
+| IMSS | Compras hospitalarias (licitaciones, compras consolidadas, unidades médicas de alta especialidad) | https://www.imss.gob.mx/ |
+| ISSSTE | Adquisiciones sanitarias | https://www.gob.mx/issste |
+| INSABI (archivo) | Antecedentes de adquisiciones | https://www.gob.mx/insabi |
+| Secretaría de Salud | Contrataciones sanitarias | https://www.gob.mx/salud |
+
+- Compras MX es la fuente principal de licitaciones abiertas: cada noticia va con el número de procedimiento (por ejemplo LA-50-GYR-050GYR019-N-123-2026) y la URL del expediente.
+- CompraNet histórico: usalo para adjudicaciones-mx.json (fallos, proveedor ganador, montos) y para encontrar compras que se repiten cada año; no es fuente de licitaciones abiertas.
+- IMSS e ISSSTE: buscá convocatorias, compras consolidadas y fallos de insumos cardiovasculares. Suelen estar también en Compras MX: compará el número de procedimiento antes de agregar para no duplicar.
+- INSABI ya no existe como comprador (se extinguió en 2023; sus funciones pasaron a IMSS-Bienestar). Usalo solo como antecedente histórico, nunca como licitación vigente.
+- Secretaría de Salud: solo cuando haya una contratación o una regla nueva concreta.
+- Aplicá la lectura de anexos técnicos (anexo técnico, cédula de especificaciones, propuesta técnica) a estas licitaciones.
+- En "fuente" de cada noticia poné el nombre del portal y la URL del aviso concreto.
