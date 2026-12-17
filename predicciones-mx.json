@@ -1,4 +1,149 @@
 {
- "actualizado": "2026-12-02",
- "predicciones": []
+ "actualizado": "2026-12-17",
+ "predicciones": [
+  {
+   "id": "pred-auto-mx-isste-sjmedical-marcapasos-ia51gyn059-2026",
+   "pais": "mx",
+   "comprador": "ISSSTE (Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado)",
+   "lugar": "Nacional (ISSSTE)",
+   "productoId": "cardiovascular",
+   "producto": "Adquisición de marcapasos cardíacos definitivos, sistemas de estimulación",
+   "producto_en": "Acquisition of permanent cardiac pacemakers, stimulation systems",
+   "rubro": "cardiovascular",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-17",
+   "hasta": "2027-01-29",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-02-20",
+    "proveedor": "SJ Medical México S. de R.L. de C.V.",
+    "monto": 10463542,
+    "moneda": "MXN",
+    "vence": "2026-12-30",
+    "objeto": "Adquisición de marcapasos cardíacos definitivos, sistemas de estimulación",
+    "ref": "Invitación a Cuando Menos Tres Personas IA-51-GYN-051GYN059-T-1-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2026-02-20",
+     "proveedor": "SJ Medical México S. de R.L. de C.V.",
+     "monto": 10463542
+    }
+   ],
+   "url": "https://postor.com.mx/proveedor/sj-medical-mexico",
+   "adjudicacionId": "mx-isste-sjmedical-marcapasos-ia51gyn059-2026",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-mx-imss-colima-hemodinamia-feb2026",
+   "pais": "mx",
+   "comprador": "IMSS (Órgano de Operación Administrativa Desconcentrada Regional Colima)",
+   "lugar": "Colima",
+   "productoId": "cardiovascular",
+   "producto": "Servicio médico subrogado de diagnóstico y laboratorio de hemodinamia (angiografía coronaria diagnóstica, angioplastia coronaria con stents medicados y no medicados, implante de marcapasos aptos para resonancia), hasta el 31 de diciembre de 2026",
+   "producto_en": "Subrogated medical service for hemodynamics diagnosis and laboratory (diagnostic coronary angiography, coronary angioplasty with drug-eluting and non-drug-eluting stents, MRI-compatible pacemaker implantation), through December 31, 2026",
+   "rubro": "cardiovascular",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-17",
+   "hasta": "2027-01-30",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-02-19",
+    "proveedor": "Instituto Cardiológico y Endovascular, S.A. de C.V.",
+    "monto": 1941871.56,
+    "moneda": "MXN",
+    "vence": "2026-12-31",
+    "objeto": "Servicio médico subrogado de diagnóstico y laboratorio de hemodinamia (angiografía coronaria diagnóstica, angioplastia coronaria con stents medicados y no medicados, implante de marcapasos aptos para resonancia), hasta el 31 de diciembre de 2026",
+    "ref": "Licitación Pública Electrónica Nacional LA-50-GYR-050GYR012-N-42-2026 (subrogated hemodynamics diagnostic and laboratory service)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-02-19",
+     "proveedor": "Instituto Cardiológico y Endovascular, S.A. de C.V.",
+     "monto": 1941871.56
+    }
+   ],
+   "url": "https://reposipot.imss.gob.mx/OOAD/COLIMA/2026/1.%20PRIMER%20TRIMESTRE/SIPOT%20LA-N-42-2026/6.%20acta_de_fallo-42.pdf",
+   "adjudicacionId": "mx-imss-colima-hemodinamia-feb2026",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-mx-imss-queretaro-angioplastia-subrogada-nov2025",
+   "pais": "mx",
+   "comprador": "IMSS (Órgano de Operación Administrativa Desconcentrada Regional Querétaro)",
+   "lugar": "Querétaro",
+   "productoId": "cardiovascular",
+   "producto": "Servicio subrogado de angioplastia (intervencionismo coronario percutáneo terapéutico) para 2026, incluye tratamiento endovascular mediante fibrinólisis",
+   "producto_en": "Subrogated angioplasty service (therapeutic percutaneous coronary intervention) for 2026, including endovascular fibrinolysis treatment",
+   "rubro": "cardiovascular",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-17",
+   "hasta": "2027-01-30",
+   "años": [
+    "2025"
+   ],
+   "ultima": {
+    "fecha": "2025-11-27",
+    "proveedor": "Instituto de Corazón de Querétaro, S.A. de C.V. (joint venture with CHSISI Salud, S.A.P.I. de C.V.)",
+    "monto": 3049900,
+    "moneda": "MXN",
+    "vence": "2026-12-31",
+    "objeto": "Servicio subrogado de angioplastia (intervencionismo coronario percutáneo terapéutico) para 2026, incluye tratamiento endovascular mediante fibrinólisis",
+    "ref": "Licitación Pública Electrónica Nacional LA-50-GYR-050GYR075-N-5-2026 (subrogated angioplasty service)"
+   },
+   "historial": [
+    {
+     "fecha": "2025-11-27",
+     "proveedor": "Instituto de Corazón de Querétaro, S.A. de C.V. (joint venture with CHSISI Salud, S.A.P.I. de C.V.)",
+     "monto": 3049900
+    }
+   ],
+   "url": "https://reposipot.imss.gob.mx/OOAD/QUERETARO/1er%20Trimestre%202026/Licitaciones%20Publicas/LA-N-5-2026/acta_de_fallo-firmada%20(32).pdf",
+   "adjudicacionId": "mx-imss-queretaro-angioplastia-subrogada-nov2025",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-mx-sedena-sismed2-soluglob-ikon-nov2026",
+   "pais": "mx",
+   "comprador": "SEDENA (Secretaría de la Defensa Nacional)",
+   "lugar": "México",
+   "productoId": "medicamentos",
+   "producto": "Suministro integral de medicamentos (SISMED, segunda fase) para 2026 y 2027, una partida con 334 subpartidas",
+   "producto_en": "Suministro integral de medicamentos (SISMED, segunda fase) para 2026 y 2027, una partida con 334 subpartidas",
+   "rubro": "medicamentos",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-09-03",
+   "hasta": "2028-01-01",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-11-02",
+    "proveedor": "Soluglob Ikon",
+    "monto": 740486460.53,
+    "moneda": "MXN",
+    "vence": null,
+    "objeto": "Suministro integral de medicamentos (SISMED, segunda fase) para 2026 y 2027, una partida con 334 subpartidas",
+    "ref": "Licitación pública LA-07-110-007000999-N-707-2026 (segunda fase, Servicio Integral de Suministro de Medicamentos - SISMED)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-11-02",
+     "proveedor": "Soluglob Ikon",
+     "monto": 740486460.53
+    }
+   ],
+   "url": "https://www.proceso.com.mx/nacional/2026/11/6/empresa-inhabilitada-y-multada-por-la-cofepris-gana-contrato-millonario-con-la-sedena-383218.html",
+   "adjudicacionId": "mx-sedena-sismed2-soluglob-ikon-nov2026",
+   "fuente": "Radar · adjudicaciones"
+  }
+ ]
 }

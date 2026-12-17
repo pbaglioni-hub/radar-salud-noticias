@@ -1,6 +1,78 @@
 {
- "actualizado": "2026-12-02",
+ "actualizado": "2026-12-17",
  "predicciones": [
+  {
+   "id": "pred-auto-es-adj-husmiguelservet-balt-stents-coils-cerebrales-ene2026",
+   "pais": "es",
+   "comprador": "Hospital Universitario Miguel Servet (Servicio Aragonés de Salud) – Unidad de Neurorradiología",
+   "lugar": "Aragón",
+   "productoId": "dispositivos",
+   "producto": "Stents intracerebrales y coils de embolización para aneurismas (lotes 14, 16 y 19)",
+   "producto_en": "Intracerebral stents and embolization coils for aneurysms (lots 14, 16 and 19)",
+   "rubro": "dispositivos",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2026-11-09",
+   "hasta": "2027-03-09",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-01-08",
+    "proveedor": "Balt Spain Medical, S.L.",
+    "monto": 701430,
+    "moneda": "EUR",
+    "vence": null,
+    "objeto": "Stents intracerebrales y coils de embolización para aneurismas (lotes 14, 16 y 19)",
+    "ref": "Expediente SAS_Z2_2026_PA_37 – procedimiento abierto, Directiva 2014/24/UE"
+   },
+   "historial": [
+    {
+     "fecha": "2026-01-08",
+     "proveedor": "Balt Spain Medical, S.L.",
+     "monto": 701430
+    }
+   ],
+   "url": "https://ted.europa.eu/es/notice/49277-2026/pdf",
+   "adjudicacionId": "es-adj-husmiguelservet-balt-stents-coils-cerebrales-ene2026",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-es-adj-husmiguelservet-stryker-stents-coils-cerebrales-ene2026",
+   "pais": "es",
+   "comprador": "Hospital Universitario Miguel Servet (Servicio Aragonés de Salud) – Unidad de Neurorradiología",
+   "lugar": "Aragón",
+   "productoId": "dispositivos",
+   "producto": "Stents intracerebrales/carotídeos y material de neurointervencionismo (lotes 7, 8, 10, 15 y 20)",
+   "producto_en": "Intracerebral/carotid stents and neurointerventional material (lots 7, 8, 10, 15 and 20)",
+   "rubro": "dispositivos",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2026-11-09",
+   "hasta": "2027-03-09",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-01-08",
+    "proveedor": "Stryker Iberia, S.L.",
+    "monto": 427875,
+    "moneda": "EUR",
+    "vence": null,
+    "objeto": "Stents intracerebrales/carotídeos y material de neurointervencionismo (lotes 7, 8, 10, 15 y 20)",
+    "ref": "Expediente SAS_Z2_2026_PA_37 – procedimiento abierto, Directiva 2014/24/UE"
+   },
+   "historial": [
+    {
+     "fecha": "2026-01-08",
+     "proveedor": "Stryker Iberia, S.L.",
+     "monto": 427875
+    }
+   ],
+   "url": "https://ted.europa.eu/es/notice/49277-2026/pdf",
+   "adjudicacionId": "es-adj-husmiguelservet-stryker-stents-coils-cerebrales-ene2026",
+   "fuente": "Radar · adjudicaciones"
+  },
   {
    "id": "pred-adj-es-h12o-marcapasos-microport-2021-0-133",
    "pais": "es",
@@ -184,6 +256,42 @@
    ],
    "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/262198",
    "adjudicacionId": "es-h12o-marcapasos-medtronic-2021-0-133",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-es-hulp-cardiva2-endoprotesis-aorta-mar2026",
+   "pais": "es",
+   "comprador": "Hospital Universitario La Paz (Servicio Madrileño de Salud)",
+   "lugar": "Comunidad de Madrid",
+   "productoId": "cardiovascular",
+   "producto": "Suministro de implantes: fenestra para cuerpo de endoprótesis bifurcada o recta manufacturada a medida, y endoprótesis fenestrada para aneurisma de aorta abdominal o infrarrenal a medida",
+   "producto_en": "Supply of implants: fenestration for a custom-made bifurcated or straight endoprosthesis body, and a custom fenestrated endoprosthesis for abdominal aortic or infrarenal aneurysm",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-01-25",
+   "hasta": "2027-05-25",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-03-26",
+    "proveedor": "Cardiva 2, S.L.",
+    "monto": 20359,
+    "moneda": "EUR",
+    "vence": null,
+    "objeto": "Suministro de implantes: fenestra para cuerpo de endoprótesis bifurcada o recta manufacturada a medida, y endoprótesis fenestrada para aneurisma de aorta abdominal o infrarrenal a medida",
+    "ref": "Abierto simplificado (expediente PASA 2026-1-1, lote 1)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-03-26",
+     "proveedor": "Cardiva 2, S.L.",
+     "monto": 20359
+    }
+   ],
+   "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/294955",
+   "adjudicacionId": "es-hulp-cardiva2-endoprotesis-aorta-mar2026",
    "fuente": "Radar · adjudicaciones"
   },
   {
@@ -372,6 +480,186 @@
    "fuente": "Radar · adjudicaciones"
   },
   {
+   "id": "pred-auto-es-adj-hcsc-biomed-valvulas-cardiacas-dic2025",
+   "pais": "es",
+   "comprador": "Hospital Clínico San Carlos (Servicio Madrileño de Salud) – Servicio de Cirugía Cardíaca",
+   "lugar": "Comunidad de Madrid",
+   "productoId": "cardiovascular",
+   "producto": "Prótesis valvulares mecánicas bivalva: aórtica intraanular, aórtica supraanular y mitral de valvas planas (lotes 1, 2 y 14)",
+   "producto_en": "Mechanical bivalve heart valve prostheses: intra-annular aortic, supra-annular aortic, and flat-leaflet mitral (lots 1, 2 and 14)",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-03-09",
+   "hasta": "2027-07-07",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-05-08",
+    "proveedor": "BIOMED, S.A.",
+    "monto": 87120,
+    "moneda": "EUR",
+    "vence": null,
+    "objeto": "Prótesis valvulares mecánicas bivalva: aórtica intraanular, aórtica supraanular y mitral de valvas planas (lotes 1, 2 y 14)",
+    "ref": "Expediente PA 2022-0-022 (tercera prórroga) – procedimiento abierto, Directiva 2014/24/UE"
+   },
+   "historial": [
+    {
+     "fecha": "2026-05-08",
+     "proveedor": "BIOMED, S.A.",
+     "monto": 87120
+    }
+   ],
+   "url": "https://ted.europa.eu/en/notice/315696-2026/pdf",
+   "adjudicacionId": "es-adj-hcsc-biomed-valvulas-cardiacas-dic2025",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-es-adj-hcsc-incardio-valvulas-cardiacas-dic2025",
+   "pais": "es",
+   "comprador": "Hospital Clínico San Carlos (Servicio Madrileño de Salud) – Servicio de Cirugía Cardíaca",
+   "lugar": "Comunidad de Madrid",
+   "productoId": "cardiovascular",
+   "producto": "Válvula aórtica mecánica bivalva de bajo perfil (supraanular), válvula aórtica de pericardio bovino compatible con RM, válvula mitral de pericardio porcino y conducto valvulado aórtico con prótesis bivalva (lotes 3, 9, 18 y 19)",
+   "producto_en": "Low-profile supra-annular bivalve mechanical aortic valve, MRI-compatible bovine pericardial aortic valve, porcine pericardial mitral valve, and valved aortic conduit with bivalve prosthesis (lots 3, 9, 18 and 19)",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-03-09",
+   "hasta": "2027-07-07",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-05-08",
+    "proveedor": "INCARDIO, S.L.",
+    "monto": 289280,
+    "moneda": "EUR",
+    "vence": null,
+    "objeto": "Válvula aórtica mecánica bivalva de bajo perfil (supraanular), válvula aórtica de pericardio bovino compatible con RM, válvula mitral de pericardio porcino y conducto valvulado aórtico con prótesis bivalva (lotes 3, 9, 18 y 19)",
+    "ref": "Expediente PA 2022-0-022 (tercera prórroga) – procedimiento abierto, Directiva 2014/24/UE"
+   },
+   "historial": [
+    {
+     "fecha": "2026-05-08",
+     "proveedor": "INCARDIO, S.L.",
+     "monto": 289280
+    }
+   ],
+   "url": "https://ted.europa.eu/en/notice/315696-2026/pdf",
+   "adjudicacionId": "es-adj-hcsc-incardio-valvulas-cardiacas-dic2025",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-es-adj-hcsc-jotec-valvulas-cardiacas-dic2025",
+   "pais": "es",
+   "comprador": "Hospital Clínico San Carlos (Servicio Madrileño de Salud) – Servicio de Cirugía Cardíaca",
+   "lugar": "Comunidad de Madrid",
+   "productoId": "cardiovascular",
+   "producto": "Válvula aórtica mecánica bivalva de alto perfil (supraanular) y válvula mitral mecánica de valvas planas para anillos calcificados (lotes 4 y 15)",
+   "producto_en": "High-profile supra-annular bivalve mechanical aortic valve and flat-leaflet mechanical mitral valve for calcified annuli (lots 4 and 15)",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-03-09",
+   "hasta": "2027-07-07",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-05-08",
+    "proveedor": "JOTEC CARDIOVASCULAR, S.L.",
+    "monto": 184820,
+    "moneda": "EUR",
+    "vence": null,
+    "objeto": "Válvula aórtica mecánica bivalva de alto perfil (supraanular) y válvula mitral mecánica de valvas planas para anillos calcificados (lotes 4 y 15)",
+    "ref": "Expediente PA 2022-0-022 (tercera prórroga) – procedimiento abierto, Directiva 2014/24/UE"
+   },
+   "historial": [
+    {
+     "fecha": "2026-05-08",
+     "proveedor": "JOTEC CARDIOVASCULAR, S.L.",
+     "monto": 184820
+    }
+   ],
+   "url": "https://ted.europa.eu/en/notice/315696-2026/pdf",
+   "adjudicacionId": "es-adj-hcsc-jotec-valvulas-cardiacas-dic2025",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-es-adj-hcsc-edwards-valvulas-cardiacas-dic2025",
+   "pais": "es",
+   "comprador": "Hospital Clínico San Carlos (Servicio Madrileño de Salud) – Servicio de Cirugía Cardíaca",
+   "lugar": "Comunidad de Madrid",
+   "productoId": "cardiovascular",
+   "producto": "Válvulas aórticas y mitral de pericardio bovino (stent balón-expandible, trivalva supraanular, trivalva con tecnología de preservación tisular, biológica mitral) y anillos de anuloplastia (semirrígido cerrado mitral, tridimensional semirrígido tricuspídeo, rígido asimétrico cerrado mitral) — lotes 8, 10, 12, 17, 20, 21 y 22",
+   "producto_en": "Bovine pericardial aortic and mitral valves (balloon-expandable stent, supra-annular trivalve, trivalve with tissue-preservation technology, biological mitral) and annuloplasty rings (closed semi-rigid mitral, three-dimensional semi-rigid tricuspid, asymmetric closed rigid mitral) — lots 8, 10, 12, 17, 20, 21 and 22",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-03-09",
+   "hasta": "2027-07-07",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-05-08",
+    "proveedor": "EDWARDS LIFESCIENCES, S.L.",
+    "monto": 456597,
+    "moneda": "EUR",
+    "vence": null,
+    "objeto": "Válvulas aórticas y mitral de pericardio bovino (stent balón-expandible, trivalva supraanular, trivalva con tecnología de preservación tisular, biológica mitral) y anillos de anuloplastia (semirrígido cerrado mitral, tridimensional semirrígido tricuspídeo, rígido asimétrico cerrado mitral) — lotes 8, 10, 12, 17, 20, 21 y 22",
+    "ref": "Expediente PA 2022-0-022 (tercera prórroga) – procedimiento abierto, Directiva 2014/24/UE"
+   },
+   "historial": [
+    {
+     "fecha": "2026-05-08",
+     "proveedor": "EDWARDS LIFESCIENCES, S.L.",
+     "monto": 456597
+    }
+   ],
+   "url": "https://ted.europa.eu/en/notice/315696-2026/pdf",
+   "adjudicacionId": "es-adj-hcsc-edwards-valvulas-cardiacas-dic2025",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-es-adj-hcsc-medtronic-valvulas-cardiacas-dic2025",
+   "pais": "es",
+   "comprador": "Hospital Clínico San Carlos (Servicio Madrileño de Salud) – Servicio de Cirugía Cardíaca",
+   "lugar": "Comunidad de Madrid",
+   "productoId": "cardiovascular",
+   "producto": "Válvula aórtica biológica porcina con stent preformado de diámetro reducido (lote 13)",
+   "producto_en": "Biological porcine aortic valve with reduced-diameter preformed stent (lot 13)",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-03-09",
+   "hasta": "2027-07-07",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-05-08",
+    "proveedor": "MEDTRONIC IBÉRICA, S.A.",
+    "monto": 76800,
+    "moneda": "EUR",
+    "vence": null,
+    "objeto": "Válvula aórtica biológica porcina con stent preformado de diámetro reducido (lote 13)",
+    "ref": "Expediente PA 2022-0-022 (tercera prórroga) – procedimiento abierto, Directiva 2014/24/UE"
+   },
+   "historial": [
+    {
+     "fecha": "2026-05-08",
+     "proveedor": "MEDTRONIC IBÉRICA, S.A.",
+     "monto": 76800
+    }
+   ],
+   "url": "https://ted.europa.eu/en/notice/315696-2026/pdf",
+   "adjudicacionId": "es-adj-hcsc-medtronic-valvulas-cardiacas-dic2025",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
    "id": "pred-adj-es-hurc-medtronic-cateter-balon-angioplastia-oct2026",
    "pais": "es",
    "comprador": "Hospital Universitario Ramón y Cajal (Servicio Madrileño de Salud) – Servicio de Angiología y Cirugía Vascular",
@@ -406,6 +694,42 @@
    ],
    "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/294249",
    "adjudicacionId": "es-hurc-medtronic-cateter-balon-angioplastia-oct2026",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-es-hgugm-medtronic-desfibrilador-intratoracico-jun2026",
+   "pais": "es",
+   "comprador": "Hospital General Universitario Gregorio Marañón (Servicio Madrileño de Salud) – Servicio de Cardiología",
+   "lugar": "Comunidad de Madrid",
+   "productoId": "cardiovascular",
+   "producto": "Suministro de un desfibrilador automático implantable extravascular intratorácico y electrodo específico para el Servicio de Cardiología",
+   "producto_en": "Supply of an automatic implantable extravascular intrathoracic defibrillator and a specific electrode for the Cardiology Department",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-04-27",
+   "hasta": "2027-08-25",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-06-26",
+    "proveedor": "Medtronic Ibérica, S.A.",
+    "monto": 92796,
+    "moneda": "EUR",
+    "vence": null,
+    "objeto": "Suministro de un desfibrilador automático implantable extravascular intratorácico y electrodo específico para el Servicio de Cardiología",
+    "ref": "Expediente A/SUM-017160/2026 (ref. C13669) – procedimiento abierto"
+   },
+   "historial": [
+    {
+     "fecha": "2026-06-26",
+     "proveedor": "Medtronic Ibérica, S.A.",
+     "monto": 92796
+    }
+   ],
+   "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/297803",
+   "adjudicacionId": "es-hgugm-medtronic-desfibrilador-intratoracico-jun2026",
    "fuente": "Radar · adjudicaciones"
   },
   {
@@ -668,6 +992,42 @@
    "fuente": "Radar · adjudicaciones"
   },
   {
+   "id": "pred-auto-es-hurc-edwards-protesis-mitral-percutanea-sep2026",
+   "pais": "es",
+   "comprador": "Hospital Universitario Ramón y Cajal (Servicio Madrileño de Salud) – Servicio de Cardiología-Hemodinamia Adultos",
+   "lugar": "Comunidad de Madrid",
+   "productoId": "cardiovascular",
+   "producto": "Prótesis percutáneas mitrales",
+   "producto_en": "Percutaneous mitral valve prostheses",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-07-27",
+   "hasta": "2027-11-24",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-09-25",
+    "proveedor": "Edwards Lifesciences, S.L.",
+    "monto": 105000,
+    "moneda": "EUR",
+    "vence": null,
+    "objeto": "Prótesis percutáneas mitrales",
+    "ref": "Expediente A/SUM-000679/2026 (ref. C13771) – procedimiento abierto"
+   },
+   "historial": [
+    {
+     "fecha": "2026-09-25",
+     "proveedor": "Edwards Lifesciences, S.L.",
+     "monto": 105000
+    }
+   ],
+   "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/298008",
+   "adjudicacionId": "es-hurc-edwards-protesis-mitral-percutanea-sep2026",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
    "id": "pred-adj-es-hurc-evomed-valvula-pulmonar-transcateter-nov2026",
    "pais": "es",
    "comprador": "Hospital Universitario Ramón y Cajal (Servicio Madrileño de Salud)",
@@ -702,6 +1062,813 @@
    ],
    "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-sistema-valvula-pulmonar-transcateter-autoexpandible-valvas-pericardio",
    "adjudicacionId": "es-hurc-evomed-valvula-pulmonar-transcateter-nov2026",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-es-hurc-ic-boston-ivus-2025000025",
+   "pais": "es",
+   "comprador": "Hospital Universitario Ramón y Cajal (Servicio Madrileño de Salud) – Servicio de Cardiología-Hemodinamia Adultos",
+   "lugar": "Comunidad de Madrid",
+   "productoId": "cardiovascular",
+   "producto": "Técnicas intracoronarias y material diagnóstico para la Unidad de Hemodinámica de Adultos del Servicio de Cardiología",
+   "producto_en": "Intracoronary techniques and diagnostic material for the Adult Hemodynamics Unit of the Cardiology Department",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-08-10",
+   "hasta": "2027-12-08",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-10-09",
+    "proveedor": "Boston Scientific Ibérica, S.A.",
+    "monto": 196420,
+    "moneda": "EUR",
+    "vence": null,
+    "objeto": "Técnicas intracoronarias y material diagnóstico para la Unidad de Hemodinámica de Adultos del Servicio de Cardiología",
+    "ref": "Expediente 2025000025 (ref. C8787) – prórroga aprobada"
+   },
+   "historial": [
+    {
+     "fecha": "2026-10-09",
+     "proveedor": "Boston Scientific Ibérica, S.A.",
+     "monto": 196420
+    },
+    {
+     "fecha": "2026-10-09",
+     "proveedor": "Abbott Medical España, S.A.",
+     "monto": 235080
+    },
+    {
+     "fecha": "2026-10-09",
+     "proveedor": "Philips Ibérica, S.A.",
+     "monto": 52428.6
+    },
+    {
+     "fecha": "2026-10-09",
+     "proveedor": "Izasa Hospital, S.L.U.",
+     "monto": 18921
+    }
+   ],
+   "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/287528",
+   "adjudicacionId": "es-hurc-ic-boston-ivus-2025000025",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-es-hulp-epycardio-marcapasos-sincable-oct2026",
+   "pais": "es",
+   "comprador": "Hospital Universitario La Paz (Servicio Madrileño de Salud)",
+   "lugar": "Comunidad de Madrid",
+   "productoId": "cardiovascular",
+   "producto": "Marcapasos monocameral sin cable: lote 1 (estimulación bradicárdica ventricular, VR) y lote 2 (estimulación auricular, AAIR)",
+   "producto_en": "Leadless single-chamber pacemaker: lot 1 (ventricular bradycardia pacing, VR) and lot 2 (atrial pacing, AAIR)",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-08-24",
+   "hasta": "2027-12-22",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-10-23",
+    "proveedor": "Epycardio, S.L.",
+    "monto": 98687,
+    "moneda": "EUR",
+    "vence": null,
+    "objeto": "Marcapasos monocameral sin cable: lote 1 (estimulación bradicárdica ventricular, VR) y lote 2 (estimulación auricular, AAIR)",
+    "ref": "Expediente P.A. 2026-0-37 (ref. C14338) – procedimiento abierto, 2 lotes"
+   },
+   "historial": [
+    {
+     "fecha": "2026-10-23",
+     "proveedor": "Epycardio, S.L.",
+     "monto": 98687
+    }
+   ],
+   "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/299341",
+   "adjudicacionId": "es-hulp-epycardio-marcapasos-sincable-oct2026",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-es-adj-hup-cook-endoprotesis-aorta-nov2026",
+   "pais": "es",
+   "comprador": "Hospital Universitario de La Princesa (Servicio Madrileño de Salud)",
+   "lugar": "Autonómico",
+   "productoId": "cardiovascular",
+   "producto": "Endoprótesis a medida para tratamiento de aneurismas y disecciones de aorta torácica (lotes 1 a 5)",
+   "producto_en": "Custom-made endoprostheses for treating thoracic aortic aneurysms and dissections (lots 1 to 5)",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-09-13",
+   "hasta": "2028-01-11",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-11-12",
+    "proveedor": "COOK España, S.L.",
+    "monto": 152600,
+    "moneda": "EUR",
+    "vence": null,
+    "objeto": "Endoprótesis a medida para tratamiento de aneurismas y disecciones de aorta torácica (lotes 1 a 5)",
+    "ref": "A/SUM-026912/2026 (ref. C14687)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-11-12",
+     "proveedor": "COOK España, S.L.",
+     "monto": 152600
+    }
+   ],
+   "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/299990",
+   "adjudicacionId": "es-adj-hup-cook-endoprotesis-aorta-nov2026",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-es-adj-hup-sqr-stent-puente-endoprotesis-nov2026",
+   "pais": "es",
+   "comprador": "Hospital Universitario de La Princesa (Servicio Madrileño de Salud)",
+   "lugar": "Autonómico",
+   "productoId": "cardiovascular",
+   "producto": "Stent puente para endoprótesis fenestradas (lote 6)",
+   "producto_en": "Bridging stent for fenestrated endoprostheses (lot 6)",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-09-13",
+   "hasta": "2028-01-11",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-11-12",
+    "proveedor": "SQR Medical Resources, S.L.",
+    "monto": 25620,
+    "moneda": "EUR",
+    "vence": null,
+    "objeto": "Stent puente para endoprótesis fenestradas (lote 6)",
+    "ref": "A/SUM-026912/2026 (ref. C14687)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-11-12",
+     "proveedor": "SQR Medical Resources, S.L.",
+     "monto": 25620
+    }
+   ],
+   "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/299990",
+   "adjudicacionId": "es-adj-hup-sqr-stent-puente-endoprotesis-nov2026",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-es-adj-hurc-wlgore-stent-biliar-nov2026",
+   "pais": "es",
+   "comprador": "Hospital Universitario Ramón y Cajal (Servicio Madrileño de Salud) - Servicio de Radiología Vascular",
+   "lugar": "Autonómico",
+   "productoId": "dispositivos",
+   "producto": "Stent biliar transhepático autoexpandible recubierto de PTFE, con sistema de liberación (lote 1)",
+   "producto_en": "PTFE-covered self-expanding transhepatic biliary stent, with delivery system (lot 1)",
+   "rubro": "dispositivos",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-09-14",
+   "hasta": "2028-01-12",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-11-13",
+    "proveedor": "WL Gore & Asociados, S.L.",
+    "monto": 198080,
+    "moneda": "EUR",
+    "vence": null,
+    "objeto": "Stent biliar transhepático autoexpandible recubierto de PTFE, con sistema de liberación (lote 1)",
+    "ref": "A/SUM-046718/2025 (ref. C12670)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-11-13",
+     "proveedor": "WL Gore & Asociados, S.L.",
+     "monto": 198080
+    }
+   ],
+   "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/295705",
+   "adjudicacionId": "es-adj-hurc-wlgore-stent-biliar-nov2026",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-es-adj-hurc-abbott-stent-nitinol-nov2026",
+   "pais": "es",
+   "comprador": "Hospital Universitario Ramón y Cajal (Servicio Madrileño de Salud) - Servicio de Radiología Vascular",
+   "lugar": "Autonómico",
+   "productoId": "cardiovascular",
+   "producto": "Stent vascular precargado autoexpandible triaxial de nitinol (lote 4)",
+   "producto_en": "Preloaded triaxial self-expanding nitinol vascular stent (lot 4)",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-09-14",
+   "hasta": "2028-01-12",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-11-13",
+    "proveedor": "Abbott Medical España, S.A.",
+    "monto": 24700,
+    "moneda": "EUR",
+    "vence": null,
+    "objeto": "Stent vascular precargado autoexpandible triaxial de nitinol (lote 4)",
+    "ref": "A/SUM-046718/2025 (ref. C12670)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-11-13",
+     "proveedor": "Abbott Medical España, S.A.",
+     "monto": 24700
+    }
+   ],
+   "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/295705",
+   "adjudicacionId": "es-adj-hurc-abbott-stent-nitinol-nov2026",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-es-adj-hurc-palex-filtro-vena-cava-nov2026",
+   "pais": "es",
+   "comprador": "Hospital Universitario Ramón y Cajal (Servicio Madrileño de Salud) - Servicio de Radiología Vascular",
+   "lugar": "Autonómico",
+   "productoId": "cardiovascular",
+   "producto": "Set de filtro de vena cava permanente o retirable de nitinol, de 70 cm (lote 5)",
+   "producto_en": "70 cm permanent or retrievable nitinol vena cava filter set (lot 5)",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-09-14",
+   "hasta": "2028-01-12",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-11-13",
+    "proveedor": "Palex Medica, S.A.",
+    "monto": 32480,
+    "moneda": "EUR",
+    "vence": null,
+    "objeto": "Set de filtro de vena cava permanente o retirable de nitinol, de 70 cm (lote 5)",
+    "ref": "A/SUM-046718/2025 (ref. C12670)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-11-13",
+     "proveedor": "Palex Medica, S.A.",
+     "monto": 32480
+    }
+   ],
+   "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/295705",
+   "adjudicacionId": "es-adj-hurc-palex-filtro-vena-cava-nov2026",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-es-hurc-edwards-valvula-pulmonar-transcateter-nov2026",
+   "pais": "es",
+   "comprador": "Hospital Universitario Ramón y Cajal (Servicio Madrileño de Salud)",
+   "lugar": "Comunidad de Madrid",
+   "productoId": "cardiovascular",
+   "producto": "Sistema completo para implantación de válvula pulmonar transcatéter de pericardio bovino y endoprótesis adaptativa con sistemas de liberación, para el Servicio de Cardiología Pediátrica",
+   "producto_en": "Complete system for implantation of a bovine pericardium transcatheter pulmonary valve and adaptive stent-graft with delivery systems, for the Pediatric Cardiology Department",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-09-21",
+   "hasta": "2028-01-19",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-11-20",
+    "proveedor": "Edwards Lifesciences, S.L.",
+    "monto": 120000,
+    "moneda": "EUR",
+    "vence": null,
+    "objeto": "Sistema completo para implantación de válvula pulmonar transcatéter de pericardio bovino y endoprótesis adaptativa con sistemas de liberación, para el Servicio de Cardiología Pediátrica",
+    "ref": "Expediente 2026000032 (ref. C14860) – procedimiento abierto simplificado"
+   },
+   "historial": [
+    {
+     "fecha": "2026-11-20",
+     "proveedor": "Edwards Lifesciences, S.L.",
+     "monto": 120000
+    }
+   ],
+   "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-sistema-completo-implantacion-valvula-pulmonar-transcateter-pericardio",
+   "adjudicacionId": "es-hurc-edwards-valvula-pulmonar-transcateter-nov2026",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-es-sermas-stent-am15-2026-lote01",
+   "pais": "es",
+   "comprador": "Servicio Madrileño de Salud (SERMAS) – Agencia de Contratación Sanitaria de la Comunidad de Madrid",
+   "lugar": "Comunidad de Madrid",
+   "productoId": "cardiovascular",
+   "producto": "Lote 1: stents coronarios liberadores de sirolimus con polímero permanente",
+   "producto_en": "Lot 1: coronary stents releasing sirolimus with a permanent polymer",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-01",
+   "hasta": "2028-01-29",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-11-30",
+    "proveedor": "Cardiva 2, S.L.; Iberhospitex, S.A.",
+    "monto": 2094120,
+    "moneda": "EUR",
+    "vence": null,
+    "objeto": "Lote 1: stents coronarios liberadores de sirolimus con polímero permanente",
+    "ref": "Acuerdo marco AM PA SUM 15/2026 (A/SUM-018521/2026, ref. C14129) – procedimiento abierto para el suministro de stents coronarios, 15 lotes"
+   },
+   "historial": [
+    {
+     "fecha": "2026-11-30",
+     "proveedor": "Cardiva 2, S.L.; Iberhospitex, S.A.",
+     "monto": 2094120
+    }
+   ],
+   "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/298847",
+   "adjudicacionId": "es-sermas-stent-am15-2026-lote01",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-es-sermas-stent-am15-2026-lote02",
+   "pais": "es",
+   "comprador": "Servicio Madrileño de Salud (SERMAS) – Agencia de Contratación Sanitaria de la Comunidad de Madrid",
+   "lugar": "Comunidad de Madrid",
+   "productoId": "cardiovascular",
+   "producto": "Lote 2: stents coronarios liberadores de sirolimus con polímero degradable de ácido poliláctico, disposición abluminal",
+   "producto_en": "Lot 2: coronary stents releasing sirolimus with a degradable poly-lactic-acid polymer, abluminal coating",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-01",
+   "hasta": "2028-01-29",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-11-30",
+    "proveedor": "Duman Medical, S.L.; Terumo Europe España, S.L.; Palex Medical, S.A.; Cardiolink, S.L.",
+    "monto": 2341120,
+    "moneda": "EUR",
+    "vence": null,
+    "objeto": "Lote 2: stents coronarios liberadores de sirolimus con polímero degradable de ácido poliláctico, disposición abluminal",
+    "ref": "Acuerdo marco AM PA SUM 15/2026 (A/SUM-018521/2026, ref. C14129) – procedimiento abierto para el suministro de stents coronarios, 15 lotes"
+   },
+   "historial": [
+    {
+     "fecha": "2026-11-30",
+     "proveedor": "Duman Medical, S.L.; Terumo Europe España, S.L.; Palex Medical, S.A.; Cardiolink, S.L.",
+     "monto": 2341120
+    }
+   ],
+   "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/298847",
+   "adjudicacionId": "es-sermas-stent-am15-2026-lote02",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-es-sermas-stent-am15-2026-lote03",
+   "pais": "es",
+   "comprador": "Servicio Madrileño de Salud (SERMAS) – Agencia de Contratación Sanitaria de la Comunidad de Madrid",
+   "lugar": "Comunidad de Madrid",
+   "productoId": "cardiovascular",
+   "producto": "Lote 3: stents coronarios liberadores de sirolimus con polímero degradable, disposición circunferencial",
+   "producto_en": "Lot 3: coronary stents releasing sirolimus with a degradable polymer, circumferential coating",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-01",
+   "hasta": "2028-01-29",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-11-30",
+    "proveedor": "Palex Medical, S.A.",
+    "monto": 313600,
+    "moneda": "EUR",
+    "vence": null,
+    "objeto": "Lote 3: stents coronarios liberadores de sirolimus con polímero degradable, disposición circunferencial",
+    "ref": "Acuerdo marco AM PA SUM 15/2026 (A/SUM-018521/2026, ref. C14129) – procedimiento abierto para el suministro de stents coronarios, 15 lotes"
+   },
+   "historial": [
+    {
+     "fecha": "2026-11-30",
+     "proveedor": "Palex Medical, S.A.",
+     "monto": 313600
+    }
+   ],
+   "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/298847",
+   "adjudicacionId": "es-sermas-stent-am15-2026-lote03",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-es-sermas-stent-am15-2026-lote04",
+   "pais": "es",
+   "comprador": "Servicio Madrileño de Salud (SERMAS) – Agencia de Contratación Sanitaria de la Comunidad de Madrid",
+   "lugar": "Comunidad de Madrid",
+   "productoId": "cardiovascular",
+   "producto": "Lote 4: stents coronarios liberadores de sirolimus con doble polímero de ácido poliláctico y carburo de silicio",
+   "producto_en": "Lot 4: coronary stents releasing sirolimus with a dual poly-lactic-acid and silicon-carbide polymer",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-01",
+   "hasta": "2028-01-29",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-11-30",
+    "proveedor": "Teleflex Medical, S.A.",
+    "monto": 2254000,
+    "moneda": "EUR",
+    "vence": null,
+    "objeto": "Lote 4: stents coronarios liberadores de sirolimus con doble polímero de ácido poliláctico y carburo de silicio",
+    "ref": "Acuerdo marco AM PA SUM 15/2026 (A/SUM-018521/2026, ref. C14129) – procedimiento abierto para el suministro de stents coronarios, 15 lotes"
+   },
+   "historial": [
+    {
+     "fecha": "2026-11-30",
+     "proveedor": "Teleflex Medical, S.A.",
+     "monto": 2254000
+    }
+   ],
+   "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/298847",
+   "adjudicacionId": "es-sermas-stent-am15-2026-lote04",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-es-sermas-stent-am15-2026-lote05",
+   "pais": "es",
+   "comprador": "Servicio Madrileño de Salud (SERMAS) – Agencia de Contratación Sanitaria de la Comunidad de Madrid",
+   "lugar": "Comunidad de Madrid",
+   "productoId": "cardiovascular",
+   "producto": "Lote 5: stents coronarios liberadores de sirolimus con doble polímero de ácido poliláctico y polivinilpirrolidona",
+   "producto_en": "Lot 5: coronary stents releasing sirolimus with a dual poly-lactic-acid and polyvinylpyrrolidone polymer",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-01",
+   "hasta": "2028-01-29",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-11-30",
+    "proveedor": "Sahajanand Medical Technologies Iberia, S.L.",
+    "monto": 2940000,
+    "moneda": "EUR",
+    "vence": null,
+    "objeto": "Lote 5: stents coronarios liberadores de sirolimus con doble polímero de ácido poliláctico y polivinilpirrolidona",
+    "ref": "Acuerdo marco AM PA SUM 15/2026 (A/SUM-018521/2026, ref. C14129) – procedimiento abierto para el suministro de stents coronarios, 15 lotes"
+   },
+   "historial": [
+    {
+     "fecha": "2026-11-30",
+     "proveedor": "Sahajanand Medical Technologies Iberia, S.L.",
+     "monto": 2940000
+    }
+   ],
+   "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/298847",
+   "adjudicacionId": "es-sermas-stent-am15-2026-lote05",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-es-sermas-stent-am15-2026-lote06",
+   "pais": "es",
+   "comprador": "Servicio Madrileño de Salud (SERMAS) – Agencia de Contratación Sanitaria de la Comunidad de Madrid",
+   "lugar": "Comunidad de Madrid",
+   "productoId": "cardiovascular",
+   "producto": "Lote 6: stents coronarios liberadores de fármaco antiproliferativo sin polímero",
+   "producto_en": "Lot 6: coronary stents releasing an antiproliferative drug with no polymer",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-01",
+   "hasta": "2028-01-29",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-11-30",
+    "proveedor": "Biomenco, S.L.; Biosensors Iberia, S.L.; B. Braun Surgical, S.A.",
+    "monto": 1593000,
+    "moneda": "EUR",
+    "vence": null,
+    "objeto": "Lote 6: stents coronarios liberadores de fármaco antiproliferativo sin polímero",
+    "ref": "Acuerdo marco AM PA SUM 15/2026 (A/SUM-018521/2026, ref. C14129) – procedimiento abierto para el suministro de stents coronarios, 15 lotes"
+   },
+   "historial": [
+    {
+     "fecha": "2026-11-30",
+     "proveedor": "Biomenco, S.L.; Biosensors Iberia, S.L.; B. Braun Surgical, S.A.",
+     "monto": 1593000
+    }
+   ],
+   "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/298847",
+   "adjudicacionId": "es-sermas-stent-am15-2026-lote06",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-es-sermas-stent-am15-2026-lote07",
+   "pais": "es",
+   "comprador": "Servicio Madrileño de Salud (SERMAS) – Agencia de Contratación Sanitaria de la Comunidad de Madrid",
+   "lugar": "Comunidad de Madrid",
+   "productoId": "cardiovascular",
+   "producto": "Lote 7: stents coronarios liberadores de derivados de sirolimus no incluidos en otros lotes",
+   "producto_en": "Lot 7: coronary stents releasing sirolimus derivatives not covered by other lots",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-01",
+   "hasta": "2028-01-29",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-11-30",
+    "proveedor": "Palex Medical, S.A.; World Medica, S.L.",
+    "monto": 232680,
+    "moneda": "EUR",
+    "vence": null,
+    "objeto": "Lote 7: stents coronarios liberadores de derivados de sirolimus no incluidos en otros lotes",
+    "ref": "Acuerdo marco AM PA SUM 15/2026 (A/SUM-018521/2026, ref. C14129) – procedimiento abierto para el suministro de stents coronarios, 15 lotes"
+   },
+   "historial": [
+    {
+     "fecha": "2026-11-30",
+     "proveedor": "Palex Medical, S.A.; World Medica, S.L.",
+     "monto": 232680
+    }
+   ],
+   "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/298847",
+   "adjudicacionId": "es-sermas-stent-am15-2026-lote07",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-es-sermas-stent-am15-2026-lote08",
+   "pais": "es",
+   "comprador": "Servicio Madrileño de Salud (SERMAS) – Agencia de Contratación Sanitaria de la Comunidad de Madrid",
+   "lugar": "Comunidad de Madrid",
+   "productoId": "cardiovascular",
+   "producto": "Lote 8: stents coronarios liberadores de biolimus con polímero biodegradable",
+   "producto_en": "Lot 8: coronary stents releasing biolimus with a biodegradable polymer",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-01",
+   "hasta": "2028-01-29",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-11-30",
+    "proveedor": "Biosensors Iberia, S.L.",
+    "monto": 87300,
+    "moneda": "EUR",
+    "vence": null,
+    "objeto": "Lote 8: stents coronarios liberadores de biolimus con polímero biodegradable",
+    "ref": "Acuerdo marco AM PA SUM 15/2026 (A/SUM-018521/2026, ref. C14129) – procedimiento abierto para el suministro de stents coronarios, 15 lotes"
+   },
+   "historial": [
+    {
+     "fecha": "2026-11-30",
+     "proveedor": "Biosensors Iberia, S.L.",
+     "monto": 87300
+    }
+   ],
+   "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/298847",
+   "adjudicacionId": "es-sermas-stent-am15-2026-lote08",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-es-sermas-stent-am15-2026-lote09",
+   "pais": "es",
+   "comprador": "Servicio Madrileño de Salud (SERMAS) – Agencia de Contratación Sanitaria de la Comunidad de Madrid",
+   "lugar": "Comunidad de Madrid",
+   "productoId": "cardiovascular",
+   "producto": "Lote 9: stents coronarios liberadores de everolimus con polímero permanente",
+   "producto_en": "Lot 9: coronary stents releasing everolimus with a permanent polymer",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-01",
+   "hasta": "2028-01-29",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-11-30",
+    "proveedor": "Abbott Medical España, S.A.; Epycardio, S.L.; Palex Medical, S.A.",
+    "monto": 10573164.4,
+    "moneda": "EUR",
+    "vence": null,
+    "objeto": "Lote 9: stents coronarios liberadores de everolimus con polímero permanente",
+    "ref": "Acuerdo marco AM PA SUM 15/2026 (A/SUM-018521/2026, ref. C14129) – procedimiento abierto para el suministro de stents coronarios, 15 lotes"
+   },
+   "historial": [
+    {
+     "fecha": "2026-11-30",
+     "proveedor": "Abbott Medical España, S.A.; Epycardio, S.L.; Palex Medical, S.A.",
+     "monto": 10573164.4
+    }
+   ],
+   "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/298847",
+   "adjudicacionId": "es-sermas-stent-am15-2026-lote09",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-es-sermas-stent-am15-2026-lote10",
+   "pais": "es",
+   "comprador": "Servicio Madrileño de Salud (SERMAS) – Agencia de Contratación Sanitaria de la Comunidad de Madrid",
+   "lugar": "Comunidad de Madrid",
+   "productoId": "cardiovascular",
+   "producto": "Lote 10: stents coronarios liberadores de everolimus con polímero degradable",
+   "producto_en": "Lot 10: coronary stents releasing everolimus with a degradable polymer",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-01",
+   "hasta": "2028-01-29",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-11-30",
+    "proveedor": "Boston Scientific Ibérica, S.A.; Meril Healthcare Spain, S.L.",
+    "monto": 4471900,
+    "moneda": "EUR",
+    "vence": null,
+    "objeto": "Lote 10: stents coronarios liberadores de everolimus con polímero degradable",
+    "ref": "Acuerdo marco AM PA SUM 15/2026 (A/SUM-018521/2026, ref. C14129) – procedimiento abierto para el suministro de stents coronarios, 15 lotes"
+   },
+   "historial": [
+    {
+     "fecha": "2026-11-30",
+     "proveedor": "Boston Scientific Ibérica, S.A.; Meril Healthcare Spain, S.L.",
+     "monto": 4471900
+    }
+   ],
+   "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/298847",
+   "adjudicacionId": "es-sermas-stent-am15-2026-lote10",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-es-sermas-stent-am15-2026-lote11",
+   "pais": "es",
+   "comprador": "Servicio Madrileño de Salud (SERMAS) – Agencia de Contratación Sanitaria de la Comunidad de Madrid",
+   "lugar": "Comunidad de Madrid",
+   "productoId": "cardiovascular",
+   "producto": "Lote 11: stents coronarios liberadores de zotarolimus",
+   "producto_en": "Lot 11: coronary stents releasing zotarolimus",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-01",
+   "hasta": "2028-01-29",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-11-30",
+    "proveedor": "Medtronic Ibérica, S.A.",
+    "monto": 4098600,
+    "moneda": "EUR",
+    "vence": null,
+    "objeto": "Lote 11: stents coronarios liberadores de zotarolimus",
+    "ref": "Acuerdo marco AM PA SUM 15/2026 (A/SUM-018521/2026, ref. C14129) – procedimiento abierto para el suministro de stents coronarios, 15 lotes"
+   },
+   "historial": [
+    {
+     "fecha": "2026-11-30",
+     "proveedor": "Medtronic Ibérica, S.A.",
+     "monto": 4098600
+    }
+   ],
+   "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/298847",
+   "adjudicacionId": "es-sermas-stent-am15-2026-lote11",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-es-sermas-stent-am15-2026-lote12",
+   "pais": "es",
+   "comprador": "Servicio Madrileño de Salud (SERMAS) – Agencia de Contratación Sanitaria de la Comunidad de Madrid",
+   "lugar": "Comunidad de Madrid",
+   "productoId": "cardiovascular",
+   "producto": "Lote 12: stents coronarios liberadores de fármaco para lesiones en bifurcaciones",
+   "producto_en": "Lot 12: drug-releasing coronary stents for bifurcation lesions",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-01",
+   "hasta": "2028-01-29",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-11-30",
+    "proveedor": "Logística y Suministros Sanitarios, S.L.; Palex Medical, S.A.; Meril Healthcare Spain, S.L.",
+    "monto": 57500,
+    "moneda": "EUR",
+    "vence": null,
+    "objeto": "Lote 12: stents coronarios liberadores de fármaco para lesiones en bifurcaciones",
+    "ref": "Acuerdo marco AM PA SUM 15/2026 (A/SUM-018521/2026, ref. C14129) – procedimiento abierto para el suministro de stents coronarios, 15 lotes"
+   },
+   "historial": [
+    {
+     "fecha": "2026-11-30",
+     "proveedor": "Logística y Suministros Sanitarios, S.L.; Palex Medical, S.A.; Meril Healthcare Spain, S.L.",
+     "monto": 57500
+    }
+   ],
+   "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/298847",
+   "adjudicacionId": "es-sermas-stent-am15-2026-lote12",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-es-sermas-stent-am15-2026-lote13",
+   "pais": "es",
+   "comprador": "Servicio Madrileño de Salud (SERMAS) – Agencia de Contratación Sanitaria de la Comunidad de Madrid",
+   "lugar": "Comunidad de Madrid",
+   "productoId": "cardiovascular",
+   "producto": "Lote 13: stents coronarios total o parcialmente bioabsorbibles liberadores de fármaco antiproliferativo",
+   "producto_en": "Lot 13: fully or partially bioabsorbable coronary stents releasing an antiproliferative drug",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-01",
+   "hasta": "2028-01-29",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-11-30",
+    "proveedor": "Palex Medical, S.A.; Teleflex Medical, S.A.; Biogen Diagnóstica, S.L.; Meril Healthcare Spain, S.L.",
+    "monto": 553200,
+    "moneda": "EUR",
+    "vence": null,
+    "objeto": "Lote 13: stents coronarios total o parcialmente bioabsorbibles liberadores de fármaco antiproliferativo",
+    "ref": "Acuerdo marco AM PA SUM 15/2026 (A/SUM-018521/2026, ref. C14129) – procedimiento abierto para el suministro de stents coronarios, 15 lotes"
+   },
+   "historial": [
+    {
+     "fecha": "2026-11-30",
+     "proveedor": "Palex Medical, S.A.; Teleflex Medical, S.A.; Biogen Diagnóstica, S.L.; Meril Healthcare Spain, S.L.",
+     "monto": 553200
+    }
+   ],
+   "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/298847",
+   "adjudicacionId": "es-sermas-stent-am15-2026-lote13",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-es-hgugm-biotronik-cateter-balon-paclitaxel-mar2026",
+   "pais": "es",
+   "comprador": "Hospital General Universitario Gregorio Marañón (Servicio Madrileño de Salud) – Servicio de Cardiología",
+   "lugar": "Comunidad de Madrid",
+   "productoId": "cardiovascular",
+   "producto": "Catéter con balón recubierto con fármaco paclitaxel para angioplastia coronaria",
+   "producto_en": "Paclitaxel drug-coated balloon catheter for coronary angioplasty",
+   "rubro": "cardiovascular",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2028-11-25",
+   "hasta": "2029-04-24",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-03-25",
+    "proveedor": "Biotronik Spain, S.A.",
+    "monto": 70380,
+    "moneda": "EUR",
+    "vence": "2029-03-25",
+    "objeto": "Catéter con balón recubierto con fármaco paclitaxel para angioplastia coronaria",
+    "ref": "Expediente A/SUM-000112/2026 (ref. C11955) – procedimiento abierto simplificado"
+   },
+   "historial": [
+    {
+     "fecha": "2026-03-25",
+     "proveedor": "Biotronik Spain, S.A.",
+     "monto": 70380
+    }
+   ],
+   "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/294005",
+   "adjudicacionId": "es-hgugm-biotronik-cateter-balon-paclitaxel-mar2026",
    "fuente": "Radar · adjudicaciones"
   }
  ]

@@ -1,6 +1,42 @@
 {
- "actualizado": "2026-12-02",
+ "actualizado": "2026-12-17",
  "predicciones": [
+  {
+   "id": "pred-auto-ar-posadas-lp-50-2025-valvulas-cardiacas",
+   "pais": "ar",
+   "comprador": "Hospital Nacional Prof. Alejandro Posadas (ANES)",
+   "lugar": "Nación",
+   "productoId": "cardiovascular",
+   "producto": "Válvulas cardíacas y tubos valvulados",
+   "producto_en": "Heart valves and valved conduits",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2026-09-14",
+   "hasta": "2027-01-12",
+   "años": [
+    "2025"
+   ],
+   "ultima": {
+    "fecha": "2025-11-13",
+    "proveedor": "STORING INSUMOS MEDICOS S.R.L.",
+    "monto": 161000000,
+    "moneda": "ARS",
+    "vence": null,
+    "objeto": "Válvulas cardíacas y tubos valvulados",
+    "ref": "Licitación Pública 50/2025 (96-0050-LPU25)"
+   },
+   "historial": [
+    {
+     "fecha": "2025-11-13",
+     "proveedor": "STORING INSUMOS MEDICOS S.R.L.",
+     "monto": 161000000
+    }
+   ],
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2404056/20251113",
+   "adjudicacionId": "ar-posadas-lp-50-2025-valvulas-cardiacas",
+   "fuente": "Radar · adjudicaciones"
+  },
   {
    "pais": "ar",
    "comprador": "Hospital Nacional Dr. Baldomero Sommer",
@@ -20,7 +56,7 @@
    "ultima": {
     "fecha": "2015-12-14",
     "proveedor": "MACOR INSUMOS HOSPITALARIOS S.R.L.",
-    "monto": 3478898.0,
+    "monto": 3478898,
     "moneda": "ARS",
     "vence": null,
     "objeto": "PROVISION, INSTALACION Y PUESTA EN FUNCIONAMIENTO DE UN EQUIPO DE RAYOS X",
@@ -30,7 +66,7 @@
     {
      "fecha": "2015-12-14",
      "proveedor": "MACOR INSUMOS HOSPITALARIOS S.R.L.",
-     "monto": 3478898.0
+     "monto": 3478898
     }
    ],
    "url": "https://datos.gob.ar/dataset/jgm-sistema-contrataciones-electronicas",
@@ -56,7 +92,7 @@
    "ultima": {
     "fecha": "2016-11-02",
     "proveedor": "ADOX S.A.",
-    "monto": 450000.0,
+    "monto": 450000,
     "moneda": "ARS",
     "vence": null,
     "objeto": "Compra de Mesa de Anestesia",
@@ -66,7 +102,7 @@
     {
      "fecha": "2016-11-02",
      "proveedor": "ADOX S.A.",
-     "monto": 450000.0
+     "monto": 450000
     }
    ],
    "url": "https://datos.gob.ar/dataset/jgm-sistema-contrataciones-electronicas",
@@ -92,7 +128,7 @@
    "ultima": {
     "fecha": "2015-09-15",
     "proveedor": "CENTRO DE SERVICIOS HOSPITALARIOS S.A.",
-    "monto": 1820200.0,
+    "monto": 1820200,
     "moneda": "ARS",
     "vence": null,
     "objeto": "ADQUISICION DE DESFIBRILADORES",
@@ -102,7 +138,7 @@
     {
      "fecha": "2015-09-15",
      "proveedor": "CENTRO DE SERVICIOS HOSPITALARIOS S.A.",
-     "monto": 1820200.0
+     "monto": 1820200
     }
    ],
    "url": "https://datos.gob.ar/dataset/jgm-sistema-contrataciones-electronicas",
@@ -164,7 +200,7 @@
    "ultima": {
     "fecha": "2016-12-13",
     "proveedor": "BARRACA ACHER ARGENTINA S.R.L.",
-    "monto": 1010000.0,
+    "monto": 1010000,
     "moneda": "ARS",
     "vence": null,
     "objeto": "Adquisición de Equipamiento Médico Para el Servicio de Endoscopia de Adultos",
@@ -174,7 +210,7 @@
     {
      "fecha": "2016-12-13",
      "proveedor": "BARRACA ACHER ARGENTINA S.R.L.",
-     "monto": 1010000.0
+     "monto": 1010000
     }
    ],
    "url": "https://datos.gob.ar/dataset/jgm-sistema-contrataciones-electronicas",
@@ -200,7 +236,7 @@
    "ultima": {
     "fecha": "2019-12-04",
     "proveedor": "SONOCARE S.A.",
-    "monto": 49429.0,
+    "monto": 49429,
     "moneda": "ARS",
     "vence": null,
     "objeto": "ADQUISICIÓN DE UN ECÓGRAFO DOPPLER Y ECÓGRAFO PORTÁTIL PARA ESTE HOSPITAL NAVAL BUENOS AIRES CIRUJANO MAYOR DR. PEDRO MALLO . Adquisición de Ecógrafo Doppler y Ecógrafo Portátil",
@@ -210,7 +246,7 @@
     {
      "fecha": "2019-12-04",
      "proveedor": "SONOCARE S.A.",
-     "monto": 49429.0
+     "monto": 49429
     }
    ],
    "url": "https://datos.gob.ar/dataset/jgm-sistema-contrataciones-electronicas",
@@ -236,7 +272,7 @@
    "ultima": {
     "fecha": "2020-03-18",
     "proveedor": "CENTRO DE SERVICIOS HOSPITALARIOS S.A.",
-    "monto": 655000.0,
+    "monto": 655000,
     "moneda": "ARS",
     "vence": null,
     "objeto": "Adquisición de Bombas de Infusión Adquisición de Bombas de Infusión",
@@ -246,7 +282,7 @@
     {
      "fecha": "2020-03-18",
      "proveedor": "CENTRO DE SERVICIOS HOSPITALARIOS S.A.",
-     "monto": 655000.0
+     "monto": 655000
     }
    ],
    "url": "https://datos.gob.ar/dataset/jgm-sistema-contrataciones-electronicas",
@@ -272,7 +308,7 @@
    "ultima": {
     "fecha": "2016-12-16",
     "proveedor": "JOTATEC S R L",
-    "monto": 76000.0,
+    "monto": 76000,
     "moneda": "ARS",
     "vence": null,
     "objeto": "Adquisicion Cardiodesfibriladores.",
@@ -282,12 +318,212 @@
     {
      "fecha": "2016-12-16",
      "proveedor": "JOTATEC S R L",
-     "monto": 76000.0
+     "monto": 76000
     }
    ],
    "url": "https://datos.gob.ar/dataset/jgm-sistema-contrataciones-electronicas",
    "id": "pred-ar-f8fadf14d4",
    "fuente": "COMPR.AR – datos.gob.ar"
+  },
+  {
+   "id": "pred-auto-ar-posadas-lp-42-2025-hemodinamia-infantil",
+   "pais": "ar",
+   "comprador": "Hospital Nacional Prof. Alejandro Posadas (ANES)",
+   "lugar": "Nación",
+   "productoId": "cardiovascular",
+   "producto": "Insumos para hemodinamia infantil",
+   "producto_en": "Supplies for pediatric hemodynamics",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2026-12-20",
+   "hasta": "2027-04-19",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-02-18",
+    "proveedor": "OMNIMEDICA S.A.",
+    "monto": 722500000,
+    "moneda": "ARS",
+    "vence": null,
+    "objeto": "Insumos para hemodinamia infantil",
+    "ref": "Licitación Pública 42/2025 (96-0042-LPU25)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-02-18",
+     "proveedor": "OMNIMEDICA S.A.",
+     "monto": 722500000
+    }
+   ],
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2407820/20260218",
+   "adjudicacionId": "ar-posadas-lp-42-2025-hemodinamia-infantil",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-ar-durand-hemodinamia-0223-26-biosud",
+   "pais": "ar",
+   "comprador": "Hospital General de Agudos Carlos G. Durand (GCABA)",
+   "lugar": "Ciudad de Buenos Aires",
+   "productoId": "cardiovascular",
+   "producto": "Insumos de hemodinamia (stents, balones, catéteres, endoprótesis y otros)",
+   "producto_en": "Hemodynamics supplies (stents, balloons, catheters, stent-grafts and others)",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-01-18",
+   "hasta": "2027-05-18",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-03-19",
+    "proveedor": "Biosud S.A.",
+    "monto": 6185500,
+    "moneda": "ARS",
+    "vence": null,
+    "objeto": "Insumos de hemodinamia (stents, balones, catéteres, endoprótesis y otros)",
+    "ref": "Licitación Pública BAC 416-0223-LPU26 – preadjudicación (Expte. EX-2026-07625786-GCABA-HGACD)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-03-19",
+     "proveedor": "Biosud S.A.",
+     "monto": 6185500
+    },
+    {
+     "fecha": "2026-03-19",
+     "proveedor": "FV Endovascular S.R.L.",
+     "monto": 105029000
+    },
+    {
+     "fecha": "2026-03-19",
+     "proveedor": "MTG Group S.R.L.",
+     "monto": 127637552
+    },
+    {
+     "fecha": "2026-03-19",
+     "proveedor": "Barraca Acher Argentina S.R.L.",
+     "monto": 71019100
+    },
+    {
+     "fecha": "2026-03-19",
+     "proveedor": "Femani Medical S.A.",
+     "monto": 129221570
+    }
+   ],
+   "url": "https://documentosboletinoficial.buenosaires.gob.ar/publico/ck_LIC-LPU-PREADJUDICACION-MSGC-HGACD-0223-26-7328.pdf",
+   "adjudicacionId": "ar-durand-hemodinamia-0223-26-biosud",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-ar-pami-ca-74-2026-unifarma",
+   "pais": "ar",
+   "comprador": "Instituto Nacional de Servicios Sociales para Jubilados y Pensionados (PAMI)",
+   "lugar": "Nación",
+   "productoId": "cardiovascular",
+   "producto": "Sistema para reparación valvular mitral, set de punción transeptal y dispositivo de cierre vascular percutáneo",
+   "producto_en": "Mitral valve repair system, transseptal puncture set and percutaneous vascular closure device",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-01-29",
+   "hasta": "2027-05-29",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-03-30",
+    "proveedor": "Unifarma S.A.",
+    "monto": 87600000,
+    "moneda": "ARS",
+    "vence": null,
+    "objeto": "Sistema para reparación valvular mitral, set de punción transeptal y dispositivo de cierre vascular percutáneo",
+    "ref": "Compulsa Abreviada por Vías de Excepción N° 74/2026 (Expediente EX-2025-135701479-INSSJP-GAEI#INSSJP) – Disposición DI-2026-225-INSSJP-GAEI#INSSJP"
+   },
+   "historial": [
+    {
+     "fecha": "2026-03-30",
+     "proveedor": "Unifarma S.A.",
+     "monto": 87600000
+    }
+   ],
+   "url": "http://institucional.pami.org.ar/files/boletines_inssjp/DI-2026-225-INSSJP-GAEI-INSSJP.pdf",
+   "adjudicacionId": "ar-pami-ca-74-2026-unifarma",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-ar-hgnrg-marcapasos-biotronik-0340-26",
+   "pais": "ar",
+   "comprador": "Hospital General de Niños Dr. Ricardo Gutiérrez (GCABA)",
+   "lugar": "Ciudad de Buenos Aires",
+   "productoId": "cardiovascular",
+   "producto": "Un marcapasos multiprogramable",
+   "producto_en": "One multiprogrammable pacemaker",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-03-01",
+   "hasta": "2027-06-29",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-04-30",
+    "proveedor": "Biotronik Argentina S.R.L.",
+    "monto": 2100000,
+    "moneda": "ARS",
+    "vence": null,
+    "objeto": "Un marcapasos multiprogramable",
+    "ref": "Contratación Directa 420-0340-CDI26 – adjudicación (Expte. 15672678/HGNRG/2026)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-04-30",
+     "proveedor": "Biotronik Argentina S.R.L.",
+     "monto": 2100000
+    }
+   ],
+   "url": "https://documentosboletinoficial.buenosaires.gob.ar/publico/ck_LIC-CD-ADJU-MSGC-HGNRG-0340-26-7357.pdf",
+   "adjudicacionId": "ar-hgnrg-marcapasos-biotronik-0340-26",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-ar-hgnrg-biotronik-marcapasos-420-2026",
+   "pais": "ar",
+   "comprador": "Hospital General de Niños \"Dr. Ricardo Gutiérrez\" (GCABA)",
+   "lugar": "Ciudad de Buenos Aires",
+   "productoId": "cardiovascular",
+   "producto": "Adquisición de un (1) marcapasos multiprogramable",
+   "producto_en": "Acquisition of one (1) multiprogrammable pacemaker",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-03-01",
+   "hasta": "2027-06-29",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-04-30",
+    "proveedor": "Biotronik Argentina S.R.L.",
+    "monto": 2100000,
+    "moneda": "ARS",
+    "vence": null,
+    "objeto": "Adquisición de un (1) marcapasos multiprogramable",
+    "ref": "DISFC-2026-190-DGAHGNRG – Contratación Directa N° 420-0340-CDI26 (Expediente N° 15672678/HGNRG/2026)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-04-30",
+     "proveedor": "Biotronik Argentina S.R.L.",
+     "monto": 2100000
+    }
+   ],
+   "url": "https://documentosboletinoficial.buenosaires.gob.ar/publico/ck_LIC-CD-ADJU-MSGC-HGNRG-0340-26-7357.pdf",
+   "adjudicacionId": "ar-hgnrg-biotronik-marcapasos-420-2026",
+   "fuente": "Radar · adjudicaciones"
   },
   {
    "pais": "ar",
@@ -308,7 +544,7 @@
    "ultima": {
     "fecha": "2017-11-21",
     "proveedor": "Siemens Healthcare S.A.",
-    "monto": 29417310.0,
+    "monto": 29417310,
     "moneda": "ARS",
     "vence": null,
     "objeto": "ADQUISICIÓN DE EQUIPO DE RESONANCIA MAGNÉTICA NUCLEAR DE 1.5 TESLA. ADQUISICIÓN DE EQUIPO DE RESONANCIA MAGNÉTICA NUCLEAR DE 1.5 TESLA.",
@@ -318,12 +554,104 @@
     {
      "fecha": "2017-11-21",
      "proveedor": "Siemens Healthcare S.A.",
-     "monto": 29417310.0
+     "monto": 29417310
     }
    ],
    "url": "https://datos.gob.ar/dataset/jgm-sistema-contrataciones-electronicas",
    "id": "pred-ar-9d0ccc8cb8",
    "fuente": "COMPR.AR – datos.gob.ar"
+  },
+  {
+   "id": "pred-auto-ar-hgnrg-marcapasos-externo-medtronic-2080-26",
+   "pais": "ar",
+   "comprador": "Hospital General de Niños Dr. Ricardo Gutiérrez (GCABA)",
+   "lugar": "Ciudad de Buenos Aires",
+   "productoId": "cardiovascular",
+   "producto": "Marcapasos externo para pacientes internados en Cirugía Cardiovascular",
+   "producto_en": "External pacemaker for Cardiovascular Surgery inpatients",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-05-29",
+   "hasta": "2027-09-26",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-07-28",
+    "proveedor": "Medtronic Latin America Inc.",
+    "monto": 15572700,
+    "moneda": "ARS",
+    "vence": null,
+    "objeto": "Marcapasos externo para pacientes internados en Cirugía Cardiovascular",
+    "ref": "Contratación Menor 420-2080-CME26 – adjudicación (Expte. EX-2026-2803700-GCABA-HGNRG)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-07-28",
+     "proveedor": "Medtronic Latin America Inc.",
+     "monto": 15572700
+    }
+   ],
+   "url": "https://documentosboletinoficial.buenosaires.gob.ar/publico/ck_LIC-CME-ADJU-MSGC-HGNRG-2080-26-7417.pdf",
+   "adjudicacionId": "ar-hgnrg-marcapasos-externo-medtronic-2080-26",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-ar-fernandez-hemodinamia-1177-26-femani",
+   "pais": "ar",
+   "comprador": "Hospital General de Agudos Juan A. Fernández (GCABA)",
+   "lugar": "Ciudad de Buenos Aires",
+   "productoId": "cardiovascular",
+   "producto": "Microcatéter para implantación de coils y otros insumos de hemodinamia",
+   "producto_en": "Microcatheter for coil implantation and other hemodynamics supplies",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-06-29",
+   "hasta": "2027-10-27",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-08-28",
+    "proveedor": "Femani Medical S.A.",
+    "monto": 126373725,
+    "moneda": "ARS",
+    "vence": null,
+    "objeto": "Microcatéter para implantación de coils y otros insumos de hemodinamia",
+    "ref": "Licitación Pública 418-1177-LPU26 – preadjudicación (Dictamen 1177/2026, Expte. EX-2026-32337357-GCABA-HGAJAF)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-08-28",
+     "proveedor": "Femani Medical S.A.",
+     "monto": 126373725
+    },
+    {
+     "fecha": "2026-08-28",
+     "proveedor": "FV Endovascular S.R.L.",
+     "monto": 33175000
+    },
+    {
+     "fecha": "2026-08-28",
+     "proveedor": "Tecnology S.R.L.",
+     "monto": 32200000
+    },
+    {
+     "fecha": "2026-08-28",
+     "proveedor": "Siprotec S.A.",
+     "monto": 35399000
+    },
+    {
+     "fecha": "2026-08-28",
+     "proveedor": "Barraca Acher Argentina S.R.L.",
+     "monto": 196500000
+    }
+   ],
+   "url": "https://documentosboletinoficial.buenosaires.gob.ar/publico/ck_LIC-LPU-PREADJUDICACION-MSGC-HGAJAF-1177-26-7440.pdf",
+   "adjudicacionId": "ar-fernandez-hemodinamia-1177-26-femani",
+   "fuente": "Radar · adjudicaciones"
   },
   {
    "pais": "ar",
@@ -344,7 +672,7 @@
    "ultima": {
     "fecha": "2018-02-15",
     "proveedor": "Siemens Healthcare S.A.",
-    "monto": 18932428.0,
+    "monto": 18932428,
     "moneda": "ARS",
     "vence": null,
     "objeto": "ADQUISICIÓN DE EQUIPO DE ANGIOGRAFIA DIGITAL ADQUISICIÓN DE EQUIPO DE ANGIOGRAFIA DIGITAL",
@@ -354,7 +682,7 @@
     {
      "fecha": "2018-02-15",
      "proveedor": "Siemens Healthcare S.A.",
-     "monto": 18932428.0
+     "monto": 18932428
     }
    ],
    "url": "https://datos.gob.ar/dataset/jgm-sistema-contrataciones-electronicas",
@@ -380,7 +708,7 @@
    "ultima": {
     "fecha": "2018-11-21",
     "proveedor": "PHILIPS ARGENTINA SA",
-    "monto": 12166294.0,
+    "monto": 12166294,
     "moneda": "ARS",
     "vence": null,
     "objeto": "ADQUISICIÓN DE TOMOGRAFO COMPUTADO PARA EL SERVICIO DE RADIODIAGNOSTICO ADQUISICIÓN DE TOMOGRAFO COMPUTADO PARA EL SERVICIO DE RADIODIAGNOSTICO",
@@ -390,7 +718,7 @@
     {
      "fecha": "2018-11-21",
      "proveedor": "PHILIPS ARGENTINA SA",
-     "monto": 12166294.0
+     "monto": 12166294
     }
    ],
    "url": "https://datos.gob.ar/dataset/jgm-sistema-contrataciones-electronicas",
@@ -416,7 +744,7 @@
    "ultima": {
     "fecha": "2019-06-12",
     "proveedor": "CANON MEDICAL SYSTEMS ARGENTINA S.A.",
-    "monto": 18800285.0,
+    "monto": 18800285,
     "moneda": "ARS",
     "vence": null,
     "objeto": "Adquisición de UN (1) EQUIPO DE TOMOGRAFÍA SUBMILIMETRICO DE CUERPO ENTERO DE 64 CORTES Adquisición de UN (1) EQUIPO DE TOMOGRAFÍA SUBMILIMETRICO DE CUERPO ENTERO DE 64 CORTES",
@@ -426,7 +754,7 @@
     {
      "fecha": "2019-06-12",
      "proveedor": "CANON MEDICAL SYSTEMS ARGENTINA S.A.",
-     "monto": 18800285.0
+     "monto": 18800285
     }
    ],
    "url": "https://datos.gob.ar/dataset/jgm-sistema-contrataciones-electronicas",

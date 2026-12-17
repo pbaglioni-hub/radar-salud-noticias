@@ -9,7 +9,7 @@ Leelos con `grep -n` / `sed -n 'A,Bp'` buscando el país o el tema; nunca con Re
 GitHub Actions corre `captura/run.mjs` y `captura/publicar.mjs` todos los días a las 4:40 (Argentina):
 - TED (Italia y España) y PNCP (Brasil): licitaciones cardiovasculares con renglones separados, etapas, anexos, adjudicaciones de PNCP con precio por ítem.
 - Las publica en noticias-br/it/es.json y adjudicaciones-br.json con `"automatica": true`.
-Vos solo mirás `captura/datos/estado.json` (última corrida y errores) y la contás en el mensaje final. No edites noticias con `"automatica": true` (se regeneran). No busques en TED ni en PNCP.
+Vos solo mirás `captura/datos/estado.json` (última corrida y errores) y la contás en el mensaje final. No edites noticias con `"automatica": true` (se regeneran). Las "Próximas compras" (predicciones-*.json) las arma `captura/predicciones.mjs` con las adjudicaciones: cargá bien `vence` en cada adjudicación y no edites esos archivos a mano. No busques en TED ni en PNCP.
 
 ## Países y rubros
 - Activos: Argentina (noticias.json), Brasil (-br), Chile (-cl), España (-es), Italia (-it), México (-mx).

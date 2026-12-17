@@ -1,4 +1,493 @@
 {
- "actualizado": "2026-12-02",
- "predicciones": []
+ "actualizado": "2026-12-17",
+ "predicciones": [
+  {
+   "id": "pred-auto-cl-sotero-1057501-746-lp25-articulos-medicina",
+   "pais": "cl",
+   "comprador": "Complejo Asistencial Dr. Sótero del Río",
+   "lugar": "Región Metropolitana de Santiago",
+   "productoId": "cardiovascular",
+   "producto": "Válvula cardíaca pulmonar humana (código 21-460-500-007-00), convenio de suministro",
+   "producto_en": "Human pulmonary heart valve (code 21-460-500-007-00), supply agreement",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2026-11-13",
+   "hasta": "2027-03-13",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-01-12",
+    "proveedor": "Artículos, Equipos y Productos para la Medicina, Laboratorios y la Industria (nombre truncado por la fuente)",
+    "monto": 285000000,
+    "moneda": "CLP",
+    "vence": null,
+    "objeto": "Válvula cardíaca pulmonar humana (código 21-460-500-007-00), convenio de suministro",
+    "ref": "Licitación Pública 1057501-746-LP25"
+   },
+   "historial": [
+    {
+     "fecha": "2026-01-12",
+     "proveedor": "Artículos, Equipos y Productos para la Medicina, Laboratorios y la Industria (nombre truncado por la fuente)",
+     "monto": 285000000
+    }
+   ],
+   "url": "https://www.todolicitaciones.cl/licitacion/1057501-746-LP25/convenio-de-valvula-cardiaca-pulmonar-humana",
+   "adjudicacionId": "cl-sotero-1057501-746-lp25-articulos-medicina",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-cl-hggb-886954-129-lp26-terumo",
+   "pais": "cl",
+   "comprador": "Hospital Guillermo Grant Benavente (Concepción)",
+   "lugar": "Región del Biobío",
+   "productoId": "cardiovascular",
+   "producto": "Catéteres introductores vasculares intervencionales o diagnósticos para la Unidad de Hemodinamia (convenio de suministro de insumos varios)",
+   "producto_en": "Interventional or diagnostic vascular introducer catheters for the Hemodynamics Unit (supply agreement for various supplies)",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-03-27",
+   "hasta": "2027-07-25",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-05-26",
+    "proveedor": "Comercializadora Terumo Chile Ltda.",
+    "monto": 16320000,
+    "moneda": "CLP",
+    "vence": null,
+    "objeto": "Catéteres introductores vasculares intervencionales o diagnósticos para la Unidad de Hemodinamia (convenio de suministro de insumos varios)",
+    "ref": "Licitación Pública 886954-129-LP26"
+   },
+   "historial": [
+    {
+     "fecha": "2026-05-26",
+     "proveedor": "Comercializadora Terumo Chile Ltda.",
+     "monto": 16320000
+    },
+    {
+     "fecha": "2026-05-26",
+     "proveedor": "Comercial Medtronic Chile Ltda.",
+     "monto": 7200000
+    }
+   ],
+   "url": "https://www.portalchile.org/licitacion/886954-129-LP26",
+   "adjudicacionId": "cl-hggb-886954-129-lp26-terumo",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-cl-hggb-886954-129-lp26-arquimed",
+   "pais": "cl",
+   "comprador": "Hospital Guillermo Grant Benavente (Concepción)",
+   "lugar": "Región del Biobío",
+   "productoId": "cardiovascular",
+   "producto": "Sistemas de visualización coronaria para la Unidad de Hemodinamia (convenio de suministro de insumos varios)",
+   "producto_en": "Coronary visualization systems for the Hemodynamics Unit (supply agreement for various supplies)",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-03-27",
+   "hasta": "2027-07-25",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-05-26",
+    "proveedor": "Importadora y Distribuidora Arquimed Ltda.",
+    "monto": 600000,
+    "moneda": "CLP",
+    "vence": null,
+    "objeto": "Sistemas de visualización coronaria para la Unidad de Hemodinamia (convenio de suministro de insumos varios)",
+    "ref": "Licitación Pública 886954-129-LP26"
+   },
+   "historial": [
+    {
+     "fecha": "2026-05-26",
+     "proveedor": "Importadora y Distribuidora Arquimed Ltda.",
+     "monto": 600000
+    }
+   ],
+   "url": "https://www.portalchile.org/licitacion/886954-129-LP26",
+   "adjudicacionId": "cl-hggb-886954-129-lp26-arquimed",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-cl-int-1499-84-lp26-salinas-lyon",
+   "pais": "cl",
+   "comprador": "Instituto Nacional del Tórax",
+   "lugar": "Chile",
+   "productoId": "cardiovascular",
+   "producto": "Prótesis cardíacas en consignación (endoprótesis/injertos vasculares Gelweave)",
+   "producto_en": "Cardiac prostheses on consignment (Gelweave vascular grafts/endoprostheses)",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-03-28",
+   "hasta": "2027-07-26",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-05-27",
+    "proveedor": "Francisco Salinas Lyon y Compañía Limitada",
+    "monto": 25085200,
+    "moneda": "CLP",
+    "vence": null,
+    "objeto": "Prótesis cardíacas en consignación (endoprótesis/injertos vasculares Gelweave)",
+    "ref": "Licitación Pública 1499-84-LP26"
+   },
+   "historial": [
+    {
+     "fecha": "2026-05-27",
+     "proveedor": "Francisco Salinas Lyon y Compañía Limitada",
+     "monto": 25085200
+    }
+   ],
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1499-84-LP26",
+   "adjudicacionId": "cl-int-1499-84-lp26-salinas-lyon",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-cl-int-1499-24-lp26-m-kaplan",
+   "pais": "cl",
+   "comprador": "Instituto Nacional del Tórax",
+   "lugar": "Región Metropolitana",
+   "productoId": "cardiovascular",
+   "producto": "Válvulas mecánicas para cirugía cardíaca: prótesis valvular aórtica tipo Regent o equivalente",
+   "producto_en": "Mechanical heart valves for cardiac surgery: Regent-type or equivalent aortic valve prosthesis",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-03-28",
+   "hasta": "2027-07-26",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-05-27",
+    "proveedor": "M. Kaplan y Cía. Ltda.",
+    "monto": 95000000,
+    "moneda": "CLP",
+    "vence": null,
+    "objeto": "Válvulas mecánicas para cirugía cardíaca: prótesis valvular aórtica tipo Regent o equivalente",
+    "ref": "Licitación Pública 1499-24-LP26"
+   },
+   "historial": [
+    {
+     "fecha": "2026-05-27",
+     "proveedor": "M. Kaplan y Cía. Ltda.",
+     "monto": 95000000
+    }
+   ],
+   "url": "https://www.todolicitaciones.cl/licitacion/1499-24-LP26",
+   "adjudicacionId": "cl-int-1499-24-lp26-m-kaplan",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-cl-int-1499-24-lp26-arlab",
+   "pais": "cl",
+   "comprador": "Instituto Nacional del Tórax",
+   "lugar": "Región Metropolitana",
+   "productoId": "cardiovascular",
+   "producto": "Válvulas mecánicas para cirugía cardíaca: prótesis mecánica bivalva de titanio con velos de carbón pirolítico",
+   "producto_en": "Mechanical heart valves for cardiac surgery: titanium bileaflet mechanical prosthesis with pyrolytic carbon leaflets",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-03-28",
+   "hasta": "2027-07-26",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-05-27",
+    "proveedor": "Arlab Ltda. (Artículos, Equipos y Productos para la Medicina, Laboratorios y la Industria Ltda.)",
+    "monto": 163500000,
+    "moneda": "CLP",
+    "vence": null,
+    "objeto": "Válvulas mecánicas para cirugía cardíaca: prótesis mecánica bivalva de titanio con velos de carbón pirolítico",
+    "ref": "Licitación Pública 1499-24-LP26"
+   },
+   "historial": [
+    {
+     "fecha": "2026-05-27",
+     "proveedor": "Arlab Ltda. (Artículos, Equipos y Productos para la Medicina, Laboratorios y la Industria Ltda.)",
+     "monto": 163500000
+    }
+   ],
+   "url": "https://www.todolicitaciones.cl/licitacion/1499-24-LP26",
+   "adjudicacionId": "cl-int-1499-24-lp26-arlab",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-cl-pereira-875646-6-lr26-mkaplan",
+   "pais": "cl",
+   "comprador": "Hospital Dr. Eduardo Pereira Ramírez (Valparaíso)",
+   "lugar": "Región de Valparaíso",
+   "productoId": "cardiovascular",
+   "producto": "Convenio de suministro de prótesis e insumos vasculares (injertos de dacron/PTFE, parches y shunt de carótida) para la Unidad de Pabellón Recuperación y Arco C (licitación \"Prótesis e Insumos I\")",
+   "producto_en": "Supply agreement for vascular prostheses and supplies (Dacron/PTFE grafts, patches and a carotid shunt) for the Recovery Ward and Cath Lab (\"Prostheses and Supplies I\" tender)",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-03-28",
+   "hasta": "2027-07-26",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-05-27",
+    "proveedor": "M. Kaplan y Cía. Ltda.",
+    "monto": 48862400,
+    "moneda": "CLP",
+    "vence": null,
+    "objeto": "Convenio de suministro de prótesis e insumos vasculares (injertos de dacron/PTFE, parches y shunt de carótida) para la Unidad de Pabellón Recuperación y Arco C (licitación \"Prótesis e Insumos I\")",
+    "ref": "Licitación Pública 875646-6-LR26 (\"PROTESIS E INSUMOS I\")"
+   },
+   "historial": [
+    {
+     "fecha": "2026-05-27",
+     "proveedor": "M. Kaplan y Cía. Ltda.",
+     "monto": 48862400
+    },
+    {
+     "fecha": "2026-05-27",
+     "proveedor": "Arlab Ltda. (Artículos, Equipos y Productos para la Medicina, Laboratorios y la Industria Ltda.)",
+     "monto": 48776000
+    },
+    {
+     "fecha": "2026-05-27",
+     "proveedor": "Cardiotec Vascularis SpA",
+     "monto": 46760000
+    }
+   ],
+   "url": "https://www.portalchile.org/licitacion/875646-6-LR26",
+   "adjudicacionId": "cl-pereira-875646-6-lr26-mkaplan",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-cl-andacollo-2146-24-l126-impoline-toallas-esterilizacion",
+   "pais": "cl",
+   "comprador": "Servicio de Salud Coquimbo, Hospital de Andacollo",
+   "lugar": "Región de Coquimbo",
+   "productoId": "otros",
+   "producto": "Toallas de esterilización",
+   "producto_en": "Sterilization wraps/towels",
+   "rubro": "otros",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-03-28",
+   "hasta": "2027-07-26",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-05-27",
+    "proveedor": "Impoline SpA",
+    "monto": 552900,
+    "moneda": "CLP",
+    "vence": null,
+    "objeto": "Toallas de esterilización",
+    "ref": "Licitación Pública 2146-24-L126 (Convenio Suministro Insumos Clínicos Hospital de Andacollo)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-05-27",
+     "proveedor": "Impoline SpA",
+     "monto": 552900
+    }
+   ],
+   "url": "https://www.portalchile.org/licitacion/2146-24-L126",
+   "adjudicacionId": "cl-andacollo-2146-24-l126-impoline-toallas-esterilizacion",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-cl-andacollo-2146-24-l126-limax-vendajes-pelicula",
+   "pais": "cl",
+   "comprador": "Servicio de Salud Coquimbo, Hospital de Andacollo",
+   "lugar": "Región de Coquimbo",
+   "productoId": "otros",
+   "producto": "Vendajes de película transparente",
+   "producto_en": "Transparent film dressings",
+   "rubro": "otros",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-03-28",
+   "hasta": "2027-07-26",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-05-27",
+    "proveedor": "Comercial Limax SpA",
+    "monto": 2760000,
+    "moneda": "CLP",
+    "vence": null,
+    "objeto": "Vendajes de película transparente",
+    "ref": "Licitación Pública 2146-24-L126 (Convenio Suministro Insumos Clínicos Hospital de Andacollo)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-05-27",
+     "proveedor": "Comercial Limax SpA",
+     "monto": 2760000
+    }
+   ],
+   "url": "https://www.portalchile.org/licitacion/2146-24-L126",
+   "adjudicacionId": "cl-andacollo-2146-24-l126-limax-vendajes-pelicula",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-cl-andacollo-2146-24-l126-bbraun-contenedores-filtro-suero",
+   "pais": "cl",
+   "comprador": "Servicio de Salud Coquimbo, Hospital de Andacollo",
+   "lugar": "Región de Coquimbo",
+   "productoId": "otros",
+   "producto": "Contenedores de recogida con filtro de suero",
+   "producto_en": "Collection containers with serum filter",
+   "rubro": "otros",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-03-28",
+   "hasta": "2027-07-26",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-05-27",
+    "proveedor": "B. Braun Medical SpA",
+    "monto": 780000,
+    "moneda": "CLP",
+    "vence": null,
+    "objeto": "Contenedores de recogida con filtro de suero",
+    "ref": "Licitación Pública 2146-24-L126 (Convenio Suministro Insumos Clínicos Hospital de Andacollo)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-05-27",
+     "proveedor": "B. Braun Medical SpA",
+     "monto": 780000
+    }
+   ],
+   "url": "https://www.portalchile.org/licitacion/2146-24-L126",
+   "adjudicacionId": "cl-andacollo-2146-24-l126-bbraun-contenedores-filtro-suero",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-cl-andacollo-2146-24-l126-chivensu-bolsas-plastico",
+   "pais": "cl",
+   "comprador": "Servicio de Salud Coquimbo, Hospital de Andacollo",
+   "lugar": "Región de Coquimbo",
+   "productoId": "otros",
+   "producto": "Bolsas de plástico",
+   "producto_en": "Plastic bags",
+   "rubro": "otros",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-03-28",
+   "hasta": "2027-07-26",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-05-27",
+    "proveedor": "Importadora y Comercializadora Chivensu SpA",
+    "monto": 200600,
+    "moneda": "CLP",
+    "vence": null,
+    "objeto": "Bolsas de plástico",
+    "ref": "Licitación Pública 2146-24-L126 (Convenio Suministro Insumos Clínicos Hospital de Andacollo)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-05-27",
+     "proveedor": "Importadora y Comercializadora Chivensu SpA",
+     "monto": 200600
+    }
+   ],
+   "url": "https://www.portalchile.org/licitacion/2146-24-L126",
+   "adjudicacionId": "cl-andacollo-2146-24-l126-chivensu-bolsas-plastico",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-cl-andacollo-2146-24-l126-schonfeldt-cintas-adhesivas",
+   "pais": "cl",
+   "comprador": "Servicio de Salud Coquimbo, Hospital de Andacollo",
+   "lugar": "Región de Coquimbo",
+   "productoId": "otros",
+   "producto": "Cintas adhesivas médicas y quirúrgicas de uso general",
+   "producto_en": "General-purpose medical and surgical adhesive tape",
+   "rubro": "otros",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-03-28",
+   "hasta": "2027-07-26",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-05-27",
+    "proveedor": "Schonfeldt Vidamedica SpA",
+    "monto": 728280,
+    "moneda": "CLP",
+    "vence": null,
+    "objeto": "Cintas adhesivas médicas y quirúrgicas de uso general",
+    "ref": "Licitación Pública 2146-24-L126 (Convenio Suministro Insumos Clínicos Hospital de Andacollo)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-05-27",
+     "proveedor": "Schonfeldt Vidamedica SpA",
+     "monto": 728280
+    },
+    {
+     "fecha": "2026-05-27",
+     "proveedor": "Nipro Medical Corporation (Agencia en Chile)",
+     "monto": 96800
+    }
+   ],
+   "url": "https://www.portalchile.org/licitacion/2146-24-L126",
+   "adjudicacionId": "cl-andacollo-2146-24-l126-schonfeldt-cintas-adhesivas",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-cl-hlh-1057544-351-lp26-medtronic",
+   "pais": "cl",
+   "comprador": "Servicio de Salud Talcahuano, Hospital Las Higueras",
+   "lugar": "Región del Biobío",
+   "productoId": "cardiovascular",
+   "producto": "Dispositivos médicos de estimulación cardíaca de alta complejidad para la Unidad de Medicina Cardiovascular Integrada (Hemodinamia/Electrofisiología)",
+   "producto_en": "High-complexity cardiac stimulation medical devices for the Integrated Cardiovascular Medicine Unit (Hemodynamics/Electrophysiology)",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-09-19",
+   "hasta": "2028-01-17",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-11-18",
+    "proveedor": "Comercial Medtronic Chile Ltda.",
+    "monto": 200000000,
+    "moneda": "CLP",
+    "vence": null,
+    "objeto": "Dispositivos médicos de estimulación cardíaca de alta complejidad para la Unidad de Medicina Cardiovascular Integrada (Hemodinamia/Electrofisiología)",
+    "ref": "Licitación Pública 1057544-351-LP26"
+   },
+   "historial": [
+    {
+     "fecha": "2026-11-18",
+     "proveedor": "Comercial Medtronic Chile Ltda.",
+     "monto": 200000000
+    }
+   ],
+   "url": "https://www.todolicitaciones.cl/licitacion/1057544-351-LP26",
+   "adjudicacionId": "cl-hlh-1057544-351-lp26-medtronic",
+   "fuente": "Radar · adjudicaciones"
+  }
+ ]
 }

@@ -1,6 +1,78 @@
 {
- "actualizado": "2026-12-02",
+ "actualizado": "2026-12-17",
  "predicciones": [
+  {
+   "id": "pred-auto-br-fundacao-saude-rj-contrato190-2025-bfm-stent",
+   "pais": "br",
+   "comprador": "Fundacao Saude do Estado do Rio de Janeiro",
+   "lugar": "Estado de Rio de Janeiro",
+   "productoId": "cardiovascular",
+   "producto": "Stent/endoprotesis vascular balon-expandible de acero sin recubrimiento, 20-100mm de largo, 5-16mm de diametro, para cateteres 5F-12F (Lote 4, material de cirugia vascular)",
+   "producto_en": "Balloon-expandable bare-metal vascular stent, 20-100mm length, 5-16mm diameter, for 5F-12F catheters (Lot 4, vascular surgery materials)",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2026-10-03",
+   "hasta": "2027-01-31",
+   "años": [
+    "2025"
+   ],
+   "ultima": {
+    "fecha": "2025-12-02",
+    "proveedor": "BFM Medical Ltda",
+    "monto": 1331180,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "Stent/endoprotesis vascular balon-expandible de acero sin recubrimiento, 20-100mm de largo, 5-16mm de diametro, para cateteres 5F-12F (Lote 4, material de cirugia vascular)",
+    "ref": "Pregao Eletronico No. 96/2025 - Contrato No. 190/2025 (Processo SEI-080002/006723/2024)"
+   },
+   "historial": [
+    {
+     "fecha": "2025-12-02",
+     "proveedor": "BFM Medical Ltda",
+     "monto": 1331180
+    }
+   ],
+   "url": "https://www.rj.gov.br/fundacaosaude/sites/default/files/arquivos-paginas/Contrato%20190%202025%20Proc%206723%202024%20BFM%20MEDICAL%20LTDA.pdf",
+   "adjudicacionId": "br-fundacao-saude-rj-contrato190-2025-bfm-stent",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-br-arp163-2026-stjude-marcapasso-materiais-cirurgia",
+   "pais": "br",
+   "comprador": "Governo Federal (Ministerio da Saude)",
+   "lugar": "Brasil",
+   "productoId": "cardiovascular",
+   "producto": "Materiales hospitalarios de cirugia, incluidos marcapasos (items 03 a 22)",
+   "producto_en": "Hospital surgical materials including pacemakers (items 03 to 22)",
+   "rubro": "cardiovascular",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2027-02-03",
+   "hasta": "2027-07-03",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-06-02",
+    "proveedor": "St. Jude Medical Brasil Ltda",
+    "monto": 5074361.48,
+    "moneda": "BRL",
+    "vence": "2027-06-03",
+    "objeto": "Materiales hospitalarios de cirugia, incluidos marcapasos (items 03 a 22)",
+    "ref": "Pregao Eletronico No. 90.112/2025 - Ata de Registro de Precos No. 163/2026 (Processo 33409.008531/2025-73)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-06-02",
+     "proveedor": "St. Jude Medical Brasil Ltda",
+     "monto": 5074361.48
+    }
+   ],
+   "url": "https://atlaspublico.com.br/noticias/governo-registra-contrato-de-rs-5-07-mi-para-materiais-52891",
+   "adjudicacionId": "br-arp163-2026-stjude-marcapasso-materiais-cirurgia",
+   "fuente": "Radar · adjudicaciones"
+  },
   {
    "id": "pred-adj-br-ebserh-ufmg-ata00281-2026-stjude-tavi",
    "pais": "br",
@@ -73,6 +145,42 @@
    ],
    "url": "https://pncp.gov.br/api/pncp/v1/orgaos/15126437000305/compras/2025/4533",
    "adjudicacionId": "br-ebserh-ufmg-ata00281-2026-endolife-tavi",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-br-goias-ata77-2026-coloplast-cateter-uretral",
+   "pais": "br",
+   "comprador": "Secretaria de Estado da Saúde de Goiás (SES-GO)",
+   "lugar": "estadual (Goiás)",
+   "productoId": "dispositivos",
+   "producto": "Registro de precios de catéteres uretrales masculinos hidrofílicos de un solo uso, calibre 10 (CH10)",
+   "producto_en": "Price registration for single-use, hydrophilic-coated male urinary catheters, caliber 10 (CH10)",
+   "rubro": "dispositivos",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-04-11",
+   "hasta": "2027-08-09",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-06-10",
+    "proveedor": "Coloplast do Brasil Ltda.",
+    "monto": 36000,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "Registro de precios de catéteres uretrales masculinos hidrofílicos de un solo uso, calibre 10 (CH10)",
+    "ref": "Pregão Eletrônico nº 86/2026 (SRP), Ata de Registro de Preços 77/2026 \"A\" (SES), processo nº 202600005014507"
+   },
+   "historial": [
+    {
+     "fecha": "2026-06-10",
+     "proveedor": "Coloplast do Brasil Ltda.",
+     "monto": 36000
+    }
+   ],
+   "url": "https://goias.gov.br/saude/wp-content/uploads/sites/34/licitacao/ata-de-registro-de-preco/2026/119834-A.pdf",
+   "adjudicacionId": "br-goias-ata77-2026-coloplast-cateter-uretral",
    "fuente": "Radar · adjudicaciones"
   },
   {
@@ -298,6 +406,186 @@
    "fuente": "Radar · adjudicaciones"
   },
   {
+   "id": "pred-auto-br-goias-ata96-2026-cmhospitalar-entresto",
+   "pais": "br",
+   "comprador": "Secretaria de Estado da Saude de Goias (SES-GO)",
+   "lugar": "estadual (Goias)",
+   "productoId": "cardiovascular",
+   "producto": "Registro de precios del medicamento para insuficiencia cardíaca sacubitrilo/valsartán (Entresto) en tres presentaciones, entre otros medicamentos de alto costo, para la Central Estadual de Medicamentos de Alto Custo Juarez Barbosa (CEMAC)",
+   "producto_en": "Price registration for the heart-failure drug sacubitril/valsartan (Entresto) in three dosage strengths, among other high-cost drugs, for the Central Estadual de Medicamentos de Alto Custo Juarez Barbosa (CEMAC)",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-06-08",
+   "hasta": "2027-10-06",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-08-07",
+    "proveedor": "CM Hospitalar S.A.",
+    "monto": 15801058.8,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "Registro de precios del medicamento para insuficiencia cardíaca sacubitrilo/valsartán (Entresto) en tres presentaciones, entre otros medicamentos de alto costo, para la Central Estadual de Medicamentos de Alto Custo Juarez Barbosa (CEMAC)",
+    "ref": "Pregao Eletronico no 16/2026, Ata de Registro de Precos 96/2026 \"E\" (SES), processo no 202500005043670"
+   },
+   "historial": [
+    {
+     "fecha": "2026-08-07",
+     "proveedor": "CM Hospitalar S.A.",
+     "monto": 15801058.8
+    }
+   ],
+   "url": "https://goias.gov.br/saude/wp-content/uploads/sites/34/licitacao/ata-de-registro-de-preco/2026/118249-E.pdf",
+   "adjudicacionId": "br-goias-ata96-2026-cmhospitalar-entresto",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-br-goias-ata100-2026-oncovit-mesalazina-primidona",
+   "pais": "br",
+   "comprador": "Secretaria de Estado da Saúde de Goiás (SES-GO)",
+   "lugar": "estadual (Goiás)",
+   "productoId": "medicamentos",
+   "producto": "Registro de precios de supositorios de mesalazina 500 mg y comprimidos de primidona 100/250 mg, para la Central Estadual de Medicamentos de Alto Costo Juarez Barbosa (CEMAC)",
+   "producto_en": "Price registration for mesalazine 500 mg suppositories and primidone 100/250 mg tablets, for the Central Estadual de Medicamentos de Alto Custo Juarez Barbosa (CEMAC)",
+   "rubro": "medicamentos",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-06-28",
+   "hasta": "2027-10-26",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-08-27",
+    "proveedor": "Oncovit Distribuidora de Medicamentos Ltda.",
+    "monto": 822580.92,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "Registro de precios de supositorios de mesalazina 500 mg y comprimidos de primidona 100/250 mg, para la Central Estadual de Medicamentos de Alto Costo Juarez Barbosa (CEMAC)",
+    "ref": "Pregão Eletrônico nº 137/2026 (SRP), Ata de Registro de Preços 100/2026 \"A\" (SES), processo nº 202600005017946 (Contratação SISLOG nº 120399)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-08-27",
+     "proveedor": "Oncovit Distribuidora de Medicamentos Ltda.",
+     "monto": 822580.92
+    }
+   ],
+   "url": "https://goias.gov.br/saude/wp-content/uploads/sites/34/licitacao/ata-de-registro-de-preco/2026/120399-A.pdf",
+   "adjudicacionId": "br-goias-ata100-2026-oncovit-mesalazina-primidona",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-br-goias-ata109-2026-gomedical-tiras-glicemia",
+   "pais": "br",
+   "comprador": "Secretaria de Estado da Saúde de Goiás (SES-GO)",
+   "lugar": "estadual (Goiás)",
+   "productoId": "dispositivos",
+   "producto": "Registro de precios de tiras reactivas para medir glucemia destinadas a atender demandas judiciales, para la Central Estadual de Medicamentos de Alto Costo Juarez Barbosa (CEMAC)",
+   "producto_en": "Price registration for blood-glucose test strips to meet court-ordered demands, for the Central Estadual de Medicamentos de Alto Custo Juarez Barbosa (CEMAC)",
+   "rubro": "dispositivos",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-06-28",
+   "hasta": "2027-10-26",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-08-27",
+    "proveedor": "G.O Medical Ltda.",
+    "monto": 35043.84,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "Registro de precios de tiras reactivas para medir glucemia destinadas a atender demandas judiciales, para la Central Estadual de Medicamentos de Alto Costo Juarez Barbosa (CEMAC)",
+    "ref": "Pregão Eletrônico nº 118/2026 (SRP), Ata de Registro de Preços 109/2026 \"A\" (SES), processo nº 202600005014869 (Contratação SISLOG nº 119895)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-08-27",
+     "proveedor": "G.O Medical Ltda.",
+     "monto": 35043.84
+    }
+   ],
+   "url": "https://goias.gov.br/saude/wp-content/uploads/sites/34/licitacao/ata-de-registro-de-preco/2026/119895-A.pdf",
+   "adjudicacionId": "br-goias-ata109-2026-gomedical-tiras-glicemia",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-br-goias-ata099-2026-hospcom-ultrassom",
+   "pais": "br",
+   "comprador": "Secretaria de Estado da Saude de Goias (SES-GO)",
+   "lugar": "estadual (Goias)",
+   "productoId": "dispositivos",
+   "producto": "Registro de precios de aparato de ultrasonido portátil, ítem 1",
+   "producto_en": "Registro de precos de aparelho de ultrassom portatil, item 1",
+   "rubro": "dispositivos",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-06-28",
+   "hasta": "2027-10-26",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-08-27",
+    "proveedor": "Hospcom Equipamentos Hospitalares",
+    "monto": 12169000,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "Registro de precios de aparato de ultrasonido portátil, ítem 1",
+    "ref": "Pregao Eletronico 102/2026, Ata de Registro de Precos 099/2026 (Processo 202600005006219, Contratacao Sislog 118711)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-08-27",
+     "proveedor": "Hospcom Equipamentos Hospitalares",
+     "monto": 12169000
+    }
+   ],
+   "url": "https://goias.gov.br/saude/wp-content/uploads/sites/34/licitacao/ata-de-registro-de-preco/2026/118711.pdf",
+   "adjudicacionId": "br-goias-ata099-2026-hospcom-ultrassom",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-br-goias-ata111-2026-cristalia-morfina-pilocarpina-riluzol",
+   "pais": "br",
+   "comprador": "Secretaria de Estado da Saude de Goias (SES-GO)",
+   "lugar": "estadual (Goias)",
+   "productoId": "medicamentos",
+   "producto": "Registro de precios de medicamentos destinados al CEMAC/SES-GO (sulfato de morfina, clorhidrato de pilocarpina y riluzol), ítems 003, 004, 006 y 007",
+   "producto_en": "Registro de precos de medicamentos destinados ao CEMAC/SES-GO (sulfato de morfina, cloridrato de pilocarpina e riluzol), itens 003, 004, 006 e 007",
+   "rubro": "medicamentos",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-06-28",
+   "hasta": "2027-10-26",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-08-27",
+    "proveedor": "Cristalia Produtos Quimicos Farmaceuticos Ltda",
+    "monto": 593603.52,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "Registro de precios de medicamentos destinados al CEMAC/SES-GO (sulfato de morfina, clorhidrato de pilocarpina y riluzol), ítems 003, 004, 006 y 007",
+    "ref": "Pregao Eletronico 149/2026, Ata de Registro de Precos 111/2026 'A' (Processo 202600005017382, SEI 94723224)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-08-27",
+     "proveedor": "Cristalia Produtos Quimicos Farmaceuticos Ltda",
+     "monto": 593603.52
+    }
+   ],
+   "url": "https://goias.gov.br/saude/wp-content/uploads/sites/34/licitacao/ata-de-registro-de-preco/2026/120268-A.pdf",
+   "adjudicacionId": "br-goias-ata111-2026-cristalia-morfina-pilocarpina-riluzol",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
    "id": "pred-adj-br-fmusp-ata90450-2026-microport-stent",
    "pais": "br",
    "comprador": "Hospital das Clínicas da FMUSP",
@@ -332,6 +620,42 @@
    ],
    "url": "https://pncp.gov.br/api/pncp/v1/orgaos/60448040000122/compras/2026/423",
    "adjudicacionId": "br-fmusp-ata90450-2026-microport-stent",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-br-goias-ata118-2026-novonordisk-semaglutida-wegovy",
+   "pais": "br",
+   "comprador": "Secretaria de Estado da Saúde de Goiás (SES-GO)",
+   "lugar": "estadual (Goiás)",
+   "productoId": "medicamentos",
+   "producto": "Registro de precios de semaglutida (Wegovy) en plumas inyectables de 0,25/0,5/1,0/1,7/2,4 mg para el tratamiento de la obesidad bajo el PCDT estadual (código 3135)",
+   "producto_en": "Price registration for semaglutide (Wegovy) 0.25/0.5/1.0/1.7/2.4 mg injectable pens for obesity treatment under the state PCDT (code 3135)",
+   "rubro": "medicamentos",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-07-20",
+   "hasta": "2027-11-17",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-09-18",
+    "proveedor": "Novo Nordisk Farmacêutica do Brasil Ltda.",
+    "monto": 9294563.88,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "Registro de precios de semaglutida (Wegovy) en plumas inyectables de 0,25/0,5/1,0/1,7/2,4 mg para el tratamiento de la obesidad bajo el PCDT estadual (código 3135)",
+    "ref": "Pregão Eletrônico nº 152/2026, Ata de Registro de Preços 118/2026 \"A\" (SES), processo nº 202600005018188 (Contratação SISLOG nº 120514)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-09-18",
+     "proveedor": "Novo Nordisk Farmacêutica do Brasil Ltda.",
+     "monto": 9294563.88
+    }
+   ],
+   "url": "https://goias.gov.br/saude/wp-content/uploads/sites/34/licitacao/ata-de-registro-de-preco/2026/120514.pdf",
+   "adjudicacionId": "br-goias-ata118-2026-novonordisk-semaglutida-wegovy",
    "fuente": "Radar · adjudicaciones"
   },
   {
@@ -443,6 +767,227 @@
    ],
    "url": "https://pncp.gov.br/api/pncp/v1/orgaos/46068425000133/compras/2026/1455",
    "adjudicacionId": "br-unicamp-ata00824-2026-gadali-cateter-balao",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-br-pncp-33663683000116-1-000728-2026-as2-comercio-importacao-e-exportacao-ltd",
+   "pais": "br",
+   "comprador": "INSTITUTO DE NEUROL. DEOLINDO COUTO DA UFRJ",
+   "lugar": "Rio de Janeiro - RJ",
+   "productoId": "cardiovascular",
+   "producto": "Materiais e insumos do setor de eletroneuromiografia.",
+   "producto_en": "Materiais e insumos do setor de eletroneuromiografia.",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-15",
+   "hasta": "2028-02-12",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-12-14",
+    "proveedor": "AS2 COMERCIO IMPORTACAO E EXPORTACAO LTDA",
+    "monto": 1397.94,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "Materiais e insumos do setor de eletroneuromiografia.",
+    "ref": "Dispensa (PNCP 33663683000116-1-000728/2026)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-12-14",
+     "proveedor": "AS2 COMERCIO IMPORTACAO E EXPORTACAO LTDA",
+     "monto": 1397.94
+    }
+   ],
+   "url": "https://pncp.gov.br/app/editais/33663683000116/2026/728",
+   "adjudicacionId": "br-pncp-33663683000116-1-000728-2026-as2-comercio-importacao-e-exportacao-ltd",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-br-pncp-46854998000192-1-000803-2026-medicsolution-produtos-medico-hospitalar",
+   "pais": "br",
+   "comprador": "PMSP - HOSPITAL DO SERVIDOR PÚBLICO MUNICIPAL",
+   "lugar": "São Paulo - SP",
+   "productoId": "cardiovascular",
+   "producto": "Stent Periférico Autoexpansível de Nitinol 7,0 mm x 60 mm // Cateter Balão para Angioplastia Periférica (PTA) 7,0 mm x 60 mm",
+   "producto_en": "Stent Periférico Autoexpansível de Nitinol 7,0 mm x 60 mm // Cateter Balão para Angioplastia Periférica (PTA) 7,0 mm x 60 mm",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-16",
+   "hasta": "2028-02-13",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-12-15",
+    "proveedor": "MEDICSOLUTION PRODUTOS MEDICO HOSPITALARES LTDA",
+    "monto": 5296.78,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "Stent Periférico Autoexpansível de Nitinol 7,0 mm x 60 mm // Cateter Balão para Angioplastia Periférica (PTA) 7,0 mm x 60 mm",
+    "ref": "Dispensa (PNCP 46854998000192-1-000803/2026)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-12-15",
+     "proveedor": "MEDICSOLUTION PRODUTOS MEDICO HOSPITALARES LTDA",
+     "monto": 5296.78
+    }
+   ],
+   "url": "https://pncp.gov.br/app/editais/46854998000192/2026/803",
+   "adjudicacionId": "br-pncp-46854998000192-1-000803-2026-medicsolution-produtos-medico-hospitalar",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-br-pncp-00733062000102-1-000569-2026-instituto-rondoniense-de-cardiologia-e-n",
+   "pais": "br",
+   "comprador": "FUNDO ESTADUAL DE SAÚDE DE RONDONIA",
+   "lugar": "Porto Velho - RO",
+   "productoId": "cardiovascular",
+   "producto": "Contratação de empresa especializada na realização de ANGIOPLASTIA INTRALUMINAL DE AORTA E VASOS ILÍACOS (COM STENT), com vistas ao atendimento de paciente específico internado no Hospital Estadual e…",
+   "producto_en": "Contratação de empresa especializada na realização de ANGIOPLASTIA INTRALUMINAL DE AORTA E VASOS ILÍACOS (COM STENT), com vistas ao atendimento de paciente específico internado no Hospital Estadual e…",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-16",
+   "hasta": "2028-02-13",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-12-15",
+    "proveedor": "INSTITUTO RONDONIENSE DE CARDIOLOGIA E NEUROLOGIA INTERVENCIONISTA E CIRURGIA EN",
+    "monto": 37479.81,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "Contratação de empresa especializada na realização de ANGIOPLASTIA INTRALUMINAL DE AORTA E VASOS ILÍACOS (COM STENT), com vistas ao atendimento de paciente específico internado no Hospital Estadual e…",
+    "ref": "Dispensa (PNCP 00733062000102-1-000569/2026)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-12-15",
+     "proveedor": "INSTITUTO RONDONIENSE DE CARDIOLOGIA E NEUROLOGIA INTERVENCIONISTA E CIRURGIA EN",
+     "monto": 37479.81
+    }
+   ],
+   "url": "https://pncp.gov.br/app/editais/00733062000102/2026/569",
+   "adjudicacionId": "br-pncp-00733062000102-1-000569-2026-instituto-rondoniense-de-cardiologia-e-n",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-br-pncp-46854998000192-1-000801-2026-mp-comercio-de-produtos-medicos-ltda",
+   "pais": "br",
+   "comprador": "PMSP - HOSPITAL DO SERVIDOR PÚBLICO MUNICIPAL",
+   "lugar": "São Paulo - SP",
+   "productoId": "cardiovascular",
+   "producto": "Prótese aórtica biológica com tratamento anticalcificação",
+   "producto_en": "Prótese aórtica biológica com tratamento anticalcificação",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-16",
+   "hasta": "2028-02-13",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-12-15",
+    "proveedor": "MP COMERCIO DE PRODUTOS MEDICOS LTDA",
+    "monto": 8500,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "Prótese aórtica biológica com tratamento anticalcificação",
+    "ref": "Dispensa (PNCP 46854998000192-1-000801/2026)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-12-15",
+     "proveedor": "MP COMERCIO DE PRODUTOS MEDICOS LTDA",
+     "monto": 8500
+    }
+   ],
+   "url": "https://pncp.gov.br/app/editais/46854998000192/2026/801",
+   "adjudicacionId": "br-pncp-46854998000192-1-000801-2026-mp-comercio-de-produtos-medicos-ltda",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-br-pncp-82951245000169-1-000129-2026-cathlab-comercio-de-produtos-medicos-ltd",
+   "pais": "br",
+   "comprador": "ESC-SECRETARIA DE ESTADO DA SAÚDE DE SC",
+   "lugar": "Florianópolis - SC",
+   "productoId": "cardiovascular",
+   "producto": "Registro de Preços de OPME",
+   "producto_en": "Registro de Preços de OPME",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-17",
+   "hasta": "2028-02-14",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-12-16",
+    "proveedor": "CATHLAB COMERCIO DE PRODUTOS MEDICOS LTDA",
+    "monto": 340000,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "Registro de Preços de OPME",
+    "ref": "Pregão - Eletrônico (PNCP 82951245000169-1-000129/2026)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "proveedor": "CATHLAB COMERCIO DE PRODUTOS MEDICOS LTDA",
+     "monto": 340000
+    },
+    {
+     "fecha": "2026-11-03",
+     "proveedor": "CATHLAB COMERCIO DE PRODUTOS MEDICOS LTDA",
+     "monto": 277662
+    }
+   ],
+   "url": "https://pncp.gov.br/app/editais/82951245000169/2026/129",
+   "adjudicacionId": "br-pncp-82951245000169-1-000129-2026-cathlab-comercio-de-produtos-medicos-ltd",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-br-pncp-46854998000192-1-000804-2026-medicsolution-produtos-medico-hospitalar",
+   "pais": "br",
+   "comprador": "PMSP - HOSPITAL DO SERVIDOR PÚBLICO MUNICIPAL",
+   "lugar": "São Paulo - SP",
+   "productoId": "cardiovascular",
+   "producto": "Stent Periférico Autoexpansível de Nitinol ou liga metálica compatível 8,0 mm x 60 mm // Cateter Balão para Angioplastia Periférica (PTA) 8,0 mm x 60 mm",
+   "producto_en": "Stent Periférico Autoexpansível de Nitinol ou liga metálica compatível 8,0 mm x 60 mm // Cateter Balão para Angioplastia Periférica (PTA) 8,0 mm x 60 mm",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-17",
+   "hasta": "2028-02-14",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-12-16",
+    "proveedor": "MEDICSOLUTION PRODUTOS MEDICO HOSPITALARES LTDA",
+    "monto": 2648.39,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "Stent Periférico Autoexpansível de Nitinol ou liga metálica compatível 8,0 mm x 60 mm // Cateter Balão para Angioplastia Periférica (PTA) 8,0 mm x 60 mm",
+    "ref": "Dispensa (PNCP 46854998000192-1-000804/2026)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "proveedor": "MEDICSOLUTION PRODUTOS MEDICO HOSPITALARES LTDA",
+     "monto": 2648.39
+    }
+   ],
+   "url": "https://pncp.gov.br/app/editais/46854998000192/2026/804",
+   "adjudicacionId": "br-pncp-46854998000192-1-000804-2026-medicsolution-produtos-medico-hospitalar",
    "fuente": "Radar · adjudicaciones"
   }
  ]

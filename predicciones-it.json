@@ -1,4 +1,653 @@
 {
- "actualizado": "2026-12-08",
- "predicciones": []
+ "actualizado": "2026-12-17",
+ "predicciones": [
+  {
+   "id": "pred-auto-it-ted-773611-2025-med-italia-biomedica-s-r-l",
+   "pais": "it",
+   "comprador": "A.O. dei Colli (Nápoles)",
+   "lugar": "Campania",
+   "productoId": "cardiovascular",
+   "producto": "Dispositivos para hemodinamia (balones, guías, introductores, aspiración de trombos)",
+   "producto_en": "Cath lab devices (balloons, guidewires, introducers, thrombus aspiration)",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2026-09-18",
+   "hasta": "2027-01-16",
+   "años": [
+    "2025"
+   ],
+   "ultima": {
+    "fecha": "2025-11-17",
+    "proveedor": "MED-ITALIA BIOMEDICA S.R.L.",
+    "monto": 224485,
+    "moneda": "EUR",
+    "vence": null,
+    "objeto": "Dispositivos para hemodinamia (balones, guías, introductores, aspiración de trombos)",
+    "ref": "Avviso di aggiudicazione TED 773611-2025 – Fornitura di dispositivi medici per emodinamica"
+   },
+   "historial": [
+    {
+     "fecha": "2025-11-17",
+     "proveedor": "MED-ITALIA BIOMEDICA S.R.L.",
+     "monto": 224485
+    },
+    {
+     "fecha": "2025-11-17",
+     "proveedor": "ab medica",
+     "monto": 515749.7
+    },
+    {
+     "fecha": "2025-11-17",
+     "proveedor": "Cordis Italy S.r.l.",
+     "monto": 201900
+    },
+    {
+     "fecha": "2025-11-17",
+     "proveedor": "SVAS BIOSANA S.p.A.",
+     "monto": 243892
+    },
+    {
+     "fecha": "2025-11-17",
+     "proveedor": "ABBOTT MEDICAL ITALIA S.R.L.",
+     "monto": 764250
+    }
+   ],
+   "url": "https://ted.europa.eu/it/notice/-/detail/773611-2025",
+   "adjudicacionId": "it-ted-773611-2025-med-italia-biomedica-s-r-l",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-it-ted-823278-2025-getinge-italia-s-r-l",
+   "pais": "it",
+   "comprador": "A.O. dei Colli (Nápoles)",
+   "lugar": "Campania",
+   "productoId": "cardiovascular",
+   "producto": "Sistemas y dispositivos para ECMO",
+   "producto_en": "ECMO systems and devices",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2026-10-10",
+   "hasta": "2027-02-07",
+   "años": [
+    "2025"
+   ],
+   "ultima": {
+    "fecha": "2025-12-09",
+    "proveedor": "Getinge Italia S.r.l.",
+    "monto": 1724640,
+    "moneda": "EUR",
+    "vence": null,
+    "objeto": "Sistemas y dispositivos para ECMO",
+    "ref": "Avviso di aggiudicazione TED 823278-2025 – Fornitura di sistemi e dispositivi medici per l'esecuzione di procedure ECMO"
+   },
+   "historial": [
+    {
+     "fecha": "2025-12-09",
+     "proveedor": "Getinge Italia S.r.l.",
+     "monto": 1724640
+    },
+    {
+     "fecha": "2025-12-09",
+     "proveedor": "MEDTRONIC Italia spa",
+     "monto": 15650
+    },
+    {
+     "fecha": "2025-12-09",
+     "proveedor": "EUROSETS",
+     "monto": 484900
+    },
+    {
+     "fecha": "2025-12-09",
+     "proveedor": "SORIN GROUP ITALIA s.r.l.",
+     "monto": 37000
+    },
+    {
+     "fecha": "2025-12-09",
+     "proveedor": "TEKNEMARIS SRL",
+     "monto": 191100
+    }
+   ],
+   "url": "https://ted.europa.eu/it/notice/-/detail/823278-2025",
+   "adjudicacionId": "it-ted-823278-2025-getinge-italia-s-r-l",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-it-ted-188663-2026-sintec-srl",
+   "pais": "it",
+   "comprador": "ASL Roma 1",
+   "lugar": "Lazio",
+   "productoId": "cardiovascular",
+   "producto": "Dispositivos de electrofisiología (catéteres diagnósticos y de ablación, sondas intracardíacas, kits transeptales)",
+   "producto_en": "Electrophysiology devices (diagnostic and ablation catheters, intracardiac probes, transseptal kits)",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2026-11-28",
+   "hasta": "2027-03-28",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-01-27",
+    "proveedor": "SINTEC SRL",
+    "monto": 429620,
+    "moneda": "EUR",
+    "vence": null,
+    "objeto": "Dispositivos de electrofisiología (catéteres diagnósticos y de ablación, sondas intracardíacas, kits transeptales)",
+    "ref": "Avviso di aggiudicazione TED 188663-2026 – PROCEDURA APERTA FINALIZZATA ALLA FORNITURA DI DISPOSITIVI MEDICI PER ELETTROFISIOLOGIA"
+   },
+   "historial": [
+    {
+     "fecha": "2026-01-27",
+     "proveedor": "SINTEC SRL",
+     "monto": 429620
+    },
+    {
+     "fecha": "2026-01-27",
+     "proveedor": "MEDTRONIC ITALIA SPA",
+     "monto": 1456650
+    },
+    {
+     "fecha": "2026-01-27",
+     "proveedor": "FIAB",
+     "monto": 154860
+    },
+    {
+     "fecha": "2026-01-27",
+     "proveedor": "BOSTON SCIENTIFIC S.P.A.",
+     "monto": 5201250
+    },
+    {
+     "fecha": "2026-01-27",
+     "proveedor": "JOHNSON & JOHNSON MEDICAL SPA",
+     "monto": 5184060
+    }
+   ],
+   "url": "https://ted.europa.eu/it/notice/-/detail/188663-2026",
+   "adjudicacionId": "it-ted-188663-2026-sintec-srl",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-it-ted-440963-2026-abbott-medical-italia-s-r-l",
+   "pais": "it",
+   "comprador": "Intercent-ER",
+   "lugar": "Emilia-Romaña",
+   "productoId": "cardiovascular",
+   "producto": "Sistemas de ablación por campo pulsado para fibrilación auricular",
+   "producto_en": "Pulsed field ablation systems for atrial fibrillation",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2026-12-15",
+   "hasta": "2027-04-14",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-02-13",
+    "proveedor": "ABBOTT MEDICAL ITALIA S.R.L.",
+    "monto": 12451353,
+    "moneda": "EUR",
+    "vence": null,
+    "objeto": "Sistemas de ablación por campo pulsado para fibrilación auricular",
+    "ref": "Avviso di aggiudicazione TED 440963-2026 – Sistemi di ablazione a campo pulsato per il trattamento della fibrillazione atriale"
+   },
+   "historial": [
+    {
+     "fecha": "2026-02-13",
+     "proveedor": "ABBOTT MEDICAL ITALIA S.R.L.",
+     "monto": 12451353
+    },
+    {
+     "fecha": "2026-02-13",
+     "proveedor": "MEDTRONIC ITALIA S.P.A.",
+     "monto": 10673297
+    },
+    {
+     "fecha": "2026-02-13",
+     "proveedor": "BOSTON SCIENTIFIC SPA",
+     "monto": 13132400
+    },
+    {
+     "fecha": "2026-02-13",
+     "proveedor": "JOHNSON & JOHNSON MEDICAL S.P.A.",
+     "monto": 1840200
+    }
+   ],
+   "url": "https://ted.europa.eu/it/notice/-/detail/440963-2026",
+   "adjudicacionId": "it-ted-440963-2026-abbott-medical-italia-s-r-l",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-it-ted-138522-2026-edwards-lifesciences-italia-",
+   "pais": "it",
+   "comprador": "A.O. dei Colli (Nápoles)",
+   "lugar": "Campania",
+   "productoId": "cardiovascular",
+   "producto": "Válvulas cardíacas transcatéter no autoexpandibles (TAVI)",
+   "producto_en": "Non-self-expanding transcatheter heart valves (TAVI)",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2026-12-27",
+   "hasta": "2027-04-26",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-02-25",
+    "proveedor": "EDWARDS LIFESCIENCES ITALIA S.R.L.",
+    "monto": 1488000,
+    "moneda": "EUR",
+    "vence": null,
+    "objeto": "Válvulas cardíacas transcatéter no autoexpandibles (TAVI)",
+    "ref": "Avviso di aggiudicazione TED 138522-2026 – Fornitura di valvole cardiache non auto-espandibili impiantabili per via transcatetere"
+   },
+   "historial": [
+    {
+     "fecha": "2026-02-25",
+     "proveedor": "EDWARDS LIFESCIENCES ITALIA S.R.L.",
+     "monto": 1488000
+    }
+   ],
+   "url": "https://ted.europa.eu/it/notice/-/detail/138522-2026",
+   "adjudicacionId": "it-ted-138522-2026-edwards-lifesciences-italia-",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-it-ted-640917-2026-medtronic-italia-spa",
+   "pais": "it",
+   "comprador": "AOU di Cagliari",
+   "lugar": "Cerdeña",
+   "productoId": "cardiovascular",
+   "producto": "Dispositivos cardíacos implantables (marcapasos, leadless, desfibriladores) y accesorios",
+   "producto_en": "Implantable cardiac devices (pacemakers, leadless, defibrillators) and accessories",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-02-14",
+   "hasta": "2027-06-14",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-04-15",
+    "proveedor": "MEDTRONIC ITALIA SPA",
+    "monto": 1817110,
+    "moneda": "EUR",
+    "vence": null,
+    "objeto": "Dispositivos cardíacos implantables (marcapasos, leadless, desfibriladores) y accesorios",
+    "ref": "Avviso di aggiudicazione TED 640917-2026 – GARA EUROPEA A PROCEDURA APERTA, AI SENSI DELL’ART. 71, DEL D. LGS. N. 36/2023, AI FINI DELL’AGGIUDICAZIONE IN ACCORDO QUADRO DELLA FORNITURA, SUDDIVI"
+   },
+   "historial": [
+    {
+     "fecha": "2026-04-15",
+     "proveedor": "MEDTRONIC ITALIA SPA",
+     "monto": 1817110
+    },
+    {
+     "fecha": "2026-04-15",
+     "proveedor": "MEDICO PACE S.R.L.",
+     "monto": 17500
+    },
+    {
+     "fecha": "2026-04-15",
+     "proveedor": "PRODIFARM SPA",
+     "monto": 180000
+    },
+    {
+     "fecha": "2026-04-15",
+     "proveedor": "Medica di Pellegrini s.r.l",
+     "monto": 502100
+    },
+    {
+     "fecha": "2026-04-15",
+     "proveedor": "TRX ITALY SRL",
+     "monto": 132000
+    }
+   ],
+   "url": "https://ted.europa.eu/it/notice/-/detail/640917-2026",
+   "adjudicacionId": "it-ted-640917-2026-medtronic-italia-spa",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-it-ted-340852-2026-boston-scientific-s-p-a",
+   "pais": "it",
+   "comprador": "ASUGI – Azienda Sanitaria Universitaria Giuliano Isontina",
+   "lugar": "Friuli-Venecia Julia",
+   "productoId": "cardiovascular",
+   "producto": "Sistemas de ablación por electroporación (campo pulsado) para fibrilación auricular",
+   "producto_en": "Electroporation (pulsed field) ablation systems for atrial fibrillation",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-03-15",
+   "hasta": "2027-07-13",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-05-14",
+    "proveedor": "BOSTON SCIENTIFIC S.P.A.",
+    "monto": 540100,
+    "moneda": "EUR",
+    "vence": null,
+    "objeto": "Sistemas de ablación por electroporación (campo pulsado) para fibrilación auricular",
+    "ref": "Avviso di aggiudicazione TED 340852-2026 – FORNITURA DI SISTEMI DI ABLAZIONE AD ELETTROPORAZIONE PER IL TRATTAMENTO DELLA FIBRILLAZIONE ATRIALE PER LA SS ELETTROFISIOLOGIA DIAGNOSTICA ED INTERV"
+   },
+   "historial": [
+    {
+     "fecha": "2026-05-14",
+     "proveedor": "BOSTON SCIENTIFIC S.P.A.",
+     "monto": 540100
+    }
+   ],
+   "url": "https://ted.europa.eu/it/notice/-/detail/340852-2026",
+   "adjudicacionId": "it-ted-340852-2026-boston-scientific-s-p-a",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-it-ted-365620-2026-edwards-lifesciences-srl",
+   "pais": "it",
+   "comprador": "ARCS / CUC SA FVG (Friuli-Venecia Julia)",
+   "lugar": "Friuli-Venecia Julia",
+   "productoId": "cardiovascular",
+   "producto": "Prótesis valvulares cardíacas y dispositivos valvulares transcatéter",
+   "producto_en": "Heart valve prostheses and transcatheter valve devices",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-03-19",
+   "hasta": "2027-07-17",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-05-18",
+    "proveedor": "EDWARDS LIFESCIENCES SRL",
+    "monto": 21104626.66,
+    "moneda": "EUR",
+    "vence": null,
+    "objeto": "Prótesis valvulares cardíacas y dispositivos valvulares transcatéter",
+    "ref": "Avviso di aggiudicazione TED 365620-2026 – 22PRO002 - Protesi valvolari cardiache e device valvolari transcatetere."
+   },
+   "historial": [
+    {
+     "fecha": "2026-05-18",
+     "proveedor": "EDWARDS LIFESCIENCES SRL",
+     "monto": 21104626.66
+    },
+    {
+     "fecha": "2026-05-18",
+     "proveedor": "MEDTRONIC ITALIA SPA",
+     "monto": 14742988.33
+    },
+    {
+     "fecha": "2026-05-18",
+     "proveedor": "ABBOTT MEDICAL ITALIA SRL",
+     "monto": 7655015.83
+    },
+    {
+     "fecha": "2026-05-18",
+     "proveedor": "MEDICAL INSTRUMENTS SPA",
+     "monto": 4331191.67
+    },
+    {
+     "fecha": "2026-05-18",
+     "proveedor": "ARTIVION ITALY SRL",
+     "monto": 247024.52
+    }
+   ],
+   "url": "https://ted.europa.eu/it/notice/-/detail/365620-2026",
+   "adjudicacionId": "it-ted-365620-2026-edwards-lifesciences-srl",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-it-ted-842007-2026-edwards-lifesciences-italia-",
+   "pais": "it",
+   "comprador": "AreaCom – Agenzia regionale dell'Abruzzo per la Committenza",
+   "lugar": "Abruzos",
+   "productoId": "cardiovascular",
+   "producto": "Válvulas aórticas transcatéter (TAVI)",
+   "producto_en": "Transcatheter aortic valves (TAVI)",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-05-16",
+   "hasta": "2027-09-13",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-07-15",
+    "proveedor": "EDWARDS LIFESCIENCES ITALIA SRL",
+    "monto": 20460000,
+    "moneda": "EUR",
+    "vence": null,
+    "objeto": "Válvulas aórticas transcatéter (TAVI)",
+    "ref": "Avviso di aggiudicazione TED 842007-2026 – Gara T.A.V.I. - valvole aortiche"
+   },
+   "historial": [
+    {
+     "fecha": "2026-07-15",
+     "proveedor": "EDWARDS LIFESCIENCES ITALIA SRL",
+     "monto": 20460000
+    },
+    {
+     "fecha": "2026-07-15",
+     "proveedor": "Abbott Medical Italia S.r.l.",
+     "monto": 15400000
+    },
+    {
+     "fecha": "2026-07-15",
+     "proveedor": "STARMED SRL",
+     "monto": 18150000
+    },
+    {
+     "fecha": "2026-07-15",
+     "proveedor": "EU KON SRL",
+     "monto": 13680000
+    },
+    {
+     "fecha": "2026-07-15",
+     "proveedor": "GADA ITALIA SPA",
+     "monto": 13482000
+    }
+   ],
+   "url": "https://ted.europa.eu/it/notice/-/detail/842007-2026",
+   "adjudicacionId": "it-ted-842007-2026-edwards-lifesciences-italia-",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-it-ted-786301-2026-abbott-medical-italia-srl",
+   "pais": "it",
+   "comprador": "ISMETT IRCCS (Palermo)",
+   "lugar": "Sicilia",
+   "productoId": "cardiovascular",
+   "producto": "Dispositivos de cirugía cardíaca (prótesis valvulares, anillos de anuloplastia, prótesis vasculares)",
+   "producto_en": "Cardiac surgery devices (valve prostheses, annuloplasty rings, vascular grafts)",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-07-20",
+   "hasta": "2027-11-17",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-09-18",
+    "proveedor": "ABBOTT MEDICAL ITALIA SRL",
+    "monto": 921466.66,
+    "moneda": "EUR",
+    "vence": null,
+    "objeto": "Dispositivos de cirugía cardíaca (prótesis valvulares, anillos de anuloplastia, prótesis vasculares)",
+    "ref": "Avviso di aggiudicazione TED 786301-2026 – PROCEDURA APERTA PER L’AFFIDAMENTO DELLE FORNITURE TRIENNALI DI DISPOSITIVI MEDICI DI CARDIOCHIRURGIA CON UTILIZZO DEL CRITERIO DELL’OFFERTA ECONOMICA"
+   },
+   "historial": [
+    {
+     "fecha": "2026-09-18",
+     "proveedor": "ABBOTT MEDICAL ITALIA SRL",
+     "monto": 921466.66
+    },
+    {
+     "fecha": "2026-08-18",
+     "proveedor": "MEDTRONIC ITALIA SPA",
+     "monto": 982466.33
+    },
+    {
+     "fecha": "2026-08-18",
+     "proveedor": "EDWARDS LIFESCIENCES ITALIA SRL",
+     "monto": 2000642.66
+    },
+    {
+     "fecha": "2026-08-11",
+     "proveedor": "SCIBILIA E FIGLIO SRL",
+     "monto": 274940
+    },
+    {
+     "fecha": "2026-08-11",
+     "proveedor": "ASSUTT EUROPE SPA",
+     "monto": 2360
+    }
+   ],
+   "url": "https://ted.europa.eu/it/notice/-/detail/786301-2026",
+   "adjudicacionId": "it-ted-786301-2026-abbott-medical-italia-srl",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-it-ted-708429-2026-aptiva-medical-srl",
+   "pais": "it",
+   "comprador": "A.O. dei Colli (Nápoles)",
+   "lugar": "Campania",
+   "productoId": "cardiovascular",
+   "producto": "Dispositivos de cirugía cardíaca (asistencia ventricular, transporte de corazón)",
+   "producto_en": "Cardiac surgery devices (ventricular assist, heart transport)",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-08-07",
+   "hasta": "2027-12-05",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-10-06",
+    "proveedor": "APTIVA MEDICAL SRL",
+    "monto": 480000,
+    "moneda": "EUR",
+    "vence": null,
+    "objeto": "Dispositivos de cirugía cardíaca (asistencia ventricular, transporte de corazón)",
+    "ref": "Avviso di aggiudicazione TED 708429-2026 – Fornitura di dispositivi medici e sistemi medicali per cardiochirurgia"
+   },
+   "historial": [
+    {
+     "fecha": "2026-10-06",
+     "proveedor": "APTIVA MEDICAL SRL",
+     "monto": 480000
+    },
+    {
+     "fecha": "2026-10-06",
+     "proveedor": "AFERETICA",
+     "monto": 90000
+    },
+    {
+     "fecha": "2026-10-06",
+     "proveedor": "TransMedics BV",
+     "monto": 495000
+    },
+    {
+     "fecha": "2026-10-06",
+     "proveedor": "GADA ITALIA SPA",
+     "monto": 3022500
+    },
+    {
+     "fecha": "2026-10-06",
+     "proveedor": "VEGA",
+     "monto": 1300301.52
+    }
+   ],
+   "url": "https://ted.europa.eu/it/notice/-/detail/708429-2026",
+   "adjudicacionId": "it-ted-708429-2026-aptiva-medical-srl",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-it-ted-845702-2026-medtronic-italia-s-p-a",
+   "pais": "it",
+   "comprador": "Azienda Zero (Regione del Veneto)",
+   "lugar": "Veneto",
+   "productoId": "cardiovascular",
+   "producto": "Cánulas para soporte circulatorio (cardiocirugía/ECMO) – acuerdo marco",
+   "producto_en": "Cannulas for circulatory support (cardiac surgery/ECMO) – framework agreement",
+   "rubro": "cardiovascular",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2030-07-14",
+   "hasta": "2030-12-11",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-11-11",
+    "proveedor": "MEDTRONIC ITALIA S.P.A.",
+    "monto": 4932736,
+    "moneda": "EUR",
+    "vence": "2030-11-11",
+    "objeto": "Cánulas para soporte circulatorio (cardiocirugía/ECMO) – acuerdo marco",
+    "ref": "Avviso de adjudicación TED 845702-2026 – Accordo quadro para la fornitura di dispositivi per supporto circolatorio (cannule)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-11-11",
+     "proveedor": "MEDTRONIC ITALIA S.P.A.",
+     "monto": 4932736
+    },
+    {
+     "fecha": "2026-11-11",
+     "proveedor": "SORIN GROUP ITALIA S.R.L.",
+     "monto": 935888
+    }
+   ],
+   "url": "https://ted.europa.eu/it/notice/-/detail/845702-2026",
+   "adjudicacionId": "it-ted-845702-2026-medtronic-italia-s-p-a",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-it-ted-845702-2026-aptiva-medical-s-r-l",
+   "pais": "it",
+   "comprador": "Azienda Zero (Regione del Veneto)",
+   "lugar": "Veneto",
+   "productoId": "cardiovascular",
+   "producto": "Dispositivo para exclusión de la orejuela auricular izquierda por vía externa – acuerdo marco",
+   "producto_en": "Device for external left atrial appendage exclusion – framework agreement",
+   "rubro": "cardiovascular",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2030-07-14",
+   "hasta": "2030-12-11",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-11-11",
+    "proveedor": "Aptiva Medical S.r.l.",
+    "monto": 3751600,
+    "moneda": "EUR",
+    "vence": "2030-11-11",
+    "objeto": "Dispositivo para exclusión de la orejuela auricular izquierda por vía externa – acuerdo marco",
+    "ref": "Avviso de adjudicación TED 845702-2026 – Accordo quadro para la fornitura di dispositivi per supporto circolatorio (cannule)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-11-11",
+     "proveedor": "Aptiva Medical S.r.l.",
+     "monto": 3751600
+    }
+   ],
+   "url": "https://ted.europa.eu/it/notice/-/detail/845702-2026",
+   "adjudicacionId": "it-ted-845702-2026-aptiva-medical-s-r-l",
+   "fuente": "Radar · adjudicaciones"
+  }
+ ]
 }
