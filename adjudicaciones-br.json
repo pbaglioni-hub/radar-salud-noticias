@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16",
+ "actualizado": "2026-12-17",
  "adjudicaciones": [
   {
    "id": "br-pncp-82951245000169-1-000129-2026-cathlab-comercio-de-produtos-medicos-ltd",
@@ -86,6 +86,285 @@
    }
   },
   {
+   "id": "br-pncp-46854998000192-1-000803-2026-medicsolution-produtos-medico-hospitalar",
+   "fecha": "2026-12-15",
+   "ambito": "São Paulo - SP",
+   "organismo": "PMSP - HOSPITAL DO SERVIDOR PÚBLICO MUNICIPAL",
+   "procedimiento": "Dispensa (PNCP 46854998000192-1-000803/2026)",
+   "objeto": "Stent Periférico Autoexpansível de Nitinol 7,0 mm x 60 mm // Cateter Balão para Angioplastia Periférica (PTA) 7,0 mm x 60 mm",
+   "rubro": "cardiovascular",
+   "proveedor": "MEDICSOLUTION PRODUTOS MEDICO HOSPITALARES LTDA",
+   "monto": 5296.78,
+   "moneda": "BRL",
+   "detalle": "Item 1: 2 x R$ 2.034,50 = R$ 4.069,00 (Endoprótese Vascular Periférica modelo: venoso, tipo: stent não farmacológico,…); Item 2: 2 x R$ 613,89 = R$ 1.227,78 (Cateter Balão P/ Angioplastia Periférica material: semi complacente, diâmetro b…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Endoprótese Vascular Periférica modelo: venoso, tipo: stent não farmacológico, material plataforma: liga metálica, diâm…",
+     "precio": 2034.5,
+     "cantidad": 2,
+     "trad": {
+      "en": {
+       "item": "Endoprótese Vascular Periférica modelo: venoso, tipo: stent não farmacológico, material plataforma: liga metálica, diâm…"
+      }
+     }
+    },
+    {
+     "item": "Cateter Balão P/ Angioplastia Periférica material: semi complacente, diâmetro balão: cerca de 3,5 até 6, comprimento ba…",
+     "precio": 613.89,
+     "cantidad": 2,
+     "trad": {
+      "en": {
+       "item": "Cateter Balão P/ Angioplastia Periférica material: semi complacente, diâmetro balão: cerca de 3,5 até 6, comprimento ba…"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/46854998000192/2026/803"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Stent Periférico Autoexpansível de Nitinol 7,0 mm x 60 mm // Cateter Balão para Angioplastia Periférica (PTA) 7,0 mm x 60 mm",
+     "detalle": "Item 1: 2 x R$ 2.034,50 = R$ 4.069,00 (Endoprótese Vascular Periférica modelo: venoso, tipo: stent não farmacológico,…); Item 2: 2 x R$ 613,89 = R$ 1.227,78 (Cateter Balão P/ Angioplastia Periférica material: semi complacente, diâmetro b…)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-00733062000102-1-000569-2026-instituto-rondoniense-de-cardiologia-e-n",
+   "fecha": "2026-12-15",
+   "ambito": "Porto Velho - RO",
+   "organismo": "FUNDO ESTADUAL DE SAÚDE DE RONDONIA",
+   "procedimiento": "Dispensa (PNCP 00733062000102-1-000569/2026)",
+   "objeto": "Contratação de empresa especializada na realização de ANGIOPLASTIA INTRALUMINAL DE AORTA E VASOS ILÍACOS (COM STENT), com vistas ao atendimento de paciente específico internado no Hospital Estadual e…",
+   "rubro": "cardiovascular",
+   "proveedor": "INSTITUTO RONDONIENSE DE CARDIOLOGIA E NEUROLOGIA INTERVENCIONISTA E CIRURGIA EN",
+   "monto": 37479.81,
+   "moneda": "BRL",
+   "detalle": "Item 1: 1 x R$ 37.479,81 = R$ 37.479,81 (Hemodinâmica - procedimentos terapêuticos Hemodinâmica - procedimentos terapêut…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Hemodinâmica - procedimentos terapêuticos Hemodinâmica - procedimentos terapêuticos: ANGIOPLASTIA INTRALUMINAL DE AORTA…",
+     "precio": 37479.81,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "Hemodinâmica - procedimentos terapêuticos Hemodinâmica - procedimentos terapêuticos: ANGIOPLASTIA INTRALUMINAL DE AORTA…"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/00733062000102/2026/569"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Contratação de empresa especializada na realização de ANGIOPLASTIA INTRALUMINAL DE AORTA E VASOS ILÍACOS (COM STENT), com vistas ao atendimento de paciente específico internado no Hospital Estadual e…",
+     "detalle": "Item 1: 1 x R$ 37.479,81 = R$ 37.479,81 (Hemodinâmica - procedimentos terapêuticos Hemodinâmica - procedimentos terapêut…)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-82951245000169-1-000114-2026-laborato-rios-b-braun-s-a",
+   "fecha": "2026-12-15",
+   "ambito": "Florianópolis - SC",
+   "organismo": "ESC-SECRETARIA DE ESTADO DA SAÚDE DE SC",
+   "procedimiento": "Pregão - Eletrônico (PNCP 82951245000169-1-000114/2026)",
+   "objeto": "Registro de preços para futura e eventual Aquisição de materiais médico-hospitalares de enfermaria e cirurgia, por Dispensa de Licitação, para atendimento da demanda da Gerência de Bens Regulares – G…",
+   "rubro": "cardiovascular",
+   "proveedor": "LABORATÓRIOS B.BRAUN S.A",
+   "monto": 7968,
+   "moneda": "BRL",
+   "detalle": "Item 1: 1992 x R$ 4,00 = R$ 7.968,00 (Equipo para infusão parenteral, angiografia)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Equipo para infusão parenteral, angiografia",
+     "precio": 4,
+     "cantidad": 1992,
+     "trad": {
+      "en": {
+       "item": "Equipo para infusão parenteral, angiografia"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/82951245000169/2026/114"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Registro de preços para futura e eventual Aquisição de materiais médico-hospitalares de enfermaria e cirurgia, por Dispensa de Licitação, para atendimento da demanda da Gerência de Bens Regulares – G…",
+     "detalle": "Item 1: 1992 x R$ 4,00 = R$ 7.968,00 (Equipo para infusão parenteral, angiografia)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-24082016000159-1-000810-2026-gemmini-gestora-de-equipamentos-materiai",
+   "fecha": "2026-12-15",
+   "ambito": "Marília - SP",
+   "organismo": "ESP-HOSP. CLIN FAC. MED. MARILIA - HC FAMEMA",
+   "procedimiento": "Dispensa (PNCP 24082016000159-1-000810/2026)",
+   "objeto": "Aquisição de EQUIPO PARA ARTROSCOPIA E PONTEIRA DE RADIOFREQUÊNCIA",
+   "rubro": "cardiovascular",
+   "proveedor": "GEMMINI GESTORA DE EQUIPAMENTOS, MATERIAIS, MEDICAMENTOS E IMPLANTES NACIONAIS E",
+   "monto": 597,
+   "moneda": "BRL",
+   "detalle": "Item 2: 1 x R$ 597,00 = R$ 597,00 (Caneta Uso Médico aplicação: ablação, tipo*: monopolar, componentes: c/ cabo fi…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Caneta Uso Médico aplicação: ablação, tipo*: monopolar, componentes: c/ cabo fixo, compatibilidade: c/ conectores, comp…",
+     "precio": 597,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "Caneta Uso Médico aplicação: ablação, tipo*: monopolar, componentes: c/ cabo fixo, compatibilidade: c/ conectores, comp…"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/24082016000159/2026/810"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Aquisição de EQUIPO PARA ARTROSCOPIA E PONTEIRA DE RADIOFREQUÊNCIA",
+     "detalle": "Item 2: 1 x R$ 597,00 = R$ 597,00 (Caneta Uso Médico aplicação: ablação, tipo*: monopolar, componentes: c/ cabo fi…)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-46854998000192-1-000801-2026-mp-comercio-de-produtos-medicos-ltda",
+   "fecha": "2026-12-15",
+   "ambito": "São Paulo - SP",
+   "organismo": "PMSP - HOSPITAL DO SERVIDOR PÚBLICO MUNICIPAL",
+   "procedimiento": "Dispensa (PNCP 46854998000192-1-000801/2026)",
+   "objeto": "Prótese aórtica biológica com tratamento anticalcificação",
+   "rubro": "cardiovascular",
+   "proveedor": "MP COMERCIO DE PRODUTOS MEDICOS LTDA",
+   "monto": 8500,
+   "moneda": "BRL",
+   "detalle": "Item 1: 1 x R$ 8.500,00 = R$ 8.500,00 (Prótese Valvular Cardíaca Biológica compatibilidade c/ ressonância magnética: s…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Prótese Valvular Cardíaca Biológica compatibilidade c/ ressonância magnética: sim, até 3,0 t, com limite de tempo de ex…",
+     "precio": 8500,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "Prótese Valvular Cardíaca Biológica compatibilidade c/ ressonância magnética: sim, até 3,0 t, com limite de tempo de ex…"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/46854998000192/2026/801"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Prótese aórtica biológica com tratamento anticalcificação",
+     "detalle": "Item 1: 1 x R$ 8.500,00 = R$ 8.500,00 (Prótese Valvular Cardíaca Biológica compatibilidade c/ ressonância magnética: s…)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-33663683000116-1-000728-2026-as2-comercio-importacao-e-exportacao-ltd",
+   "fecha": "2026-12-14",
+   "ambito": "Rio de Janeiro - RJ",
+   "organismo": "INSTITUTO DE NEUROL. DEOLINDO COUTO DA UFRJ",
+   "procedimiento": "Dispensa (PNCP 33663683000116-1-000728/2026)",
+   "objeto": "Materiais e insumos do setor de eletroneuromiografia.",
+   "rubro": "cardiovascular",
+   "proveedor": "AS2 COMERCIO IMPORTACAO E EXPORTACAO LTDA",
+   "monto": 1397.94,
+   "moneda": "BRL",
+   "detalle": "Item 13: 1 x R$ 395,07 = R$ 395,07 (Cabo aplicação: p/ \teletrofisiologia, compatibilidade: c/ compatibilidade espec…); Item 14: 1 x R$ 1.002,87 = R$ 1.002,87 (Cabo aplicação: p/ \teletrofisiologia, compatibilidade: c/ compatibilidade espec…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Cabo aplicação: p/ \teletrofisiologia, compatibilidade: c/ compatibilidade específica, tipo: intermediário coaxial, 2 vi…",
+     "precio": 395.07,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "Cabo aplicação: p/ \teletrofisiologia, compatibilidade: c/ compatibilidade específica, tipo: intermediário coaxial, 2 vi…"
+      }
+     }
+    },
+    {
+     "item": "Cabo aplicação: p/ \teletrofisiologia, compatibilidade: c/ compatibilidade específica, tipo: intermediário coaxial, 3 vi…",
+     "precio": 1002.87,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "Cabo aplicação: p/ \teletrofisiologia, compatibilidade: c/ compatibilidade específica, tipo: intermediário coaxial, 3 vi…"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/33663683000116/2026/728"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Materiais e insumos do setor de eletroneuromiografia.",
+     "detalle": "Item 13: 1 x R$ 395,07 = R$ 395,07 (Cabo aplicação: p/ \teletrofisiologia, compatibilidade: c/ compatibilidade espec…); Item 14: 1 x R$ 1.002,87 = R$ 1.002,87 (Cabo aplicação: p/ \teletrofisiologia, compatibilidade: c/ compatibilidade espec…)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-08161234000122-1-000101-2026-starmedical-importacao-e-exportacao-de-p",
+   "fecha": "2026-12-10",
+   "ambito": "Arês - RN",
+   "organismo": "Prefeitura",
+   "procedimiento": "Pregão - Eletrônico (PNCP 08161234000122-1-000101/2026)",
+   "objeto": "Aquisição de equipamentos e materiais permanentes destinados à estruturação e qualificação dos serviços assistenciais, administrativos e de apoio da Unidade Mista de Saúde Dr. Juca, no município de A…",
+   "rubro": "cardiovascular",
+   "proveedor": "STARMEDICAL IMPORTACAO E EXPORTACAO DE PRODUTOS HOSPITALARES LTDA",
+   "monto": 1991.43,
+   "moneda": "BRL",
+   "detalle": "Item 7: 1 x R$ 1.991,43 = R$ 1.991,43 (Bomba de infusão universal. Compatível com equipos padrão de qualquer marca; pa…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Bomba de infusão universal. Compatível com equipos padrão de qualquer marca; para uso adulto e pediátrico; portátil, le…",
+     "precio": 1991.43,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "Bomba de infusão universal. Compatível com equipos padrão de qualquer marca; para uso adulto e pediátrico; portátil, le…"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/08161234000122/2026/101"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Aquisição de equipamentos e materiais permanentes destinados à estruturação e qualificação dos serviços assistenciais, administrativos e de apoio da Unidade Mista de Saúde Dr. Juca, no município de A…",
+     "detalle": "Item 7: 1 x R$ 1.991,43 = R$ 1.991,43 (Bomba de infusão universal. Compatível com equipos padrão de qualquer marca; pa…)"
+    }
+   }
+  },
+  {
    "id": "br-unicamp-ata00824-2026-gadali-cateter-balao",
    "fecha": "2026-11-18",
    "ambito": "estadual (Campinas, SP)",
@@ -110,6 +389,43 @@
    }
   },
   {
+   "id": "br-pncp-82951245000169-1-000118-2026-cathlab-comercio-de-produtos-medicos-ltd",
+   "fecha": "2026-11-03",
+   "ambito": "Florianópolis - SC",
+   "organismo": "ESC-SECRETARIA DE ESTADO DA SAÚDE DE SC",
+   "procedimiento": "Pregão - Eletrônico (PNCP 82951245000169-1-000118/2026)",
+   "objeto": "Registro de Preços de OPME",
+   "rubro": "cardiovascular",
+   "proveedor": "CATHLAB COMERCIO DE PRODUTOS MEDICOS LTDA",
+   "monto": 277662,
+   "moneda": "BRL",
+   "detalle": "Item 1: 14 x R$ 19.833,00 = R$ 277.662,00 (Prótese percutânea tipo stent forrado (revestido) (det))",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Prótese percutânea tipo stent forrado (revestido) (det)",
+     "precio": 19833,
+     "cantidad": 14,
+     "trad": {
+      "en": {
+       "item": "Prótese percutânea tipo stent forrado (revestido) (det)"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/82951245000169/2026/118"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Registro de Preços de OPME",
+     "detalle": "Item 1: 14 x R$ 19.833,00 = R$ 277.662,00 (Prótese percutânea tipo stent forrado (revestido) (det))"
+    }
+   }
+  },
+  {
    "id": "br-inc-ata00452-2026-jotec-valvula-aortica",
    "fecha": "2026-10-28",
    "ambito": "federal (Rio de Janeiro)",
@@ -130,6 +446,80 @@
     "es": {
      "objeto": "Adquisición complementaria de prótesis valvular aórtica mecánica 19 a 27 mm, con comodato de 3 juegos de medidores",
      "detalle": "35 unidades x R$4.000,00 = R$140.000,00."
+    }
+   }
+  },
+  {
+   "id": "br-pncp-44723740000121-1-000133-2026-medical-import-ltda",
+   "fecha": "2026-10-28",
+   "ambito": "Elias Fausto - SP",
+   "organismo": "PREFEITURA MUNICIPAL DE ELIAS FAUSTO",
+   "procedimiento": "Pregão - Eletrônico (PNCP 44723740000121-1-000133/2026)",
+   "objeto": "Aquisição de Equipamentos Hospitalares para a Sala de Emergência da Unidade Mista de Saúde e das unidades e setores vinculados à Secretaria Municipal de Saúde de Elias Fausto/SP",
+   "rubro": "cardiovascular",
+   "proveedor": "MEDICAL IMPORT LTDA",
+   "monto": 14599.99,
+   "moneda": "BRL",
+   "detalle": "Item 2: 1 x R$ 14.599,99 = R$ 14.599,99 (Cardioversor/desfibrilador Especificação Técnica M Cardioversor/desfibrilador\nE…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Cardioversor/desfibrilador Especificação Técnica M Cardioversor/desfibrilador\nEspecificação Técnica Mínima:\n–\tEquipamen…",
+     "precio": 14599.99,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "Cardioversor/desfibrilador Especificação Técnica M Cardioversor/desfibrilador\nEspecificação Técnica Mínima:\n–\tEquipamen…"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/44723740000121/2026/133"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Aquisição de Equipamentos Hospitalares para a Sala de Emergência da Unidade Mista de Saúde e das unidades e setores vinculados à Secretaria Municipal de Saúde de Elias Fausto/SP",
+     "detalle": "Item 2: 1 x R$ 14.599,99 = R$ 14.599,99 (Cardioversor/desfibrilador Especificação Técnica M Cardioversor/desfibrilador\nE…)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-44723740000121-1-000133-2026-starmedical-importacao-e-exportacao-de-p",
+   "fecha": "2026-10-28",
+   "ambito": "Elias Fausto - SP",
+   "organismo": "PREFEITURA MUNICIPAL DE ELIAS FAUSTO",
+   "procedimiento": "Pregão - Eletrônico (PNCP 44723740000121-1-000133/2026)",
+   "objeto": "Aquisição de Equipamentos Hospitalares para a Sala de Emergência da Unidade Mista de Saúde e das unidades e setores vinculados à Secretaria Municipal de Saúde de Elias Fausto/SP",
+   "rubro": "cardiovascular",
+   "proveedor": "STARMEDICAL IMPORTACAO E EXPORTACAO DE PRODUTOS HOSPITALARES LTDA",
+   "monto": 8549.43,
+   "moneda": "BRL",
+   "detalle": "Item 6: 3 x R$ 2.849,81 = R$ 8.549,43 (Bomba de Infusão Especificação Técnica Mínima:  – Bomba de Infusão\nEspecificaçã…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Bomba de Infusão Especificação Técnica Mínima:  – Bomba de Infusão\nEspecificação Técnica Mínima:\n\n–\tBomba de infusão mi…",
+     "precio": 2849.81,
+     "cantidad": 3,
+     "trad": {
+      "en": {
+       "item": "Bomba de Infusão Especificação Técnica Mínima:  – Bomba de Infusão\nEspecificação Técnica Mínima:\n\n–\tBomba de infusão mi…"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/44723740000121/2026/133"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Aquisição de Equipamentos Hospitalares para a Sala de Emergência da Unidade Mista de Saúde e das unidades e setores vinculados à Secretaria Municipal de Saúde de Elias Fausto/SP",
+     "detalle": "Item 6: 3 x R$ 2.849,81 = R$ 8.549,43 (Bomba de Infusão Especificação Técnica Mínima:  – Bomba de Infusão\nEspecificaçã…)"
     }
    }
   },
@@ -1036,6 +1426,43 @@
     "es": {
      "objeto": "Kits de prótesis valvular aórtica transcatéter (TAVI), ítem 2",
      "detalle": "Ítem 2: 24 unidades x R$62.990,00 = R$1.511.760,00."
+    }
+   }
+  },
+  {
+   "id": "br-pncp-06158455000116-1-000155-2026-duarte-life-medical-ltda",
+   "fecha": "2026-01-30",
+   "ambito": "Imperatriz - MA",
+   "organismo": "Secretaria Municipal de Saúde",
+   "procedimiento": "Dispensa (PNCP 06158455000116-1-000155/2026)",
+   "objeto": "Contratação de empresa especializada em locação de equipamentos hospitalares, para composição do bloco cirúrgico do Hospital Municipal de Imperatriz – HMI/HMII, incluindo manutenção preventiva e corr…",
+   "rubro": "cardiovascular",
+   "proveedor": "DUARTE LIFE MEDICAL LTDA",
+   "monto": 252000,
+   "moneda": "BRL",
+   "detalle": "Item 6: 6 x R$ 21.000,00 = R$ 252.000,00 (Cardioversor/Desfibrilador)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Cardioversor/Desfibrilador",
+     "precio": 21000,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "Cardioversor/Desfibrilador"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/06158455000116/2026/155"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Contratação de empresa especializada em locação de equipamentos hospitalares, para composição do bloco cirúrgico do Hospital Municipal de Imperatriz – HMI/HMII, incluindo manutenção preventiva e corr…",
+     "detalle": "Item 6: 6 x R$ 21.000,00 = R$ 252.000,00 (Cardioversor/Desfibrilador)"
     }
    }
   },

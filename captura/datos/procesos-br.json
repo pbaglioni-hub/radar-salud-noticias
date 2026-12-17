@@ -1,6 +1,308 @@
 {
- "actualizado": "2026-12-16",
+ "actualizado": "2026-12-17",
  "procesos": [
+  {
+   "id": "br-pncp-46854998000192-1-000803-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:46854998000192-1-000803/2026",
+    "proc:46854998000192:6210.2026/0012487-5"
+   ],
+   "titulo": "Stent Periférico Autoexpansível de Nitinol 7,0 mm x 60 mm // Cateter Balão para Angioplastia Periférica (PTA) 7,0 mm x 60 mm",
+   "comprador": "PMSP - HOSPITAL DO SERVIDOR PÚBLICO MUNICIPAL",
+   "organismo": "HOSPITAL DO SERVIDOR PUBLICO MUNICIPAL",
+   "lugar": "São Paulo - SP",
+   "modalidad": "Dispensa",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-15",
+   "fechaApertura": null,
+   "fechaCierre": null,
+   "montoEstimado": 5296.78,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/46854998000192/2026/803",
+   "renglonesTotal": 2,
+   "renglones": [
+    {
+     "numero": "Item 1",
+     "descripcion": "Endoprótese Vascular Periférica modelo: venoso, tipo: stent não farmacológico, material plataforma: liga metálica, diâmetro: cerca de 12 x 40 a 150, sistema entrega: auto expansível, esterilidade: estéril  - (Stent Periférico Autoexpansível de Nitinol 7,0 mm x 60 mm)",
+     "especialidad": "endoprotesis",
+     "cantidad": 2,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 2034.5,
+     "valorTotalEstimado": 4069,
+     "estado": "Homologado",
+     "adjudicado": {
+      "proveedor": "MEDICSOLUTION PRODUTOS MEDICO HOSPITALARES LTDA",
+      "valorUnitario": 2034.5,
+      "valorTotal": 4069,
+      "fecha": "2026-12-15"
+     }
+    },
+    {
+     "numero": "Item 2",
+     "descripcion": "Cateter Balão P/ Angioplastia Periférica material: semi complacente, diâmetro balão: cerca de 3,5 até 6, comprimento balão: até 25, marcador: radiopaco, comprimento cateter: até 100, compatibilidade: p/ fio guia cerca de 0,035??, esterilidade: estéril, uso único  - (Cateter Balão para Angioplastia Periférica (PTA) 7,0 mm x 60 mm)",
+     "especialidad": "balon",
+     "cantidad": 2,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 613.89,
+     "valorTotalEstimado": 1227.78,
+     "estado": "Homologado",
+     "adjudicado": {
+      "proveedor": "MEDICSOLUTION PRODUTOS MEDICO HOSPITALARES LTDA",
+      "valorUnitario": 613.89,
+      "valorTotal": 1227.78,
+      "fecha": "2026-12-15"
+     }
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Stent e cateter 1512.pdf",
+     "tipo": "Aviso de Contratação Direta",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46854998000192/compras/2026/803/arquivos/1",
+     "fecha": "2026-12-15"
+    },
+    {
+     "titulo": "Stent e cateter 1512 despacho.pdf",
+     "tipo": "Ato que autoriza a Contratação Direta",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46854998000192/compras/2026/803/arquivos/2",
+     "fecha": "2026-12-15"
+    }
+   ],
+   "ganadores": [
+    "MEDICSOLUTION PRODUTOS MEDICO HOSPITALARES LTDA"
+   ],
+   "etapa": "adjudicacion",
+   "actualizacionFuente": "2026-12-15T11:23:26",
+   "historial": [
+    {
+     "fecha": "2026-12-17",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-17",
+   "actualizado": "2026-12-17"
+  },
+  {
+   "id": "br-pncp-00733062000102-1-000569-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:00733062000102-1-000569/2026",
+    "proc:00733062000102:0036.053604/2026-99"
+   ],
+   "titulo": "Contratação de empresa especializada na realização de ANGIOPLASTIA INTRALUMINAL DE AORTA E VASOS ILÍACOS (COM STENT), com vistas ao atendimento de paciente específico internado no Hospital Estadual e Pronto Socorro João Paulo II.",
+   "comprador": "FUNDO ESTADUAL DE SAÚDE DE RONDONIA",
+   "organismo": "FUNDO ESTADUAL DE SAUDE",
+   "lugar": "Porto Velho - RO",
+   "modalidad": "Dispensa",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-15",
+   "fechaApertura": null,
+   "fechaCierre": null,
+   "montoEstimado": 37479.81,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/00733062000102/2026/569",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Item 1",
+     "descripcion": "Hemodinâmica - procedimentos terapêuticos Hemodinâmica - procedimentos terapêuticos: ANGIOPLASTIA INTRALUMINAL DE AORTA E VASOS ILÍACOS (COM STENT).",
+     "especialidad": "stent",
+     "cantidad": 1,
+     "unidad": "UNIDADE",
+     "valorUnitarioEstimado": 37479.81,
+     "valorTotalEstimado": 37479.81,
+     "estado": "Homologado",
+     "adjudicado": {
+      "proveedor": "INSTITUTO RONDONIENSE DE CARDIOLOGIA E NEUROLOGIA INTERVENCIONISTA E CIRURGIA EN",
+      "valorUnitario": 37479.81,
+      "valorTotal": 37479.81,
+      "fecha": "2026-12-15"
+     }
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "sei.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00733062000102/compras/2026/569/arquivos/1",
+     "fecha": "2026-12-15"
+    },
+    {
+     "titulo": "SEI_79524155_Autorizacao.pdf",
+     "tipo": "Ato que autoriza a Contratação Direta",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00733062000102/compras/2026/569/arquivos/2",
+     "fecha": "2026-12-15"
+    }
+   ],
+   "ganadores": [
+    "INSTITUTO RONDONIENSE DE CARDIOLOGIA E NEUROLOGIA INTERVENCIONISTA E CIRURGIA EN"
+   ],
+   "etapa": "adjudicacion",
+   "actualizacionFuente": "2026-12-15T11:40:15",
+   "historial": [
+    {
+     "fecha": "2026-12-17",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-17",
+   "actualizado": "2026-12-17"
+  },
+  {
+   "id": "br-pncp-07954480000179-1-028142-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:07954480000179-1-028142/2026",
+    "proc:07954480000179:24001106537202688"
+   ],
+   "titulo": "Aquisição de materiais destinados à realização de procedimentos de Estudo Eletrofisiológico (EEF) e Ablação por Radiofrequência, compreendendo cateteres diagnósticos, cateteres terapêuticos, cabos conectores, introdutores e disponibilização de equipamento gerador de radiofrequência em regime de comodato.",
+   "comprador": "HOSPITAL DR CARLOS ALBERTO STUDART GOMES - MESSEJANA",
+   "organismo": "ESTADO DO CEARA",
+   "lugar": "Fortaleza - CE",
+   "modalidad": "Dispensa",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-15",
+   "fechaApertura": "2026-12-15T15:00",
+   "fechaCierre": "2026-12-22T12:00",
+   "montoEstimado": 1304406.22,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/07954480000179/2026/28142",
+   "renglonesTotal": 20,
+   "renglones": [
+    {
+     "numero": "Item 1",
+     "descripcion": "CATETER, PONTA 4MM, DIAMETRO 6 A 7 FR, COMPRIMENTO 80 A 120CM, TERAPEUTICO QUADRIPOLAR, PARA ABLACAO DE CIRCUITOS DE ARRITMIAS, DEFLECTIVEL UNIDIRECIONAL, SENSOR UNICO (TERMOCOUPLE) OU SENSOR DUPLO DE TEMPERATURA (TERMOCOUPLE E TERMISTOR), COM CURVAS AJUSTAVEIS, PEQUENA, MEDIA, GRANDE E EXTRA-GRANDE, EMBALAGEM 1.0 UNIDADE",
+     "especialidad": "electrofisiologia",
+     "cantidad": 60,
+     "unidad": "EMBALAGEM 1.0 UNIDADE",
+     "valorUnitarioEstimado": 2675.17,
+     "valorTotalEstimado": 160510,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 5",
+     "descripcion": "CATETER HOSPITALAR, TERAPEUTICO, PONTA 8MM PARA ABLACAO DE CIRCUITOS DE ARRITMIAS, ELETRODOS MULTIPLOS 2-5-2, EMBALAGEM 1.0 UNIDADE",
+     "especialidad": "electrofisiologia",
+     "cantidad": 30,
+     "unidad": "EMBALAGEM 1.0 UNIDADE",
+     "valorUnitarioEstimado": 3144.93,
+     "valorTotalEstimado": 94347.8,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 7",
+     "descripcion": "CATETER HOSPITALAR, DIAGNOSTICO QUADRIPOLAR COM CURVA DEFLECTIVEL PARA ESTUDO ELETROFISIOLOGICO, EMBALAGEM 1.0 UNIDADE",
+     "especialidad": "electrofisiologia",
+     "cantidad": 50,
+     "unidad": "EMBALAGEM 1.0 UNIDADE",
+     "valorUnitarioEstimado": 2633.33,
+     "valorTotalEstimado": 131666.67,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 13",
+     "descripcion": "EQUIPO DESCARTAVEL, PARA BOMBA DE INFUSAO DO SISTEMA FECHADO, COMPATIVEL COM O CATETER TERAPEUTICO COM SISTEMA DE IRRIGACAO ABERTA PARA ABLACAO DE CIRCUITOS DE ARRITMIAS, EMBALAGEM 1.0 UNIDADE",
+     "especialidad": "electrofisiologia",
+     "cantidad": 60,
+     "unidad": "EMBALAGEM 1.0 UNIDADE",
+     "valorUnitarioEstimado": 390,
+     "valorTotalEstimado": 23400,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 14",
+     "descripcion": "CATETER HOSPITALAR, DIAGNOSTICO DECAPOLAR DEFLECTIVEL PARA ESTUDO ELETROFISIOLOGICO, EMBALAGEM 1.0 UNIDADE",
+     "especialidad": "electrofisiologia",
+     "cantidad": 10,
+     "unidad": "EMBALAGEM 1.0 UNIDADE",
+     "valorUnitarioEstimado": 2215,
+     "valorTotalEstimado": 22150,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 16",
+     "descripcion": "INTRODUTOR, 5FR COM VALVULA HEMOSTATICA E DILATADOR COM DIAMETRO DO FIO GUIA DE 0,035 A 0,038, COMPRIMENTO 11 A 12 CM COM VIA DE ACESSO LATERAL, EMBALAGEM 1.0 UNIDADE",
+     "especialidad": "hemodinamia",
+     "cantidad": 1500,
+     "unidad": "EMBALAGEM 1.0 UNIDADE",
+     "valorUnitarioEstimado": 97.45,
+     "valorTotalEstimado": 146179.95,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 17",
+     "descripcion": "INTRODUTOR, 6F COM VALVULA HEMOSTATICA E DILATADOR, DIAMETRO DO FIO GUIA DE 0,035 A 0,038, COMPRIMENTO DE 11 A 12 CM, VIA DE ACESSO LATERAL, EMBALAGEM 1.0 UNIDADE",
+     "especialidad": "hemodinamia",
+     "cantidad": 1200,
+     "unidad": "EMBALAGEM 1.0 UNIDADE",
+     "valorUnitarioEstimado": 48,
+     "valorTotalEstimado": 57600,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 18",
+     "descripcion": "INTRODUTOR, 7F, COM VALVULA HEMOSTATICA E DILATADOR COM DIAMETRO DO FIO GUIA DE 0,035 A 0,038, COMPRIMENTO DE 11 A 12CM, COM VIA DE ACESSO LATERAL, EMBALAGEM 1.0 UNIDADE",
+     "especialidad": "hemodinamia",
+     "cantidad": 1000,
+     "unidad": "EMBALAGEM 1.0 UNIDADE",
+     "valorUnitarioEstimado": 48,
+     "valorTotalEstimado": 48000,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 19",
+     "descripcion": "INTRODUTOR, 8F COM VALVULA HEMOSTATICA E DILATADOR, DIAMETRO DO FIO GUIA DE 0,035 A 0,038, COMPRIMENTO DE 11 A 12 CM, VIA DE ACESSO LATERAL, ESTERIL, EMBALAGEM 1.0 UNIDADE",
+     "especialidad": "hemodinamia",
+     "cantidad": 500,
+     "unidad": "EMBALAGEM 1.0 UNIDADE",
+     "valorUnitarioEstimado": 48,
+     "valorTotalEstimado": 24000,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 20",
+     "descripcion": "INTRODUTOR, 11FR, VALVULA HEMOSTATICA E DILATADOR COM DIAMETRO DO FIO GUIA DE 0,035, COMPRIMENTO DE 11 A 12 CM, COM VIA DE ACESSO LATERAL, EMBALAGEM 1.0 UNIDADE",
+     "especialidad": "hemodinamia",
+     "cantidad": 100,
+     "unidad": "EMBALAGEM 1.0 UNIDADE",
+     "valorUnitarioEstimado": 110.25,
+     "valorTotalEstimado": 11025,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "TermoDeParticipacao_20260119.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/07954480000179/compras/2026/28142/arquivos/1",
+     "fecha": "2026-12-15"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-15T14:51:27",
+   "historial": [
+    {
+     "fecha": "2026-12-17",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-17",
+   "actualizado": "2026-12-17"
+  },
   {
    "id": "br-pncp-15126437000305-1-005125-2026",
    "pais": "br",
@@ -1383,6 +1685,1901 @@
    ],
    "etapa": "adjudicacion",
    "actualizacionFuente": "2026-12-16T14:23:48",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-16"
+  },
+  {
+   "id": "br-pncp-00394544000185-1-002754-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:00394544000185-1-002754/2026",
+    "proc:00394544000185:33401.006573/2026-21"
+   ],
+   "titulo": "Aquisição de insumo médico-hospitalar OPME para procedimentos de drenagem biliar para uso regular no Hospital Federal de Ipanema.",
+   "comprador": "HOSPITAL GERAL DE IPANEMA",
+   "organismo": "MINISTERIO DA SAUDE",
+   "lugar": "Rio de Janeiro - RJ",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-15",
+   "fechaApertura": "2026-12-15T08:00",
+   "fechaCierre": "2027-01-22T10:00",
+   "montoEstimado": 250183.12,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/00394544000185/2026/2754",
+   "renglonesTotal": 23,
+   "renglones": [
+    {
+     "numero": "Item 4",
+     "descripcion": "Cateter P/ Hemodinâmica material: polímero, tipo curva: benston - jb, tamanho da curva: c/ 1,0, dimensões: cerca de 5 fr x 100, esterilidade: estéril, uso único",
+     "especialidad": "hemodinamia",
+     "cantidad": 12,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 120,
+     "valorTotalEstimado": 1440,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 5",
+     "descripcion": "Cateter P/ Hemodinâmica material: polímero, tipo curva: curva kmp, dimensões: cerca de 5 fr x 65, esterilidade: estéril, uso único",
+     "especialidad": "hemodinamia",
+     "cantidad": 12,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 194.67,
+     "valorTotalEstimado": 2336.04,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 8",
+     "descripcion": "Conjunto Drenagem aplicação: percutânea, multipropósito, componente: cateter polímero ponta pigtail, dimensões: cerca de 8 fr x 25 cm, componente 1: estilete e fio guia, adicionais: marcas radiopacas, opcionais: com sistema introdutor, esterilidade: estéril, uso único",
+     "especialidad": "hemodinamia",
+     "cantidad": 24,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 417.24,
+     "valorTotalEstimado": 10013.76,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 9",
+     "descripcion": "Conjunto Drenagem aplicação: percutânea, multipropósito, componente: cateter polímero ponta pigtail, dimensões: cerca de 14 fr x 25 cm, adicionais: marcas radiopacas, opcionais: com sistema introdutor, esterilidade: estéril, uso único",
+     "especialidad": "hemodinamia",
+     "cantidad": 24,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 522.5,
+     "valorTotalEstimado": 12540,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 19",
+     "descripcion": "Introdutor Percutâneo tipo: arterial, componente 1: bainha valvulada c/ saída lateral, dilatador, componente 2: extensão c/ torneira, material: polímero, dimensões: cerca de 5 fr x 12 cm, componente 3: c/ fio guia ponta reta, diâmetro fio guia: 0,038\", comprimento fio guia: acima 45 cm, esterilização: estéril, uso único",
+     "especialidad": "hemodinamia",
+     "cantidad": 24,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 368.4,
+     "valorTotalEstimado": 8841.6,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 20",
+     "descripcion": "Introdutor Percutâneo tipo: arterial/venoso, componente 1: bainha valvulada c/ saída lateral, dilatador, componente 2: aramada e extensão c/ torneira, material: polímero hidrofílico, dimensões: cerca de 5 fr x 30 cm, componente 3: c/ fio guia ponta reta, diâmetro fio guia: 0,038\", comprimento fio guia: acima 45 cm, esterilização: estéril, uso único",
+     "especialidad": "hemodinamia",
+     "cantidad": 24,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 605,
+     "valorTotalEstimado": 14520,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 21",
+     "descripcion": "Introdutor Percutâneo tipo: arterial/venoso, componente 1: bainha valvulada c/ saída lateral, dilatador, componente 2: extensão c/ torneira multivias, material: polímero, dimensões: cerca de 10 fr x 12 cm, componente 3: c/ fio guia ponta reta, diâmetro fio guia: 0,025\", comprimento fio guia: até 45 cm, esterilização: estéril, uso único",
+     "especialidad": "hemodinamia",
+     "cantidad": 12,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 225,
+     "valorTotalEstimado": 2700,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 22",
+     "descripcion": "Introdutor Percutâneo tipo: arterial/venoso, componente 1: bainha valvulada c/ saída lateral, dilatador, componente 2: aramada e extensão c/ torneira, material: polímero hidrofílico, dimensões: cerca de 7 fr x 30 cm, componente 3: c/ fio guia ponta reta, diâmetro fio guia: 0,038\", comprimento fio guia: até 45 cm, esterilização: estéril, uso único",
+     "especialidad": "hemodinamia",
+     "cantidad": 12,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 1100.35,
+     "valorTotalEstimado": 13204.2,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "4722026.doc",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394544000185/compras/2026/2754/arquivos/1",
+     "fecha": "2026-12-15"
+    },
+    {
+     "titulo": "DFD250103_000016_2026.pdf",
+     "tipo": "Documento de Formalização da Demanda - DFD",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394544000185/compras/2026/2754/arquivos/2",
+     "fecha": "2026-12-15"
+    },
+    {
+     "titulo": "513/2026.pdf",
+     "tipo": "Estudo Técnico Preliminar",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394544000185/compras/2026/2754/arquivos/3",
+     "fecha": "2026-12-15"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-15T04:01:11",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-16"
+  },
+  {
+   "id": "br-pncp-18260505000150-1-000244-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:18260505000150-1-000244/2026",
+    "proc:18260505000150:PL-154/2026 - RE - 61"
+   ],
+   "titulo": "Registro de Preços para futura e eventual aquisição de materiais e instrumentais odontológicos para serem utilizados nos atendimentos do COM - Centro Odontológico Municipal, nas Unidades Básicas de Saúde do Município e dos Distritos da Prefeitura Municipal do Prata MG.",
+   "comprador": "MUNICÍPIO DE PRATA/MG",
+   "organismo": "MUNICIPIO DE PRATA",
+   "lugar": "Prata - MG",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-15",
+   "fechaApertura": "2026-12-29T08:00",
+   "fechaCierre": "2026-12-29T08:00",
+   "montoEstimado": 5400952.9,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/18260505000150/2026/244",
+   "renglonesTotal": 306,
+   "renglones": [
+    {
+     "numero": "Item 245",
+     "descripcion": "MOCHO\r\nEncosto anatômico tipo concha, com ajuste de altura. Sistema de elevação do assento a gás através de alavanca lateral que permite maior facilidade e rapidez no ajuste de posições. Encosto anatômico com ajuste de aproximação proporcionando maior conforto ao profissional. Base com 5 rodízios, resistente, proporciona excelente estabilidade e fácil mobilidade. Estofamento em material rígido e r",
+     "especialidad": "hemodinamia",
+     "cantidad": 5,
+     "unidad": "UN",
+     "valorUnitarioEstimado": 1008.9,
+     "valorTotalEstimado": 5044.5,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "9- Edital RE 061 2026 - Materiais e Instrumentos Odontologicos.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18260505000150/compras/2026/244/arquivos/1",
+     "fecha": "2026-12-15"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-15T07:43:49",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-16"
+  },
+  {
+   "id": "br-pncp-82951245000169-1-000114-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:82951245000169-1-000114/2026",
+    "proc:82951245000169:2326/2026"
+   ],
+   "titulo": "Registro de preços para futura e eventual Aquisição de materiais médico-hospitalares de enfermaria e cirurgia, por Dispensa de Licitação, para atendimento da demanda da Gerência de Bens Regulares – GEBER.",
+   "comprador": "ESC-SECRETARIA DE ESTADO DA SAÚDE DE SC",
+   "organismo": "SECRETARIA DE ESTADO DA SAUDE",
+   "lugar": "Florianópolis - SC",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-15",
+   "fechaApertura": "2026-12-15T08:00",
+   "fechaCierre": "2026-12-16T17:00",
+   "montoEstimado": 7968,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/82951245000169/2026/114",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Item 1",
+     "descripcion": "Equipo para infusão parenteral, angiografia",
+     "especialidad": "hemodinamia",
+     "cantidad": 1992,
+     "unidad": "peca",
+     "valorUnitarioEstimado": 4,
+     "valorTotalEstimado": 7968,
+     "estado": "Homologado",
+     "adjudicado": {
+      "proveedor": "LABORATÓRIOS B.BRAUN S.A",
+      "valorUnitario": 4,
+      "valorTotal": 7968,
+      "fecha": "2026-12-15"
+     }
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Edital SES 00754/2026",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/82951245000169/compras/2026/114/arquivos/1",
+     "fecha": "2026-12-15"
+    }
+   ],
+   "ganadores": [
+    "LABORATÓRIOS B.BRAUN S.A"
+   ],
+   "etapa": "adjudicacion",
+   "actualizacionFuente": "2026-12-15T08:35:34",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-16"
+  },
+  {
+   "id": "br-pncp-18260505000150-1-000245-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:18260505000150-1-000245/2026",
+    "proc:18260505000150:154/2026"
+   ],
+   "titulo": "[LICITANET] - Registro de Preços para futura e eventual aquisição de materiais e instrumentais odontológicos para serem utilizados nos atendimentos do COM - Centro Odontológico Municipal, nas Unidades Básicas de Saúde do Município e dos Distritos da Prefeitura Municipal do Prata MG.",
+   "comprador": "MUNICÍPIO DE PRATA/MG",
+   "organismo": "MUNICIPIO DE PRATA",
+   "lugar": "Prata - MG",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-15",
+   "fechaApertura": "2026-12-15T08:53",
+   "fechaCierre": "2026-12-29T08:00",
+   "montoEstimado": 5400952.9,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/18260505000150/2026/245",
+   "renglonesTotal": 306,
+   "renglones": [
+    {
+     "numero": "Item 8320237",
+     "descripcion": "MOCHO  Encosto anatômico tipo concha, com ajuste de altura. Sistema de elevação do assento a gás através de alavanca lateral que permite maior facilidade e rapidez no ajuste de posições. Encosto anatômico com ajuste de aproximação proporcionando maior conforto ao profissional. Base com 5 rodízios, resistente, proporciona excelente estabilidade e fácil mobilidade. Estofamento em material rígido e r",
+     "especialidad": "hemodinamia",
+     "cantidad": 5,
+     "unidad": "UN",
+     "valorUnitarioEstimado": 1008.9,
+     "valorTotalEstimado": 5044.5,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "211318_editais_1797278777.zip",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18260505000150/compras/2026/245/arquivos/1",
+     "fecha": "2026-12-15"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-15T08:54:06",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-16"
+  },
+  {
+   "id": "br-pncp-01612690000100-1-000064-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:01612690000100-1-000064/2026",
+    "proc:01612690000100:171126/2026-26"
+   ],
+   "titulo": "[Portal de Compras Públicas] - REGISTRO DE PREÇOS para aquisição de Equipamentos e Material Permanente, para atender a demanda da secretaria de saúde do município São Bentinho/PB, conforme especificações e condições estabelecidas no Termo de Referência constante do Anexo I do Edital",
+   "comprador": "Prefeitura Municipal de São Bentinho",
+   "organismo": "MUNICIPIO DE SAO BENTINHO",
+   "lugar": "São Bentinho - PB",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-15",
+   "fechaApertura": "2026-12-22T08:30",
+   "fechaCierre": "2027-01-05T08:30",
+   "montoEstimado": 747665.32,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/01612690000100/2026/64",
+   "renglonesTotal": 53,
+   "renglones": [
+    {
+     "numero": "Item 30",
+     "descripcion": "Eletrocardiografo. Caracteristicas: Aparelho de eletrocardiografia ECG, compacto e portatil para utilizacao em consultorios medicos, unidades de emergencia, unidades de internacao, pronto-atendimentos e unidades de terapia intensiva, com operacao no modo manual e automatico, deve possuir Software de analise e de interpretacao das 12 derivacoes simultaneas. Caracteristicas Tecnicas: Deve possuir di",
+     "especialidad": "marcapasos",
+     "cantidad": 4,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 12228.33,
+     "valorTotalEstimado": 48913.32,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "EDITAL.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/01612690000100/compras/2026/64/arquivos/1",
+     "fecha": "2026-12-15"
+    },
+    {
+     "titulo": "EDITAL_RETIFICADO.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/01612690000100/compras/2026/64/arquivos/2",
+     "fecha": "2026-12-15"
+    },
+    {
+     "titulo": "TERMO_DE_SUSPENS_O001.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/01612690000100/compras/2026/64/arquivos/3",
+     "fecha": "2026-12-15"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-15T08:59:56",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-16"
+  },
+  {
+   "id": "br-pncp-82951351000142-1-000822-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:82951351000142-1-000822/2026",
+    "proc:82951351000142:30227"
+   ],
+   "titulo": "Registro de preços para futura e eventual aquisição de materiais e insumos necessários ao atendimento das demandas assistenciais e de suporte das unidades hospitalares e administrativas vinculadas à Secretaria de Estado da Saúde de Santa Catarina.",
+   "comprador": "Diretoria de Gestão de Licitações e Contratos",
+   "organismo": "SECRETARIA DE ESTADO DA ADMINISTRACAO",
+   "lugar": "Florianópolis - SC",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-15",
+   "fechaApertura": "2026-12-16T14:00",
+   "fechaCierre": "2027-01-19T13:15",
+   "montoEstimado": 8119040.69,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/82951351000142/2026/822",
+   "renglonesTotal": 39,
+   "renglones": [
+    {
+     "numero": "Item 2",
+     "descripcion": "CANULA PARA CIRCULACAO EXTRACORPOREA CANULA PARA CIRCULACAO EXTRACORPOREA - CANULA P/CIRCULACAO EXTRACORPOREA, TAM. 20 FR., EM VINIL",
+     "especialidad": "soporte",
+     "cantidad": 117,
+     "unidad": "Peça                          ",
+     "valorUnitarioEstimado": 637.7067,
+     "valorTotalEstimado": 74611.6839,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 3",
+     "descripcion": "CANULA PARA CIRCULACAO EXTRACORPOREA CANULA PARA CIRCULACAO EXTRACORPOREA - CANULA P/CIRCULACAO EXTRACORPOREA, TAM. 20 FR., EM VINIL",
+     "especialidad": "soporte",
+     "cantidad": 39,
+     "unidad": "Peça                          ",
+     "valorUnitarioEstimado": 637.7067,
+     "valorTotalEstimado": 24870.5613,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Edital 0851 2026 e TR assinado.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/82951351000142/compras/2026/822/arquivos/1",
+     "fecha": "2026-12-15"
+    },
+    {
+     "titulo": "TR.pdf",
+     "tipo": "Termo de Referência",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/82951351000142/compras/2026/822/arquivos/2",
+     "fecha": "2026-12-15"
+    },
+    {
+     "titulo": "ETP.pdf",
+     "tipo": "Estudo Técnico Preliminar",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/82951351000142/compras/2026/822/arquivos/3",
+     "fecha": "2026-12-15"
+    },
+    {
+     "titulo": "MINUTA ARP.pdf",
+     "tipo": "Minuta do Contrato",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/82951351000142/compras/2026/822/arquivos/4",
+     "fecha": "2026-12-15"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-15T09:10:59",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-16"
+  },
+  {
+   "id": "br-pncp-23019551000100-1-000066-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:23019551000100-1-000066/2026",
+    "proc:23019551000100:0000134/2026"
+   ],
+   "titulo": "PREGÃO ELETRÔNICO COM REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE MATERIAL MÉDICO, REFERENTE AOS ITENS FRACASSADOS NO PREGÃO ELETRÔNICO Nº 049/2026, DESTINADOS AO ATENDIMENTO DAS NECESSIDADES DO HOSPITAL REGIONAL JORGE DE ABREU, VISANDO GARANTIR O ABASTECIMENTO CONTÍNUO DA UNIDADE HOSPITALAR, A CONTINUIDADE DOS PROCEDIMENTOS ASSISTENCIAIS, A SEGURANÇA DOS PACIENTES E A QUALIDADE DOS SERVIÇOS DE SAÚDE PRESTADOS AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE (SUS).",
+   "comprador": "CONSORCIO PUBLICO DE SAUDE VALE DO TELES PIRES",
+   "organismo": "CONSORCIO PUBLICO DE SAUDE VALE DO TELES PIRES",
+   "lugar": "Sorriso - MT",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-15",
+   "fechaApertura": "2026-11-25T08:00",
+   "fechaCierre": "2026-12-04T08:00",
+   "montoEstimado": 0,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/23019551000100/2026/66",
+   "renglonesTotal": 173,
+   "renglones": [
+    {
+     "numero": "Item 163",
+     "descripcion": "STENT 8MM DIAMETRO X 100MM COMPRIMENTO: STENT COM DIAMETRO DE 8MM E COMPRIMENTO DE 100MM, CONSTITUIDO POR ESTRUTURA METALICA DE ACO INOXIDAVEL OU LIGA DE CROMO-COBALTO COM DESIGN DE MALHA ABERTA OU FECHADA, INDICADO PARA MANUTENCAO DA PERMEABILIDADE",
+     "especialidad": "stent",
+     "cantidad": 50,
+     "unidad": "UN - UNIDADE",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "EDITAL_DE_LICITAO_PREGO_ELETRNICO_081_2026_REGISTRO_DE_PREOS_065_2026",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/23019551000100/compras/2026/66/arquivos/1",
+     "fecha": "2026-12-15"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-15T09:11:52",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-16"
+  },
+  {
+   "id": "br-pncp-04092672000125-1-000817-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:04092672000125-1-000817/2026",
+    "proc:04092672000125:1-11061-2025"
+   ],
+   "titulo": "Aquisição de materiais/equipamentos médico-hospitalares, mobiliários e bens duráveis, destinados às unidades da rede municipal de atenção especializada de Ji-Paraná/RO, sob gestão do Fundo Municipal de Saúde, com o objetivo de manter e ampliar a capacidade de atendimento às demandas assistenciais do Sistema Único de Saúde, conforme condições, quantidades e exigências estabelecidas no Edital e seus anexos.",
+   "comprador": "PREFEITURA MUNICIPAL DE JI-PARANÁ",
+   "organismo": "MUNICIPIO DE JI-PARANA",
+   "lugar": "Ji-Paraná - RO",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-15",
+   "fechaApertura": "2026-12-18T08:30",
+   "fechaCierre": "2027-01-11T09:30",
+   "montoEstimado": 2785124.58,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/04092672000125/2026/817",
+   "renglonesTotal": 92,
+   "renglones": [
+    {
+     "numero": "Item 10",
+     "descripcion": "Manutenção Aparelhos Médicos - Hospitalares BISTURI ELÉTRICO (A PARTIR DE 151) BISTURI, ELETRÔNICO, BIPOLAR E MONO POLAR, DE 300 WATTS: Deve atender as aplicações de cirurgia cardíaca, neurocirurgias e micro cirurgias, endoscopia, colonoscopia, laparoscopia gastro/ginecológica /urologia e todos os demais procedimentos cirúrgicos, inclusive procedimentos de alta complexidade, contando com exclusiva",
+     "especialidad": "valvula_quirurgica",
+     "cantidad": 3,
+     "unidad": "UNIDADE",
+     "valorUnitarioEstimado": 47270.38,
+     "valorTotalEstimado": 141811.14,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 18",
+     "descripcion": "Manutenção Aparelhos Médicos - Hospitalares CARDIOVERSOR - COM MARCAPASSO TRANSCUTÂNEO, COM IMPRESSORA, MODULO DEA, OXIMETRIA SPO2, tipo bifásico, não possui pás internas e memoria de ECG, possui bateria e comando nas pás de carga e disparo.",
+     "especialidad": "marcapasos",
+     "cantidad": 1,
+     "unidad": "UNIDADE",
+     "valorUnitarioEstimado": 17706.78,
+     "valorTotalEstimado": 17706.78,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Edital-Pregao Eletronico n235.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/04092672000125/compras/2026/817/arquivos/1",
+     "fecha": "2026-12-15"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-15T09:29:18",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-16"
+  },
+  {
+   "id": "br-pncp-57722118000140-1-000063-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:57722118000140-1-000063/2026",
+    "proc:57722118000140:3832/2026"
+   ],
+   "titulo": "Contrato de consignação pelo período de 12 meses de Cateter Balão para Valvolplastia Aóritca de Alta Pressão (código HC 27043137)",
+   "comprador": "FUNDAÇAO DE APOIO AO ENSINO,PES.E ASSISTENCIA",
+   "organismo": "FUND DE APOIO AO ENSINO PESQ E ASSISTENCIA HCFMRPUSP",
+   "lugar": "Ribeirão Preto - SP",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-15",
+   "fechaApertura": "2026-12-16T08:00",
+   "fechaCierre": "2027-01-12T09:00",
+   "montoEstimado": 0,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/57722118000140/2026/63",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Item 1",
+     "descripcion": "Cateter Balão Valvoplastia aplicação: aórtico, material: polímero, tipo: não complacente, diametro: cerca de 4 a 30, comprimento balão: de 20 a 60, componente: cateter cerca de 100, caracteristica adicional: radiopaco, tipo uso: estéril, uso único",
+     "especialidad": "balon",
+     "cantidad": 163,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "EDITAL_FAEPA_3832_2026.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/57722118000140/compras/2026/63/arquivos/1",
+     "fecha": "2026-12-15"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-15T10:01:25",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-16"
+  },
+  {
+   "id": "br-pncp-57722118000140-1-000064-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:57722118000140-1-000064/2026",
+    "proc:57722118000140:3829/2026"
+   ],
+   "titulo": "Contrato de consignação pelo período de 12 meses de Balão Farmacológico para Angioplastia Periférica (código HC 25010712)",
+   "comprador": "FUNDAÇAO DE APOIO AO ENSINO,PES.E ASSISTENCIA",
+   "organismo": "FUND DE APOIO AO ENSINO PESQ E ASSISTENCIA HCFMRPUSP",
+   "lugar": "Ribeirão Preto - SP",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-15",
+   "fechaApertura": "2026-12-16T08:00",
+   "fechaCierre": "2027-01-11T09:00",
+   "montoEstimado": 0,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/57722118000140/2026/64",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Item 1",
+     "descripcion": "Cateter Balão P/ Angioplastia Periférica material: semi complacente, revestimento: paclitaxel, diâmetro balão: cerca de 4,0 até 7, comprimento balão: cerca de 101 a 150, marcador: radiopaco, comprimento cateter: acima de 101, compatibilidade: p/ fio guia cerca de 0,035??, esterilidade: estéril, uso único",
+     "especialidad": "balon",
+     "cantidad": 28,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "EDITAL_FAEPA_3829_2026.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/57722118000140/compras/2026/64/arquivos/1",
+     "fecha": "2026-12-15"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-15T10:19:06",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-16"
+  },
+  {
+   "id": "br-pncp-57722118000140-1-000065-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:57722118000140-1-000065/2026",
+    "proc:57722118000140:3784/2026"
+   ],
+   "titulo": "Contrato de consignação pelo período de 12 meses de CONJUNTO DE PROTESE DE NITINOL DE DUPLO DISCO, COM BAINHA, SISTEMA DE CARREGAMENTO/LIBERACAO E BALAO e CATETER BALAO NAO COMPLACENTE COM COMPRIMENTO 8 A 9 MM E DIAMETRO DE 2 A 5 MM (códigos HC 27042789 e 24013274)",
+   "comprador": "FUNDAÇAO DE APOIO AO ENSINO,PES.E ASSISTENCIA",
+   "organismo": "FUND DE APOIO AO ENSINO PESQ E ASSISTENCIA HCFMRPUSP",
+   "lugar": "Ribeirão Preto - SP",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-15",
+   "fechaApertura": "2026-12-16T08:00",
+   "fechaCierre": "2027-01-13T09:00",
+   "montoEstimado": 0,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/57722118000140/2026/65",
+   "renglonesTotal": 2,
+   "renglones": [
+    {
+     "numero": "Item 1",
+     "descripcion": "Cateter Balão P/ Angioplastia Coronariana material: não complacente, diâmetro balão: cerca de  1,0 a 6,0, comprimento balão: cerca de 5, marcador: radiopaco, comprimento cateter: cerca de 140, compatibilidade: p/ fio guia cerca de 0,014\", esterilidade: estéril, uso único",
+     "especialidad": "balon",
+     "cantidad": 1050,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 2",
+     "descripcion": "Prótese Cardíaca tipo: oclusor, aplicação: fechamento septo atrial esquerdo, material: malha nitinol, revestimento: preenchido c/ fibra de poliéster, modelo: autoexpansível, componente: sistema de liberação tipo rosca, componente i: c/ disco 20mm, diâmetro: 16, esterilidade: estéril, uso único",
+     "especialidad": "valvula_quirurgica",
+     "cantidad": 63,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "EDITAL_FAEPA_3784-2026.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/57722118000140/compras/2026/65/arquivos/1",
+     "fecha": "2026-12-15"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-15T11:04:13",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-16"
+  },
+  {
+   "id": "br-pncp-46377800000127-1-005262-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:46377800000127-1-005262/2026",
+    "proc:46377800000127:20260491952"
+   ],
+   "titulo": "O Hospital da Polícia Militar – HPM necessita assegurar a disponibilidade de materiais de síntese destinados à realização de procedimentos cirúrgicos de \nartroscopia do joelho, para atendimento dos policiais militares ativos e inativos da Polícia Militar do Estado de São Paulo",
+   "comprador": "ESP-CENTRO MEDICO",
+   "organismo": "SAO PAULO SECRETARIA DA SEGURANCA PUBLICA",
+   "lugar": "São Paulo - SP",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-15",
+   "fechaApertura": "2026-12-16T08:00",
+   "fechaCierre": "2027-01-07T09:00",
+   "montoEstimado": 523170.27,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/46377800000127/2026/5262",
+   "renglonesTotal": 7,
+   "renglones": [
+    {
+     "numero": "Item 3",
+     "descripcion": "Equipo Especial - Uso Médico aplicação: p/ irrigação cirúrgica de soluções, bomba infusora, número vias: c/ 1 via, segmento silicone, tipo: p/ uso c/ cateter irrigado - ablação, material: pvc transparente, conector solução: ponta perfurante, câmara gotejamento: macrogotas, flexível, regulador de fluxo manual: pinça rolete, conector distal: luer, compatibilidade: c/ equipamento, esterilidade: estér",
+     "especialidad": "electrofisiologia",
+     "cantidad": 38,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 2380,
+     "valorTotalEstimado": 90440,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "edital e anexos assinado.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46377800000127/compras/2026/5262/arquivos/1",
+     "fecha": "2026-12-15"
+    },
+    {
+     "titulo": "anexos do edital 90232.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46377800000127/compras/2026/5262/arquivos/2",
+     "fecha": "2026-12-15"
+    },
+    {
+     "titulo": "157/2026.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46377800000127/compras/2026/5262/arquivos/3",
+     "fecha": "2026-12-15"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-15T11:19:10",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-16"
+  },
+  {
+   "id": "br-pncp-00394452000103-1-001277-2027",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:00394452000103-1-001277/2027",
+    "proc:00394452000103:65475.003504/2026-98"
+   ],
+   "titulo": "Aquisição de  EQUIPAMENTOS ESPECIAIS  (PAASSEX 2027), podendo incluir  instalação, treinamento e garantia.",
+   "comprador": "BASE ADMINISTRATIVA DO COMPLEXO DE SAÚDE RJ",
+   "organismo": "COMANDO DO EXERCITO",
+   "lugar": "Rio de Janeiro - RJ",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-15",
+   "fechaApertura": "2026-12-15T09:30",
+   "fechaCierre": "2026-12-29T09:00",
+   "montoEstimado": 5453690.68,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/00394452000103/2027/1277",
+   "renglonesTotal": 8,
+   "renglones": [
+    {
+     "numero": "Item 6",
+     "descripcion": "Aparelho De Contrapulsação Intra Aórtica - Bomba Bia modelo: tela visor gráfico, painel controle, console móvel, parâmetros mínimos: ecg, pi, pressão interna cateter, volume gás hélio, recursos adicionais mínimos: leitura de pressão por fibra óptica, componente: software básico, alarme, alimentação: bateria recarregável autonomia cerca de 3 horas",
+     "especialidad": "soporte",
+     "cantidad": 1,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 458765.7342,
+     "valorTotalEstimado": 458765.7342,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Edital PE 58 2027.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2027/1277/arquivos/1",
+     "fecha": "2026-12-15"
+    },
+    {
+     "titulo": "Minuta de Termo de Contrato.docx",
+     "tipo": "Minuta do Contrato",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2027/1277/arquivos/2",
+     "fecha": "2026-12-15"
+    },
+    {
+     "titulo": "Outros-ETP160242_000097_2026.pdf",
+     "tipo": "Estudo Técnico Preliminar",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2027/1277/arquivos/3",
+     "fecha": "2026-12-15"
+    },
+    {
+     "titulo": "Outros-Tabela Sintese Equipamento Especial - PAASSEx 2027 - PDF.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2027/1277/arquivos/4",
+     "fecha": "2026-12-15"
+    },
+    {
+     "titulo": "Outros-ANEXO III_Modelo proposta.docx",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2027/1277/arquivos/5",
+     "fecha": "2026-12-15"
+    },
+    {
+     "titulo": "Outros-07_Sistema_de_balao_intra-aortico.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2027/1277/arquivos/6",
+     "fecha": "2026-12-15"
+    },
+    {
+     "titulo": "Outros-8 Descritivo complementar Microscopio.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2027/1277/arquivos/7",
+     "fecha": "2026-12-15"
+    },
+    {
+     "titulo": "Outros-06_Monitor_multiparametrico_modular_com_capnografia.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2027/1277/arquivos/8",
+     "fecha": "2026-12-15"
+    },
+    {
+     "titulo": "Outros-05_Aparelho_de_raios_X_movel_digital.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2027/1277/arquivos/9",
+     "fecha": "2026-12-15"
+    },
+    {
+     "titulo": "Outros-04_Cama_hospitalar_eletrica_tipo_Fowler.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2027/1277/arquivos/10",
+     "fecha": "2026-12-15"
+    },
+    {
+     "titulo": "Outros-03_Mamografo_Digital.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2027/1277/arquivos/11",
+     "fecha": "2026-12-15"
+    },
+    {
+     "titulo": "Outros-01_Cardioversor_bifasico_com_monitor_de_ECG_e_marcapasso_externo.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2027/1277/arquivos/12",
+     "fecha": "2026-12-15"
+    },
+    {
+     "titulo": "Outros-TR_160242-128-2026.pdf",
+     "tipo": "Termo de Referência",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2027/1277/arquivos/13",
+     "fecha": "2026-12-15"
+    },
+    {
+     "titulo": "Descritivo complementar UNIDADE MOVEL DE ANESTESIA.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2027/1277/arquivos/14",
+     "fecha": "2026-12-15"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-15T11:20:57",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-16"
+  },
+  {
+   "id": "br-pncp-08109444000171-1-000001-2027",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:08109444000171-1-000001/2027",
+    "proc:08109444000171:2026/2508415"
+   ],
+   "titulo": "Aquisição de Materiais Técnicos Hospitalares",
+   "comprador": "EPA - HOSPITAL OPHIR LOYOLA/PA",
+   "organismo": "HOSPITAL OPHIR LOYOLA",
+   "lugar": "Belém - PA",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-15",
+   "fechaApertura": "2026-12-16T08:00",
+   "fechaCierre": "2026-12-30T09:00",
+   "montoEstimado": 365813.72,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/08109444000171/2027/1",
+   "renglonesTotal": 8,
+   "renglones": [
+    {
+     "numero": "Item 1",
+     "descripcion": "Conjunto Drenagem aplicação: torácica, componente: cateter polímero ponta pigtail, dimensões: cerca de 8 fr x 45 cm, componente 1: válvula unidirecional / heimlich, adicionais: extensor e conector, opcionais: com sistema introdutor, esterilidade: estéril, uso único VÁLVULA PARA DRENAGEM PLEURAL, UNIDIRECIONAL, SEM FENESTRA, COM CONECTOR, BOLSA COLETORA E ESTÉRIL",
+     "especialidad": "hemodinamia",
+     "cantidad": 120,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 2226.75,
+     "valorTotalEstimado": 267210,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "PE_003_2027_Aquisicao de materiais tecnicos hospitalares.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08109444000171/compras/2027/1/arquivos/3",
+     "fecha": "2026-12-15"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-15T14:41:48",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-16"
+  },
+  {
+   "id": "br-pncp-13910211000103-1-000181-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:13910211000103-1-000181/2026",
+    "proc:13910211000103:245/2026"
+   ],
+   "titulo": "fornecimento de equipamentos e materiais permanentes destinados à estruturação, renovação tecnológica e aprimoramento da Rede de Atenção às Urgências, com foco exclusivo na Unidade de Suporte Avançado (USA) do Componente SAMU 192 (Serviço de Atendimento Móvel de Urgência) do município de Jaguaquara, Bahia, visando contemplar os critérios exigidos na Proposta de Aquisição de Equipamentos nº 11119.7330001/26-002, formalizada junto ao Ministério da Saúde.",
+   "comprador": "PREFEITURA MUNICIPAL DE JAGUAQUARA",
+   "organismo": "MUNICIPIO DE JAGUAQUARA",
+   "lugar": "Jaguaquara - BA",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-15",
+   "fechaApertura": "2026-12-15T16:00",
+   "fechaCierre": "2026-12-29T08:00",
+   "montoEstimado": 123169,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/13910211000103/2026/181",
+   "renglonesTotal": 7,
+   "renglones": [
+    {
+     "numero": "Item 7",
+     "descripcion": "MONITOR CARDIOVERSOR/DESFIBRILADOR BIFÁSICO - Características Gerais: Equipamento portátil robusto, resistente a impactos e vibrações, dotado de alça de transporte integrada e suporte para fixação na viatura com mecanismo de liberação rápida. Proteção contra infiltração de líquidos e poeira com índice igual ou superior a IP44. Tela e Modos: Tela colorida de cristal líquido (LCD) de alta resolução ",
+     "especialidad": "cdi",
+     "cantidad": 1,
+     "unidad": "UND",
+     "valorUnitarioEstimado": 55798,
+     "valorTotalEstimado": 55798,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "EDITAL_PE_0602026__EMENDA_SADE",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/13910211000103/compras/2026/181/arquivos/1",
+     "fecha": "2026-12-15"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-15T15:39:21",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-16"
+  },
+  {
+   "id": "br-pncp-44723740000121-1-000133-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:44723740000121-1-000133/2026",
+    "proc:44723740000121:1121/2026"
+   ],
+   "titulo": "Aquisição de Equipamentos Hospitalares para a Sala de Emergência da Unidade Mista de Saúde e das unidades e setores vinculados à Secretaria Municipal de Saúde de Elias Fausto/SP",
+   "comprador": "PREFEITURA MUNICIPAL DE ELIAS FAUSTO",
+   "organismo": "MUNICIPIO DE ELIAS FAUSTO",
+   "lugar": "Elias Fausto - SP",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-15",
+   "fechaApertura": "2026-09-25T08:00",
+   "fechaCierre": "2026-10-09T08:00",
+   "montoEstimado": 502946.09,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/44723740000121/2026/133",
+   "renglonesTotal": 28,
+   "renglones": [
+    {
+     "numero": "Item 2",
+     "descripcion": "Cardioversor/desfibrilador Especificação Técnica M Cardioversor/desfibrilador\nEspecificação Técnica Mínima:\n–\tEquipamento portátil destinado ao suporte avançado de vida para paciedntes adultos e pediátricos;\n–\tDisplay colorido mínimo de 8”;\n–\tCardioversão sincronizada;\n–\tDesfibrilação bifásica de 1 a 360 Joules;\n–\tModo DEA adulto e pediátrico;\n–\tComandos de voz em português;\n–\tAuxílio à RCP por me",
+     "especialidad": "cdi",
+     "cantidad": 1,
+     "unidad": "UNIDADE",
+     "valorUnitarioEstimado": 19269.15,
+     "valorTotalEstimado": 19269.15,
+     "estado": "Homologado",
+     "adjudicado": {
+      "proveedor": "MEDICAL IMPORT LTDA",
+      "valorUnitario": 14599.99,
+      "valorTotal": 14599.99,
+      "fecha": "2026-10-28"
+     }
+    },
+    {
+     "numero": "Item 6",
+     "descripcion": "Bomba de Infusão Especificação Técnica Mínima:  – Bomba de Infusão\nEspecificação Técnica Mínima:\n\n–\tBomba de infusão microprocessada para infusão enteral e parenteral;\n–\tCinco modos de programação;\n–\tProgramação por volume x tempo, volume x vazão e dose;\n–\tVazão de 0,1 a 1.200 ml/h;\n–\tBiblioteca de medicamentos com no mínimo 150 drogas;\n–\tSensor de ar linha;\n–\tAjuste de oclusão em múltiplos níveis",
+     "especialidad": "oclusor",
+     "cantidad": 3,
+     "unidad": "UNIDADE",
+     "valorUnitarioEstimado": 5217.5,
+     "valorTotalEstimado": 15652.5,
+     "estado": "Homologado",
+     "adjudicado": {
+      "proveedor": "STARMEDICAL IMPORTACAO E EXPORTACAO DE PRODUTOS HOSPITALARES LTDA",
+      "valorUnitario": 2849.81,
+      "valorTotal": 8549.43,
+      "fecha": "2026-10-28"
+     }
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "EDITAL E ANEXOS.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/44723740000121/compras/2026/133/arquivos/1",
+     "fecha": "2026-12-15"
+    }
+   ],
+   "ganadores": [
+    "MEDICAL IMPORT LTDA",
+    "STARMEDICAL IMPORTACAO E EXPORTACAO DE PRODUTOS HOSPITALARES LTDA"
+   ],
+   "etapa": "adjudicacion",
+   "actualizacionFuente": "2026-12-15T17:02:43",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-16"
+  },
+  {
+   "id": "br-pncp-82951245000169-1-000118-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:82951245000169-1-000118/2026",
+    "proc:82951245000169:2083/2026"
+   ],
+   "titulo": "Registro de Preços de OPME",
+   "comprador": "ESC-SECRETARIA DE ESTADO DA SAÚDE DE SC",
+   "organismo": "SECRETARIA DE ESTADO DA SAUDE",
+   "lugar": "Florianópolis - SC",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-15",
+   "fechaApertura": "2026-11-03T08:00",
+   "fechaCierre": "2026-11-04T17:00",
+   "montoEstimado": 277662,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/82951245000169/2026/118",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Item 1",
+     "descripcion": "Prótese percutânea tipo stent forrado (revestido) (det)",
+     "especialidad": "stent",
+     "cantidad": 14,
+     "unidad": "peça",
+     "valorUnitarioEstimado": 19833,
+     "valorTotalEstimado": 277662,
+     "estado": "Homologado",
+     "adjudicado": {
+      "proveedor": "CATHLAB COMERCIO DE PRODUTOS MEDICOS LTDA",
+      "valorUnitario": 19833,
+      "valorTotal": 277662,
+      "fecha": "2026-11-03"
+     }
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Edital SES 00660/2026",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/82951245000169/compras/2026/118/arquivos/1",
+     "fecha": "2026-12-15"
+    }
+   ],
+   "ganadores": [
+    "CATHLAB COMERCIO DE PRODUTOS MEDICOS LTDA"
+   ],
+   "etapa": "adjudicacion",
+   "actualizacionFuente": "2026-12-15T18:27:26",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-16"
+  },
+  {
+   "id": "br-pncp-13922604000137-1-000129-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:13922604000137-1-000129/2026",
+    "proc:13922604000137:011112/2026"
+   ],
+   "titulo": "[LICITANET] - REGISTRO DE PREÇO para aquisição de PRODUTOS DE SAÚDE (compressas de gaze; algodão, ataduras e campos operatórios; fitas e esparadrapos; luvas; máscaras, vestimentas e EPI descartáveis; fios de sutura; lâminas; materiais de esterilização e de coleta citopatológica; antissépticos e saneantes; pulseiras de identificação) e correlatos.",
+   "comprador": "MUNICÍPIO DE SEABRA/BA",
+   "organismo": "MUNICIPIO DE SEABRA",
+   "lugar": "Seabra - BA",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-15",
+   "fechaApertura": "2026-12-15T18:58",
+   "fechaCierre": "2027-01-05T09:00",
+   "montoEstimado": 0,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/13922604000137/2026/129",
+   "renglonesTotal": 250,
+   "renglones": [
+    {
+     "numero": "Item 8325185",
+     "descripcion": "TORNEIRA 3 VIAS, DESC., C/TAMPA, CONECTOR LUER SLIP, ESTERIL CONEXÃO LUER SLIP; ESTÉRIL; FABRICADA EM POLÍMERO POLICARBONATO; POSSUI CORPO TRANSPARENTE; MANÍPULO GIRA 360º E SERVE DE OCLUSOR E DIRECIONADOR DE FLUXO; ATÓXICA E APIROGÊNICA; DESCARTÁVEL E DE USO ÚNICO.",
+     "especialidad": "oclusor",
+     "cantidad": 350,
+     "unidad": "Uni",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "211475_editais_1797371731.zip",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/13922604000137/compras/2026/129/arquivos/1",
+     "fecha": "2026-12-15"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-15T18:59:04",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-16"
+  },
+  {
+   "id": "br-pncp-45781184000102-1-000645-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:45781184000102-1-000645/2026",
+    "proc:45781184000102:3001099/2026",
+    "pncp:45781184000102-1-000646/2026"
+   ],
+   "titulo": "REGISTRO DE PREÇOS PARA FUTURAS E EVENTUAIS AQUISIÇÕES DE MEDICAMENTOS PARA A FARMÁCIA HOSPITALAR.",
+   "comprador": "PREFEITURA MUNICIPAL DE NOVA ODESSA",
+   "organismo": "MUNICIPIO DE NOVA ODESSA",
+   "lugar": "Nova Odessa - SP",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-16",
+   "fechaApertura": "2026-12-16T14:00",
+   "fechaCierre": "2027-01-18T08:29",
+   "montoEstimado": 2192123.62,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/45781184000102/2026/645",
+   "renglonesTotal": 294,
+   "renglones": [
+    {
+     "numero": "Item 79",
+     "descripcion": "ENOXAPARINA SÓDICA 20MG/0,2ML SOLUÇÃO INJETÁVEL COM INDICAÇÃO EM BULA PARA: tratamento da trombose venosa profunda já estabelecida com ou sem embolismo pulmonar; profilaxia do tromboembolismo venoso e recidivas, associados à cirurgia ortopédica ou à cirurgia geral; profilaxia do tromboembolismo venoso e recidivas em pacientes acamados, devido a doenças agudas incluindo Insuficiência cardíaca, insu",
+     "especialidad": "soporte",
+     "cantidad": 60,
+     "unidad": "SERINGA",
+     "valorUnitarioEstimado": 13.5,
+     "valorTotalEstimado": 810,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 80",
+     "descripcion": "ENOXAPARINA SÓDICA 60MG/0,6ML SOLUÇÃO INJETÁVEL COM INDICAÇÃO EM BULA PARA: tratamento da trombose venosa profunda já estabelecida com ou sem embolismo pulmonar; profilaxia do tromboembolismo venoso e recidivas, associados à cirurgia ortopédica ou à cirurgia geral; profilaxia do tromboembolismo venoso e recidivas em pacientes acamados, devido a doenças agudas incluindo Insuficiência cardíaca, insu",
+     "especialidad": "soporte",
+     "cantidad": 1650,
+     "unidad": "SERINGA",
+     "valorUnitarioEstimado": 18,
+     "valorTotalEstimado": 29700,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 233",
+     "descripcion": "ENOXAPARINA 80 MG/0,8 ML COM INDICAÇÃO EM BULA PARA: tratamento da trombose venosa profunda já estabelecida com ou sem embolismo pulmonar; profilaxia do tromboembolismo venoso e recidivas, associados à cirurgia ortopédica ou à cirurgia geral; profilaxia do tromboembolismo venoso e recidivas em pacientes acamados, devido a doenças agudas incluindo Insuficiência cardíaca, insuficiência respiratória,",
+     "especialidad": "soporte",
+     "cantidad": 270,
+     "unidad": "SERINGA",
+     "valorUnitarioEstimado": 24.115,
+     "valorTotalEstimado": 6511.05,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 241",
+     "descripcion": "ENOXAPARINA 40 MG 0,4ML - SERINGA COM INDICAÇÃO EM BULA PARA: tratamento da trombose venosa profunda já estabelecida com ou sem embolismo pulmonar; profilaxia do tromboembolismo venoso e recidivas, associados à cirurgia ortopédica ou à cirurgia geral; profilaxia do tromboembolismo venoso e recidivas em pacientes acamados, devido a doenças agudas incluindo Insuficiência cardíaca, insuficiência resp",
+     "especialidad": "soporte",
+     "cantidad": 4040,
+     "unidad": "SERINGA",
+     "valorUnitarioEstimado": 13.7,
+     "valorTotalEstimado": 55348,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Edital Medicamentos Farmacia Hospitalar",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/45781184000102/compras/2026/645/arquivos/1",
+     "fecha": "2026-12-16"
+    },
+    {
+     "titulo": "Edital_Medicamentos_1",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/45781184000102/compras/2026/646/arquivos/1",
+     "fecha": "2026-12-16"
+    },
+    {
+     "titulo": "Esclarecimento_65817900000171",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/45781184000102/compras/2026/646/arquivos/2",
+     "fecha": "2026-12-16"
+    },
+    {
+     "titulo": "Esclarecimento_05782733000300",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/45781184000102/compras/2026/646/arquivos/3",
+     "fecha": "2026-12-16"
+    },
+    {
+     "titulo": "Esclarecimento_05782733000300_3",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/45781184000102/compras/2026/646/arquivos/4",
+     "fecha": "2026-12-16"
+    },
+    {
+     "titulo": "Esclarecimento_05782733000300_4",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/45781184000102/compras/2026/646/arquivos/5",
+     "fecha": "2026-12-16"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-16T08:16:45",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-16",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-16"
+  },
+  {
+   "id": "br-pncp-08161234000122-1-000101-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:08161234000122-1-000101/2026",
+    "proc:08161234000122:144411"
+   ],
+   "titulo": "Aquisição de equipamentos e materiais permanentes destinados à estruturação e qualificação dos serviços assistenciais, administrativos e de apoio da Unidade Mista de Saúde Dr. Juca, no município de Arez/RN, conforme Proposta FNS nº 11802520000125007, custeada com recursos de Emenda Parlamentar nº 71210010.",
+   "comprador": "Prefeitura",
+   "organismo": "MUNICIPIO DE ARES",
+   "lugar": "Arês - RN",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-16",
+   "fechaApertura": "2026-09-03T09:30",
+   "fechaCierre": "2026-09-17T09:30",
+   "montoEstimado": 285319,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/08161234000122/2026/101",
+   "renglonesTotal": 57,
+   "renglones": [
+    {
+     "numero": "Item 7",
+     "descripcion": "Bomba de infusão universal. Compatível com equipos padrão de qualquer marca; para uso adulto e pediátrico; portátil, leve e compacto; tela de LCD de alta definição, para ajuste de configurações; interface intuitiva em português; LEDs indicadores de funcionamento; bloqueio de segurança de teclado; configuração de modo de trabalho gotas/ min ou ml/ H; sensor de gotas, pressão e bolhas de ar; remoção",
+     "especialidad": "oclusor",
+     "cantidad": 1,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 12924,
+     "valorTotalEstimado": 12924,
+     "estado": "Homologado",
+     "adjudicado": {
+      "proveedor": "STARMEDICAL IMPORTACAO E EXPORTACAO DE PRODUTOS HOSPITALARES LTDA",
+      "valorUnitario": 1991.43,
+      "valorTotal": 1991.43,
+      "fecha": "2026-12-10"
+     }
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "TERMO+DE+HOMOLOGA%c3%87%c3%83O+-+PE+18",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08161234000122/compras/2026/101/arquivos/1",
+     "fecha": "2026-12-16"
+    }
+   ],
+   "ganadores": [
+    "STARMEDICAL IMPORTACAO E EXPORTACAO DE PRODUTOS HOSPITALARES LTDA"
+   ],
+   "etapa": "adjudicacion",
+   "actualizacionFuente": "2026-12-16T10:13:12",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-16"
+  },
+  {
+   "id": "br-pncp-27174168000170-1-000235-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:27174168000170-1-000235/2026",
+    "proc:27174168000170:001836/2026"
+   ],
+   "titulo": "[Portal de Compras Públicas] - 1 â OBJETO1.1 O objeto da presente contratacao e a aquisicao de equipamentos e materiais hospitalares, assistenciais e administrativos, a serem fornecidos, entregues e instalados na nova Unidade de Pronto Atendimento (UPA 24h) do Municipio de Itapemirim/ES, mediante celebracao de contratos de fornecimento especificos baseados em Ata de Registro de Precos, com vigencia de 12 (doze) meses, prorrogavel por igual periodo.1.2 Os bens a serem adquiridos sao 110 (cento e ",
+   "comprador": "Prefeitura Municipal de Itapemirim",
+   "organismo": "MUNICIPIO DE ITAPEMIRIM",
+   "lugar": "Itapemirim - ES",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-16",
+   "fechaApertura": "2026-12-18T08:00",
+   "fechaCierre": "2027-01-05T08:00",
+   "montoEstimado": 803981.12,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/27174168000170/2026/235",
+   "renglonesTotal": 99,
+   "renglones": [
+    {
+     "numero": "Item 13",
+     "descripcion": "BOMBA DE INFUSAO VOLUMETRICA BOMBA DE INFUSAO VOLUMETRICA PARA USO DE EQUIPO UNIVERSAL, COM SISTEMA DE PRO- PULSAO PERISTALTICO LINEAR (DEDILHAMENTO), DE FACIL OPERACAO, COM ALCA PARA TRANSPORTE E PESO INFE- RIOR A 2,5 KG; COMANDOS SIMPLES E TODAS AS INFORMA- COES EM PORTUGUES; PROJETADA PARA USO EM INFUSAO DE SOLUCOES POR VIA ENTERAL E PARENTERAL, COM CON- TROLE ELETRONICO PROGRAMAVEL; DEVE UTILI",
+     "especialidad": "oclusor",
+     "cantidad": 4,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 3479.56,
+     "valorTotalEstimado": 13918.24,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 28",
+     "descripcion": "CARDIOVERSOR BIFASICO CARDIOVERSOR BIFASICO ATE 360 JOULES, LEVE EM TORNO DE 6,50KG (COM BATERIA E PAS), PEQUENO E COMPACTO, COM ALCA PROJETADA PARA TRANSPORTE.  TROCA RAPIDA E FACIL DE BATERIAS, SEM ABRIR O APARELHO, TELA LCD TFT COLORIDA, DIMENSOES APROXIMADAS DE 8 EM POSICAO VERTICAL PARA FACIL VISUALIZACAO A DISTANCIA, COM PERFEITA E AMPLA VISUALIZACAO DE TODAS AS INFORMACOES E GRAFICOS PADRAO",
+     "especialidad": "marcapasos",
+     "cantidad": 2,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 24560.7,
+     "valorTotalEstimado": 49121.4,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 86",
+     "descripcion": "ELETROCARDIOGRAFO PORTATIL ELETROCARDIOGRAFO DIGITAL COM AQUISICAO SIMULTANEA DE 12 DERIVACOES, INDICADO PARA PACIENTES ADULTO E PEDIATRICO, PARA USO EM LEITO E EMERGENCIA. EQUIPAMENTO COM ALCA INTEGRADA PARA TRANSPORTE. IMPRESSORA TERMICA INTEGRADA DE ALTA RESOLUCAO, FORMATO A4, PARA PAPEL TERMO REATIVO TIPO SANFONADO (Z-FOLD), COM IMPRESSAO EM MULTIPLOS FORMATOS (INCLUINDO 12 CANAIS SIMULTANEOS)",
+     "especialidad": "marcapasos",
+     "cantidad": 2,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 2866.63,
+     "valorTotalEstimado": 5733.26,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "EDITAL_PE_023-2026_REEDITADO_ASSINADO.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/27174168000170/compras/2026/235/arquivos/1",
+     "fecha": "2026-12-16"
+    },
+    {
+     "titulo": "EDITAL_PE_023-2026_REEDITADO_ASS..pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/27174168000170/compras/2026/235/arquivos/2",
+     "fecha": "2026-12-16"
+    },
+    {
+     "titulo": "PUBLICA__O_MUNICIPAL_REEDITADO.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/27174168000170/compras/2026/235/arquivos/3",
+     "fecha": "2026-12-16"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-16T15:04:11",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-16"
+  },
+  {
+   "id": "br-pncp-47018676000176-1-000501-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:47018676000176-1-000501/2026",
+    "proc:47018676000176:HMMG.2026.00005254-16"
+   ],
+   "titulo": "HMMG.2026.00005254-16 - Aquisição emergencial de material não padrão para o setor de Endoscopia (prótese tipo stent esofágico parcialmente recoberto com shim), para paciente internado.",
+   "comprador": "REDE MUNICIPAL DR. MARIO GATTI DE URGENCIA, EMERG E HOSPITAL",
+   "organismo": "REDE MUNICIPAL DR. MARIO GATTI DE URGENCIA, EMERGENCIA E HOSPITALAR",
+   "lugar": "Campinas - SP",
+   "modalidad": "Dispensa",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-15",
+   "fechaApertura": null,
+   "fechaCierre": null,
+   "montoEstimado": 8990,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/47018676000176/2026/501",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Item 1",
+     "descripcion": "Prótese tipo stent esofágico parcialmente recoberto com shim, válvula anti-refluxo, diâmetro 22mm, comprimento 120mm",
+     "especialidad": "stent",
+     "cantidad": 1,
+     "unidad": "UN",
+     "valorUnitarioEstimado": 8990,
+     "valorTotalEstimado": 8990,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "TERMODEREFER%C3%8ANCIA01",
+     "tipo": "Ato que autoriza a Contratação Direta",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/47018676000176/compras/2026/501/arquivos/1",
+     "fecha": "2026-12-15"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-15T07:47:57",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-16"
+  },
+  {
+   "id": "br-pncp-24082016000159-1-000810-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:24082016000159-1-000810/2026",
+    "proc:24082016000159:144.00015034/2026-48"
+   ],
+   "titulo": "Aquisição de EQUIPO PARA ARTROSCOPIA E PONTEIRA DE RADIOFREQUÊNCIA",
+   "comprador": "ESP-HOSP. CLIN FAC. MED. MARILIA - HC FAMEMA",
+   "organismo": "HOSPITAL DAS CLINICAS DA FACULDADE DE MEDICINA DE MARILIA - HCFAMEMA",
+   "lugar": "Marília - SP",
+   "modalidad": "Dispensa",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-15",
+   "fechaApertura": null,
+   "fechaCierre": null,
+   "montoEstimado": 1351.33,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/24082016000159/2026/810",
+   "renglonesTotal": 2,
+   "renglones": [
+    {
+     "numero": "Item 2",
+     "descripcion": "Caneta Uso Médico aplicação: ablação, tipo*: monopolar, componentes: c/ cabo fixo, compatibilidade: c/ conectores, compatível gerador radiofrequência, esterilidade: estéril, descartável, embalagem: embalagem individual",
+     "especialidad": "electrofisiologia",
+     "cantidad": 1,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 898.3333,
+     "valorTotalEstimado": 898.3333,
+     "estado": "Homologado",
+     "adjudicado": {
+      "proveedor": "GEMMINI GESTORA DE EQUIPAMENTOS, MATERIAIS, MEDICAMENTOS E IMPLANTES NACIONAIS E",
+      "valorUnitario": 597,
+      "valorTotal": 597,
+      "fecha": "2026-12-15"
+     }
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Ato que autoriza a contratacao Direta.pdf",
+     "tipo": "Ato que autoriza a Contratação Direta",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/24082016000159/compras/2026/810/arquivos/1",
+     "fecha": "2026-12-15"
+    }
+   ],
+   "ganadores": [
+    "GEMMINI GESTORA DE EQUIPAMENTOS, MATERIAIS, MEDICAMENTOS E IMPLANTES NACIONAIS E"
+   ],
+   "etapa": "adjudicacion",
+   "actualizacionFuente": "2026-12-15T09:03:36",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-16"
+  },
+  {
+   "id": "br-pncp-06158455000116-1-000155-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:06158455000116-1-000155/2026",
+    "proc:06158455000116:02.19.00.0144/2026"
+   ],
+   "titulo": "Contratação de empresa especializada em locação de equipamentos hospitalares, para composição do bloco cirúrgico do Hospital Municipal de Imperatriz – HMI/HMII, incluindo manutenção preventiva e corretiva nos equipamentos, nas dependências do Hospital Municipal de Imperatriz e Hospital Municipal Infantil de Imperatriz.",
+   "comprador": "Secretaria Municipal de Saúde",
+   "organismo": "MUNICIPIO DE IMPERATRIZ",
+   "lugar": "Imperatriz - MA",
+   "modalidad": "Dispensa",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-15",
+   "fechaApertura": null,
+   "fechaCierre": null,
+   "montoEstimado": 199500,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/06158455000116/2026/155",
+   "renglonesTotal": 6,
+   "renglones": [
+    {
+     "numero": "Item 6",
+     "descripcion": "Cardioversor/Desfibrilador",
+     "especialidad": "cdi",
+     "cantidad": 6,
+     "unidad": "UND",
+     "valorUnitarioEstimado": 3500,
+     "valorTotalEstimado": 21000,
+     "estado": "Homologado",
+     "adjudicado": {
+      "proveedor": "DUARTE LIFE MEDICAL LTDA",
+      "valorUnitario": 21000,
+      "valorTotal": 252000,
+      "fecha": "2026-01-30"
+     }
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "AUTORIZACAO PARA CONTRATACAO DIRETA",
+     "tipo": "Ato que autoriza a Contratação Direta",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/06158455000116/compras/2026/155/arquivos/1",
+     "fecha": "2026-12-15"
+    }
+   ],
+   "ganadores": [
+    "DUARTE LIFE MEDICAL LTDA"
+   ],
+   "etapa": "adjudicacion",
+   "actualizacionFuente": "2026-12-15T09:04:40",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-16"
+  },
+  {
+   "id": "br-pncp-46854998000192-1-000801-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:46854998000192-1-000801/2026",
+    "proc:46854998000192:6210.2026/0012504-9"
+   ],
+   "titulo": "Prótese aórtica biológica com tratamento anticalcificação",
+   "comprador": "PMSP - HOSPITAL DO SERVIDOR PÚBLICO MUNICIPAL",
+   "organismo": "HOSPITAL DO SERVIDOR PUBLICO MUNICIPAL",
+   "lugar": "São Paulo - SP",
+   "modalidad": "Dispensa",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-15",
+   "fechaApertura": null,
+   "fechaCierre": null,
+   "montoEstimado": 8500,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/46854998000192/2026/801",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Item 1",
+     "descripcion": "Prótese Valvular Cardíaca Biológica compatibilidade c/ ressonância magnética: sim, até 3,0 t, com limite de tempo de exposição, esterilidade: estéril, uso único, material dos folhetos: tecido bovino / porcino, material estrutura: polímero, modelo: com anel, possibilidade viv (valve in valve): sim, procedimento para implante: cirurgia mis - miniesternotomia / minitoracotomia, quantidade de folhetos",
+     "especialidad": "valvula_quirurgica",
+     "cantidad": 1,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 8500,
+     "valorTotalEstimado": 8500,
+     "estado": "Homologado",
+     "adjudicado": {
+      "proveedor": "MP COMERCIO DE PRODUTOS MEDICOS LTDA",
+      "valorUnitario": 8500,
+      "valorTotal": 8500,
+      "fecha": "2026-12-15"
+     }
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Protese valvula biologica 1512 despacho.pdf",
+     "tipo": "Ato que autoriza a Contratação Direta",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46854998000192/compras/2026/801/arquivos/1",
+     "fecha": "2026-12-15"
+    },
+    {
+     "titulo": "Protese valvula biologica 1512.pdf",
+     "tipo": "Aviso de Contratação Direta",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46854998000192/compras/2026/801/arquivos/2",
+     "fecha": "2026-12-15"
+    }
+   ],
+   "ganadores": [
+    "MP COMERCIO DE PRODUTOS MEDICOS LTDA"
+   ],
+   "etapa": "adjudicacion",
+   "actualizacionFuente": "2026-12-15T10:40:06",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-16"
+  },
+  {
+   "id": "br-pncp-33663683000116-1-000728-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:33663683000116-1-000728/2026",
+    "proc:33663683000116:23079.254754/2026-17"
+   ],
+   "titulo": "Materiais e insumos do setor de eletroneuromiografia.",
+   "comprador": "INSTITUTO DE NEUROL. DEOLINDO COUTO DA UFRJ",
+   "organismo": "UNIVERSIDADE FEDERAL DO RIO DE JANEIRO",
+   "lugar": "Rio de Janeiro - RJ",
+   "modalidad": "Dispensa",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-15",
+   "fechaApertura": null,
+   "fechaCierre": null,
+   "montoEstimado": 13905.81,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/33663683000116/2026/728",
+   "renglonesTotal": 14,
+   "renglones": [
+    {
+     "numero": "Item 13",
+     "descripcion": "Cabo aplicação: p/ \teletrofisiologia, compatibilidade: c/ compatibilidade específica, tipo: intermediário coaxial, 2 vias, tipo uso: reusável",
+     "especialidad": "electrofisiologia",
+     "cantidad": 1,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 477.54,
+     "valorTotalEstimado": 477.54,
+     "estado": "Homologado",
+     "adjudicado": {
+      "proveedor": "AS2 COMERCIO IMPORTACAO E EXPORTACAO LTDA",
+      "valorUnitario": 395.07,
+      "valorTotal": 395.07,
+      "fecha": "2026-12-14"
+     }
+    },
+    {
+     "numero": "Item 14",
+     "descripcion": "Cabo aplicação: p/ \teletrofisiologia, compatibilidade: c/ compatibilidade específica, tipo: intermediário coaxial, 3 vias, tipo uso: reusável",
+     "especialidad": "electrofisiologia",
+     "cantidad": 1,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 1048.94,
+     "valorTotalEstimado": 1048.94,
+     "estado": "Homologado",
+     "adjudicado": {
+      "proveedor": "AS2 COMERCIO IMPORTACAO E EXPORTACAO LTDA",
+      "valorUnitario": 1002.87,
+      "valorTotal": 1002.87,
+      "fecha": "2026-12-14"
+     }
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "ATO_DE_AUTORIZACAO_DISPENSA_ELETRONEUROMIOGRAFIA_29_assinado.pdf",
+     "tipo": "Ato que autoriza a Contratação Direta",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/33663683000116/compras/2026/728/arquivos/1",
+     "fecha": "2026-12-15"
+    },
+    {
+     "titulo": "TR_-_ENM_40-2026_para_assinar_%282%29_assinado.pdf",
+     "tipo": "Termo de Referência",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/33663683000116/compras/2026/728/arquivos/2",
+     "fecha": "2026-12-15"
+    }
+   ],
+   "ganadores": [
+    "AS2 COMERCIO IMPORTACAO E EXPORTACAO LTDA"
+   ],
+   "etapa": "adjudicacion",
+   "actualizacionFuente": "2026-12-15T11:20:32",
    "historial": [
     {
      "fecha": "2026-12-16",
