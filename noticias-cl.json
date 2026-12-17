@@ -1079,6 +1079,75 @@
      "accion": "Suppliers of endoprostheses, osteosynthesis and trauma fixation devices should check whether they are among the 36 awarded suppliers and review the 268-product catalog enabled on the Mercado Público electronic store (framework agreement 2239-15-LR25) to take part in purchase orders from hospitals nationwide."
     }
    }
+  },
+  {
+   "id": "cl-chilecompra-convenio-marco-insumos-dispositivos-dic2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "dispositivos",
+   "fecha": "2026-12-10",
+   "ambito": "Nacional",
+   "organismo": "Direccion ChileCompra (Ministerio de Hacienda)",
+   "titulo": "ChileCompra licita el nuevo Convenio Marco de Insumos y Dispositivos Medicos, que amplia de 113 a mas de 400 tipos de productos",
+   "resumen": "ChileCompra publico el 3 de diciembre de 2026 la licitacion 2239-8-LR26 para renovar el Convenio Marco de Insumos y Dispositivos Medicos (reemplaza al convenio 2239-21-LR23), ampliando la cobertura de 113 a mas de 400 tipos de productos para hospitales y servicios de salud del pais. El cierre de ofertas es el 26 de enero de 2027 a las 15:15 horas, con apertura tecnica el mismo dia a las 15:30. El convenio excluye protesis y endoprotesis (stents, valvulas), que se siguen comprando por el Convenio Marco de Endoprotesis (2239-15-LR25).",
+   "accion": "Proveedores de insumos y dispositivos medicos generales: revisar las bases en Mercado Publico y ofertar antes del 26 de enero de 2027. Proveedores de endoprotesis/stents/valvulas deben seguir el convenio 2239-15-LR25 por separado.",
+   "fuente": {
+    "nombre": "ChileCompra",
+    "url": "https://www.chilecompra.gob.cl/2026/12/oferta-en-la-licitacion-para-el-nuevo-convenio-marco-de-insumos-y-dispositivos-medicos/"
+   },
+   "licitaciones": [
+    {
+     "numero": "2239-8-LR26",
+     "objeto": "Convenio Marco de Insumos y Dispositivos Medicos (renovacion, de 113 a mas de 400 tipos de productos)",
+     "apertura": "2027-01-26",
+     "hora": "15:30",
+     "rubro": "dispositivos",
+     "lugar": "Mercado Publico (ChileCompra)",
+     "trad": {
+      "en": {
+       "objeto": "Framework Agreement for Medical Supplies and Devices (renewal, expanding from 113 to over 400 product types)"
+      }
+     }
+    }
+   ],
+   "etapa": "publicada, recepcion de ofertas abierta hasta 26/01/2027",
+   "claves": [
+    "convenio marco",
+    "insumos medicos",
+    "dispositivos medicos",
+    "excluye endoprotesis/stents/valvulas"
+   ],
+   "renglones_total": 1,
+   "trad": {
+    "en": {
+     "titulo": "ChileCompra tenders new Medical Supplies and Devices Framework Agreement, expanding from 113 to over 400 product types",
+     "resumen": "ChileCompra published tender 2239-8-LR26 on December 3, 2026 to renew the Medical Supplies and Devices Framework Agreement (replacing agreement 2239-21-LR23), expanding coverage from 113 to over 400 product types for the country's hospitals and health services. Bids close January 26, 2027 at 15:15, with technical opening the same day at 15:30. The agreement excludes prostheses and stent-grafts (stents, valves), which remain under the separate Endoprostheses Framework Agreement (2239-15-LR25).",
+     "accion": "General medical supply and device suppliers: review the terms on Mercado Publico and bid before January 26, 2027. Stent-graft/stent/valve suppliers should follow agreement 2239-15-LR25 separately."
+    }
+   }
+  },
+  {
+   "id": "cl-mop-entrega-hospital-salvador-geriatria-dic2026",
+   "nivel": "verde",
+   "tipo": "otro",
+   "rubro": "otros",
+   "fecha": "2026-12-15",
+   "ambito": "Region Metropolitana (Santiago)",
+   "organismo": "Ministerio de Salud / MOP (concesion Hospital del Salvador)",
+   "titulo": "El MOP hace entrega formal al Minsal de las nuevas instalaciones del Hospital del Salvador y el Instituto Nacional de Geriatria",
+   "resumen": "El 15 de diciembre de 2026 el Ministerio de Obras Publicas (MOP) entrego formalmente al Ministerio de Salud las llaves de las nuevas instalaciones del Hospital del Salvador y el Instituto Nacional de Geriatria, dando por terminada la construccion e iniciando la etapa de habilitacion. El complejo (concesion de aproximadamente US$400 millones) suma 641 camas en 172.500 m2: el Hospital del Salvador tendra 360 camas de adultos, 44 de pensionado, 71 de UPC, 30 agudos y 24 de psiquiatria en 26 pabellones, mas resonancia magnetica y dialisis; el Instituto de Geriatria sumara 100 camas de adultos y 12 de pensionado. La apertura al publico sigue prevista para el primer o segundo trimestre de 2027. Participaron la ministra de Salud Ximena Aguilera, el ministro de Obras Publicas Jessica Lopez, los subsecretarios Nicolas Balmaceda (MOP) y Julio Montt (Redes Asistenciales), y la directora general de Concesiones Lorena Herrera.",
+   "accion": "Proveedores de equipamiento medico y servicios para el nuevo Hospital del Salvador: con la entrega de obra civil completada, se espera que avancen en los proximos meses las licitaciones de equipamiento y puesta en marcha antes de la apertura prevista para 2027.",
+   "fuente": {
+    "nombre": "Minsal.cl",
+    "url": "https://www.minsal.cl/ministerio-de-salud-recibe-del-mop-las-nuevas-instalaciones-del-hospital-del-salvador-y-el-instituto-nacional-de-geriatria/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "MOP formally hands over the new Hospital del Salvador and National Geriatrics Institute facilities to Minsal",
+     "resumen": "On December 15, 2026, Chile's Ministry of Public Works (MOP) formally handed over the keys of the new Hospital del Salvador and National Geriatrics Institute facilities to the Ministry of Health, completing construction and starting the commissioning phase. The complex (a roughly US$400 million concession) totals 641 beds across 172,500 m2: Hospital del Salvador will have 360 adult beds, 44 pensioner beds, 71 critical-care beds, 30 acute beds and 24 psychiatry beds across 26 operating rooms, plus MRI and dialysis services; the Geriatrics Institute adds 100 adult beds and 12 pensioner beds. Public opening remains scheduled for Q1-Q2 2027. Health Minister Ximena Aguilera, Public Works Minister Jessica Lopez, undersecretaries Nicolas Balmaceda (MOP) and Julio Montt (Care Networks), and concessions director Lorena Herrera took part.",
+     "accion": "Medical equipment and service suppliers for the new Hospital del Salvador: with civil works now delivered, equipment tenders and commissioning are expected to advance over the coming months ahead of the 2027 opening."
+    }
+   }
   }
  ]
 }
