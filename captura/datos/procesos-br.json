@@ -294,6 +294,181 @@
    "actualizado": "2026-12-17"
   },
   {
+   "id": "br-pncp-36507127000149-1-000252-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:36507127000149-1-000252/2026",
+    "proc:36507127000149:00001165/2026"
+   ],
+   "titulo": "AQUISIÇÃO DE EQUIPAMENTOS E MATERIAL PERMANENTE PARA ATENDER A UNIDADE DE ATENÇÃO ESPECIALIZADA EM SAÚDE (UPA)",
+   "comprador": "Fundo Municipal de Saúde de Barra Mansa",
+   "organismo": "FUNDO MUNICIPAL DE SAUDE",
+   "lugar": "Barra Mansa - RJ",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-17",
+   "fechaApertura": "2026-09-30T09:00",
+   "fechaCierre": "2026-09-30T09:01",
+   "montoEstimado": 1228479.99,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/36507127000149/2026/252",
+   "renglonesTotal": 109,
+   "renglones": [
+    {
+     "numero": "Item 32",
+     "descripcion": "CARDIODESFIBRILADOR C/ MARCA PASSO E MONITOR DE ELETROCARDIOGMA.",
+     "especialidad": "cdi",
+     "cantidad": 2,
+     "unidad": "UNIDADE",
+     "valorUnitarioEstimado": 24205.39,
+     "valorTotalEstimado": 48410.78,
+     "estado": "Homologado",
+     "adjudicado": {
+      "proveedor": "STARMEDICAL IMPORTACAO E EXPORTACAO DE PRODUTOS HOSPITALARES LTDA",
+      "valorUnitario": 18500,
+      "valorTotal": 37000,
+      "fecha": "2026-12-10"
+     }
+    },
+    {
+     "numero": "Item 74",
+     "descripcion": "MARCAPASSO CARDÍACO EXTERNO",
+     "especialidad": "marcapasos",
+     "cantidad": 1,
+     "unidad": "UNIDADE",
+     "valorUnitarioEstimado": 13209.75,
+     "valorTotalEstimado": 13209.75,
+     "estado": "Homologado",
+     "adjudicado": {
+      "proveedor": "FLORESCE MERCANTIL LTDA",
+      "valorUnitario": 13000,
+      "valorTotal": 13000,
+      "fecha": "2026-12-10"
+     }
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Edital",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/36507127000149/compras/2026/252/arquivos/1",
+     "fecha": "2026-12-17"
+    }
+   ],
+   "ganadores": [
+    "STARMEDICAL IMPORTACAO E EXPORTACAO DE PRODUTOS HOSPITALARES LTDA",
+    "FLORESCE MERCANTIL LTDA"
+   ],
+   "etapa": "adjudicacion",
+   "actualizacionFuente": "2026-12-17T10:26:30",
+   "historial": [
+    {
+     "fecha": "2026-12-17",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-17",
+   "actualizado": "2026-12-17"
+  },
+  {
+   "id": "br-pncp-82951351000142-1-000829-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:82951351000142-1-000829/2026",
+    "proc:82951351000142:30193"
+   ],
+   "titulo": "Registro de preços para futura e eventual aquisição de Órteses, Próteses e Materiais Especiais (OPME), em regime de consignação, com cedência de materiais/equipamentos em comodato para a Secretaria de Estado da Saúde.",
+   "comprador": "Diretoria de Gestão de Licitações e Contratos",
+   "organismo": "SECRETARIA DE ESTADO DA ADMINISTRACAO",
+   "lugar": "Florianópolis - SC",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-17",
+   "fechaApertura": "2026-12-17T14:00",
+   "fechaCierre": "2027-01-20T13:15",
+   "montoEstimado": 1012830.99,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/82951351000142/2026/829",
+   "renglonesTotal": 5,
+   "renglones": [
+    {
+     "numero": "Item 1",
+     "descripcion": "ESPECIALIDADE. CIRURGIA CARDIOVASCULAR ESPECIALIDADE. CIRURGIA CARDIOVASCULAR - ELETRODO ENDOCARDICO DEFINITIVO BIPOLAR (L07)",
+     "especialidad": "marcapasos",
+     "cantidad": 15,
+     "unidad": "Peça                          ",
+     "valorUnitarioEstimado": 1030.53,
+     "valorTotalEstimado": 15457.95,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 2",
+     "descripcion": "ESPECIALIDADE. CIRURGIA CARDIOVASCULAR ESPECIALIDADE. CIRURGIA CARDIOVASCULAR - ELETRODO ENDOCARDICO DEFINITIVO BIPOLAR FIXACAO ATIVA (L07)",
+     "especialidad": "marcapasos",
+     "cantidad": 15,
+     "unidad": "Peça                          ",
+     "valorUnitarioEstimado": 1030.53,
+     "valorTotalEstimado": 15457.95,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 3",
+     "descripcion": "ESPECIALIDADE. CIRURGIA CARDIOVASCULAR ESPECIALIDADE. CIRURGIA CARDIOVASCULAR - MARCAPASSO MULTI-S¥TIO 4 POLARIDADES (L07)",
+     "especialidad": "marcapasos",
+     "cantidad": 48,
+     "unidad": "Peça                          ",
+     "valorUnitarioEstimado": 11193.95,
+     "valorTotalEstimado": 537309.6,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Edital 0852 2026 e TR 2 assinado.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/82951351000142/compras/2026/829/arquivos/1",
+     "fecha": "2026-12-17"
+    },
+    {
+     "titulo": "TR.pdf",
+     "tipo": "Termo de Referência",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/82951351000142/compras/2026/829/arquivos/2",
+     "fecha": "2026-12-17"
+    },
+    {
+     "titulo": "ETP.pdf",
+     "tipo": "Estudo Técnico Preliminar",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/82951351000142/compras/2026/829/arquivos/3",
+     "fecha": "2026-12-17"
+    },
+    {
+     "titulo": "MINUTA ARP.pdf",
+     "tipo": "Minuta do Contrato",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/82951351000142/compras/2026/829/arquivos/4",
+     "fecha": "2026-12-17"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-17T08:50:47",
+   "historial": [
+    {
+     "fecha": "2026-12-17",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-17",
+   "actualizado": "2026-12-17"
+  },
+  {
    "id": "br-pncp-15126437000305-1-005125-2026",
    "pais": "br",
    "fuentes": [

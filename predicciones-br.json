@@ -770,6 +770,47 @@
    "fuente": "Radar · adjudicaciones"
   },
   {
+   "id": "pred-auto-br-pncp-36507127000149-1-000252-2026-starmedical-importacao-e-exportacao-de-p",
+   "pais": "br",
+   "comprador": "Fundo Municipal de Saúde de Barra Mansa",
+   "lugar": "Barra Mansa - RJ",
+   "productoId": "cardiovascular",
+   "producto": "AQUISIÇÃO DE EQUIPAMENTOS E MATERIAL PERMANENTE PARA ATENDER A UNIDADE DE ATENÇÃO ESPECIALIZADA EM SAÚDE (UPA)",
+   "producto_en": "AQUISIÇÃO DE EQUIPAMENTOS E MATERIAL PERMANENTE PARA ATENDER A UNIDADE DE ATENÇÃO ESPECIALIZADA EM SAÚDE (UPA)",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-11",
+   "hasta": "2028-02-08",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-12-10",
+    "proveedor": "STARMEDICAL IMPORTACAO E EXPORTACAO DE PRODUTOS HOSPITALARES LTDA",
+    "monto": 37000,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "AQUISIÇÃO DE EQUIPAMENTOS E MATERIAL PERMANENTE PARA ATENDER A UNIDADE DE ATENÇÃO ESPECIALIZADA EM SAÚDE (UPA)",
+    "ref": "Pregão - Eletrônico (PNCP 36507127000149-1-000252/2026)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-12-10",
+     "proveedor": "STARMEDICAL IMPORTACAO E EXPORTACAO DE PRODUTOS HOSPITALARES LTDA",
+     "monto": 37000
+    },
+    {
+     "fecha": "2026-12-10",
+     "proveedor": "FLORESCE MERCANTIL LTDA",
+     "monto": 13000
+    }
+   ],
+   "url": "https://pncp.gov.br/app/editais/36507127000149/2026/252",
+   "adjudicacionId": "br-pncp-36507127000149-1-000252-2026-starmedical-importacao-e-exportacao-de-p",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
    "id": "pred-auto-br-pncp-33663683000116-1-000728-2026-as2-comercio-importacao-e-exportacao-ltd",
    "pais": "br",
    "comprador": "INSTITUTO DE NEUROL. DEOLINDO COUTO DA UFRJ",

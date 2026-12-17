@@ -254,6 +254,80 @@
    }
   },
   {
+   "id": "br-pncp-36507127000149-1-000252-2026-starmedical-importacao-e-exportacao-de-p",
+   "fecha": "2026-12-10",
+   "ambito": "Barra Mansa - RJ",
+   "organismo": "Fundo Municipal de Saúde de Barra Mansa",
+   "procedimiento": "Pregão - Eletrônico (PNCP 36507127000149-1-000252/2026)",
+   "objeto": "AQUISIÇÃO DE EQUIPAMENTOS E MATERIAL PERMANENTE PARA ATENDER A UNIDADE DE ATENÇÃO ESPECIALIZADA EM SAÚDE (UPA)",
+   "rubro": "cardiovascular",
+   "proveedor": "STARMEDICAL IMPORTACAO E EXPORTACAO DE PRODUTOS HOSPITALARES LTDA",
+   "monto": 37000,
+   "moneda": "BRL",
+   "detalle": "Item 32: 2 x R$ 18.500,00 = R$ 37.000,00 (CARDIODESFIBRILADOR C/ MARCA PASSO E MONITOR DE ELETROCARDIOGMA.)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "CARDIODESFIBRILADOR C/ MARCA PASSO E MONITOR DE ELETROCARDIOGMA.",
+     "precio": 18500,
+     "cantidad": 2,
+     "trad": {
+      "en": {
+       "item": "CARDIODESFIBRILADOR C/ MARCA PASSO E MONITOR DE ELETROCARDIOGMA."
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/36507127000149/2026/252"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "AQUISIÇÃO DE EQUIPAMENTOS E MATERIAL PERMANENTE PARA ATENDER A UNIDADE DE ATENÇÃO ESPECIALIZADA EM SAÚDE (UPA)",
+     "detalle": "Item 32: 2 x R$ 18.500,00 = R$ 37.000,00 (CARDIODESFIBRILADOR C/ MARCA PASSO E MONITOR DE ELETROCARDIOGMA.)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-36507127000149-1-000252-2026-floresce-mercantil-ltda",
+   "fecha": "2026-12-10",
+   "ambito": "Barra Mansa - RJ",
+   "organismo": "Fundo Municipal de Saúde de Barra Mansa",
+   "procedimiento": "Pregão - Eletrônico (PNCP 36507127000149-1-000252/2026)",
+   "objeto": "AQUISIÇÃO DE EQUIPAMENTOS E MATERIAL PERMANENTE PARA ATENDER A UNIDADE DE ATENÇÃO ESPECIALIZADA EM SAÚDE (UPA)",
+   "rubro": "cardiovascular",
+   "proveedor": "FLORESCE MERCANTIL LTDA",
+   "monto": 13000,
+   "moneda": "BRL",
+   "detalle": "Item 74: 1 x R$ 13.000,00 = R$ 13.000,00 (MARCAPASSO CARDÍACO EXTERNO)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "MARCAPASSO CARDÍACO EXTERNO",
+     "precio": 13000,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "MARCAPASSO CARDÍACO EXTERNO"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/36507127000149/2026/252"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "AQUISIÇÃO DE EQUIPAMENTOS E MATERIAL PERMANENTE PARA ATENDER A UNIDADE DE ATENÇÃO ESPECIALIZADA EM SAÚDE (UPA)",
+     "detalle": "Item 74: 1 x R$ 13.000,00 = R$ 13.000,00 (MARCAPASSO CARDÍACO EXTERNO)"
+    }
+   }
+  },
+  {
    "id": "br-unicamp-ata00824-2026-gadali-cateter-balao",
    "fecha": "2026-11-18",
    "ambito": "estadual (Campinas, SP)",

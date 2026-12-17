@@ -2,6 +2,168 @@
  "actualizado": "2026-12-17",
  "noticias": [
   {
+   "id": "br-pncp-36507127000149-1-000252-2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "adjudicacion",
+   "fecha": "2026-12-17",
+   "ambito": "Barra Mansa - RJ",
+   "organismo": "Fundo Municipal de Saúde de Barra Mansa",
+   "titulo": "Desfibriladores / CRT-D, marcapasos / CRT-P: Fundo Municipal de Saúde de Barra Mansa adjudica 2 renglones cardiovasculares por R$ 61.620,53",
+   "resumen": "Fundo Municipal de Saúde de Barra Mansa publicó \"AQUISIÇÃO DE EQUIPAMENTOS E MATERIAL PERMANENTE PARA ATENDER A UNIDADE DE ATENÇÃO ESPECIALIZADA EM SAÚDE (UPA)\" (2 de 109 renglones son cardiovasculares). Productos: desfibriladores / CRT-D, marcapasos / CRT-P. Valor estimado de los renglones cardiovasculares: R$ 61.620,53. Detectado automáticamente en PNCP.",
+   "accion": "Revisar los renglones y los anexos del proceso.",
+   "licitaciones": [
+    {
+     "numero": "Item 32 (PNCP 36507127000149-1-000252/2026)",
+     "objeto": "CARDIODESFIBRILADOR C/ MARCA PASSO E MONITOR DE ELETROCARDIOGMA.",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "CARDIODESFIBRILADOR C/ MARCA PASSO E MONITOR DE ELETROCARDIOGMA."
+      }
+     },
+     "monto": "R$ 48.410,78"
+    },
+    {
+     "numero": "Item 74 (PNCP 36507127000149-1-000252/2026)",
+     "objeto": "MARCAPASSO CARDÍACO EXTERNO",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "MARCAPASSO CARDÍACO EXTERNO"
+      }
+     },
+     "monto": "R$ 13.209,75"
+    }
+   ],
+   "renglones_total": 109,
+   "claves": [
+    "pncp:36507127000149-1-000252/2026",
+    "proc:36507127000149:00001165/2026"
+   ],
+   "anexos": [
+    {
+     "titulo": "Edital",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/36507127000149/compras/2026/252/arquivos/1",
+     "fecha": "2026-12-17"
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas) – 36507127000149-1-000252/2026",
+    "url": "https://pncp.gov.br/app/editais/36507127000149/2026/252"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Defibrillators / CRT-D, pacemakers / CRT-P: Fundo Municipal de Saúde de Barra Mansa awards 2 cardiovascular items worth R$ 61.620,53",
+     "resumen": "Fundo Municipal de Saúde de Barra Mansa published \"AQUISIÇÃO DE EQUIPAMENTOS E MATERIAL PERMANENTE PARA ATENDER A UNIDADE DE ATENÇÃO ESPECIALIZADA EM SAÚDE (UPA)\" (2 of 109 items are cardiovascular). Products: defibrillators / CRT-D, pacemakers / CRT-P. Estimated value of the cardiovascular items: R$ 61.620,53. Detected automatically on PNCP.",
+     "accion": "Review the items and attachments of the procedure."
+    }
+   }
+  },
+  {
+   "id": "br-pncp-82951351000142-1-000829-2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-17",
+   "ambito": "Florianópolis - SC",
+   "organismo": "Diretoria de Gestão de Licitações e Contratos",
+   "titulo": "Marcapasos / CRT-P: Diretoria de Gestão de Licitações e Contratos licita 3 renglones cardiovasculares por R$ 568.225,50",
+   "resumen": "Diretoria de Gestão de Licitações e Contratos publicó \"Registro de preços para futura e eventual aquisição de Órteses, Próteses e Materiais Especiais (OPME), em regime de consignação, com cedência de materiais/equipamentos em comodato para a Secretaria de Estado da Saúde.\" (3 de 5 renglones son cardiovasculares). Productos: marcapasos / CRT-P. Valor estimado de los renglones cardiovasculares: R$ 568.225,50. Cierre de ofertas: 20/1/2027 13:15. Detectado automáticamente en PNCP.",
+   "accion": "Proveedores de marcapasos / CRT-P: revisar los renglones y los anexos y ofertar antes del 20/1/2027.",
+   "licitaciones": [
+    {
+     "numero": "Item 1 (PNCP 82951351000142-1-000829/2026)",
+     "objeto": "ESPECIALIDADE. CIRURGIA CARDIOVASCULAR ESPECIALIDADE. CIRURGIA CARDIOVASCULAR - ELETRODO ENDOCARDICO DEFINITIVO BIPOLAR (L07)",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "ESPECIALIDADE. CIRURGIA CARDIOVASCULAR ESPECIALIDADE. CIRURGIA CARDIOVASCULAR - ELETRODO ENDOCARDICO DEFINITIVO BIPOLAR (L07)"
+      }
+     },
+     "apertura": "2027-01-20",
+     "hora": "13:15",
+     "lugar": "PNCP · encerramento das propostas",
+     "monto": "R$ 15.457,95"
+    },
+    {
+     "numero": "Item 2 (PNCP 82951351000142-1-000829/2026)",
+     "objeto": "ESPECIALIDADE. CIRURGIA CARDIOVASCULAR ESPECIALIDADE. CIRURGIA CARDIOVASCULAR - ELETRODO ENDOCARDICO DEFINITIVO BIPOLAR FIXACAO ATIVA (L07)",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "ESPECIALIDADE. CIRURGIA CARDIOVASCULAR ESPECIALIDADE. CIRURGIA CARDIOVASCULAR - ELETRODO ENDOCARDICO DEFINITIVO BIPOLAR FIXACAO ATIVA (L07)"
+      }
+     },
+     "apertura": "2027-01-20",
+     "hora": "13:15",
+     "lugar": "PNCP · encerramento das propostas",
+     "monto": "R$ 15.457,95"
+    },
+    {
+     "numero": "Item 3 (PNCP 82951351000142-1-000829/2026)",
+     "objeto": "ESPECIALIDADE. CIRURGIA CARDIOVASCULAR ESPECIALIDADE. CIRURGIA CARDIOVASCULAR - MARCAPASSO MULTI-S¥TIO 4 POLARIDADES (L07)",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "ESPECIALIDADE. CIRURGIA CARDIOVASCULAR ESPECIALIDADE. CIRURGIA CARDIOVASCULAR - MARCAPASSO MULTI-S¥TIO 4 POLARIDADES (L07)"
+      }
+     },
+     "apertura": "2027-01-20",
+     "hora": "13:15",
+     "lugar": "PNCP · encerramento das propostas",
+     "monto": "R$ 537.309,60"
+    }
+   ],
+   "renglones_total": 5,
+   "claves": [
+    "pncp:82951351000142-1-000829/2026",
+    "proc:82951351000142:30193"
+   ],
+   "anexos": [
+    {
+     "titulo": "Edital 0852 2026 e TR 2 assinado.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/82951351000142/compras/2026/829/arquivos/1",
+     "fecha": "2026-12-17"
+    },
+    {
+     "titulo": "TR.pdf",
+     "tipo": "Termo de Referência",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/82951351000142/compras/2026/829/arquivos/2",
+     "fecha": "2026-12-17"
+    },
+    {
+     "titulo": "ETP.pdf",
+     "tipo": "Estudo Técnico Preliminar",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/82951351000142/compras/2026/829/arquivos/3",
+     "fecha": "2026-12-17"
+    },
+    {
+     "titulo": "MINUTA ARP.pdf",
+     "tipo": "Minuta do Contrato",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/82951351000142/compras/2026/829/arquivos/4",
+     "fecha": "2026-12-17"
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas) – 82951351000142-1-000829/2026",
+    "url": "https://pncp.gov.br/app/editais/82951351000142/2026/829"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Pacemakers / CRT-P: Diretoria de Gestão de Licitações e Contratos tenders 3 cardiovascular items worth R$ 568.225,50",
+     "resumen": "Diretoria de Gestão de Licitações e Contratos published \"Registro de preços para futura e eventual aquisição de Órteses, Próteses e Materiais Especiais (OPME), em regime de consignação, com cedência de materiais/equipamentos em comodato para a Secretaria de Estado da Saúde.\" (3 of 5 items are cardiovascular). Products: pacemakers / CRT-P. Estimated value of the cardiovascular items: R$ 568.225,50. Bid deadline: 20/1/2027 13:15. Detected automatically on PNCP.",
+     "accion": "Suppliers of pacemakers / CRT-P: review the items and attachments and bid before 20/1/2027."
+    }
+   }
+  },
+  {
    "id": "br-pncp-15126437000305-1-005125-2026",
    "nivel": "amarillo",
    "tipo": "licitacion",
@@ -2008,6 +2170,29 @@
      "titulo": "ANVISA bans two counterfeit lots of Letybo botulinum toxin, suspends Instituto Fenix hyaluronic acid and recalls White Martins medicinal oxygen lots over valve failure",
      "resumen": "On Monday, December 14, 2026, ANVISA banned the sale, distribution and use of two counterfeit lots of Letybo 200 UI botulinum toxin (lots HGB25045 and HGA25094), flagged by manufacturer Global Regulatory Partners Brasil Ltda. itself over differences in the font size and style used for the expiration date and lot number, and in the cap color and rubber stopper appearance. The same measure recalled three batches of White Martins medicinal oxygen cylinders (25/42, 25/44 and 25/49) over valve failures in Drava-brand valves, and suspended all injectable hyaluronic acid made since 2020 by Instituto Fenix, because the company lacks an Operating Authorization (AFE) from ANVISA.",
      "accion": "Pharmacies, aesthetic clinics, hospitals and medicinal-oxygen distributors should stop selling, distributing or using the named lots and check their stock against these lot numbers; providers using Instituto Fenix hyaluronic acid should halt its use."
+    }
+   }
+  },
+  {
+   "id": "br-humap-ufms-angiografo-hemodinamica-dez2026",
+   "nivel": "verde",
+   "tipo": "otro",
+   "rubro": "cardiovascular",
+   "fecha": "2026-12-14",
+   "ambito": "Campo Grande (Mato Grosso do Sul)",
+   "organismo": "Hospital Universitario Maria Aparecida Pedrossian (Humap-UFMS) / Ministerio da Saude (PAC) / Governo do Estado de Mato Grosso do Sul",
+   "titulo": "El hospital universitario Humap-UFMS de Campo Grande entrega un nuevo angiografo digital para su servicio de hemodinamia",
+   "resumen": "El lunes 14 de diciembre de 2026 el Hospital Universitario Maria Aparecida Pedrossian (Humap), vinculado a la Universidad Federal de Mato Grosso do Sul (UFMS) en Campo Grande, recibio un nuevo sistema de angiografia digital de GE Healthcare, de R$2 millones, para procedimientos de cateterismo y angioplastia. Es parte de una modernizacion de R$5 millones del servicio de hemodinamia, que incluyo una ampliacion del area (ya finalizada en marzo de 2026, con R$2 millones del PAC federal) a 261,06 m2. Participaron el superintendente estadual del Ministerio de Salud Ronaldo Costa (fondos PAC para el hospital universitario que suman R$600 millones), el secretario estadual de salud Mauricio Simoes, la rectora de la UFMS Camila Itavo y la superintendente del Humap Andrea Lindenberg. Hay mas de 2.000 pacientes en lista de espera para procedimientos de hemodinamia.",
+   "accion": "El nuevo angiografo amplia la capacidad de cateterismo cardiaco y angioplastia del Humap-UFMS; proveedores de insumos de hemodinamia (cateteres, stents, balones) deberian esperar mayor volumen de compras del hospital a medida que se retome la atencion de la lista de espera.",
+   "fuente": {
+    "nombre": "Correio do Estado",
+    "url": "https://correiodoestado.com.br/cidades/2026/12/14/hemodinamica-entrega-humap-ufms.html"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Humap-UFMS university hospital in Campo Grande receives new digital angiography system for its hemodynamics service",
+     "resumen": "On Monday, December 14, 2026, Hospital Universitario Maria Aparecida Pedrossian (Humap), affiliated with the Federal University of Mato Grosso do Sul (UFMS) in Campo Grande, received a new R$2 million GE Healthcare digital angiography system for catheterization and angioplasty procedures. It is part of a R$5 million modernization of the hemodynamics service, which included an area expansion (completed in March 2026, funded with R$2 million from the federal PAC program) to 261.06 m2. Federal Health Ministry state superintendent Ronaldo Costa (PAC funds for the university hospital now total R$600 million), state health secretary Mauricio Simoes, UFMS rector Camila Itavo, and Humap superintendent Andrea Lindenberg took part. More than 2,000 patients are on the waiting list for hemodynamics procedures.",
+     "accion": "The new angiography system expands Humap-UFMS's cardiac catheterization and angioplasty capacity; suppliers of hemodynamics supplies (catheters, stents, balloons) should expect higher purchasing volume as the hospital works through its waiting list."
     }
    }
   },
@@ -4129,29 +4314,6 @@
      "titulo": "Campos Novos hospital foundation tenders an electric surgical table for general and orthopedic procedures",
      "resumen": "Fundação Hospitalar Dr. José Athanazio, in Campos Novos (Santa Catarina), opened Pregão Eletrônico PE 11 (Processo 18/2026, Lei 14.133/2021) for an electric surgical table for general and orthopedic surgical procedures, with an estimated value of R$ 311,999.50. The tender was published 2026-07-24 and closed for bids 2026-08-05; the award result is not yet published on the aggregator tracking this process.",
      "accion": "Surgical equipment suppliers: monitor PNCP record 83156455000128/2026/34 for the award outcome."
-    }
-   }
-  },
-  {
-   "id": "br-humap-ufms-angiografo-hemodinamica-dez2026",
-   "nivel": "verde",
-   "tipo": "otro",
-   "rubro": "cardiovascular",
-   "fecha": "2026-12-14",
-   "ambito": "Campo Grande (Mato Grosso do Sul)",
-   "organismo": "Hospital Universitario Maria Aparecida Pedrossian (Humap-UFMS) / Ministerio da Saude (PAC) / Governo do Estado de Mato Grosso do Sul",
-   "titulo": "El hospital universitario Humap-UFMS de Campo Grande entrega un nuevo angiografo digital para su servicio de hemodinamia",
-   "resumen": "El lunes 14 de diciembre de 2026 el Hospital Universitario Maria Aparecida Pedrossian (Humap), vinculado a la Universidad Federal de Mato Grosso do Sul (UFMS) en Campo Grande, recibio un nuevo sistema de angiografia digital de GE Healthcare, de R$2 millones, para procedimientos de cateterismo y angioplastia. Es parte de una modernizacion de R$5 millones del servicio de hemodinamia, que incluyo una ampliacion del area (ya finalizada en marzo de 2026, con R$2 millones del PAC federal) a 261,06 m2. Participaron el superintendente estadual del Ministerio de Salud Ronaldo Costa (fondos PAC para el hospital universitario que suman R$600 millones), el secretario estadual de salud Mauricio Simoes, la rectora de la UFMS Camila Itavo y la superintendente del Humap Andrea Lindenberg. Hay mas de 2.000 pacientes en lista de espera para procedimientos de hemodinamia.",
-   "accion": "El nuevo angiografo amplia la capacidad de cateterismo cardiaco y angioplastia del Humap-UFMS; proveedores de insumos de hemodinamia (cateteres, stents, balones) deberian esperar mayor volumen de compras del hospital a medida que se retome la atencion de la lista de espera.",
-   "fuente": {
-    "nombre": "Correio do Estado",
-    "url": "https://correiodoestado.com.br/cidades/2026/12/14/hemodinamica-entrega-humap-ufms.html"
-   },
-   "trad": {
-    "en": {
-     "titulo": "Humap-UFMS university hospital in Campo Grande receives new digital angiography system for its hemodynamics service",
-     "resumen": "On Monday, December 14, 2026, Hospital Universitario Maria Aparecida Pedrossian (Humap), affiliated with the Federal University of Mato Grosso do Sul (UFMS) in Campo Grande, received a new R$2 million GE Healthcare digital angiography system for catheterization and angioplasty procedures. It is part of a R$5 million modernization of the hemodynamics service, which included an area expansion (completed in March 2026, funded with R$2 million from the federal PAC program) to 261.06 m2. Federal Health Ministry state superintendent Ronaldo Costa (PAC funds for the university hospital now total R$600 million), state health secretary Mauricio Simoes, UFMS rector Camila Itavo, and Humap superintendent Andrea Lindenberg took part. More than 2,000 patients are on the waiting list for hemodynamics procedures.",
-     "accion": "The new angiography system expands Humap-UFMS's cardiac catheterization and angioplasty capacity; suppliers of hemodynamics supplies (catheters, stents, balloons) should expect higher purchasing volume as the hospital works through its waiting list."
     }
    }
   }
