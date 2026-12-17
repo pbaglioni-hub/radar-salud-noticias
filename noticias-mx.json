@@ -2,6 +2,49 @@
  "actualizado": "2026-12-17",
  "noticias": [
   {
+   "id": "mx-imss-smi-heri-2027-2031-fallo-30dic",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-12-11",
+   "ambito": "Federal",
+   "organismo": "IMSS",
+   "titulo": "Megalicitación de hemodinamia del IMSS: ya se abrieron las ofertas y el fallo está previsto para el 30 de diciembre",
+   "resumen": "La licitación LA-50-GYR-050GYR988-T-9-2026 del IMSS para el Servicio Médico Integral de Hemodinamia y Radiología Intervencionista (SMI para HERI) 2027-2031, con presupuesto de MXN 6,142,505,202.96 a MXN 15,338,616,426.55 sin IVA, tuvo su apertura de proposiciones el 10 de diciembre de 2026 y el fallo está previsto para el 30 de diciembre de 2026. Según la prensa, el plazo para presentar propuestas se redujo de 40 a 16 días naturales por urgencia, y especialistas y empresarios cuestionan esa reducción y los requisitos técnicos de la convocatoria. Esta contratación concentra la provisión de hemodinamia del IMSS hasta 2031, por eso casi no aparecen licitaciones de hemodinamia de cada UMAE para 2027.",
+   "accion": "Los proveedores de stents, balones, catéteres, marcapasos y válvulas que no estén en alguno de los consorcios participantes deberían seguir el fallo del 30 de diciembre en ComprasMX y contactar a los ganadores como posibles subproveedores para 2027-2031.",
+   "fuente": {
+    "nombre": "XPFM / SIDOF",
+    "url": "https://xpectrofm.com/imss-alista-licitacion-expres-de-15-mil-mdp-con-vigencia-hasta-2031/"
+   },
+   "etapa": "aclaracion",
+   "claves": [
+    "LA-50-GYR-050GYR988-T-9-2026"
+   ],
+   "renglones_total": 1,
+   "licitaciones": [
+    {
+     "numero": "LA-50-GYR-050GYR988-T-9-2026",
+     "objeto": "Servicio Médico Integral para Hemodinamia y Radiología Intervencionista (SMI para HERI) 2027-2031 — fallo previsto",
+     "apertura": "2026-12-30",
+     "monto": "MXN 6,142,505,202.96 – 15,338,616,426.55 sin IVA",
+     "lugar": "ComprasMX",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Integral Medical Service for Hemodynamics and Interventional Radiology (SMI for HERI) 2027-2031 — expected award"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "IMSS hemodynamics mega-tender: bids were opened and the award is expected on December 30",
+     "resumen": "IMSS tender LA-50-GYR-050GYR988-T-9-2026 for the Integral Medical Service for Hemodynamics and Interventional Radiology (SMI for HERI) 2027-2031, with a budget of MXN 6,142,505,202.96 to MXN 15,338,616,426.55 before VAT, held its bid opening on December 10, 2026, and the award is expected on December 30, 2026. According to the press, the bidding period was shortened from 40 to 16 calendar days on urgency grounds, and specialists and business owners question that reduction and the call's technical requirements. This contract concentrates IMSS hemodynamics supply through 2031, which is why almost no hospital-level (UMAE) hemodynamics tenders are appearing for 2027.",
+     "accion": "Suppliers of stents, balloons, catheters, pacemakers and valves that are not part of a bidding consortium should follow the December 30 award on ComprasMX and approach the winners as potential subcontractors for 2027-2031."
+    }
+   }
+  },
+  {
    "id": "mx-tepic-nayarit-nuevo-hospital-general-alta-especialidad-dic-2026",
    "nivel": "verde",
    "tipo": "otro",
