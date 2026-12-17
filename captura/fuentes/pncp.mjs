@@ -47,7 +47,7 @@ async function procesarCompra(c, store, log, { forzar = false } = {}) {
   const cardio = [];
   const contexto = c.objetoCompra || '';
   for (const it of items) {
-    const texto = `${it.descricao || ''} ${it.ncmNbsDescricao || ''}`;
+    const texto = it.descricao || '';
     const esp = clasificarRenglon(texto, contexto);
     if (!esp) continue;
     const ren = {

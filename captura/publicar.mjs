@@ -151,6 +151,12 @@ for (const [pais, [fNot, fAdj]] of Object.entries(ARCH)) {
   const procs = leer(fp).procesos.filter((p) => (p.actualizado || '') >= desde && p.renglones?.length);
   const not = leer(path.join(RAIZ, fNot));
   const adj = leer(path.join(RAIZ, fAdj));
+  // Limpieza: noticias/adjudicaciones automáticas cuyo proceso ya no está en la captura (filtro más fino).
+  const vigentes = new Set(leer(fp).procesos.map((p) => p.id));
+  const antesN = not.noticias.length, antesA = adj.adjudicaciones.length;
+  not.noticias = not.noticias.filter((x) => !x.automatica || vigentes.has(x.id));
+  adj.adjudicaciones = adj.adjudicaciones.filter((x) => !x.automatica || [...vigentes].some((id) => x.id.startsWith(id + '-')));
+  const borradas = antesN - not.noticias.length + (antesA - adj.adjudicaciones.length);
   const textoNot = JSON.stringify(not.noticias);
   const textoAdj = JSON.stringify(adj.adjudicaciones);
   let nuevas = 0, actualizadas = 0, adjNuevas = 0;
@@ -180,15 +186,15 @@ for (const [pais, [fNot, fAdj]] of Object.entries(ARCH)) {
       }
     }
   }
-  if (nuevas || actualizadas) {
+  if (nuevas || actualizadas || borradas) {
     not.noticias.sort((a, b) => (b.fecha || '').localeCompare(a.fecha || ''));
     escribir(path.join(RAIZ, fNot), not);
   }
-  if (adjNuevas) {
+  if (adjNuevas || antesA !== adj.adjudicaciones.length) {
     adj.adjudicaciones.sort((a, b) => (b.fecha || '').localeCompare(a.fecha || ''));
     adj.actualizado = hoy;
     escribir(path.join(RAIZ, fAdj), adj);
   }
-  resumen[pais] = { nuevas, actualizadas, adjNuevas };
+  resumen[pais] = { nuevas, actualizadas, adjNuevas, borradas };
 }
 console.log('Publicado:', JSON.stringify(resumen));
