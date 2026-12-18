@@ -2,6 +2,149 @@
  "actualizado": "2026-12-18",
  "noticias": [
   {
+   "id": "mx-imss-umae-bajio-cardiologia-hemodinamia-2027",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-12-15",
+   "ambito": "Guanajuato",
+   "organismo": "IMSS — UMAE Hospital de Especialidades No. 1, CMN Bajío (León)",
+   "titulo": "IMSS Bajío licita servicios integrales de cardiología y de hemodinamia: apertura el 24 de diciembre",
+   "resumen": "La UMAE Hospital de Especialidades No. 1 del Centro Médico Nacional Bajío (León, Guanajuato) publicó el 15 de diciembre de 2026 en Compras MX dos licitaciones públicas nacionales electrónicas: LA-50-GYR-050GYR058-N-286-2026, servicio médico integral de cardiología (mínimo 2,708 y máximo 6,770 servicios), y LA-50-GYR-050GYR058-N-287-2026, servicio médico integral de hemodinamia (mínimo 409 y máximo 980 servicios). La junta de aclaraciones es el 18 de diciembre y la presentación y apertura de proposiciones el 24 de diciembre de 2026 (12:30 y 13:00 horas). Los plazos fueron reducidos.",
+   "accion": "Plazo muy corto: los integradores y proveedores de hemodinamia y cardiología deben descargar las bases en Compras MX ya, preguntar en la junta del 18/12 y presentar oferta el 24/12.",
+   "fuente": {
+    "nombre": "Diario Oficial de la Federación (SIDOF)",
+    "url": "https://sidof.segob.gob.mx/notas/docFuente/5807761"
+   },
+   "etapa": "nueva",
+   "claves": [
+    "LA-50-GYR-050GYR058-N-286-2026",
+    "LA-50-GYR-050GYR058-N-287-2026"
+   ],
+   "renglones_total": 9,
+   "licitaciones": [
+    {
+     "numero": "LA-50-GYR-050GYR058-N-286-2026",
+     "objeto": "Servicio médico integral de cardiología (mín. 2,708 / máx. 6,770 servicios)",
+     "apertura": "2026-12-24",
+     "hora": "12:30",
+     "lugar": "Compras MX — León, Gto.",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Integral cardiology medical service (min. 2,708 / max. 6,770 services)"
+      }
+     }
+    },
+    {
+     "numero": "LA-50-GYR-050GYR058-N-287-2026",
+     "objeto": "Servicio médico integral de hemodinamia (mín. 409 / máx. 980 servicios)",
+     "apertura": "2026-12-24",
+     "hora": "13:00",
+     "lugar": "Compras MX — León, Gto.",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Integral hemodynamics medical service (min. 409 / max. 980 services)"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "IMSS Bajío tenders integral cardiology and hemodynamics services: bid opening on December 24",
+     "resumen": "The IMSS High Specialty Medical Unit (UMAE) Specialty Hospital No. 1 of the Bajío National Medical Center (León, Guanajuato) published two national electronic public tenders on Compras MX on December 15, 2026: LA-50-GYR-050GYR058-N-286-2026, integral cardiology medical service (minimum 2,708 and maximum 6,770 services), and LA-50-GYR-050GYR058-N-287-2026, integral hemodynamics medical service (minimum 409 and maximum 980 services). The clarification meeting is on December 18 and bids are submitted and opened on December 24, 2026 (12:30 and 13:00). Deadlines were shortened.",
+     "accion": "Very short deadline: hemodynamics and cardiology integrators and suppliers should download the terms on Compras MX now, ask questions at the December 18 meeting and bid on December 24."
+    }
+   }
+  },
+  {
+   "id": "mx-imss-umae25-monterrey-hemodinamia-2027",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-12-15",
+   "ambito": "Nuevo León",
+   "organismo": "IMSS — UMAE Hospital de Especialidades No. 25 (Monterrey)",
+   "titulo": "IMSS Monterrey (UMAE 25) licita su servicio integral de hemodinamia 2027: apertura el 21 de diciembre",
+   "resumen": "La UMAE Hospital de Especialidades No. 25 del IMSS en Monterrey publicó el 11 de diciembre de 2026 en Compras MX la licitación pública internacional bajo tratados LA-50-GYR-050GYR059-T-5-2027 para el servicio médico integral de hemodinamia y radiología intervencionista del ejercicio 2027. La junta de aclaraciones fue el 15 de diciembre y la presentación y apertura de proposiciones es el 21 de diciembre de 2026 a las 08:00 horas. En la misma convocatoria licita también el servicio integral de osteosíntesis y endoprótesis (LA-50-GYR-050GYR059-T-8-2027, apertura 21/12 a las 14:00).",
+   "accion": "Los integradores de hemodinamia deben presentar oferta el 21/12 en Compras MX; los fabricantes de stents, balones, catéteres y marcapasos pueden ofrecerse como subproveedores de los participantes.",
+   "fuente": {
+    "nombre": "Diario Oficial de la Federación (SIDOF)",
+    "url": "https://sidof.segob.gob.mx/notas/docFuente/5807722"
+   },
+   "etapa": "nueva",
+   "claves": [
+    "LA-50-GYR-050GYR059-T-5-2027"
+   ],
+   "renglones_total": 5,
+   "licitaciones": [
+    {
+     "numero": "LA-50-GYR-050GYR059-T-5-2027",
+     "objeto": "Servicio médico integral de hemodinamia y radiología intervencionista, UMAE 25, ejercicio 2027",
+     "apertura": "2026-12-21",
+     "hora": "08:00",
+     "lugar": "Compras MX — Monterrey, N.L.",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Integral hemodynamics and interventional radiology medical service, UMAE 25, 2027"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "IMSS Monterrey (UMAE 25) tenders its 2027 integral hemodynamics service: bid opening on December 21",
+     "resumen": "IMSS Specialty Hospital No. 25 (UMAE) in Monterrey published on Compras MX on December 11, 2026 the international public tender under trade agreements LA-50-GYR-050GYR059-T-5-2027 for its 2027 integral hemodynamics and interventional radiology medical service. The clarification meeting was on December 15 and bids are submitted and opened on December 21, 2026 at 08:00. The same call also tenders the integral osteosynthesis and endoprosthesis service (LA-50-GYR-050GYR059-T-8-2027, opening 12/21 at 14:00).",
+     "accion": "Hemodynamics integrators should bid on December 21 on Compras MX; stent, balloon, catheter and pacemaker manufacturers can offer themselves as subcontractors to bidders."
+    }
+   }
+  },
+  {
+   "id": "mx-imss-material-curacion-grupo060-2027-2028",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "dispositivos",
+   "fecha": "2026-12-15",
+   "ambito": "Federal",
+   "organismo": "IMSS — División de Bienes Terapéuticos",
+   "titulo": "IMSS compra material de curación no consolidado para 2027-2028: apertura el 23 de diciembre",
+   "resumen": "El IMSS publicó el 11 de diciembre de 2026 en Compras MX la licitación internacional bajo tratados LA-50-GYR-050GYR047-T-248-2026, contratación anticipada plurianual de bienes terapéuticos del grupo 060 (material de curación) que no se incluyeron en la compra consolidada, para los OOAD y UMAE en 2027 y 2028. Son 3 partidas de entre 221,853 y 556,879 piezas cada una por el bienio. La junta de aclaraciones fue el 15 de diciembre; la presentación y apertura de proposiciones es el 23 de diciembre a las 10:00 y el fallo el 30 de diciembre de 2026.",
+   "accion": "Los proveedores de material de curación deben revisar en Compras MX qué claves incluye cada partida (la nota del DOF no las detalla) y ofertar antes del 23/12.",
+   "fuente": {
+    "nombre": "Diario Oficial de la Federación (SIDOF)",
+    "url": "https://sidof.segob.gob.mx/notas/docFuente/5807721"
+   },
+   "etapa": "nueva",
+   "claves": [
+    "LA-50-GYR-050GYR047-T-248-2026"
+   ],
+   "renglones_total": 3,
+   "licitaciones": [
+    {
+     "numero": "LA-50-GYR-050GYR047-T-248-2026",
+     "objeto": "Material de curación (grupo 060) no consolidado, 2027-2028 — 3 partidas",
+     "apertura": "2026-12-23",
+     "hora": "10:00",
+     "lugar": "Compras MX — Ciudad de México",
+     "rubro": "dispositivos",
+     "trad": {
+      "en": {
+       "objeto": "Non-consolidated medical supplies (group 060), 2027-2028 — 3 lots"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "IMSS buys non-consolidated medical supplies for 2027-2028: bid opening on December 23",
+     "resumen": "IMSS published on Compras MX on December 11, 2026 the international tender under trade agreements LA-50-GYR-050GYR047-T-248-2026, an advance multi-year purchase of group 060 therapeutic goods (medical supplies) not included in the consolidated purchase, for its state units (OOAD) and high-specialty hospitals (UMAE) in 2027 and 2028. There are 3 lots of between 221,853 and 556,879 pieces each for the two years. The clarification meeting was on December 15; bids are opened on December 23 at 10:00 and the award is on December 30, 2026.",
+     "accion": "Medical supply vendors should check on Compras MX which codes each lot includes (the DOF notice does not list them) and bid before December 23."
+    }
+   }
+  },
+  {
    "id": "mx-imss-smi-heri-2027-2031-fallo-30dic",
    "nivel": "amarillo",
    "tipo": "licitacion",
@@ -10,7 +153,7 @@
    "ambito": "Federal",
    "organismo": "IMSS",
    "titulo": "Megalicitación de hemodinamia del IMSS: ya se abrieron las ofertas y el fallo está previsto para el 30 de diciembre",
-   "resumen": "La licitación LA-50-GYR-050GYR988-T-9-2026 del IMSS para el Servicio Médico Integral de Hemodinamia y Radiología Intervencionista (SMI para HERI) 2027-2031, con presupuesto de MXN 6,142,505,202.96 a MXN 15,338,616,426.55 sin IVA, tuvo su apertura de proposiciones el 10 de diciembre de 2026 y el fallo está previsto para el 30 de diciembre de 2026. Según la prensa, el plazo para presentar propuestas se redujo de 40 a 16 días naturales por urgencia, y especialistas y empresarios cuestionan esa reducción y los requisitos técnicos de la convocatoria. Esta contratación concentra la provisión de hemodinamia del IMSS hasta 2031, por eso casi no aparecen licitaciones de hemodinamia de cada UMAE para 2027.",
+   "resumen": "La licitación LA-50-GYR-050GYR988-T-9-2026 del IMSS para el Servicio Médico Integral de Hemodinamia y Radiología Intervencionista (SMI para HERI) 2027-2031, con presupuesto de MXN 6,142,505,202.96 a MXN 15,338,616,426.55 sin IVA, tuvo su apertura de proposiciones el 10 de diciembre de 2026 y el fallo está previsto para el 30 de diciembre de 2026. Según la prensa, el plazo para presentar propuestas se redujo de 40 a 16 días naturales por urgencia, y especialistas y empresarios cuestionan esa reducción y los requisitos técnicos de la convocatoria. Algunas UMAE igual licitan su propio servicio de hemodinamia para 2027 (por ejemplo, Monterrey y Bajío).",
    "accion": "Los proveedores de stents, balones, catéteres, marcapasos y válvulas que no estén en alguno de los consorcios participantes deberían seguir el fallo del 30 de diciembre en ComprasMX y contactar a los ganadores como posibles subproveedores para 2027-2031.",
    "fuente": {
     "nombre": "XPFM / SIDOF",
@@ -39,7 +182,7 @@
    "trad": {
     "en": {
      "titulo": "IMSS hemodynamics mega-tender: bids were opened and the award is expected on December 30",
-     "resumen": "IMSS tender LA-50-GYR-050GYR988-T-9-2026 for the Integral Medical Service for Hemodynamics and Interventional Radiology (SMI for HERI) 2027-2031, with a budget of MXN 6,142,505,202.96 to MXN 15,338,616,426.55 before VAT, held its bid opening on December 10, 2026, and the award is expected on December 30, 2026. According to the press, the bidding period was shortened from 40 to 16 calendar days on urgency grounds, and specialists and business owners question that reduction and the call's technical requirements. This contract concentrates IMSS hemodynamics supply through 2031, which is why almost no hospital-level (UMAE) hemodynamics tenders are appearing for 2027.",
+     "resumen": "IMSS tender LA-50-GYR-050GYR988-T-9-2026 for the Integral Medical Service for Hemodynamics and Interventional Radiology (SMI for HERI) 2027-2031, with a budget of MXN 6,142,505,202.96 to MXN 15,338,616,426.55 before VAT, held its bid opening on December 10, 2026, and the award is expected on December 30, 2026. According to the press, the bidding period was shortened from 40 to 16 calendar days on urgency grounds, and specialists and business owners question that reduction and the call's technical requirements. Some high-specialty hospitals (UMAE) are still tendering their own 2027 hemodynamics service (for example Monterrey and Bajío).",
      "accion": "Suppliers of stents, balloons, catheters, pacemakers and valves that are not part of a bidding consortium should follow the December 30 award on ComprasMX and approach the winners as potential subcontractors for 2027-2031."
     }
    }
