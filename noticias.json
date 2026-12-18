@@ -2,6 +2,93 @@
  "actualizado": "2026-12-18",
  "noticias": [
   {
+   "id": "pami-aperturas-cardiovascular-17-23dic-2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-12-17",
+   "ambito": "Nación",
+   "organismo": "PAMI",
+   "titulo": "PAMI abre seis compulsas cardiovasculares entre el 17 y el 23 de diciembre: TAVI, reparación mitral borde a borde y aterectomía rotacional",
+   "resumen": "El calendario de compulsas abreviadas de PAMI (Nivel Central) suma seis aperturas cardiovasculares nuevas, todas a las 11:00: CA 1629/26 (sistema de reparación percutánea mitral borde a borde) y CA 1631/26 (válvula aórtica expandible por balón), el 17/12; CA 1627/26 (válvula aórtica transcatéter, SII 537023) y CA 1639/26 (kit de aterectomía rotacional periférica, SII 535268), el 18/12; CA 1640/26 (reparación mitral transcatéter para anillos pequeños con delivery de 22 F, SII 537493), el 21/12; y CA 1666/26 (reparación mitral borde a borde con set de punción transeptal), el 23/12.",
+   "accion": "Los proveedores de TAVI, sistemas de reparación mitral (TEER) y aterectomía rotacional deben cotizar en el portal de prestadores de PAMI antes de cada apertura; las de hoy (18/12) cierran a las 11:00.",
+   "fuente": {
+    "nombre": "PAMI – Prestadores (Calendario de Aperturas, Nivel Central)",
+    "url": "https://prestadores.pami.org.ar/result.php?c=7-1-1-3&par=1"
+   },
+   "etapa": "nueva",
+   "claves": [
+    "CA 1627/26",
+    "CA 1629/26",
+    "CA 1631/26",
+    "CA 1639/26",
+    "CA 1640/26",
+    "CA 1666/26"
+   ],
+   "renglones_total": 6,
+   "licitaciones": [
+    {
+     "numero": "CA 1627/26",
+     "objeto": "Válvula aórtica transcatéter (SII 537023)",
+     "apertura": "2026-12-18",
+     "hora": "11:00",
+     "lugar": "PAMI Nivel Central",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Transcatheter aortic valve (SII 537023)"
+      }
+     }
+    },
+    {
+     "numero": "CA 1639/26",
+     "objeto": "Kit de aterectomía rotacional periférica (SII 535268)",
+     "apertura": "2026-12-18",
+     "hora": "11:00",
+     "lugar": "PAMI Nivel Central",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Peripheral rotational atherectomy kit (SII 535268)"
+      }
+     }
+    },
+    {
+     "numero": "CA 1640/26",
+     "objeto": "Sistema de reparación mitral transcatéter para anillos pequeños, delivery 22 F (SII 537493)",
+     "apertura": "2026-12-21",
+     "hora": "11:00",
+     "lugar": "PAMI Nivel Central",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Transcatheter mitral repair system for small annuli, 22 F delivery (SII 537493)"
+      }
+     }
+    },
+    {
+     "numero": "CA 1666/26",
+     "objeto": "Sistema de reparación mitral borde a borde con set de punción transeptal",
+     "apertura": "2026-12-23",
+     "hora": "11:00",
+     "lugar": "PAMI Nivel Central",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Edge-to-edge mitral repair system with transseptal puncture set"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "PAMI opens six cardiovascular quick tenders between December 17 and 23: TAVI, edge-to-edge mitral repair and rotational atherectomy",
+     "resumen": "PAMI's quick-tender calendar (Central Level) adds six new cardiovascular openings, all at 11:00: CA 1629/26 (percutaneous edge-to-edge mitral repair system) and CA 1631/26 (balloon-expandable aortic valve) on 12/17; CA 1627/26 (transcatheter aortic valve, SII 537023) and CA 1639/26 (peripheral rotational atherectomy kit, SII 535268) on 12/18; CA 1640/26 (transcatheter mitral repair for small annuli with 22 F delivery, SII 537493) on 12/21; and CA 1666/26 (edge-to-edge mitral repair with transseptal puncture set) on 12/23.",
+     "accion": "TAVI, mitral repair (TEER) and rotational atherectomy suppliers should quote on PAMI's provider portal before each opening; today's (12/18) close at 11:00."
+    }
+   }
+  },
+  {
    "id": "anmat-7787-2026-alcohol-sanicol-dic",
    "nivel": "rojo",
    "tipo": "prohibicion",
