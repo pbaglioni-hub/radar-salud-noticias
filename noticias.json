@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17",
+ "actualizado": "2026-12-18",
  "noticias": [
   {
    "id": "anmat-7787-2026-alcohol-sanicol-dic",
@@ -4662,6 +4662,49 @@
     }
    },
    "accion": "Proveedores de mesas quirúrgicas y equipamiento bariátrico: seguir concursos de precios similares en hospitales municipales bonaerenses."
+  },
+  {
+   "id": "ar-undp-pba-equipamiento-medico-menor-lpi03-dic2026",
+   "nivel": "verde",
+   "tipo": "licitacion",
+   "rubro": "otros",
+   "fecha": "2026-12-18",
+   "ambito": "Provincia de Buenos Aires",
+   "organismo": "Ministerio de Salud de la Provincia de Buenos Aires (PNUD/ARG/23/002)",
+   "titulo": "El PNUD licita para la Provincia de Buenos Aires la adquisición de equipamiento médico menor",
+   "resumen": "El PNUD publicó el 11 de diciembre de 2026 la Licitación Pública Internacional N° 03/2026 'Adquisición de Equipamiento Médico Menor', en el marco del proyecto PNUD/ARG/23/002 de mejora del sistema integrado de salud de la Provincia de Buenos Aires. Los pliegos están disponibles desde el 14 de diciembre en la página de adquisiciones de PNUD Argentina; las ofertas se reciben hasta las 10:00 del 20 de enero de 2027 y la apertura (transmitida por Google Meet) es a las 11:00 del mismo día, en la sede del Ministerio de Salud bonaerense en La Plata.",
+   "accion": "Proveedores de equipamiento médico menor: solicitar el pliego LPI 03/2026 a contratacionesucp@gmail.com antes del 20 de enero de 2027.",
+   "fuente": {
+    "nombre": "UNGM (Naciones Unidas)",
+    "url": "https://www.ungm.org/Public/Notice/325539"
+   },
+   "etapa": "convocatoria",
+   "claves": [
+    "LPI 03/2026"
+   ],
+   "renglones_total": 1,
+   "licitaciones": [
+    {
+     "numero": "LPI 03/2026",
+     "objeto": "Adquisición de Equipamiento Médico Menor para el sistema de salud de la Provincia de Buenos Aires",
+     "apertura": "2027-01-20",
+     "hora": "11:00",
+     "rubro": "otros",
+     "lugar": "Ministerio de Salud de la Provincia de Buenos Aires, La Plata (PNUD)",
+     "trad": {
+      "en": {
+       "objeto": "Acquisition of minor medical equipment for the Buenos Aires Province health system"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "UNDP tenders minor medical equipment for Buenos Aires Province",
+     "resumen": "On December 11, 2026, UNDP published International Public Tender No. 03/2026, 'Acquisition of Minor Medical Equipment', under project PNUD/ARG/23/002 to improve the integrated health system of Buenos Aires Province. Tender documents have been available since December 14 on the UNDP Argentina procurement page; bids are due by 10:00 on January 20, 2027, with the opening (streamed via Google Meet) at 11:00 the same day, at the Buenos Aires provincial Ministry of Health in La Plata.",
+     "accion": "Minor medical equipment suppliers should request tender LPI 03/2026 documents from contratacionesucp@gmail.com before January 20, 2027."
+    }
+   }
   }
  ]
 }

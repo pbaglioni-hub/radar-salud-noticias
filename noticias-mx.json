@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17",
+ "actualizado": "2026-12-18",
  "noticias": [
   {
    "id": "mx-imss-smi-heri-2027-2031-fallo-30dic",
@@ -2111,6 +2111,49 @@
      "titulo": "IMSS Nayarit specialists save the life of a patient who suffered three cardiorespiratory arrests during two surgeries",
      "resumen": "IMSS reported on December 15, 2026 (press release 642/2026) that a team at Hospital Rural No. 22 in San Cayetano, Nayarit, saved the life of Nancy, 50, who was admitted with eight days of acute abdominal pain, fever and hypotension from severe pelvic inflammatory disease and pyelonephritis. During her first surgery (hysterectomy and right ovary removal) she suffered a cardiorespiratory arrest, requiring resuscitation and pausing the operation; three days later, during a second surgery, she had two more arrests. The team completed the surgery and kept her on mechanical ventilation. She was extubated once breathing on her own, tolerated oral intake, and was discharged after 15 days.",
      "accion": "A clinical case of managing multiple perioperative cardiorespiratory arrests; relevant for assessing resuscitation and critical-care capacity at IMSS rural hospitals, not a cardiovascular equipment procurement signal."
+    }
+   }
+  },
+  {
+   "id": "mx-umae-cardiologia-siglo21-imagenologia-dic2026",
+   "nivel": "verde",
+   "tipo": "licitacion",
+   "rubro": "imagenes",
+   "fecha": "2026-12-18",
+   "ambito": "Federal (CDMX)",
+   "organismo": "IMSS - UMAE Hospital de Cardiología, CMN Siglo XXI",
+   "titulo": "La UMAE Hospital de Cardiología del Siglo XXI licita el servicio integral de digitalización y distribución de imagen para 2027",
+   "resumen": "El 15 de diciembre de 2026 la UMAE Hospital de Cardiología, Centro Médico Nacional Siglo XXI (IMSS), publicó en ComprasMX el resumen de convocatoria de cuatro licitaciones públicas nacionales para contrataciones de enero-diciembre 2027: LA-50-GYR-050GYR057-N-7-2027, servicio médico integral para la digitalización, post-procesamiento, almacenamiento y distribución de la imagen (enero-agosto 2027); además N-5-2027 (suministro de diésel bajo en azufre), N-6-2027 (traslado de pacientes en ambulancias de alta especialidad y convencionales) y N-8-2027 (víveres). Junta de aclaraciones el 16 de diciembre, apertura de proposiciones el 23 de diciembre de 2026 y fallo el 24 de diciembre (28 de diciembre para víveres).",
+   "accion": "Proveedores de servicios de digitalización e imagenología médica: revisar bases en ComprasMX antes de la apertura del 23 de diciembre.",
+   "fuente": {
+    "nombre": "SIDOF (Diario Oficial de la Federación) / ComprasMX",
+    "url": "https://sidof.segob.gob.mx/notas/docFuente/5807711"
+   },
+   "etapa": "convocatoria",
+   "claves": [
+    "LA-50-GYR-050GYR057-N-7-2027"
+   ],
+   "renglones_total": 1,
+   "licitaciones": [
+    {
+     "numero": "LA-50-GYR-050GYR057-N-7-2027",
+     "objeto": "Servicio médico integral para la digitalización, post-procesamiento, almacenamiento y distribución de la imagen, enero-agosto 2027",
+     "apertura": "2026-12-23",
+     "hora": "10:30",
+     "rubro": "imagenes",
+     "lugar": "ComprasMX",
+     "trad": {
+      "en": {
+       "objeto": "Integrated medical service for digitization, post-processing, storage and distribution of medical imaging, January-August 2027"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "IMSS Cardiology Hospital (Siglo XXI) tenders integrated medical imaging digitization service for 2027",
+     "resumen": "On December 15, 2026, the UMAE Hospital de Cardiología, Centro Médico Nacional Siglo XXI (IMSS), published on ComprasMX the summary notice for four national public tenders for January-December 2027 contracts: LA-50-GYR-050GYR057-N-7-2027, an integrated medical service for digitization, post-processing, storage and distribution of medical imaging (January-August 2027); plus N-5-2027 (low-sulfur diesel supply), N-6-2027 (patient transport by specialized and conventional ambulances) and N-8-2027 (food supplies). Clarification meeting on December 16, bid opening on December 23, 2026, and award on December 24 (December 28 for food supplies).",
+     "accion": "Medical imaging/digitization service providers should review the terms on ComprasMX before the December 23 bid opening."
     }
    }
   }

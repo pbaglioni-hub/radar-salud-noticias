@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17",
+ "actualizado": "2026-12-18",
  "noticias": [
   {
    "id": "minsal-cenabast-eficiencia-hospitalaria-dic-2026",
@@ -1146,6 +1146,80 @@
      "titulo": "MOP formally hands over the new Hospital del Salvador and National Geriatrics Institute facilities to Minsal",
      "resumen": "On December 15, 2026, Chile's Ministry of Public Works (MOP) formally handed over the keys of the new Hospital del Salvador and National Geriatrics Institute facilities to the Ministry of Health, completing construction and starting the commissioning phase. The complex (a roughly US$400 million concession) totals 641 beds across 172,500 m2: Hospital del Salvador will have 360 adult beds, 44 pensioner beds, 71 critical-care beds, 30 acute beds and 24 psychiatry beds across 26 operating rooms, plus MRI and dialysis services; the Geriatrics Institute adds 100 adult beds and 12 pensioner beds. Public opening remains scheduled for Q1-Q2 2027. Health Minister Ximena Aguilera, Public Works Minister Jessica Lopez, undersecretaries Nicolas Balmaceda (MOP) and Julio Montt (Care Networks), and concessions director Lorena Herrera took part.",
      "accion": "Medical equipment and service suppliers for the new Hospital del Salvador: with civil works now delivered, equipment tenders and commissioning are expected to advance over the coming months ahead of the 2027 opening."
+    }
+   }
+  },
+  {
+   "id": "cl-hdelsalvador-stent-protesis-vasculares-dic2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-12-18",
+   "ambito": "Región Metropolitana",
+   "organismo": "Servicio de Salud Oriente - Hospital del Salvador",
+   "titulo": "El Hospital del Salvador licitó convenios de 36 meses para stents, prótesis vasculares e introductores arteriales",
+   "resumen": "El Hospital del Salvador (Servicio de Salud Oriente, Providencia) tuvo el 17 de diciembre de 2026 el cierre de ofertas de tres convenios de suministro por 36 meses: stents vasculares (ID 1057489-363-LP26, monto estimado $191.114.000), prótesis vasculares (ID 1057489-360-LP26, $219.912.000) e introductores arteriales (ID 1057489-362-LP26, $178.385.760), todos categorizados en Mercado Público bajo cardiología intervencional y laboratorio de cateterización cardíaca. En paralelo, el Hospital Dr. Hernán Henríquez Aravena de Temuco cerró el mismo día la licitación 2133-109-LP26 por el servicio de coronariografía y angioplastia ($359.645.700, 3 meses).",
+   "accion": "Proveedores de stents, prótesis vasculares e introductores arteriales: seguir la adjudicación de los convenios 1057489-363/360/362-LP26 en Mercado Público.",
+   "fuente": {
+    "nombre": "Mercado Público (vía GestorPúblico)",
+    "url": "https://www.mercadopublico.cl/fichaLicitacion.html?idLicitacion=1057489-363-LP26"
+   },
+   "etapa": "apertura realizada",
+   "claves": [
+    "1057489-363-LP26",
+    "1057489-360-LP26",
+    "1057489-362-LP26"
+   ],
+   "renglones_total": 3,
+   "licitaciones": [
+    {
+     "numero": "1057489-363-LP26",
+     "objeto": "Convenio de suministro de stents vasculares, 36 meses",
+     "apertura": "2026-12-17",
+     "hora": "15:00",
+     "monto": "$191.114.000",
+     "rubro": "cardiovascular",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "trad": {
+      "en": {
+       "objeto": "36-month supply agreement for vascular stents"
+      }
+     }
+    },
+    {
+     "numero": "1057489-360-LP26",
+     "objeto": "Convenio de suministro de prótesis vasculares, 36 meses",
+     "apertura": "2026-12-17",
+     "hora": "15:00",
+     "monto": "$219.912.000",
+     "rubro": "cardiovascular",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "trad": {
+      "en": {
+       "objeto": "36-month supply agreement for vascular prostheses"
+      }
+     }
+    },
+    {
+     "numero": "1057489-362-LP26",
+     "objeto": "Convenio de suministro de introductores arteriales, 36 meses",
+     "apertura": "2026-12-17",
+     "hora": "14:00",
+     "monto": "$178.385.760",
+     "rubro": "cardiovascular",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "trad": {
+      "en": {
+       "objeto": "36-month supply agreement for arterial introducers"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "Hospital del Salvador tenders 36-month agreements for stents, vascular prostheses and arterial introducers",
+     "resumen": "Hospital del Salvador (Servicio de Salud Oriente, Providencia) closed bidding on December 17, 2026, for three 36-month supply agreements: vascular stents (ID 1057489-363-LP26, estimated CLP 191,114,000), vascular prostheses (ID 1057489-360-LP26, CLP 219,912,000) and arterial introducers (ID 1057489-362-LP26, CLP 178,385,760), all categorized on Mercado Público under interventional cardiology and cardiac catheterization lab. The same day, Hospital Dr. Hernán Henríquez Aravena in Temuco closed tender 2133-109-LP26 for coronary angiography and angioplasty services (CLP 359,645,700, 3 months).",
+     "accion": "Vascular stent, prosthesis and arterial introducer suppliers should follow the award of agreements 1057489-363/360/362-LP26 on Mercado Público."
     }
    }
   }
