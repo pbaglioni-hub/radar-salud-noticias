@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17",
+ "actualizado": "2026-12-18",
  "adjudicaciones": [
   {
    "id": "br-pncp-82951245000169-1-000129-2026-cathlab-comercio-de-produtos-medicos-ltd",
@@ -82,6 +82,63 @@
     "en": {
      "objeto": "Stent Periférico Autoexpansível de Nitinol ou liga metálica compatível 8,0 mm x 60 mm // Cateter Balão para Angioplastia Periférica (PTA) 8,0 mm x 60 mm",
      "detalle": "Item 1: 1 x R$ 2.034,50 = R$ 2.034,50 (Endoprótese Vascular Periférica tipo: stent não farmacológico, material platafo…); Item 2: 1 x R$ 613,89 = R$ 613,89 (Cateter Balão P/ Angioplastia Periférica material: semi complacente, diâmetro b…)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-82951245000169-1-000139-2026-e-tamussino-cia-ltda",
+   "fecha": "2026-12-16",
+   "ambito": "Florianópolis - SC",
+   "organismo": "ESC-SECRETARIA DE ESTADO DA SAÚDE DE SC",
+   "procedimiento": "Pregão - Eletrônico (PNCP 82951245000169-1-000139/2026)",
+   "objeto": "Registro de Preços de OPME",
+   "rubro": "cardiovascular",
+   "proveedor": "E. TAMUSSINO & CIA LTDA",
+   "monto": 4862379.05,
+   "moneda": "BRL",
+   "detalle": "Item 1: 145 x R$ 17.538,53 = R$ 2.543.086,85 (Endoprótese bifurcada - comp. de 82 a 149mm.); Item 2: 54 x R$ 18.495,70 = R$ 998.767,80 (Endoprótese metálica com Stents de desenho em “Z” 0702040282); Item 3: 78 x R$ 16.929,80 = R$ 1.320.524,40 (Endoprótese reta p/tratamento de aneurisma 0702040304)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Endoprótese bifurcada - comp. de 82 a 149mm.",
+     "precio": 17538.53,
+     "cantidad": 145,
+     "trad": {
+      "en": {
+       "item": "Endoprótese bifurcada - comp. de 82 a 149mm."
+      }
+     }
+    },
+    {
+     "item": "Endoprótese metálica com Stents de desenho em “Z” 0702040282",
+     "precio": 18495.7,
+     "cantidad": 54,
+     "trad": {
+      "en": {
+       "item": "Endoprótese metálica com Stents de desenho em “Z” 0702040282"
+      }
+     }
+    },
+    {
+     "item": "Endoprótese reta p/tratamento de aneurisma 0702040304",
+     "precio": 16929.8,
+     "cantidad": 78,
+     "trad": {
+      "en": {
+       "item": "Endoprótese reta p/tratamento de aneurisma 0702040304"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/82951245000169/2026/139"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Registro de Preços de OPME",
+     "detalle": "Item 1: 145 x R$ 17.538,53 = R$ 2.543.086,85 (Endoprótese bifurcada - comp. de 82 a 149mm.); Item 2: 54 x R$ 18.495,70 = R$ 998.767,80 (Endoprótese metálica com Stents de desenho em “Z” 0702040282); Item 3: 78 x R$ 16.929,80 = R$ 1.320.524,40 (Endoprótese reta p/tratamento de aneurisma 0702040304)"
     }
    }
   },

@@ -1,6 +1,321 @@
 {
- "actualizado": "2026-12-17",
+ "actualizado": "2026-12-18",
  "procesos": [
+  {
+   "id": "es-ted-9e4216cd-d920-4733-9491-8f5d5f28eb0e",
+   "pais": "es",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:881580-2026",
+    "tedproc:9e4216cd-d920-4733-9491-8f5d5f28eb0e",
+    "exp:es:2021/02389"
+   ],
+   "titulo": "Suministro de material de neurorradiología para las Organizacione de Servicios de Osakidetza",
+   "comprador": "OSAKIDETZA - Servicio Vasco de Salud - Organización Central",
+   "lugar": "Vitoria-Gasteiz",
+   "modalidad": "can-modif",
+   "fechaPublicacion": "2026-12-18",
+   "fechaCierre": null,
+   "montoEstimado": null,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/es/notice/-/detail/881580-2026",
+   "renglonesTotal": 110,
+   "renglones": [
+    {
+     "numero": "Lote 18",
+     "descripcion": "18 - DISP DE TROMBECTOMÍA MECÁNICA, ESTRUCTURA SUPERPUESTA, C/ MARCAS RAD DE TANTALIO Y PT P/ SU VISUALI..IAM Y 1050 MM DE LONGITUD), COMP C/ MICROCAT",
+     "especialidad": "hemodinamia",
+     "cpv": "33141240",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 22",
+     "descripcion": "23 - DISP DE TROMBECTOMÍA MECÁNICA AUTEXP C/ ALTA FUERZA RAD POR SU DISEÑO Y CONFIGURACIÓN ESPECIFICA: A..ISPOSITIVO. COMP C/ MICROCATÉTER DE 0,021\",",
+     "especialidad": "hemodinamia",
+     "cpv": "33141240",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 23",
+     "descripcion": "24 - DISP DE TROMBECTOMÍA MECÁNICA AUTEXP C/ ALTA FUERZA RAD POR SU DISEÑO Y CONFIGURACIÓN ESPECIFICA: C..DE DBL ALAMBRE. RADIOPACO. COMP C/ MICROCATÉ",
+     "especialidad": "hemodinamia",
+     "cpv": "33141240",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 44",
+     "descripcion": "47 - MICROCATÉTER EXTRALARGO (150 CM DE LONGITUD). C/ DIAM ENTRE 0,017\" Y 0,027\". PNT DIST REDONDEADA, R.. P/ PERMITIR UNA ADECUADA NAVEGACIÓN DE LOS",
+     "especialidad": "hemodinamia",
+     "cpv": "33141200",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 45",
+     "descripcion": "49 - STENT AUTEXP DE CELDAS CERRADAS DE 16 FILAMENTOS TRENZADOS DE NITINOL, C/ MARCADORES RADIOPACOS DE .. LONGT ENTRE 12 Y 75 MM. COMP C/ MICROCATÉTE",
+     "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 46",
+     "descripcion": "50 - STENT AUTEXP DE CELDAS CERRADAS DE 16 FILAMENTOS TRENZADOS DE NITINOL, C/ MARCADORES RADIOPACOS DE ..2 Y 3 MM. LONGT ENTRE 12 Y 35 MM. COMP C/ MI",
+     "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 47",
+     "descripcion": "51 - STENT AUTEXP DE CELDAS CERRADAS C/ TRENZADO MNFILR DE NITIN Y PLATINO, C/ EXTREMOS ACAMPANADOS Y MA..OXIMALES Y DISTALES. COMP C/ MICROCATÉTER DE",
+     "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 48",
+     "descripcion": "52 - 52 - STENT AUTEXP DE CELDAS CERRADAS C/ TRENZADO MNFILR DE NITINOL, C/ MARCADORES PROXIMALES Y DISTALES ..ALES ENTRETEJIDOS. *",
+     "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 49",
+     "descripcion": "53 - STENT AUTEXP DE CELDAS CERRADAS C/ TRENZADO MNFILR DE NITINOL, C/ MARCADORES PROXIMALES Y DISTALES ..ALES ENTRETEJIDOS. COMP C/ MICROCATÉTER DE 0",
+     "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 50",
+     "descripcion": "54 - STENT AUTEXP DE CELDAS CERRADAS DE NITIN CORTADO A LÁSER, DE 3 A 6 MM DE DIAM Y VARIAS LONGITUDES, .. REENVAINABLE EN SU TOTALIDAD Y ELECTROLARGA",
+     "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 51",
+     "descripcion": "55 - STENT AUTEXP DE NITIN CORTADO A LÁSER DE CELDAS HIBRIDAS SEMIABIERTAS UNIDAS POR CUATRO CONECTORES..RES Y LONGITUDES, PRECAR EN GUÍA PORTADORA P/",
+     "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 52",
+     "descripcion": "56 - STENT AUTEXP DE NITIN CORTADO A LÁSER DE CELDAS CERRADAS, RECUB DE POLÍMERO Y MARCAS RAD DE PT EN S.. 4 MM DE CALI Y LONGT DE 16 A 39 MM. PRECAR",
+     "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 53",
+     "descripcion": "57 - STENT AUTEXP DE NITIN CORTADO A LÁSER DE CELDAS CERRADAS, REPOS P/ TRATAM DE ANEURISMAS DE CUELLO A..Y DIVERSAS LONGT COMP C/ MICROCATÉTER DE LUZ",
+     "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 54",
+     "descripcion": "58 - STENT DE NITIN CORTADO A LÁSER, CELDA ABIERTA, C/ ANLL DIST Y PROX CERRADO, COMP C/ MICROCÁTERER DE.. C/ RECUB ANTI TROMBOGÉNICO. DISPONIBLE EN D",
+     "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 55",
+     "descripcion": "59 - STENT DIVERSOR DE FL AUTEXP DE CELDAS CERRADAS DE 48 FILAMENTOS TRENZADOS DE NITIN Y ALMA DE PT C/ CALIBRES ENTRE 2,5 Y 3,5 MM Y DIVERSAS LONGT C",
+     "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 56",
+     "descripcion": "60 - STENT DIVERSOR DE FL AUTEXP DE CELDAS CERRADAS DE 48 FILAMENTOS TRENZADOS DE NITIN Y PT C/ CALIBRES..5 Y 6 MM Y DIVERSAS LONGT COMP C/ MICROCATÉT",
+     "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 57",
+     "descripcion": "61 - STENT DIVERSOR DE FL AUTEXP DE CELDAS CERRADAS DE FILAMENTOS TRENZADOS DE CR CO Y PT C/ RECUB DE FO..IBRES Y LONGT COMPATIBLES C/ MICROCATÉTERES",
+     "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 58",
+     "descripcion": "62 - STENT DIVERSOR DE FL AUTEXP DE CELDAS CERRADAS DE FILAMENTOS TRENZADOS DE CR CO Y VISIBLE EN TODA S..S CALIBRES Y LONGT COMP C/ MICROCATÉTER DE L",
+     "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 59",
+     "descripcion": "63 - STENT DIVERSOR DE FL AUTEXP DE CELDAS CERRADAS DE DBL CAPA INTEGRADA DE FILAMENTOS TRENZADOS DE NÍQ..COMPATIBLES C/ MICROCATÉTERES DE LUZ INT DE",
+     "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 60",
+     "descripcion": "64 - STENT DIVERSOR DE FL AUTEXP DE CELDAS CERRADAS DE DBL CAPA INTEGRADA DE FILAMENTOS TRENZADOS DE NÍQ... COMPATIBLES C/ MICROCATÉTERES DE LUZ INT D",
+     "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 61",
+     "descripcion": "66 - 66 - STENT DIVERSOR DE FL AUTEXP DE CELDAS CERRADAS DE FILAMENTOS TRENZADOS DE NITIN Y ALMA DE PT*",
+     "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 62",
+     "descripcion": "67 - STENT DIVERSOR DE FL DE CELDAS CERRADAS DE BJ DENS DE TRENZADO DE FILAMENTOS DE NITIN C/ TRATAM TÉR..OS ACAMPANADOS CERRADOS C/ MARCADORES, DE DI",
+     "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 63",
+     "descripcion": "68 - STENT DIVERSOR DE FL AUTEXP DE CELDAS CERRADAS DE 64 FILAMENTOS TRENZADOS DE NITIN Y ALMA DE PT C/ ... COMP C/ MICROCATÉTER DE LUZ INT DE 0.021#.",
+     "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 64",
+     "descripcion": "69 - STENT DIVERSOR DE FL AUTEXP DE CELDAS CERRADAS DE 48 FILAMENTOS TRENZADOS DE NITIN Y ALMA DE PT C/ ..ARCADORES DE PLATINO. COMP C/ MICROCATÉTER D",
+     "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 65",
+     "descripcion": "71 - STENT DIVERSOR DE FL EXPAN POR BALÓN, DE AC INOX 316L Y RECUB DE MEMBR DE POLÍMERO MICROPOROSO BIOC..UMINAL HIDRÓFOBA Y ABLUMINAL HIDRÓFILA. MARC",
+     "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 67",
+     "descripcion": "73 - STENT AUTEXP DE NITIN DE CELDAS SEMIABIERTAS CORTADO A LÁSER, CONECT TRIPLE Y 4 MARCADORES RADIOPAC..AL. PRECAR EN ST PORTADOR HIDROFÍLICO SOBRE",
+     "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 70",
+     "descripcion": "77 - DISP DE NITIN AUTEXP TIPO STENT C/ 4 O 6 PÉTALOS DISTALES EN FORMA DE CORONA Y UN BORDE EN LA BASE ..S Y DE LIBERACIÓN ELECTROLÍTICA COMP C/ MICR",
+     "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 88",
+     "descripcion": "96 - 96 - PRÓTESIS ENDVASC AUTEXP DE NITINOL, C/ MLL EXT DE PET DE 20 MICRAS, P/ UTILIZAR SOBRE GUÍA DE 0,014*",
+     "especialidad": "hemodinamia",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 89",
+     "descripcion": "97 - ST DE PROT DE EMBOLISMO DIST P/ ANGIOPLASTIA Y STENT CAROTÍDEO, MEDIANTE FIL VASC INTEGRADO EN LA P..CUB HIDROFÍLICO. DIAM DEL FIL 5 Y 7,2 MM., P",
+     "especialidad": "stent",
+     "cpv": "33141200",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 90",
+     "descripcion": "98 - ST DE PROT DE EMBOLISMO DIST P/ ANGIOPLASTIA Y STENT CAROTÍDEO, MEDIANTE FIL VASC INTEGRADO EN LA P..CULAR TEMP DE 0,014\". GUÍA EN AC INOX Y FIL",
+     "especialidad": "stent",
+     "cpv": "33141200",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 91",
+     "descripcion": "99 - ST DE PROT DE EMBOLISMO DIST P/ ANGIOPLASTIA Y STENT CAROTÍDEO, MEDIANTE FIL VASC DE NITIN IND DE L..DE 6 FR, COMP C/ GUÍAS DE 0,014 Y 0,018\". DI",
+     "especialidad": "stent",
+     "cpv": "33141200",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 92",
+     "descripcion": "100 - ST DE PROT DE EMBOLISMO DIST P/ ANGIOPLASTIA Y STENT CAROTÍDEO, MEDIANTE FIL VASC IND DE LA MICROGU.. PLATINOIRIDIO. GUÍA DE 0,014\". COMP C/ INT",
+     "especialidad": "stent",
+     "cpv": "33141200",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 93",
+     "descripcion": "101 - ST DE PROT DE EMBOLISMO DIST P/ ANGIOPLASTIA Y STENT CAROTÍDEO, MEDIANTE FIL VASC IND DE LA MICROGU..ARCADORES DE PT EN EXTREMOS DEL FILTRO. DIA",
+     "especialidad": "stent",
+     "cpv": "33141200",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 97",
+     "descripcion": "106 - CAT C/ BAL DE OCLUSIÓN TEMPORAL. BAL C/ MEDIDAS DE 810 MM DE DIAM MÁXIMO POR 80 MM DE LONGITUD. CAT C/ UNA LONGT TOT DE 160 CM. COMP C/ GUIA DE",
+     "especialidad": "hemodinamia",
+     "cpv": "33141210",
+     "valorTotalEstimado": null,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 881580-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/881580-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 881580-2026",
+   "historial": [
+    {
+     "fecha": "2026-12-18",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-18",
+   "actualizado": "2026-12-18"
+  },
   {
    "id": "es-ted-1243a057-acbf-44e2-aec5-1c76b3f01973",
    "pais": "es",

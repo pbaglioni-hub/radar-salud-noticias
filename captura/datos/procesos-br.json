@@ -1,6 +1,1208 @@
 {
- "actualizado": "2026-12-17",
+ "actualizado": "2026-12-18",
  "procesos": [
+  {
+   "id": "br-pncp-08715618000140-1-000001-2027",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:08715618000140-1-000001/2027",
+    "proc:08715618000140:13.089/2026"
+   ],
+   "titulo": "REABERTURA DE REGISTRO DE PREÇO PARA AQUISIÇÃO DE INSUMOS DESTINADOS AO SERVIÇO DE CARDIOLOGIA INTERVENCIONISTA, ENDOVASCULAR E IMPLEMENTAÇÃO DA RADIOLOGIA INTERVENCIONISTA DE ARTERIOGRAFIAS E ANGIOPLASTIAS DE MEMBROS INFERIORES (MMII) PARA O SERVIÇO DE HEMODINÂMICA DO HOSPITAL MUNICIPAL SANTA ISABEL.",
+   "comprador": "FUNDO MUNICIPAL DE SAÚDE DE JOÃO PESSOA - PB",
+   "organismo": "FUNDO MUNICIPAL DE SAUDE",
+   "lugar": "João Pessoa - PB",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-17",
+   "fechaApertura": "2026-12-18T09:00",
+   "fechaCierre": "2027-01-06T09:00",
+   "montoEstimado": 0,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/08715618000140/2027/1",
+   "renglonesTotal": 85,
+   "renglones": [
+    {
+     "numero": "Item 3",
+     "descripcion": "Sistema Implantável P/ Estimulação Cardíaca componente: eletrodo, modelo: p/ marcapasso temporário externo, aplicação: endocárdico, tipo: bipolar, dimensões: cerca de 110, conexão: conector para gerador, componente ii: c/ sistema de entrega cerca de 4 fr, tipo uso: estéril, uso único",
+     "especialidad": "marcapasos",
+     "cantidad": 30,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 15",
+     "descripcion": "Material Especial Cardiovascular aplicação*: uso em angioplastia, para cateter balão, componente 1: seringa insufladora c/ manômetro, componente 2: conector em \"y\", rotor, tubo inserção, esterilidade: estéril, descartável",
+     "especialidad": "balon",
+     "cantidad": 1000,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 18",
+     "descripcion": "Cateter P/ Hemodinâmica material: polímero, tipo curva: curva judkins - jl, tamanho da curva: c/ 3,5, dimensões: cerca de 5 fr x 100, esterilidade: estéril, uso único",
+     "especialidad": "hemodinamia",
+     "cantidad": 1000,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 19",
+     "descripcion": "Cateter P/ Hemodinâmica material: polímero, tipo curva: curva judkins - jl, tamanho da curva: c/ 4,0, dimensões: cerca de 5 fr x 100, esterilidade: estéril, uso único",
+     "especialidad": "hemodinamia",
+     "cantidad": 1000,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 20",
+     "descripcion": "Cateter P/ Hemodinâmica material: polímero, tipo curva: curva judkins - jl, tamanho da curva: c/ 4,5, dimensões: cerca de 5 fr x 100, esterilidade: estéril, uso único",
+     "especialidad": "hemodinamia",
+     "cantidad": 60,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 21",
+     "descripcion": "Cateter P/ Hemodinâmica material: polímero, tipo curva: curva judkins - jr, tamanho da curva: c/ 4,0, dimensões: cerca de 5 fr x 100, esterilidade: estéril, uso único",
+     "especialidad": "hemodinamia",
+     "cantidad": 1200,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 22",
+     "descripcion": "Cateter P/ Hemodinâmica material: polímero, tipo curva: curva judkins - jr, tamanho da curva: c/ 3,5, dimensões: cerca de 5 fr x 100, esterilidade: estéril, uso único",
+     "especialidad": "hemodinamia",
+     "cantidad": 1500,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 23",
+     "descripcion": "Cateter P/ Hemodinâmica material: polímero, c/ traçado em aço inoxidável, tipo curva: pigtail, dimensões: cerca de 5 fr x 110, esterilidade: estéril, uso único",
+     "especialidad": "hemodinamia",
+     "cantidad": 300,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 25",
+     "descripcion": "Cateter P/ Hemodinâmica material: polímero, tipo curva: amplatz - ar2, dimensões: cerca de 5 fr x 100, esterilidade: estéril, uso único",
+     "especialidad": "hemodinamia",
+     "cantidad": 100,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 26",
+     "descripcion": "Cateter P/ Hemodinâmica material: polímero, tipo curva: amplatz - al1, dimensões: cerca de 5 fr x 100, ponta: ponta metal, esterilidade: estéril, uso único",
+     "especialidad": "hemodinamia",
+     "cantidad": 100,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 27",
+     "descripcion": "Cateter P/ Hemodinâmica material: polímero, tipo curva: amplatz - al2, dimensões: cerca de 5 fr x 100, ponta: ponta metal, esterilidade: estéril, uso único",
+     "especialidad": "hemodinamia",
+     "cantidad": 60,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 28",
+     "descripcion": "Cateter P/ Hemodinâmica material: polímero, tipo curva: multipurpose - mp1, dimensões: cerca de 5 fr x 100, esterilidade: estéril, uso único",
+     "especialidad": "hemodinamia",
+     "cantidad": 100,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 29",
+     "descripcion": "Cateter P/ Hemodinâmica material: polímero, tipo curva: multipurpose - mp1, dimensões: cerca de 6 fr x 120, esterilidade: estéril, uso único",
+     "especialidad": "hemodinamia",
+     "cantidad": 30,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 30",
+     "descripcion": "Cateter P/ Hemodinâmica material: polímero, tipo curva: amplatz - al1, dimensões: cerca de 6 fr x 100, modelo: c/ furos laterais, esterilidade: estéril, uso único",
+     "especialidad": "hemodinamia",
+     "cantidad": 60,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 31",
+     "descripcion": "Cateter P/ Hemodinâmica material: polímero, tipo curva: amplatz - al2, dimensões: cerca de 6 fr x 100, esterilidade: estéril, uso único",
+     "especialidad": "hemodinamia",
+     "cantidad": 60,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 33",
+     "descripcion": "Cateter P/ Hemodinâmica material: polímero, tipo curva: curva judkins - jl, tamanho da curva: c/ 3,5, dimensões: cerca de 6 fr x 100, esterilidade: estéril, uso único",
+     "especialidad": "hemodinamia",
+     "cantidad": 500,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 34",
+     "descripcion": "Cateter P/ Hemodinâmica material: polímero, tipo curva: curva judkins - jl, tamanho da curva: c/ 4,0, dimensões: cerca de 6 fr x 100, esterilidade: estéril, uso único",
+     "especialidad": "hemodinamia",
+     "cantidad": 500,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 35",
+     "descripcion": "Cateter P/ Hemodinâmica material: polímero, tipo curva: curva judkins - jl, tamanho da curva: c/ 4,5, dimensões: cerca de 6 fr x 100, esterilidade: estéril, uso único",
+     "especialidad": "hemodinamia",
+     "cantidad": 40,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 36",
+     "descripcion": "Cateter P/ Hemodinâmica material: polímero, tipo curva: curva judkins - jr, tamanho da curva: c/ 3,5, dimensões: cerca de 6 fr x 100, esterilidade: estéril, uso único",
+     "especialidad": "hemodinamia",
+     "cantidad": 500,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 37",
+     "descripcion": "Cateter P/ Hemodinâmica material: polímero, tipo curva: curva judkins - jr, tamanho da curva: c/ 4,0, dimensões: cerca de 6 fr x 100, esterilidade: estéril, uso único",
+     "especialidad": "hemodinamia",
+     "cantidad": 600,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 38",
+     "descripcion": "Cateter P/ Hemodinâmica material: polímero, tipo curva: curva voda - vr, tamanho da curva: c/ 3,5, dimensões: cerca de 7 fr x 100, esterilidade: estéril, uso único",
+     "especialidad": "hemodinamia",
+     "cantidad": 400,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 39",
+     "descripcion": "Cateter P/ Hemodinâmica material: polímero, tipo curva: curva voda - vl, tamanho da curva: c/ 4,0, dimensões: cerca de 6 fr x 100, esterilidade: estéril, uso único",
+     "especialidad": "hemodinamia",
+     "cantidad": 150,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 40",
+     "descripcion": "Cateter Balão P/ Angioplastia Periférica material: semi complacente, diâmetro balão: cerca de 1,5 até 3, comprimento balão: cerca de 101 a 150, marcador: radiopaco, comprimento cateter: acima de 101, compatibilidade: p/ fio guia cerca de 0,014??, esterilidade: estéril, uso único",
+     "especialidad": "balon",
+     "cantidad": 280,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 41",
+     "descripcion": "Cateter Balão P/ Angioplastia Periférica material: semi complacente, diâmetro balão: cerca de 1,5 até 3, comprimento balão: cerca de 51 a 100, marcador: radiopaco, comprimento cateter: acima de 101, compatibilidade: p/ fio guia cerca de 0,035??, esterilidade: estéril, uso único",
+     "especialidad": "balon",
+     "cantidad": 100,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 42",
+     "descripcion": "Cateter Balão P/ Angioplastia Coronariana material: semi complacente, diâmetro balão: cerca de  1,0 a 6,0, comprimento balão: cerca de 5, marcador: radiopaco, comprimento cateter: cerca de 140, compatibilidade: p/ fio guia cerca de 0,014\", esterilidade: estéril, uso único",
+     "especialidad": "balon",
+     "cantidad": 60,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 43",
+     "descripcion": "Cateter Balão P/ Angioplastia Coronariana material: semi complacente, diâmetro balão: cerca de  1,0 a 6,0, comprimento balão: cerca de 20, marcador: radiopaco, comprimento cateter: cerca de 140, compatibilidade: p/ fio guia cerca de 0,014\", esterilidade: estéril, uso único",
+     "especialidad": "balon",
+     "cantidad": 100,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 44",
+     "descripcion": "Cateter Balão P/ Angioplastia Coronariana material: semi complacente, diâmetro balão: cerca de  1,0 a 6,0, comprimento balão: cerca de 5, marcador: radiopaco, comprimento cateter: cerca de 140, compatibilidade: p/ fio guia cerca de 0,014\", esterilidade: estéril, uso único",
+     "especialidad": "balon",
+     "cantidad": 120,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 45",
+     "descripcion": "Cateter Balão P/ Angioplastia Coronariana material: semi complacente, diâmetro balão: cerca de  1,0 a 6,0, comprimento balão: cerca de 20, marcador: radiopaco, comprimento cateter: cerca de 140, compatibilidade: p/ fio guia cerca de 0,014\", esterilidade: estéril, uso único",
+     "especialidad": "balon",
+     "cantidad": 120,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 46",
+     "descripcion": "Cateter Balão P/ Angioplastia Coronariana material: semi complacente, diâmetro balão: cerca de  1,0 a 6,0, comprimento balão: cerca de 20, marcador: radiopaco, comprimento cateter: cerca de 140, compatibilidade: p/ fio guia cerca de 0,014\", esterilidade: estéril, uso único De acordo com o Termo de Referência do Edital.",
+     "especialidad": "balon",
+     "cantidad": 100,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 47",
+     "descripcion": "Cateter Balão P/ Angioplastia Coronariana material: semi complacente, diâmetro balão: cerca de  1,0 a 6,0, comprimento balão: cerca de 20, marcador: radiopaco, comprimento cateter: cerca de 140, compatibilidade: p/ fio guia cerca de 0,014\", esterilidade: estéril, uso único De acordo com o Termo de Referência do Edital.",
+     "especialidad": "balon",
+     "cantidad": 100,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 48",
+     "descripcion": "Cateter Balão P/ Angioplastia Coronariana material: semi complacente, diâmetro balão: cerca de  1,0 a 6,0, comprimento balão: cerca de 5, marcador: radiopaco, comprimento cateter: cerca de 140, compatibilidade: p/ fio guia cerca de 0,014\", esterilidade: estéril, uso único De acordo com o termo de referência do edital.",
+     "especialidad": "balon",
+     "cantidad": 60,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 49",
+     "descripcion": "Cateter Balão P/ Angioplastia Coronariana material: semi complacente, diâmetro balão: cerca de  1,0 a 6,0, comprimento balão: cerca de 20, marcador: radiopaco, comprimento cateter: cerca de 140, compatibilidade: p/ fio guia cerca de 0,014\", esterilidade: estéril, uso único De acordo com o Termo de Referência do edital.",
+     "especialidad": "balon",
+     "cantidad": 60,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 50",
+     "descripcion": "Cateter Balão P/ Angioplastia Coronariana material: semi complacente, diâmetro balão: cerca de  1,0 a 6,0, comprimento balão: cerca de 20, marcador: radiopaco, comprimento cateter: cerca de 140, compatibilidade: p/ fio guia cerca de 0,014\", esterilidade: estéril, uso único De acordo com o Termo de Referência do edital.",
+     "especialidad": "balon",
+     "cantidad": 30,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 51",
+     "descripcion": "Cateter Balão P/ Angioplastia Coronariana material: semi complacente, diâmetro balão: cerca de  1,0 a 6,0, comprimento balão: cerca de 20, marcador: radiopaco, comprimento cateter: cerca de 140, compatibilidade: p/ fio guia cerca de 0,014\", esterilidade: estéril, uso único De acordo com o Termo de Referência do edital.",
+     "especialidad": "balon",
+     "cantidad": 20,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 52",
+     "descripcion": "Cateter Balão P/ Angioplastia Coronariana material: semi complacente, diâmetro balão: cerca de  1,0 a 6,0, comprimento balão: cerca de 20, marcador: radiopaco, comprimento cateter: cerca de 140, compatibilidade: p/ fio guia cerca de 0,014\", esterilidade: estéril, uso único De acordo com o Termo de Referência do edital.",
+     "especialidad": "balon",
+     "cantidad": 200,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 53",
+     "descripcion": "Cateter Balão P/ Angioplastia Coronariana material: semi complacente, diâmetro balão: cerca de  1,0 a 6,0, comprimento balão: cerca de 20, marcador: radiopaco, comprimento cateter: cerca de 140, compatibilidade: p/ fio guia cerca de 0,014\", esterilidade: estéril, uso único De acordo com o Termo de Referência do edital.",
+     "especialidad": "balon",
+     "cantidad": 200,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 54",
+     "descripcion": "Cateter Balão P/ Angioplastia Coronariana material: semi complacente, diâmetro balão: cerca de  1,0 a 6,0, comprimento balão: cerca de 20, marcador: radiopaco, comprimento cateter: cerca de 140, compatibilidade: p/ fio guia cerca de 0,014\", esterilidade: estéril, uso único De acordo com o Termo de Referência do edital.",
+     "especialidad": "balon",
+     "cantidad": 200,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 55",
+     "descripcion": "Cateter Balão P/ Angioplastia Coronariana material: semi complacente, diâmetro balão: cerca de  1,0 a 6,0, comprimento balão: cerca de 20, marcador: radiopaco, comprimento cateter: cerca de 140, compatibilidade: p/ fio guia cerca de 0,014\", esterilidade: estéril, uso único De acordo com o Termo de Referência do edital.",
+     "especialidad": "balon",
+     "cantidad": 40,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 56",
+     "descripcion": "Cateter Balão P/ Angioplastia Coronariana material: semi complacente, diâmetro balão: cerca de  1,0 a 6,0, comprimento balão: cerca de 20, marcador: radiopaco, comprimento cateter: cerca de 140, compatibilidade: p/ fio guia cerca de 0,014\", esterilidade: estéril, uso único De acordo com o Termo de Referência do edital.",
+     "especialidad": "balon",
+     "cantidad": 100,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 57",
+     "descripcion": "Cateter Balão P/ Angioplastia Coronariana material: não complacente, diâmetro balão: cerca de  1,0 a 6,0, comprimento balão: cerca de 20, marcador: radiopaco, comprimento cateter: cerca de 140, compatibilidade: p/ fio guia cerca de 0,014\", esterilidade: estéril, uso único",
+     "especialidad": "balon",
+     "cantidad": 20,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 58",
+     "descripcion": "Endoprótese Vascular Periférica modelo: venoso, tipo: stent não farmacológico, material plataforma: liga metálica, diâmetro: cerca de 12 x 40 a 150, sistema entrega: auto expansível, esterilidade: estéril",
+     "especialidad": "endoprotesis",
+     "cantidad": 90,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 59",
+     "descripcion": "Endoprótese Coronária tipo: stent farmacológico, revestimento: biolimus, everolimus, sirolimus ou zotarolimus, material plataforma: liga metálica, dimensão: cerca de 2,5 x até 40 mm, espessura haste: haste menor ou igual a 120, modelo: permanente, expansível por balão, esterilidade: estéril",
+     "especialidad": "stent",
+     "cantidad": 15,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 60",
+     "descripcion": "Endoprótese Coronária tipo: stent farmacológico, revestimento: biolimus, everolimus, sirolimus ou zotarolimus, material plataforma: liga metálica, dimensão: cerca de 2,5 x até 40 mm, espessura haste: haste menor ou igual a 120, modelo: permanente, expansível por balão, esterilidade: estéril",
+     "especialidad": "stent",
+     "cantidad": 40,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 61",
+     "descripcion": "Endoprótese Coronária tipo: stent farmacológico, revestimento: biolimus, everolimus, sirolimus ou zotarolimus, material plataforma: liga metálica, dimensão: cerca de 2,5 x até 40 mm, espessura haste: haste menor ou igual a 120, modelo: permanente, expansível por balão, esterilidade: estéril",
+     "especialidad": "stent",
+     "cantidad": 80,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 62",
+     "descripcion": "Endoprótese Coronária tipo: stent farmacológico, revestimento: biolimus, everolimus, sirolimus ou zotarolimus, material plataforma: liga metálica, dimensão: cerca de 2,5 x até 40 mm, espessura haste: haste menor ou igual a 120, modelo: permanente, expansível por balão, esterilidade: estéril",
+     "especialidad": "stent",
+     "cantidad": 80,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 63",
+     "descripcion": "Endoprótese Coronária tipo: stent farmacológico, revestimento: biolimus, everolimus, sirolimus ou zotarolimus, material plataforma: liga metálica, dimensão: cerca de 2,5 x até 40 mm, espessura haste: haste menor ou igual a 120, modelo: permanente, expansível por balão, esterilidade: estéril",
+     "especialidad": "stent",
+     "cantidad": 80,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 64",
+     "descripcion": "Endoprótese Coronária tipo: stent farmacológico, revestimento: biolimus, everolimus, sirolimus ou zotarolimus, material plataforma: liga metálica, dimensão: cerca de 2,5 x até 40 mm, espessura haste: haste menor ou igual a 120, modelo: permanente, expansível por balão, esterilidade: estéril",
+     "especialidad": "stent",
+     "cantidad": 80,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 65",
+     "descripcion": "Endoprótese Coronária tipo: stent farmacológico, revestimento: biolimus, everolimus, sirolimus ou zotarolimus, material plataforma: liga metálica, dimensão: cerca de 2,5 x até 40 mm, espessura haste: haste menor ou igual a 120, modelo: permanente, expansível por balão, esterilidade: estéril",
+     "especialidad": "stent",
+     "cantidad": 30,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 66",
+     "descripcion": "Endoprótese Coronária tipo: stent farmacológico, revestimento: biolimus, everolimus, sirolimus ou zotarolimus, material plataforma: liga metálica, dimensão: cerca de 3,0 x até 40 mm, espessura haste: haste menor ou igual a 120, modelo: permanente, expansível por balão, esterilidade: estéril",
+     "especialidad": "stent",
+     "cantidad": 30,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 67",
+     "descripcion": "Endoprótese Coronária tipo: stent farmacológico, revestimento: biolimus, everolimus, sirolimus ou zotarolimus, material plataforma: liga metálica, dimensão: cerca de 3,0 x até 40 mm, espessura haste: haste menor ou igual a 120, modelo: permanente, expansível por balão, esterilidade: estéril",
+     "especialidad": "stent",
+     "cantidad": 50,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 68",
+     "descripcion": "Endoprótese Coronária tipo: stent farmacológico, revestimento: biolimus, everolimus, sirolimus ou zotarolimus, material plataforma: liga metálica, dimensão: cerca de 3,0 x até 40 mm, espessura haste: haste menor ou igual a 120, modelo: permanente, expansível por balão, esterilidade: estéril",
+     "especialidad": "stent",
+     "cantidad": 100,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 69",
+     "descripcion": "Endoprótese Coronária tipo: stent farmacológico, revestimento: biolimus, everolimus, sirolimus ou zotarolimus, material plataforma: liga metálica, dimensão: cerca de 3,0 x até 40 mm, espessura haste: haste menor ou igual a 120, modelo: permanente, expansível por balão, esterilidade: estéril",
+     "especialidad": "stent",
+     "cantidad": 80,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 70",
+     "descripcion": "Endoprótese Coronária tipo: stent farmacológico, revestimento: biolimus, everolimus, sirolimus ou zotarolimus, material plataforma: liga metálica, dimensão: cerca de 3,0 x até 40 mm, espessura haste: haste menor ou igual a 120, modelo: permanente, expansível por balão, esterilidade: estéril",
+     "especialidad": "stent",
+     "cantidad": 80,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 71",
+     "descripcion": "Endoprótese Coronária tipo: stent farmacológico, revestimento: biolimus, everolimus, sirolimus ou zotarolimus, material plataforma: liga metálica, dimensão: cerca de 3,0 x até 40 mm, espessura haste: haste menor ou igual a 120, modelo: permanente, expansível por balão, esterilidade: estéril",
+     "especialidad": "stent",
+     "cantidad": 80,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 72",
+     "descripcion": "Endoprótese Coronária tipo: stent farmacológico, revestimento: biolimus, everolimus, sirolimus ou zotarolimus, material plataforma: liga metálica, dimensão: cerca de 3,0 x até 40 mm, espessura haste: haste menor ou igual a 120, modelo: permanente, expansível por balão, esterilidade: estéril",
+     "especialidad": "stent",
+     "cantidad": 35,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 73",
+     "descripcion": "Endoprótese Coronária tipo: stent farmacológico, revestimento: biolimus, everolimus, sirolimus ou zotarolimus, material plataforma: liga metálica, dimensão: cerca de 3,5 x até 40 mm, espessura haste: haste menor ou igual a 120, modelo: permanente, expansível por balão, esterilidade: estéril",
+     "especialidad": "stent",
+     "cantidad": 35,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 74",
+     "descripcion": "Endoprótese Coronária tipo: stent farmacológico, revestimento: biolimus, everolimus, sirolimus ou zotarolimus, material plataforma: liga metálica, dimensão: cerca de 3,5 x até 40 mm, espessura haste: haste menor ou igual a 120, modelo: permanente, expansível por balão, esterilidade: estéril",
+     "especialidad": "stent",
+     "cantidad": 80,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 75",
+     "descripcion": "Endoprótese Coronária tipo: stent farmacológico, revestimento: biolimus, everolimus, sirolimus ou zotarolimus, material plataforma: liga metálica, dimensão: cerca de 3,5 x até 40 mm, espessura haste: haste menor ou igual a 120, modelo: permanente, expansível por balão, esterilidade: estéril",
+     "especialidad": "stent",
+     "cantidad": 80,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 76",
+     "descripcion": "Endoprótese Coronária tipo: stent farmacológico, revestimento: biolimus, everolimus, sirolimus ou zotarolimus, material plataforma: liga metálica, dimensão: cerca de 3,5 x até 40 mm, espessura haste: haste menor ou igual a 120, modelo: permanente, expansível por balão, esterilidade: estéril",
+     "especialidad": "stent",
+     "cantidad": 80,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 77",
+     "descripcion": "Endoprótese Coronária tipo: stent farmacológico, revestimento: biolimus, everolimus, sirolimus ou zotarolimus, material plataforma: liga metálica, dimensão: cerca de 3,5 x até 40 mm, espessura haste: haste menor ou igual a 120, modelo: permanente, expansível por balão, esterilidade: estéril",
+     "especialidad": "stent",
+     "cantidad": 80,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 78",
+     "descripcion": "Endoprótese Coronária tipo: stent farmacológico, revestimento: biolimus, everolimus, sirolimus ou zotarolimus, material plataforma: liga metálica, dimensão: cerca de 3,5 x até 40 mm, espessura haste: haste menor ou igual a 120, modelo: permanente, expansível por balão, esterilidade: estéril",
+     "especialidad": "stent",
+     "cantidad": 80,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 79",
+     "descripcion": "Endoprótese Coronária tipo: stent farmacológico, revestimento: biolimus, everolimus, sirolimus ou zotarolimus, material plataforma: liga metálica, dimensão: cerca de 3,5 x até 40 mm, espessura haste: haste menor ou igual a 120, modelo: permanente, expansível por balão, esterilidade: estéril",
+     "especialidad": "stent",
+     "cantidad": 30,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 80",
+     "descripcion": "Endoprótese Coronária tipo: stent farmacológico, revestimento: biolimus, everolimus, sirolimus ou zotarolimus, material plataforma: liga metálica, dimensão: cerca de 4,0 x até 40 mm, espessura haste: haste menor ou igual a 120, modelo: permanente, expansível por balão, esterilidade: estéril",
+     "especialidad": "stent",
+     "cantidad": 30,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 81",
+     "descripcion": "Endoprótese Coronária tipo: stent farmacológico, revestimento: biolimus, everolimus, sirolimus ou zotarolimus, material plataforma: liga metálica, dimensão: cerca de 4,0 x até 40 mm, espessura haste: haste menor ou igual a 120, modelo: permanente, expansível por balão, esterilidade: estéril",
+     "especialidad": "stent",
+     "cantidad": 25,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 82",
+     "descripcion": "Endoprótese Coronária tipo: stent farmacológico, revestimento: biolimus, everolimus, sirolimus ou zotarolimus, material plataforma: liga metálica, dimensão: cerca de 4,0 x até 40 mm, espessura haste: haste menor ou igual a 120, modelo: permanente, expansível por balão, esterilidade: estéril",
+     "especialidad": "stent",
+     "cantidad": 25,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 83",
+     "descripcion": "Cateter Balão P/ Angioplastia Coronariana material: não complacente, diâmetro balão: cerca de  1,0 a 6,0, comprimento balão: cerca de 20, marcador: radiopaco, comprimento cateter: cerca de 140, compatibilidade: p/ fio guia cerca de 0,014\", esterilidade: estéril, uso único De acordo com o Termo de Referência do edital.",
+     "especialidad": "balon",
+     "cantidad": 3,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 84",
+     "descripcion": "Cateter Balão P/ Angioplastia Coronariana material: não complacente, diâmetro balão: cerca de  1,0 a 6,0, comprimento balão: cerca de 20, marcador: radiopaco, comprimento cateter: cerca de 140, compatibilidade: p/ fio guia cerca de 0,014\", esterilidade: estéril, uso único De acordo com o Termo de Referência do edital.",
+     "especialidad": "balon",
+     "cantidad": 3,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 85",
+     "descripcion": "Cateter Balão P/ Angioplastia Coronariana material: não complacente, diâmetro balão: cerca de  1,0 a 6,0, comprimento balão: cerca de 20, marcador: radiopaco, comprimento cateter: cerca de 140, compatibilidade: p/ fio guia cerca de 0,014\", esterilidade: estéril, uso único De acordo com o Termo de Referência do edital.",
+     "especialidad": "balon",
+     "cantidad": 3,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "EDITAL PE 13-089-2026.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08715618000140/compras/2027/1/arquivos/1",
+     "fecha": "2026-12-17"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-17T13:02:41",
+   "historial": [
+    {
+     "fecha": "2026-12-18",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-18",
+   "actualizado": "2026-12-18"
+  },
+  {
+   "id": "br-pncp-82951245000169-1-000139-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:82951245000169-1-000139/2026",
+    "proc:82951245000169:2080/2026"
+   ],
+   "titulo": "Registro de Preços de OPME",
+   "comprador": "ESC-SECRETARIA DE ESTADO DA SAÚDE DE SC",
+   "organismo": "SECRETARIA DE ESTADO DA SAUDE",
+   "lugar": "Florianópolis - SC",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-17",
+   "fechaApertura": "2026-12-16T08:00",
+   "fechaCierre": "2026-12-17T17:00",
+   "montoEstimado": 4862379.05,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/82951245000169/2026/139",
+   "renglonesTotal": 3,
+   "renglones": [
+    {
+     "numero": "Item 1",
+     "descripcion": "Endoprótese bifurcada - comp. de 82 a 149mm.",
+     "especialidad": "endoprotesis",
+     "cantidad": 145,
+     "unidad": "peça",
+     "valorUnitarioEstimado": 17538.53,
+     "valorTotalEstimado": 2543086.85,
+     "estado": "Homologado",
+     "adjudicado": {
+      "proveedor": "E. TAMUSSINO & CIA LTDA",
+      "valorUnitario": 17538.53,
+      "valorTotal": 2543086.85,
+      "fecha": "2026-12-16"
+     }
+    },
+    {
+     "numero": "Item 2",
+     "descripcion": "Endoprótese metálica com Stents de desenho em “Z” 0702040282",
+     "especialidad": "endoprotesis",
+     "cantidad": 54,
+     "unidad": "peça",
+     "valorUnitarioEstimado": 18495.7,
+     "valorTotalEstimado": 998767.8,
+     "estado": "Homologado",
+     "adjudicado": {
+      "proveedor": "E. TAMUSSINO & CIA LTDA",
+      "valorUnitario": 18495.7,
+      "valorTotal": 998767.8,
+      "fecha": "2026-12-16"
+     }
+    },
+    {
+     "numero": "Item 3",
+     "descripcion": "Endoprótese reta p/tratamento de aneurisma 0702040304",
+     "especialidad": "endoprotesis",
+     "cantidad": 78,
+     "unidad": "peça",
+     "valorUnitarioEstimado": 16929.8,
+     "valorTotalEstimado": 1320524.4,
+     "estado": "Homologado",
+     "adjudicado": {
+      "proveedor": "E. TAMUSSINO & CIA LTDA",
+      "valorUnitario": 16929.8,
+      "valorTotal": 1320524.4,
+      "fecha": "2026-12-16"
+     }
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Edital SES 00660/2026",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/82951245000169/compras/2026/139/arquivos/1",
+     "fecha": "2026-12-17"
+    }
+   ],
+   "ganadores": [
+    "E. TAMUSSINO & CIA LTDA"
+   ],
+   "etapa": "adjudicacion",
+   "actualizacionFuente": "2026-12-17T13:23:33",
+   "historial": [
+    {
+     "fecha": "2026-12-18",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-18",
+   "actualizado": "2026-12-18"
+  },
+  {
+   "id": "br-pncp-46854998000192-1-000003-2027",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:46854998000192-1-000003/2027",
+    "proc:46854998000192:6210.2026/0011004-1"
+   ],
+   "titulo": "CATETER PARA DIAGNÓSTICO “HIGH FLOW E CATETER BALÃO PARA DILATAÇÃO ESOFÁGICA",
+   "comprador": "PMSP - HOSPITAL DO SERVIDOR PÚBLICO MUNICIPAL",
+   "organismo": "HOSPITAL DO SERVIDOR PUBLICO MUNICIPAL",
+   "lugar": "São Paulo - SP",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-17",
+   "fechaApertura": "2026-12-18T08:00",
+   "fechaCierre": "2027-01-12T09:00",
+   "montoEstimado": 0,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/46854998000192/2027/3",
+   "renglonesTotal": 3,
+   "renglones": [
+    {
+     "numero": "Item 1",
+     "descripcion": "Cateter P/ Hemodinâmica material: polímero, tipo curva: pigtail, dimensões: cerca de 5 fr x 100, esterilidade: estéril, uso único",
+     "especialidad": "hemodinamia",
+     "cantidad": 24,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "003-2027 - Cateter High Flow + Cateter Balao - Ata de RP.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46854998000192/compras/2027/3/arquivos/1",
+     "fecha": "2026-12-17"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-17T14:20:17",
+   "historial": [
+    {
+     "fecha": "2026-12-18",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-18",
+   "actualizado": "2026-12-18"
+  },
+  {
+   "id": "br-pncp-46854998000192-1-000006-2027",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:46854998000192-1-000006/2027",
+    "proc:46854998000192:6210.2026/0001884-6"
+   ],
+   "titulo": "ESTABILIZADOR PARA CIRURGIA CORONÁRIA COM MECANISMO DE SUCÇÃO",
+   "comprador": "PMSP - HOSPITAL DO SERVIDOR PÚBLICO MUNICIPAL",
+   "organismo": "HOSPITAL DO SERVIDOR PUBLICO MUNICIPAL",
+   "lugar": "São Paulo - SP",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-17",
+   "fechaApertura": "2026-12-18T08:00",
+   "fechaCierre": "2027-01-14T09:00",
+   "montoEstimado": 0,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/46854998000192/2027/6",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Item 1",
+     "descripcion": "Estabilizador Uso Médico tipo: de tecido para cirurgia cardíaca, componentes: 2 estabilizadores ligados a braço articulado, outros componentes: válvula retenção, características adicionais: descartável, estéril, uso único",
+     "especialidad": "valvula_quirurgica",
+     "cantidad": 3,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "006-2027 - Estabilizador Cir Coronaria - Ata de RP.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46854998000192/compras/2027/6/arquivos/1",
+     "fecha": "2026-12-17"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-17T14:42:16",
+   "historial": [
+    {
+     "fecha": "2026-12-18",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-18",
+   "actualizado": "2026-12-18"
+  },
+  {
+   "id": "br-pncp-46068425000133-1-000087-2027",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:46068425000133-1-000087/2027",
+    "proc:46068425000133:01-P-37795/2026"
+   ],
+   "titulo": "PE DGA Nº 90580/2026 - Registro de Preços de Prótese Arterial em PTFE",
+   "comprador": "ESP-UNIVERSIDADE ESTADUAL DE CAMPINAS",
+   "organismo": "UNIVERSIDADE ESTADUAL DE CAMPINAS",
+   "lugar": "Campinas - SP",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-17",
+   "fechaApertura": "2026-12-18T08:30",
+   "fechaCierre": "2027-01-22T09:00",
+   "montoEstimado": 0,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/46068425000133/2027/87",
+   "renglonesTotal": 11,
+   "renglones": [
+    {
+     "numero": "Item 1",
+     "descripcion": "Prótese Vascular tipo: enxerto, origem: inorgânico, matéria prima: ptfe, modelo: reto, diâmetro: diâmetro 6, componentes: c/ reforço externo, tipo uso: uso único, estéril",
+     "especialidad": "valvula_quirurgica",
+     "cantidad": 20,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 2",
+     "descripcion": "Prótese Vascular tipo: enxerto, origem: inorgânico, matéria prima: ptfe, modelo: reto, diâmetro: diâmetro 5, componentes: c/ reforço externo, tipo uso: uso único, estéril",
+     "especialidad": "valvula_quirurgica",
+     "cantidad": 15,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 3",
+     "descripcion": "Prótese Vascular tipo: enxerto, origem: inorgânico, matéria prima: ptfe, expandido, modelo: reto, diâmetro: diâmetro 7, componentes: c/ reforço externo, tipo uso: uso único, estéril",
+     "especialidad": "valvula_quirurgica",
+     "cantidad": 20,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 4",
+     "descripcion": "Prótese Vascular tipo: enxerto, origem: inorgânico, matéria prima: ptfe, modelo: reto, diâmetro: diâmetro 8, componentes: c/ reforço externo, tipo uso: uso único, estéril",
+     "especialidad": "valvula_quirurgica",
+     "cantidad": 20,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 5",
+     "descripcion": "Prótese Vascular tipo: enxerto, origem: inorgânico, matéria prima: ptfe, expandido, modelo: reto, diâmetro: diâmetro 7, componentes: c/ reforço externo, tipo uso: uso único, estéril",
+     "especialidad": "valvula_quirurgica",
+     "cantidad": 15,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 6",
+     "descripcion": "Prótese Vascular tipo: enxerto, origem: inorgânico, matéria prima: ptfe, modelo: reto, diâmetro: diâmetro 8, componentes: c/ reforço externo, tipo uso: uso único, estéril",
+     "especialidad": "valvula_quirurgica",
+     "cantidad": 15,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 7",
+     "descripcion": "Prótese Vascular tipo: enxerto, origem: inorgânico, matéria prima: ptfe, modelo: reto, diâmetro: diâmetro 5, tipo uso: uso único, estéril",
+     "especialidad": "valvula_quirurgica",
+     "cantidad": 15,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 8",
+     "descripcion": "Prótese Vascular tipo: enxerto, origem: inorgânico, matéria prima: ptfe, modelo: reto, diâmetro: diâmetro 6, tipo uso: uso único, estéril",
+     "especialidad": "valvula_quirurgica",
+     "cantidad": 15,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 9",
+     "descripcion": "Prótese Vascular tipo: enxerto, origem: inorgânico, matéria prima: ptfe, modelo: reto, diâmetro: diâmetro 7, tipo uso: uso único, estéril",
+     "especialidad": "valvula_quirurgica",
+     "cantidad": 15,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 10",
+     "descripcion": "Prótese Vascular tipo: enxerto, origem: inorgânico, matéria prima: ptfe, modelo: reto, diâmetro: diâmetro 8, tipo uso: uso único, estéril",
+     "especialidad": "valvula_quirurgica",
+     "cantidad": 15,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 11",
+     "descripcion": "Prótese Vascular tipo: enxerto, origem: inorgânico, matéria prima: ptfe, modelo: reto, diâmetro: diâmetro 20, tipo uso: uso único, estéril",
+     "especialidad": "valvula_quirurgica",
+     "cantidad": 15,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "37795-2026-Edital de RP com anexos-assinado.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46068425000133/compras/2027/87/arquivos/1",
+     "fecha": "2026-12-17"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-17T15:25:47",
+   "historial": [
+    {
+     "fecha": "2026-12-18",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-18",
+   "actualizado": "2026-12-18"
+  },
+  {
+   "id": "br-pncp-92787118000120-1-001174-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:92787118000120-1-001174/2026",
+    "proc:92787118000120:2512/26"
+   ],
+   "titulo": "O presente Pregão Eletrônico tem por objeto Material Médico Hospitalar (AGULHAS E DIVERSOS), pelo Sistema de Registro de Preços, pelo período de 12 (doze) meses, podendo a ata de registro de preços ser prorrogada, no todo ou em parte, até o limite estabelecido do Regulamento Interno de licitações do Grupo Hospitalar Conceição, mediante acordo entre as partes, para o HOSPITAL GERAL DE BONSUCESSO, filial do GRUPO HOSPITALAR CONCEIÇÃO S.A., conforme especificações e condições constantes deste edita",
+   "comprador": "HOSPITAL NOSSA SENHORA DA CONCEICAO S A",
+   "organismo": "HOSPITAL NOSSA SENHORA DA CONCEICAO S/A",
+   "lugar": "Porto Alegre - RS",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-17",
+   "fechaApertura": "2026-12-16T12:00",
+   "fechaCierre": "2027-01-13T09:30",
+   "montoEstimado": 0.48,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/92787118000120/2026/1174",
+   "renglonesTotal": 43,
+   "renglones": [
+    {
+     "numero": "Item 190001",
+     "descripcion": "Código GHC: 32415\nEspecificação: CATETER ANGIOGRAFICO TIPO \u001cJR\u001d, 4Fr, CURVA 4,0 DE 80 A 100cm, ESTERIL - \nUnidade: UNIDADE",
+     "especialidad": "hemodinamia",
+     "cantidad": 60,
+     "unidad": "UNIDADE",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "EDITAL1039-2026.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92787118000120/compras/2026/1174/arquivos/1",
+     "fecha": "2026-12-17"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-17T18:30:42",
+   "historial": [
+    {
+     "fecha": "2026-12-18",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-18",
+   "actualizado": "2026-12-18"
+  },
+  {
+   "id": "br-pncp-92787118000120-1-001177-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:92787118000120-1-001177/2026",
+    "proc:92787118000120:2507/26"
+   ],
+   "titulo": "O presente Pregão Eletrônico tem por objeto Material Médico Hospitalar (CÂNULAS, TUBOS E OUTROS), pelo Sistema de Registro de Preços, pelo período de 12 (doze) meses, podendo a ata de registro de preços ser prorrogada, no todo ou em parte, até o limite estabelecido do Regulamento Interno de licitações do Grupo Hospitalar Conceição, mediante acordo entre as partes, para o GRUPO HOSPITALAR CONCEIÇÃO S.A. e Filiais, conforme especificações e condições constantes deste edital e seus anexos.",
+   "comprador": "HOSPITAL NOSSA SENHORA DA CONCEICAO S A",
+   "organismo": "HOSPITAL NOSSA SENHORA DA CONCEICAO S/A",
+   "lugar": "Porto Alegre - RS",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-17",
+   "fechaApertura": "2026-12-16T12:00",
+   "fechaCierre": "2027-01-18T09:30",
+   "montoEstimado": 0,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/92787118000120/2026/1177",
+   "renglonesTotal": 50,
+   "renglones": [
+    {
+     "numero": "Item 130001",
+     "descripcion": "Código GHC: 35962\nEspecificação: CONECTOR RETO 3/8\u001d X 3/8\u001d COM LUER PARA CIRCULACAO EXTRACORPOREA, DESCARTAVEL, ESTERIL - \nUnidade: UNIDADE",
+     "especialidad": "soporte",
+     "cantidad": 180,
+     "unidad": "UNIDADE",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "EDITAL1037-2026.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92787118000120/compras/2026/1177/arquivos/1",
+     "fecha": "2026-12-17"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-17T18:30:59",
+   "historial": [
+    {
+     "fecha": "2026-12-18",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-18",
+   "actualizado": "2026-12-18"
+  },
   {
    "id": "br-pncp-46854998000192-1-000803-2026",
    "pais": "br",

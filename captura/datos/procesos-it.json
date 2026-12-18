@@ -1,6 +1,455 @@
 {
- "actualizado": "2026-12-17",
+ "actualizado": "2026-12-18",
  "procesos": [
+  {
+   "id": "it-ted-c4685bb4-024f-4d1d-b7d4-14cf855226f1",
+   "pais": "it",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:883789-2026",
+    "tedproc:c4685bb4-024f-4d1d-b7d4-14cf855226f1"
+   ],
+   "titulo": "Gara mediante procedura aperta, ai sensi degli artt. 25 e 71 D. Lgs. 36/2023 e ss.mm.ii., suddivisa in 57 lotti unici e inscindibili, da svolgersi su piattaforma telematica Appalti e Contratti e-procurement, per la fornitura, in somministrazione ed in conto deposito triennale, con opzione di proroga annuale ed eventuale utilizzo del quinto d'obbligo, di materiale di consumo per Cardiologia interve",
+   "comprador": "A.O.U. Policlinico \"Gaspare Rodolico - San Marco\" U.O.C. Settore Acquisti e Logistica",
+   "lugar": "CATANIA (CT)",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-18",
+   "fechaCierre": null,
+   "montoEstimado": 10564712.5,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/it/notice/-/detail/883789-2026",
+   "renglonesTotal": 19,
+   "renglones": [
+    {
+     "numero": "Lote 3",
+     "descripcion": "LOTTO 3: PROCEDURA APERTA MATERIALE DI CONSUMO PER CARDIOLOGIA INTERVENTISTICA STRUTTURALE - SISTEMA PER L'ANNULOPLASTICA DELLA VALVOLA TRICUSPIDE",
+     "especialidad": "valvula_quirurgica",
+     "cpv": "33190000",
+     "valorTotalEstimado": 546250,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 4",
+     "descripcion": "LOTTO 4: PROCEDURA APERTA MATERIALE DI CONSUMO PER CARDIOLOGIA INTERVENTISTICA STRUTTURALE - BIOPROTESI PER IL TRATTAMENTO DELL'INSUFFICIENZA TRICUSPIDALICA",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 688750,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 7",
+     "descripcion": "LOTTO 7: PROCEDURA APERTA MATERIALE DI CONSUMO PER CARDIOLOGIA INTERVENTISTICA STRUTTURALE - VALVOLA AORTICA AUTOESPANDIBILE",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 427500,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 8",
+     "descripcion": "LOTTO 8: PROCEDURA APERTA MATERIALE DI CONSUMO PER CARDIOLOGIA INTERVENTISTICA STRUTTURALE - VALVOLA AORTICA BALLOON EXPANDABLE",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 4037500,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 9",
+     "descripcion": "LOTTO 9: PROCEDURA APERTA MATERIALE DI CONSUMO PER CARDIOLOGIA INTERVENTISTICA STRUTTURALE - PALLONE PER DILATAZIONE POLMONARE / AORTA E MITRALE",
+     "especialidad": "balon",
+     "cpv": "33190000",
+     "valorTotalEstimado": 380000,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 10",
+     "descripcion": "LOTTO 10: PROCEDURA APERTA MATERIALE DI CONSUMO PER CARDIOLOGIA INTERVENTISTICA STRUTTURALE - INTRODUTTORE ESPANDIBILE PER ACCESSO VASCOLARE PERIFERICO",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 684000,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 14",
+     "descripcion": "LOTTO 14: PROCEDURA APERTA MATERIALE DI CONSUMO PER CARDIOLOGIA INTERVENTISTICA STRUTTURALE - SISTEMA DI PROTEZIONE CEREBRALE",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 142500,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 18",
+     "descripcion": "LOTTO 18: PROCEDURA APERTA MATERIALE DI CONSUMO PER CARDIOLOGIA INTERVENTISTICA STRUTTURALE - SISTEMA PERCUTANEO A DOPPIO DISCO PER L’OCCLUSIONE DEL FORAME OVALE",
+     "especialidad": "oclusor",
+     "cpv": "33190000",
+     "valorTotalEstimado": 2223000,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 24",
+     "descripcion": "LOTTO 24: PROCEDURA APERTA MATERIALE DI CONSUMO PER CARDIOLOGIA INTERVENTISTICA STRUTTURALE - INTRODUTTORE STEERABLE BIDIREZIONALE",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 90250,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 25",
+     "descripcion": "LOTTO 25: PROCEDURA APERTA MATERIALE DI CONSUMO PER CARDIOLOGIA INTERVENTISTICA STRUTTURALE - STENT AORTICO NUDO E RICOPERTO IN PTFE LIBERO E PREMONTATO",
+     "especialidad": "stent",
+     "cpv": "33190000",
+     "valorTotalEstimado": 57000,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 26",
+     "descripcion": "LOTTO 26: PROCEDURA APERTA MATERIALE DI CONSUMO PER CARDIOLOGIA INTERVENTISTICA STRUTTURALE - SISTEMI DI RECUPERO TIPO SNARE",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 22087.5,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 27",
+     "descripcion": "LOTTO 27: PROCEDURA APERTA MATERIALE DI CONSUMO PER CARDIOLOGIA INTERVENTISTICA STRUTTURALE - CATETERE 4-D PER ECOGRAFIA INTRACARDIACA",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 247000,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 28",
+     "descripcion": "LOTTO 28: PROCEDURA APERTA MATERIALE DI CONSUMO PER CARDIOLOGIA INTERVENTISTICA STRUTTURALE - CATETERE PER ECOGRAFIA INTRACARDIACA",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 28500,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 31",
+     "descripcion": "LOTTO 31: PROCEDURA APERTA MATERIALE DI CONSUMO PER CARDIOLOGIA INTERVENTISTICA STRUTTURALE - SISTEMA PER LA DENERVAZIONE RENALE",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 190000,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 32",
+     "descripcion": "LOTTO 32: PROCEDURA APERTA MATERIALE DI CONSUMO PER CARDIOLOGIA INTERVENTISTICA STRUTTURALE - AGO PER PUNTURA TRANSETTALE",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 47500,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 36",
+     "descripcion": "LOTTO 36: PROCEDURA APERTA MATERIALE DI CONSUMO PER CARDIOLOGIA INTERVENTISTICA STRUTTURALE - SISTEMA PER LA DENERVAZIONE RENALE PER ACCESSO FEMORALE",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 237500,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 39",
+     "descripcion": "LOTTO 39: PROCEDURA APERTA MATERIALE DI CONSUMO PER CARDIOLOGIA INTERVENTISTICA STRUTTURALE - PROTESI ENDOCORONARICA A RILASCIO DI FARMACO",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 118750,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 40",
+     "descripcion": "LOTTO 40: PROCEDURA APERTA MATERIALE DI CONSUMO PER CARDIOLOGIA INTERVENTISTICA STRUTTURALE - STENT CORONARICO PER BIFORCAZIONI",
+     "especialidad": "stent",
+     "cpv": "33190000",
+     "valorTotalEstimado": 375250,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 41",
+     "descripcion": "LOTTO 41: PROCEDURA APERTA MATERIALE DI CONSUMO PER CARDIOLOGIA INTERVENTISTICA STRUTTURALE - DISPOSITIVO DA SCAMBIO",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 21375,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 883789-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/883789-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 883789-2026",
+   "historial": [
+    {
+     "fecha": "2026-12-18",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-18",
+   "actualizado": "2026-12-18"
+  },
+  {
+   "id": "it-ted-550074d0-0dac-4b21-9041-dc776279bb7d",
+   "pais": "it",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:882132-2026",
+    "tedproc:550074d0-0dac-4b21-9041-dc776279bb7d"
+   ],
+   "titulo": "Prodotti di elettrofisiologia",
+   "comprador": "A.O. \"SANT'ANNA E SAN SEBASTIANO\"",
+   "lugar": "Caserta",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-18",
+   "fechaCierre": null,
+   "montoEstimado": 4761700,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/it/notice/-/detail/882132-2026",
+   "renglonesTotal": 28,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Elettrocatetere diagnostico con corpo in stabilene ed elettrodi in platino iridio.",
+     "especialidad": "marcapasos",
+     "cpv": "33190000",
+     "valorTotalEstimado": 44200,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 2",
+     "descripcion": "Elettrocatetere diagnostico quadripolare e/o decapolare a curva fissa per studi elettrofisiologici in poliuretano",
+     "especialidad": "electrofisiologia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 74800,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 3",
+     "descripcion": "Elettrocatetere diagnostico in poliuretano con armatura in acciaio inox di lunghezza non inferiore a 120 cm, elettrodi in platino",
+     "especialidad": "marcapasos",
+     "cpv": "33190000",
+     "valorTotalEstimado": 47600,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 4",
+     "descripcion": "Elettrocatetere diagnostico decapolare orientabile bidirezionale in poliuretano con armatura in fili di acciaio ed elettrodi in platino iridio",
+     "especialidad": "marcapasos",
+     "cpv": "33190000",
+     "valorTotalEstimado": 47600,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 5",
+     "descripcion": "Elettrocatetere diagnostico decapolare orientabile con almeno due tipologie di calibro , lunghezza non inferiore a 110 cm, corpo in pebax",
+     "especialidad": "marcapasos",
+     "cpv": "33190000",
+     "valorTotalEstimado": 17680,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 6",
+     "descripcion": "Elettrocatetere diagnostico ventipolare curva orientabile con corpo in poliuretano e punta flessibile, soffice e non armata",
+     "especialidad": "marcapasos",
+     "cpv": "33190000",
+     "valorTotalEstimado": 18700,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 7",
+     "descripcion": "Elettrocatetere diagnostico ventipolare orientabile con punta in poliuretano termoplastico",
+     "especialidad": "marcapasos",
+     "cpv": "33190000",
+     "valorTotalEstimado": 66300,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 8",
+     "descripcion": "Elettrocatetere ablatore con punta di 4 mm e 8 mm in poliuretano con armatura a fili in acciaio e con spaziatura 1-7-4 mm.",
+     "especialidad": "marcapasos",
+     "cpv": "33190000",
+     "valorTotalEstimado": 57800,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 10",
+     "descripcion": "Elettrocatetere irrigato per ablazione a radiofrequenza sia a 6 fori che a 56 fori di irrigazione con sistema di raffreddamento con un sistema a circuito aperto in entrambe le versioni.",
+     "especialidad": "electrofisiologia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 61200,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 11",
+     "descripcion": "Elettrocatetere diagnostico orientabile dotato di 8 spline ciascuna dotata di 6 elettrodi con disponibilità di ampia spaziatura interelettrodica",
+     "especialidad": "marcapasos",
+     "cpv": "33190000",
+     "valorTotalEstimado": 306000,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 12",
+     "descripcion": "Elettrocatetere diagnostico multipolare mappante ad alta densità, bidirezionale asimmetrico con ampia superficie di mappaggio",
+     "especialidad": "marcapasos",
+     "cpv": "33190000",
+     "valorTotalEstimado": 231200,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 13",
+     "descripcion": "Elettrocatetere diagnostico orientabile a multipli elettrodi posizionati su 5 spline con varie spaziature interelettrodiche, dotato di armatura a fili di acciaio inossidabile a doppio intreccio",
+     "especialidad": "marcapasos",
+     "cpv": "33190000",
+     "valorTotalEstimado": 123250,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 14",
+     "descripcion": "Elettrocatetere diagnostico dotato di multipli microelettrodi disposti su 8 spline.",
+     "especialidad": "marcapasos",
+     "cpv": "33190000",
+     "valorTotalEstimado": 244800,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 15",
+     "descripcion": "Elettrocatetere diagnostico decapolare per seno coronarico con sensore magnetico alla punta.",
+     "especialidad": "marcapasos",
+     "cpv": "33190000",
+     "valorTotalEstimado": 25500,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 16",
+     "descripcion": "KIT PER ABLAZIONE ARITMIE SEMPLICI: Il kit deve contenere: Elettrodi di Superficie (patch) ed Elettrocatetere ablatore irrigato",
+     "especialidad": "electrofisiologia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 163200,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 17",
+     "descripcion": "KIT PER ABLAZIONE ARITMIE COMPLESSE: Il kit deve contenere: Elettrodi di Superficie (patch) ed Elettrocatetere ablatore irrigato",
+     "especialidad": "electrofisiologia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 351900,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 18",
+     "descripcion": "KIT PER ABLAZIONE ARITMIE SEMPLICI: Il kit deve contenere: Patches con 6 elettrodi di riferimento in superficie e Catetere ablatore con curva monodirezionale",
+     "especialidad": "electrofisiologia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 74800,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 19",
+     "descripcion": "KIT PER ABLAZIONE ARITMIE COMPLESSE: Il Kit deve contenere : Patches con 6 elettrodi di riferimento in superficie e catetere ablatore con curva mono e bidirezionale",
+     "especialidad": "electrofisiologia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 420750,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 21",
+     "descripcion": "KIT PER ABLAZIONE ARITMIE COMPLESSE: Il Kit deve contenere: Patches con un cerotto magnetico posteriore ed elettrocatetere ablatore.",
+     "especialidad": "electrofisiologia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 265200,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 22",
+     "descripcion": "Elettrocateteri quadripolari per ablazione mediante crioenergia con controllo della temperatura mediante termocoppia.",
+     "especialidad": "electrofisiologia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 51000,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 23",
+     "descripcion": "SISTEMA ONE SHOT PER MAPPAGGIO E TRATTAMENTO DELLA FIBRILLAZIONE ATRIALE MEDIANTE CRIOABLAZIONE DELLE VENE POLMONARI: l Kit deve contenere: elettrocatetere orientabile a pallone, Introduttore dedicato ed elettrocatetere mappante",
+     "especialidad": "electrofisiologia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 136000,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 26",
+     "descripcion": "KIT PER PUNTURA TRANSETTALE COMPOSTO DA: AGO E INTRODUTTORE LUNGO PER PUNTURA TRANSETTALE CON CURVA FISSA.",
+     "especialidad": "hemodinamia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 210800,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 28",
+     "descripcion": "Introduttore orientabile dotato di sensore che consenta la visualizzazione su sistema di mappaggio elettroanatomico tridimensionale",
+     "especialidad": "electrofisiologia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 44200,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 882132-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/882132-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "BOSTON SCIENTIFIC S.P.A.",
+    "JOHNSON & JOHNSON MEDICAL SpA",
+    "JOHNSON & JOHNSON MEDICAL SpA",
+    "ABBOTT MEDICAL ITALIA S.R.L.",
+    "JOHNSON & JOHNSON MEDICAL SpA",
+    "BOSTON SCIENTIFIC S.P.A.",
+    "JOHNSON & JOHNSON MEDICAL SpA",
+    "ABBOTT MEDICAL ITALIA S.R.L.",
+    "ABBOTT MEDICAL ITALIA S.R.L.",
+    "JOHNSON & JOHNSON MEDICAL SpA",
+    "JOHNSON & JOHNSON MEDICAL SpA",
+    "JOHNSON & JOHNSON MEDICAL SpA",
+    "JOHNSON & JOHNSON MEDICAL SpA",
+    "BOSTON SCIENTIFIC S.P.A.",
+    "MEDTRONIC Italia spa",
+    "MEDTRONIC Italia spa",
+    "JOHNSON & JOHNSON MEDICAL SpA",
+    "BOSTON SCIENTIFIC S.P.A.",
+    "ABBOTT MEDICAL ITALIA S.R.L.",
+    "ABBOTT MEDICAL ITALIA S.R.L.",
+    "JOHNSON & JOHNSON MEDICAL SpA",
+    "ABBOTT MEDICAL ITALIA S.R.L.",
+    "JOHNSON & JOHNSON MEDICAL SpA",
+    "ABBOTT MEDICAL ITALIA S.R.L.",
+    "BOSTON SCIENTIFIC S.P.A.",
+    "JOHNSON & JOHNSON MEDICAL SpA",
+    "JOHNSON & JOHNSON MEDICAL SpA",
+    "BOSTON SCIENTIFIC S.P.A."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 882132-2026: BOSTON SCIENTIFIC S.P.A., JOHNSON & JOHNSON MEDICAL SpA, JOHNSON & JOHNSON MEDICAL SpA, ABBOTT MEDICAL ITALIA S.R.L., JOHNSON & JOHNSON MEDICAL SpA, BOSTON SCIENTIFIC S.P.A.",
+   "historial": [
+    {
+     "fecha": "2026-12-18",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-18",
+   "actualizado": "2026-12-18"
+  },
   {
    "id": "it-ted-521f68c1-1a7d-486b-9885-f50ba8cf6825",
    "pais": "it",
