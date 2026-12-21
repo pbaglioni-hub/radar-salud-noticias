@@ -2,6 +2,340 @@
  "actualizado": "2026-12-21",
  "procesos": [
   {
+   "id": "br-pncp-38111778000140-1-000001-2027",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:38111778000140-1-000001/2027",
+    "proc:38111778000140:2026/09945"
+   ],
+   "titulo": "AQUISIÇÃO DE MATERIAIS DE OPME EM REGIME DE CONSIGNAÇÃO, COMPREENDENDO A DISPONIBILIZAÇÃO DE SUPORTE/ORIENTAÇÃO TÉCNICA QUALIFICADA POR PROFISSIONAL ESPECIALISTA DA CONTRATADA, necessários para procedimentos CARDIOLÓGICOS (Prevalecerão as especificações, justificativas técnicas e da necessidade constantes no Documento no Termo de Referência, conforme prevê o item 6.11 do Edital).",
+   "comprador": "EPB-FUNDAÇÃO PARAIBANA DE GESTÃO EM SAÚDE",
+   "organismo": "FUNDACAO PARAIBANA DE GESTAO EM SAUDE -PB  SAUDE",
+   "lugar": "João Pessoa - PB",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-21",
+   "fechaApertura": "2026-12-22T08:00",
+   "fechaCierre": "2027-01-12T09:00",
+   "montoEstimado": 0,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/38111778000140/2027/1",
+   "renglonesTotal": 7,
+   "renglones": [
+    {
+     "numero": "Item 7",
+     "descripcion": "Cateter Multipolar Terapêutico material: polímero radiopaco, modelo: quadripolar, tipo curva: ajustável, tamanho ponta: cerca de 4, diâmetro cateter: cerca de 7, comprimento: cerca de 110, adicionais: c/ manopla, opcionais: sensor de temperatura, esterilidade: estéril, uso único, compatibilidade: compatível c/ gerador de radiofrequência BALÃO OCLUSOR CORDA",
+     "especialidad": "oclusor",
+     "cantidad": 1,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Edital SF n 7002026.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/38111778000140/compras/2027/1/arquivos/1",
+     "fecha": "2026-12-21"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-21T11:15:29",
+   "historial": [
+    {
+     "fecha": "2026-12-21",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-21",
+   "actualizado": "2026-12-21"
+  },
+  {
+   "id": "br-pncp-46522959000198-1-000151-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:46522959000198-1-000151/2026",
+    "proc:46522959000198:68/2026"
+   ],
+   "titulo": "Fornecimento de insumos para o Programa “Café do Trabalhador” e demais secretarias municipais.",
+   "comprador": "Prefeitura Municipal de Mauá - SP",
+   "organismo": "MUNICIPIO DE MAUA",
+   "lugar": "Mauá - SP",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-21",
+   "fechaApertura": "2026-12-30T09:00",
+   "fechaCierre": "2027-01-13T08:59",
+   "montoEstimado": 8023220.18,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/46522959000198/2026/151",
+   "renglonesTotal": 42,
+   "renglones": [
+    {
+     "numero": "Item 3",
+     "descripcion": "BOLO COM MASSA FERMENTADA - TIPO PANETONE OU COLOMBA PASCAL -LOTE 01 - COTA PRINCIPAL",
+     "especialidad": "mitral",
+     "cantidad": 15600,
+     "unidad": "UN",
+     "valorUnitarioEstimado": 7.355,
+     "valorTotalEstimado": 114738,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 7",
+     "descripcion": "BOLO COM MASSA FERMENTADA - TIPO PANETONE OU COLOMBA PASCAL -LOTE 02 - COTA RESERVADA",
+     "especialidad": "mitral",
+     "cantidad": 5200,
+     "unidad": "UN",
+     "valorUnitarioEstimado": 7.355,
+     "valorTotalEstimado": 38246,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 25",
+     "descripcion": "BOLO COM MASSA FERMENTADA - TIPO PANETONE OU COLOMBA PASCAL -LOTE 01 - COTA PRINCIPAL",
+     "especialidad": "mitral",
+     "cantidad": 6750,
+     "unidad": "UN",
+     "valorUnitarioEstimado": 7.355,
+     "valorTotalEstimado": 49646.25,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 29",
+     "descripcion": "BOLO COM MASSA FERMENTADA - TIPO PANETONE OU COLOMBA PASCAL -LOTE 02 - COTA RESERVADA",
+     "especialidad": "mitral",
+     "cantidad": 2250,
+     "unidad": "UN",
+     "valorUnitarioEstimado": 7.355,
+     "valorTotalEstimado": 16548.75,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 37",
+     "descripcion": "BOLO COM MASSA FERMENTADA - TIPO PANETONE OU COLOMBA PASCAL -LOTE 01 - COTA PRINCIPAL",
+     "especialidad": "mitral",
+     "cantidad": 3600,
+     "unidad": "UN",
+     "valorUnitarioEstimado": 7.355,
+     "valorTotalEstimado": 26478,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 39",
+     "descripcion": "BOLO COM MASSA FERMENTADA - TIPO PANETONE OU COLOMBA PASCAL -LOTE 02 - COTA RESERVADA",
+     "especialidad": "mitral",
+     "cantidad": 1200,
+     "unidad": "UN",
+     "valorUnitarioEstimado": 7.355,
+     "valorTotalEstimado": 8826,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "EDITAL (246489)",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46522959000198/compras/2026/151/arquivos/1",
+     "fecha": "2026-12-21"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-21T12:58:52",
+   "historial": [
+    {
+     "fecha": "2026-12-21",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-21",
+   "actualizado": "2026-12-21"
+  },
+  {
+   "id": "br-pncp-05854633000180-1-000066-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:05854633000180-1-000066/2026",
+    "proc:05854633000180:9.2026-056-FMS2026"
+   ],
+   "titulo": "[Portal de Compras Públicas] - REGISTRO DE PREÇOS PARA AQUISIÇÃO DE EQUIPAMENTOS HOSPITALARES, MATERIAIS MÉDICO-HOSPITALARES E ITENS DE SAÚDE PARA ABASTECIMENTO DAS UNIDADES DE SAÚDE DO MUNICÍPIO DE JACUNDÁ/PA (HOSPITAL MUNICIPAL, MELHOR EM CASA, SAMU E DAB), PELO PERÍODO DE 12 (DOZE) MESES, MEDIANTE PREGÃO ELETRÔNICO COM SISTEMA DE REGISTRO DE PREÇOS (SRP) — LEI FEDERAL Nº 14.133/2021.",
+   "comprador": "FUNDO MUNICIPAL DE SAÚDE",
+   "organismo": "MUNICIPIO DE JACUNDA",
+   "lugar": "Jacundá - PA",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-21",
+   "fechaApertura": "2026-12-21T17:30",
+   "fechaCierre": "2027-01-07T07:00",
+   "montoEstimado": 1381158.96,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/05854633000180/2026/66",
+   "renglonesTotal": 79,
+   "renglones": [
+    {
+     "numero": "Item 2",
+     "descripcion": "APARELHO HOLTER GRAVADOR Especificação : Gravador digital para registro da atividade elétrica do coração durante 24 a 72 horas -Cabo: 5 vias -Canais: 3 -Com Digital Imaging and Communications in Medicine - DICOM -Diferenciais: Apnéia do Sono e Marcapasso em todas as gravações -Visualização da qualidade do sinal: Software avançado Monitor -Resolução Digital: 256 amostras/s por canal -Fonte de Alime",
+     "especialidad": "marcapasos",
+     "cantidad": 4,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 6799,
+     "valorTotalEstimado": 27196,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "EDITAL_PREG_O_ELETR_NICO_N__AQUISI__O_DE_EQUIPAMENTOS_HSPITAL_-_assinado.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05854633000180/compras/2026/66/arquivos/1",
+     "fecha": "2026-12-21"
+    },
+    {
+     "titulo": "TR.pdf",
+     "tipo": "Termo de Referência",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05854633000180/compras/2026/66/arquivos/2",
+     "fecha": "2026-12-21"
+    },
+    {
+     "titulo": "DFD.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05854633000180/compras/2026/66/arquivos/3",
+     "fecha": "2026-12-21"
+    },
+    {
+     "titulo": "ETP.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05854633000180/compras/2026/66/arquivos/4",
+     "fecha": "2026-12-21"
+    },
+    {
+     "titulo": "Notas_de_Esclarecimento_e_Retifica__o_de_Datas.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05854633000180/compras/2026/66/arquivos/5",
+     "fecha": "2026-12-21"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-21T16:44:37",
+   "historial": [
+    {
+     "fecha": "2026-12-21",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-21",
+   "actualizado": "2026-12-21"
+  },
+  {
+   "id": "br-pncp-41090291000133-1-000262-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:41090291000133-1-000262/2026",
+    "proc:41090291000133:GC-SEPLAG-010-PL 0031"
+   ],
+   "titulo": "REGISTRO DE PREÇOS, PELO PERÍODO DE 12 (DOZE) MESES, PARA AQUISIÇÃO DE EQUIPAMENTOS MÉDICOS HOSPITALARES, EM 08 LOTES DISTINTOS, TOTALIZANDO 9 (NOVE) ITENS, PARA A SECRETARIA DE SAÚDE.",
+   "comprador": "FUNDO MUNICIPAL DE SAÚDE - FMS",
+   "organismo": "FUNDO MUNICIPAL DE SAUDE",
+   "lugar": "Recife - PE",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-21",
+   "fechaApertura": "2026-12-21T17:00",
+   "fechaCierre": "2027-01-07T09:00",
+   "montoEstimado": 960675.02,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/41090291000133/2026/262",
+   "renglonesTotal": 9,
+   "renglones": [
+    {
+     "numero": "Item 9",
+     "descripcion": "GERADOR DE MARCAPASSO EXTERNO TEMPORÁRIO, CONFORME PARECER DA ENGENHARIA CLÍNICA",
+     "especialidad": "marcapasos",
+     "cantidad": 3,
+     "unidad": "UNIDADE",
+     "valorUnitarioEstimado": 13767.441,
+     "valorTotalEstimado": 41302.323,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "EDITALPE031.2026-assinado.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/41090291000133/compras/2026/262/arquivos/1",
+     "fecha": "2026-12-21"
+    },
+    {
+     "titulo": "PARECER_DA_PROCURADORIA_MUNICIPAL_EDITAL.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/41090291000133/compras/2026/262/arquivos/2",
+     "fecha": "2026-12-21"
+    },
+    {
+     "titulo": "PARECER_DA_PROCURADORIA_MUNICIPAL__CONTRATO_ADMINISTRATIVO.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/41090291000133/compras/2026/262/arquivos/3",
+     "fecha": "2026-12-21"
+    },
+    {
+     "titulo": "PORTARIA_COMPOSICAO_DO_GRUPO_DE_CONTRATACAO.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/41090291000133/compras/2026/262/arquivos/4",
+     "fecha": "2026-12-21"
+    },
+    {
+     "titulo": "AVISOSICREF.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/41090291000133/compras/2026/262/arquivos/5",
+     "fecha": "2026-12-21"
+    },
+    {
+     "titulo": "AVISOENVIODEDOCUMENTACAO.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/41090291000133/compras/2026/262/arquivos/6",
+     "fecha": "2026-12-21"
+    },
+    {
+     "titulo": "PUBLICACAO_AVISO DE ABERTURA DE LICITACAO_DOM.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/41090291000133/compras/2026/262/arquivos/7",
+     "fecha": "2026-12-21"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-21T17:19:57",
+   "historial": [
+    {
+     "fecha": "2026-12-21",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-21",
+   "actualizado": "2026-12-21"
+  },
+  {
    "id": "br-pncp-08715618000140-1-000001-2027",
    "pais": "br",
    "fuentes": [

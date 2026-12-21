@@ -2,25 +2,347 @@
  "actualizado": "2026-12-21",
  "noticias": [
   {
-   "id": "br-pr-hrs-francisco-beltrao-hemodinamica-dez2026",
-   "nivel": "verde",
-   "tipo": "otro",
+   "id": "br-pncp-38111778000140-1-000001-2027",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
    "rubro": "cardiovascular",
-   "fecha": "2026-12-11",
-   "ambito": "Paraná",
-   "organismo": "SESA-PR / FUNEAS",
-   "titulo": "Paraná inaugura bloco de hemodinâmica no Hospital Regional do Sudoeste (Francisco Beltrão) com R$ 11,3 milhões",
-   "resumen": "O Governo do Paraná inaugurou em 11 de dezembro de 2026 o Bloco de Hemodinâmica do Hospital Regional do Sudoeste Dr. Walter Alberto Pecóts, em Francisco Beltrão, com investimento de R$ 11,3 milhões para todo o bloco (sala de hemodinâmica, UTI e CME). Foram criados 10 novos leitos de UTI adulto (de 20 para 30). O serviço vai permitir cateterismo e angioplastia pelo SUS para municípios da 8ª Regional de Saúde, reduzindo deslocamentos de pacientes com infarto.",
-   "accion": "Fornecedores de stents, cateteres, guias e insumos de hemodinâmica: novo centro SUS no sudoeste do Paraná deve gerar demanda de material; acompanhar compras da FUNEAS/SESA-PR.",
+   "etapa": "nueva",
+   "fecha": "2026-12-21",
+   "ambito": "João Pessoa - PB",
+   "organismo": "EPB-FUNDAÇÃO PARAIBANA DE GESTÃO EM SAÚDE",
+   "titulo": "Oclusores: EPB-FUNDAÇÃO PARAIBANA DE GESTÃO EM SAÚDE licita 1 renglón cardiovascular",
+   "resumen": "EPB-FUNDAÇÃO PARAIBANA DE GESTÃO EM SAÚDE publicó \"AQUISIÇÃO DE MATERIAIS DE OPME EM REGIME DE CONSIGNAÇÃO, COMPREENDENDO A DISPONIBILIZAÇÃO DE SUPORTE/ORIENTAÇÃO TÉCNICA QUALIFICADA POR PROFISSIONAL ESPECIALISTA DA CONTRATADA, necessários para procedimentos CARDIOLÓGIC…\" (1 de 7 renglones son cardiovasculares). Productos: oclusores. Cierre de ofertas: 12/1/2027 09:00. Detectado automáticamente en PNCP.",
+   "accion": "Proveedores de oclusores: revisar los renglones y los anexos y ofertar antes del 12/1/2027.",
+   "licitaciones": [
+    {
+     "numero": "Item 7 (PNCP 38111778000140-1-000001/2027)",
+     "objeto": "Cateter Multipolar Terapêutico material: polímero radiopaco, modelo: quadripolar, tipo curva: ajustável, tamanho ponta: cerca de 4, diâmetro cateter: cerca de 7, comprimento: cerca de 110, adicionais: c/ manopla, opcion…",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Cateter Multipolar Terapêutico material: polímero radiopaco, modelo: quadripolar, tipo curva: ajustável, tamanho ponta: cerca de 4, diâmetro cateter: cerca de 7, comprimento: cerca de 110, adicionais: c/ manopla, opcion…"
+      }
+     },
+     "apertura": "2027-01-12",
+     "hora": "09:00",
+     "lugar": "PNCP · encerramento das propostas"
+    }
+   ],
+   "renglones_total": 7,
+   "claves": [
+    "pncp:38111778000140-1-000001/2027",
+    "proc:38111778000140:2026/09945"
+   ],
+   "anexos": [
+    {
+     "titulo": "Edital SF n 7002026.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/38111778000140/compras/2027/1/arquivos/1",
+     "fecha": "2026-12-21"
+    }
+   ],
    "fuente": {
-    "nombre": "Secretaria da Saúde do Paraná",
-    "url": "https://www.saude.pr.gov.br/Noticia/Estado-investe-R-113-milhoes-em-Bloco-de-Hemodinamica-para-o-Hospital-Regional-do-Sudoeste"
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas) – 38111778000140-1-000001/2027",
+    "url": "https://pncp.gov.br/app/editais/38111778000140/2027/1"
    },
+   "automatica": true,
    "trad": {
     "en": {
-     "titulo": "Paraná opens a cath lab block at the Southwest Regional Hospital (Francisco Beltrão), BRL 11.3 million",
-     "resumen": "On December 11, 2026, the Paraná state government opened the hemodynamics block of the Dr. Walter Alberto Pecóts Southwest Regional Hospital in Francisco Beltrão, with BRL 11.3 million invested in the whole block (cath lab, ICU and sterilization unit). Ten new adult ICU beds were added (from 20 to 30). The service will provide catheterization and angioplasty through SUS for municipalities of the 8th Health Region, reducing transfers of heart-attack patients.",
-     "accion": "Suppliers of stents, catheters, guidewires and cath-lab supplies: a new SUS center in southwestern Paraná should generate demand; follow FUNEAS/SESA-PR purchases."
+     "titulo": "Occluders: EPB-FUNDAÇÃO PARAIBANA DE GESTÃO EM SAÚDE tenders 1 cardiovascular item",
+     "resumen": "EPB-FUNDAÇÃO PARAIBANA DE GESTÃO EM SAÚDE published \"AQUISIÇÃO DE MATERIAIS DE OPME EM REGIME DE CONSIGNAÇÃO, COMPREENDENDO A DISPONIBILIZAÇÃO DE SUPORTE/ORIENTAÇÃO TÉCNICA QUALIFICADA POR PROFISSIONAL ESPECIALISTA DA CONTRATADA, necessários para procedimentos CARDIOLÓGIC…\" (1 of 7 items are cardiovascular). Products: occluders. Bid deadline: 12/1/2027 09:00. Detected automatically on PNCP.",
+     "accion": "Suppliers of occluders: review the items and attachments and bid before 12/1/2027."
+    }
+   }
+  },
+  {
+   "id": "br-pncp-46522959000198-1-000151-2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-21",
+   "ambito": "Mauá - SP",
+   "organismo": "Prefeitura Municipal de Mauá - SP",
+   "titulo": "Intervencionismo mitral: Prefeitura Municipal de Mauá - SP licita 6 renglones cardiovasculares por R$ 254.483,00",
+   "resumen": "Prefeitura Municipal de Mauá - SP publicó \"Fornecimento de insumos para o Programa “Café do Trabalhador” e demais secretarias municipais.\" (6 de 42 renglones son cardiovasculares). Productos: intervencionismo mitral. Valor estimado de los renglones cardiovasculares: R$ 254.483,00. Cierre de ofertas: 13/1/2027 08:59. Detectado automáticamente en PNCP.",
+   "accion": "Proveedores de intervencionismo mitral: revisar los renglones y los anexos y ofertar antes del 13/1/2027.",
+   "licitaciones": [
+    {
+     "numero": "Item 3 (PNCP 46522959000198-1-000151/2026)",
+     "objeto": "BOLO COM MASSA FERMENTADA - TIPO PANETONE OU COLOMBA PASCAL -LOTE 01 - COTA PRINCIPAL",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "BOLO COM MASSA FERMENTADA - TIPO PANETONE OU COLOMBA PASCAL -LOTE 01 - COTA PRINCIPAL"
+      }
+     },
+     "apertura": "2027-01-13",
+     "hora": "08:59",
+     "lugar": "PNCP · encerramento das propostas",
+     "monto": "R$ 114.738,00"
+    },
+    {
+     "numero": "Item 7 (PNCP 46522959000198-1-000151/2026)",
+     "objeto": "BOLO COM MASSA FERMENTADA - TIPO PANETONE OU COLOMBA PASCAL -LOTE 02 - COTA RESERVADA",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "BOLO COM MASSA FERMENTADA - TIPO PANETONE OU COLOMBA PASCAL -LOTE 02 - COTA RESERVADA"
+      }
+     },
+     "apertura": "2027-01-13",
+     "hora": "08:59",
+     "lugar": "PNCP · encerramento das propostas",
+     "monto": "R$ 38.246,00"
+    },
+    {
+     "numero": "Item 25 (PNCP 46522959000198-1-000151/2026)",
+     "objeto": "BOLO COM MASSA FERMENTADA - TIPO PANETONE OU COLOMBA PASCAL -LOTE 01 - COTA PRINCIPAL",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "BOLO COM MASSA FERMENTADA - TIPO PANETONE OU COLOMBA PASCAL -LOTE 01 - COTA PRINCIPAL"
+      }
+     },
+     "apertura": "2027-01-13",
+     "hora": "08:59",
+     "lugar": "PNCP · encerramento das propostas",
+     "monto": "R$ 49.646,25"
+    },
+    {
+     "numero": "Item 29 (PNCP 46522959000198-1-000151/2026)",
+     "objeto": "BOLO COM MASSA FERMENTADA - TIPO PANETONE OU COLOMBA PASCAL -LOTE 02 - COTA RESERVADA",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "BOLO COM MASSA FERMENTADA - TIPO PANETONE OU COLOMBA PASCAL -LOTE 02 - COTA RESERVADA"
+      }
+     },
+     "apertura": "2027-01-13",
+     "hora": "08:59",
+     "lugar": "PNCP · encerramento das propostas",
+     "monto": "R$ 16.548,75"
+    },
+    {
+     "numero": "Item 37 (PNCP 46522959000198-1-000151/2026)",
+     "objeto": "BOLO COM MASSA FERMENTADA - TIPO PANETONE OU COLOMBA PASCAL -LOTE 01 - COTA PRINCIPAL",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "BOLO COM MASSA FERMENTADA - TIPO PANETONE OU COLOMBA PASCAL -LOTE 01 - COTA PRINCIPAL"
+      }
+     },
+     "apertura": "2027-01-13",
+     "hora": "08:59",
+     "lugar": "PNCP · encerramento das propostas",
+     "monto": "R$ 26.478,00"
+    },
+    {
+     "numero": "Item 39 (PNCP 46522959000198-1-000151/2026)",
+     "objeto": "BOLO COM MASSA FERMENTADA - TIPO PANETONE OU COLOMBA PASCAL -LOTE 02 - COTA RESERVADA",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "BOLO COM MASSA FERMENTADA - TIPO PANETONE OU COLOMBA PASCAL -LOTE 02 - COTA RESERVADA"
+      }
+     },
+     "apertura": "2027-01-13",
+     "hora": "08:59",
+     "lugar": "PNCP · encerramento das propostas",
+     "monto": "R$ 8.826,00"
+    }
+   ],
+   "renglones_total": 42,
+   "claves": [
+    "pncp:46522959000198-1-000151/2026",
+    "proc:46522959000198:68/2026"
+   ],
+   "anexos": [
+    {
+     "titulo": "EDITAL (246489)",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46522959000198/compras/2026/151/arquivos/1",
+     "fecha": "2026-12-21"
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas) – 46522959000198-1-000151/2026",
+    "url": "https://pncp.gov.br/app/editais/46522959000198/2026/151"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Mitral interventions: Prefeitura Municipal de Mauá - SP tenders 6 cardiovascular items worth R$ 254.483,00",
+     "resumen": "Prefeitura Municipal de Mauá - SP published \"Fornecimento de insumos para o Programa “Café do Trabalhador” e demais secretarias municipais.\" (6 of 42 items are cardiovascular). Products: mitral interventions. Estimated value of the cardiovascular items: R$ 254.483,00. Bid deadline: 13/1/2027 08:59. Detected automatically on PNCP.",
+     "accion": "Suppliers of mitral interventions: review the items and attachments and bid before 13/1/2027."
+    }
+   }
+  },
+  {
+   "id": "br-pncp-05854633000180-1-000066-2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-21",
+   "ambito": "Jacundá - PA",
+   "organismo": "FUNDO MUNICIPAL DE SAÚDE",
+   "titulo": "Marcapasos / CRT-P: FUNDO MUNICIPAL DE SAÚDE licita 1 renglón cardiovascular por R$ 27.196,00",
+   "resumen": "FUNDO MUNICIPAL DE SAÚDE publicó \"[Portal de Compras Públicas] - REGISTRO DE PREÇOS PARA AQUISIÇÃO DE EQUIPAMENTOS HOSPITALARES, MATERIAIS MÉDICO-HOSPITALARES E ITENS DE SAÚDE PARA ABASTECIMENTO DAS UNIDADES DE SAÚDE DO MUNICÍPIO DE JACUNDÁ/PA (HOSPITAL…\" (1 de 79 renglones son cardiovasculares). Productos: marcapasos / CRT-P. Valor estimado de los renglones cardiovasculares: R$ 27.196,00. Cierre de ofertas: 7/1/2027 07:00. Detectado automáticamente en PNCP.",
+   "accion": "Proveedores de marcapasos / CRT-P: revisar los renglones y los anexos y ofertar antes del 7/1/2027.",
+   "licitaciones": [
+    {
+     "numero": "Item 2 (PNCP 05854633000180-1-000066/2026)",
+     "objeto": "APARELHO HOLTER GRAVADOR Especificação : Gravador digital para registro da atividade elétrica do coração durante 24 a 72 horas -Cabo: 5 vias -Canais: 3 -Com Digital Imaging and Communications in Medicine - DICOM -Difere…",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "APARELHO HOLTER GRAVADOR Especificação : Gravador digital para registro da atividade elétrica do coração durante 24 a 72 horas -Cabo: 5 vias -Canais: 3 -Com Digital Imaging and Communications in Medicine - DICOM -Difere…"
+      }
+     },
+     "apertura": "2027-01-07",
+     "hora": "07:00",
+     "lugar": "PNCP · encerramento das propostas",
+     "monto": "R$ 27.196,00"
+    }
+   ],
+   "renglones_total": 79,
+   "claves": [
+    "pncp:05854633000180-1-000066/2026",
+    "proc:05854633000180:9.2026-056-FMS2026"
+   ],
+   "anexos": [
+    {
+     "titulo": "EDITAL_PREG_O_ELETR_NICO_N__AQUISI__O_DE_EQUIPAMENTOS_HSPITAL_-_assinado.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05854633000180/compras/2026/66/arquivos/1",
+     "fecha": "2026-12-21"
+    },
+    {
+     "titulo": "TR.pdf",
+     "tipo": "Termo de Referência",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05854633000180/compras/2026/66/arquivos/2",
+     "fecha": "2026-12-21"
+    },
+    {
+     "titulo": "DFD.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05854633000180/compras/2026/66/arquivos/3",
+     "fecha": "2026-12-21"
+    },
+    {
+     "titulo": "ETP.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05854633000180/compras/2026/66/arquivos/4",
+     "fecha": "2026-12-21"
+    },
+    {
+     "titulo": "Notas_de_Esclarecimento_e_Retifica__o_de_Datas.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05854633000180/compras/2026/66/arquivos/5",
+     "fecha": "2026-12-21"
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas) – 05854633000180-1-000066/2026",
+    "url": "https://pncp.gov.br/app/editais/05854633000180/2026/66"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Pacemakers / CRT-P: FUNDO MUNICIPAL DE SAÚDE tenders 1 cardiovascular item worth R$ 27.196,00",
+     "resumen": "FUNDO MUNICIPAL DE SAÚDE published \"[Portal de Compras Públicas] - REGISTRO DE PREÇOS PARA AQUISIÇÃO DE EQUIPAMENTOS HOSPITALARES, MATERIAIS MÉDICO-HOSPITALARES E ITENS DE SAÚDE PARA ABASTECIMENTO DAS UNIDADES DE SAÚDE DO MUNICÍPIO DE JACUNDÁ/PA (HOSPITAL…\" (1 of 79 items are cardiovascular). Products: pacemakers / CRT-P. Estimated value of the cardiovascular items: R$ 27.196,00. Bid deadline: 7/1/2027 07:00. Detected automatically on PNCP.",
+     "accion": "Suppliers of pacemakers / CRT-P: review the items and attachments and bid before 7/1/2027."
+    }
+   }
+  },
+  {
+   "id": "br-pncp-41090291000133-1-000262-2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-21",
+   "ambito": "Recife - PE",
+   "organismo": "FUNDO MUNICIPAL DE SAÚDE - FMS",
+   "titulo": "Marcapasos / CRT-P: FUNDO MUNICIPAL DE SAÚDE - FMS licita 1 renglón cardiovascular por R$ 41.302,32",
+   "resumen": "FUNDO MUNICIPAL DE SAÚDE - FMS publicó \"REGISTRO DE PREÇOS, PELO PERÍODO DE 12 (DOZE) MESES, PARA AQUISIÇÃO DE EQUIPAMENTOS MÉDICOS HOSPITALARES, EM 08 LOTES DISTINTOS, TOTALIZANDO 9 (NOVE) ITENS, PARA A SECRETARIA DE SAÚDE.\" (1 de 9 renglones son cardiovasculares). Productos: marcapasos / CRT-P. Valor estimado de los renglones cardiovasculares: R$ 41.302,32. Cierre de ofertas: 7/1/2027 09:00. Detectado automáticamente en PNCP.",
+   "accion": "Proveedores de marcapasos / CRT-P: revisar los renglones y los anexos y ofertar antes del 7/1/2027.",
+   "licitaciones": [
+    {
+     "numero": "Item 9 (PNCP 41090291000133-1-000262/2026)",
+     "objeto": "GERADOR DE MARCAPASSO EXTERNO TEMPORÁRIO, CONFORME PARECER DA ENGENHARIA CLÍNICA",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "GERADOR DE MARCAPASSO EXTERNO TEMPORÁRIO, CONFORME PARECER DA ENGENHARIA CLÍNICA"
+      }
+     },
+     "apertura": "2027-01-07",
+     "hora": "09:00",
+     "lugar": "PNCP · encerramento das propostas",
+     "monto": "R$ 41.302,32"
+    }
+   ],
+   "renglones_total": 9,
+   "claves": [
+    "pncp:41090291000133-1-000262/2026",
+    "proc:41090291000133:GC-SEPLAG-010-PL 0031"
+   ],
+   "anexos": [
+    {
+     "titulo": "EDITALPE031.2026-assinado.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/41090291000133/compras/2026/262/arquivos/1",
+     "fecha": "2026-12-21"
+    },
+    {
+     "titulo": "PARECER_DA_PROCURADORIA_MUNICIPAL_EDITAL.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/41090291000133/compras/2026/262/arquivos/2",
+     "fecha": "2026-12-21"
+    },
+    {
+     "titulo": "PARECER_DA_PROCURADORIA_MUNICIPAL__CONTRATO_ADMINISTRATIVO.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/41090291000133/compras/2026/262/arquivos/3",
+     "fecha": "2026-12-21"
+    },
+    {
+     "titulo": "PORTARIA_COMPOSICAO_DO_GRUPO_DE_CONTRATACAO.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/41090291000133/compras/2026/262/arquivos/4",
+     "fecha": "2026-12-21"
+    },
+    {
+     "titulo": "AVISOSICREF.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/41090291000133/compras/2026/262/arquivos/5",
+     "fecha": "2026-12-21"
+    },
+    {
+     "titulo": "AVISOENVIODEDOCUMENTACAO.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/41090291000133/compras/2026/262/arquivos/6",
+     "fecha": "2026-12-21"
+    },
+    {
+     "titulo": "PUBLICACAO_AVISO DE ABERTURA DE LICITACAO_DOM.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/41090291000133/compras/2026/262/arquivos/7",
+     "fecha": "2026-12-21"
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas) – 41090291000133-1-000262/2026",
+    "url": "https://pncp.gov.br/app/editais/41090291000133/2026/262"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Pacemakers / CRT-P: FUNDO MUNICIPAL DE SAÚDE - FMS tenders 1 cardiovascular item worth R$ 41.302,32",
+     "resumen": "FUNDO MUNICIPAL DE SAÚDE - FMS published \"REGISTRO DE PREÇOS, PELO PERÍODO DE 12 (DOZE) MESES, PARA AQUISIÇÃO DE EQUIPAMENTOS MÉDICOS HOSPITALARES, EM 08 LOTES DISTINTOS, TOTALIZANDO 9 (NOVE) ITENS, PARA A SECRETARIA DE SAÚDE.\" (1 of 9 items are cardiovascular). Products: pacemakers / CRT-P. Estimated value of the cardiovascular items: R$ 41.302,32. Bid deadline: 7/1/2027 09:00. Detected automatically on PNCP.",
+     "accion": "Suppliers of pacemakers / CRT-P: review the items and attachments and bid before 7/1/2027."
     }
    }
   },
@@ -3527,6 +3849,29 @@
      "titulo": "ANVISA opens targeted consultation to revise good-practice rules for human cells and tissues (RDC 836/2023)",
      "resumen": "ANVISA opened Consulta Dirigida 15/2026, proposing amendments to RDC 836/2023, which sets good manufacturing and handling practices for human cells and tissues used in health services. The public comment period runs from December 12, 2026 to January 31, 2027, as reported in ANVISA's December 11, 2026 regulatory update, which also notes ANVISA extended, the same week, the comment deadline for its separate Regulatory Sandbox consultation (CP 1.427/2026) to March 11, 2027.",
      "accion": "Blood and tissue banks, cell-therapy and transplant services should review the draft revision text and submit comments before the January 31, 2027 deadline, since the change could alter compliance requirements for cell/tissue handling facilities."
+    }
+   }
+  },
+  {
+   "id": "br-pr-hrs-francisco-beltrao-hemodinamica-dez2026",
+   "nivel": "verde",
+   "tipo": "otro",
+   "rubro": "cardiovascular",
+   "fecha": "2026-12-11",
+   "ambito": "Paraná",
+   "organismo": "SESA-PR / FUNEAS",
+   "titulo": "Paraná inaugura bloco de hemodinâmica no Hospital Regional do Sudoeste (Francisco Beltrão) com R$ 11,3 milhões",
+   "resumen": "O Governo do Paraná inaugurou em 11 de dezembro de 2026 o Bloco de Hemodinâmica do Hospital Regional do Sudoeste Dr. Walter Alberto Pecóts, em Francisco Beltrão, com investimento de R$ 11,3 milhões para todo o bloco (sala de hemodinâmica, UTI e CME). Foram criados 10 novos leitos de UTI adulto (de 20 para 30). O serviço vai permitir cateterismo e angioplastia pelo SUS para municípios da 8ª Regional de Saúde, reduzindo deslocamentos de pacientes com infarto.",
+   "accion": "Fornecedores de stents, cateteres, guias e insumos de hemodinâmica: novo centro SUS no sudoeste do Paraná deve gerar demanda de material; acompanhar compras da FUNEAS/SESA-PR.",
+   "fuente": {
+    "nombre": "Secretaria da Saúde do Paraná",
+    "url": "https://www.saude.pr.gov.br/Noticia/Estado-investe-R-113-milhoes-em-Bloco-de-Hemodinamica-para-o-Hospital-Regional-do-Sudoeste"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Paraná opens a cath lab block at the Southwest Regional Hospital (Francisco Beltrão), BRL 11.3 million",
+     "resumen": "On December 11, 2026, the Paraná state government opened the hemodynamics block of the Dr. Walter Alberto Pecóts Southwest Regional Hospital in Francisco Beltrão, with BRL 11.3 million invested in the whole block (cath lab, ICU and sterilization unit). Ten new adult ICU beds were added (from 20 to 30). The service will provide catheterization and angioplasty through SUS for municipalities of the 8th Health Region, reducing transfers of heart-attack patients.",
+     "accion": "Suppliers of stents, catheters, guidewires and cath-lab supplies: a new SUS center in southwestern Paraná should generate demand; follow FUNEAS/SESA-PR purchases."
     }
    }
   },
