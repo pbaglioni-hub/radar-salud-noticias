@@ -47,6 +47,12 @@ En licitaciones cardiovasculares el título suele ser genérico ("Adquisición d
 
 ## Fuentes de licitaciones de Argentina (agregado 16/12/2026 a pedido de Pablo)
 
+Agregado 21/12/2026 a pedido de Pablo (hospitales que publican fuera de COMPR.AR y agregadores):
+- Hospital Dr. René Favaloro SAMIC (La Matanza): https://hospitalfavaloro.org/licitaciones/ — lista de PDF (PBCP + pedido de cotización); la fecha y hora de apertura están en el punto 7 del PBCP. Compra cada año laboratorio, descartables, medicamentos, parenterales y mantenimiento biomédico.
+- Hospital Garrahan: https://compras.garrahan.gov.ar/Licitaciones/Llamado — tabla de llamados vigentes con apertura y pliego (el 21/12 estaba vacía).
+- Plataforma PyME (APyME): https://plataformapyme.org/licitaciones — agregador gratuito de COMPR.AR, PBAC, Entre Ríos y Rosario; útil para descubrir compras de hospitales bonaerenses y de Entre Ríos. No es fuente oficial: verificá cada dato en el portal oficial antes de cargar y poné ese portal como fuente.
+- prove.ar: agregador pago, sin datos visibles sin suscripción. No usar como fuente.
+
 En CADA corrida, para Argentina (noticias.json), revisá además estas fuentes buscando licitaciones y compras de salud (hospitales, ministerios de salud, obras sociales provinciales), con prioridad cardiovascular. Usá WebFetch; si un portal no carga, pide login o no tiene buscador público, buscá con WebSearch "licitación <provincia> hospital <rubro>" limitado a su dominio y seguí con la siguiente fuente. No repitas avisos ya cargados (buscá el número de expediente o proceso en noticias.json).
 
 | Fuente | Cobertura | URL |

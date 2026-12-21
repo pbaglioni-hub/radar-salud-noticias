@@ -2,6 +2,97 @@
  "actualizado": "2026-12-21",
  "noticias": [
   {
+   "id": "ar-hdrf-favaloro-licitaciones-salud-2026",
+   "nivel": "verde",
+   "tipo": "licitacion",
+   "rubro": "dispositivos",
+   "fecha": "2026-12-21",
+   "ambito": "Provincia de Buenos Aires (La Matanza)",
+   "organismo": "Hospital General de Agudos Dr. René Favaloro (SAMIC, Ministerio de Salud de la Nación)",
+   "titulo": "Hospital Favaloro (La Matanza): sus licitaciones 2026 de laboratorio, descartables, medicamentos, soluciones parenterales y mantenimiento biomédico",
+   "resumen": "El Hospital Dr. René Favaloro SAMIC publica sus compras en su propia web, fuera de COMPR.AR. En 2026 abrió, entre otras, la Licitación Pública 13/2026 de insumos y reactivos de laboratorio y hemoterapia con equipamiento en comodato y sistema de gestión (apertura 29/10/2026, contrato por 12 meses desde el 1/12/2026), la 12/2026 de mantenimiento de equipamiento biomédico (apertura 8/10/2026), la 11/2026 de descartables y la 10/2026 de medicamentos (apertura 17/09/2026) y la Privada 05/2026 de soluciones parenterales (apertura 15/09/2026). Todas ya abrieron; el hospital repite estas compras cada año.",
+   "accion": "Proveedores de laboratorio, descartables, medicamentos, parenterales y servicio técnico biomédico: registrarse como proveedor del HDRF (compras@hospitalfavaloro.org) y seguir la página de licitaciones del hospital; las consultas se aceptan hasta 2 días hábiles antes de cada apertura y las ofertas se entregan en papel en la Oficina de Compras.",
+   "fuente": {
+    "nombre": "Hospital Dr. René Favaloro – Licitaciones",
+    "url": "https://hospitalfavaloro.org/licitaciones/"
+   },
+   "etapa": "apertura realizada",
+   "licitaciones": [
+    {
+     "numero": "Licitación Pública 13/2026",
+     "objeto": "Insumos y reactivos de laboratorio y hemoterapia con equipamiento en comodato e implementación del sistema de gestión de laboratorio",
+     "apertura": "2026-10-29",
+     "hora": "11:00",
+     "lugar": "Oficina de Compras y Contrataciones, HDRF (Av. Eva Perón 5200, Rafael Castillo, La Matanza)",
+     "rubro": "dispositivos",
+     "trad": {
+      "en": {
+       "objeto": "Laboratory and blood bank reagents and supplies with loaned equipment and laboratory management system"
+      }
+     }
+    },
+    {
+     "numero": "Licitación Pública 12/2026",
+     "objeto": "Mantenimiento de equipamiento biomédico",
+     "apertura": "2026-10-08",
+     "hora": "11:00",
+     "lugar": "Oficina de Compras y Contrataciones, HDRF (Av. Eva Perón 5200, Rafael Castillo, La Matanza)",
+     "rubro": "dispositivos",
+     "trad": {
+      "en": {
+       "objeto": "Biomedical equipment maintenance"
+      }
+     }
+    },
+    {
+     "numero": "Licitación Pública 11/2026",
+     "objeto": "Descartables",
+     "apertura": "2026-09-17",
+     "hora": "12:00",
+     "lugar": "Oficina de Compras y Contrataciones, HDRF (Av. Eva Perón 5200, Rafael Castillo, La Matanza)",
+     "rubro": "dispositivos",
+     "trad": {
+      "en": {
+       "objeto": "Disposable medical supplies"
+      }
+     }
+    },
+    {
+     "numero": "Licitación Pública 10/2026",
+     "objeto": "Medicamentos",
+     "apertura": "2026-09-17",
+     "hora": "10:00",
+     "lugar": "Oficina de Compras y Contrataciones, HDRF (Av. Eva Perón 5200, Rafael Castillo, La Matanza)",
+     "rubro": "medicamentos",
+     "trad": {
+      "en": {
+       "objeto": "Medicines"
+      }
+     }
+    },
+    {
+     "numero": "Licitación Privada 05/2026",
+     "objeto": "Soluciones parenterales",
+     "apertura": "2026-09-15",
+     "hora": "11:00",
+     "lugar": "Oficina de Compras y Contrataciones, HDRF (Av. Eva Perón 5200, Rafael Castillo, La Matanza)",
+     "rubro": "medicamentos",
+     "trad": {
+      "en": {
+       "objeto": "Parenteral solutions"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "Hospital Favaloro (La Matanza): its 2026 tenders for laboratory, disposables, medicines, parenteral solutions and biomedical maintenance",
+     "resumen": "Hospital Dr. René Favaloro SAMIC publishes its purchases on its own website, outside COMPR.AR. In 2026 it opened, among others, Public Tender 13/2026 for laboratory and blood bank reagents with loaned equipment and a management system (opening 29/10/2026, 12-month contract from 1/12/2026), 12/2026 for biomedical equipment maintenance (opening 8/10/2026), 11/2026 for disposables and 10/2026 for medicines (opening 17/09/2026), and Private Tender 05/2026 for parenteral solutions (opening 15/09/2026). All have already opened; the hospital repeats these purchases every year.",
+     "accion": "Suppliers of laboratory products, disposables, medicines, parenteral solutions and biomedical service: register as an HDRF supplier (compras@hospitalfavaloro.org) and follow the hospital's tender page; questions are accepted up to 2 business days before each opening and bids are delivered on paper at the Purchasing Office."
+    }
+   }
+  },
+  {
    "id": "ar-anmat-7973-pk-distribuidora-interjurisdiccional-dic2026",
    "nivel": "amarillo",
    "tipo": "prohibicion",
