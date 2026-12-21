@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18",
+ "actualizado": "2026-12-21",
  "noticias": [
   {
    "id": "mx-imss-umae-bajio-cardiologia-hemodinamia-2027",
@@ -2297,6 +2297,49 @@
      "titulo": "IMSS Cardiology Hospital (Siglo XXI) tenders integrated medical imaging digitization service for 2027",
      "resumen": "On December 15, 2026, the UMAE Hospital de Cardiología, Centro Médico Nacional Siglo XXI (IMSS), published on ComprasMX the summary notice for four national public tenders for January-December 2027 contracts: LA-50-GYR-050GYR057-N-7-2027, an integrated medical service for digitization, post-processing, storage and distribution of medical imaging (January-August 2027); plus N-5-2027 (low-sulfur diesel supply), N-6-2027 (patient transport by specialized and conventional ambulances) and N-8-2027 (food supplies). Clarification meeting on December 16, bid opening on December 23, 2026, and award on December 24 (December 28 for food supplies).",
      "accion": "Medical imaging/digitization service providers should review the terms on ComprasMX before the December 23 bid opening."
+    }
+   }
+  },
+  {
+   "id": "mx-imss-oaxaca-hemodinamia-heri-dic2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-12-17",
+   "ambito": "Oaxaca",
+   "organismo": "IMSS — OOAD Oaxaca (Coordinación de Abastecimiento y Equipamiento)",
+   "titulo": "IMSS Oaxaca licita servicio médico integral de hemodinamia y radiología intervencionista para 2027",
+   "resumen": "El IMSS OOAD Oaxaca publicó el 17 de diciembre de 2026 en CompraMX el resumen de la convocatoria 24/2026, que incluye la licitación pública nacional electrónica LA-50-GYR-050GYR013-N-40-2027: servicio médico integral para hemodinamia y radiología intervencionista (SMI para HERI) durante el ejercicio 2027. La junta de aclaraciones es el 22 de diciembre y la presentación y apertura de proposiciones el 29 de diciembre de 2026 (09:00 horas); el fallo está previsto para el 5 de enero de 2027 (13:30 horas). La misma convocatoria incluye otras tres licitaciones no cardiovasculares (osteosíntesis, refacciones de equipo médico y mantenimiento de montacargas).",
+   "accion": "Proveedores de hemodinamia y radiología intervencionista: descargar bases en CompraMX, participar en la junta de aclaraciones del 22/12 y presentar oferta el 29/12/2026.",
+   "fuente": {
+    "nombre": "Diario Oficial de la Federación (SIDOF)",
+    "url": "https://sidof.segob.gob.mx/notas/docFuente/5808055"
+   },
+   "etapa": "nueva",
+   "claves": [
+    "LA-50-GYR-050GYR013-N-40-2027"
+   ],
+   "renglones_total": 1,
+   "licitaciones": [
+    {
+     "numero": "LA-50-GYR-050GYR013-N-40-2027",
+     "objeto": "Servicio médico integral para hemodinamia y radiología intervencionista (SMI para HERI), ejercicio 2027",
+     "apertura": "2026-12-29",
+     "hora": "09:00",
+     "lugar": "CompraMX — OOAD Oaxaca",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Integral medical service for hemodynamics and interventional radiology (SMI for HERI), fiscal year 2027"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "IMSS Oaxaca tenders integral hemodynamics and interventional radiology service for 2027",
+     "resumen": "IMSS OOAD Oaxaca published the summary of call 24/2026 on CompraMX on December 17, 2026, including national electronic public tender LA-50-GYR-050GYR013-N-40-2027: integral medical service for hemodynamics and interventional radiology (SMI for HERI) for fiscal year 2027. The clarification meeting is December 22 and bids are submitted and opened on December 29, 2026 (09:00); the award is expected January 5, 2027 (13:30). The same call includes three other non-cardiovascular tenders (osteosynthesis, medical equipment parts, and forklift maintenance).",
+     "accion": "Hemodynamics and interventional radiology suppliers: download the terms on CompraMX, attend the December 22 clarification meeting, and submit bids on December 29, 2026."
     }
    }
   }
