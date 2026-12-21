@@ -2,6 +2,116 @@
  "actualizado": "2026-12-21",
  "noticias": [
   {
+   "id": "ar-hospitales-equipamiento-medico-cierres-dic2026-ene2027",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-12-21",
+   "ambito": "Nacional, CABA, Provincia de Buenos Aires y Córdoba",
+   "organismo": "Hospitales públicos (COMPR.AR, PBAC, Buenos Aires Compras)",
+   "titulo": "Hospitales públicos compran monitores, desfibrilador, insumos de UCO y endoscopia y repuestos de imágenes: cierres del 23/12 al 18/1",
+   "resumen": "Siete compras abiertas de hospitales públicos argentinos de equipamiento médico, con cierre de ofertas entre el 23/12/2026 y el 18/1/2027: servicio trimestral de reparación del monitor Mindray de la Unidad Coronaria del Hospital Fernández (23/12); reparación de monitor multiparamétrico del Hospital Fiorito y repuesto de rayos X del Hospital de Moreno (28/12); insumos de endoscopia (29/12) y un monitor desfibrilador (30/12) del Hospital Güemes de Haedo; readecuación del área de ecografía del Hospital Aeronáutico Córdoba (30/12); y elementos de UTI, UCO y emergencias de la Policía Federal (18/1/2027).",
+   "accion": "Proveedores de monitoreo, desfibriladores, endoscopia e imágenes: buscar cada compra por el organismo y el objeto en el portal indicado (COMPR.AR, PBAC o Buenos Aires Compras), descargar el pliego y ofertar antes del cierre.",
+   "fuente": {
+    "nombre": "Plataforma PyME (agregador de COMPR.AR, PBAC y Buenos Aires Compras) – rubro Aparatos Médicos",
+    "url": "https://plataformapyme.org/licitaciones?rubro=7"
+   },
+   "etapa": "convocatoria abierta",
+   "licitaciones": [
+    {
+     "numero": "Buenos Aires Compras (ID 3435602)",
+     "objeto": "Hospital Fernández (CABA) – Unidad Coronaria: servicio de reparación de monitor Mindray, trimestral",
+     "apertura": "2026-12-23",
+     "rubro": "cardiovascular",
+     "lugar": "Cierre de ofertas (fecha del portal)",
+     "trad": {
+      "en": {
+       "objeto": "Fernández Hospital (Buenos Aires City) – Coronary Care Unit: quarterly Mindray monitor repair service"
+      }
+     }
+    },
+    {
+     "numero": "PBAC – PA SAMO 02/27 (ID 3435837)",
+     "objeto": "Hospital Dr. P. Fiorito (Avellaneda) – reparación de monitor multiparamétrico",
+     "apertura": "2026-12-28",
+     "rubro": "dispositivos",
+     "lugar": "Cierre de ofertas (fecha del portal)",
+     "trad": {
+      "en": {
+       "objeto": "Fiorito Hospital (Avellaneda) – multiparameter monitor repair"
+      }
+     }
+    },
+    {
+     "numero": "PBAC – PA 02/2027 SAMO (ID 3435353)",
+     "objeto": "Hospital M. y L. de la Vega (Moreno) – repuesto de equipo de rayos X para diagnóstico por imágenes",
+     "apertura": "2026-12-28",
+     "rubro": "imagenes",
+     "lugar": "Cierre de ofertas (fecha del portal)",
+     "trad": {
+      "en": {
+       "objeto": "De la Vega Hospital (Moreno) – spare part for diagnostic X-ray equipment"
+      }
+     }
+    },
+    {
+     "numero": "PBAC (ID 3435230)",
+     "objeto": "Hospital Dr. L. Güemes (Haedo) – insumos de endoscopia",
+     "apertura": "2026-12-29",
+     "rubro": "dispositivos",
+     "lugar": "Cierre de ofertas (fecha del portal)",
+     "trad": {
+      "en": {
+       "objeto": "Güemes Hospital (Haedo) – endoscopy supplies"
+      }
+     }
+    },
+    {
+     "numero": "PBAC (ID 3435873)",
+     "objeto": "Hospital Dr. L. Güemes (Haedo) – adquisición de monitor desfibrilador",
+     "apertura": "2026-12-30",
+     "rubro": "cardiovascular",
+     "lugar": "Cierre de ofertas (fecha del portal)",
+     "trad": {
+      "en": {
+       "objeto": "Güemes Hospital (Haedo) – defibrillator monitor purchase"
+      }
+     }
+    },
+    {
+     "numero": "COMPR.AR (ID 3435579)",
+     "objeto": "Hospital Aeronáutico Córdoba (Fuerza Aérea) – servicio de readecuación de ecografía en planta baja",
+     "apertura": "2026-12-30",
+     "rubro": "imagenes",
+     "lugar": "Cierre de ofertas (fecha del portal)",
+     "trad": {
+      "en": {
+       "objeto": "Air Force Hospital Córdoba – ultrasound area refurbishment service"
+      }
+     }
+    },
+    {
+     "numero": "COMPR.AR (ID 3435545)",
+     "objeto": "Superintendencia de Bienestar de la Policía Federal – elementos de UTI, UCO y emergencias",
+     "apertura": "2027-01-18",
+     "rubro": "cardiovascular",
+     "lugar": "Cierre de ofertas (fecha del portal)",
+     "trad": {
+      "en": {
+       "objeto": "Federal Police Welfare Superintendency – ICU, coronary care unit and emergency supplies"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "Public hospitals buy monitors, a defibrillator, coronary-care and endoscopy supplies and imaging spare parts: bids close 23/12 to 18/1",
+     "resumen": "Seven open purchases of medical equipment by Argentine public hospitals, with bid deadlines between 23/12/2026 and 18/1/2027: quarterly repair service for the Mindray monitor in Fernández Hospital's Coronary Care Unit (23/12); multiparameter monitor repair at Fiorito Hospital and an X-ray spare part for Moreno Hospital (28/12); endoscopy supplies (29/12) and a defibrillator monitor (30/12) for Güemes Hospital in Haedo; refurbishment of the ultrasound area at the Air Force Hospital in Córdoba (30/12); and ICU, coronary care and emergency supplies for the Federal Police (18/1/2027).",
+     "accion": "Monitoring, defibrillator, endoscopy and imaging suppliers: look up each purchase by buyer and description on the stated portal (COMPR.AR, PBAC or Buenos Aires Compras), download the tender documents and bid before the deadline."
+    }
+   }
+  },
+  {
    "id": "ar-hdrf-favaloro-licitaciones-salud-2026",
    "nivel": "verde",
    "tipo": "licitacion",
