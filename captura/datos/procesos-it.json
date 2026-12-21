@@ -1,6 +1,145 @@
 {
- "actualizado": "2026-12-20",
+ "actualizado": "2026-12-21",
  "procesos": [
+  {
+   "id": "it-ted-078c4493-50df-4de6-9fc9-eb56ae667034",
+   "pais": "it",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:887324-2026",
+    "tedproc:078c4493-50df-4de6-9fc9-eb56ae667034",
+    "ted:887591-2026",
+    "ted:887801-2026",
+    "ted:888074-2026",
+    "ted:889684-2026"
+   ],
+   "titulo": "Elettrodi per Elettrofisiologia",
+   "comprador": "ESTAR - Ente di Supporto Tecnico Amministrativo Regionale",
+   "lugar": "Firenze",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-21",
+   "fechaCierre": null,
+   "montoEstimado": 3549.6,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/it/notice/-/detail/889684-2026",
+   "renglonesTotal": 49,
+   "renglones": [
+    {
+     "numero": "Lote 36",
+     "descripcion": "Inserti auricolari",
+     "especialidad": "electrofisiologia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 10440,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 37",
+     "descripcion": "Elettrodo a filo con cavo",
+     "especialidad": "electrofisiologia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 9280,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 38",
+     "descripcion": "Clip per elettrificazione con cavo",
+     "especialidad": "electrofisiologia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 3549.6,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 39",
+     "descripcion": "Adattatore in schiuma per occhialini PEV",
+     "especialidad": "electrofisiologia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 1160,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 50",
+     "descripcion": "Crema o pasta abrasiva sgrassante per esami elettrofisiologici",
+     "especialidad": "electrofisiologia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 22272,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 887324-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/887324-2026/pdf"
+    },
+    {
+     "titulo": "Aviso TED 887591-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/887591-2026/pdf"
+    },
+    {
+     "titulo": "Aviso TED 887801-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/887801-2026/pdf"
+    },
+    {
+     "titulo": "Aviso TED 888074-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/888074-2026/pdf"
+    },
+    {
+     "titulo": "Aviso TED 889684-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/889684-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "FIAB S.P.A.",
+    "CARDINAL HEALTH ITALY 509 S.R.L.",
+    "AMBU S.R.L.",
+    "MICROMED S.P.A.",
+    "BIONEN S.R.L.",
+    "LAMONEA S.R.L.",
+    "SEDA S.P.A.",
+    "ID & CO SRL",
+    "EB NEURO SPA",
+    "CERACARTA - S.P.A.",
+    "PLAN 1 HEALTH S.R.L.",
+    "OLINTO MARTELLI S.R.L."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 887324-2026",
+   "historial": [
+    {
+     "fecha": "2026-12-21",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-21",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en TED 887591-2026"
+    },
+    {
+     "fecha": "2026-12-21",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en TED 887801-2026: FIAB S.P.A., CARDINAL HEALTH ITALY 509 S.R.L., FIAB S.P.A., AMBU S.R.L., FIAB S.P.A., MICROMED S.P.A. (valor 35.304.043,2 EUR)"
+    },
+    {
+     "fecha": "2026-12-21",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en TED 888074-2026"
+    },
+    {
+     "fecha": "2026-12-21",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en TED 889684-2026"
+    }
+   ],
+   "detectado": "2026-12-21",
+   "actualizado": "2026-12-21"
+  },
   {
    "id": "it-ted-c4685bb4-024f-4d1d-b7d4-14cf855226f1",
    "pais": "it",

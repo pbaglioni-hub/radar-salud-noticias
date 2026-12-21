@@ -1,6 +1,254 @@
 {
- "actualizado": "2026-12-18",
+ "actualizado": "2026-12-20",
  "noticias": [
+  {
+   "id": "it-federico2-napoli-apparecchiature-cardiovascolari-gara4-26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-12-20",
+   "ambito": "Campania",
+   "organismo": "A.O.U. Policlinico Federico II (Nápoles)",
+   "titulo": "Federico II de Nápoles licita 7 lotes de equipos para cardiología (nueva UTIC e hipertensión) por 2,07 M€: ofertas hasta el 5 de enero",
+   "resumen": "La A.O.U. Policlinico Federico II de Nápoles publicó en la plataforma de So.Re.Sa. la GARA 4/26 (bando rectificado): procedimiento abierto en 7 lotes para equipos electromédicos del Departamento de Ciencias Cardiovasculares, destinados a la nueva UTIC y al Centro de Hipertensión («Progetto Cicogna»), con asistencia técnica y mantenimiento full-risk por 24 meses. Importe: 2.069.100 € más IVA. Vencimiento: 05/01/2027 a las 12:00.",
+   "accion": "Proveedores de monitores, equipos de unidad coronaria y diagnóstico cardiovascular deben ofertar antes del 5/1 a las 12:00 en la plataforma de So.Re.Sa.",
+   "fuente": {
+    "nombre": "So.Re.Sa. — Portale gare",
+    "url": "https://siaps.soresa.it/portalegare/index.php/bandi?sort=a_base_asta&sortorder=desc"
+   },
+   "etapa": "nueva",
+   "claves": [
+    "GARA 4/26 — AOU Federico II"
+   ],
+   "renglones_total": 1,
+   "licitaciones": [
+    {
+     "numero": "GARA 4/26 — AOU Federico II",
+     "objeto": "Equipos electromédicos para UTIC y Centro de Hipertensión (7 lotes) con mantenimiento 24 meses",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Electromedical equipment for the CCU and Hypertension Center (7 lots) with 24-month maintenance"
+      }
+     },
+     "apertura": "2027-01-05",
+     "hora": "12:00",
+     "monto": "2.069.100 € + IVA",
+     "lugar": "Nápoles"
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "Federico II Naples tenders 7 lots of cardiology equipment (new CCU and hypertension) worth €2.07M: bids due January 5",
+     "resumen": "Federico II University Hospital in Naples published GARA 4/26 (amended notice) on the So.Re.Sa. platform: an open procedure in 7 lots for electromedical equipment for the Cardiovascular Sciences Department, for the new coronary care unit and the Hypertension Center (\"Progetto Cicogna\"), with technical support and full-risk maintenance for 24 months. Value: €2,069,100 plus VAT. Deadline: 01/05/2027 at 12:00.",
+     "accion": "Suppliers of monitors, CCU equipment and cardiovascular diagnostics should bid before 1/5 at 12:00 on the So.Re.Sa. platform."
+    }
+   }
+  },
+  {
+   "id": "it-cardarelli-ecmo-noleggio-2027",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-12-20",
+   "ambito": "Campania",
+   "organismo": "A.O. Antonio Cardarelli (Nápoles)",
+   "titulo": "Cardarelli de Nápoles licita sistemas ECMO en alquiler por cinco años (960.000 €): ofertas hasta el 26 de enero",
+   "resumen": "La A.O. Cardarelli de Nápoles licita en la plataforma de So.Re.Sa. sistemas ECMO (soporte vital extracorpóreo) en alquiler quinquenal con su material de consumo, para el Centro de Trasplantes y Procurement. Importe: 960.000 €. Vencimiento: 26/01/2027 a las 12:00.",
+   "accion": "Proveedores de ECMO y soporte circulatorio/respiratorio extracorpóreo deben ofertar antes del 26/1 a las 12:00.",
+   "fuente": {
+    "nombre": "So.Re.Sa. — Portale gare",
+    "url": "https://siaps.soresa.it/portalegare/index.php/bandi?sort=a_base_asta&sortorder=desc"
+   },
+   "etapa": "nueva",
+   "claves": [
+    "ECMO noleggio — AO Cardarelli"
+   ],
+   "renglones_total": 1,
+   "licitaciones": [
+    {
+     "numero": "ECMO noleggio — AO Cardarelli",
+     "objeto": "Sistemas ECMO en alquiler quinquenal con material de consumo",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "ECMO systems on five-year rental with consumables"
+      }
+     },
+     "apertura": "2027-01-26",
+     "hora": "12:00",
+     "monto": "960.000 €",
+     "lugar": "Nápoles"
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "Cardarelli Naples tenders ECMO systems on a five-year rental (€960,000): bids due January 26",
+     "resumen": "Cardarelli Hospital in Naples is tendering on the So.Re.Sa. platform ECMO (extracorporeal life support) systems on a five-year rental with consumables, for its Transplant and Procurement Center. Value: €960,000. Deadline: 01/26/2027 at 12:00.",
+     "accion": "ECMO and extracorporeal support suppliers should bid before 1/26 at 12:00."
+    }
+   }
+  },
+  {
+   "id": "it-soresa-stent-campania-sardegna-489m",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-12-20",
+   "ambito": "Campania y Cerdeña",
+   "organismo": "So.Re.Sa. S.p.A. (con la Región Autónoma de Cerdeña)",
+   "titulo": "Campania y Cerdeña: la megalicitación de stents y dispositivos vasculares y coronarios por 489,6 M€ cerró ofertas y está en evaluación",
+   "resumen": "So.Re.Sa., con la Región Autónoma de Cerdeña, licitó por procedimiento abierto el suministro de stents y dispositivos vasculares y coronarios para las aziende sanitarias de Campania y Cerdeña, por 489.557.838 €. El plazo de ofertas venció el 12/11/2026, por lo que el proceso está en evaluación.",
+   "accion": "Las empresas que ofertaron deben seguir la publicación de resultados en la plataforma de So.Re.Sa.; las que no, pueden contactar a los futuros adjudicatarios como distribuidores.",
+   "fuente": {
+    "nombre": "So.Re.Sa. — Portale gare",
+    "url": "https://siaps.soresa.it/portalegare/index.php/bandi?sort=a_base_asta&sortorder=desc"
+   },
+   "etapa": "aclaracion",
+   "claves": [
+    "So.Re.Sa. — Stent e dispositivi vascolari e coronarici"
+   ],
+   "renglones_total": 1,
+   "licitaciones": [
+    {
+     "numero": "So.Re.Sa. — Stent e dispositivi vascolari e coronarici",
+     "objeto": "Stents y dispositivos vasculares y coronarios para Campania y Cerdeña (ofertas cerradas 12/11/2026)",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Stents and vascular and coronary devices for Campania and Sardinia (bids closed 11/12/2026)"
+      }
+     },
+     "monto": "489.557.838 €",
+     "lugar": "Campania y Cerdeña"
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "Campania and Sardinia: the €489.6M stent and vascular/coronary device mega-tender closed bids and is under evaluation",
+     "resumen": "So.Re.Sa., together with the Autonomous Region of Sardinia, ran an open tender for stents and vascular and coronary devices for the health authorities of Campania and Sardinia, worth €489,557,838. The bid deadline was 11/12/2026, so the process is now under evaluation.",
+     "accion": "Bidders should watch for results on the So.Re.Sa. platform; others can approach the future winners as distributors."
+    }
+   }
+  },
+  {
+   "id": "it-ted-078c4493-50df-4de6-9fc9-eb56ae667034",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "adjudicacion",
+   "fecha": "2026-12-21",
+   "ambito": "Firenze",
+   "organismo": "ESTAR - Ente di Supporto Tecnico Amministrativo Regionale",
+   "titulo": "Electrofisiología: ESTAR - Ente di Supporto Tecnico Amministrativo Regionale adjudica 5 renglones cardiovasculares por 46.702 €",
+   "resumen": "ESTAR - Ente di Supporto Tecnico Amministrativo Regionale publicó \"Elettrodi per Elettrofisiologia\" (5 de 49 renglones son cardiovasculares). Productos: electrofisiología. Valor estimado de los renglones cardiovasculares: 46.702 €. Detectado automáticamente en TED.",
+   "accion": "Revisar los renglones y los anexos del proceso.",
+   "licitaciones": [
+    {
+     "numero": "Lote 36 (TED 887324-2026)",
+     "objeto": "Inserti auricolari",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Inserti auricolari"
+      }
+     },
+     "monto": "10.440 €"
+    },
+    {
+     "numero": "Lote 37 (TED 887324-2026)",
+     "objeto": "Elettrodo a filo con cavo",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Elettrodo a filo con cavo"
+      }
+     },
+     "monto": "9280 €"
+    },
+    {
+     "numero": "Lote 38 (TED 887324-2026)",
+     "objeto": "Clip per elettrificazione con cavo",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Clip per elettrificazione con cavo"
+      }
+     },
+     "monto": "3550 €"
+    },
+    {
+     "numero": "Lote 39 (TED 887324-2026)",
+     "objeto": "Adattatore in schiuma per occhialini PEV",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Adattatore in schiuma per occhialini PEV"
+      }
+     },
+     "monto": "1160 €"
+    },
+    {
+     "numero": "Lote 50 (TED 887324-2026)",
+     "objeto": "Crema o pasta abrasiva sgrassante per esami elettrofisiologici",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Crema o pasta abrasiva sgrassante per esami elettrofisiologici"
+      }
+     },
+     "monto": "22.272 €"
+    }
+   ],
+   "renglones_total": 49,
+   "claves": [
+    "ted:887324-2026",
+    "tedproc:078c4493-50df-4de6-9fc9-eb56ae667034",
+    "ted:887591-2026",
+    "ted:887801-2026",
+    "ted:888074-2026",
+    "ted:889684-2026"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 887324-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/887324-2026/pdf"
+    },
+    {
+     "titulo": "Aviso TED 887591-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/887591-2026/pdf"
+    },
+    {
+     "titulo": "Aviso TED 887801-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/887801-2026/pdf"
+    },
+    {
+     "titulo": "Aviso TED 888074-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/888074-2026/pdf"
+    },
+    {
+     "titulo": "Aviso TED 889684-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/889684-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 887324-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/889684-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Electrophysiology: ESTAR - Ente di Supporto Tecnico Amministrativo Regionale awards 5 cardiovascular items worth 46.702 €",
+     "resumen": "ESTAR - Ente di Supporto Tecnico Amministrativo Regionale published \"Elettrodi per Elettrofisiologia\" (5 of 49 items are cardiovascular). Products: electrophysiology. Estimated value of the cardiovascular items: 46.702 €. Detected automatically on TED.",
+     "accion": "Review the items and attachments of the procedure."
+    }
+   }
+  },
   {
    "id": "it-ted-c4685bb4-024f-4d1d-b7d4-14cf855226f1",
    "nivel": "amarillo",

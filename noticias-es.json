@@ -1,6 +1,337 @@
 {
- "actualizado": "2026-12-18",
+ "actualizado": "2026-12-20",
  "noticias": [
+  {
+   "id": "es-getafe-ablacion-single-shot-fa-2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-11-30",
+   "ambito": "Comunidad de Madrid",
+   "organismo": "Hospital Universitario de Getafe (SERMAS)",
+   "titulo": "Hospital de Getafe licita equipos de ablación «single shot» para fibrilación auricular: ofertas hasta el 7 de enero",
+   "resumen": "El Hospital Universitario de Getafe (Servicio Madrileño de Salud) licita el expediente A/SUM-045724/2026 para el suministro de equipos de ablación «single shot» para fibrilación auricular, con un presupuesto base de 450.000 €. El plazo de presentación se abrió el 30/11/2026 y cierra el 07/01/2027.",
+   "accion": "Proveedores de ablación de un solo disparo (crioablación con balón, campo pulsado o radiofrecuencia con balón) deben revisar los pliegos en el Portal de Contratación de la Comunidad de Madrid y ofertar antes del 7 de enero.",
+   "fuente": {
+    "nombre": "Infoconcurso (anuncio A/SUM-045724/2026)",
+    "url": "https://www.infoconcurso.com/2026/2425003-suministro-de-equipos-de-ablacion-single-shot-para-fibrilacion-auricular-para-el-hospital-universitario-de-getafe"
+   },
+   "etapa": "nueva",
+   "claves": [
+    "A/SUM-045724/2026"
+   ],
+   "renglones_total": 1,
+   "licitaciones": [
+    {
+     "numero": "A/SUM-045724/2026",
+     "objeto": "Equipos de ablación «single shot» para fibrilación auricular",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Single-shot ablation systems for atrial fibrillation"
+      }
+     },
+     "apertura": "2027-01-07",
+     "monto": "450.000 €",
+     "lugar": "Hospital Universitario de Getafe"
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "Getafe University Hospital tenders single-shot ablation systems for atrial fibrillation: bids due January 7",
+     "resumen": "Getafe University Hospital (Madrid Health Service) is tendering file A/SUM-045724/2026 for single-shot ablation systems for atrial fibrillation, with a base budget of €450,000. The bidding period opened on 11/30/2026 and closes on 01/07/2027.",
+     "accion": "Single-shot ablation suppliers (cryoballoon, pulsed field or balloon RF) should review the documents on the Madrid procurement portal and bid before January 7."
+    }
+   }
+  },
+  {
+   "id": "es-bellvitge-bombas-extracorporeas-2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-11-25",
+   "ambito": "Cataluña",
+   "organismo": "Institut Català de la Salut — Hospital Universitari de Bellvitge",
+   "titulo": "Bellvitge licita bombas extracorpóreas para los quirófanos de cirugía cardíaca: ofertas hasta el 28 de diciembre",
+   "resumen": "El Institut Català de la Salut licita el expediente CS/AH02/1101488334/27/MAR para el suministro de bombas extracorpóreas para los quirófanos de cardiología del Hospital Universitari de Bellvitge, con un presupuesto base de 960.000. El plazo de presentación se abrió el 25/11/2026 y cierra el 28/12/2026 a las 13:00.",
+   "accion": "Fabricantes de máquinas de circulación extracorpórea deben ofertar antes del 28/12 a las 13:00 en la plataforma de contratación pública de Cataluña.",
+   "fuente": {
+    "nombre": "Infoconcurso (anuncio CS/AH02/1101488334/27/MAR)",
+    "url": "https://www.infoconcurso.com/2026/2421992-subministrament-de-bombes-extracorpories-pels-quirofans-de-cardiologia-de-l-hospital-universitari-de-bellvitge"
+   },
+   "etapa": "nueva",
+   "claves": [
+    "CS/AH02/1101488334/27/MAR"
+   ],
+   "renglones_total": 1,
+   "licitaciones": [
+    {
+     "numero": "CS/AH02/1101488334/27/MAR",
+     "objeto": "Bombas extracorpóreas para quirófanos de cirugía cardíaca",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Extracorporeal pumps for cardiac surgery operating rooms"
+      }
+     },
+     "apertura": "2026-12-28",
+     "hora": "13:00",
+     "monto": "960.000",
+     "lugar": "Hospital Universitari de Bellvitge"
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "Bellvitge tenders extracorporeal pumps for its cardiac surgery operating rooms: bids due December 28",
+     "resumen": "The Catalan Health Institute is tendering file CS/AH02/1101488334/27/MAR for extracorporeal pumps for the cardiology operating rooms of Bellvitge University Hospital, with a base budget of 960,000. The bidding period opened on 11/25/2026 and closes on 12/28/2026 at 13:00.",
+     "accion": "Heart-lung machine manufacturers should bid before 12/28 at 13:00 on the Catalan public procurement platform."
+    }
+   }
+  },
+  {
+   "id": "es-navarra-hemodinamica-hun-255-2027",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-11-26",
+   "ambito": "Navarra",
+   "organismo": "Servicio Navarro de Salud — Osasunbidea",
+   "titulo": "Navarra licita material de hemodinámica para el Hospital Universitario de Navarra por 16,1 M€",
+   "resumen": "El Servicio Navarro de Salud – Osasunbidea licita el expediente SD APRO 255/2027 para el suministro de material sanitario con destino a la Sección de Hemodinámica del Hospital Universitario de Navarra, con un presupuesto base de 16.123.395,73 €. El plazo de presentación se abrió el 26/11/2026 y el anuncio lo muestra abierto hasta el 01/03/2031.",
+   "accion": "Proveedores de stents, balones, guías, catéteres e introductores deben revisar los lotes en el Portal de Contratación de Navarra y presentar oferta mientras el plazo siga abierto.",
+   "fuente": {
+    "nombre": "Infoconcurso (anuncio SD APRO 255/2027)",
+    "url": "https://www.infoconcurso.com/2026/2422903-sd-apro-255-2027-suministro-de-material-sanitario-con-destino-la-seccion-de-hemodinamica-del-hospital-universitario-de-navarra"
+   },
+   "etapa": "nueva",
+   "claves": [
+    "SD APRO 255/2027"
+   ],
+   "renglones_total": 1,
+   "licitaciones": [
+    {
+     "numero": "SD APRO 255/2027",
+     "objeto": "Material sanitario para la Sección de Hemodinámica del Hospital Universitario de Navarra",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Medical supplies for the Cath Lab Section of Navarra University Hospital"
+      }
+     },
+     "monto": "16.123.395,73 €",
+     "lugar": "Hospital Universitario de Navarra"
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "Navarra tenders €16.1M of cath lab supplies for Navarra University Hospital",
+     "resumen": "The Navarra Health Service – Osasunbidea is tendering file SD APRO 255/2027 for medical supplies for the Hemodynamics (cath lab) Section of Navarra University Hospital, with a base budget of €16,123,395.73. The bidding period opened on 11/26/2026 and the notice shows it open until 03/01/2031.",
+     "accion": "Stent, balloon, guidewire, catheter and introducer suppliers should review the lots on the Navarra procurement portal and bid while the period remains open."
+    }
+   }
+  },
+  {
+   "id": "es-canarias-stents-coronarios-15-6m-2026",
+   "nivel": "verde",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-11-30",
+   "ambito": "Canarias",
+   "organismo": "Servicio Canario de la Salud — Consejería de Sanidad",
+   "titulo": "Canarias autoriza 15,6 M€ para un acuerdo marco de stents coronarios para seis hospitales",
+   "resumen": "El Consejo de Gobierno de Canarias autorizó a la Consejería de Sanidad a destinar 15.629.100 € a la contratación del suministro de stents coronarios para seis hospitales del Servicio Canario de la Salud, mediante acuerdo marco por procedimiento abierto, con un plazo de ejecución de dos años prorrogable otros dos. La tramitará la Dirección General de Recursos Económicos.",
+   "accion": "Los fabricantes de stents coronarios deben preparar documentación y precios: la licitación saldrá en los próximos meses en la Plataforma de Contratación.",
+   "fuente": {
+    "nombre": "Canarias7",
+    "url": "https://www.canarias7.es/sociedad/salud/canarias-destina-156-millones-adquirir-stents-coronarios-20261130134609-nt.html"
+   },
+   "etapa": "plan",
+   "claves": [
+    "SCS stents coronarios 2027-2028"
+   ],
+   "renglones_total": 1,
+   "licitaciones": [
+    {
+     "numero": "SCS stents coronarios 2027-2028",
+     "objeto": "Acuerdo marco de stents coronarios para 6 hospitales del SCS (2 años + 2)",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Framework agreement for coronary stents for 6 SCS hospitals (2 years + 2)"
+      }
+     },
+     "monto": "15.629.100 €",
+     "lugar": "Canarias"
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "Canary Islands approves €15.6M for a coronary stent framework agreement for six hospitals",
+     "resumen": "The Canary Islands Government authorized the Health Department to spend €15,629,100 on a coronary stent supply contract for six Canary Health Service hospitals, through an open-procedure framework agreement lasting two years, extendable by two more. The General Directorate of Economic Resources will run the procedure.",
+     "accion": "Coronary stent manufacturers should prepare documents and pricing: the tender will be published on the procurement platform in the coming months."
+    }
+   }
+  },
+  {
+   "id": "es-ted-1ed2a5f9-8bd9-43ff-be79-b68985363e68",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "adjudicacion",
+   "fecha": "2026-12-21",
+   "ambito": "BARCELONA",
+   "organismo": "CONSORCI HOSPITAL CLÍNIC DE BARCELONA (HCB)",
+   "titulo": "Hemodinamia: CONSORCI HOSPITAL CLÍNIC DE BARCELONA (HCB) adjudica 12 renglones cardiovasculares",
+   "resumen": "CONSORCI HOSPITAL CLÍNIC DE BARCELONA (HCB) publicó \"2024-80 SUMINISTRO DE STENTS CORONARIOS PARA HEMODINÁMICA PARA EL HOSPITAL CLÍNIC DE BARCELONA\" (12 renglones). Productos: hemodinamia. Detectado automáticamente en TED.",
+   "accion": "Revisar los renglones y los anexos del proceso.",
+   "licitaciones": [
+    {
+     "numero": "Lote 1 (TED 888733-2026)",
+     "objeto": "2024-80 SUMINISTRO DE STENS CORONARIOS PARA HEMODINÁMICA (LOTE 1).",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "2024-80 SUMINISTRO DE STENS CORONARIOS PARA HEMODINÁMICA (LOTE 1)."
+      }
+     }
+    },
+    {
+     "numero": "Lote 2 (TED 888733-2026)",
+     "objeto": "2024-80 SUMINISTRO DE STENS CORONARIOS PARA HEMODINÁMICA (LOTE 2).",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "2024-80 SUMINISTRO DE STENS CORONARIOS PARA HEMODINÁMICA (LOTE 2)."
+      }
+     }
+    },
+    {
+     "numero": "Lote 3 (TED 888733-2026)",
+     "objeto": "2024-80 SUMINISTRO DE STENS CORONARIOS PARA HEMODINÁMICA (LOTE 3).",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "2024-80 SUMINISTRO DE STENS CORONARIOS PARA HEMODINÁMICA (LOTE 3)."
+      }
+     }
+    },
+    {
+     "numero": "Lote 4 (TED 888733-2026)",
+     "objeto": "2024-80 SUMINISTRO DE STENS CORONARIOS PARA HEMODINÁMICA (LOTE 4 Y 5).",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "2024-80 SUMINISTRO DE STENS CORONARIOS PARA HEMODINÁMICA (LOTE 4 Y 5)."
+      }
+     }
+    },
+    {
+     "numero": "Lote 5 (TED 888733-2026)",
+     "objeto": "2024-80 SUMINISTRO DE STENS CORONARIOS PARA HEMODINÁMICA (LOTE 6 Y 7).",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "2024-80 SUMINISTRO DE STENS CORONARIOS PARA HEMODINÁMICA (LOTE 6 Y 7)."
+      }
+     }
+    },
+    {
+     "numero": "Lote 6 (TED 888733-2026)",
+     "objeto": "2024-80 SUMINISTRO DE STENS CORONARIOS PARA HEMODINÁMICA (LOTE 8).",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "2024-80 SUMINISTRO DE STENS CORONARIOS PARA HEMODINÁMICA (LOTE 8)."
+      }
+     }
+    },
+    {
+     "numero": "Lote 7 (TED 888733-2026)",
+     "objeto": "2024-80 SUMINISTRO DE STENS CORONARIOS PARA HEMODINÁMICA (LOTE 12).",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "2024-80 SUMINISTRO DE STENS CORONARIOS PARA HEMODINÁMICA (LOTE 12)."
+      }
+     }
+    },
+    {
+     "numero": "Lote 8 (TED 888733-2026)",
+     "objeto": "2024-80 SUMINISTRO DE STENS CORONARIOS PARA HEMODINÁMICA (LOTE 13).",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "2024-80 SUMINISTRO DE STENS CORONARIOS PARA HEMODINÁMICA (LOTE 13)."
+      }
+     }
+    },
+    {
+     "numero": "Lote 9 (TED 888733-2026)",
+     "objeto": "2024-80 SUMINISTRO DE STENS CORONARIOS PARA HEMODINÁMICA (LOTE 18).",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "2024-80 SUMINISTRO DE STENS CORONARIOS PARA HEMODINÁMICA (LOTE 18)."
+      }
+     }
+    },
+    {
+     "numero": "Lote 10 (TED 888733-2026)",
+     "objeto": "2024-80 SUMINISTRO DE STENS CORONARIOS PARA HEMODINÁMICA (LOTE 14).",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "2024-80 SUMINISTRO DE STENS CORONARIOS PARA HEMODINÁMICA (LOTE 14)."
+      }
+     }
+    },
+    {
+     "numero": "Lote 11 (TED 888733-2026)",
+     "objeto": "2024-80 SUMINISTRO DE STENS CORONARIOS PARA HEMODINÁMICA (LOTE 15).",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "2024-80 SUMINISTRO DE STENS CORONARIOS PARA HEMODINÁMICA (LOTE 15)."
+      }
+     }
+    },
+    {
+     "numero": "Lote 12 (TED 888733-2026)",
+     "objeto": "2024-80 SUMINISTRO DE STENS CORONARIOS PARA HEMODINÁMICA (LOTE 16).",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "2024-80 SUMINISTRO DE STENS CORONARIOS PARA HEMODINÁMICA (LOTE 16)."
+      }
+     }
+    }
+   ],
+   "renglones_total": 12,
+   "claves": [
+    "ted:888733-2026",
+    "tedproc:1ed2a5f9-8bd9-43ff-be79-b68985363e68",
+    "exp:es:2024-80"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 888733-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/888733-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 888733-2026",
+    "url": "https://ted.europa.eu/es/notice/-/detail/888733-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Cath lab supplies: CONSORCI HOSPITAL CLÍNIC DE BARCELONA (HCB) awards 12 cardiovascular items",
+     "resumen": "CONSORCI HOSPITAL CLÍNIC DE BARCELONA (HCB) published \"2024-80 SUMINISTRO DE STENTS CORONARIOS PARA HEMODINÁMICA PARA EL HOSPITAL CLÍNIC DE BARCELONA\" (12 items). Products: cath lab supplies. Detected automatically on TED.",
+     "accion": "Review the items and attachments of the procedure."
+    }
+   }
+  },
   {
    "id": "es-ted-9e4216cd-d920-4733-9491-8f5d5f28eb0e",
    "nivel": "amarillo",
@@ -378,6 +709,29 @@
      "titulo": "Cath lab supplies, stents: OSAKIDETZA - Servicio Vasco de Salud - Organización Central awards 34 cardiovascular items",
      "resumen": "OSAKIDETZA - Servicio Vasco de Salud - Organización Central published \"Suministro de material de neurorradiología para las Organizacione de Servicios de Osakidetza\" (34 of 110 items are cardiovascular). Products: cath lab supplies, stents. Detected automatically on TED.",
      "accion": "Review the items and attachments of the procedure."
+    }
+   }
+  },
+  {
+   "id": "es-aemps-desabastecimiento-atorvastatina-viatris-dic2026",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "medicamentos",
+   "fecha": "2026-12-18",
+   "ambito": "Nacional",
+   "organismo": "AEMPS",
+   "titulo": "La AEMPS alerta de un desabastecimiento de casi dos meses de Atorvastatina Viatris 20 mg",
+   "resumen": "La AEMPS notifico el 18 de diciembre de 2026 un problema de suministro de Atorvastatina Viatris 20 mg (envase de 28 comprimidos recubiertos, EFG, numero de registro 73731), la unica presentacion comercializada de este medicamento por Viatris en Espana. El desabastecimiento comenzo el 15 de diciembre de 2026 y se preve que dure casi dos meses, con reposicion estimada para el 5 de febrero de 2027. La AEMPS asegura que la continuidad del tratamiento esta garantizada, ya que existen otros medicamentos con el mismo principio activo (atorvastatina) y via de administracion disponibles en el mercado.",
+   "accion": "Farmacias y prescriptores: verificar alternativas con atorvastatina de otros laboratorios para pacientes afectados por el desabastecimiento de Atorvastatina Viatris 20 mg hasta febrero de 2027.",
+   "fuente": {
+    "nombre": "Redaccion Medica (citando AEMPS/CIMA)",
+    "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261218/aemps-desabastecimiento-dos-meses-conocido-tratamiento-colesterol/368778_0.html"
+   },
+   "trad": {
+    "en": {
+     "titulo": "AEMPS warns of a nearly two-month shortage of Atorvastatina Viatris 20 mg",
+     "resumen": "On December 18, 2026, Spain's AEMPS reported a supply problem for Atorvastatina Viatris 20 mg (pack of 28 film-coated tablets, EFG generic, registration no. 73731), the only presentation of this cholesterol-lowering drug marketed by Viatris in Spain. The shortage began on December 15, 2026, and is expected to last nearly two months, with restocking estimated for February 5, 2027. AEMPS states that treatment continuity is guaranteed, since other medicines with the same active ingredient (atorvastatin) and route of administration remain available on the market.",
+     "accion": "Pharmacies and prescribers should check alternatives with atorvastatin from other manufacturers for patients affected by the Atorvastatina Viatris 20 mg shortage until February 2027."
     }
    }
   },
@@ -3906,29 +4260,6 @@
      "titulo": "Cardiovascular: SERMAS transcatheter valve framework agreement (TAVI, mitral, tricuspid and pulmonary) results, in force until December 2026",
      "resumen": "Framework agreement AM PA SUM 13/2025 for transcatheter valve replacement and repair implants (estimated value EUR 137,358,826 excl. tax; 11 lots; 12 months) was signed on 12/22/2025. Awardees per the record: lot 1 (balloon-expandable aortic) Edwards and CathMedical; lot 2 (self-expanding aortic, bovine pericardium) Biosensors, Palex, Epycardio, Abbott and SMT Iberia; lot 3 (self-expanding aortic, porcine pericardium) Medtronic; lots 4–5 (pulmonary) Edwards, Medtronic and Izasa; lot 6 (mitral) Edwards; lot 8 (tricuspid) Edwards; lot 9 (mitral repair) Abbott and Edwards; lot 10 (tricuspid edge-to-edge repair) Abbott. Lots 7 and 11 received no bids. The record does not publish amounts per awardee.",
      "accion": "Transcatheter valve manufacturers: the agreement expires around 12/21/2026 (calculated: signing + 12 months) unless extended; watch for the extension or a new tender, and for the void lots 7 and 11, which may be re-tendered."
-    }
-   }
-  },
-  {
-   "id": "es-aemps-desabastecimiento-atorvastatina-viatris-dic2026",
-   "nivel": "amarillo",
-   "tipo": "otro",
-   "rubro": "medicamentos",
-   "fecha": "2026-12-18",
-   "ambito": "Nacional",
-   "organismo": "AEMPS",
-   "titulo": "La AEMPS alerta de un desabastecimiento de casi dos meses de Atorvastatina Viatris 20 mg",
-   "resumen": "La AEMPS notifico el 18 de diciembre de 2026 un problema de suministro de Atorvastatina Viatris 20 mg (envase de 28 comprimidos recubiertos, EFG, numero de registro 73731), la unica presentacion comercializada de este medicamento por Viatris en Espana. El desabastecimiento comenzo el 15 de diciembre de 2026 y se preve que dure casi dos meses, con reposicion estimada para el 5 de febrero de 2027. La AEMPS asegura que la continuidad del tratamiento esta garantizada, ya que existen otros medicamentos con el mismo principio activo (atorvastatina) y via de administracion disponibles en el mercado.",
-   "accion": "Farmacias y prescriptores: verificar alternativas con atorvastatina de otros laboratorios para pacientes afectados por el desabastecimiento de Atorvastatina Viatris 20 mg hasta febrero de 2027.",
-   "fuente": {
-    "nombre": "Redaccion Medica (citando AEMPS/CIMA)",
-    "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261218/aemps-desabastecimiento-dos-meses-conocido-tratamiento-colesterol/368778_0.html"
-   },
-   "trad": {
-    "en": {
-     "titulo": "AEMPS warns of a nearly two-month shortage of Atorvastatina Viatris 20 mg",
-     "resumen": "On December 18, 2026, Spain's AEMPS reported a supply problem for Atorvastatina Viatris 20 mg (pack of 28 film-coated tablets, EFG generic, registration no. 73731), the only presentation of this cholesterol-lowering drug marketed by Viatris in Spain. The shortage began on December 15, 2026, and is expected to last nearly two months, with restocking estimated for February 5, 2027. AEMPS states that treatment continuity is guaranteed, since other medicines with the same active ingredient (atorvastatin) and route of administration remain available on the market.",
-     "accion": "Pharmacies and prescribers should check alternatives with atorvastatin from other manufacturers for patients affected by the Atorvastatina Viatris 20 mg shortage until February 2027."
     }
    }
   }
