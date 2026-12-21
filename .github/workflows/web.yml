@@ -1,0 +1,46 @@
+name: Publicar web radarsalud.app
+
+on:
+  push:
+    branches: [main]
+    paths: ['noticias*.json', 'web/**']
+  workflow_run:
+    workflows: ['Captura automática de licitaciones']
+    types: [completed]
+  workflow_dispatch:
+
+concurrency:
+  group: web
+  cancel-in-progress: true
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: f1a25dfb459b73dbb4c2d2842ca00bba
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Armar el sitio
+        run: |
+          rm -rf salida && cp -r web/sitio salida
+          python3 web/generar_paginas.py salida "$(TZ=America/Argentina/Buenos_Aires date +%F)"
+      - name: Publicar en Cloudflare Pages
+        if: env.CLOUDFLARE_API_TOKEN != ''
+        run: npx -y wrangler@3 pages deploy salida --project-name radarsalud --branch main --commit-dirty=true
+      - name: Avisar a los buscadores (IndexNow)
+        if: env.CLOUDFLARE_API_TOKEN != ''
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request
+          k = 'b3567cc8bc3e4b59d7570e51816faf4f'
+          urls = [l.strip() for l in open('salida/urls.txt') if l.strip()][:10000]
+          body = json.dumps({"host": "radarsalud.app", "key": k, "keyLocation": f"https://radarsalud.app/{k}.txt", "urlList": urls}).encode()
+          r = urllib.request.Request('https://api.indexnow.org/indexnow', body, {'Content-Type': 'application/json; charset=utf-8'})
+          print('IndexNow', urllib.request.urlopen(r).status)
+          PY
+      - name: Sin clave de Cloudflare
+        if: env.CLOUDFLARE_API_TOKEN == ''
+        run: echo "Falta el secreto CLOUDFLARE_API_TOKEN; el sitio se armó pero no se publicó."

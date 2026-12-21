@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Radar Salud · Licitaciones públicas y alertas sanitarias para distribuidores de productos médicos</title>
+<meta name="description" content="App para distribuidores e importadores de productos médicos: licitaciones públicas de hospitales, adjudicaciones con precio ganador y alertas de ANMAT, ANVISA, ISP, AEMPS, AIFA y COFEPRIS en Argentina, Brasil, Chile, España, Italia y México. Cardiovascular, diabetes, imágenes, cirugía y traumatología.">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://radarsalud.app/">
+<link rel="alternate" hreflang="es" href="https://radarsalud.app/">
+<link rel="alternate" hreflang="en" href="https://radarsalud.app/">
+<link rel="alternate" hreflang="x-default" href="https://radarsalud.app/">
+<meta name="keywords" content="distribuidores de productos médicos, licitaciones de salud, licitaciones hospitalarias, compras públicas de salud, importadores de dispositivos médicos, alertas ANMAT, ANVISA, COFEPRIS, AEMPS, licitaciones cardiovasculares, licitaciones diabetes, insumos médicos, medical device distributors, healthcare tenders">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://radarsalud.app/">
+<meta property="og:site_name" content="Radar Salud">
+<meta property="og:locale" content="es_AR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Radar Salud · Licitaciones y alertas sanitarias para distribuidores de productos médicos">
+<meta name="twitter:description" content="Licitaciones de hospitales, adjudicaciones con precio y alertas regulatorias en 6 países.">
+<meta name="twitter:image" content="https://radarsalud.app/icono.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "Radar Regulatorio de Salud", "alternateName": "Radar Salud", "url": "https://radarsalud.app/", "applicationCategory": "BusinessApplication", "operatingSystem": "iOS, Android", "inLanguage": ["es", "en"], "description": "Licitaciones públicas de hospitales, adjudicaciones con precio y alertas regulatorias sanitarias para distribuidores e importadores de productos médicos en Argentina, Brasil, Chile, España, Italia y México.", "audience": {"@type": "BusinessAudience", "audienceType": "Distribuidores e importadores de productos médicos, laboratorios y empresas que venden a hospitales"}, "areaServed": ["AR", "BR", "CL", "ES", "IT", "MX"], "offers": {"@type": "Offer", "name": "Plan Empresa", "price": "199", "priceCurrency": "USD", "description": "Hasta 5 usuarios por empresa, suscripción anual"}, "downloadUrl": "https://apps.apple.com/app/id6826929090"}, {"@type": "Organization", "name": "Radar Regulatorio de Salud", "url": "https://radarsalud.app/", "logo": "https://radarsalud.app/icono.png", "email": "soporte@radarsalud.app"}]}</script>
+<meta property="og:title" content="Radar Regulatorio de Salud">
+<meta property="og:description" content="La herramienta para distribuidores de productos médicos: licitaciones de hospitales, adjudicaciones con precio y alertas sanitarias en 6 países, todos los días hábiles.">
+<meta property="og:image" content="https://radarsalud.app/icono.png">
+<style>
+  :root{--navy:#0A2FD9;--navy2:rgba(255,255,255,.12);--azul:#1E63FF;--electrico:#1E63FF;--tinta:#1B2436;--gris:#586178;--fondo:#F6F7FA;--borde:#DCE0E8;--rojo:#D7263D;--ambar:#E8A800;--verde:#2E9E4F}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--tinta);background:#fff;line-height:1.55;font-size:17px}
+  a{color:var(--azul)}
+  .ancho{max-width:1040px;margin:0 auto;padding:0 20px}
+  header{background:linear-gradient(135deg,#0A2FD9 0%,#1E63FF 55%,#1FA2FF 100%);color:#fff}
+  nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+  .marca{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none;font-weight:700}
+  .marca img{width:40px;height:40px;border-radius:10px}
+  nav .enlaces a{color:#C9D2E3;text-decoration:none;margin-left:20px;font-size:15px}
+  nav .enlaces a:hover{color:#fff}
+  .heroe{padding:56px 0 72px;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+  .luces{display:flex;gap:6px;margin-bottom:18px}.luces span{width:12px;height:12px;border-radius:50%}
+  h1{font-size:44px;line-height:1.12;margin:0 0 18px;letter-spacing:-.01em}
+  .heroe p{color:#C9D2E3;font-size:19px;margin:0 0 28px}
+  .botones{display:flex;gap:12px;flex-wrap:wrap}
+  .boton{display:inline-block;padding:14px 22px;border-radius:12px;font-weight:700;text-decoration:none;font-size:16px}
+  .boton.principal{background:#fff;color:#0A2FD9}
+  .boton.secundario{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.25)}
+  .tarjeta-heroe{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(6px);border-radius:20px;padding:24px}
+  .alerta{background:#fff;color:var(--tinta);border-radius:14px;padding:14px 16px;margin-bottom:12px;border-left:6px solid var(--rojo);font-size:15px}
+  .alerta b{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px}
+  .alerta.amarilla{border-left-color:var(--ambar)}.alerta.verde{border-left-color:var(--verde)}
+  section{padding:64px 0}
+  section.gris{background:var(--fondo)}
+  h2{font-size:32px;margin:0 0 12px;letter-spacing:-.01em}
+  .sub{color:var(--gris);margin:0 0 32px;max-width:680px}
+  .grilla{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .item{background:#fff;border:1px solid var(--borde);border-radius:16px;padding:22px}
+  .item h3{margin:0 0 8px;font-size:19px}
+  .item p{margin:0;color:var(--gris);font-size:16px}
+  .paises{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+  .pais{background:#fff;border:1px solid var(--borde);border-radius:999px;padding:8px 16px;font-weight:600}
+  .planes{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:820px}
+  .plan{border:2px solid var(--borde);border-radius:20px;padding:28px;background:#fff}
+  .plan.destacado{border-color:var(--azul);box-shadow:0 10px 30px rgba(30,99,255,.12)}
+  .plan .etiqueta{font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--azul)}
+  .plan .precio{font-size:40px;font-weight:800;margin:8px 0 0}
+  .plan .periodo{color:var(--gris);margin:0 0 16px}
+  .plan ul{padding-left:20px;margin:0 0 8px}.plan li{margin-bottom:6px}
+  .nota{color:var(--gris);font-size:14px;margin-top:16px}
+  .contacto{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:820px}
+  footer{background:#0A2FD9;color:#C9D2E3;padding:32px 0;font-size:14px}
+  footer a{color:#fff}
+  footer .ancho{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+  @media (max-width:820px){.heroe{grid-template-columns:1fr}h1{font-size:34px}.grilla,.planes,.contacto{grid-template-columns:1fr}nav .enlaces{display:none}}
+
+  .heroe p,nav .enlaces a,footer{color:#E6EEFF}
+  footer a{color:#fff}
+  .idioma-btn{margin-left:20px;background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:6px 14px;font-weight:700;font-size:14px;cursor:pointer}
+  .idioma-btn:hover{background:rgba(255,255,255,.28)}
+  html[data-idioma="es"] [data-l="en"], html[data-idioma="en"] [data-l="es"]{display:none}
+  html[data-idioma="es"] [data-mostrar="en"], html[data-idioma="en"] [data-mostrar="es"]{display:none}
+</style>
+<script>
+  (function(){var l;try{l=localStorage.getItem('idioma')}catch(e){}
+   if(!l){l=((navigator.language||'es').toLowerCase().indexOf('es')===0)?'es':'en'}
+   document.documentElement.setAttribute('data-idioma',l);document.documentElement.lang=l;})();
+  function cambiarIdioma(){var h=document.documentElement;var l=h.getAttribute('data-idioma')==='es'?'en':'es';
+   h.setAttribute('data-idioma',l);h.lang=l;try{localStorage.setItem('idioma',l)}catch(e){}
+   document.title=l==='es'?'Radar Regulatorio de Salud · Licitaciones y alertas sanitarias para empresas':'Radar Regulatorio de Salud · Healthcare tenders and regulatory alerts for companies';}
+</script>
+</head>
+<body>
+<div data-l="es">
+<header>
+  <div class="ancho">
+    <nav>
+      <a class="marca" href="/"><img src="/icono.png" alt="">Radar Regulatorio de Salud</a>
+      <div class="enlaces"><a href="#que-hace">Qué hace</a><a href="#planes">Planes</a><a href="#contacto">Contacto</a><button class="idioma-btn" type="button" onclick="cambiarIdioma()" aria-label="Cambiar idioma / Change language"><span data-mostrar="es">EN</span><span data-mostrar="en">ES</span></button></div>
+    </nav>
+    <div class="heroe">
+      <div>
+        <div class="luces" aria-hidden="true"><span style="background:var(--rojo)"></span><span style="background:var(--ambar)"></span><span style="background:var(--verde)"></span></div>
+        <h1>Las licitaciones y alertas sanitarias que importan a tu empresa, cada mañana.</h1>
+        <p>Licitaciones públicas, adjudicaciones con precios, prohibiciones y cambios regulatorios de salud en Argentina, Brasil, Chile, España, Italia y México, con foco en productos cardiovasculares y diabetes.</p>
+        <div class="botones">
+          <a class="boton principal" href="https://apps.apple.com/app/id6826929090">Descargar en App Store</a>
+          <a class="boton secundario" href="#planes">Ver planes</a>
+        </div>
+      </div>
+      <div class="tarjeta-heroe" aria-label="Ejemplos de alertas">
+        <div class="alerta"><b>Rojo · Prohibición</b>Retiro de lotes de un dispositivo cardiovascular: qué lotes, qué hacer y hasta cuándo.</div>
+        <div class="alerta amarilla"><b>Amarillo · Licitación</b>Hospital público licita stents y balones: renglones, presupuesto y fecha de apertura.</div>
+        <div class="alerta verde"><b>Verde · Novedad</b>Nueva sala de hemodinamia: un comprador nuevo de insumos en tu zona.</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="que-hace">
+  <div class="ancho">
+    <h2>Qué hace Radar</h2>
+    <p class="sub">Revisa todos los días hábiles los portales oficiales de compras y los organismos reguladores, y te muestra solo lo que tiene que ver con lo que vende tu empresa.</p>
+    <div class="grilla">
+      <div class="item"><h3>Licitaciones al día</h3><p>Cada licitación con sus renglones, presupuesto, organismo, etapa y fecha de apertura, ordenadas de la más nueva a la más vieja.</p></div>
+      <div class="item"><h3>Adjudicaciones y precios</h3><p>Quién ganó, a qué precio y cuándo vence cada contrato, para anticipar la próxima compra.</p></div>
+      <div class="item"><h3>Alertas regulatorias</h3><p>Prohibiciones, retiros de lotes, faltantes y cambios de normas de ANMAT, ANVISA, ISP, AEMPS, Ministero della Salute y COFEPRIS.</p></div>
+      <div class="item"><h3>Filtrado por tu empresa</h3><p>Elegís especialidades, productos, marcas y países, y Radar te muestra solo lo tuyo.</p></div>
+      <div class="item"><h3>Recordatorios de apertura</h3><p>Te avisa antes de cada apertura de sobres para que no se te pase ninguna fecha.</p></div>
+      <div class="item"><h3>Resumen diario por email</h3><p>De lunes a viernes, lo nuevo para vos en tu casilla, con enlaces directos a cada licitación.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="distribuidores">
+  <div class="ancho">
+    <h2>Para distribuidores de productos médicos</h2>
+    <p class="sub">Radar está hecho para empresas que venden a hospitales públicos y privados: distribuidores e importadores de dispositivos médicos, insumos hospitalarios y medicamentos, laboratorios y fabricantes con fuerza de ventas propia.</p>
+    <div class="grilla">
+      <div class="item"><h3>Encontrá licitaciones antes</h3><p>Licitaciones públicas de hospitales, obras sociales y ministerios de salud de Argentina (COMPR.AR, PAMI, provincias), Brasil (PNCP, Compras.gov.br), Chile (Mercado Público, CENABAST), México (ComprasMX, IMSS, ISSSTE), España y la Unión Europea (TED, PLACSP) e Italia.</p></div>
+      <div class="item"><h3>Conocé los precios ganadores</h3><p>Adjudicaciones con proveedor, precio por renglón y vencimiento del contrato, para cotizar mejor y anticipar la próxima compra.</p></div>
+      <div class="item"><h3>Cuidá tu registro</h3><p>Alertas de prohibiciones, retiros de lotes y cambios de normas de ANMAT, ANVISA, ISP, AEMPS, AIFA y COFEPRIS que pueden afectar a tus productos.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="gris">
+  <div class="ancho">
+    <p class="sub">Licitaciones de salud por país: <a href="/licitaciones/argentina/">Argentina</a> · <a href="/licitaciones/brasil/">Brasil</a> · <a href="/licitaciones/chile/">Chile</a> · <a href="/licitaciones/espana/">España</a> · <a href="/licitaciones/italia/">Italia</a> · <a href="/licitaciones/mexico/">México</a></p>
+    <h2>Seis países</h2>
+    <p class="sub">Fuentes oficiales de compras públicas y de regulación sanitaria de cada país. Especialidades: cardiovascular, diabetes, diagnóstico por imágenes, cirugía general, traumatología, dispositivos y medicamentos.</p>
+    <div class="paises">
+      <span class="pais">🇦🇷 Argentina</span><span class="pais">🇧🇷 Brasil</span><span class="pais">🇨🇱 Chile</span><span class="pais">🇪🇸 España</span><span class="pais">🇮🇹 Italia</span><span class="pais">🇲🇽 México</span>
+    </div>
+  </div>
+</section>
+
+<section id="planes">
+  <div class="ancho">
+    <h2>Planes</h2>
+    <p class="sub">Se contratan dentro de la app, con la cuenta de App Store. Se renuevan cada año y se pueden cancelar cuando quieras desde la configuración de tu cuenta.</p>
+    <div class="planes">
+      <div class="plan">
+        <div class="etiqueta">Plan Personal</div>
+        <p class="precio">US$ 50</p>
+        <p class="periodo">por año · 1 usuario · 7 días gratis</p>
+        <ul>
+          <li>Todas las licitaciones, adjudicaciones y alertas de los 6 países</li>
+          <li>Filtros por especialidad, producto y país</li>
+          <li>Resumen diario por email</li>
+        </ul>
+      </div>
+      <div class="plan destacado">
+        <div class="etiqueta">Plan Empresa</div>
+        <p class="precio">US$ 199</p>
+        <p class="periodo">por año · hasta 5 usuarios</p>
+        <ul>
+          <li>Todo lo del Plan Personal para cada usuario</li>
+          <li>Una sola suscripción para tu equipo de ventas</li>
+          <li>Cada persona entra con el código de tu empresa y recibe su propio resumen por email</li>
+        </ul>
+      </div>
+    </div>
+    <p class="nota">Los precios pueden variar según el país y los impuestos de la tienda. Radar ofrece información y análisis, no asesoramiento legal: verificá siempre el pliego y el texto oficial de cada norma.</p>
+  </div>
+</section>
+
+<section id="contacto" class="gris">
+  <div class="ancho">
+    <h2>Contacto y soporte</h2>
+    <p class="sub">¿Dudas sobre la app, tu suscripción o el Plan Empresa? Escribinos y te respondemos.</p>
+    <div class="contacto">
+      <div class="item"><h3>Email</h3><p><a href="mailto:soporte@radarsalud.app">soporte@radarsalud.app</a></p></div>
+      <div class="item"><h3>Privacidad</h3><p><a href="/privacidad/">Política de privacidad</a></p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="ancho">
+    <span>© 2026 Radar Regulatorio de Salud</span>
+    <span><a href="mailto:soporte@radarsalud.app">soporte@radarsalud.app</a> · <a href="/privacidad/">Privacidad</a></span>
+  </div>
+</footer>
+</div>
+<div data-l="en">
+<header>
+  <div class="ancho">
+    <nav>
+      <a class="marca" href="/"><img src="/icono.png" alt="">Radar Regulatorio de Salud</a>
+      <div class="enlaces"><a href="#features">Features</a><a href="#plans">Plans</a><a href="#contact">Contact</a><button class="idioma-btn" type="button" onclick="cambiarIdioma()" aria-label="Cambiar idioma / Change language"><span data-mostrar="es">EN</span><span data-mostrar="en">ES</span></button></div>
+    </nav>
+    <div class="heroe">
+      <div>
+        <div class="luces" aria-hidden="true"><span style="background:var(--rojo)"></span><span style="background:var(--ambar)"></span><span style="background:var(--verde)"></span></div>
+        <h1>The healthcare tenders and alerts that matter to your company, every morning.</h1>
+        <p>Public tenders, contract awards with prices, bans and healthcare regulatory changes in Argentina, Brazil, Chile, Spain, Italy and Mexico, with a focus on cardiovascular and diabetes products.</p>
+        <div class="botones">
+          <a class="boton principal" href="https://apps.apple.com/app/id6826929090">Download on the App Store</a>
+          <a class="boton secundario" href="#plans">See plans</a>
+        </div>
+      </div>
+      <div class="tarjeta-heroe" aria-label="Alert examples">
+        <div class="alerta"><b>Red · Ban</b>Lot recall of a cardiovascular device: which lots, what to do and by when.</div>
+        <div class="alerta amarilla"><b>Yellow · Tender</b>Public hospital tenders stents and balloons: line items, budget and bid opening date.</div>
+        <div class="alerta verde"><b>Green · News</b>New cath lab: a new buyer of supplies in your area.</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="features">
+  <div class="ancho">
+    <h2>What Radar does</h2>
+    <p class="sub">Every business day it reviews official procurement portals and regulatory agencies, and shows you only what is relevant to what your company sells.</p>
+    <div class="grilla">
+      <div class="item"><h3>Up-to-date tenders</h3><p>Each tender with its line items, budget, buyer, stage and bid opening date, sorted from newest to oldest.</p></div>
+      <div class="item"><h3>Awards and prices</h3><p>Who won, at what price and when each contract expires, so you can anticipate the next purchase.</p></div>
+      <div class="item"><h3>Regulatory alerts</h3><p>Bans, lot recalls, shortages and rule changes from ANMAT, ANVISA, ISP, AEMPS, the Italian Ministry of Health and COFEPRIS.</p></div>
+      <div class="item"><h3>Filtered for your company</h3><p>Choose specialties, products, brands and countries, and Radar shows you only what matters to you.</p></div>
+      <div class="item"><h3>Bid opening reminders</h3><p>Get notified before each bid opening so you never miss a date.</p></div>
+      <div class="item"><h3>Daily email summary</h3><p>Monday to Friday, what is new for you in your inbox, with direct links to each tender.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="distributors">
+  <div class="ancho">
+    <h2>For medical device distributors</h2>
+    <p class="sub">Radar is built for companies that sell to public and private hospitals: distributors and importers of medical devices, hospital supplies and medicines, and manufacturers with their own sales teams.</p>
+    <div class="grilla">
+      <div class="item"><h3>Find tenders earlier</h3><p>Public healthcare tenders from hospitals and health ministries in Argentina, Brazil (PNCP), Chile (Mercado Público, CENABAST), Mexico (ComprasMX, IMSS, ISSSTE), Spain and the EU (TED, PLACSP) and Italy.</p></div>
+      <div class="item"><h3>Know the winning prices</h3><p>Awards with supplier, price per lot and contract end date, so you can bid better and anticipate the next purchase.</p></div>
+      <div class="item"><h3>Protect your registrations</h3><p>Bans, recalls and regulatory changes from ANMAT, ANVISA, ISP, AEMPS, AIFA and COFEPRIS that may affect your products.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="gris">
+  <div class="ancho">
+    <p class="sub">Healthcare tenders by country: <a href="/licitaciones/argentina/">Argentina</a> · <a href="/licitaciones/brasil/">Brazil</a> · <a href="/licitaciones/chile/">Chile</a> · <a href="/licitaciones/espana/">Spain</a> · <a href="/licitaciones/italia/">Italy</a> · <a href="/licitaciones/mexico/">Mexico</a></p>
+    <h2>Six countries</h2>
+    <p class="sub">Official public procurement and health regulation sources in each country. Specialties: cardiovascular, diabetes, diagnostic imaging, general surgery, orthopedics, devices and medicines.</p>
+    <div class="paises">
+      <span class="pais">🇦🇷 Argentina</span><span class="pais">🇧🇷 Brazil</span><span class="pais">🇨🇱 Chile</span><span class="pais">🇪🇸 Spain</span><span class="pais">🇮🇹 Italy</span><span class="pais">🇲🇽 Mexico</span>
+    </div>
+  </div>
+</section>
+
+<section id="plans">
+  <div class="ancho">
+    <h2>Plans</h2>
+    <p class="sub">Subscribe inside the app with your App Store account. Plans renew every year and you can cancel anytime from your account settings.</p>
+    <div class="planes">
+      <div class="plan">
+        <div class="etiqueta">Personal plan</div>
+        <p class="precio">US$ 50</p>
+        <p class="periodo">per year · 1 user · 7-day free trial</p>
+        <ul>
+          <li>All tenders, awards and alerts from the 6 countries</li>
+          <li>Filters by specialty, product and country</li>
+          <li>Daily email summary</li>
+        </ul>
+      </div>
+      <div class="plan destacado">
+        <div class="etiqueta">Business plan</div>
+        <p class="precio">US$ 199</p>
+        <p class="periodo">per year · up to 5 users</p>
+        <ul>
+          <li>Everything in the Personal plan for each user</li>
+          <li>One subscription for your whole sales team</li>
+          <li>Each person joins with your company code and gets their own email summary</li>
+        </ul>
+      </div>
+    </div>
+    <p class="nota">Prices may vary by country and store taxes. Radar provides information and analysis, not legal advice: always check the tender documents and the official text of each regulation.</p>
+  </div>
+</section>
+
+<section id="contact" class="gris">
+  <div class="ancho">
+    <h2>Contact and support</h2>
+    <p class="sub">Questions about the app, your subscription or the Business plan? Write to us and we will get back to you.</p>
+    <div class="contacto">
+      <div class="item"><h3>Email</h3><p><a href="mailto:soporte@radarsalud.app">soporte@radarsalud.app</a></p></div>
+      <div class="item"><h3>Privacy</h3><p><a href="/privacy/">Privacy policy</a></p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="ancho">
+    <span>© 2026 Radar Regulatorio de Salud</span>
+    <span><a href="mailto:soporte@radarsalud.app">soporte@radarsalud.app</a> · <a href="/privacy/">Privacy</a></span>
+  </div>
+</footer>
+</div>
+<script>if(document.documentElement.getAttribute("data-idioma")==="en"){document.title="Radar Regulatorio de Salud · Healthcare tenders and regulatory alerts for companies"}</script>
+</body>
+</html>
