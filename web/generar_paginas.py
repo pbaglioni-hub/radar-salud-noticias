@@ -160,3 +160,56 @@ todas = [BASE + '/', BASE + '/privacidad/', BASE + '/privacy/'] + urls
                                     + ''.join(f'  <url><loc>{e(u)}</loc><lastmod>{HOY}</lastmod></url>\n' for u in todas) + '</urlset>\n', encoding='utf-8')
 (SALIDA / 'urls.txt').write_text('\n'.join(todas) + '\n', encoding='utf-8')
 print(len(todas), 'urls;', indice)
+
+# --- Ejemplos reales en la portada (pedido de Pablo 21/12/2026) ---
+def _cargar(suf):
+    d = json.load(open(REPO / f'noticias{suf}.json', encoding='utf-8'))['noticias']
+    return sorted([n for n in d if n.get('rubro') != 'oncologia'], key=lambda n: n.get('fecha') or '', reverse=True)
+
+def _es_cardio(n):
+    return n.get('rubro') == 'cardiovascular' or any(l.get('rubro') == 'cardiovascular' for l in n.get('licitaciones') or [])
+
+def _roja(suf):
+    return next((n for n in _cargar(suf) if n.get('nivel') == 'rojo'), None)
+
+def _cardio_abierta(suf):
+    lic = [n for n in _cargar(suf) if es_licitacion(n) and _es_cardio(n)]
+    abiertas = [n for n in lic if any(a >= HOY for a in aperturas(n))]
+    return (abiertas[0], True) if abiertas else ((lic[0], False) if lic else (None, False))
+
+def _tarjeta_ej(n, slug, pais, etiqueta, idioma):
+    if not n:
+        return ''
+    t = (n.get('trad') or {}).get('en', {}) if idioma == 'en' else {}
+    titulo = t.get('titulo') or n.get('titulo')
+    resumen = t.get('resumen') or n.get('resumen') or ''
+    col = NIVEL.get(n.get('nivel'), ('', '#1E63FF'))[1]
+    ab = [a for a in aperturas(n) if a >= HOY]
+    extra = (f' · {"Opening" if idioma == "en" else "Apertura"} {e(ab[0])}') if ab else ''
+    return (f'<div class="item ejemplo" style="border-left-color:{col}"><div class="meta"><span class="chip" style="background:{col}">{e(etiqueta)}</span>'
+            f'{e(pais)} · {e(n.get("fecha"))}{extra}</div><h3><a href="/licitaciones/{slug}/{e(n["id"])}/">{e(titulo)}</a></h3>'
+            f'<p>{e(resumen[:220])}{"…" if len(resumen) > 220 else ""}</p></div>')
+
+def _seccion_ej(idioma):
+    mx, es_ = _roja('-mx'), _roja('-es')
+    (ar, ar_ab), (br, br_ab) = _cardio_abierta(''), _cardio_abierta('-br')
+    if idioma == 'en':
+        roja, lic_ab, lic = 'RED ALERT', 'OPEN CARDIOVASCULAR TENDER', 'CARDIOVASCULAR TENDER'
+        tit, sub = 'Real examples from today', 'The latest red alert in Mexico and Spain, and the latest open cardiovascular tender in Argentina and Brazil, straight from Radar.'
+        nombres = ('Mexico', 'Spain', 'Argentina', 'Brazil')
+    else:
+        roja, lic_ab, lic = 'ALERTA ROJA', 'LICITACIÓN CARDIOVASCULAR ABIERTA', 'LICITACIÓN CARDIOVASCULAR'
+        tit, sub = 'Ejemplos reales de hoy', 'La última alerta roja de México y España y la última licitación cardiovascular abierta de Argentina y Brasil, tal como las ve Radar.'
+        nombres = ('México', 'España', 'Argentina', 'Brasil')
+    tarjetas = (_tarjeta_ej(mx, 'mexico', nombres[0], roja, idioma) + _tarjeta_ej(es_, 'espana', nombres[1], roja, idioma)
+                + _tarjeta_ej(ar, 'argentina', nombres[2], lic_ab if ar_ab else lic, idioma) + _tarjeta_ej(br, 'brasil', nombres[3], lic_ab if br_ab else lic, idioma))
+    return (f'<section id="{"examples" if idioma == "en" else "ejemplos"}" class="ejemplos"><div class="ancho"><h2>{tit}</h2><p class="sub">{sub}</p>'
+            f'<div class="grilla">{tarjetas}</div></div></section>')
+
+portada = SALIDA / 'index.html'
+if portada.exists():
+    s = portada.read_text(encoding='utf-8')
+    if '<!--EJEMPLOS_ES-->' in s:
+        s = s.replace('<!--EJEMPLOS_ES-->', _seccion_ej('es')).replace('<!--EJEMPLOS_EN-->', _seccion_ej('en'))
+        portada.write_text(s, encoding='utf-8')
+        print('portada: ejemplos actualizados')
