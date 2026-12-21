@@ -2,6 +2,29 @@
  "actualizado": "2026-12-21",
  "noticias": [
   {
+   "id": "es-aemps-informe-anual-vigilancia-ps-2025",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "dispositivos",
+   "fecha": "2026-12-21",
+   "ambito": "Nacional",
+   "organismo": "AEMPS",
+   "titulo": "La AEMPS publica su primer Informe Anual de Vigilancia de Productos Sanitarios: 30.785 incidentes graves en 2025 (+13 %)",
+   "resumen": "La AEMPS publicó el 21 de diciembre de 2026 (Nota PS 52/2026) su primer Informe Anual de Vigilancia de Productos Sanitarios. En 2025 se notificaron 30.785 incidentes graves, un 13 % más que en 2024; se evaluaron 993 acciones correctivas de seguridad y se enviaron 659 alertas a las comunidades autónomas, 44 con nota de aviso a pacientes. Los implantes no activos concentraron el 53,9 % de los incidentes, seguidos de productos electromédicos y mecánicos (31,9 %) y no implantables (9 %). Los fabricantes realizaron el 98,1 % de las notificaciones; los profesionales sanitarios, el 1,6 %.",
+   "accion": "Fabricantes y distribuidores de implantes y productos sanitarios: revisar procedimientos de vigilancia y notificación; hospitales: reforzar la notificación de incidentes por profesionales, hoy muy baja.",
+   "fuente": {
+    "nombre": "AEMPS",
+    "url": "https://www.aemps.gob.es/informa/la-aemps-publica-su-primer-informe-anual-de-vigilancia-de-productos-sanitarios-con-un-aumento-del-13-de-los-incidentes-notificados-en-2025/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "AEMPS publishes its first Annual Medical Device Vigilance Report: 30,785 serious incidents in 2025 (+13%)",
+     "resumen": "On December 21, 2026 (Note PS 52/2026), Spain's AEMPS published its first Annual Medical Device Vigilance Report. In 2025, 30,785 serious incidents were reported, up 13% on 2024; 993 field safety corrective actions were assessed and 659 alerts were sent to the regions, 44 with a patient safety notice. Non-active implants accounted for 53.9% of incidents, followed by electromedical and mechanical devices (31.9%) and non-implantable devices (9%). Manufacturers filed 98.1% of reports; healthcare professionals 1.6%.",
+     "accion": "Implant and medical device manufacturers and distributors: review vigilance and reporting procedures; hospitals: strengthen incident reporting by professionals, currently very low."
+    }
+   }
+  },
+  {
    "id": "es-getafe-ablacion-single-shot-fa-2026",
    "nivel": "amarillo",
    "tipo": "licitacion",

@@ -2,6 +2,29 @@
  "actualizado": "2026-12-21",
  "noticias": [
   {
+   "id": "it-ministero-piano-governance-dispositivi-medici-dic2026",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "dispositivos",
+   "fecha": "2026-12-16",
+   "ambito": "Nazionale",
+   "organismo": "Ministero della Salute",
+   "titulo": "El Ministerio de Salud italiano presenta un nuevo Plan de governance de los dispositivos médicos hasta 2029",
+   "resumen": "El 16 de diciembre de 2026 el Ministerio de Salud presentó un nuevo Plan para la governance de los dispositivos médicos, con horizonte de intervención hasta 2029. Según Confindustria Dispositivi Medici, que lo recibió favorablemente, el plan busca pasar de una gestión centrada en contener el gasto a una programación basada en necesidades asistenciales y en el valor de las tecnologías, con más integración de datos y más peso de la evaluación HTA, con efectos en LEA, tarifas y compras. El sector mueve casi 18.100 M€, con 4.618 empresas. Llega mientras la ley de presupuesto 2027 eleva el techo de gasto en dispositivos al 4,7 %.",
+   "accion": "Empresas de dispositivos: preparar evidencia de valor clínico y económico (HTA) para las compras públicas; seguir los decretos de aplicación del plan.",
+   "fuente": {
+    "nombre": "Mondosanità / Euroborsa",
+    "url": "https://www.mondosanita.it/news/sanita/119967/sanita-la-manovra-aumenta-i-fondi-ma-non-finanzia-nuove-indennita-dal-bonus-anziani-alle-liste-dattesa-cosa-cambia-nel-2027.html"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Italy's Health Ministry presents a new medical device governance plan through 2029",
+     "resumen": "On December 16, 2026, Italy's Health Ministry presented a new Plan for medical device governance, running through 2029. According to Confindustria Dispositivi Medici, which welcomed it, the plan aims to move from spending-containment management to planning based on care needs and technology value, with more data integration and a greater role for HTA, affecting the essential benefits (LEA), tariffs and procurement. The sector is worth almost EUR 18.1bn, with 4,618 companies. It comes as the 2027 budget law raises the device spending cap to 4.7%.",
+     "accion": "Device companies: prepare clinical and economic value evidence (HTA) for public procurement; follow the plan's implementing decrees."
+    }
+   }
+  },
+  {
    "id": "it-federico2-napoli-apparecchiature-cardiovascolari-gara4-26",
    "nivel": "amarillo",
    "tipo": "licitacion",
