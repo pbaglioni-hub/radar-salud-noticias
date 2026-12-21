@@ -236,3 +236,27 @@ Códigos de clasificación (buscá también por estos, además de las palabras):
 Para "modificacion" y "adjudicacion" de un proceso que ya está cargado, actualizá la noticia existente (cambiá "etapa", sumá lo nuevo al "resumen" y actualizá "fecha") en vez de crear otra; si además tenés precio y ganador, cargalo también en adjudicaciones-XX.json. "plan" va en nivel "amarillo".
 
 **Duplicados entre portales.** Agregá a cada noticia de licitación el campo "claves": lista de todos los identificadores del proceso que encuentres (número de expediente o proceso del portal nacional, número TED, CIG en Italia, número de controle PNCP en Brasil, código de Mercado Público, número de procedimiento de Compras MX, referencia UNGM/BM/BID). Antes de agregar una licitación, buscá cada una de sus claves en el archivo del país; si alguna coincide, es el mismo proceso: actualizá el existente y sumá las claves nuevas, no lo dupliques.
+
+## Fertilidad / FIV (agregado 21/12/2026 a pedido de Pablo)
+
+Rubro nuevo "fertilidad" en los 6 países: fecundación in vitro y reproducción asistida. Igual que en cardiovascular, cero invención: cada dato verificado en la fuente.
+
+Qué buscar:
+- Licitaciones y compras públicas: medios de cultivo, incubadoras (incluidas time-lapse), cabinas y material de laboratorio de embriología, micromanipuladores/ICSI, agujas de punción ovocitaria, catéteres de transferencia embrionaria, criopreservación y vitrificación (tanques, nitrógeno líquido), gonadotropinas y otros fármacos de estimulación ovárica, diagnóstico genético preimplantatorio (PGT), servicios integrales de reproducción asistida.
+- Novedades: leyes y reglamentos de reproducción asistida, cobertura pública (carteras de servicios, LEA, programas de FIV), alertas y retiros de reguladores sobre estos productos, nuevos centros públicos de reproducción.
+
+Términos por idioma (además del nombre del producto):
+- Español: "fecundación in vitro", "FIV", "reproducción asistida", "reproducción humana asistida", "ICSI", "medios de cultivo", "criopreservación".
+- Portugués: "fertilização in vitro", "reprodução assistida", "reprodução humana assistida", "FIV", "criopreservação".
+- Italiano: "PMA", "procreazione medicalmente assistita", "fecondazione in vitro", "crioconservazione", "terreni di coltura".
+- Inglés: "IVF", "assisted reproduction".
+
+Dónde buscar (además de los portales de compras de cada país de las secciones anteriores):
+- Argentina: COMPR.AR y compras de hospitales públicos y provinciales; ANMAT (Boletín Oficial) para productos; cobertura por la ley de reproducción médicamente asistida.
+- Brasil: PNCP y Compras.gov.br (hospitais universitários/EBSERH, secretarias estaduais); ANVISA para bancos de células e tecidos germinativos y productos.
+- Chile: Mercado Público (hospitales y servicios de salud); Minsal/FONASA para programas de reproducción asistida; ISP para alertas.
+- España: PLACSP y plataformas autonómicas (hospitales del SNS con unidades de reproducción); AEMPS; cartera común de servicios del SNS.
+- Italia: TED, ANAC-BDNCP y centrales regionales (aziende sanitarie con centri PMA); Ministero della Salute (PMA en los LEA); ISS - Registro nazionale PMA.
+- México: ComprasMX/DOF (IMSS, ISSSTE, institutos nacionales como el INPer); COFEPRIS.
+
+Nivel: rojo para alertas o retiros de productos de FIV; amarillo para licitaciones abiertas y cambios regulatorios en trámite; verde para nuevos centros, programas o cobertura.

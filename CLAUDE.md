@@ -14,10 +14,11 @@ Vos solo mirás `captura/datos/estado.json` (última corrida y errores) y la con
 ## Países y rubros
 - Activos: Argentina (noticias.json), Brasil (-br), Chile (-cl), España (-es), Italia (-it), México (-mx).
 - Perú y Colombia: congelados, no los toques. Oncología: no cargar nada nuevo.
+- Fertilidad / FIV (desde 21/12/2026): rubro "fertilidad" en los 6 países; reglas en docs/fuentes-y-reglas.md, sección "Fertilidad / FIV".
 - Idioma: texto principal en español y `trad.en` (también en México y Brasil desde el 16/12). El app usa `trad[idioma]` si existe y si no el texto principal.
 
 ## Formato mínimo (detalle en docs/fuentes-por-pais.md, primeras líneas)
-- Noticia: id, nivel (rojo|amarillo|verde), tipo (licitacion|prohibicion|otro), rubro (cardiovascular|imagenes|cirugia|dispositivos|traumatologia|medicamentos|otros), fecha, ambito, organismo, titulo, resumen, accion, fuente{nombre,url}, trad.en{titulo,resumen,accion}. Licitaciones: lista `licitaciones` [{numero, objeto, apertura?, hora?, monto?, lugar?, rubro, trad.en.objeto}], `etapa`, `claves`, `renglones_total`.
+- Noticia: id, nivel (rojo|amarillo|verde), tipo (licitacion|prohibicion|otro), rubro (cardiovascular|fertilidad|imagenes|cirugia|dispositivos|traumatologia|medicamentos|otros), fecha, ambito, organismo, titulo, resumen, accion, fuente{nombre,url}, trad.en{titulo,resumen,accion}. Licitaciones: lista `licitaciones` [{numero, objeto, apertura?, hora?, monto?, lugar?, rubro, trad.en.objeto}], `etapa`, `claves`, `renglones_total`.
 - Adjudicación: id, fecha, ambito, organismo, procedimiento, objeto, rubro, proveedor, monto (número), moneda, detalle, vence, precios?, fuente, trad.en{objeto,detalle}.
 - Editá siempre con Python (json.load / json.dump ensure_ascii=False indent=1 + "\n"); nunca reescribas un archivo a mano.
 - Antes de agregar, buscá duplicados con grep del número de proceso/expediente/TED/PNCP en el archivo del país.
