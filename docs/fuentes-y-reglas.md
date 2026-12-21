@@ -237,26 +237,26 @@ Para "modificacion" y "adjudicacion" de un proceso que ya está cargado, actuali
 
 **Duplicados entre portales.** Agregá a cada noticia de licitación el campo "claves": lista de todos los identificadores del proceso que encuentres (número de expediente o proceso del portal nacional, número TED, CIG en Italia, número de controle PNCP en Brasil, código de Mercado Público, número de procedimiento de Compras MX, referencia UNGM/BM/BID). Antes de agregar una licitación, buscá cada una de sus claves en el archivo del país; si alguna coincide, es el mismo proceso: actualizá el existente y sumá las claves nuevas, no lo dupliques.
 
-## Fertilidad / FIV (agregado 21/12/2026 a pedido de Pablo)
+## Diabetes (agregado 21/12/2026 a pedido de Pablo; reemplaza el rubro Fertilidad / FIV, que se eliminó)
 
-Rubro nuevo "fertilidad" en los 6 países: fecundación in vitro y reproducción asistida. Igual que en cardiovascular, cero invención: cada dato verificado en la fuente.
+Rubro "diabetes" en los 6 países. Igual que en cardiovascular, cero invención: cada dato verificado en la fuente. No cargar nada de fertilidad / FIV.
 
 Qué buscar:
-- Licitaciones y compras públicas: medios de cultivo, incubadoras (incluidas time-lapse), cabinas y material de laboratorio de embriología, micromanipuladores/ICSI, agujas de punción ovocitaria, catéteres de transferencia embrionaria, criopreservación y vitrificación (tanques, nitrógeno líquido), gonadotropinas y otros fármacos de estimulación ovárica, diagnóstico genético preimplantatorio (PGT), servicios integrales de reproducción asistida.
-- Novedades: leyes y reglamentos de reproducción asistida, cobertura pública (carteras de servicios, LEA, programas de FIV), alertas y retiros de reguladores sobre estos productos, nuevos centros públicos de reproducción.
+- Licitaciones y compras públicas: monitoreo continuo de glucosa (sensores CGM), bombas de insulina y sus insumos, glucómetros, tiras reactivas y lancetas, insulinas y lapiceras/agujas, antidiabéticos (metformina, iSGLT2, iDPP4, GLP-1 como semaglutida/liraglutida/dulaglutida, tirzepatida), pie diabético y curaciones avanzadas.
+- Novedades: alertas y retiros de reguladores sobre sensores, bombas, glucómetros, tiras o insulinas; aprobaciones y precios de GLP-1; cambios de cobertura pública (programas de diabetes, provisión de insulina e insumos, ley de diabetes); faltantes de insulina o GLP-1.
 
-Términos por idioma (además del nombre del producto):
-- Español: "fecundación in vitro", "FIV", "reproducción asistida", "reproducción humana asistida", "ICSI", "medios de cultivo", "criopreservación".
-- Portugués: "fertilização in vitro", "reprodução assistida", "reprodução humana assistida", "FIV", "criopreservação".
-- Italiano: "PMA", "procreazione medicalmente assistita", "fecondazione in vitro", "crioconservazione", "terreni di coltura".
-- Inglés: "IVF", "assisted reproduction".
+Términos por idioma:
+- Español: "diabetes", "insulina", "tiras reactivas", "glucómetro", "monitoreo continuo de glucosa", "bomba de insulina", "microinfusora", "semaglutida".
+- Portugués: "diabetes", "insulina", "fitas reagentes", "glicosímetro", "monitorização contínua de glicose", "bomba de insulina", "canetas".
+- Italiano: "diabete", "insulina", "strisce reattive", "glucometri", "monitoraggio continuo del glucosio", "microinfusori".
+- Inglés: "diabetes", "insulin", "CGM", "insulin pump".
 
-Dónde buscar (además de los portales de compras de cada país de las secciones anteriores):
-- Argentina: COMPR.AR y compras de hospitales públicos y provinciales; ANMAT (Boletín Oficial) para productos; cobertura por la ley de reproducción médicamente asistida.
-- Brasil: PNCP y Compras.gov.br (hospitais universitários/EBSERH, secretarias estaduais); ANVISA para bancos de células e tecidos germinativos y productos.
-- Chile: Mercado Público (hospitales y servicios de salud); Minsal/FONASA para programas de reproducción asistida; ISP para alertas.
-- España: PLACSP y plataformas autonómicas (hospitales del SNS con unidades de reproducción); AEMPS; cartera común de servicios del SNS.
-- Italia: TED, ANAC-BDNCP y centrales regionales (aziende sanitarie con centri PMA); Ministero della Salute (PMA en los LEA); ISS - Registro nazionale PMA.
-- México: ComprasMX/DOF (IMSS, ISSSTE, institutos nacionales como el INPer); COFEPRIS.
+Dónde buscar (además de los portales de compras de cada país):
+- Argentina: COMPR.AR, compras provinciales y de hospitales; ANMAT (Boletín Oficial) para productos y alertas; Programa Nacional de Diabetes / ley 26.914.
+- Brasil: PNCP y Compras.gov.br (Ministério da Saúde, secretarias); ANVISA (alertas, registros); Farmácia Popular.
+- Chile: Mercado Público y CENABAST; Minsal/GES diabetes; ISP para alertas.
+- España: PLACSP y plataformas autonómicas (acuerdos marco de tiras, sensores, bombas); AEMPS.
+- Italia: TED, ANAC-BDNCP y centrales regionales (gare di microinfusori, sensori, strisce); AIFA (nota 100, GLP-1); Ministero della Salute.
+- México: ComprasMX/DOF (IMSS, ISSSTE, compra consolidada de insulinas y tiras); COFEPRIS.
 
-Nivel: rojo para alertas o retiros de productos de FIV; amarillo para licitaciones abiertas y cambios regulatorios en trámite; verde para nuevos centros, programas o cobertura.
+Nivel: rojo para alertas o retiros de productos de diabetes; amarillo para licitaciones abiertas, faltantes y cambios regulatorios en trámite; verde para programas, coberturas y adjudicaciones.
