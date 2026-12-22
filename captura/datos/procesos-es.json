@@ -29,7 +29,8 @@
      "especialidad": "hemodinamia",
      "cpv": "33140000",
      "valorTotalEstimado": null,
-     "cierre": null
+     "cierre": null,
+     "rubro": "cardiovascular"
     }
    ],
    "anexos": [
@@ -61,6 +62,11 @@
      "fecha": "2026-12-22",
      "etapa": "adjudicacion",
      "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-22",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en TED 890426-2026: Abbott Medical España, S.A., B.BRAUN SURGICAL, SA, BIOGEN DIAGNÓSTICA, S.L., BOSTON SCIENTIFIC IBÉRICA, S.A., Biosensors Iberia, S.L, CARDIVA 2, S.L."
     }
    ],
    "detectado": "2026-12-22",
@@ -94,7 +100,8 @@
      "especialidad": "valvula_quirurgica",
      "cpv": "33186000",
      "valorTotalEstimado": 245385,
-     "cierre": null
+     "cierre": null,
+     "rubro": "cardiovascular"
     }
    ],
    "anexos": [
@@ -114,6 +121,11 @@
      "fecha": "2026-12-22",
      "etapa": "adjudicacion",
      "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-22",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en TED 892861-2026: Biogen Dianóstica, S.L."
     }
    ],
    "detectado": "2026-12-22",
@@ -149,7 +161,8 @@
      "especialidad": "hemodinamia",
      "cpv": "33140000",
      "valorTotalEstimado": null,
-     "cierre": "2027-01-25"
+     "cierre": "2027-01-25",
+     "rubro": "cardiovascular"
     }
    ],
    "anexos": [
@@ -196,10 +209,15 @@
      "fecha": "2026-12-21",
      "etapa": "nueva",
      "detalle": "Datos actualizados"
+    },
+    {
+     "fecha": "2026-12-22",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
     }
    ],
    "detectado": "2026-12-16",
-   "actualizado": "2026-12-21"
+   "actualizado": "2026-12-22"
   },
   {
    "id": "es-ted-1ed2a5f9-8bd9-43ff-be79-b68985363e68",
@@ -229,7 +247,8 @@
      "especialidad": "hemodinamia",
      "cpv": "33184300",
      "valorTotalEstimado": null,
-     "cierre": null
+     "cierre": null,
+     "rubro": "cardiovascular"
     },
     {
      "numero": "Lote 2",
@@ -237,7 +256,8 @@
      "especialidad": "hemodinamia",
      "cpv": "33184300",
      "valorTotalEstimado": null,
-     "cierre": null
+     "cierre": null,
+     "rubro": "cardiovascular"
     },
     {
      "numero": "Lote 3",
@@ -245,7 +265,8 @@
      "especialidad": "hemodinamia",
      "cpv": "33184300",
      "valorTotalEstimado": null,
-     "cierre": null
+     "cierre": null,
+     "rubro": "cardiovascular"
     },
     {
      "numero": "Lote 4",
@@ -253,7 +274,8 @@
      "especialidad": "hemodinamia",
      "cpv": "33184300",
      "valorTotalEstimado": null,
-     "cierre": null
+     "cierre": null,
+     "rubro": "cardiovascular"
     },
     {
      "numero": "Lote 5",
@@ -261,7 +283,8 @@
      "especialidad": "hemodinamia",
      "cpv": "33184300",
      "valorTotalEstimado": null,
-     "cierre": null
+     "cierre": null,
+     "rubro": "cardiovascular"
     },
     {
      "numero": "Lote 6",
@@ -269,7 +292,8 @@
      "especialidad": "hemodinamia",
      "cpv": "33184300",
      "valorTotalEstimado": null,
-     "cierre": null
+     "cierre": null,
+     "rubro": "cardiovascular"
     },
     {
      "numero": "Lote 7",
@@ -277,7 +301,8 @@
      "especialidad": "hemodinamia",
      "cpv": "33184300",
      "valorTotalEstimado": null,
-     "cierre": null
+     "cierre": null,
+     "rubro": "cardiovascular"
     },
     {
      "numero": "Lote 8",
@@ -285,7 +310,8 @@
      "especialidad": "hemodinamia",
      "cpv": "33184300",
      "valorTotalEstimado": null,
-     "cierre": null
+     "cierre": null,
+     "rubro": "cardiovascular"
     },
     {
      "numero": "Lote 9",
@@ -293,7 +319,8 @@
      "especialidad": "hemodinamia",
      "cpv": "33184300",
      "valorTotalEstimado": null,
-     "cierre": null
+     "cierre": null,
+     "rubro": "cardiovascular"
     },
     {
      "numero": "Lote 10",
@@ -301,7 +328,8 @@
      "especialidad": "hemodinamia",
      "cpv": "33184300",
      "valorTotalEstimado": null,
-     "cierre": null
+     "cierre": null,
+     "rubro": "cardiovascular"
     },
     {
      "numero": "Lote 11",
@@ -309,7 +337,8 @@
      "especialidad": "hemodinamia",
      "cpv": "33184300",
      "valorTotalEstimado": null,
-     "cierre": null
+     "cierre": null,
+     "rubro": "cardiovascular"
     },
     {
      "numero": "Lote 12",
@@ -317,7 +346,8 @@
      "especialidad": "hemodinamia",
      "cpv": "33184300",
      "valorTotalEstimado": null,
-     "cierre": null
+     "cierre": null,
+     "rubro": "cardiovascular"
     }
    ],
    "anexos": [
@@ -335,10 +365,15 @@
      "fecha": "2026-12-21",
      "etapa": "adjudicacion",
      "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-22",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en TED 888733-2026"
     }
    ],
    "detectado": "2026-12-21",
-   "actualizado": "2026-12-21"
+   "actualizado": "2026-12-22"
   },
   {
    "id": "es-ted-9e4216cd-d920-4733-9491-8f5d5f28eb0e",
@@ -368,7 +403,8 @@
      "especialidad": "hemodinamia",
      "cpv": "33141240",
      "valorTotalEstimado": null,
-     "cierre": null
+     "cierre": null,
+     "rubro": "cardiovascular"
     },
     {
      "numero": "Lote 22",
@@ -376,13 +412,42 @@
      "especialidad": "hemodinamia",
      "cpv": "33141240",
      "valorTotalEstimado": null,
-     "cierre": null
+     "cierre": null,
+     "rubro": "cardiovascular"
     },
     {
      "numero": "Lote 23",
      "descripcion": "24 - DISP DE TROMBECTOMÍA MECÁNICA AUTEXP C/ ALTA FUERZA RAD POR SU DISEÑO Y CONFIGURACIÓN ESPECIFICA: C..DE DBL ALAMBRE. RADIOPACO. COMP C/ MICROCATÉ",
      "especialidad": "hemodinamia",
      "cpv": "33141240",
+     "valorTotalEstimado": null,
+     "cierre": null,
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 41",
+     "descripcion": "44 - CATB MALL DE DBL LUMEN DE 85 Y 95 CM DE LONGITUD. BAL ATRAUMÁTICO DE 10X10, 0,6 ML. CATB 8F C/ LUZ .. CATÉTERES DE ASPIRACIÓN. C/ CAT C/ PNT BERE",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33141210",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 42",
+     "descripcion": "45 - CATB MALL DE DBL LUMEN DE 80 Y 95 CM DE LONGITUD. BAL ATRAUMÁTICO DE 10X10, 0,6 ML. CATB 8F C/ LUZ ..E STENT CAROTÍDEO DE 7X40 EN EL TRATAM DEL I",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33141210",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 43",
+     "descripcion": "46 - CATB DIST P/ LA OCLUSIÓN Y ASPIRACIÓN PROX EN EL TRATAM DEL ICTUS CEREBRAL. C/ MARCADORES RADIOPACOS EN EL BAL DIST Y PROXIMAL. MALLADO. CONFIGUR",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33141210",
      "valorTotalEstimado": null,
      "cierre": null
     },
@@ -392,7 +457,8 @@
      "especialidad": "hemodinamia",
      "cpv": "33141200",
      "valorTotalEstimado": null,
-     "cierre": null
+     "cierre": null,
+     "rubro": "cardiovascular"
     },
     {
      "numero": "Lote 45",
@@ -400,7 +466,8 @@
      "especialidad": "stent",
      "cpv": "33184100",
      "valorTotalEstimado": null,
-     "cierre": null
+     "cierre": null,
+     "rubro": "cardiovascular"
     },
     {
      "numero": "Lote 46",
@@ -408,7 +475,8 @@
      "especialidad": "stent",
      "cpv": "33184100",
      "valorTotalEstimado": null,
-     "cierre": null
+     "cierre": null,
+     "rubro": "cardiovascular"
     },
     {
      "numero": "Lote 47",
@@ -416,7 +484,8 @@
      "especialidad": "stent",
      "cpv": "33184100",
      "valorTotalEstimado": null,
-     "cierre": null
+     "cierre": null,
+     "rubro": "cardiovascular"
     },
     {
      "numero": "Lote 48",
@@ -424,7 +493,8 @@
      "especialidad": "stent",
      "cpv": "33184100",
      "valorTotalEstimado": null,
-     "cierre": null
+     "cierre": null,
+     "rubro": "cardiovascular"
     },
     {
      "numero": "Lote 49",
@@ -432,7 +502,8 @@
      "especialidad": "stent",
      "cpv": "33184100",
      "valorTotalEstimado": null,
-     "cierre": null
+     "cierre": null,
+     "rubro": "cardiovascular"
     },
     {
      "numero": "Lote 50",
@@ -440,7 +511,8 @@
      "especialidad": "stent",
      "cpv": "33184100",
      "valorTotalEstimado": null,
-     "cierre": null
+     "cierre": null,
+     "rubro": "cardiovascular"
     },
     {
      "numero": "Lote 51",
@@ -448,7 +520,8 @@
      "especialidad": "stent",
      "cpv": "33184100",
      "valorTotalEstimado": null,
-     "cierre": null
+     "cierre": null,
+     "rubro": "cardiovascular"
     },
     {
      "numero": "Lote 52",
@@ -456,7 +529,8 @@
      "especialidad": "stent",
      "cpv": "33184100",
      "valorTotalEstimado": null,
-     "cierre": null
+     "cierre": null,
+     "rubro": "cardiovascular"
     },
     {
      "numero": "Lote 53",
@@ -464,7 +538,8 @@
      "especialidad": "stent",
      "cpv": "33184100",
      "valorTotalEstimado": null,
-     "cierre": null
+     "cierre": null,
+     "rubro": "cardiovascular"
     },
     {
      "numero": "Lote 54",
@@ -472,7 +547,8 @@
      "especialidad": "stent",
      "cpv": "33184100",
      "valorTotalEstimado": null,
-     "cierre": null
+     "cierre": null,
+     "rubro": "cardiovascular"
     },
     {
      "numero": "Lote 55",
@@ -480,7 +556,8 @@
      "especialidad": "stent",
      "cpv": "33184100",
      "valorTotalEstimado": null,
-     "cierre": null
+     "cierre": null,
+     "rubro": "cardiovascular"
     },
     {
      "numero": "Lote 56",
@@ -488,7 +565,8 @@
      "especialidad": "stent",
      "cpv": "33184100",
      "valorTotalEstimado": null,
-     "cierre": null
+     "cierre": null,
+     "rubro": "cardiovascular"
     },
     {
      "numero": "Lote 57",
@@ -496,7 +574,8 @@
      "especialidad": "stent",
      "cpv": "33184100",
      "valorTotalEstimado": null,
-     "cierre": null
+     "cierre": null,
+     "rubro": "cardiovascular"
     },
     {
      "numero": "Lote 58",
@@ -504,7 +583,8 @@
      "especialidad": "stent",
      "cpv": "33184100",
      "valorTotalEstimado": null,
-     "cierre": null
+     "cierre": null,
+     "rubro": "cardiovascular"
     },
     {
      "numero": "Lote 59",
@@ -512,7 +592,8 @@
      "especialidad": "stent",
      "cpv": "33184100",
      "valorTotalEstimado": null,
-     "cierre": null
+     "cierre": null,
+     "rubro": "cardiovascular"
     },
     {
      "numero": "Lote 60",
@@ -520,7 +601,8 @@
      "especialidad": "stent",
      "cpv": "33184100",
      "valorTotalEstimado": null,
-     "cierre": null
+     "cierre": null,
+     "rubro": "cardiovascular"
     },
     {
      "numero": "Lote 61",
@@ -528,7 +610,8 @@
      "especialidad": "stent",
      "cpv": "33184100",
      "valorTotalEstimado": null,
-     "cierre": null
+     "cierre": null,
+     "rubro": "cardiovascular"
     },
     {
      "numero": "Lote 62",
@@ -536,7 +619,8 @@
      "especialidad": "stent",
      "cpv": "33184100",
      "valorTotalEstimado": null,
-     "cierre": null
+     "cierre": null,
+     "rubro": "cardiovascular"
     },
     {
      "numero": "Lote 63",
@@ -544,7 +628,8 @@
      "especialidad": "stent",
      "cpv": "33184100",
      "valorTotalEstimado": null,
-     "cierre": null
+     "cierre": null,
+     "rubro": "cardiovascular"
     },
     {
      "numero": "Lote 64",
@@ -552,7 +637,8 @@
      "especialidad": "stent",
      "cpv": "33184100",
      "valorTotalEstimado": null,
-     "cierre": null
+     "cierre": null,
+     "rubro": "cardiovascular"
     },
     {
      "numero": "Lote 65",
@@ -560,7 +646,8 @@
      "especialidad": "stent",
      "cpv": "33184100",
      "valorTotalEstimado": null,
-     "cierre": null
+     "cierre": null,
+     "rubro": "cardiovascular"
     },
     {
      "numero": "Lote 67",
@@ -568,12 +655,32 @@
      "especialidad": "stent",
      "cpv": "33184100",
      "valorTotalEstimado": null,
-     "cierre": null
+     "cierre": null,
+     "rubro": "cardiovascular"
     },
     {
      "numero": "Lote 70",
      "descripcion": "77 - DISP DE NITIN AUTEXP TIPO STENT C/ 4 O 6 PÉTALOS DISTALES EN FORMA DE CORONA Y UN BORDE EN LA BASE ..S Y DE LIBERACIÓN ELECTROLÍTICA COMP C/ MICR",
      "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null,
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 75",
+     "descripcion": "82 - LIQ EMBÓLICO COHESIVO Y N/ ADH DE MED VISCOS 66,5%, C/ POLVOS DE TANTALIO P/ VISUALIZACIÓN BJ FLUOROSCOPIA. VIAL DE 1,5 ML INDICADO P/ LA EMBOLIZ",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 77",
+     "descripcion": "84 - LIQ EMBÓLICO COHESIVO Y N/ ADH DE ALTA VISCOS 8% C/ POLVOS DE TANTALIO P/ VISUALIZACIÓN BJ FLUOROSCOPIA. VIAL DE 1,5 ML. INDICADO P/ LA EMBOLIZAC",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
      "cpv": "33184100",
      "valorTotalEstimado": null,
      "cierre": null
@@ -584,7 +691,8 @@
      "especialidad": "hemodinamia",
      "cpv": "33184100",
      "valorTotalEstimado": null,
-     "cierre": null
+     "cierre": null,
+     "rubro": "cardiovascular"
     },
     {
      "numero": "Lote 89",
@@ -592,7 +700,8 @@
      "especialidad": "stent",
      "cpv": "33141200",
      "valorTotalEstimado": null,
-     "cierre": null
+     "cierre": null,
+     "rubro": "cardiovascular"
     },
     {
      "numero": "Lote 90",
@@ -600,7 +709,8 @@
      "especialidad": "stent",
      "cpv": "33141200",
      "valorTotalEstimado": null,
-     "cierre": null
+     "cierre": null,
+     "rubro": "cardiovascular"
     },
     {
      "numero": "Lote 91",
@@ -608,7 +718,8 @@
      "especialidad": "stent",
      "cpv": "33141200",
      "valorTotalEstimado": null,
-     "cierre": null
+     "cierre": null,
+     "rubro": "cardiovascular"
     },
     {
      "numero": "Lote 92",
@@ -616,7 +727,8 @@
      "especialidad": "stent",
      "cpv": "33141200",
      "valorTotalEstimado": null,
-     "cierre": null
+     "cierre": null,
+     "rubro": "cardiovascular"
     },
     {
      "numero": "Lote 93",
@@ -624,12 +736,158 @@
      "especialidad": "stent",
      "cpv": "33141200",
      "valorTotalEstimado": null,
+     "cierre": null,
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 94",
+     "descripcion": "103 - CAT C/ BAL DE OCLUSIÓN TEMP FL DEPENDIENTE. BAL C/ MEDIDAS DE 6 MM DE DIAM MÁXIMO POR 720 MM DE LONGITUD. CAT C/ UNA LONGT TOT DE 160 CM. SET C/",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33141210",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 95",
+     "descripcion": "104 - CAT C/ BAL DE OCLUSIÓN TEMP FL DEPENDIENTE. BAL C/ MEDIDAS DE 5 MM DE DIAM MÁXIMO POR 1030 MM DE LONGITUD. CAT C/ UNA LONGT TOT DE 160 CM. SET C",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33141210",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 96",
+     "descripcion": "105 - CAT C/ BAL DE OCLUSIÓN TEMP DE DBL LUZ. BAL C/ MEDIDAS DE 6 MM DE DIAM MÁXIMO POR 720 MM DE LONGITUD. CAT C/ UNA LONGT TOT DE 160 CM. COMP C/ GU",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33141210",
+     "valorTotalEstimado": null,
      "cierre": null
     },
     {
      "numero": "Lote 97",
      "descripcion": "106 - CAT C/ BAL DE OCLUSIÓN TEMPORAL. BAL C/ MEDIDAS DE 810 MM DE DIAM MÁXIMO POR 80 MM DE LONGITUD. CAT C/ UNA LONGT TOT DE 160 CM. COMP C/ GUIA DE",
      "especialidad": "hemodinamia",
+     "cpv": "33141210",
+     "valorTotalEstimado": null,
+     "cierre": null,
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 98",
+     "descripcion": "107 - CAT C/ BAL COAX DE OCLUSIÓN TEMP DE DBL LUZ. BAL COMPL C/ MEDIDAS DE 4 MM DE DIAM NOMINAL POR 1020 MM DE LONGITUD. CAT C/ UNA LONGT ÚTIL DE 150",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33141210",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 99",
+     "descripcion": "108 - CAT C/ BAL COAX DE OCLUSIÓN TEMP DE DBL LUZ. BAL EXTRACOMPLIANTE C/ MEDIDAS DE 4MM DE DIAM NOMINAL POR 11MM DE LONGITUD. CAT C/ UNA LONGT ÚTIL D",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33141210",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 100",
+     "descripcion": "109 - CAT C/ MICROBALÓN COMPL COAX DE OCLUSIÓN TEMP DE DBL LUZ. BAL C/ MEDIDAS DE 2,2 MM DE DIAM NOMINAL POR 9 MM DE LONGITUD. CAT C/ UNA LONGT ÚTIL D",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33141210",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 101",
+     "descripcion": "110 - CAT COAX C/ BAL DE OCLUSIÓN TEMPORAL, DE UN SOLO LUMEN. BAL COMPL C/ MEDIDAS DE 35 MM DE DIAM MÁXIMO POR 1030 MM DE LONGITUD. CAT C/ LONGT ÚTIL",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33141210",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 102",
+     "descripcion": "111 - CAT COAX C/ BAL DE OCLUSIÓN TEMP , DE UN SOLO LUMEN. BAL EXTRACOMPLIANTE C/ MEDIDAS DE 37 MM DE DIAM MÁXIMO POR 515 MM DE LONGITUD. CAT C/ LONGT",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33141210",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 103",
+     "descripcion": "112 - CAT C/ BAL DE OCLUSIÓN TEMP SOBRE GUIA DE UN SOLO LUMEN. BAL SUPERCOMPLIANTE C/ MEDIDAS DE 37 MM DE DIAM MÁXIMO POR 720 MM DE LONGITUD. CAT C/ U",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33141210",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 104",
+     "descripcion": "113 - CAT C/ BAL DE OCLUSIÓN TEMP SOBRE GUIA DE UN SOLO LUMEN. BAL COMPL C/ MEDIDAS DE 35 MM DE DIAM MÁXIMO POR 1030 MM DE LONGITUD. CAT C/ UNA LONGT",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33141210",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 105",
+     "descripcion": "114 - DISP P/ REMODELING EN EL TRATAM DE ANEURISMAS CEREBRALES, MALL DE NITIN ALTAMENTE RADIOPACO, C/ POS..CEDIMIENTO. DISP C/ DIAM DE 34,5 MM POR LON",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33141210",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 106",
+     "descripcion": "115 - RED COMPUESTA POR 30 HILOS DE NITIN + 12 HILOS DE PT RADIOPACOS C/ MARCADORES PROXIMALES Y DISTALES..E TODO EL PROCEDIMIENTO. DIAM DE VASO RECOM",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33141210",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 107",
+     "descripcion": "116 - CAT C/ BAL COAX SEMICOMPLIANTE P/ ANGIOPLASTIA INTRACRAN DE DBL LUMEN, C/ RECUB HIDROFÍLICO. BAL C/ DIAM DE 1,54,0 MM Y LONGT DE 920 MM. COMP C/",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33141210",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 108",
+     "descripcion": "117 - CAT C/ BAL COAX SEMICOMPLIANTE P/ ANGIOPLASTIA INTRACRANEAL. BAL C/ DIAM DE 1,54,0 MM Y LONGT DE 8 MM. LUZ INT DE 0,0165\". CAT C/ UNA LONGT ÚTIL",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33141210",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 109",
+     "descripcion": "118 - CAT C/ BAL SEMICOMPLIANTE, MONORAIL, P/ ANGIOPLASTIA INTRACRANEAL. DOS MARCADORES EN EL EJE DEL CAT..AL C/ DIAM DE 1,254,0 MM Y LONGT DE 1040 MM",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33141210",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 110",
+     "descripcion": "119 - CAT C/ BAL SEMICOMPLIANTE P/ ANGIOPLASTIA INTRACRANEAL, C/ RECUB HIDROFÍLICO Y LIBERACIÓN DE PACLI..EL. BAL C/ DIAM DE 1,56 MM Y LONGT DE 1030 M",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
      "cpv": "33141210",
      "valorTotalEstimado": null,
      "cierre": null
@@ -650,10 +908,1403 @@
      "fecha": "2026-12-18",
      "etapa": "adjudicacion",
      "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-22",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en TED 881580-2026"
     }
    ],
    "detectado": "2026-12-18",
-   "actualizado": "2026-12-18"
+   "actualizado": "2026-12-22"
+  },
+  {
+   "id": "es-ted-3c6a0333-1f21-4613-a6e1-aa5dbcc74ed2",
+   "pais": "es",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:868311-2026",
+    "tedproc:3c6a0333-1f21-4613-a6e1-aa5dbcc74ed2",
+    "exp:es:CMAYOR/2027/HGUV0/0179/L23"
+   ],
+   "titulo": "Suministro del material fungible y puesta a disposición del equipamiento necesario para el intervencionismo coronario en hemodinámica del Consorcio Hospital General Universitario de Valencia.",
+   "comprador": "Consorcio Hospital General Universitario de Valencia",
+   "lugar": "Valencia",
+   "modalidad": "cn-standard",
+   "fechaPublicacion": "2026-12-15",
+   "fechaCierre": "2027-01-25",
+   "montoEstimado": 6919654.17,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/es/notice/-/detail/868311-2026",
+   "renglonesTotal": 23,
+   "renglones": [
+    {
+     "numero": "Lote 2",
+     "descripcion": "Kit adaptador en Y con guía introductora y válvula hemostática.",
+     "especialidad": "hemodinamia",
+     "cpv": "33141000",
+     "valorTotalEstimado": 101860,
+     "cierre": "2027-01-25",
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 5",
+     "descripcion": "Catéter extensor de catéter guía de intercambio rápido para oclusiones totales.",
+     "especialidad": "hemodinamia",
+     "cpv": "33141000",
+     "valorTotalEstimado": 72270,
+     "cierre": "2027-01-25",
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 6",
+     "descripcion": "Catéter extensor de catéter guía de intercambio rápido para intervencionismo complejo.",
+     "especialidad": "hemodinamia",
+     "cpv": "33141000",
+     "valorTotalEstimado": 25080,
+     "cierre": "2027-01-25",
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 11",
+     "descripcion": "Balón de alta presión, no compliante, punta esférica para postdilatación de stents.",
+     "especialidad": "stent",
+     "cpv": "33141000",
+     "valorTotalEstimado": 177018.16,
+     "cierre": "2027-01-25",
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 12",
+     "descripcion": "Balón de angioplastia híbrido.",
+     "especialidad": "balon",
+     "cpv": "33141000",
+     "valorTotalEstimado": 80190,
+     "cierre": "2027-01-25",
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 13",
+     "descripcion": "Balón de corte para modificación de placa.",
+     "especialidad": "balon",
+     "cpv": "33141000",
+     "valorTotalEstimado": 151360,
+     "cierre": "2027-01-25",
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 14",
+     "descripcion": "Catéter balón de intercambio rápido liberador de paclitaxel con recubrimiento hidrofílico, alta capacidad de empuje y entrega.",
+     "especialidad": "balon",
+     "cpv": "33141000",
+     "valorTotalEstimado": 157300,
+     "cierre": "2027-01-25",
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 15",
+     "descripcion": "Catéter balón liberador de sirolimus con portador altamente biocompatible y de liberación controlada.",
+     "especialidad": "balon",
+     "cpv": "33141000",
+     "valorTotalEstimado": 97900,
+     "cierre": "2027-01-25",
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 21",
+     "descripcion": "Catéter de ultrasonidos para ecografía intracoronaria.",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33141000",
+     "valorTotalEstimado": 455400,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 22",
+     "descripcion": "Catéter balón liberador de paclitaxel con excipiente altamente biocompatible y de liberación controlada.",
+     "especialidad": "balon",
+     "cpv": "33141000",
+     "valorTotalEstimado": 193600,
+     "cierre": "2027-01-25",
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 23",
+     "descripcion": "Catéter de tomografía de coherencia óptica.",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33141000",
+     "valorTotalEstimado": 660000,
+     "cierre": "2027-01-25"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 868311-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/868311-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-22",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-22"
+  },
+  {
+   "id": "es-ted-59135516-9ddb-4c03-a99e-1d81255d2b85",
+   "pais": "es",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:868902-2026",
+    "tedproc:59135516-9ddb-4c03-a99e-1d81255d2b85",
+    "exp:es:2024/02208"
+   ],
+   "titulo": "Suministro de materiales para el servicio de electrofisiología y arritmias con cesión de equipamiento para la OSI BilbaoBasurto",
+   "comprador": "OSAKIDETZA - Servicio Vasco de Salud - OSI Bilbao-Basurto",
+   "lugar": "Bilbao",
+   "modalidad": "can-modif",
+   "fechaPublicacion": "2026-12-15",
+   "fechaCierre": null,
+   "montoEstimado": null,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/es/notice/-/detail/868902-2026",
+   "renglonesTotal": 6,
+   "renglones": [
+    {
+     "numero": "Lote 2",
+     "descripcion": "9 - Introductores vasculares valvulados hemostáticos de 12 cm en diferentes medidas",
+     "especialidad": "hemodinamia",
+     "cpv": "33140000",
+     "valorTotalEstimado": null,
+     "cierre": null,
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 3",
+     "descripcion": "26 - Catéter diagnostico electrofisiológico seno coronario decapolar 252MM",
+     "especialidad": "electrofisiologia",
+     "cpv": "33140000",
+     "valorTotalEstimado": null,
+     "cierre": null,
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 5",
+     "descripcion": "34 - Catéter para ablación irrigado 8F 115 diferentes curvas",
+     "especialidad": "electrofisiologia",
+     "cpv": "33140000",
+     "valorTotalEstimado": null,
+     "cierre": null,
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 6",
+     "descripcion": "38 - Introductor percutáneo pelable de electrodos 7F y 9F",
+     "especialidad": "hemodinamia",
+     "cpv": "33140000",
+     "valorTotalEstimado": null,
+     "cierre": null,
+     "rubro": "cardiovascular"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 868902-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/868902-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 868902-2026",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-22",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en TED 868902-2026"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-22"
+  },
+  {
+   "id": "es-ted-32d26019-e5b6-4681-b9b0-c2604d018d57",
+   "pais": "es",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:874476-2026",
+    "tedproc:32d26019-e5b6-4681-b9b0-c2604d018d57",
+    "exp:es:A/SUM-052798/2026"
+   ],
+   "titulo": "Suministro de Corazón Extracorpóreo univentricular para el Servicio de Cirugía Cardíaca del Hospital General Universitario Gregorio Marañón",
+   "comprador": "Hospital General Universitario Gregorio Marañón",
+   "lugar": "Madrid",
+   "modalidad": "cn-standard",
+   "fechaPublicacion": "2026-12-16",
+   "fechaCierre": "2027-01-15",
+   "montoEstimado": 1189166,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/es/notice/-/detail/874476-2026",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Sistema de asistencia ventricular extracorpórea",
+     "especialidad": "soporte",
+     "cpv": "33182000",
+     "valorTotalEstimado": 1189166,
+     "cierre": "2027-01-15",
+     "rubro": "cardiovascular"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 874476-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/874476-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-22",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-22"
+  },
+  {
+   "id": "es-ted-c3e382cd-98bd-4b77-8256-d5e0030ffff6",
+   "pais": "es",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:871832-2026",
+    "tedproc:c3e382cd-98bd-4b77-8256-d5e0030ffff6",
+    "exp:es:15-3-2.01-0027/2026"
+   ],
+   "titulo": "Suministro de material fungible, suturas e implantes para el Servicio de Cardiología, Secciones de Electrofisiología y Cirugía Cardiaca del Hospital Universitario “San Pedro”. Servicio Riojano de Salud.",
+   "comprador": "Servicio Riojano de Salud",
+   "lugar": "Logroño",
+   "modalidad": "cn-standard",
+   "fechaPublicacion": "2026-12-16",
+   "fechaCierre": "2026-12-30",
+   "montoEstimado": 2837626.34,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/es/notice/-/detail/871832-2026",
+   "renglonesTotal": 15,
+   "renglones": [
+    {
+     "numero": "Lote 3",
+     "descripcion": "Sutura quirúrgica no absorbible sintética, de PTFE.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33140000",
+     "valorTotalEstimado": 110725.52,
+     "cierre": "2026-12-30"
+    },
+    {
+     "numero": "Lote 4",
+     "descripcion": "Set para circulación extracorporea de adultos con oxigenador dual de 6f + cardioplegia 1.4.",
+     "especialidad": "soporte",
+     "cpv": "33140000",
+     "valorTotalEstimado": 700488.7,
+     "cierre": "2026-12-30",
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 5",
+     "descripcion": "Sistema de ECMO indicado para la asistencia pulmonar, cardíaca o cardiopulmonar extracorpórea parcial o completa.",
+     "especialidad": "soporte",
+     "cpv": "33140000",
+     "valorTotalEstimado": 130323.48,
+     "cierre": "2026-12-30",
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 7",
+     "descripcion": "Dos sistemas para ablación de la fibrilación auricular.",
+     "especialidad": "electrofisiologia",
+     "cpv": "33140000",
+     "valorTotalEstimado": 224695.65,
+     "cierre": "2026-12-30",
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 10",
+     "descripcion": "Conducto valvulado. prótesis valvular mecánica aórtica con injerto de aorta ascendente.",
+     "especialidad": "valvula_quirurgica",
+     "cpv": "33140000",
+     "valorTotalEstimado": 19660.87,
+     "cierre": "2026-12-30",
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 12",
+     "descripcion": "Catéteres y vaina para técnicas de electrofisiología cardiaca, compatibles con el sistema de mapeo cardíaco tridimensional. En Site de Abbott propIedad del HUSP, con el que se deben integrar directamente.",
+     "especialidad": "electrofisiologia",
+     "cpv": "33140000",
+     "valorTotalEstimado": 1051996.96,
+     "cierre": "2026-12-30",
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 14",
+     "descripcion": "Sistema introductor vascular valvulado pelable.",
+     "especialidad": "hemodinamia",
+     "cpv": "33140000",
+     "valorTotalEstimado": 75273.04,
+     "cierre": "2026-12-30",
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 15",
+     "descripcion": "Sistema introductor hemostático pelable para acceso vascular.",
+     "especialidad": "hemodinamia",
+     "cpv": "33140000",
+     "valorTotalEstimado": 16515.13,
+     "cierre": "2026-12-30",
+     "rubro": "cardiovascular"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 871832-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/871832-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-22",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-22"
+  },
+  {
+   "id": "es-ted-c1928ad2-45ca-4172-b1d2-7eb26ba21322",
+   "pais": "es",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:872717-2026",
+    "tedproc:c1928ad2-45ca-4172-b1d2-7eb26ba21322"
+   ],
+   "titulo": "Suministro de fibras y catéteres y adhesivo para la ablición de venas varicosas, vendajes y apósitos con destino al Hospital Central de la Cruz Roja",
+   "comprador": "Hospital Central de la Cruz Roja",
+   "lugar": "Madrid",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-16",
+   "fechaCierre": null,
+   "montoEstimado": 1353520.0200000003,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/es/notice/-/detail/872717-2026",
+   "renglonesTotal": 10,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "SISTEMA DE ABLACION MEDIANTE RADIOFRECUENCIA",
+     "especialidad": "electrofisiologia",
+     "cpv": "33141000",
+     "valorTotalEstimado": 915000,
+     "cierre": null,
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 2",
+     "descripcion": "CIANOCRILATO ADHESIVO ABLACIÓN ENDOLUMINAL",
+     "especialidad": "electrofisiologia",
+     "cpv": "33141000",
+     "valorTotalEstimado": 22500,
+     "cierre": null,
+     "rubro": "cardiovascular"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 872717-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/872717-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "MEDTRONIC IBERICA, S.A.",
+    "BIOLITEC ESPAÑA S.L.",
+    "CARDIVA 2, S.L.",
+    "ESSITY SPAIN S.L.",
+    "LABORATORIOS URGO, S.L.",
+    "SDOMEDICAL 07 SL",
+    "VESISMIN S.L."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 872717-2026: MEDTRONIC IBERICA, S.A., MEDTRONIC IBERICA, S.A., BIOLITEC ESPAÑA S.L., CARDIVA 2, S.L., ESSITY SPAIN S.L., LABORATORIOS URGO, S.L.",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-16",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en TED 872717-2026: MEDTRONIC IBERICA, S.A., MEDTRONIC IBERICA, S.A., BIOLITEC ESPAÑA S.L., CARDIVA 2, S.L., ESSITY SPAIN S.L., LABORATORIOS URGO, S.L."
+    },
+    {
+     "fecha": "2026-12-22",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en TED 872717-2026: MEDTRONIC IBERICA, S.A., MEDTRONIC IBERICA, S.A., BIOLITEC ESPAÑA S.L., CARDIVA 2, S.L., ESSITY SPAIN S.L., LABORATORIOS URGO, S.L."
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-22"
+  },
+  {
+   "id": "es-ted-7ddbd720-004b-46d3-b421-bd512490d04e",
+   "pais": "es",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:871932-2026",
+    "tedproc:7ddbd720-004b-46d3-b421-bd512490d04e",
+    "exp:es:CS/05/1126079887/26/EAM"
+   ],
+   "titulo": "Adquisición de un angiógrafo para el complejo hospitalario universitario de Cáceres del área de salud de Cáceres, mediante contrato basado en el lote 1, variante 3, del AM para el suministro, respetuoso con el medio ambiente, de equipos de cardiología intervencionista general para varias comunidades autónomas, INGESA en Ceuta y Melilla y organismos de la Administración del Estado",
+   "comprador": "Gerencia del Área de Salud de Cáceres",
+   "lugar": "Cáceres",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-16",
+   "fechaCierre": null,
+   "montoEstimado": null,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/es/notice/-/detail/871932-2026",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote ",
+     "descripcion": "Adquisición de un angiógrafo para el complejo hospitalario universitario de Cáceres del área de salud de Cáceres, mediante contrato basado en el lote 1, variante 3, del AM para el suministro, respetuoso con el medio ambiente, de equipos de cardiología intervencionista general para varias comunidades autónomas, INGESA en Ceuta y Melilla y organismos de la Administración del Estado",
+     "especialidad": "hemodinamia",
+     "cpv": "33100000",
+     "valorTotalEstimado": null,
+     "cierre": null,
+     "rubro": "cardiovascular"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 871932-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/871932-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "PHILIPS IBÉRICA SAU"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 871932-2026: PHILIPS IBÉRICA SAU",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-22",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en TED 871932-2026: PHILIPS IBÉRICA SAU"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-22"
+  },
+  {
+   "id": "es-ted-1127d0d0-324e-490e-beb2-45a8c20c2534",
+   "pais": "es",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:878837-2026",
+    "tedproc:1127d0d0-324e-490e-beb2-45a8c20c2534",
+    "exp:es:SUM/2026/0000205605"
+   ],
+   "titulo": "Suministro de oxigenadores de membrana para el Servicio de Cirugia Cardiaca",
+   "comprador": "Dirección Gerencia del Complejo Hospitalario Universitario de Canarias",
+   "lugar": "Santa Cruz de Tenerife",
+   "modalidad": "cn-standard",
+   "fechaPublicacion": "2026-12-17",
+   "fechaCierre": "2027-01-18",
+   "montoEstimado": 866750,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/es/notice/-/detail/878837-2026",
+   "renglonesTotal": 2,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Oxigenador membra...dulto superficie 2m2",
+     "especialidad": "soporte",
+     "cpv": "33186100",
+     "valorTotalEstimado": 608750,
+     "cierre": "2027-01-18",
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 2",
+     "descripcion": "Oxigenador membra...lto superficie 2,4m2",
+     "especialidad": "soporte",
+     "cpv": "33186100",
+     "valorTotalEstimado": 258000,
+     "cierre": "2027-01-18",
+     "rubro": "cardiovascular"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 878837-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/878837-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-22",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-22"
+  },
+  {
+   "id": "es-ted-efddf408-742b-4fda-aa96-a7da4198dac4",
+   "pais": "es",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:864921-2026",
+    "tedproc:efddf408-742b-4fda-aa96-a7da4198dac4"
+   ],
+   "titulo": "SCS-2027-87: Suministro de ecógrafos de anestesia, sonda de ecógrafo para coloproctología y equipo de litotricia para el bloque quirúrgico del Hospital Universitario Arnau de Vilanova",
+   "comprador": "Servei Català de la Salut (CatSalut)",
+   "lugar": "No consta",
+   "modalidad": "cn-standard",
+   "fechaPublicacion": "2026-12-14",
+   "fechaCierre": "2027-01-20",
+   "montoEstimado": null,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/es/notice/-/detail/864921-2026",
+   "renglonesTotal": 3,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Ecògrafs anestèsia BQ HUAV",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33112000",
+     "valorTotalEstimado": null,
+     "cierre": "2027-01-20"
+    },
+    {
+     "numero": "Lote 2",
+     "descripcion": "Sonda d'ecògraf per coloproctologia BQ HUAV",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33141641",
+     "valorTotalEstimado": null,
+     "cierre": "2027-01-20"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 864921-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/864921-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-22",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-22",
+   "actualizado": "2026-12-22"
+  },
+  {
+   "id": "es-ted-c005fe92-17d1-4ba9-97e9-3de27ce4763d",
+   "pais": "es",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:865965-2026",
+    "tedproc:c005fe92-17d1-4ba9-97e9-3de27ce4763d",
+    "exp:es:HLRD PA 2026.03"
+   ],
+   "titulo": "Adquisición de una unidad portátil de resonancia magnética para el Hospital Comarcal de Laredo.",
+   "comprador": "Servicio Cántabro de Salud",
+   "lugar": "Santander",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-14",
+   "fechaCierre": null,
+   "montoEstimado": null,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/es/notice/-/detail/865965-2026",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote ",
+     "descripcion": "Adquisición de una unidad portátil de resonancia magnética para el Hospital Comarcal de Laredo.",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33111610",
+     "valorTotalEstimado": null,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 865965-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/865965-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "MEDALTE GLOBE, S.L."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 865965-2026: MEDALTE GLOBE, S.L.",
+   "historial": [
+    {
+     "fecha": "2026-12-22",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-22",
+   "actualizado": "2026-12-22"
+  },
+  {
+   "id": "es-ted-0cef8af7-5919-4551-ae32-bbcf03d1b0c2",
+   "pais": "es",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:866654-2026",
+    "tedproc:0cef8af7-5919-4551-ae32-bbcf03d1b0c2",
+    "exp:es:SAS_CAL_2027_11"
+   ],
+   "titulo": "Suministro de contrastes radiológicos para el Hospital Ernest Lluch Martín de Calatayud.",
+   "comprador": "Gerencia Sector Sanitario de Calatayud",
+   "lugar": "Calatayud",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-14",
+   "fechaCierre": null,
+   "montoEstimado": null,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/es/notice/-/detail/866654-2026",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote ",
+     "descripcion": "Suministro de contrastes radiológicos para el Hospital Ernest Lluch Martín de Calatayud.",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33696800",
+     "valorTotalEstimado": null,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 866654-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/866654-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "LABORATORIOS FARMACEUTICOS ROVI, S.A."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 866654-2026: LABORATORIOS FARMACEUTICOS ROVI, S.A.",
+   "historial": [
+    {
+     "fecha": "2026-12-22",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-22",
+   "actualizado": "2026-12-22"
+  },
+  {
+   "id": "es-ted-6ce9edc0-13ac-4e67-b5c5-382e8d12cf24",
+   "pais": "es",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:868459-2026",
+    "tedproc:6ce9edc0-13ac-4e67-b5c5-382e8d12cf24",
+    "exp:es:CS/99/1126076799/26/PNSP"
+   ],
+   "titulo": "Adquisición de tres salas de radiologia para varios centros sanitarios de Atención Especializada dependiente del Servicio Extremeño de Salud, mediante contrato basado en el lote 2 del Acuerdo Marco 2023/136 de suministro, respetuoso con medio ambiente de salas de radiología para varias comunidades autónomas, centros del Ingesa en Ceuta,Melilla y Organismos de la Administración del Estado",
+   "comprador": "Dirección General de Planificación Económica",
+   "lugar": "Mérida",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-15",
+   "fechaCierre": null,
+   "montoEstimado": null,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/es/notice/-/detail/868459-2026",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote ",
+     "descripcion": "Adquisición de tres salas de radiologia para varios centros sanitarios de Atención Especializada dependiente del Servicio Extremeño de Salud, mediante contrato basado en el lote 2 del Acuerdo Marco 2023/136 de suministro, respetuoso con medio ambiente de salas de radiología para varias comunidades autónomas, centros del Ingesa en Ceuta,Melilla y Organismos de la Administración del Estado",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33111000",
+     "valorTotalEstimado": null,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 868459-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/868459-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "SIEMENS HEALTHCARE, S.L.U."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 868459-2026: SIEMENS HEALTHCARE, S.L.U.",
+   "historial": [
+    {
+     "fecha": "2026-12-22",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-22",
+   "actualizado": "2026-12-22"
+  },
+  {
+   "id": "es-ted-898e0b5c-2ee4-4335-9383-b251db296af4",
+   "pais": "es",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:870365-2026",
+    "tedproc:898e0b5c-2ee4-4335-9383-b251db296af4",
+    "exp:es:CS/99/1126077925/26/PNSP"
+   ],
+   "titulo": "Adquisición de dos Arcos Quirúrgicos para dos centros sanitarios de atención especializada dependientes del Servicio Extremeño de Salud, mediante contrato basado en el lote 3 del AM 2024/005 de suministro, respetuoso con el medio ambiente, de equipos de arcos quirúrgicos para varias Comunidades Autónomas, centros del Ingesa en Ceuta y Melilla y Organismos de la Administración del Estado",
+   "comprador": "Dirección General de Planificación Económica",
+   "lugar": "Mérida",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-15",
+   "fechaCierre": null,
+   "montoEstimado": null,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/es/notice/-/detail/870365-2026",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote ",
+     "descripcion": "Adquisición de dos Arcos Quirúrgicos para dos centros sanitarios de atención especializada dependientes del Servicio Extremeño de Salud, mediante contrato basado en el lote 3 del AM 2024/005 de suministro, respetuoso con el medio ambiente, de equipos de arcos quirúrgicos para varias Comunidades Autónomas, centros del Ingesa en Ceuta y Melilla y Organismos de la Administración del Estado",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33112000",
+     "valorTotalEstimado": null,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 870365-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/870365-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "PHILIPS IBÉRICA SAU"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 870365-2026: PHILIPS IBÉRICA SAU",
+   "historial": [
+    {
+     "fecha": "2026-12-22",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-22",
+   "actualizado": "2026-12-22"
+  },
+  {
+   "id": "es-ted-af870532-0d53-485a-85f6-85fe2395f808",
+   "pais": "es",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:869614-2026",
+    "tedproc:af870532-0d53-485a-85f6-85fe2395f808",
+    "exp:es:CSI-2027-10"
+   ],
+   "titulo": "Suministro material fungible e implantes de artroscopía lote 1 con cesión obligatoria de 6 torres de artroscopía e instrumental auxiliar necesario por todos los centros del Consorcio Sanitario Integral",
+   "comprador": "Consorci Sanitari Integral",
+   "lugar": "L’Hospitalet de Llobregat",
+   "modalidad": "cn-standard",
+   "fechaPublicacion": "2026-12-15",
+   "fechaCierre": "2026-12-28",
+   "montoEstimado": 2680421.5,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/es/notice/-/detail/869614-2026",
+   "renglonesTotal": 12,
+   "renglones": [
+    {
+     "numero": "Lote 8",
+     "descripcion": "anclaje todo sutura pequeñas articulaciones",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33140000",
+     "valorTotalEstimado": 28000,
+     "cierre": "2026-12-28"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 869614-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/869614-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-22",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-22",
+   "actualizado": "2026-12-22"
+  },
+  {
+   "id": "es-ted-2221ae38-e1a2-4433-98d0-3ee253bd02e6",
+   "pais": "es",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:871218-2026",
+    "tedproc:2221ae38-e1a2-4433-98d0-3ee253bd02e6",
+    "exp:es:2024/02017"
+   ],
+   "titulo": "Suministro de material fungible para las intervenciones de laparoscopia realizadas en la OSI Debagoiena",
+   "comprador": "OSAKIDETZA - Servicio Vasco de Salud - Organización Sanitaria Integrada Alto Deba (Impulsora)",
+   "lugar": "Arrasate / Mondragón",
+   "modalidad": "can-modif",
+   "fechaPublicacion": "2026-12-16",
+   "fechaCierre": null,
+   "montoEstimado": null,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/es/notice/-/detail/871218-2026",
+   "renglonesTotal": 5,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "1 - CÁNULA + TROCAR",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33140000",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 2",
+     "descripcion": "2 - TRÓCAR DESECHABLE TRANSPARENTE PUNTA ROMA FIJACIÓN 512 MM",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33140000",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 4",
+     "descripcion": "4 - BOLSA RECOGIDA CÁLCULOS LAPAROSCÓPICOS",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33140000",
+     "valorTotalEstimado": null,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 871218-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/871218-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 871218-2026",
+   "historial": [
+    {
+     "fecha": "2026-12-22",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-22",
+   "actualizado": "2026-12-22"
+  },
+  {
+   "id": "es-ted-b896a067-8174-4d73-863f-c43255eebe80",
+   "pais": "es",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:878646-2026",
+    "tedproc:b896a067-8174-4d73-863f-c43255eebe80",
+    "exp:es:CS/01/1126079460/26/PNSP"
+   ],
+   "titulo": "Suministro y puesta en marcha de una actualización upgrade consistente en la instalación de resonancia magnética para el servicio de radiología del hospital universitario de Badajoz al Área de Salud de Badajoz",
+   "comprador": "Gerencia del Área de Salud de Badajoz",
+   "lugar": "Badajoz",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-17",
+   "fechaCierre": null,
+   "montoEstimado": null,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/es/notice/-/detail/878646-2026",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote ",
+     "descripcion": "Suministro y puesta en marcha de una actualización upgrade consistente en la instalación de resonancia magnética para el servicio de radiología del hospital universitario de Badajoz al Área de Salud de Badajoz",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33111610",
+     "valorTotalEstimado": null,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 878646-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/878646-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "GENERAL ELECTRIC HEALTHCARE ESPAÑA, S.A.U"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 878646-2026: GENERAL ELECTRIC HEALTHCARE ESPAÑA, S.A.U",
+   "historial": [
+    {
+     "fecha": "2026-12-22",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-22",
+   "actualizado": "2026-12-22"
+  },
+  {
+   "id": "es-ted-b5aa57b6-5ce7-48b7-af04-78d27d7cc3b8",
+   "pais": "es",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:880639-2026",
+    "tedproc:b5aa57b6-5ce7-48b7-af04-78d27d7cc3b8",
+    "exp:es:HIL/2026/01/072"
+   ],
+   "titulo": "Acuerdo Marco para la homologación de proveedores que llevarán a cabo las sucesivas adquisiciones de Implantes quirúrgicos para el tratamiento de lesiones musculoesqueléticas, bien por técnicas de cirugía abierta, implantes percutáneos o artroscópicos, etc, con destino al Servicio de Quirófano del Hospital Intermutual de Levante.",
+   "comprador": "Gerencia del Hospital Intermutual de Levante",
+   "lugar": "San Antonio de Benagéber (Valencia)",
+   "modalidad": "cn-standard",
+   "fechaPublicacion": "2026-12-18",
+   "fechaCierre": "2027-01-18",
+   "montoEstimado": 17703609.41,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/es/notice/-/detail/880639-2026",
+   "renglonesTotal": 10,
+   "renglones": [
+    {
+     "numero": "Lote 4",
+     "descripcion": "Implantes artroscópicos.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33140000",
+     "valorTotalEstimado": 3822476.72,
+     "cierre": "2027-01-18"
+    },
+    {
+     "numero": "Lote 5",
+     "descripcion": "Sutura meniscal.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33140000",
+     "valorTotalEstimado": 1330386,
+     "cierre": "2027-01-18"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 880639-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/880639-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-22",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-22",
+   "actualizado": "2026-12-22"
+  },
+  {
+   "id": "es-ted-76a9df55-354a-477b-8326-50b361e9cf16",
+   "pais": "es",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:886464-2026",
+    "tedproc:76a9df55-354a-477b-8326-50b361e9cf16",
+    "exp:es:CS/03/1126078914/26/PNSP"
+   ],
+   "titulo": "Suministro e instalación de nuevo hardware y software para la actualización tecnológica y ampliación de prestaciones del equipo de resonancia magnética ubicado en el Hospital Don Benito Villanueva de la serena.",
+   "comprador": "Gerencia del Área de Salud de Don Benito",
+   "lugar": "Don Benito",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-21",
+   "fechaCierre": null,
+   "montoEstimado": null,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/es/notice/-/detail/886464-2026",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote ",
+     "descripcion": "Suministro e instalación de nuevo hardware y software para la actualización tecnológica y ampliación de prestaciones del equipo de resonancia magnética ubicado en el Hospital Don Benito Villanueva de la serena.",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33111610",
+     "valorTotalEstimado": null,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 886464-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/886464-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "GE HEALTHCARE, S.A.U"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 886464-2026: GE HEALTHCARE, S.A.U",
+   "historial": [
+    {
+     "fecha": "2026-12-22",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-22",
+   "actualizado": "2026-12-22"
+  },
+  {
+   "id": "es-ted-49dd9b0a-8d05-4d7e-870e-086a66ddd4b1",
+   "pais": "es",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:887727-2026",
+    "tedproc:49dd9b0a-8d05-4d7e-870e-086a66ddd4b1",
+    "exp:es:2024/02828"
+   ],
+   "titulo": "Suministro de material fungible para cirugía laparoscópica con destino a la OSI Araba",
+   "comprador": "OSAKIDETZA - Servicio Vasco de Salud - OSI Araba (Impulsora)",
+   "lugar": "Vitoria-Gasteiz",
+   "modalidad": "can-modif",
+   "fechaPublicacion": "2026-12-21",
+   "fechaCierre": null,
+   "montoEstimado": null,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/es/notice/-/detail/887727-2026",
+   "renglonesTotal": 15,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "1 - INSTRUMENTAL LAPAROSCÓPICO REUTILIZABLE",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33140000",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 3",
+     "descripcion": "3 - PORTA AGUJAS LAPAROSCÓPICO REUTILIZABLE, MANGO DE ANILLAS",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33140000",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 6",
+     "descripcion": "7 - PINZA BIPOLAR FENESTRADA LAPAROSCÓPICA REUTILIZABLE, 5 mm",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33140000",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 7",
+     "descripcion": "10 - PINZA LAPAROSCÓPICA DE AGARRE CON SISTEMA DE FIJACIÓN, 5 mm",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33140000",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 9",
+     "descripcion": "14 - ELECTRODO MONOPOLAR LAPAROSCÓPICO CON PUNTA EN #L# 5 mm PARA CONECTAR A MANGO BISTURÍ ELEÉTRICO CON ELECTRODO CIRUGÍA ABIERTA",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33140000",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 13",
+     "descripcion": "38 - SISTEMA FILTRACIÓN PARA HUMO DE LAPAROSCOPIA",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33140000",
+     "valorTotalEstimado": null,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 887727-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/887727-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 887727-2026",
+   "historial": [
+    {
+     "fecha": "2026-12-22",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-22",
+   "actualizado": "2026-12-22"
+  },
+  {
+   "id": "es-ted-a690eccc-1e52-42d8-afad-af3317e0b752",
+   "pais": "es",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:890368-2026",
+    "tedproc:a690eccc-1e52-42d8-afad-af3317e0b752",
+    "exp:es:CP00145/2025"
+   ],
+   "titulo": "Suministro de material de suturas, hemostáticos, mallas quirúrgicas y otros para los Hospitales y CCAA de ASEPEYO",
+   "comprador": "Subdirección General Sanitaria de ASEPEYO. Mutua Colaboradora con la Seguridad Social. num. 151",
+   "lugar": "Barcelona",
+   "modalidad": "can-modif",
+   "fechaPublicacion": "2026-12-22",
+   "fechaCierre": null,
+   "montoEstimado": null,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/es/notice/-/detail/890368-2026",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Suturas para técnica artroscópica para hosp. de Sant Cugat, Coslada y Sevilla",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33141121",
+     "valorTotalEstimado": null,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 890368-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/890368-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 890368-2026",
+   "historial": [
+    {
+     "fecha": "2026-12-22",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-22",
+   "actualizado": "2026-12-22"
+  },
+  {
+   "id": "es-ted-1b54d2ea-e3b3-41dc-8028-ac042cea5679",
+   "pais": "es",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:891574-2026",
+    "tedproc:1b54d2ea-e3b3-41dc-8028-ac042cea5679"
+   ],
+   "titulo": "SCS-2027-18: Acuerdo marco para el suministro de *electrobisturís destinados en varios centros asistenciales del Sistema sanitario integral de utilización pública de Cataluña (SISCAT).",
+   "comprador": "Servei Català de la Salut (CatSalut)",
+   "lugar": "No consta",
+   "modalidad": "cn-standard",
+   "fechaPublicacion": "2026-12-22",
+   "fechaCierre": "2027-01-28",
+   "montoEstimado": null,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/es/notice/-/detail/891574-2026",
+   "renglonesTotal": 3,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Electrobisturí per a cirurgia d'alta complexitat",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33162100",
+     "valorTotalEstimado": null,
+     "cierre": "2027-01-28"
+    },
+    {
+     "numero": "Lote 2",
+     "descripcion": "Electrobisturí",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33162100",
+     "valorTotalEstimado": null,
+     "cierre": "2027-01-28"
+    },
+    {
+     "numero": "Lote 3",
+     "descripcion": "Electrobisturí amb coagulació per argó",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33162100",
+     "valorTotalEstimado": null,
+     "cierre": "2027-01-28"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 891574-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/891574-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-22",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-22",
+   "actualizado": "2026-12-22"
   },
   {
    "id": "es-ted-1243a057-acbf-44e2-aec5-1c76b3f01973",
@@ -2186,525 +3837,6 @@
      "titulo": "Aviso TED 847087-2026 (PDF)",
      "tipo": "aviso",
      "url": "https://ted.europa.eu/es/notice/847087-2026/pdf"
-    }
-   ],
-   "ganadores": [],
-   "etapa": "nueva",
-   "historial": [
-    {
-     "fecha": "2026-12-16",
-     "etapa": "nueva",
-     "detalle": "Detectado"
-    }
-   ],
-   "detectado": "2026-12-16",
-   "actualizado": "2026-12-16"
-  },
-  {
-   "id": "es-ted-3c6a0333-1f21-4613-a6e1-aa5dbcc74ed2",
-   "pais": "es",
-   "fuentes": [
-    "TED"
-   ],
-   "claves": [
-    "ted:868311-2026",
-    "tedproc:3c6a0333-1f21-4613-a6e1-aa5dbcc74ed2",
-    "exp:es:CMAYOR/2027/HGUV0/0179/L23"
-   ],
-   "titulo": "Suministro del material fungible y puesta a disposición del equipamiento necesario para el intervencionismo coronario en hemodinámica del Consorcio Hospital General Universitario de Valencia.",
-   "comprador": "Consorcio Hospital General Universitario de Valencia",
-   "lugar": "Valencia",
-   "modalidad": "cn-standard",
-   "fechaPublicacion": "2026-12-15",
-   "fechaCierre": "2027-01-25",
-   "montoEstimado": 6919654.17,
-   "moneda": "EUR",
-   "url": "https://ted.europa.eu/es/notice/-/detail/868311-2026",
-   "renglonesTotal": 23,
-   "renglones": [
-    {
-     "numero": "Lote 2",
-     "descripcion": "Kit adaptador en Y con guía introductora y válvula hemostática.",
-     "especialidad": "hemodinamia",
-     "cpv": "33141000",
-     "valorTotalEstimado": 101860,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 5",
-     "descripcion": "Catéter extensor de catéter guía de intercambio rápido para oclusiones totales.",
-     "especialidad": "hemodinamia",
-     "cpv": "33141000",
-     "valorTotalEstimado": 72270,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 6",
-     "descripcion": "Catéter extensor de catéter guía de intercambio rápido para intervencionismo complejo.",
-     "especialidad": "hemodinamia",
-     "cpv": "33141000",
-     "valorTotalEstimado": 25080,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 11",
-     "descripcion": "Balón de alta presión, no compliante, punta esférica para postdilatación de stents.",
-     "especialidad": "stent",
-     "cpv": "33141000",
-     "valorTotalEstimado": 177018.16,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 12",
-     "descripcion": "Balón de angioplastia híbrido.",
-     "especialidad": "balon",
-     "cpv": "33141000",
-     "valorTotalEstimado": 80190,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 13",
-     "descripcion": "Balón de corte para modificación de placa.",
-     "especialidad": "balon",
-     "cpv": "33141000",
-     "valorTotalEstimado": 151360,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 14",
-     "descripcion": "Catéter balón de intercambio rápido liberador de paclitaxel con recubrimiento hidrofílico, alta capacidad de empuje y entrega.",
-     "especialidad": "balon",
-     "cpv": "33141000",
-     "valorTotalEstimado": 157300,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 15",
-     "descripcion": "Catéter balón liberador de sirolimus con portador altamente biocompatible y de liberación controlada.",
-     "especialidad": "balon",
-     "cpv": "33141000",
-     "valorTotalEstimado": 97900,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 22",
-     "descripcion": "Catéter balón liberador de paclitaxel con excipiente altamente biocompatible y de liberación controlada.",
-     "especialidad": "balon",
-     "cpv": "33141000",
-     "valorTotalEstimado": 193600,
-     "cierre": "2027-01-25"
-    }
-   ],
-   "anexos": [
-    {
-     "titulo": "Aviso TED 868311-2026 (PDF)",
-     "tipo": "aviso",
-     "url": "https://ted.europa.eu/es/notice/868311-2026/pdf"
-    }
-   ],
-   "ganadores": [],
-   "etapa": "nueva",
-   "historial": [
-    {
-     "fecha": "2026-12-16",
-     "etapa": "nueva",
-     "detalle": "Detectado"
-    }
-   ],
-   "detectado": "2026-12-16",
-   "actualizado": "2026-12-16"
-  },
-  {
-   "id": "es-ted-59135516-9ddb-4c03-a99e-1d81255d2b85",
-   "pais": "es",
-   "fuentes": [
-    "TED"
-   ],
-   "claves": [
-    "ted:868902-2026",
-    "tedproc:59135516-9ddb-4c03-a99e-1d81255d2b85",
-    "exp:es:2024/02208"
-   ],
-   "titulo": "Suministro de materiales para el servicio de electrofisiología y arritmias con cesión de equipamiento para la OSI BilbaoBasurto",
-   "comprador": "OSAKIDETZA - Servicio Vasco de Salud - OSI Bilbao-Basurto",
-   "lugar": "Bilbao",
-   "modalidad": "can-modif",
-   "fechaPublicacion": "2026-12-15",
-   "fechaCierre": null,
-   "montoEstimado": null,
-   "moneda": "EUR",
-   "url": "https://ted.europa.eu/es/notice/-/detail/868902-2026",
-   "renglonesTotal": 6,
-   "renglones": [
-    {
-     "numero": "Lote 2",
-     "descripcion": "9 - Introductores vasculares valvulados hemostáticos de 12 cm en diferentes medidas",
-     "especialidad": "hemodinamia",
-     "cpv": "33140000",
-     "valorTotalEstimado": null,
-     "cierre": null
-    },
-    {
-     "numero": "Lote 3",
-     "descripcion": "26 - Catéter diagnostico electrofisiológico seno coronario decapolar 252MM",
-     "especialidad": "electrofisiologia",
-     "cpv": "33140000",
-     "valorTotalEstimado": null,
-     "cierre": null
-    },
-    {
-     "numero": "Lote 5",
-     "descripcion": "34 - Catéter para ablación irrigado 8F 115 diferentes curvas",
-     "especialidad": "electrofisiologia",
-     "cpv": "33140000",
-     "valorTotalEstimado": null,
-     "cierre": null
-    },
-    {
-     "numero": "Lote 6",
-     "descripcion": "38 - Introductor percutáneo pelable de electrodos 7F y 9F",
-     "especialidad": "hemodinamia",
-     "cpv": "33140000",
-     "valorTotalEstimado": null,
-     "cierre": null
-    }
-   ],
-   "anexos": [
-    {
-     "titulo": "Aviso TED 868902-2026 (PDF)",
-     "tipo": "aviso",
-     "url": "https://ted.europa.eu/es/notice/868902-2026/pdf"
-    }
-   ],
-   "ganadores": [],
-   "etapa": "adjudicacion",
-   "detalleCambio": "Adjudicación publicada en TED 868902-2026",
-   "historial": [
-    {
-     "fecha": "2026-12-16",
-     "etapa": "adjudicacion",
-     "detalle": "Detectado"
-    }
-   ],
-   "detectado": "2026-12-16",
-   "actualizado": "2026-12-16"
-  },
-  {
-   "id": "es-ted-32d26019-e5b6-4681-b9b0-c2604d018d57",
-   "pais": "es",
-   "fuentes": [
-    "TED"
-   ],
-   "claves": [
-    "ted:874476-2026",
-    "tedproc:32d26019-e5b6-4681-b9b0-c2604d018d57",
-    "exp:es:A/SUM-052798/2026"
-   ],
-   "titulo": "Suministro de Corazón Extracorpóreo univentricular para el Servicio de Cirugía Cardíaca del Hospital General Universitario Gregorio Marañón",
-   "comprador": "Hospital General Universitario Gregorio Marañón",
-   "lugar": "Madrid",
-   "modalidad": "cn-standard",
-   "fechaPublicacion": "2026-12-16",
-   "fechaCierre": "2027-01-15",
-   "montoEstimado": 1189166,
-   "moneda": "EUR",
-   "url": "https://ted.europa.eu/es/notice/-/detail/874476-2026",
-   "renglonesTotal": 1,
-   "renglones": [
-    {
-     "numero": "Lote 1",
-     "descripcion": "Sistema de asistencia ventricular extracorpórea",
-     "especialidad": "soporte",
-     "cpv": "33182000",
-     "valorTotalEstimado": 1189166,
-     "cierre": "2027-01-15"
-    }
-   ],
-   "anexos": [
-    {
-     "titulo": "Aviso TED 874476-2026 (PDF)",
-     "tipo": "aviso",
-     "url": "https://ted.europa.eu/es/notice/874476-2026/pdf"
-    }
-   ],
-   "ganadores": [],
-   "etapa": "nueva",
-   "historial": [
-    {
-     "fecha": "2026-12-16",
-     "etapa": "nueva",
-     "detalle": "Detectado"
-    }
-   ],
-   "detectado": "2026-12-16",
-   "actualizado": "2026-12-16"
-  },
-  {
-   "id": "es-ted-c3e382cd-98bd-4b77-8256-d5e0030ffff6",
-   "pais": "es",
-   "fuentes": [
-    "TED"
-   ],
-   "claves": [
-    "ted:871832-2026",
-    "tedproc:c3e382cd-98bd-4b77-8256-d5e0030ffff6",
-    "exp:es:15-3-2.01-0027/2026"
-   ],
-   "titulo": "Suministro de material fungible, suturas e implantes para el Servicio de Cardiología, Secciones de Electrofisiología y Cirugía Cardiaca del Hospital Universitario “San Pedro”. Servicio Riojano de Salud.",
-   "comprador": "Servicio Riojano de Salud",
-   "lugar": "Logroño",
-   "modalidad": "cn-standard",
-   "fechaPublicacion": "2026-12-16",
-   "fechaCierre": "2026-12-30",
-   "montoEstimado": 2837626.34,
-   "moneda": "EUR",
-   "url": "https://ted.europa.eu/es/notice/-/detail/871832-2026",
-   "renglonesTotal": 15,
-   "renglones": [
-    {
-     "numero": "Lote 4",
-     "descripcion": "Set para circulación extracorporea de adultos con oxigenador dual de 6f + cardioplegia 1.4.",
-     "especialidad": "soporte",
-     "cpv": "33140000",
-     "valorTotalEstimado": 700488.7,
-     "cierre": "2026-12-30"
-    },
-    {
-     "numero": "Lote 5",
-     "descripcion": "Sistema de ECMO indicado para la asistencia pulmonar, cardíaca o cardiopulmonar extracorpórea parcial o completa.",
-     "especialidad": "soporte",
-     "cpv": "33140000",
-     "valorTotalEstimado": 130323.48,
-     "cierre": "2026-12-30"
-    },
-    {
-     "numero": "Lote 7",
-     "descripcion": "Dos sistemas para ablación de la fibrilación auricular.",
-     "especialidad": "electrofisiologia",
-     "cpv": "33140000",
-     "valorTotalEstimado": 224695.65,
-     "cierre": "2026-12-30"
-    },
-    {
-     "numero": "Lote 10",
-     "descripcion": "Conducto valvulado. prótesis valvular mecánica aórtica con injerto de aorta ascendente.",
-     "especialidad": "valvula_quirurgica",
-     "cpv": "33140000",
-     "valorTotalEstimado": 19660.87,
-     "cierre": "2026-12-30"
-    },
-    {
-     "numero": "Lote 12",
-     "descripcion": "Catéteres y vaina para técnicas de electrofisiología cardiaca, compatibles con el sistema de mapeo cardíaco tridimensional. En Site de Abbott propIedad del HUSP, con el que se deben integrar directamente.",
-     "especialidad": "electrofisiologia",
-     "cpv": "33140000",
-     "valorTotalEstimado": 1051996.96,
-     "cierre": "2026-12-30"
-    },
-    {
-     "numero": "Lote 14",
-     "descripcion": "Sistema introductor vascular valvulado pelable.",
-     "especialidad": "hemodinamia",
-     "cpv": "33140000",
-     "valorTotalEstimado": 75273.04,
-     "cierre": "2026-12-30"
-    },
-    {
-     "numero": "Lote 15",
-     "descripcion": "Sistema introductor hemostático pelable para acceso vascular.",
-     "especialidad": "hemodinamia",
-     "cpv": "33140000",
-     "valorTotalEstimado": 16515.13,
-     "cierre": "2026-12-30"
-    }
-   ],
-   "anexos": [
-    {
-     "titulo": "Aviso TED 871832-2026 (PDF)",
-     "tipo": "aviso",
-     "url": "https://ted.europa.eu/es/notice/871832-2026/pdf"
-    }
-   ],
-   "ganadores": [],
-   "etapa": "nueva",
-   "historial": [
-    {
-     "fecha": "2026-12-16",
-     "etapa": "nueva",
-     "detalle": "Detectado"
-    }
-   ],
-   "detectado": "2026-12-16",
-   "actualizado": "2026-12-16"
-  },
-  {
-   "id": "es-ted-c1928ad2-45ca-4172-b1d2-7eb26ba21322",
-   "pais": "es",
-   "fuentes": [
-    "TED"
-   ],
-   "claves": [
-    "ted:872717-2026",
-    "tedproc:c1928ad2-45ca-4172-b1d2-7eb26ba21322"
-   ],
-   "titulo": "Suministro de fibras y catéteres y adhesivo para la ablición de venas varicosas, vendajes y apósitos con destino al Hospital Central de la Cruz Roja",
-   "comprador": "Hospital Central de la Cruz Roja",
-   "lugar": "Madrid",
-   "modalidad": "can-standard",
-   "fechaPublicacion": "2026-12-16",
-   "fechaCierre": null,
-   "montoEstimado": 1353520.0200000003,
-   "moneda": "EUR",
-   "url": "https://ted.europa.eu/es/notice/-/detail/872717-2026",
-   "renglonesTotal": 10,
-   "renglones": [
-    {
-     "numero": "Lote 1",
-     "descripcion": "SISTEMA DE ABLACION MEDIANTE RADIOFRECUENCIA",
-     "especialidad": "electrofisiologia",
-     "cpv": "33141000",
-     "valorTotalEstimado": 915000,
-     "cierre": null
-    },
-    {
-     "numero": "Lote 2",
-     "descripcion": "CIANOCRILATO ADHESIVO ABLACIÓN ENDOLUMINAL",
-     "especialidad": "electrofisiologia",
-     "cpv": "33141000",
-     "valorTotalEstimado": 22500,
-     "cierre": null
-    }
-   ],
-   "anexos": [
-    {
-     "titulo": "Aviso TED 872717-2026 (PDF)",
-     "tipo": "aviso",
-     "url": "https://ted.europa.eu/es/notice/872717-2026/pdf"
-    }
-   ],
-   "ganadores": [
-    "MEDTRONIC IBERICA, S.A.",
-    "BIOLITEC ESPAÑA S.L.",
-    "CARDIVA 2, S.L.",
-    "ESSITY SPAIN S.L.",
-    "LABORATORIOS URGO, S.L.",
-    "SDOMEDICAL 07 SL",
-    "VESISMIN S.L."
-   ],
-   "etapa": "adjudicacion",
-   "detalleCambio": "Adjudicación publicada en TED 872717-2026: MEDTRONIC IBERICA, S.A., MEDTRONIC IBERICA, S.A., BIOLITEC ESPAÑA S.L., CARDIVA 2, S.L., ESSITY SPAIN S.L., LABORATORIOS URGO, S.L.",
-   "historial": [
-    {
-     "fecha": "2026-12-16",
-     "etapa": "adjudicacion",
-     "detalle": "Detectado"
-    },
-    {
-     "fecha": "2026-12-16",
-     "etapa": "adjudicacion",
-     "detalle": "Adjudicación publicada en TED 872717-2026: MEDTRONIC IBERICA, S.A., MEDTRONIC IBERICA, S.A., BIOLITEC ESPAÑA S.L., CARDIVA 2, S.L., ESSITY SPAIN S.L., LABORATORIOS URGO, S.L."
-    }
-   ],
-   "detectado": "2026-12-16",
-   "actualizado": "2026-12-16"
-  },
-  {
-   "id": "es-ted-7ddbd720-004b-46d3-b421-bd512490d04e",
-   "pais": "es",
-   "fuentes": [
-    "TED"
-   ],
-   "claves": [
-    "ted:871932-2026",
-    "tedproc:7ddbd720-004b-46d3-b421-bd512490d04e",
-    "exp:es:CS/05/1126079887/26/EAM"
-   ],
-   "titulo": "Adquisición de un angiógrafo para el complejo hospitalario universitario de Cáceres del área de salud de Cáceres, mediante contrato basado en el lote 1, variante 3, del AM para el suministro, respetuoso con el medio ambiente, de equipos de cardiología intervencionista general para varias comunidades autónomas, INGESA en Ceuta y Melilla y organismos de la Administración del Estado",
-   "comprador": "Gerencia del Área de Salud de Cáceres",
-   "lugar": "Cáceres",
-   "modalidad": "can-standard",
-   "fechaPublicacion": "2026-12-16",
-   "fechaCierre": null,
-   "montoEstimado": null,
-   "moneda": "EUR",
-   "url": "https://ted.europa.eu/es/notice/-/detail/871932-2026",
-   "renglonesTotal": 1,
-   "renglones": [
-    {
-     "numero": "Lote ",
-     "descripcion": "Adquisición de un angiógrafo para el complejo hospitalario universitario de Cáceres del área de salud de Cáceres, mediante contrato basado en el lote 1, variante 3, del AM para el suministro, respetuoso con el medio ambiente, de equipos de cardiología intervencionista general para varias comunidades autónomas, INGESA en Ceuta y Melilla y organismos de la Administración del Estado",
-     "especialidad": "hemodinamia",
-     "cpv": "33100000",
-     "valorTotalEstimado": null,
-     "cierre": null
-    }
-   ],
-   "anexos": [
-    {
-     "titulo": "Aviso TED 871932-2026 (PDF)",
-     "tipo": "aviso",
-     "url": "https://ted.europa.eu/es/notice/871932-2026/pdf"
-    }
-   ],
-   "ganadores": [
-    "PHILIPS IBÉRICA SAU"
-   ],
-   "etapa": "adjudicacion",
-   "detalleCambio": "Adjudicación publicada en TED 871932-2026: PHILIPS IBÉRICA SAU",
-   "historial": [
-    {
-     "fecha": "2026-12-16",
-     "etapa": "adjudicacion",
-     "detalle": "Detectado"
-    }
-   ],
-   "detectado": "2026-12-16",
-   "actualizado": "2026-12-16"
-  },
-  {
-   "id": "es-ted-1127d0d0-324e-490e-beb2-45a8c20c2534",
-   "pais": "es",
-   "fuentes": [
-    "TED"
-   ],
-   "claves": [
-    "ted:878837-2026",
-    "tedproc:1127d0d0-324e-490e-beb2-45a8c20c2534",
-    "exp:es:SUM/2026/0000205605"
-   ],
-   "titulo": "Suministro de oxigenadores de membrana para el Servicio de Cirugia Cardiaca",
-   "comprador": "Dirección Gerencia del Complejo Hospitalario Universitario de Canarias",
-   "lugar": "Santa Cruz de Tenerife",
-   "modalidad": "cn-standard",
-   "fechaPublicacion": "2026-12-17",
-   "fechaCierre": "2027-01-18",
-   "montoEstimado": 866750,
-   "moneda": "EUR",
-   "url": "https://ted.europa.eu/es/notice/-/detail/878837-2026",
-   "renglonesTotal": 2,
-   "renglones": [
-    {
-     "numero": "Lote 1",
-     "descripcion": "Oxigenador membra...dulto superficie 2m2",
-     "especialidad": "soporte",
-     "cpv": "33186100",
-     "valorTotalEstimado": 608750,
-     "cierre": "2027-01-18"
-    },
-    {
-     "numero": "Lote 2",
-     "descripcion": "Oxigenador membra...lto superficie 2,4m2",
-     "especialidad": "soporte",
-     "cpv": "33186100",
-     "valorTotalEstimado": 258000,
-     "cierre": "2027-01-18"
-    }
-   ],
-   "anexos": [
-    {
-     "titulo": "Aviso TED 878837-2026 (PDF)",
-     "tipo": "aviso",
-     "url": "https://ted.europa.eu/es/notice/878837-2026/pdf"
     }
    ],
    "ganadores": [],

@@ -103,6 +103,81 @@
    }
   },
   {
+   "id": "es-ted-1b54d2ea-e3b3-41dc-8028-ac042cea5679-cirugia",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cirugia",
+   "etapa": "nueva",
+   "fecha": "2026-12-22",
+   "ambito": "No consta",
+   "organismo": "Servei Català de la Salut (CatSalut)",
+   "titulo": "Cirugía general: Servei Català de la Salut (CatSalut) licita 3 renglones de cirugía general",
+   "resumen": "Servei Català de la Salut (CatSalut) publicó \"SCS-2027-18: Acuerdo marco para el suministro de *electrobisturís destinados en varios centros asistenciales del Sistema sanitario integral de utilización pública de Cataluña (SISCAT).\" (3 renglones). Productos: cirugía general. Cierre de ofertas: 28/1/2027. Detectado automáticamente en TED.",
+   "accion": "Proveedores de cirugía general: revisar los renglones y los anexos y ofertar antes del 28/1/2027.",
+   "licitaciones": [
+    {
+     "numero": "Lote 1 (TED 891574-2026)",
+     "objeto": "Electrobisturí per a cirurgia d'alta complexitat",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Electrobisturí per a cirurgia d'alta complexitat"
+      }
+     },
+     "apertura": "2027-01-28",
+     "lugar": "TED · cierre de ofertas"
+    },
+    {
+     "numero": "Lote 2 (TED 891574-2026)",
+     "objeto": "Electrobisturí",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Electrobisturí"
+      }
+     },
+     "apertura": "2027-01-28",
+     "lugar": "TED · cierre de ofertas"
+    },
+    {
+     "numero": "Lote 3 (TED 891574-2026)",
+     "objeto": "Electrobisturí amb coagulació per argó",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Electrobisturí amb coagulació per argó"
+      }
+     },
+     "apertura": "2027-01-28",
+     "lugar": "TED · cierre de ofertas"
+    }
+   ],
+   "renglones_total": 3,
+   "claves": [
+    "ted:891574-2026",
+    "tedproc:1b54d2ea-e3b3-41dc-8028-ac042cea5679"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 891574-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/891574-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 891574-2026",
+    "url": "https://ted.europa.eu/es/notice/-/detail/891574-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "General surgery: Servei Català de la Salut (CatSalut) tenders 3 general surgery items",
+     "resumen": "Servei Català de la Salut (CatSalut) published \"SCS-2027-18: Acuerdo marco para el suministro de *electrobisturís destinados en varios centros asistenciales del Sistema sanitario integral de utilización pública de Cataluña (SISCAT).\" (3 items). Products: general surgery. Bid deadline: 28/1/2027. Detected automatically on TED.",
+     "accion": "Suppliers of general surgery: review the items and attachments and bid before 28/1/2027."
+    }
+   }
+  },
+  {
    "id": "es-aemps-informe-anual-vigilancia-ps-2025",
    "nivel": "amarillo",
    "tipo": "otro",
@@ -294,8 +369,8 @@
    "fecha": "2026-12-18",
    "ambito": "Vitoria-Gasteiz",
    "organismo": "OSAKIDETZA - Servicio Vasco de Salud - Organización Central",
-   "titulo": "Hemodinamia, stents: OSAKIDETZA - Servicio Vasco de Salud - Organización Central adjudica 34 renglones cardiovasculares",
-   "resumen": "OSAKIDETZA - Servicio Vasco de Salud - Organización Central publicó \"Suministro de material de neurorradiología para las Organizacione de Servicios de Osakidetza\" (34 de 110 renglones son cardiovasculares). Productos: hemodinamia, stents. Detectado automáticamente en TED.",
+   "titulo": "Hemodinamia, balones, stents: OSAKIDETZA - Servicio Vasco de Salud - Organización Central adjudica 53 renglones cardiovasculares",
+   "resumen": "OSAKIDETZA - Servicio Vasco de Salud - Organización Central publicó \"Suministro de material de neurorradiología para las Organizacione de Servicios de Osakidetza\" (53 de 110 renglones son cardiovasculares). Productos: hemodinamia, balones, stents. Detectado automáticamente en TED.",
    "accion": "Revisar los renglones y los anexos del proceso.",
    "licitaciones": [
     {
@@ -325,6 +400,36 @@
      "trad": {
       "en": {
        "objeto": "24 - DISP DE TROMBECTOMÍA MECÁNICA AUTEXP C/ ALTA FUERZA RAD POR SU DISEÑO Y CONFIGURACIÓN ESPECIFICA: C..DE DBL ALAMBRE. RADIOPACO. COMP C/ MICROCATÉ"
+      }
+     }
+    },
+    {
+     "numero": "Lote 41 (TED 881580-2026)",
+     "objeto": "44 - CATB MALL DE DBL LUMEN DE 85 Y 95 CM DE LONGITUD. BAL ATRAUMÁTICO DE 10X10, 0,6 ML. CATB 8F C/ LUZ .. CATÉTERES DE ASPIRACIÓN. C/ CAT C/ PNT BERE",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "44 - CATB MALL DE DBL LUMEN DE 85 Y 95 CM DE LONGITUD. BAL ATRAUMÁTICO DE 10X10, 0,6 ML. CATB 8F C/ LUZ .. CATÉTERES DE ASPIRACIÓN. C/ CAT C/ PNT BERE"
+      }
+     }
+    },
+    {
+     "numero": "Lote 42 (TED 881580-2026)",
+     "objeto": "45 - CATB MALL DE DBL LUMEN DE 80 Y 95 CM DE LONGITUD. BAL ATRAUMÁTICO DE 10X10, 0,6 ML. CATB 8F C/ LUZ ..E STENT CAROTÍDEO DE 7X40 EN EL TRATAM DEL I",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "45 - CATB MALL DE DBL LUMEN DE 80 Y 95 CM DE LONGITUD. BAL ATRAUMÁTICO DE 10X10, 0,6 ML. CATB 8F C/ LUZ ..E STENT CAROTÍDEO DE 7X40 EN EL TRATAM DEL I"
+      }
+     }
+    },
+    {
+     "numero": "Lote 43 (TED 881580-2026)",
+     "objeto": "46 - CATB DIST P/ LA OCLUSIÓN Y ASPIRACIÓN PROX EN EL TRATAM DEL ICTUS CEREBRAL. C/ MARCADORES RADIOPACOS EN EL BAL DIST Y PROXIMAL. MALLADO. CONFIGUR",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "46 - CATB DIST P/ LA OCLUSIÓN Y ASPIRACIÓN PROX EN EL TRATAM DEL ICTUS CEREBRAL. C/ MARCADORES RADIOPACOS EN EL BAL DIST Y PROXIMAL. MALLADO. CONFIGUR"
       }
      }
     },
@@ -629,12 +734,172 @@
      }
     },
     {
+     "numero": "Lote 94 (TED 881580-2026)",
+     "objeto": "103 - CAT C/ BAL DE OCLUSIÓN TEMP FL DEPENDIENTE. BAL C/ MEDIDAS DE 6 MM DE DIAM MÁXIMO POR 720 MM DE LONGITUD. CAT C/ UNA LONGT TOT DE 160 CM. SET C/",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "103 - CAT C/ BAL DE OCLUSIÓN TEMP FL DEPENDIENTE. BAL C/ MEDIDAS DE 6 MM DE DIAM MÁXIMO POR 720 MM DE LONGITUD. CAT C/ UNA LONGT TOT DE 160 CM. SET C/"
+      }
+     }
+    },
+    {
+     "numero": "Lote 95 (TED 881580-2026)",
+     "objeto": "104 - CAT C/ BAL DE OCLUSIÓN TEMP FL DEPENDIENTE. BAL C/ MEDIDAS DE 5 MM DE DIAM MÁXIMO POR 1030 MM DE LONGITUD. CAT C/ UNA LONGT TOT DE 160 CM. SET C",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "104 - CAT C/ BAL DE OCLUSIÓN TEMP FL DEPENDIENTE. BAL C/ MEDIDAS DE 5 MM DE DIAM MÁXIMO POR 1030 MM DE LONGITUD. CAT C/ UNA LONGT TOT DE 160 CM. SET C"
+      }
+     }
+    },
+    {
+     "numero": "Lote 96 (TED 881580-2026)",
+     "objeto": "105 - CAT C/ BAL DE OCLUSIÓN TEMP DE DBL LUZ. BAL C/ MEDIDAS DE 6 MM DE DIAM MÁXIMO POR 720 MM DE LONGITUD. CAT C/ UNA LONGT TOT DE 160 CM. COMP C/ GU",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "105 - CAT C/ BAL DE OCLUSIÓN TEMP DE DBL LUZ. BAL C/ MEDIDAS DE 6 MM DE DIAM MÁXIMO POR 720 MM DE LONGITUD. CAT C/ UNA LONGT TOT DE 160 CM. COMP C/ GU"
+      }
+     }
+    },
+    {
      "numero": "Lote 97 (TED 881580-2026)",
      "objeto": "106 - CAT C/ BAL DE OCLUSIÓN TEMPORAL. BAL C/ MEDIDAS DE 810 MM DE DIAM MÁXIMO POR 80 MM DE LONGITUD. CAT C/ UNA LONGT TOT DE 160 CM. COMP C/ GUIA DE",
      "rubro": "cardiovascular",
      "trad": {
       "en": {
        "objeto": "106 - CAT C/ BAL DE OCLUSIÓN TEMPORAL. BAL C/ MEDIDAS DE 810 MM DE DIAM MÁXIMO POR 80 MM DE LONGITUD. CAT C/ UNA LONGT TOT DE 160 CM. COMP C/ GUIA DE"
+      }
+     }
+    },
+    {
+     "numero": "Lote 98 (TED 881580-2026)",
+     "objeto": "107 - CAT C/ BAL COAX DE OCLUSIÓN TEMP DE DBL LUZ. BAL COMPL C/ MEDIDAS DE 4 MM DE DIAM NOMINAL POR 1020 MM DE LONGITUD. CAT C/ UNA LONGT ÚTIL DE 150",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "107 - CAT C/ BAL COAX DE OCLUSIÓN TEMP DE DBL LUZ. BAL COMPL C/ MEDIDAS DE 4 MM DE DIAM NOMINAL POR 1020 MM DE LONGITUD. CAT C/ UNA LONGT ÚTIL DE 150"
+      }
+     }
+    },
+    {
+     "numero": "Lote 99 (TED 881580-2026)",
+     "objeto": "108 - CAT C/ BAL COAX DE OCLUSIÓN TEMP DE DBL LUZ. BAL EXTRACOMPLIANTE C/ MEDIDAS DE 4MM DE DIAM NOMINAL POR 11MM DE LONGITUD. CAT C/ UNA LONGT ÚTIL D",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "108 - CAT C/ BAL COAX DE OCLUSIÓN TEMP DE DBL LUZ. BAL EXTRACOMPLIANTE C/ MEDIDAS DE 4MM DE DIAM NOMINAL POR 11MM DE LONGITUD. CAT C/ UNA LONGT ÚTIL D"
+      }
+     }
+    },
+    {
+     "numero": "Lote 100 (TED 881580-2026)",
+     "objeto": "109 - CAT C/ MICROBALÓN COMPL COAX DE OCLUSIÓN TEMP DE DBL LUZ. BAL C/ MEDIDAS DE 2,2 MM DE DIAM NOMINAL POR 9 MM DE LONGITUD. CAT C/ UNA LONGT ÚTIL D",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "109 - CAT C/ MICROBALÓN COMPL COAX DE OCLUSIÓN TEMP DE DBL LUZ. BAL C/ MEDIDAS DE 2,2 MM DE DIAM NOMINAL POR 9 MM DE LONGITUD. CAT C/ UNA LONGT ÚTIL D"
+      }
+     }
+    },
+    {
+     "numero": "Lote 101 (TED 881580-2026)",
+     "objeto": "110 - CAT COAX C/ BAL DE OCLUSIÓN TEMPORAL, DE UN SOLO LUMEN. BAL COMPL C/ MEDIDAS DE 35 MM DE DIAM MÁXIMO POR 1030 MM DE LONGITUD. CAT C/ LONGT ÚTIL",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "110 - CAT COAX C/ BAL DE OCLUSIÓN TEMPORAL, DE UN SOLO LUMEN. BAL COMPL C/ MEDIDAS DE 35 MM DE DIAM MÁXIMO POR 1030 MM DE LONGITUD. CAT C/ LONGT ÚTIL"
+      }
+     }
+    },
+    {
+     "numero": "Lote 102 (TED 881580-2026)",
+     "objeto": "111 - CAT COAX C/ BAL DE OCLUSIÓN TEMP , DE UN SOLO LUMEN. BAL EXTRACOMPLIANTE C/ MEDIDAS DE 37 MM DE DIAM MÁXIMO POR 515 MM DE LONGITUD. CAT C/ LONGT",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "111 - CAT COAX C/ BAL DE OCLUSIÓN TEMP , DE UN SOLO LUMEN. BAL EXTRACOMPLIANTE C/ MEDIDAS DE 37 MM DE DIAM MÁXIMO POR 515 MM DE LONGITUD. CAT C/ LONGT"
+      }
+     }
+    },
+    {
+     "numero": "Lote 103 (TED 881580-2026)",
+     "objeto": "112 - CAT C/ BAL DE OCLUSIÓN TEMP SOBRE GUIA DE UN SOLO LUMEN. BAL SUPERCOMPLIANTE C/ MEDIDAS DE 37 MM DE DIAM MÁXIMO POR 720 MM DE LONGITUD. CAT C/ U",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "112 - CAT C/ BAL DE OCLUSIÓN TEMP SOBRE GUIA DE UN SOLO LUMEN. BAL SUPERCOMPLIANTE C/ MEDIDAS DE 37 MM DE DIAM MÁXIMO POR 720 MM DE LONGITUD. CAT C/ U"
+      }
+     }
+    },
+    {
+     "numero": "Lote 104 (TED 881580-2026)",
+     "objeto": "113 - CAT C/ BAL DE OCLUSIÓN TEMP SOBRE GUIA DE UN SOLO LUMEN. BAL COMPL C/ MEDIDAS DE 35 MM DE DIAM MÁXIMO POR 1030 MM DE LONGITUD. CAT C/ UNA LONGT",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "113 - CAT C/ BAL DE OCLUSIÓN TEMP SOBRE GUIA DE UN SOLO LUMEN. BAL COMPL C/ MEDIDAS DE 35 MM DE DIAM MÁXIMO POR 1030 MM DE LONGITUD. CAT C/ UNA LONGT"
+      }
+     }
+    },
+    {
+     "numero": "Lote 105 (TED 881580-2026)",
+     "objeto": "114 - DISP P/ REMODELING EN EL TRATAM DE ANEURISMAS CEREBRALES, MALL DE NITIN ALTAMENTE RADIOPACO, C/ POS..CEDIMIENTO. DISP C/ DIAM DE 34,5 MM POR LON",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "114 - DISP P/ REMODELING EN EL TRATAM DE ANEURISMAS CEREBRALES, MALL DE NITIN ALTAMENTE RADIOPACO, C/ POS..CEDIMIENTO. DISP C/ DIAM DE 34,5 MM POR LON"
+      }
+     }
+    },
+    {
+     "numero": "Lote 106 (TED 881580-2026)",
+     "objeto": "115 - RED COMPUESTA POR 30 HILOS DE NITIN + 12 HILOS DE PT RADIOPACOS C/ MARCADORES PROXIMALES Y DISTALES..E TODO EL PROCEDIMIENTO. DIAM DE VASO RECOM",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "115 - RED COMPUESTA POR 30 HILOS DE NITIN + 12 HILOS DE PT RADIOPACOS C/ MARCADORES PROXIMALES Y DISTALES..E TODO EL PROCEDIMIENTO. DIAM DE VASO RECOM"
+      }
+     }
+    },
+    {
+     "numero": "Lote 107 (TED 881580-2026)",
+     "objeto": "116 - CAT C/ BAL COAX SEMICOMPLIANTE P/ ANGIOPLASTIA INTRACRAN DE DBL LUMEN, C/ RECUB HIDROFÍLICO. BAL C/ DIAM DE 1,54,0 MM Y LONGT DE 920 MM. COMP C/",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "116 - CAT C/ BAL COAX SEMICOMPLIANTE P/ ANGIOPLASTIA INTRACRAN DE DBL LUMEN, C/ RECUB HIDROFÍLICO. BAL C/ DIAM DE 1,54,0 MM Y LONGT DE 920 MM. COMP C/"
+      }
+     }
+    },
+    {
+     "numero": "Lote 108 (TED 881580-2026)",
+     "objeto": "117 - CAT C/ BAL COAX SEMICOMPLIANTE P/ ANGIOPLASTIA INTRACRANEAL. BAL C/ DIAM DE 1,54,0 MM Y LONGT DE 8 MM. LUZ INT DE 0,0165\". CAT C/ UNA LONGT ÚTIL",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "117 - CAT C/ BAL COAX SEMICOMPLIANTE P/ ANGIOPLASTIA INTRACRANEAL. BAL C/ DIAM DE 1,54,0 MM Y LONGT DE 8 MM. LUZ INT DE 0,0165\". CAT C/ UNA LONGT ÚTIL"
+      }
+     }
+    },
+    {
+     "numero": "Lote 109 (TED 881580-2026)",
+     "objeto": "118 - CAT C/ BAL SEMICOMPLIANTE, MONORAIL, P/ ANGIOPLASTIA INTRACRANEAL. DOS MARCADORES EN EL EJE DEL CAT..AL C/ DIAM DE 1,254,0 MM Y LONGT DE 1040 MM",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "118 - CAT C/ BAL SEMICOMPLIANTE, MONORAIL, P/ ANGIOPLASTIA INTRACRANEAL. DOS MARCADORES EN EL EJE DEL CAT..AL C/ DIAM DE 1,254,0 MM Y LONGT DE 1040 MM"
+      }
+     }
+    },
+    {
+     "numero": "Lote 110 (TED 881580-2026)",
+     "objeto": "119 - CAT C/ BAL SEMICOMPLIANTE P/ ANGIOPLASTIA INTRACRANEAL, C/ RECUB HIDROFÍLICO Y LIBERACIÓN DE PACLI..EL. BAL C/ DIAM DE 1,56 MM Y LONGT DE 1030 M",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "119 - CAT C/ BAL SEMICOMPLIANTE P/ ANGIOPLASTIA INTRACRANEAL, C/ RECUB HIDROFÍLICO Y LIBERACIÓN DE PACLI..EL. BAL C/ DIAM DE 1,56 MM Y LONGT DE 1030 M"
       }
      }
     }
@@ -659,8 +924,8 @@
    "automatica": true,
    "trad": {
     "en": {
-     "titulo": "Cath lab supplies, stents: OSAKIDETZA - Servicio Vasco de Salud - Organización Central awards 34 cardiovascular items",
-     "resumen": "OSAKIDETZA - Servicio Vasco de Salud - Organización Central published \"Suministro de material de neurorradiología para las Organizacione de Servicios de Osakidetza\" (34 of 110 items are cardiovascular). Products: cath lab supplies, stents. Detected automatically on TED.",
+     "titulo": "Cath lab supplies, balloons, stents: OSAKIDETZA - Servicio Vasco de Salud - Organización Central awards 53 cardiovascular items",
+     "resumen": "OSAKIDETZA - Servicio Vasco de Salud - Organización Central published \"Suministro de material de neurorradiología para las Organizacione de Servicios de Osakidetza\" (53 of 110 items are cardiovascular). Products: cath lab supplies, balloons, stents. Detected automatically on TED.",
      "accion": "Review the items and attachments of the procedure."
     }
    }
@@ -685,6 +950,72 @@
      "titulo": "AEMPS warns of a nearly two-month shortage of Atorvastatina Viatris 20 mg",
      "resumen": "On December 18, 2026, Spain's AEMPS reported a supply problem for Atorvastatina Viatris 20 mg (pack of 28 film-coated tablets, EFG generic, registration no. 73731), the only presentation of this cholesterol-lowering drug marketed by Viatris in Spain. The shortage began on December 15, 2026, and is expected to last nearly two months, with restocking estimated for February 5, 2027. AEMPS states that treatment continuity is guaranteed, since other medicines with the same active ingredient (atorvastatin) and route of administration remain available on the market.",
      "accion": "Pharmacies and prescribers should check alternatives with atorvastatin from other manufacturers for patients affected by the Atorvastatina Viatris 20 mg shortage until February 2027."
+    }
+   }
+  },
+  {
+   "id": "es-ted-b5aa57b6-5ce7-48b7-af04-78d27d7cc3b8-cirugia",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cirugia",
+   "etapa": "nueva",
+   "fecha": "2026-12-18",
+   "ambito": "San Antonio de Benagéber (Valencia)",
+   "organismo": "Gerencia del Hospital Intermutual de Levante",
+   "titulo": "Cirugía general: Gerencia del Hospital Intermutual de Levante licita 2 renglones de cirugía general por 5.152.863 €",
+   "resumen": "Gerencia del Hospital Intermutual de Levante publicó \"Acuerdo Marco para la homologación de proveedores que llevarán a cabo las sucesivas adquisiciones de Implantes quirúrgicos para el tratamiento de lesiones musculoesqueléticas, bien por técnicas de cirugía abierta, impla…\" (2 de 10 renglones son de cirugía general). Productos: cirugía general. Valor estimado de los renglones de cirugía general: 5.152.863 €. Cierre de ofertas: 18/1/2027. Detectado automáticamente en TED.",
+   "accion": "Proveedores de cirugía general: revisar los renglones y los anexos y ofertar antes del 18/1/2027.",
+   "licitaciones": [
+    {
+     "numero": "Lote 4 (TED 880639-2026)",
+     "objeto": "Implantes artroscópicos.",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Implantes artroscópicos."
+      }
+     },
+     "apertura": "2027-01-18",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "3.822.477 €"
+    },
+    {
+     "numero": "Lote 5 (TED 880639-2026)",
+     "objeto": "Sutura meniscal.",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Sutura meniscal."
+      }
+     },
+     "apertura": "2027-01-18",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "1.330.386 €"
+    }
+   ],
+   "renglones_total": 10,
+   "claves": [
+    "ted:880639-2026",
+    "tedproc:b5aa57b6-5ce7-48b7-af04-78d27d7cc3b8",
+    "exp:es:HIL/2026/01/072"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 880639-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/880639-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 880639-2026",
+    "url": "https://ted.europa.eu/es/notice/-/detail/880639-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "General surgery: Gerencia del Hospital Intermutual de Levante tenders 2 general surgery items worth 5.152.863 €",
+     "resumen": "Gerencia del Hospital Intermutual de Levante published \"Acuerdo Marco para la homologación de proveedores que llevarán a cabo las sucesivas adquisiciones de Implantes quirúrgicos para el tratamiento de lesiones musculoesqueléticas, bien por técnicas de cirugía abierta, impla…\" (2 of 10 items are general surgery). Products: general surgery. Estimated value of the general surgery items: 5.152.863 €. Bid deadline: 18/1/2027. Detected automatically on TED.",
+     "accion": "Suppliers of general surgery: review the items and attachments and bid before 18/1/2027."
     }
    }
   },
@@ -1473,6 +1804,59 @@
    }
   },
   {
+   "id": "es-ted-af870532-0d53-485a-85f6-85fe2395f808-cirugia",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cirugia",
+   "etapa": "nueva",
+   "fecha": "2026-12-15",
+   "ambito": "L’Hospitalet de Llobregat",
+   "organismo": "Consorci Sanitari Integral",
+   "titulo": "Cirugía general: Consorci Sanitari Integral licita 1 renglón de cirugía general por 28.000 €",
+   "resumen": "Consorci Sanitari Integral publicó \"Suministro material fungible e implantes de artroscopía lote 1 con cesión obligatoria de 6 torres de artroscopía e instrumental auxiliar necesario por todos los centros del Consorcio Sanitario Integral\" (1 de 12 renglones son de cirugía general). Productos: cirugía general. Valor estimado de los renglones de cirugía general: 28.000 €. Cierre de ofertas: 28/12/2026. Detectado automáticamente en TED.",
+   "accion": "Proveedores de cirugía general: revisar los renglones y los anexos y ofertar antes del 28/12/2026.",
+   "licitaciones": [
+    {
+     "numero": "Lote 8 (TED 869614-2026)",
+     "objeto": "anclaje todo sutura pequeñas articulaciones",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "anclaje todo sutura pequeñas articulaciones"
+      }
+     },
+     "apertura": "2026-12-28",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "28.000 €"
+    }
+   ],
+   "renglones_total": 12,
+   "claves": [
+    "ted:869614-2026",
+    "tedproc:af870532-0d53-485a-85f6-85fe2395f808",
+    "exp:es:CSI-2027-10"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 869614-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/869614-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 869614-2026",
+    "url": "https://ted.europa.eu/es/notice/-/detail/869614-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "General surgery: Consorci Sanitari Integral tenders 1 general surgery item worth 28.000 €",
+     "resumen": "Consorci Sanitari Integral published \"Suministro material fungible e implantes de artroscopía lote 1 con cesión obligatoria de 6 torres de artroscopía e instrumental auxiliar necesario por todos los centros del Consorcio Sanitario Integral\" (1 of 12 items are general surgery). Products: general surgery. Estimated value of the general surgery items: 28.000 €. Bid deadline: 28/12/2026. Detected automatically on TED.",
+     "accion": "Suppliers of general surgery: review the items and attachments and bid before 28/12/2026."
+    }
+   }
+  },
+  {
    "id": "es-sescam-resonancia-mancha-centro-dic2026",
    "nivel": "verde",
    "tipo": "otro",
@@ -1492,6 +1876,69 @@
      "titulo": "SESCAM installs a new 1.5-tesla MRI scanner at Mancha Centro Hospital",
      "resumen": "The Mancha Centro University Hospital in Alcázar de San Juan (Ciudad Real) received and installed the magnet of its new 1.5-tesla MRI scanner, which includes AI tools that improve image quality and cut acquisition time and runs without helium refills. Total investment is 1,545,774.99 euros (973,547 euros for the equipment, 332,163 euros for room conditioning works and 240,063 euros for three years of maintenance). Assembly and testing will take 15 to 20 days, with commissioning expected in mid-January 2027. The unit replaces the previous scanner, which performed about 12,000 exams in 2025; a mobile MRI remains in operation next to the Rehabilitation Service in the meantime.",
      "accion": "Imaging equipment and maintenance suppliers: watch for similar renewals across the SESCAM network."
+    }
+   }
+  },
+  {
+   "id": "es-ted-efddf408-742b-4fda-aa96-a7da4198dac4-imagenes",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "imagenes",
+   "etapa": "nueva",
+   "fecha": "2026-12-14",
+   "ambito": "No consta",
+   "organismo": "Servei Català de la Salut (CatSalut)",
+   "titulo": "Diagnóstico por imágenes: Servei Català de la Salut (CatSalut) licita 2 renglones de diagnóstico por imágenes",
+   "resumen": "Servei Català de la Salut (CatSalut) publicó \"SCS-2027-87: Suministro de ecógrafos de anestesia, sonda de ecógrafo para coloproctología y equipo de litotricia para el bloque quirúrgico del Hospital Universitario Arnau de Vilanova\" (2 de 3 renglones son de diagnóstico por imágenes). Productos: diagnóstico por imágenes. Cierre de ofertas: 20/1/2027. Detectado automáticamente en TED.",
+   "accion": "Proveedores de diagnóstico por imágenes: revisar los renglones y los anexos y ofertar antes del 20/1/2027.",
+   "licitaciones": [
+    {
+     "numero": "Lote 1 (TED 864921-2026)",
+     "objeto": "Ecògrafs anestèsia BQ HUAV",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "Ecògrafs anestèsia BQ HUAV"
+      }
+     },
+     "apertura": "2027-01-20",
+     "lugar": "TED · cierre de ofertas"
+    },
+    {
+     "numero": "Lote 2 (TED 864921-2026)",
+     "objeto": "Sonda d'ecògraf per coloproctologia BQ HUAV",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "Sonda d'ecògraf per coloproctologia BQ HUAV"
+      }
+     },
+     "apertura": "2027-01-20",
+     "lugar": "TED · cierre de ofertas"
+    }
+   ],
+   "renglones_total": 3,
+   "claves": [
+    "ted:864921-2026",
+    "tedproc:efddf408-742b-4fda-aa96-a7da4198dac4"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 864921-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/864921-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 864921-2026",
+    "url": "https://ted.europa.eu/es/notice/-/detail/864921-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Diagnostic imaging: Servei Català de la Salut (CatSalut) tenders 2 imaging items",
+     "resumen": "Servei Català de la Salut (CatSalut) published \"SCS-2027-87: Suministro de ecógrafos de anestesia, sonda de ecógrafo para coloproctología y equipo de litotricia para el bloque quirúrgico del Hospital Universitario Arnau de Vilanova\" (2 of 3 items are imaging). Products: diagnostic imaging. Bid deadline: 20/1/2027. Detected automatically on TED.",
+     "accion": "Suppliers of diagnostic imaging: review the items and attachments and bid before 20/1/2027."
     }
    }
   },

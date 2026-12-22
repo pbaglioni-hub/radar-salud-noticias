@@ -423,6 +423,97 @@
    }
   },
   {
+   "id": "it-ted-488b7d99-8df6-47d8-86f8-6e5b350ba5a9-diabetes",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "diabetes",
+   "etapa": "nueva",
+   "fecha": "2026-12-21",
+   "ambito": "TORINO",
+   "organismo": "SCR PIEMONTE SPA",
+   "titulo": "Diabetes: SCR PIEMONTE SPA licita 4 renglones de diabetes por 2.132.844 €",
+   "resumen": "SCR PIEMONTE SPA publicó \"GARA REGIONALE CENTRALIZZATA PER LA STIPULA DI UNA CONVENZIONE QUADRO AI SENSI DELL'ART. 1, COMMA 456, DELLA LEGGE N. 296/2006 E ART. 26, COMMA 1, DELLA LEGGE N. 488/1999, PER LA FORNITURA DI AGHI, SIRINGHE E DEFLUSSORI…\" (4 de 52 renglones son de diabetes). Productos: diabetes. Valor estimado de los renglones de diabetes: 2.132.844 €. Cierre de ofertas: 25/2/2027. Detectado automáticamente en TED.",
+   "accion": "Proveedores de diabetes: revisar los renglones y los anexos y ofertar antes del 25/2/2027.",
+   "licitaciones": [
+    {
+     "numero": "Lote 4 (TED 885287-2026)",
+     "objeto": "AGO PER INSULINA CON SISTEMA DI SICUREZZA PER INIETTORI A PENNA",
+     "rubro": "diabetes",
+     "trad": {
+      "en": {
+       "objeto": "AGO PER INSULINA CON SISTEMA DI SICUREZZA PER INIETTORI A PENNA"
+      }
+     },
+     "apertura": "2027-02-25",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "961.235 €"
+    },
+    {
+     "numero": "Lote 5 (TED 885287-2026)",
+     "objeto": "AGO PER INSULINA SENZA SISTEMA DI SICUREZZA PER INIETTORI A PENNA",
+     "rubro": "diabetes",
+     "trad": {
+      "en": {
+       "objeto": "AGO PER INSULINA SENZA SISTEMA DI SICUREZZA PER INIETTORI A PENNA"
+      }
+     },
+     "apertura": "2027-02-25",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "226.988 €"
+    },
+    {
+     "numero": "Lote 28 (TED 885287-2026)",
+     "objeto": "SIRINGA MONOUSO PER INSULINA CON AGO CON SISTEMA DI SICUREZZA",
+     "rubro": "diabetes",
+     "trad": {
+      "en": {
+       "objeto": "SIRINGA MONOUSO PER INSULINA CON AGO CON SISTEMA DI SICUREZZA"
+      }
+     },
+     "apertura": "2027-02-25",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "481.151 €"
+    },
+    {
+     "numero": "Lote 30 (TED 885287-2026)",
+     "objeto": "SIRINGA MONOUSO PER INSULINA CON AGO SENZA SISTEMA DI SICUREZZA",
+     "rubro": "diabetes",
+     "trad": {
+      "en": {
+       "objeto": "SIRINGA MONOUSO PER INSULINA CON AGO SENZA SISTEMA DI SICUREZZA"
+      }
+     },
+     "apertura": "2027-02-25",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "463.470 €"
+    }
+   ],
+   "renglones_total": 52,
+   "claves": [
+    "ted:885287-2026",
+    "tedproc:488b7d99-8df6-47d8-86f8-6e5b350ba5a9"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 885287-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/885287-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 885287-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/885287-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Diabetes: SCR PIEMONTE SPA tenders 4 diabetes items worth 2.132.844 €",
+     "resumen": "SCR PIEMONTE SPA published \"GARA REGIONALE CENTRALIZZATA PER LA STIPULA DI UNA CONVENZIONE QUADRO AI SENSI DELL'ART. 1, COMMA 456, DELLA LEGGE N. 296/2006 E ART. 26, COMMA 1, DELLA LEGGE N. 488/1999, PER LA FORNITURA DI AGHI, SIRINGHE E DEFLUSSORI…\" (4 of 52 items are diabetes). Products: diabetes. Estimated value of the diabetes items: 2.132.844 €. Bid deadline: 25/2/2027. Detected automatically on TED.",
+     "accion": "Suppliers of diabetes: review the items and attachments and bid before 25/2/2027."
+    }
+   }
+  },
+  {
    "id": "it-federico2-napoli-apparecchiature-cardiovascolari-gara4-26",
    "nivel": "amarillo",
    "tipo": "licitacion",
@@ -1089,6 +1180,201 @@
      "titulo": "Pacemakers / CRT-P, electrophysiology, cath lab supplies: A.O. \"SANT'ANNA E SAN SEBASTIANO\" awards 23 cardiovascular items worth 3.084.480 €",
      "resumen": "A.O. \"SANT'ANNA E SAN SEBASTIANO\" published \"Prodotti di elettrofisiologia\" (23 of 28 items are cardiovascular). Products: pacemakers / CRT-P, electrophysiology, cath lab supplies. Estimated value of the cardiovascular items: 3.084.480 €. Detected automatically on TED.",
      "accion": "Review the items and attachments of the procedure."
+    }
+   }
+  },
+  {
+   "id": "it-ted-b463395e-72df-4558-a9c0-aeb0103a425e-diabetes",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "diabetes",
+   "etapa": "nueva",
+   "fecha": "2026-12-18",
+   "ambito": "Firenze",
+   "organismo": "Regione Toscana",
+   "titulo": "Diabetes: Regione Toscana licita 3 renglones de diabetes por 68.608.800 €",
+   "resumen": "Regione Toscana publicó \"SISTEMI AUTOMONITORAGGIO GLICEMIA A DISTRIBUZIONE TERRITORIALE REGIONE TOSCANA - SOGGETTO AGGREGATORE (CUI 2026-031-0040)\" (3 renglones). Productos: diabetes. Valor estimado de los renglones de diabetes: 68.608.800 €. Cierre de ofertas: 10/2/2027. Detectado automáticamente en TED.",
+   "accion": "Proveedores de diabetes: revisar los renglones y los anexos y ofertar antes del 10/2/2027.",
+   "licitaciones": [
+    {
+     "numero": "Lote 1 (TED 880887-2026)",
+     "objeto": "SISTEMI PER L’AUTOMONITORAGGIO DELLA GLICEMIA PER PAZIENTI DIABETICI - Il sistema oltre alle strisce è comprensivo di glucometri (offerti in comodato d’uso gratuito) e Software",
+     "rubro": "diabetes",
+     "trad": {
+      "en": {
+       "objeto": "SISTEMI PER L’AUTOMONITORAGGIO DELLA GLICEMIA PER PAZIENTI DIABETICI - Il sistema oltre alle strisce è comprensivo di glucometri (offerti in comodato d’uso gratuito) e Software"
+      }
+     },
+     "apertura": "2027-02-10",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "56.784.000 €"
+    },
+    {
+     "numero": "Lote 2 (TED 880887-2026)",
+     "objeto": "DISPOSITIVI PUNGIDITO - Il sistema è comprensivo di pungidito (offerti in comodato d’uso gratuito)",
+     "rubro": "diabetes",
+     "trad": {
+      "en": {
+       "objeto": "DISPOSITIVI PUNGIDITO - Il sistema è comprensivo di pungidito (offerti in comodato d’uso gratuito)"
+      }
+     },
+     "apertura": "2027-02-10",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "11.700.000 €"
+    },
+    {
+     "numero": "Lote 3 (TED 880887-2026)",
+     "objeto": "STRISCE DIAGNOSTICHE PER LA MISURAZIONE DI GLICOSURIA E CHETONURIA",
+     "rubro": "diabetes",
+     "trad": {
+      "en": {
+       "objeto": "STRISCE DIAGNOSTICHE PER LA MISURAZIONE DI GLICOSURIA E CHETONURIA"
+      }
+     },
+     "apertura": "2027-02-10",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "124.800 €"
+    }
+   ],
+   "renglones_total": 3,
+   "claves": [
+    "ted:880887-2026",
+    "tedproc:b463395e-72df-4558-a9c0-aeb0103a425e"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 880887-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/880887-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 880887-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/880887-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Diabetes: Regione Toscana tenders 3 diabetes items worth 68.608.800 €",
+     "resumen": "Regione Toscana published \"SISTEMI AUTOMONITORAGGIO GLICEMIA A DISTRIBUZIONE TERRITORIALE REGIONE TOSCANA - SOGGETTO AGGREGATORE (CUI 2026-031-0040)\" (3 items). Products: diabetes. Estimated value of the diabetes items: 68.608.800 €. Bid deadline: 10/2/2027. Detected automatically on TED.",
+     "accion": "Suppliers of diabetes: review the items and attachments and bid before 10/2/2027."
+    }
+   }
+  },
+  {
+   "id": "it-ted-d9232ed4-b932-4c3d-a8fa-97df07475baf-cirugia",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cirugia",
+   "etapa": "nueva",
+   "fecha": "2026-12-18",
+   "ambito": "Roma",
+   "organismo": "ASL Roma 2",
+   "titulo": "Cirugía general: ASL Roma 2 licita 6 renglones de cirugía general por 40.627 €",
+   "resumen": "ASL Roma 2 publicó \"FORNITURA DI DISPOSITIVI MEDICI PER OFTALMOLOGIA\" (6 de 28 renglones son de cirugía general). Productos: cirugía general. Valor estimado de los renglones de cirugía general: 40.627 €. Cierre de ofertas: 28/1/2027. Detectado automáticamente en TED.",
+   "accion": "Proveedores de cirugía general: revisar los renglones y los anexos y ofertar antes del 28/1/2027.",
+   "licitaciones": [
+    {
+     "numero": "Lote 15 (TED 884238-2026)",
+     "objeto": "FILI DI SUTURA SINTETICHE ASSORBIBILI come da All. 3.1 al Disc.re - Dett. Off. Economica Lotto 15",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "FILI DI SUTURA SINTETICHE ASSORBIBILI come da All. 3.1 al Disc.re - Dett. Off. Economica Lotto 15"
+      }
+     },
+     "apertura": "2027-01-28",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "1588 €"
+    },
+    {
+     "numero": "Lote 16 (TED 884238-2026)",
+     "objeto": "FILI DI SUTURA SINTETICHE ASSORBIBILI come da All. 3.1 al Disc.re - Dett. Off. Economica Lotto 16",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "FILI DI SUTURA SINTETICHE ASSORBIBILI come da All. 3.1 al Disc.re - Dett. Off. Economica Lotto 16"
+      }
+     },
+     "apertura": "2027-01-28",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "7069 €"
+    },
+    {
+     "numero": "Lote 17 (TED 884238-2026)",
+     "objeto": "FILI DI SUTURA SINTETICHE ASSORBIBILI come da All. 3.1 al Disc.re - Dett. Off. Economica Lotto 17",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "FILI DI SUTURA SINTETICHE ASSORBIBILI come da All. 3.1 al Disc.re - Dett. Off. Economica Lotto 17"
+      }
+     },
+     "apertura": "2027-01-28",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "7182 €"
+    },
+    {
+     "numero": "Lote 18 (TED 884238-2026)",
+     "objeto": "FILI DI SUTURA SINTETICHE ASSORBIBILI come da All. 3.1 al Disc.re - Dett. Off. Economica Lotto 18",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "FILI DI SUTURA SINTETICHE ASSORBIBILI come da All. 3.1 al Disc.re - Dett. Off. Economica Lotto 18"
+      }
+     },
+     "apertura": "2027-01-28",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "19.323 €"
+    },
+    {
+     "numero": "Lote 19 (TED 884238-2026)",
+     "objeto": "FILI DI SUTURA IN SETA NON ASSORBIBILI come da All. 3.1 al Disc.re - Dett. Off. Economica Lotto 19",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "FILI DI SUTURA IN SETA NON ASSORBIBILI come da All. 3.1 al Disc.re - Dett. Off. Economica Lotto 19"
+      }
+     },
+     "apertura": "2027-01-28",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "2926 €"
+    },
+    {
+     "numero": "Lote 20 (TED 884238-2026)",
+     "objeto": "FILI DI SUTURA IN SETA NON ASSORBIBILI come da All. 3.1 al Disc.re - Dett. Off. Economica Lotto 20",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "FILI DI SUTURA IN SETA NON ASSORBIBILI come da All. 3.1 al Disc.re - Dett. Off. Economica Lotto 20"
+      }
+     },
+     "apertura": "2027-01-28",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "2540 €"
+    }
+   ],
+   "renglones_total": 28,
+   "claves": [
+    "ted:884238-2026",
+    "tedproc:d9232ed4-b932-4c3d-a8fa-97df07475baf"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 884238-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/884238-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 884238-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/884238-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "General surgery: ASL Roma 2 tenders 6 general surgery items worth 40.627 €",
+     "resumen": "ASL Roma 2 published \"FORNITURA DI DISPOSITIVI MEDICI PER OFTALMOLOGIA\" (6 of 28 items are general surgery). Products: general surgery. Estimated value of the general surgery items: 40.627 €. Bid deadline: 28/1/2027. Detected automatically on TED.",
+     "accion": "Suppliers of general surgery: review the items and attachments and bid before 28/1/2027."
     }
    }
   },
@@ -1925,6 +2211,123 @@
    }
   },
   {
+   "id": "it-ted-c8aeeebe-705e-4419-8f8d-900bc3884b83-imagenes",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "imagenes",
+   "etapa": "nueva",
+   "fecha": "2026-12-17",
+   "ambito": "Ravenna",
+   "organismo": "AZIENDA USL DELLA ROMAGNA",
+   "titulo": "Diagnóstico por imágenes: AZIENDA USL DELLA ROMAGNA licita 2 renglones de diagnóstico por imágenes por 663.838 €",
+   "resumen": "AZIENDA USL DELLA ROMAGNA publicó \"Gara a procedura aperta sopra le soglie europee per l’affidamento di contratti pubblici per la fornitura di dispositivi medici da prelievo, somministrazione e raccolta - lotti non aggiudicati -, in ac\" (2 de 24 renglones son de diagnóstico por imágenes). Productos: diagnóstico por imágenes. Valor estimado de los renglones de diagnóstico por imágenes: 663.838 €. Cierre de ofertas: 1/2/2027. Detectado automáticamente en TED.",
+   "accion": "Proveedores de diagnóstico por imágenes: revisar los renglones y los anexos y ofertar antes del 1/2/2027.",
+   "licitaciones": [
+    {
+     "numero": "Lote 6 (TED 876712-2026)",
+     "objeto": "Set per galattografia per indagini radiologiche dei dotti galattofori del seno (...)",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "Set per galattografia per indagini radiologiche dei dotti galattofori del seno (...)"
+      }
+     },
+     "apertura": "2027-02-01",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "19.040 €"
+    },
+    {
+     "numero": "Lote 24 (TED 876712-2026)",
+     "objeto": "Needle guide monouso in plastica per procedure sotto guida ecografica (...)",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "Needle guide monouso in plastica per procedure sotto guida ecografica (...)"
+      }
+     },
+     "apertura": "2027-02-01",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "644.798 €"
+    }
+   ],
+   "renglones_total": 24,
+   "claves": [
+    "ted:876712-2026",
+    "tedproc:c8aeeebe-705e-4419-8f8d-900bc3884b83"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 876712-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/876712-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 876712-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/876712-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Diagnostic imaging: AZIENDA USL DELLA ROMAGNA tenders 2 imaging items worth 663.838 €",
+     "resumen": "AZIENDA USL DELLA ROMAGNA published \"Gara a procedura aperta sopra le soglie europee per l’affidamento di contratti pubblici per la fornitura di dispositivi medici da prelievo, somministrazione e raccolta - lotti non aggiudicati -, in ac\" (2 of 24 items are imaging). Products: diagnostic imaging. Estimated value of the imaging items: 663.838 €. Bid deadline: 1/2/2027. Detected automatically on TED.",
+     "accion": "Suppliers of diagnostic imaging: review the items and attachments and bid before 1/2/2027."
+    }
+   }
+  },
+  {
+   "id": "it-ted-c8aeeebe-705e-4419-8f8d-900bc3884b83-diabetes",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "diabetes",
+   "etapa": "nueva",
+   "fecha": "2026-12-17",
+   "ambito": "Ravenna",
+   "organismo": "AZIENDA USL DELLA ROMAGNA",
+   "titulo": "Diabetes: AZIENDA USL DELLA ROMAGNA licita 1 renglón de diabetes por 678.300 €",
+   "resumen": "AZIENDA USL DELLA ROMAGNA publicó \"Gara a procedura aperta sopra le soglie europee per l’affidamento di contratti pubblici per la fornitura di dispositivi medici da prelievo, somministrazione e raccolta - lotti non aggiudicati -, in ac\" (1 de 24 renglones son de diabetes). Productos: diabetes. Valor estimado de los renglones de diabetes: 678.300 €. Cierre de ofertas: 1/2/2027. Detectado automáticamente en TED.",
+   "accion": "Proveedores de diabetes: revisar los renglones y los anexos y ofertar antes del 1/2/2027.",
+   "licitaciones": [
+    {
+     "numero": "Lote 11 (TED 876712-2026)",
+     "objeto": "Siringa per insulina (...)",
+     "rubro": "diabetes",
+     "trad": {
+      "en": {
+       "objeto": "Siringa per insulina (...)"
+      }
+     },
+     "apertura": "2027-02-01",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "678.300 €"
+    }
+   ],
+   "renglones_total": 24,
+   "claves": [
+    "ted:876712-2026",
+    "tedproc:c8aeeebe-705e-4419-8f8d-900bc3884b83"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 876712-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/876712-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 876712-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/876712-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Diabetes: AZIENDA USL DELLA ROMAGNA tenders 1 diabetes item worth 678.300 €",
+     "resumen": "AZIENDA USL DELLA ROMAGNA published \"Gara a procedura aperta sopra le soglie europee per l’affidamento di contratti pubblici per la fornitura di dispositivi medici da prelievo, somministrazione e raccolta - lotti non aggiudicati -, in ac\" (1 of 24 items are diabetes). Products: diabetes. Estimated value of the diabetes items: 678.300 €. Bid deadline: 1/2/2027. Detected automatically on TED.",
+     "accion": "Suppliers of diabetes: review the items and attachments and bid before 1/2/2027."
+    }
+   }
+  },
+  {
    "id": "it-ministero-piano-governance-dispositivi-medici-dic2026",
    "nivel": "amarillo",
    "tipo": "otro",
@@ -1944,6 +2347,162 @@
      "titulo": "Italy's Health Ministry presents a new medical device governance plan through 2029",
      "resumen": "On December 16, 2026, Italy's Health Ministry presented a new Plan for medical device governance, running through 2029. According to Confindustria Dispositivi Medici, which welcomed it, the plan aims to move from spending-containment management to planning based on care needs and technology value, with more data integration and a greater role for HTA, affecting the essential benefits (LEA), tariffs and procurement. The sector is worth almost EUR 18.1bn, with 4,618 companies. It comes as the 2027 budget law raises the device spending cap to 4.7%.",
      "accion": "Device companies: prepare clinical and economic value evidence (HTA) for public procurement; follow the plan's implementing decrees."
+    }
+   }
+  },
+  {
+   "id": "it-ted-09107866-92f8-4a32-92e1-7a9953ff048d-cirugia",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cirugia",
+   "etapa": "nueva",
+   "fecha": "2026-12-16",
+   "ambito": "Foggia",
+   "organismo": "ASL FG",
+   "titulo": "Cirugía general: ASL FG licita 5 renglones de cirugía general por 3.398.458 €",
+   "resumen": "ASL FG publicó \"GARA LAPAROSCOPIA\" (5 de 23 renglones son de cirugía general). Productos: cirugía general. Valor estimado de los renglones de cirugía general: 3.398.458 €. Cierre de ofertas: 4/2/2027. Detectado automáticamente en TED.",
+   "accion": "Proveedores de cirugía general: revisar los renglones y los anexos y ofertar antes del 4/2/2027.",
+   "licitaciones": [
+    {
+     "numero": "Lote 8 (TED 872969-2026)",
+     "objeto": "SISTEMA MONOPAZIENTE LAPAROSCOPICO PER IRRIGAZIONE ED ASPIRAZIONE CON 6 FORI DISTALI",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "SISTEMA MONOPAZIENTE LAPAROSCOPICO PER IRRIGAZIONE ED ASPIRAZIONE CON 6 FORI DISTALI"
+      }
+     },
+     "apertura": "2027-02-04",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "1.031.554 €"
+    },
+    {
+     "numero": "Lote 10 (TED 872969-2026)",
+     "objeto": "SISTEMA MONOPAZIENTE AD AGO DI EMOSTASI E CHIUSURA BRECCE LAPAROSCOPICHE",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "SISTEMA MONOPAZIENTE AD AGO DI EMOSTASI E CHIUSURA BRECCE LAPAROSCOPICHE"
+      }
+     },
+     "apertura": "2027-02-04",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "256.848 €"
+    },
+    {
+     "numero": "Lote 16 (TED 872969-2026)",
+     "objeto": "PINZE LAPAROSCOPICHE",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "PINZE LAPAROSCOPICHE"
+      }
+     },
+     "apertura": "2027-02-04",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "821.760 €"
+    },
+    {
+     "numero": "Lote 21 (TED 872969-2026)",
+     "objeto": "RINFORZO PER SUTURATRICI LAPAROSCOPICHE MISURA 60MM",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "RINFORZO PER SUTURATRICI LAPAROSCOPICHE MISURA 60MM"
+      }
+     },
+     "apertura": "2027-02-04",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "960.456 €"
+    },
+    {
+     "numero": "Lote 22 (TED 872969-2026)",
+     "objeto": "SUTURATRICI CUTANEE",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "SUTURATRICI CUTANEE"
+      }
+     },
+     "apertura": "2027-02-04",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "327.840 €"
+    }
+   ],
+   "renglones_total": 23,
+   "claves": [
+    "ted:872969-2026",
+    "tedproc:09107866-92f8-4a32-92e1-7a9953ff048d"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 872969-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/872969-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 872969-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/872969-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "General surgery: ASL FG tenders 5 general surgery items worth 3.398.458 €",
+     "resumen": "ASL FG published \"GARA LAPAROSCOPIA\" (5 of 23 items are general surgery). Products: general surgery. Estimated value of the general surgery items: 3.398.458 €. Bid deadline: 4/2/2027. Detected automatically on TED.",
+     "accion": "Suppliers of general surgery: review the items and attachments and bid before 4/2/2027."
+    }
+   }
+  },
+  {
+   "id": "it-ted-9ab79e6c-a9b9-4b81-a3f7-3dc91b39702e-cirugia",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cirugia",
+   "etapa": "nueva",
+   "fecha": "2026-12-14",
+   "ambito": "Firenze",
+   "organismo": "ESTAR - Ente di Supporto Tecnico Amministrativo Regionale",
+   "titulo": "Cirugía general: ESTAR - Ente di Supporto Tecnico Amministrativo Regionale licita 1 renglón de cirugía general por 224.312 €",
+   "resumen": "ESTAR - Ente di Supporto Tecnico Amministrativo Regionale publicó \"FORNITURA di DM GINECOLOGIA\" (1 de 36 renglones son de cirugía general). Productos: cirugía general. Valor estimado de los renglones de cirugía general: 224.312 €. Cierre de ofertas: 29/1/2027. Detectado automáticamente en TED.",
+   "accion": "Proveedores de cirugía general: revisar los renglones y los anexos y ofertar antes del 29/1/2027.",
+   "licitaciones": [
+    {
+     "numero": "Lote 35 (TED 864724-2026)",
+     "objeto": "Divaricatore vaginale per diagnosi e sutura post partum",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Divaricatore vaginale per diagnosi e sutura post partum"
+      }
+     },
+     "apertura": "2027-01-29",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "224.312 €"
+    }
+   ],
+   "renglones_total": 36,
+   "claves": [
+    "ted:864724-2026",
+    "tedproc:9ab79e6c-a9b9-4b81-a3f7-3dc91b39702e"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 864724-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/864724-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 864724-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/864724-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "General surgery: ESTAR - Ente di Supporto Tecnico Amministrativo Regionale tenders 1 general surgery item worth 224.312 €",
+     "resumen": "ESTAR - Ente di Supporto Tecnico Amministrativo Regionale published \"FORNITURA di DM GINECOLOGIA\" (1 of 36 items are general surgery). Products: general surgery. Estimated value of the general surgery items: 224.312 €. Bid deadline: 29/1/2027. Detected automatically on TED.",
+     "accion": "Suppliers of general surgery: review the items and attachments and bid before 29/1/2027."
     }
    }
   },
