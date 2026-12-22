@@ -7,7 +7,7 @@ Leelos con `grep -n` / `sed -n 'A,Bp'` buscando el país o el tema; nunca con Re
 
 ## Lo que ya hace solo la captura automática (no lo busques a mano)
 GitHub Actions corre `captura/run.mjs` y `captura/publicar.mjs` todos los días a las 4:40 (Argentina):
-- TED (Italia y España) y PNCP (Brasil): licitaciones cardiovasculares con renglones separados, etapas, anexos, adjudicaciones de PNCP con precio por ítem.
+- TED (Italia y España) y PNCP (Brasil): licitaciones cardiovasculares, de diabetes, cirugía general e imágenes con renglones separados, etapas, anexos, adjudicaciones de PNCP con precio por ítem.
 - Las publica en noticias-br/it/es.json y adjudicaciones-br.json con `"automatica": true`.
 La web pública radarsalud.app (páginas por país/especialidad/noticia) se regenera y publica sola con `.github/workflows/web.yml` cada vez que cambian los noticias*.json: no la armes a mano.
 Vos solo mirás `captura/datos/estado.json` (última corrida y errores) y la contás en el mensaje final. No edites noticias con `"automatica": true` (se regeneran). Las "Próximas compras" (predicciones-*.json) las arma `captura/predicciones.mjs` con las adjudicaciones: cargá bien `vence` en cada adjudicación y no edites esos archivos a mano. No busques en TED ni en PNCP.
@@ -16,6 +16,7 @@ Vos solo mirás `captura/datos/estado.json` (última corrida y errores) y la con
 - Activos: Argentina (noticias.json), Brasil (-br), Chile (-cl), España (-es), Italia (-it), México (-mx).
 - Perú y Colombia: congelados, no los toques. Oncología: no cargar nada nuevo.
 - Diabetes (desde 21/12/2026): rubro "diabetes" en los 6 países; reglas en docs/fuentes-y-reglas.md, sección "Diabetes". Fertilidad / FIV se eliminó: no cargar nada.
+- Desde 22/12/2026: diabetes, cirugía general ("cirugia") e imágenes ("imagenes") se buscan TODOS los días en los 6 países. La captura automática ya los incluye para ES, IT y BR (captura/lib/rubros.mjs).
 - Idioma: texto principal en español y `trad.en` (también en México y Brasil desde el 16/12). El app usa `trad[idioma]` si existe y si no el texto principal.
 
 ## Formato mínimo (detalle en docs/fuentes-por-pais.md, primeras líneas)
