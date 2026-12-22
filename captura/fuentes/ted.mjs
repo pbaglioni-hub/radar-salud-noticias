@@ -1,20 +1,32 @@
 // España e Italia — TED (Tenders Electronic Daily), API v3 sin login.
 // Lotes = renglones. Une aviso previo, convocatoria, corrección y adjudicación por procedure-identifier.
 import { pedir } from '../lib/http.mjs';
-import { clasificarRenglon, normalizar } from '../lib/cardio.mjs';
+import { normalizar } from '../lib/cardio.mjs';
+import { clasificar } from '../lib/rubros.mjs';
 const normalizarCorto = (t) => normalizar(t).replace(/\blot(e|to)?\b|\bcod\b|[^a-z]/g, '');
 
 const URL = 'https://api.ted.europa.eu/v3/notices/search';
 const PAISES = { it: { iso: 'ITA', idioma: 'ita' }, es: { iso: 'ESP', idioma: 'spa' } };
-const CPV = ['33182000', '33182100', '33182200', '33182210', '33182220', '33182240', '33182300', '33141210', '33111720'];
+const CPV = ['33182000', '33182100', '33182200', '33182210', '33182220', '33182240', '33182300', '33141210', '33111720',
+  // diabetes
+  '33124131', '33615000',
+  // diagnóstico por imágenes
+  '33111000', '33112000', '33113000', '33115000', '33696800',
+  // cirugía general
+  '33141120', '33162000', '33169000', '33161000'];
 const TERMINOS = {
-  it: ['emodinamica', 'stent', 'pacemaker', 'defibrillatori', 'valvole cardiache', 'TAVI', 'elettrofisiologia', 'ablazione', 'endoprotesi', 'cardiochirurgia', 'occlusore', 'angiografo', 'cardiologia interventistica', 'elettrostimolazione'],
-  es: ['hemodinámica', 'stent', 'marcapasos', 'desfibrilador', 'válvula cardíaca', 'TAVI', 'electrofisiología', 'ablación', 'endoprótesis', 'cardiología intervencionista', 'cirugía cardiaca', 'oclusor'],
+  it: ['emodinamica', 'stent', 'pacemaker', 'defibrillatori', 'valvole cardiache', 'TAVI', 'elettrofisiologia', 'ablazione', 'endoprotesi', 'cardiochirurgia', 'occlusore', 'angiografo', 'cardiologia interventistica', 'elettrostimolazione',
+    'diabete', 'glicemia', 'insulina', 'tomografo', 'risonanza magnetica', 'ecografi', 'mammografo', 'mezzi di contrasto', 'suture', 'suturatrici', 'laparoscopia', 'elettrobisturi'],
+  es: ['hemodinámica', 'stent', 'marcapasos', 'desfibrilador', 'válvula cardíaca', 'TAVI', 'electrofisiología', 'ablación', 'endoprótesis', 'cardiología intervencionista', 'cirugía cardiaca', 'oclusor',
+    'diabetes', 'glucosa', 'insulina', 'tomógrafo', 'resonancia magnética', 'ecógrafo', 'mamógrafo', 'contraste radiológico', 'suturas', 'grapadoras', 'laparoscopia', 'electrocirugía'],
 };
 const CAMPOS = ['publication-number', 'publication-date', 'notice-type', 'buyer-name', 'buyer-city', 'notice-title', 'title-proc', 'title-lot', 'description-lot', 'identifier-lot', 'main-classification-lot', 'estimated-value-lot', 'deadline-receipt-tender-date-lot', 'winner-name', 'result-value-lot', 'procedure-identifier', 'internal-identifier-proc'];
 
 // Clasificación por CPV cuando el texto del lote no alcanza.
-const POR_CPV = { '33182100': 'cdi', '33182200': 'marcapasos', '33182210': 'marcapasos', '33182240': 'marcapasos', '33182220': 'valvula_quirurgica', '33182300': 'valvula_quirurgica', '33141210': 'balon', '33111720': 'hemodinamia', '33182000': 'hemodinamia' };
+const POR_CPV = { '33182100': 'cdi', '33182200': 'marcapasos', '33182210': 'marcapasos', '33182240': 'marcapasos', '33182220': 'valvula_quirurgica', '33182300': 'valvula_quirurgica', '33141210': 'balon', '33111720': 'hemodinamia', '33182000': 'hemodinamia',
+  '33124131': 'diabetes', '33615000': 'diabetes', '33111000': 'imagenes', '33112000': 'imagenes', '33113000': 'imagenes', '33115000': 'imagenes', '33696800': 'imagenes', '33141120': 'cirugia', '33162000': 'cirugia', '33169000': 'cirugia', '33161000': 'cirugia' };
+const NUEVOS = ['diabetes', 'imagenes', 'cirugia'];
+const porCpv = (c) => (POR_CPV[c] ? { rubro: NUEVOS.includes(POR_CPV[c]) ? POR_CPV[c] : 'cardiovascular', especialidad: POR_CPV[c] } : null);
 
 const elegir = (dict, idioma) => {
   if (!dict) return '';
@@ -56,16 +68,17 @@ function aProceso(av, pais) {
   const renglones = [];
   for (let i = 0; i < total; i++) {
     const texto = `${titulos[i] || ''} ${descs[i] || ''}`;
-    let esp = clasificarRenglon(texto, tituloProc);
+    let cl = clasificar(texto, tituloProc);
     // El CPV solo decide si el lote no tiene texto útil (por ejemplo "Lote 2: Cód. 11253") y el proceso no es de otra área.
     const sinTexto = normalizarCorto(texto).length < 6;
-    if (!esp && POR_CPV[cpvs[i]] && (sinTexto || clasificarRenglon(tituloProc))) esp = POR_CPV[cpvs[i]];
-    if (!esp && total === 1) esp = clasificarRenglon(tituloProc);
-    if (!esp) continue;
+    if (!cl && porCpv(cpvs[i]) && (sinTexto || clasificar(tituloProc))) cl = porCpv(cpvs[i]);
+    if (!cl && total === 1) cl = clasificar(tituloProc);
+    if (!cl) continue;
     renglones.push({
       numero: `Lote ${String(ids[i] || i + 1).replace(/^LOT-0*/, '')}`,
       descripcion: (titulos[i] || descs[i] || tituloProc).trim().slice(0, 400),
-      especialidad: esp,
+      especialidad: cl.especialidad,
+      rubro: cl.rubro,
       cpv: cpvs[i] || null,
       valorTotalEstimado: valores[i] != null ? Number(valores[i]) : null,
       cierre: (cierres[i] || '').slice(0, 10) || null,
@@ -115,6 +128,6 @@ export async function capturar(store, { dias = 3, log = console.log } = {}) {
       const proc = aProceso(av, pais);
       if (proc && store.guardar(proc)) cambios++;
     }
-    log(`TED ${iso}: ${vistos.size} avisos revisados, ${cambios} procesos cardiovasculares nuevos o cambiados`);
+    log(`TED ${iso}: ${vistos.size} avisos revisados, ${cambios} procesos de los rubros de Radar nuevos o cambiados`);
   }
 }

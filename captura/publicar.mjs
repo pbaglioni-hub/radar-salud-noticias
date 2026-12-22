@@ -6,12 +6,13 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { nombreEspecialidad } from './lib/cardio.mjs';
+import { NOMBRES } from './lib/rubros.mjs';
 
 const RAIZ = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATOS = path.join(RAIZ, 'captura', 'datos');
 const ARCH = { br: ['noticias-br.json', 'adjudicaciones-br.json'], it: ['noticias-it.json', 'adjudicaciones-it.json'], es: ['noticias-es.json', 'adjudicaciones-es.json'] };
 const PAIS_ES = { br: 'Brasil', it: 'Italia', es: 'España' };
-const ESP_EN = { tavi: 'TAVI', mitral: 'mitral interventions', tricuspide: 'tricuspid interventions', soporte: 'circulatory support', electrofisiologia: 'electrophysiology', cdi: 'defibrillators / CRT-D', marcapasos: 'pacemakers / CRT-P', valvula_quirurgica: 'cardiac surgery', endoprotesis: 'endografts / aorta', oclusor: 'occluders', stent: 'stents', balon: 'balloons', hemodinamia: 'cath lab supplies' };
+const ESP_EN = { diabetes: 'diabetes', imagenes: 'diagnostic imaging', cirugia: 'general surgery', tavi: 'TAVI', mitral: 'mitral interventions', tricuspide: 'tricuspid interventions', soporte: 'circulatory support', electrofisiologia: 'electrophysiology', cdi: 'defibrillators / CRT-D', marcapasos: 'pacemakers / CRT-P', valvula_quirurgica: 'cardiac surgery', endoprotesis: 'endografts / aorta', oclusor: 'occluders', stent: 'stents', balon: 'balloons', hemodinamia: 'cath lab supplies' };
 const ETAPA_ES = { nueva: 'licita', modificacion: 'modifica la licitación de', plan: 'anuncia la compra de', adjudicacion: 'adjudica', orden_compra: 'firma acta/contrato de', prorroga: 'prorroga el contrato de' };
 const ETAPA_EN = { nueva: 'tenders', modificacion: 'amends its tender for', plan: 'announces a future purchase of', adjudicacion: 'awards', orden_compra: 'signs a price-registration/contract for', prorroga: 'extends the contract for' };
 
@@ -26,7 +27,7 @@ const moneda = (v, m) => (v == null || !Number(v) ? null : m === 'EUR' ? `${Numb
 const fechaDMA = (iso) => (iso ? `${+iso.slice(8, 10)}/${+iso.slice(5, 7)}/${iso.slice(0, 4)}` : '');
 const corto = (t, n = 90) => (t.length > n ? t.slice(0, n - 1).trim() + '…' : t);
 const listaEsp = (ids, en) => {
-  const u = [...new Set(ids)].map((e) => (en ? ESP_EN[e] || e : nombreEspecialidad(e).replace(/^([A-ZÁÉÍÓÚ])(?=[a-záéíóú])/, (c) => c.toLowerCase())));
+  const u = [...new Set(ids)].map((e) => (en ? ESP_EN[e] || e : (NOMBRES[e]?.es || nombreEspecialidad(e)).replace(/^([A-ZÁÉÍÓÚ])(?=[a-záéíóú])/, (c) => c.toLowerCase())));
   return u.length > 3 ? u.slice(0, 3).join(', ') + (en ? ' and more' : ' y más') : u.join(', ');
 };
 // Corrige texto con doble codificación (UTF-8 leído como Windows-1252), por ejemplo "SAÃšDE".
@@ -44,19 +45,34 @@ const arreglar = (t) => {
   return r.includes('\ufffd') ? t : r;
 };
 
+// Una noticia por rubro. La cardiovascular conserva el id de siempre; las otras llevan el rubro al final.
+function porRubro(p) {
+  const grupos = new Map();
+  for (const r of p.renglones) {
+    const k = r.rubro || 'cardiovascular';
+    if (!grupos.has(k)) grupos.set(k, []);
+    grupos.get(k).push(r);
+  }
+  return [...grupos.entries()].map(([rubro, renglones]) => ({ ...p, rubro, renglones, idNoticia: rubro === 'cardiovascular' ? p.id : `${p.id}-${rubro}` }));
+}
+
 function noticiaDe(p) {
+  const rubro = p.rubro;
+  const cardio = rubro === 'cardiovascular';
+  const adjEs = (n) => (cardio ? (n === 1 ? 'cardiovascular' : 'cardiovasculares') : NOMBRES[rubro].deEs);
+  const adjEn = cardio ? 'cardiovascular' : NOMBRES[rubro].deEn;
   const futuras = p.fechaCierre && p.fechaCierre.slice(0, 10) >= hoy;
   const esps = p.renglones.map((r) => r.especialidad);
   const n = p.renglones.length;
-  const parte = p.renglonesTotal > n ? ` (${n} de ${p.renglonesTotal} renglones son cardiovasculares)` : ` (${n} ${n === 1 ? 'renglón' : 'renglones'})`;
-  const parteEn = p.renglonesTotal > n ? ` (${n} of ${p.renglonesTotal} items are cardiovascular)` : ` (${n} ${n === 1 ? 'item' : 'items'})`;
+  const parte = p.renglonesTotal > n ? ` (${n} de ${p.renglonesTotal} renglones son ${adjEs(2)})` : ` (${n} ${n === 1 ? 'renglón' : 'renglones'})`;
+  const parteEn = p.renglonesTotal > n ? ` (${n} of ${p.renglonesTotal} items are ${adjEn})` : ` (${n} ${n === 1 ? 'item' : 'items'})`;
   const fuenteNombre = p.fuentes.includes('TED') ? `TED (Diario Oficial de la UE) – ${p.claves.find((c) => c.startsWith('ted:'))?.slice(4) || ''}` : `PNCP (Portal Nacional de Contratações Públicas) – ${p.claves.find((c) => c.startsWith('pncp:'))?.slice(5) || ''}`;
   const cierre = futuras ? ` Cierre de ofertas: ${fechaDMA(p.fechaCierre.slice(0, 10))}${p.fechaCierre.length > 10 ? ' ' + p.fechaCierre.slice(11, 16) : ''}.` : '';
   const cierreEn = futuras ? ` Bid deadline: ${fechaDMA(p.fechaCierre.slice(0, 10))}${p.fechaCierre.length > 10 ? ' ' + p.fechaCierre.slice(11, 16) : ''}.` : '';
   p.comprador = arreglar(p.comprador);
   p.titulo = arreglar(p.titulo);
-  const sumaCardio = p.renglones.reduce((s, r) => s + (Number(r.valorTotalEstimado) || 0), 0);
-  const monto = moneda(p.renglonesTotal > n ? sumaCardio || null : p.montoEstimado, p.moneda);
+  const sumaRubro = p.renglones.reduce((s, r) => s + (Number(r.valorTotalEstimado) || 0), 0);
+  const monto = moneda(p.renglonesTotal > n ? sumaRubro || null : p.montoEstimado, p.moneda);
   if (p.renglonesTotal > n) p.ganadores = [];
   const gan = p.ganadores?.length ? ` Adjudicatarios: ${p.ganadores.slice(0, 8).join(', ')}.` : '';
   const ganEn = p.ganadores?.length ? ` Awarded to: ${p.ganadores.slice(0, 8).join(', ')}.` : '';
@@ -64,7 +80,7 @@ function noticiaDe(p) {
     const l = {
       numero: `${r.numero} (${p.fuentes.includes('TED') ? 'TED ' + (p.claves.find((c) => c.startsWith('ted:'))?.slice(4) || '') : 'PNCP ' + (p.claves.find((c) => c.startsWith('pncp:'))?.slice(5) || '')})`,
       objeto: corto(r.descripcion, 220),
-      rubro: 'cardiovascular',
+      rubro,
       trad: { en: { objeto: corto(r.descripcion, 220) } },
     };
     const ap = (r.cierre || p.fechaCierre || '').slice(0, 10);
@@ -77,19 +93,19 @@ function noticiaDe(p) {
     if (m) l.monto = m;
     return l;
   });
-  const tituloEs = `${listaEsp(esps).replace(/^./, (c) => c.toUpperCase())}: ${corto(p.comprador || 'comprador público', 70)} ${ETAPA_ES[p.etapa] || 'licita'} ${n} ${n === 1 ? 'renglón cardiovascular' : 'renglones cardiovasculares'}${monto ? ' por ' + monto : ''}`;
-  const tituloEn = `${listaEsp(esps, true).replace(/^./, (c) => c.toUpperCase())}: ${corto(p.comprador || 'public buyer', 70)} ${ETAPA_EN[p.etapa] || 'tenders'} ${n} cardiovascular ${n === 1 ? 'item' : 'items'}${monto ? ' worth ' + monto : ''}`;
+  const tituloEs = `${listaEsp(esps).replace(/^./, (c) => c.toUpperCase())}: ${corto(p.comprador || 'comprador público', 70)} ${ETAPA_ES[p.etapa] || 'licita'} ${n} ${n === 1 ? 'renglón' : 'renglones'} ${adjEs(n)}${monto ? ' por ' + monto : ''}`;
+  const tituloEn = `${listaEsp(esps, true).replace(/^./, (c) => c.toUpperCase())}: ${corto(p.comprador || 'public buyer', 70)} ${ETAPA_EN[p.etapa] || 'tenders'} ${n} ${adjEn} ${n === 1 ? 'item' : 'items'}${monto ? ' worth ' + monto : ''}`;
   return {
-    id: p.id,
+    id: p.idNoticia,
     nivel: p.etapa === 'plan' ? 'amarillo' : 'amarillo',
     tipo: 'licitacion',
-    rubro: 'cardiovascular',
+    rubro,
     etapa: p.etapa,
     fecha: p.fechaPublicacion || p.detectado || hoy,
     ambito: p.lugar || PAIS_ES[p.pais],
     organismo: p.comprador || p.organismo || '',
     titulo: tituloEs,
-    resumen: `${p.comprador || 'El comprador'} publicó "${corto(p.titulo, 220)}"${parte}. Productos: ${listaEsp(esps)}.${monto ? ' Valor estimado de los renglones cardiovasculares: ' + monto + '.' : ''}${cierre}${gan} Detectado automáticamente en ${p.fuentes.join(' y ')}.`,
+    resumen: `${p.comprador || 'El comprador'} publicó "${corto(p.titulo, 220)}"${parte}. Productos: ${listaEsp(esps)}.${monto ? ' Valor estimado de los renglones ' + adjEs(2) + ': ' + monto + '.' : ''}${cierre}${gan} Detectado automáticamente en ${p.fuentes.join(' y ')}.`,
     accion: futuras ? `Proveedores de ${listaEsp(esps)}: revisar los renglones y los anexos y ofertar antes del ${fechaDMA(p.fechaCierre.slice(0, 10))}.` : `Revisar los renglones y los anexos del proceso.`,
     licitaciones,
     renglones_total: p.renglonesTotal,
@@ -100,7 +116,7 @@ function noticiaDe(p) {
     trad: {
       en: {
         titulo: tituloEn,
-        resumen: `${p.comprador || 'The buyer'} published "${corto(p.titulo, 220)}"${parteEn}. Products: ${listaEsp(esps, true)}.${monto ? ' Estimated value of the cardiovascular items: ' + monto + '.' : ''}${cierreEn}${ganEn} Detected automatically on ${p.fuentes.join(' and ')}.`,
+        resumen: `${p.comprador || 'The buyer'} published "${corto(p.titulo, 220)}"${parteEn}. Products: ${listaEsp(esps, true)}.${monto ? ' Estimated value of the ' + adjEn + ' items: ' + monto + '.' : ''}${cierreEn}${ganEn} Detected automatically on ${p.fuentes.join(' and ')}.`,
         accion: futuras ? `Suppliers of ${listaEsp(esps, true)}: review the items and attachments and bid before ${fechaDMA(p.fechaCierre.slice(0, 10))}.` : 'Review the items and attachments of the procedure.',
       },
     },
@@ -113,24 +129,27 @@ function adjudicacionesDe(p) {
   for (const r of p.renglones) {
     const a = r.adjudicado;
     if (!a?.proveedor || !(a.valorTotal > 0)) continue;
-    if (!porProv.has(a.proveedor)) porProv.set(a.proveedor, []);
-    porProv.get(a.proveedor).push(r);
+    const k = `${r.rubro || 'cardiovascular'}|${a.proveedor}`;
+    if (!porProv.has(k)) porProv.set(k, []);
+    porProv.get(k).push(r);
   }
   const ctrl = p.claves.find((c) => c.startsWith('pncp:'))?.slice(5) || p.id;
-  return [...porProv.entries()].map(([prov, rs]) => {
+  return [...porProv.entries()].map(([clave, rs]) => {
+    const rubro = clave.split('|')[0];
+    const prov = clave.slice(rubro.length + 1);
     const monto = Math.round(rs.reduce((s, r) => s + r.adjudicado.valorTotal, 0) * 100) / 100;
     const precios = rs
       .filter((r) => r.adjudicado.valorUnitario > 0)
       .map((r) => ({ item: corto(r.descripcion, 120), precio: r.adjudicado.valorUnitario, ...(r.cantidad ? { cantidad: r.cantidad } : {}), trad: { en: { item: corto(r.descripcion, 120) } } }));
     const detalle = rs.map((r) => `${r.numero}: ${r.cantidad ?? '?'} x ${moneda(r.adjudicado.valorUnitario, p.moneda) || '?'} = ${moneda(r.adjudicado.valorTotal, p.moneda)} (${corto(r.descripcion, 80)})`).join('; ');
     return {
-      id: `${p.id}-${prov.toLowerCase().normalize('NFD').replace(/[^\w]+/g, '-').slice(0, 40)}`,
+      id: `${p.id}${rubro === 'cardiovascular' ? '' : '-' + rubro}-${prov.toLowerCase().normalize('NFD').replace(/[^\w]+/g, '-').slice(0, 40)}`,
       fecha: rs.map((r) => r.adjudicado.fecha).filter(Boolean).sort().pop() || p.actualizado || hoy,
       ambito: p.lugar || PAIS_ES[p.pais],
       organismo: p.comprador || p.organismo || '',
       procedimiento: `${p.modalidad || 'Compra'} (PNCP ${ctrl})`,
       objeto: corto(p.titulo, 200),
-      rubro: 'cardiovascular',
+      rubro,
       proveedor: prov,
       monto,
       moneda: p.moneda,
@@ -152,16 +171,21 @@ for (const [pais, [fNot, fAdj]] of Object.entries(ARCH)) {
   const not = leer(path.join(RAIZ, fNot));
   const adj = leer(path.join(RAIZ, fAdj));
   // Limpieza: noticias/adjudicaciones automáticas cuyo proceso ya no está en la captura (filtro más fino).
-  const vigentes = new Set(leer(fp).procesos.map((p) => p.id));
+  const vigentes = new Set(leer(fp).procesos.flatMap((p) => porRubro(p).map((g) => g.idNoticia)));
+  const idsProceso = leer(fp).procesos.map((p) => p.id);
   const antesN = not.noticias.length, antesA = adj.adjudicaciones.length;
   not.noticias = not.noticias.filter((x) => !x.automatica || vigentes.has(x.id));
-  adj.adjudicaciones = adj.adjudicaciones.filter((x) => !x.automatica || [...vigentes].some((id) => x.id.startsWith(id + '-')));
+  adj.adjudicaciones = adj.adjudicaciones.filter((x) => !x.automatica || idsProceso.some((id) => x.id.startsWith(id + '-')));
   const borradas = antesN - not.noticias.length + (antesA - adj.adjudicaciones.length);
   const textoNot = JSON.stringify(not.noticias);
   const textoAdj = JSON.stringify(adj.adjudicaciones);
   let nuevas = 0, actualizadas = 0, adjNuevas = 0;
   for (const p of procs) {
-    const n = noticiaDe(p);
+    for (const g of porRubro(p)) {
+    // En los rubros nuevos solo entran licitaciones abiertas (o ya publicadas, para actualizarlas).
+    const abierta = g.renglones.some((r) => (r.cierre || g.fechaCierre || '').slice(0, 10) >= hoy);
+    if (g.rubro !== 'cardiovascular' && !abierta && !not.noticias.some((x) => x.id === g.idNoticia)) continue;
+    const n = noticiaDe(g);
     const i = not.noticias.findIndex((x) => x.id === n.id);
     if (i >= 0) {
       if (not.noticias[i].automatica && JSON.stringify(not.noticias[i]) !== JSON.stringify(n)) {
@@ -175,6 +199,7 @@ for (const [pais, [fNot, fAdj]] of Object.entries(ARCH)) {
         not.noticias.push(n);
         nuevas++;
       }
+    }
     }
     if (p.pais === 'br' && ['adjudicacion', 'orden_compra'].includes(p.etapa)) {
       for (const a of adjudicacionesDe(p)) {

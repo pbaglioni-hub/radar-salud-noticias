@@ -1,7 +1,8 @@
 // Brasil — PNCP (Portal Nacional de Contratações Públicas).
 // 1) Captura de compras nuevas  2) Anexos  3) Seguimiento (resultados, atas, cambios)  4) Claves para duplicados.
 import { pedir } from '../lib/http.mjs';
-import { clasificarRenglon, esDeSalud } from '../lib/cardio.mjs';
+import { esDeSalud } from '../lib/cardio.mjs';
+import { clasificar } from '../lib/rubros.mjs';
 
 const CONSULTA = 'https://pncp.gov.br/api/consulta/v1';
 const API = 'https://pncp.gov.br/api/pncp/v1';
@@ -48,12 +49,13 @@ async function procesarCompra(c, store, log, { forzar = false } = {}) {
   const contexto = c.objetoCompra || '';
   for (const it of items) {
     const texto = it.descricao || '';
-    const esp = clasificarRenglon(texto, contexto);
-    if (!esp) continue;
+    const cl = clasificar(texto, contexto);
+    if (!cl) continue;
     const ren = {
       numero: `Item ${it.numeroItem}`,
       descripcion: (it.descricao || '').trim().slice(0, 400),
-      especialidad: esp,
+      especialidad: cl.especialidad,
+      rubro: cl.rubro,
       cantidad: it.quantidade ?? null,
       unidad: it.unidadeMedida || null,
       valorUnitarioEstimado: it.valorUnitarioEstimado ?? null,
@@ -117,7 +119,7 @@ export async function capturar(store, { dias = 2, log = console.log, maxPorModal
         revisadas++;
         const ya = store.buscar([`pncp:${c.numeroControlePNCP}`]);
         if (ya && ya.actualizacionFuente === (c.dataAtualizacaoGlobal || c.dataAtualizacao)) continue;
-        if (!esDeSalud(c.objetoCompra, c.orgaoEntidade?.razaoSocial, c.unidadeOrgao?.nomeUnidade, c.informacaoComplementar) && !clasificarRenglon(c.objetoCompra)) continue;
+        if (!esDeSalud(c.objetoCompra, c.orgaoEntidade?.razaoSocial, c.unidadeOrgao?.nomeUnidade, c.informacaoComplementar) && !clasificar(c.objetoCompra)) continue;
         deSalud++;
         const proc = await procesarCompra(c, store, log).catch((e) => (log(`PNCP ${c.numeroControlePNCP}: ${e.message}`), null));
         if (!proc) continue;
@@ -127,7 +129,7 @@ export async function capturar(store, { dias = 2, log = console.log, maxPorModal
       if (!d.paginasRestantes) break;
     }
   }
-  log(`PNCP captura: ${revisadas} compras revisadas, ${deSalud} de salud abiertas por renglón, ${conCardio} con renglones cardiovasculares nuevos o cambiados`);
+  log(`PNCP captura: ${revisadas} compras revisadas, ${deSalud} de salud abiertas por renglón, ${conCardio} con renglones de los rubros de Radar, nuevas o cambiadas`);
 }
 
 // Proceso 3: seguimiento de lo que ya tenemos (resultados, atas, cambios) hasta 180 días.
