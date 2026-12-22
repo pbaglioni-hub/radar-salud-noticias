@@ -1,8 +1,10 @@
 // Corre la captura automática de licitaciones cardiovasculares.
-// Uso: node captura/run.mjs [--dias N] [--solo pncp|ted] [--sin-seguimiento]
+// Uso: node captura/run.mjs [--dias N] [--solo pncp|ted|placsp|comprar] [--sin-seguimiento]
 import { Store } from './lib/store.mjs';
 import * as pncp from './fuentes/pncp.mjs';
 import * as ted from './fuentes/ted.mjs';
+import * as comprar from './fuentes/comprar.mjs';
+import * as placsp from './fuentes/placsp.mjs';
 
 const args = process.argv.slice(2);
 const val = (k, d) => (args.includes(k) ? args[args.indexOf(k) + 1] : d);
@@ -27,6 +29,8 @@ if (!solo || solo === 'pncp') {
   await paso('PNCP captura', () => pncp.capturar(store, { dias, log }));
   if (!args.includes('--sin-seguimiento')) await paso('PNCP seguimiento', () => pncp.seguir(store, { log }));
 }
+if (!solo || solo === 'comprar') await paso('COMPR.AR', () => comprar.capturar(store, { log }));
+if (!solo || solo === 'placsp') await paso('PLACSP', () => placsp.capturar(store, { dias: Math.min(dias, 3), log }));
 
 store.estado.ultimaCorrida = { fecha: new Date().toISOString(), dias, segundos: Math.round((Date.now() - inicio) / 1000), cambios: store.cambios.length, errores };
 store.cerrar();

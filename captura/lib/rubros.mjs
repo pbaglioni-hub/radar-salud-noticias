@@ -2,7 +2,7 @@
 // Primero cardiovascular (lib/cardio.mjs); si no, diabetes, diagnóstico por imágenes y cirugía general.
 import { clasificarRenglon as clasificarCardio, normalizar } from './cardio.mjs';
 
-const SERVICIO = /prestac\w* (de )?servic|servicos? (de |medicos )?(\w+ )?(exames|laudos|diagnost)|credenciamento|servicio de (informes|diagnostico|alimentac)|manutenc|mantenimiento|manutenzion|locacao de imove/;
+const SERVICIO = /prestac\w* (de )?servic|servicos? (de |medicos )?(\w+ )?(exames|laudos|diagnost)|credenciamento|servicio de (informes|diagnostico|alimentac)|manutenc|mantenimiento|manutenzion|locacao de imove|readecuac|refaccion|remodelac|obra civil|acondicionamiento|reforma de/;
 const AJENO = /odont|dental|dentar|veterinar|fisioterap|limpeza|limpieza|lavadora|autoclave|alimentac|alimentaria|formula infantil|sapato|calcado/;
 
 const REGLAS = [

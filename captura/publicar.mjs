@@ -10,8 +10,8 @@ import { NOMBRES } from './lib/rubros.mjs';
 
 const RAIZ = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATOS = path.join(RAIZ, 'captura', 'datos');
-const ARCH = { br: ['noticias-br.json', 'adjudicaciones-br.json'], it: ['noticias-it.json', 'adjudicaciones-it.json'], es: ['noticias-es.json', 'adjudicaciones-es.json'] };
-const PAIS_ES = { br: 'Brasil', it: 'Italia', es: 'España' };
+const ARCH = { br: ['noticias-br.json', 'adjudicaciones-br.json'], it: ['noticias-it.json', 'adjudicaciones-it.json'], es: ['noticias-es.json', 'adjudicaciones-es.json'], ar: ['noticias.json', 'adjudicaciones.json'] };
+const PAIS_ES = { br: 'Brasil', it: 'Italia', es: 'España', ar: 'Argentina' };
 const ESP_EN = { diabetes: 'diabetes', imagenes: 'diagnostic imaging', cirugia: 'general surgery', tavi: 'TAVI', mitral: 'mitral interventions', tricuspide: 'tricuspid interventions', soporte: 'circulatory support', electrofisiologia: 'electrophysiology', cdi: 'defibrillators / CRT-D', marcapasos: 'pacemakers / CRT-P', valvula_quirurgica: 'cardiac surgery', endoprotesis: 'endografts / aorta', oclusor: 'occluders', stent: 'stents', balon: 'balloons', hemodinamia: 'cath lab supplies' };
 const ETAPA_ES = { nueva: 'licita', modificacion: 'modifica la licitación de', plan: 'anuncia la compra de', adjudicacion: 'adjudica', orden_compra: 'firma acta/contrato de', prorroga: 'prorroga el contrato de' };
 const ETAPA_EN = { nueva: 'tenders', modificacion: 'amends its tender for', plan: 'announces a future purchase of', adjudicacion: 'awards', orden_compra: 'signs a price-registration/contract for', prorroga: 'extends the contract for' };
@@ -66,7 +66,8 @@ function noticiaDe(p) {
   const n = p.renglones.length;
   const parte = p.renglonesTotal > n ? ` (${n} de ${p.renglonesTotal} renglones son ${adjEs(2)})` : ` (${n} ${n === 1 ? 'renglón' : 'renglones'})`;
   const parteEn = p.renglonesTotal > n ? ` (${n} of ${p.renglonesTotal} items are ${adjEn})` : ` (${n} ${n === 1 ? 'item' : 'items'})`;
-  const fuenteNombre = p.fuentes.includes('TED') ? `TED (Diario Oficial de la UE) – ${p.claves.find((c) => c.startsWith('ted:'))?.slice(4) || ''}` : `PNCP (Portal Nacional de Contratações Públicas) – ${p.claves.find((c) => c.startsWith('pncp:'))?.slice(5) || ''}`;
+  const placsp = !p.fuentes.includes('TED') && p.fuentes.includes('PLACSP');
+  const fuenteNombre = placsp ? `Plataforma de Contratación del Sector Público – expediente ${p.claves.find((c) => c.startsWith('exp:es:'))?.slice(7) || p.id.replace('es-placsp-', '')}` : p.fuentes.includes('TED') ? `TED (Diario Oficial de la UE) – ${p.claves.find((c) => c.startsWith('ted:'))?.slice(4) || ''}` : `PNCP (Portal Nacional de Contratações Públicas) – ${p.claves.find((c) => c.startsWith('pncp:'))?.slice(5) || ''}`;
   const cierre = futuras ? ` Cierre de ofertas: ${fechaDMA(p.fechaCierre.slice(0, 10))}${p.fechaCierre.length > 10 ? ' ' + p.fechaCierre.slice(11, 16) : ''}.` : '';
   const cierreEn = futuras ? ` Bid deadline: ${fechaDMA(p.fechaCierre.slice(0, 10))}${p.fechaCierre.length > 10 ? ' ' + p.fechaCierre.slice(11, 16) : ''}.` : '';
   p.comprador = arreglar(p.comprador);
@@ -78,7 +79,7 @@ function noticiaDe(p) {
   const ganEn = p.ganadores?.length ? ` Awarded to: ${p.ganadores.slice(0, 8).join(', ')}.` : '';
   const licitaciones = p.renglones.slice(0, 60).map((r) => {
     const l = {
-      numero: `${r.numero} (${p.fuentes.includes('TED') ? 'TED ' + (p.claves.find((c) => c.startsWith('ted:'))?.slice(4) || '') : 'PNCP ' + (p.claves.find((c) => c.startsWith('pncp:'))?.slice(5) || '')})`,
+      numero: `${r.numero} (${placsp ? 'PLACSP ' + p.id.replace('es-placsp-', '') : p.fuentes.includes('TED') ? 'TED ' + (p.claves.find((c) => c.startsWith('ted:'))?.slice(4) || '') : 'PNCP ' + (p.claves.find((c) => c.startsWith('pncp:'))?.slice(5) || '')})`,
       objeto: corto(r.descripcion, 220),
       rubro,
       trad: { en: { objeto: corto(r.descripcion, 220) } },
@@ -87,7 +88,7 @@ function noticiaDe(p) {
     if (ap && ap >= hoy && ['nueva', 'modificacion'].includes(p.etapa)) {
       l.apertura = ap;
       if (!r.cierre && p.fechaCierre?.length > 10) l.hora = p.fechaCierre.slice(11, 16);
-      l.lugar = p.fuentes.includes('TED') ? 'TED · cierre de ofertas' : 'PNCP · encerramento das propostas';
+      l.lugar = placsp ? 'PLACSP · cierre de ofertas' : p.fuentes.includes('TED') ? 'TED · cierre de ofertas' : 'PNCP · encerramento das propostas';
     }
     const m = moneda(r.valorTotalEstimado, p.moneda);
     if (m) l.monto = m;
@@ -95,7 +96,7 @@ function noticiaDe(p) {
   });
   const tituloEs = `${listaEsp(esps).replace(/^./, (c) => c.toUpperCase())}: ${corto(p.comprador || 'comprador público', 70)} ${ETAPA_ES[p.etapa] || 'licita'} ${n} ${n === 1 ? 'renglón' : 'renglones'} ${adjEs(n)}${monto ? ' por ' + monto : ''}`;
   const tituloEn = `${listaEsp(esps, true).replace(/^./, (c) => c.toUpperCase())}: ${corto(p.comprador || 'public buyer', 70)} ${ETAPA_EN[p.etapa] || 'tenders'} ${n} ${adjEn} ${n === 1 ? 'item' : 'items'}${monto ? ' worth ' + monto : ''}`;
-  return {
+  const noticia = {
     id: p.idNoticia,
     nivel: p.etapa === 'plan' ? 'amarillo' : 'amarillo',
     tipo: 'licitacion',
@@ -118,6 +119,32 @@ function noticiaDe(p) {
         titulo: tituloEn,
         resumen: `${p.comprador || 'The buyer'} published "${corto(p.titulo, 220)}"${parteEn}. Products: ${listaEsp(esps, true)}.${monto ? ' Estimated value of the ' + adjEn + ' items: ' + monto + '.' : ''}${cierreEn}${ganEn} Detected automatically on ${p.fuentes.join(' and ')}.`,
         accion: futuras ? `Suppliers of ${listaEsp(esps, true)}: review the items and attachments and bid before ${fechaDMA(p.fechaCierre.slice(0, 10))}.` : 'Review the items and attachments of the procedure.',
+      },
+    },
+  };
+  return p.fuentes.includes('COMPR.AR') ? deComprar(noticia, p, listaEsp(esps), listaEsp(esps, true)) : noticia;
+}
+
+// COMPR.AR publica el nombre del proceso, no los renglones: textos sin cantidades.
+function deComprar(n, p, esp, espEn) {
+  const numero = p.claves.find((c) => c.startsWith('comprar:')).slice(8);
+  const dia = fechaDMA(p.fechaCierre?.slice(0, 10));
+  const hora = p.fechaCierre?.slice(11, 16) || '';
+  const cuando = dia ? `${dia}${hora ? ' a las ' + hora : ''}` : '';
+  const Esp = esp.replace(/^./, (c) => c.toUpperCase());
+  const EspEn = espEn.replace(/^./, (c) => c.toUpperCase());
+  return {
+    ...n,
+    titulo: `${Esp}: ${corto(p.comprador, 70)} – ${corto(p.titulo, 90)}`,
+    resumen: `${p.modalidad} ${numero} en COMPR.AR: "${corto(p.titulo, 220)}".${cuando ? ' Apertura de ofertas: ' + cuando + '.' : ''} Detectada automáticamente; los renglones están en el pliego.`,
+    accion: `Buscar el proceso ${numero} en COMPR.AR, revisar el pliego y ofertar antes de la apertura.`,
+    licitaciones: [{ numero, objeto: corto(p.titulo, 220), rubro: n.rubro, ...(dia ? { apertura: p.fechaCierre.slice(0, 10), hora, lugar: 'COMPR.AR' } : {}), trad: { en: { objeto: corto(p.titulo, 220) } } }],
+    fuente: { nombre: `COMPR.AR – proceso ${numero}`, url: p.url },
+    trad: {
+      en: {
+        titulo: `${EspEn}: ${corto(p.comprador, 70)} – ${corto(p.titulo, 90)}`,
+        resumen: `${numero} on COMPR.AR: "${corto(p.titulo, 220)}".${dia ? ' Bid opening: ' + dia + ' ' + hora + '.' : ''} Detected automatically; items are listed in the tender documents.`,
+        accion: `Look up process ${numero} on COMPR.AR, review the documents and bid before the opening.`,
       },
     },
   };
@@ -184,7 +211,8 @@ for (const [pais, [fNot, fAdj]] of Object.entries(ARCH)) {
     for (const g of porRubro(p)) {
     // En los rubros nuevos solo entran licitaciones abiertas (o ya publicadas, para actualizarlas).
     const abierta = g.renglones.some((r) => (r.cierre || g.fechaCierre || '').slice(0, 10) >= hoy);
-    if (g.rubro !== 'cardiovascular' && !abierta && !not.noticias.some((x) => x.id === g.idNoticia)) continue;
+    // De la plataforma española entran solo abiertas: publica miles de compras chicas ya cerradas.
+    if ((g.rubro !== 'cardiovascular' || ['PLACSP', 'COMPR.AR'].includes(g.fuentes.join())) && !abierta && !not.noticias.some((x) => x.id === g.idNoticia)) continue;
     const n = noticiaDe(g);
     const i = not.noticias.findIndex((x) => x.id === n.id);
     if (i >= 0) {
@@ -194,7 +222,7 @@ for (const [pais, [fNot, fAdj]] of Object.entries(ARCH)) {
       }
     } else {
       // Duplicado con algo cargado a mano por la tarea diaria: se reconoce por el número TED / PNCP.
-      const numeros = p.claves.map((c) => c.split(':').slice(1).join(':')).filter((c) => c.length > 6 && !c.includes('-0000-'));
+      const numeros = p.claves.map((c) => c.replace(/^exp:\w\w:/, 'exp:').split(':').slice(1).join(':')).filter((c) => c.length > 6 && !c.includes('-0000-'));
       if (!numeros.some((c) => textoNot.includes(c))) {
         not.noticias.push(n);
         nuevas++;

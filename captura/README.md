@@ -40,3 +40,8 @@ node captura/run.mjs --dias 2            # todo
 node captura/run.mjs --solo ted --dias 15
 node captura/run.mjs --solo pncp --dias 1 --sin-seguimiento
 ```
+
+## Fuentes agregadas el 22/12/2026
+
+- `fuentes/placsp.mjs`: España, feed de datos abiertos de la Plataforma de Contratación. Lee desde la última entrada procesada (`estado.placsp.hasta`).
+- `fuentes/comprar.mjs`: Argentina, lista "apertura próxima" de COMPR.AR.

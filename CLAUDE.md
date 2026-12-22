@@ -8,7 +8,8 @@ Leelos con `grep -n` / `sed -n 'A,Bp'` buscando el país o el tema; nunca con Re
 ## Lo que ya hace solo la captura automática (no lo busques a mano)
 GitHub Actions corre `captura/run.mjs` y `captura/publicar.mjs` todos los días a las 4:40 (Argentina):
 - TED (Italia y España) y PNCP (Brasil): licitaciones cardiovasculares, de diabetes, cirugía general e imágenes con renglones separados, etapas, anexos, adjudicaciones de PNCP con precio por ítem.
-- Las publica en noticias-br/it/es.json y adjudicaciones-br.json con `"automatica": true`.
+- - España: datos abiertos de la Plataforma de Contratación (PLACSP, puede venir con días de atraso; solo licitaciones abiertas). Argentina: COMPR.AR (nombre del proceso, sin renglones): no busques a mano en COMPR.AR; sí en PBAC, BAC, PAMI, provincias y hospitales.
+Las publica en noticias.json (AR, desde COMPR.AR), noticias-br/it/es.json y adjudicaciones-br.json con `"automatica": true`.
 La web pública radarsalud.app (páginas por país/especialidad/noticia) se regenera y publica sola con `.github/workflows/web.yml` cada vez que cambian los noticias*.json: no la armes a mano.
 Vos solo mirás `captura/datos/estado.json` (última corrida y errores) y la contás en el mensaje final. No edites noticias con `"automatica": true` (se regeneran). Las "Próximas compras" (predicciones-*.json) las arma `captura/predicciones.mjs` con las adjudicaciones: cargá bien `vence` en cada adjudicación y no edites esos archivos a mano. No busques en TED ni en PNCP.
 
