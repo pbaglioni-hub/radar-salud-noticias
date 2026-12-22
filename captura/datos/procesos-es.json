@@ -1588,22 +1588,24 @@
    "id": "es-ted-c005fe92-17d1-4ba9-97e9-3de27ce4763d",
    "pais": "es",
    "fuentes": [
-    "TED"
+    "TED",
+    "PLACSP"
    ],
    "claves": [
     "ted:865965-2026",
     "tedproc:c005fe92-17d1-4ba9-97e9-3de27ce4763d",
-    "exp:es:HLRD PA 2026.03"
+    "exp:es:HLRD PA 2026.03",
+    "placsp:20078089"
    ],
    "titulo": "Adquisición de una unidad portátil de resonancia magnética para el Hospital Comarcal de Laredo.",
    "comprador": "Servicio Cántabro de Salud",
    "lugar": "Santander",
-   "modalidad": "can-standard",
+   "modalidad": "RES",
    "fechaPublicacion": "2026-12-14",
-   "fechaCierre": null,
-   "montoEstimado": null,
+   "fechaCierre": "2026-09-04T19:00",
+   "montoEstimado": 1700000,
    "moneda": "EUR",
-   "url": "https://ted.europa.eu/es/notice/-/detail/865965-2026",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=IaSWbrAOd%2FBPpzdqOdhuWg%3D%3D",
    "renglonesTotal": 1,
    "renglones": [
     {
@@ -1614,6 +1616,15 @@
      "cpv": "33111610",
      "valorTotalEstimado": null,
      "cierre": null
+    },
+    {
+     "numero": "Lote 1",
+     "descripcion": "Adquisición de una unidad portátil de resonancia magnética para el Hospital Comarcal de Laredo.",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33111610",
+     "valorTotalEstimado": 1700000,
+     "cierre": "2026-09-04"
     }
    ],
    "anexos": [
@@ -1633,6 +1644,11 @@
      "fecha": "2026-12-22",
      "etapa": "adjudicacion",
      "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-22",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en PLACSP: MEDALTE GLOBE, S.L."
     }
    ],
    "detectado": "2026-12-22",
@@ -1642,22 +1658,24 @@
    "id": "es-ted-0cef8af7-5919-4551-ae32-bbcf03d1b0c2",
    "pais": "es",
    "fuentes": [
-    "TED"
+    "TED",
+    "PLACSP"
    ],
    "claves": [
     "ted:866654-2026",
     "tedproc:0cef8af7-5919-4551-ae32-bbcf03d1b0c2",
-    "exp:es:SAS_CAL_2027_11"
+    "exp:es:SAS_CAL_2027_11",
+    "placsp:20329016"
    ],
    "titulo": "Suministro de contrastes radiológicos para el Hospital Ernest Lluch Martín de Calatayud.",
    "comprador": "Gerencia Sector Sanitario de Calatayud",
    "lugar": "Calatayud",
-   "modalidad": "can-standard",
+   "modalidad": "RES",
    "fechaPublicacion": "2026-12-14",
-   "fechaCierre": null,
-   "montoEstimado": null,
+   "fechaCierre": "2026-09-21T14:00",
+   "montoEstimado": 317884,
    "moneda": "EUR",
-   "url": "https://ted.europa.eu/es/notice/-/detail/866654-2026",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=j2xcoKdbESyIzo3LHNPGcQ%3D%3D",
    "renglonesTotal": 1,
    "renglones": [
     {
@@ -1668,6 +1686,15 @@
      "cpv": "33696800",
      "valorTotalEstimado": null,
      "cierre": null
+    },
+    {
+     "numero": "Lote 1",
+     "descripcion": "Suministro de contrastes radiológicos para el Hospital Ernest Lluch Martín de Calatayud.",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33696800",
+     "valorTotalEstimado": 317884,
+     "cierre": "2026-09-21"
     }
    ],
    "anexos": [
@@ -1687,6 +1714,11 @@
      "fecha": "2026-12-22",
      "etapa": "adjudicacion",
      "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-22",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en PLACSP: LABORATORIOS FARMACEUTICOS ROVI, S.A."
     }
    ],
    "detectado": "2026-12-22",
@@ -1925,22 +1957,24 @@
    "id": "es-ted-b896a067-8174-4d73-863f-c43255eebe80",
    "pais": "es",
    "fuentes": [
-    "TED"
+    "TED",
+    "PLACSP"
    ],
    "claves": [
     "ted:878646-2026",
     "tedproc:b896a067-8174-4d73-863f-c43255eebe80",
-    "exp:es:CS/01/1126079460/26/PNSP"
+    "exp:es:CS/01/1126079460/26/PNSP",
+    "placsp:21111469"
    ],
    "titulo": "Suministro y puesta en marcha de una actualización upgrade consistente en la instalación de resonancia magnética para el servicio de radiología del hospital universitario de Badajoz al Área de Salud de Badajoz",
    "comprador": "Gerencia del Área de Salud de Badajoz",
    "lugar": "Badajoz",
-   "modalidad": "can-standard",
+   "modalidad": "ADJ",
    "fechaPublicacion": "2026-12-17",
-   "fechaCierre": null,
-   "montoEstimado": null,
+   "fechaCierre": "2026-12-14T23:59",
+   "montoEstimado": 595000,
    "moneda": "EUR",
-   "url": "https://ted.europa.eu/es/notice/-/detail/878646-2026",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=AxBWL7JWTMPs%2BnLj3vAg5A%3D%3D",
    "renglonesTotal": 1,
    "renglones": [
     {
@@ -1951,6 +1985,15 @@
      "cpv": "33111610",
      "valorTotalEstimado": null,
      "cierre": null
+    },
+    {
+     "numero": "Lote 1",
+     "descripcion": "Suministro y puesta en marcha de una actualización upgrade consistente en la instalación de resonancia magnética para el servicio de radiología del hospital universitario de Badajoz al Área de Salud de Badajoz",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33111610",
+     "valorTotalEstimado": 595000,
+     "cierre": "2026-12-14"
     }
    ],
    "anexos": [
@@ -1970,6 +2013,11 @@
      "fecha": "2026-12-22",
      "etapa": "adjudicacion",
      "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-22",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en PLACSP: GENERAL ELECTRIC HEALTHCARE ESPAÑA, S.A.U"
     }
    ],
    "detectado": "2026-12-22",
@@ -2300,6 +2348,731 @@
     {
      "fecha": "2026-12-22",
      "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-22",
+   "actualizado": "2026-12-22"
+  },
+  {
+   "id": "es-placsp-20139883",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:20139883",
+    "exp:es:SUM/2026/0000112805"
+   ],
+   "titulo": "El objeto del presente expediente es la contratación de un Suministro con instalación y mantenimiento durante el período de garantía de varios sistemas de ultrasonidos, con destino el Hospital Universitario de Gran Canaria Dr. Negrín.",
+   "comprador": "Dirección Gerencia Hospital Universitario de Gran Canaria Doctor Negrín",
+   "lugar": "Las Palmas de Gran Canaria",
+   "modalidad": "ADJ",
+   "fechaPublicacion": "2026-07-27",
+   "fechaCierre": "2026-09-09T23:59",
+   "montoEstimado": 218478.29,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=aGOSTWtgLqo4NavIWzMcHA%3D%3D",
+   "renglonesTotal": 3,
+   "renglones": [
+    {
+     "numero": "Lote 3",
+     "descripcion": "3 sistemas de ultrasonidos aplicaciones mamografia",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33100000",
+     "valorTotalEstimado": 92560,
+     "cierre": "2026-09-09"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "SAKURA PRODUCTOS HOSPITALARIOS, S.A.",
+    "ACJ, S.A.U.",
+    "CANON MEDICAL SYSTEMS S.A."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: SAKURA PRODUCTOS HOSPITALARIOS, S.A., ACJ, S.A.U., CANON MEDICAL SYSTEMS S.A.",
+   "historial": [
+    {
+     "fecha": "2026-12-22",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-22",
+   "actualizado": "2026-12-22"
+  },
+  {
+   "id": "es-placsp-21111408",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21111408",
+    "exp:es:CB HL AM 2023/120 1P 1 lote 15"
+   ],
+   "titulo": "Contrato basado en el Acuerdo Marco SCS 2023/120, para el suministro de material de suturas mecánicas con destino al Hospital Comarcal de Laredo (Lote 15)",
+   "comprador": "Servicio Cántabro de Salud",
+   "lugar": "Santander",
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-12-10",
+   "fechaCierre": null,
+   "montoEstimado": 5502,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=B9BaisNDyJotm4eBPtV6eQ%3D%3D",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Contrato basado en el Acuerdo Marco SCS 2023/120, para el suministro de material de suturas mecánicas con destino al Hospital Comarcal de Laredo (Lote 15)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33141120",
+     "valorTotalEstimado": 5502,
+     "cierre": null
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "SUMINISTROS CLINICOS SANITARIOS,S.L."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: SUMINISTROS CLINICOS SANITARIOS,S.L.",
+   "historial": [
+    {
+     "fecha": "2026-12-22",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-22",
+   "actualizado": "2026-12-22"
+  },
+  {
+   "id": "es-placsp-21111373",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21111373",
+    "exp:es:CB HL AM 2023/120 1P 1 lote 17"
+   ],
+   "titulo": "Contrato basado en el Acuerdo Marco SCS 2023/120, para el suministro de material de suturas mecánicas con destino al Hospital Comarcal de Laredo (Lote 17)",
+   "comprador": "Servicio Cántabro de Salud",
+   "lugar": "Santander",
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-12-10",
+   "fechaCierre": null,
+   "montoEstimado": 483.36,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=f1I7%2Bz2oIWY%2FbjW6njtWLw%3D%3D",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Contrato basado en el Acuerdo Marco SCS 2023/120, para el suministro de material de suturas mecánicas con destino al Hospital Comarcal de Laredo (Lote 17)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33141120",
+     "valorTotalEstimado": 483.36,
+     "cierre": null
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "Medicina Analitica Consumibles MAC, S.A."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: Medicina Analitica Consumibles MAC, S.A.",
+   "historial": [
+    {
+     "fecha": "2026-12-22",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-22",
+   "actualizado": "2026-12-22"
+  },
+  {
+   "id": "es-placsp-18376735",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:18376735",
+    "exp:es:SAS_CGIPC-2026-50004"
+   ],
+   "titulo": "Suministro de apósitos quirúrgicos y hemostáticos, gasas y esparadrapos.",
+   "comprador": "Centro de Gestion Integrada y Proyectos Corporativos",
+   "lugar": "Zaragoza",
+   "modalidad": "EV",
+   "fechaPublicacion": "2025-11-12",
+   "fechaCierre": "2026-06-08T14:00",
+   "montoEstimado": 9865384.94,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=kjeMFbizP2nzAq95uGTrDQ%3D%3D",
+   "renglonesTotal": 36,
+   "renglones": [
+    {
+     "numero": "Lote 19",
+     "descripcion": "19. Lanceta absorbente quirúrgica",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cpv": "33141000",
+     "valorTotalEstimado": 36511.37,
+     "cierre": "2026-06-08"
+    },
+    {
+     "numero": "Lote 24",
+     "descripcion": "24. Tiras adhesivas para suturas",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33141000",
+     "valorTotalEstimado": 47436.7,
+     "cierre": "2026-06-08"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-22",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-22",
+   "actualizado": "2026-12-22"
+  },
+  {
+   "id": "es-placsp-21111299",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21111299",
+    "exp:es:2040002848"
+   ],
+   "titulo": "Suministro de un ecógrafo de uso necesidades especiales: Obstetricia, Tipo 4B lote 6, basado en el Acuerdo Marco 2024/006",
+   "comprador": "Gerencia de Atención Especializada Hospital Clínico Univ. de Valladolid",
+   "lugar": "Valladolid",
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-12-11",
+   "fechaCierre": null,
+   "montoEstimado": 48555,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=pTBCqH1wqk9rhBlEHQFSKA%3D%3D",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Suministro de un ecógrafo de uso necesidades especiales: Obstetricia, Tipo 4B lote 6, basado en el Acuerdo Marco 2024/006",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33112000",
+     "valorTotalEstimado": 48555,
+     "cierre": null
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "GENERAL ELECTRIC HEALTHCARE ESPAÑA SAU"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: GENERAL ELECTRIC HEALTHCARE ESPAÑA SAU",
+   "historial": [
+    {
+     "fecha": "2026-12-22",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-22",
+   "actualizado": "2026-12-22"
+  },
+  {
+   "id": "es-placsp-20611362",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:20611362",
+    "exp:es:64/2026"
+   ],
+   "titulo": "Suministro, instalación y mantenimiento de equipos varios para la unidad quirúrgica del INSTITUTO DE TRAUMATOLOGÍA DE UNIÓN DE MUTUAS, M.C.S.S. Nº 267 (ITUM)",
+   "comprador": "Dirección Gerencia de Unión de Mutuas, Mutua Colaboradora con la Seguridad Social Nº 267",
+   "lugar": "Castellón",
+   "modalidad": "ADJ",
+   "fechaPublicacion": "2026-10-02",
+   "fechaCierre": "2026-10-21T23:59",
+   "montoEstimado": 123762,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=GcVCEdQZs7Kqb7rCcv76BA%3D%3D",
+   "renglonesTotal": 6,
+   "renglones": [
+    {
+     "numero": "Lote 3",
+     "descripcion": "Ecógrafo",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33100000",
+     "valorTotalEstimado": 36950,
+     "cierre": "2026-10-21"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "QUERMED S.A.",
+    "ELECTROMEDICAL, S.L.",
+    "DRÄGER HISPANIA , S.A.",
+    "STRYKER IBERIA,SL",
+    "SUMEDEX S.A"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: QUERMED S.A., ELECTROMEDICAL, S.L., DRÄGER HISPANIA , S.A., STRYKER IBERIA,SL, SUMEDEX S.A",
+   "historial": [
+    {
+     "fecha": "2026-12-22",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-22",
+   "actualizado": "2026-12-22"
+  },
+  {
+   "id": "es-placsp-18074262",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:18074262",
+    "exp:es:2025000517"
+   ],
+   "titulo": "CCompras_Sistema Dinámico de Adquisición para la contratación del suministro de material desechable sanitario de enfermería para el Servicio de Salud del Principado de Asturias",
+   "comprador": "Servicio de Salud - Servicios Centrales",
+   "lugar": "Oviedo",
+   "modalidad": "EV",
+   "fechaPublicacion": "2025-09-30",
+   "fechaCierre": "2027-09-29T23:59",
+   "montoEstimado": 7505996.2,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=j%2Bk6VT60UKiTylGzYmBF9Q%3D%3D",
+   "renglonesTotal": 14,
+   "renglones": [
+    {
+     "numero": "Lote 14",
+     "descripcion": "Material de punción para diabetes",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cpv": "33140000",
+     "valorTotalEstimado": 76827.7,
+     "cierre": "2027-09-29"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-22",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-22",
+   "actualizado": "2026-12-22"
+  },
+  {
+   "id": "es-placsp-18507589",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:18507589",
+    "exp:es:AM PA HUMV 2025/0/0038"
+   ],
+   "titulo": "Acuerdo Marco para el suministro de material para el Servicio de Cirugía Cardiovascular del Hospital Universitario \"Marqués de Valdecilla\".",
+   "comprador": "Servicio Cántabro de Salud",
+   "lugar": "Santander",
+   "modalidad": "EV",
+   "fechaPublicacion": "2025-12-02",
+   "fechaCierre": "2026-02-23T19:00",
+   "montoEstimado": 7568024.5,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=LiI6vXAtZAyTylGzYmBF9Q%3D%3D",
+   "renglonesTotal": 25,
+   "renglones": [
+    {
+     "numero": "Lote 10",
+     "descripcion": "LOTE 10: Placas para fijación y organización de suturas.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33140000",
+     "valorTotalEstimado": 35625,
+     "cierre": "2026-02-23"
+    },
+    {
+     "numero": "Lote 14",
+     "descripcion": "LOTE 14: Stents recubiertos balón expandibles con marcas radiopacas.",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": "33140000",
+     "valorTotalEstimado": 39000,
+     "cierre": "2026-02-23"
+    },
+    {
+     "numero": "Lote 16",
+     "descripcion": "LOTE 16: Balón para angioplastia de ultra alta presión.",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33140000",
+     "valorTotalEstimado": 12000,
+     "cierre": "2026-02-23"
+    },
+    {
+     "numero": "Lote 19",
+     "descripcion": "LOTE 19: Stents autoexpandibles sin fármaco de guia 0,35.",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": "33140000",
+     "valorTotalEstimado": 54000,
+     "cierre": "2026-02-23"
+    },
+    {
+     "numero": "Lote 20",
+     "descripcion": "LOTE 20: Balones liberadores de sirolimus.",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33140000",
+     "valorTotalEstimado": 36200,
+     "cierre": "2026-02-23"
+    },
+    {
+     "numero": "Lote 21",
+     "descripcion": "LOTE 21: Stent periférico autoexpandible de nitinol con linea central tridimensional.",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": "33140000",
+     "valorTotalEstimado": 79200,
+     "cierre": "2026-02-23"
+    },
+    {
+     "numero": "Lote 22",
+     "descripcion": "LOTE 22: Sistema desechable ecmo con membrana de difusión. centrífuga y set de tubos biocompatible.",
+     "especialidad": "soporte",
+     "rubro": "cardiovascular",
+     "cpv": "33140000",
+     "valorTotalEstimado": 711298.5,
+     "cierre": "2026-02-23"
+    },
+    {
+     "numero": "Lote 24",
+     "descripcion": "LOTE 24: Endoprótesis abdominal infrarenal.",
+     "especialidad": "endoprotesis",
+     "rubro": "cardiovascular",
+     "cpv": "33140000",
+     "valorTotalEstimado": 181500,
+     "cierre": "2026-02-23"
+    },
+    {
+     "numero": "Lote 4",
+     "descripcion": "LOTE 4: Sistema de asistencia ventricular con kit de oxigenación por membrana para adultos",
+     "especialidad": "soporte",
+     "rubro": "cardiovascular",
+     "cpv": "33140000",
+     "valorTotalEstimado": 114160,
+     "cierre": "2026-02-23"
+    },
+    {
+     "numero": "Lote 5",
+     "descripcion": "LOTE 5: Sistema de control de calidad intraoperatorio por imagen ecográfica, medición de flujo en tiempo de tránsito y otros parámetros específicos.",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33140000",
+     "valorTotalEstimado": 284000,
+     "cierre": "2026-02-23"
+    },
+    {
+     "numero": "Lote 6",
+     "descripcion": "LOTE 6: Asistencia ventricular izquierda percutánea de media y corta duración.",
+     "especialidad": "soporte",
+     "rubro": "cardiovascular",
+     "cpv": "33140000",
+     "valorTotalEstimado": 1446600,
+     "cierre": "2026-02-23"
+    },
+    {
+     "numero": "Lote 7",
+     "descripcion": "LOTE 7: Clip cierre permanente orejuela izquierda.",
+     "especialidad": "oclusor",
+     "rubro": "cardiovascular",
+     "cpv": "33140000",
+     "valorTotalEstimado": 169500,
+     "cierre": "2026-02-23"
+    },
+    {
+     "numero": "Lote 9",
+     "descripcion": "LOTE 9: Cánula para asistencia ventricular de doble luz para asistencia derecha",
+     "especialidad": "soporte",
+     "rubro": "cardiovascular",
+     "cpv": "33140000",
+     "valorTotalEstimado": 168000,
+     "cierre": "2026-02-23"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-22",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-22",
+   "actualizado": "2026-12-22"
+  },
+  {
+   "id": "es-placsp-21111208",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21111208",
+    "exp:es:BAM2334/2026 LOTE4"
+   ],
+   "titulo": "Contrato basado nº2334/006 para el suministro de un ecógrafo para el Departamento de Salud de Elche mediante contrato basado del AM2024/006 para el suministro respetuoso con el medio ambiente de equipos de ecografía para varias comunidades autónomas, Centros del INGESA y organismos de la administración del estado LOTE4.",
+   "comprador": "Departamento de Salud de Elche. Dirección Económica-Gerencia",
+   "lugar": "Elche",
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-12-10",
+   "fechaCierre": "2026-11-18T23:59",
+   "montoEstimado": 25765.48,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=AL24Lo82uBQ3vLk2DU2Ddg%3D%3D",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Contrato basado nº2334/006 para el suministro de un ecógrafo para el Departamento de Salud de Elche mediante contrato basado del AM2024/006 para el suministro respetuoso con el medio ambiente de equipos de ecografía para varias comunidades autónomas, Centros del INGESA y organismos de la administración del estado LOTE4.",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33100000",
+     "valorTotalEstimado": 25765.48,
+     "cierre": "2026-11-18"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "PHILIPS IBÉRICA SAU"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: PHILIPS IBÉRICA SAU",
+   "historial": [
+    {
+     "fecha": "2026-12-22",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-22",
+   "actualizado": "2026-12-22"
+  },
+  {
+   "id": "es-placsp-21111184",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21111184",
+    "exp:es:2040002823"
+   ],
+   "titulo": "Suministro de un ecógrafo de uso ecocardiografía tipo 5 lote 7, basado en el Acuerdo Marco 2024/006 para el servicio de pediatría del Hospital Clínico Universitario de Valladolid.",
+   "comprador": "Gerencia de Atención Especializada Hospital Clínico Univ. de Valladolid",
+   "lugar": "Valladolid",
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-12-11",
+   "fechaCierre": null,
+   "montoEstimado": 91235,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=d3p%2BDJw8hQNq1DdmE7eaXg%3D%3D",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Suministro de un ecógrafo de uso ecocardiografía tipo 5 lote 7, basado en el Acuerdo Marco 2024/006 para el servicio de pediatría del Hospital Clínico Universitario de Valladolid.",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33112000",
+     "valorTotalEstimado": 91235,
+     "cierre": null
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "GENERAL ELECTRIC HEALTHCARE ESPAÑA SAU"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: GENERAL ELECTRIC HEALTHCARE ESPAÑA SAU",
+   "historial": [
+    {
+     "fecha": "2026-12-22",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-22",
+   "actualizado": "2026-12-22"
+  },
+  {
+   "id": "es-placsp-21111064",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21111064",
+    "exp:es:BAM2335/2026 AM2024/006"
+   ],
+   "titulo": "Contrato basado nº2335/2026 AM 2024/006 para el suministro de un ecógrafo ultra portátil para el Departamento de Salud de Elche mediante contrato basado del AM 2024/006 para el suministro respetuoso con el medio ambiente, de equipos de ecografía para varias comunidades autónomas, centros del INGESA y organismos de la administración del estado LOTE1.",
+   "comprador": "Departamento de Salud de Elche. Dirección Económica-Gerencia",
+   "lugar": "Elche",
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-12-11",
+   "fechaCierre": "2026-11-18T23:59",
+   "montoEstimado": 9100,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0Ffgc3DWO72S81gZFETWmA%3D%3D",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Contrato basado nº2335/2026 AM 2024/006 para el suministro de un ecógrafo ultra portátil para el Departamento de Salud de Elche mediante contrato basado del AM 2024/006 para el suministro respetuoso con el medio ambiente, de equipos de ecografía para varias comunidades autónomas, centros del INGESA y organismos de la administración del estado LOTE1.",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33100000",
+     "valorTotalEstimado": 9100,
+     "cierre": "2026-11-18"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "PHILIPS IBÉRICA SAU"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: PHILIPS IBÉRICA SAU",
+   "historial": [
+    {
+     "fecha": "2026-12-22",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-22",
+   "actualizado": "2026-12-22"
+  },
+  {
+   "id": "es-placsp-21111033",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21111033",
+    "exp:es:AMARCO/2026/HGUV0/2331/BAS"
+   ],
+   "titulo": "Suministro respetuoso con el medioambiente, instalación y puesta en marcha de un ecógrafo para las CCEE de Ginecología y Obstetricia",
+   "comprador": "Consorcio Hospital General Universitario de Valencia",
+   "lugar": "Valencia",
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-12-14",
+   "fechaCierre": "2026-11-27T23:59",
+   "montoEstimado": 68333,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=rdM2ySooJfyFQ%2FlhRK79lA%3D%3D",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Suministro respetuoso con el medioambiente, instalación y puesta en marcha de un ecógrafo para las CCEE de Ginecología y Obstetricia",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "31000000",
+     "valorTotalEstimado": 68333,
+     "cierre": "2026-11-27"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "GENERAL ELECTRIC HEALTHCARE ESPAÑA SAU"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: GENERAL ELECTRIC HEALTHCARE ESPAÑA SAU",
+   "historial": [
+    {
+     "fecha": "2026-12-22",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-22",
+   "actualizado": "2026-12-22"
+  },
+  {
+   "id": "es-placsp-21097777",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21097777",
+    "exp:es:2026/040228"
+   ],
+   "titulo": "P.D.A.M. 2023/149 AMAT. acuerdo marco para el suministro respetuoso con el medio ambiente, de equipos de radiología para varias comunidades autónomas, centros de ingesa, y organismos de la administración del estado. adquisición de 2 equipos portátiles de radiología digital con dos detectores (lote 2) para la gerencia de atención integrada de albacete, centro dependiente del servicio de salud de ca",
+   "comprador": "Gerencia de Atención Integrada de Albacete",
+   "lugar": "Albacete",
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-12-11",
+   "fechaCierre": "2026-10-18T14:00",
+   "montoEstimado": 174000,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=q%2B6lPuhPyqx9PLkba5eRog%3D%3D",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "P.D.A.M. 2023/149 AMAT. acuerdo marco para el suministro respetuoso con el medio ambiente, de equipos de radiología para varias comunidades autónomas, centros de ingesa, y organismos de la administración del estado. adquisición de 2 equipos portátiles de radiología digital con dos detectores (lote 2) para la gerencia de atención integrada de albacete, centro dependiente del servicio de salud de ca",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33100000",
+     "valorTotalEstimado": 174000,
+     "cierre": "2026-10-18"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "SAKURA PRODUCTOS HOSPITALARIOS, S.A."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: SAKURA PRODUCTOS HOSPITALARIOS, S.A.",
+   "historial": [
+    {
+     "fecha": "2026-12-22",
+     "etapa": "adjudicacion",
      "detalle": "Detectado"
     }
    ],
