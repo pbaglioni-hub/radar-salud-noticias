@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21",
+ "actualizado": "2026-12-22",
  "noticias": [
   {
    "id": "mx-imss-hemodinamia-2027-2031-cuestionamientos-dic2026",
@@ -2363,6 +2363,63 @@
      "titulo": "IMSS Oaxaca tenders integral hemodynamics and interventional radiology service for 2027",
      "resumen": "IMSS OOAD Oaxaca published the summary of call 24/2026 on CompraMX on December 17, 2026, including national electronic public tender LA-50-GYR-050GYR013-N-40-2027: integral medical service for hemodynamics and interventional radiology (SMI for HERI) for fiscal year 2027. The clarification meeting is December 22 and bids are submitted and opened on December 29, 2026 (09:00); the award is expected January 5, 2027 (13:30). The same call includes three other non-cardiovascular tenders (osteosynthesis, medical equipment parts, and forklift maintenance).",
      "accion": "Hemodynamics and interventional radiology suppliers: download the terms on CompraMX, attend the December 22 clarification meeting, and submit bids on December 29, 2026."
+    }
+   }
+  },
+  {
+   "id": "mx-imss-cpap-bpap-ventilacion-domiciliaria-2027",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "dispositivos",
+   "fecha": "2026-12-15",
+   "ambito": "Federal",
+   "organismo": "IMSS — Coordinación Técnica de Adquisición de Bienes de Inversión y Activos",
+   "titulo": "IMSS licita servicios domiciliarios de ventilación mecánica y CPAP/BPAP para 2027: apertura el 28 de diciembre",
+   "resumen": "El IMSS publicó el 15 de diciembre de 2026 en Compras MX tres licitaciones públicas nacionales electrónicas para 2027: LA-50-GYR-050GYR019-N-457-2026, servicio domiciliario de ventilación mecánica para derechohabientes, y LA-50-GYR-050GYR019-N-458-2026, servicio domiciliario de CPAP/BPAP para apnea obstructiva del sueño y otros trastornos respiratorios del sueño en los Órganos de Operación Administrativa Desconcentrada; además LA-50-GYR-050GYR019-N-456-2026 (agua purificada para edificios centrales, sin relación sanitaria). La junta de aclaraciones fue el 18 de diciembre y la presentación y apertura de proposiciones es el 28 de diciembre de 2026 (09:30 y 11:30 horas). Los plazos se redujeron por acuerdo del 8 y 9 de diciembre al amparo del artículo 42 de la LAASSP.",
+   "accion": "Proveedores de equipos de ventilación mecánica domiciliaria y de CPAP/BPAP deben descargar bases en Compras MX y presentar oferta el 28/12.",
+   "fuente": {
+    "nombre": "Diario Oficial de la Federación (SIDOF)",
+    "url": "https://sidof.segob.gob.mx/notas/docFuente/5808052"
+   },
+   "etapa": "nueva",
+   "claves": [
+    "LA-50-GYR-050GYR019-N-457-2026",
+    "LA-50-GYR-050GYR019-N-458-2026"
+   ],
+   "renglones_total": 2,
+   "licitaciones": [
+    {
+     "numero": "LA-50-GYR-050GYR019-N-457-2026",
+     "objeto": "Servicio domiciliario de ventilación mecánica para derechohabientes del IMSS",
+     "apertura": "2026-12-28",
+     "hora": "09:30",
+     "lugar": "Compras MX — Ciudad de México",
+     "rubro": "dispositivos",
+     "trad": {
+      "en": {
+       "objeto": "Home mechanical ventilation service for IMSS beneficiaries"
+      }
+     }
+    },
+    {
+     "numero": "LA-50-GYR-050GYR019-N-458-2026",
+     "objeto": "Servicio domiciliario de CPAP/BPAP para apnea obstructiva del sueño y otros trastornos respiratorios del sueño",
+     "apertura": "2026-12-28",
+     "hora": "11:30",
+     "lugar": "Compras MX — Ciudad de México",
+     "rubro": "dispositivos",
+     "trad": {
+      "en": {
+       "objeto": "Home CPAP/BPAP service for obstructive sleep apnea and other sleep-related breathing disorders"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "IMSS tenders home mechanical-ventilation and CPAP/BPAP services for 2027: bid opening December 28",
+     "resumen": "On December 15, 2026, IMSS published on Compras MX three national electronic public tenders for 2027: LA-50-GYR-050GYR019-N-457-2026, a home mechanical ventilation service for beneficiaries, and LA-50-GYR-050GYR019-N-458-2026, a home CPAP/BPAP service for obstructive sleep apnea and other sleep-related breathing disorders at its decentralized operating bodies; a third tender, LA-50-GYR-050GYR019-N-456-2026, covers purified water for central buildings and has no health relevance. The clarification meeting was December 18 and bids are submitted and opened on December 28, 2026 (09:30 and 11:30). Deadlines were shortened under an agreement of December 8-9 citing article 42 of the LAASSP procurement law.",
+     "accion": "Suppliers of home mechanical-ventilation and CPAP/BPAP equipment should download the terms on Compras MX and bid by December 28."
     }
    }
   }

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21",
+ "actualizado": "2026-12-22",
  "noticias": [
   {
    "id": "ar-hospitales-equipamiento-medico-cierres-dic2026-ene2027",
@@ -5014,6 +5014,29 @@
      "titulo": "UNDP tenders minor medical equipment for Buenos Aires Province",
      "resumen": "On December 11, 2026, UNDP published International Public Tender No. 03/2026, 'Acquisition of Minor Medical Equipment', under project PNUD/ARG/23/002 to improve the integrated health system of Buenos Aires Province. Tender documents have been available since December 14 on the UNDP Argentina procurement page; bids are due by 10:00 on January 20, 2027, with the opening (streamed via Google Meet) at 11:00 the same day, at the Buenos Aires provincial Ministry of Health in La Plata.",
      "accion": "Minor medical equipment suppliers should request tender LPI 03/2026 documents from contratacionesucp@gmail.com before January 20, 2027."
+    }
+   }
+  },
+  {
+   "id": "ar-camara-federal-resistencia-pami-cobertura-insuficiencia-cardiaca-chagas",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "cardiovascular",
+   "fecha": "2026-12-20",
+   "ambito": "Chaco (fuero federal)",
+   "organismo": "Cámara Federal de Apelaciones de Resistencia",
+   "titulo": "La Justicia federal de Resistencia confirma una cautelar y obliga a PAMI a cubrir al 100% la medicación de un afiliado con insuficiencia cardíaca chagásica",
+   "resumen": "La Cámara Federal de Resistencia (jueces García, Ise y Alcalá) rechazó la apelación de PAMI y confirmó una medida cautelar que ordena cubrir al 100% y sin trabas administrativas la medicación de un afiliado con insuficiencia cardíaca de etiología chagásica (fracción de eyección del 50%, con dos internaciones por descompensación en agosto y septiembre de 2026). PAMI había alegado que el afiliado no figuraba en su padrón de diabéticos (\"dispensa restringida\"); el tribunal respondió que esa falta administrativa no alcanza para negar la cobertura de una patología cardíaca no controvertida, y que las exigencias internas de la obra social no pueden prevalecer sobre el bloque normativo de jerarquía constitucional en salud.",
+   "accion": "Afiliados de PAMI con insuficiencia cardíaca a quienes se les niegue cobertura por no figurar en un padrón administrativo pueden citar este antecedente judicial (expte. \"B., O. R. c/ PAMI s/ INC apelación\") para reclamar la cobertura al 100%.",
+   "fuente": {
+    "nombre": "Diario Judicial",
+    "url": "https://www.diariojudicial.com/news-104988-el-tramite-que-le-faltaba-al-corazon"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Federal appeals court in Resistencia upholds injunction forcing PAMI to fully cover a member's Chagas-related heart failure treatment",
+     "resumen": "The Federal Court of Appeals of Resistencia rejected PAMI's appeal and upheld an injunction ordering 100% coverage, with no administrative hurdles, of medication for a member with Chagas-related heart failure (ejection fraction 50%, two hospitalizations for decompensation in August and September 2026). PAMI had argued the member was not listed in its diabetics registry (\"restricted dispensing\"); the court replied that this administrative gap does not justify denying coverage for an uncontested cardiac condition, and that the insurer's internal requirements cannot override constitutionally-ranked health-care rules.",
+     "accion": "PAMI members with heart failure denied coverage for not appearing on an administrative registry can cite this ruling (case \"B., O. R. v. PAMI, appeal\") to claim full coverage."
     }
    }
   }
