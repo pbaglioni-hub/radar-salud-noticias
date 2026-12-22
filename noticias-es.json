@@ -2,6 +2,107 @@
  "actualizado": "2026-12-21",
  "noticias": [
   {
+   "id": "es-ted-76c7f84d-4e84-4ef4-bee9-3cb0cb0c22d3",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "adjudicacion",
+   "fecha": "2026-12-22",
+   "ambito": "Zaragoza",
+   "organismo": "Gerencia Sector Sanitario de Zaragoza 3",
+   "titulo": "Hemodinamia: Gerencia Sector Sanitario de Zaragoza 3 adjudica 1 renglón cardiovascular",
+   "resumen": "Gerencia Sector Sanitario de Zaragoza 3 publicó \"Catéteres con balón para Hemodinámica\" (1 renglón). Productos: hemodinamia. Adjudicatarios: Abbott Medical España, S.A., B.BRAUN SURGICAL, SA, BIOGEN DIAGNÓSTICA, S.L., BOSTON SCIENTIFIC IBÉRICA, S.A., Biosensors Iberia, S.L, CARDIVA 2, S.L., DUMAN MEDICAL S.L.U., Medtronic Iberica. Detectado automáticamente en TED.",
+   "accion": "Revisar los renglones y los anexos del proceso.",
+   "licitaciones": [
+    {
+     "numero": "Lote  (TED 890426-2026)",
+     "objeto": "Catéteres con balón para Hemodinámica",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Catéteres con balón para Hemodinámica"
+      }
+     }
+    }
+   ],
+   "renglones_total": 1,
+   "claves": [
+    "ted:890426-2026",
+    "tedproc:76c7f84d-4e84-4ef4-bee9-3cb0cb0c22d3",
+    "exp:es:SAS_Z3_2027_PA_021"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 890426-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/890426-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 890426-2026",
+    "url": "https://ted.europa.eu/es/notice/-/detail/890426-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Cath lab supplies: Gerencia Sector Sanitario de Zaragoza 3 awards 1 cardiovascular item",
+     "resumen": "Gerencia Sector Sanitario de Zaragoza 3 published \"Catéteres con balón para Hemodinámica\" (1 item). Products: cath lab supplies. Awarded to: Abbott Medical España, S.A., B.BRAUN SURGICAL, SA, BIOGEN DIAGNÓSTICA, S.L., BOSTON SCIENTIFIC IBÉRICA, S.A., Biosensors Iberia, S.L, CARDIVA 2, S.L., DUMAN MEDICAL S.L.U., Medtronic Iberica. Detected automatically on TED.",
+     "accion": "Review the items and attachments of the procedure."
+    }
+   }
+  },
+  {
+   "id": "es-ted-64ed4133-12f6-4de3-89f5-175ada747846",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "adjudicacion",
+   "fecha": "2026-12-22",
+   "ambito": "Madrid",
+   "organismo": "Hospital General Universitario Gregorio Marañón",
+   "titulo": "Cirugía cardiovascular: Hospital General Universitario Gregorio Marañón adjudica 1 renglón cardiovascular por 245.385 €",
+   "resumen": "Hospital General Universitario Gregorio Marañón publicó \"SUMINISTRO, INSTALACIÓN Y PUESTA EN FUNCIONAMIENTO DE UNA PLATAFORMA DE PERFUSIÓN NORMOTÉRMICA PARA DONACIÓN EN ASISTOLIA CONTROLADA Y RECUPERACIÓN REGIONAL NORMOTÉRMICA PARA EL SERVICIO DE CIRUGÍA CARDIACA Y PROGRAMA D…\" (1 renglón). Productos: cirugía cardiovascular. Valor estimado de los renglones cardiovasculares: 245.385 €. Adjudicatarios: Biogen Dianóstica, S.L.. Detectado automáticamente en TED.",
+   "accion": "Revisar los renglones y los anexos del proceso.",
+   "licitaciones": [
+    {
+     "numero": "Lote 1 (TED 892861-2026)",
+     "objeto": "SUMINISTRO, INSTALACIÓN Y PUESTA EN FUNCIONAMIENTO DE UNA PLATAFORMA DE PERFUSIÓN NORMOTÉRMICA PARA DONACIÓN EN ASISTOLIA CONTROLADA Y RECUPERACIÓN REGIONAL NORMOTÉRMICA PARA EL SERVICIO DE CIRUGÍA CARDIACA Y PROGRAMA D…",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "SUMINISTRO, INSTALACIÓN Y PUESTA EN FUNCIONAMIENTO DE UNA PLATAFORMA DE PERFUSIÓN NORMOTÉRMICA PARA DONACIÓN EN ASISTOLIA CONTROLADA Y RECUPERACIÓN REGIONAL NORMOTÉRMICA PARA EL SERVICIO DE CIRUGÍA CARDIACA Y PROGRAMA D…"
+      }
+     },
+     "monto": "245.385 €"
+    }
+   ],
+   "renglones_total": 1,
+   "claves": [
+    "ted:892861-2026",
+    "tedproc:64ed4133-12f6-4de3-89f5-175ada747846",
+    "exp:es:A/SUM-041809/2026"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 892861-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/892861-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 892861-2026",
+    "url": "https://ted.europa.eu/es/notice/-/detail/892861-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Cardiac surgery: Hospital General Universitario Gregorio Marañón awards 1 cardiovascular item worth 245.385 €",
+     "resumen": "Hospital General Universitario Gregorio Marañón published \"SUMINISTRO, INSTALACIÓN Y PUESTA EN FUNCIONAMIENTO DE UNA PLATAFORMA DE PERFUSIÓN NORMOTÉRMICA PARA DONACIÓN EN ASISTOLIA CONTROLADA Y RECUPERACIÓN REGIONAL NORMOTÉRMICA PARA EL SERVICIO DE CIRUGÍA CARDIACA Y PROGRAMA D…\" (1 item). Products: cardiac surgery. Estimated value of the cardiovascular items: 245.385 €. Awarded to: Biogen Dianóstica, S.L.. Detected automatically on TED.",
+     "accion": "Review the items and attachments of the procedure."
+    }
+   }
+  },
+  {
    "id": "es-aemps-informe-anual-vigilancia-ps-2025",
    "nivel": "amarillo",
    "tipo": "otro",
@@ -21,177 +122,6 @@
      "titulo": "AEMPS publishes its first Annual Medical Device Vigilance Report: 30,785 serious incidents in 2025 (+13%)",
      "resumen": "On December 21, 2026 (Note PS 52/2026), Spain's AEMPS published its first Annual Medical Device Vigilance Report. In 2025, 30,785 serious incidents were reported, up 13% on 2024; 993 field safety corrective actions were assessed and 659 alerts were sent to the regions, 44 with a patient safety notice. Non-active implants accounted for 53.9% of incidents, followed by electromedical and mechanical devices (31.9%) and non-implantable devices (9%). Manufacturers filed 98.1% of reports; healthcare professionals 1.6%.",
      "accion": "Implant and medical device manufacturers and distributors: review vigilance and reporting procedures; hospitals: strengthen incident reporting by professionals, currently very low."
-    }
-   }
-  },
-  {
-   "id": "es-getafe-ablacion-single-shot-fa-2026",
-   "nivel": "amarillo",
-   "tipo": "licitacion",
-   "rubro": "cardiovascular",
-   "fecha": "2026-11-30",
-   "ambito": "Comunidad de Madrid",
-   "organismo": "Hospital Universitario de Getafe (SERMAS)",
-   "titulo": "Hospital de Getafe licita equipos de ablación «single shot» para fibrilación auricular: ofertas hasta el 7 de enero",
-   "resumen": "El Hospital Universitario de Getafe (Servicio Madrileño de Salud) licita el expediente A/SUM-045724/2026 para el suministro de equipos de ablación «single shot» para fibrilación auricular, con un presupuesto base de 450.000 €. El plazo de presentación se abrió el 30/11/2026 y cierra el 07/01/2027.",
-   "accion": "Proveedores de ablación de un solo disparo (crioablación con balón, campo pulsado o radiofrecuencia con balón) deben revisar los pliegos en el Portal de Contratación de la Comunidad de Madrid y ofertar antes del 7 de enero.",
-   "fuente": {
-    "nombre": "Infoconcurso (anuncio A/SUM-045724/2026)",
-    "url": "https://www.infoconcurso.com/2026/2425003-suministro-de-equipos-de-ablacion-single-shot-para-fibrilacion-auricular-para-el-hospital-universitario-de-getafe"
-   },
-   "etapa": "nueva",
-   "claves": [
-    "A/SUM-045724/2026"
-   ],
-   "renglones_total": 1,
-   "licitaciones": [
-    {
-     "numero": "A/SUM-045724/2026",
-     "objeto": "Equipos de ablación «single shot» para fibrilación auricular",
-     "rubro": "cardiovascular",
-     "trad": {
-      "en": {
-       "objeto": "Single-shot ablation systems for atrial fibrillation"
-      }
-     },
-     "apertura": "2027-01-07",
-     "monto": "450.000 €",
-     "lugar": "Hospital Universitario de Getafe"
-    }
-   ],
-   "trad": {
-    "en": {
-     "titulo": "Getafe University Hospital tenders single-shot ablation systems for atrial fibrillation: bids due January 7",
-     "resumen": "Getafe University Hospital (Madrid Health Service) is tendering file A/SUM-045724/2026 for single-shot ablation systems for atrial fibrillation, with a base budget of €450,000. The bidding period opened on 11/30/2026 and closes on 01/07/2027.",
-     "accion": "Single-shot ablation suppliers (cryoballoon, pulsed field or balloon RF) should review the documents on the Madrid procurement portal and bid before January 7."
-    }
-   }
-  },
-  {
-   "id": "es-bellvitge-bombas-extracorporeas-2026",
-   "nivel": "amarillo",
-   "tipo": "licitacion",
-   "rubro": "cardiovascular",
-   "fecha": "2026-11-25",
-   "ambito": "Cataluña",
-   "organismo": "Institut Català de la Salut — Hospital Universitari de Bellvitge",
-   "titulo": "Bellvitge licita bombas extracorpóreas para los quirófanos de cirugía cardíaca: ofertas hasta el 28 de diciembre",
-   "resumen": "El Institut Català de la Salut licita el expediente CS/AH02/1101488334/27/MAR para el suministro de bombas extracorpóreas para los quirófanos de cardiología del Hospital Universitari de Bellvitge, con un presupuesto base de 960.000. El plazo de presentación se abrió el 25/11/2026 y cierra el 28/12/2026 a las 13:00.",
-   "accion": "Fabricantes de máquinas de circulación extracorpórea deben ofertar antes del 28/12 a las 13:00 en la plataforma de contratación pública de Cataluña.",
-   "fuente": {
-    "nombre": "Infoconcurso (anuncio CS/AH02/1101488334/27/MAR)",
-    "url": "https://www.infoconcurso.com/2026/2421992-subministrament-de-bombes-extracorpories-pels-quirofans-de-cardiologia-de-l-hospital-universitari-de-bellvitge"
-   },
-   "etapa": "nueva",
-   "claves": [
-    "CS/AH02/1101488334/27/MAR"
-   ],
-   "renglones_total": 1,
-   "licitaciones": [
-    {
-     "numero": "CS/AH02/1101488334/27/MAR",
-     "objeto": "Bombas extracorpóreas para quirófanos de cirugía cardíaca",
-     "rubro": "cardiovascular",
-     "trad": {
-      "en": {
-       "objeto": "Extracorporeal pumps for cardiac surgery operating rooms"
-      }
-     },
-     "apertura": "2026-12-28",
-     "hora": "13:00",
-     "monto": "960.000",
-     "lugar": "Hospital Universitari de Bellvitge"
-    }
-   ],
-   "trad": {
-    "en": {
-     "titulo": "Bellvitge tenders extracorporeal pumps for its cardiac surgery operating rooms: bids due December 28",
-     "resumen": "The Catalan Health Institute is tendering file CS/AH02/1101488334/27/MAR for extracorporeal pumps for the cardiology operating rooms of Bellvitge University Hospital, with a base budget of 960,000. The bidding period opened on 11/25/2026 and closes on 12/28/2026 at 13:00.",
-     "accion": "Heart-lung machine manufacturers should bid before 12/28 at 13:00 on the Catalan public procurement platform."
-    }
-   }
-  },
-  {
-   "id": "es-navarra-hemodinamica-hun-255-2027",
-   "nivel": "amarillo",
-   "tipo": "licitacion",
-   "rubro": "cardiovascular",
-   "fecha": "2026-11-26",
-   "ambito": "Navarra",
-   "organismo": "Servicio Navarro de Salud — Osasunbidea",
-   "titulo": "Navarra licita material de hemodinámica para el Hospital Universitario de Navarra por 16,1 M€",
-   "resumen": "El Servicio Navarro de Salud – Osasunbidea licita el expediente SD APRO 255/2027 para el suministro de material sanitario con destino a la Sección de Hemodinámica del Hospital Universitario de Navarra, con un presupuesto base de 16.123.395,73 €. El plazo de presentación se abrió el 26/11/2026 y el anuncio lo muestra abierto hasta el 01/03/2031.",
-   "accion": "Proveedores de stents, balones, guías, catéteres e introductores deben revisar los lotes en el Portal de Contratación de Navarra y presentar oferta mientras el plazo siga abierto.",
-   "fuente": {
-    "nombre": "Infoconcurso (anuncio SD APRO 255/2027)",
-    "url": "https://www.infoconcurso.com/2026/2422903-sd-apro-255-2027-suministro-de-material-sanitario-con-destino-la-seccion-de-hemodinamica-del-hospital-universitario-de-navarra"
-   },
-   "etapa": "nueva",
-   "claves": [
-    "SD APRO 255/2027"
-   ],
-   "renglones_total": 1,
-   "licitaciones": [
-    {
-     "numero": "SD APRO 255/2027",
-     "objeto": "Material sanitario para la Sección de Hemodinámica del Hospital Universitario de Navarra",
-     "rubro": "cardiovascular",
-     "trad": {
-      "en": {
-       "objeto": "Medical supplies for the Cath Lab Section of Navarra University Hospital"
-      }
-     },
-     "monto": "16.123.395,73 €",
-     "lugar": "Hospital Universitario de Navarra"
-    }
-   ],
-   "trad": {
-    "en": {
-     "titulo": "Navarra tenders €16.1M of cath lab supplies for Navarra University Hospital",
-     "resumen": "The Navarra Health Service – Osasunbidea is tendering file SD APRO 255/2027 for medical supplies for the Hemodynamics (cath lab) Section of Navarra University Hospital, with a base budget of €16,123,395.73. The bidding period opened on 11/26/2026 and the notice shows it open until 03/01/2031.",
-     "accion": "Stent, balloon, guidewire, catheter and introducer suppliers should review the lots on the Navarra procurement portal and bid while the period remains open."
-    }
-   }
-  },
-  {
-   "id": "es-canarias-stents-coronarios-15-6m-2026",
-   "nivel": "verde",
-   "tipo": "licitacion",
-   "rubro": "cardiovascular",
-   "fecha": "2026-11-30",
-   "ambito": "Canarias",
-   "organismo": "Servicio Canario de la Salud — Consejería de Sanidad",
-   "titulo": "Canarias autoriza 15,6 M€ para un acuerdo marco de stents coronarios para seis hospitales",
-   "resumen": "El Consejo de Gobierno de Canarias autorizó a la Consejería de Sanidad a destinar 15.629.100 € a la contratación del suministro de stents coronarios para seis hospitales del Servicio Canario de la Salud, mediante acuerdo marco por procedimiento abierto, con un plazo de ejecución de dos años prorrogable otros dos. La tramitará la Dirección General de Recursos Económicos.",
-   "accion": "Los fabricantes de stents coronarios deben preparar documentación y precios: la licitación saldrá en los próximos meses en la Plataforma de Contratación.",
-   "fuente": {
-    "nombre": "Canarias7",
-    "url": "https://www.canarias7.es/sociedad/salud/canarias-destina-156-millones-adquirir-stents-coronarios-20261130134609-nt.html"
-   },
-   "etapa": "plan",
-   "claves": [
-    "SCS stents coronarios 2027-2028"
-   ],
-   "renglones_total": 1,
-   "licitaciones": [
-    {
-     "numero": "SCS stents coronarios 2027-2028",
-     "objeto": "Acuerdo marco de stents coronarios para 6 hospitales del SCS (2 años + 2)",
-     "rubro": "cardiovascular",
-     "trad": {
-      "en": {
-       "objeto": "Framework agreement for coronary stents for 6 SCS hospitals (2 years + 2)"
-      }
-     },
-     "monto": "15.629.100 €",
-     "lugar": "Canarias"
-    }
-   ],
-   "trad": {
-    "en": {
-     "titulo": "Canary Islands approves €15.6M for a coronary stent framework agreement for six hospitals",
-     "resumen": "The Canary Islands Government authorized the Health Department to spend €15,629,100 on a coronary stent supply contract for six Canary Health Service hospitals, through an open-procedure framework agreement lasting two years, extendable by two more. The General Directorate of Economic Resources will run the procedure.",
-     "accion": "Coronary stent manufacturers should prepare documents and pricing: the tender will be published on the procurement platform in the coming months."
     }
    }
   },
@@ -3291,6 +3221,91 @@
    }
   },
   {
+   "id": "es-getafe-ablacion-single-shot-fa-2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-11-30",
+   "ambito": "Comunidad de Madrid",
+   "organismo": "Hospital Universitario de Getafe (SERMAS)",
+   "titulo": "Hospital de Getafe licita equipos de ablación «single shot» para fibrilación auricular: ofertas hasta el 7 de enero",
+   "resumen": "El Hospital Universitario de Getafe (Servicio Madrileño de Salud) licita el expediente A/SUM-045724/2026 para el suministro de equipos de ablación «single shot» para fibrilación auricular, con un presupuesto base de 450.000 €. El plazo de presentación se abrió el 30/11/2026 y cierra el 07/01/2027.",
+   "accion": "Proveedores de ablación de un solo disparo (crioablación con balón, campo pulsado o radiofrecuencia con balón) deben revisar los pliegos en el Portal de Contratación de la Comunidad de Madrid y ofertar antes del 7 de enero.",
+   "fuente": {
+    "nombre": "Infoconcurso (anuncio A/SUM-045724/2026)",
+    "url": "https://www.infoconcurso.com/2026/2425003-suministro-de-equipos-de-ablacion-single-shot-para-fibrilacion-auricular-para-el-hospital-universitario-de-getafe"
+   },
+   "etapa": "nueva",
+   "claves": [
+    "A/SUM-045724/2026"
+   ],
+   "renglones_total": 1,
+   "licitaciones": [
+    {
+     "numero": "A/SUM-045724/2026",
+     "objeto": "Equipos de ablación «single shot» para fibrilación auricular",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Single-shot ablation systems for atrial fibrillation"
+      }
+     },
+     "apertura": "2027-01-07",
+     "monto": "450.000 €",
+     "lugar": "Hospital Universitario de Getafe"
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "Getafe University Hospital tenders single-shot ablation systems for atrial fibrillation: bids due January 7",
+     "resumen": "Getafe University Hospital (Madrid Health Service) is tendering file A/SUM-045724/2026 for single-shot ablation systems for atrial fibrillation, with a base budget of €450,000. The bidding period opened on 11/30/2026 and closes on 01/07/2027.",
+     "accion": "Single-shot ablation suppliers (cryoballoon, pulsed field or balloon RF) should review the documents on the Madrid procurement portal and bid before January 7."
+    }
+   }
+  },
+  {
+   "id": "es-canarias-stents-coronarios-15-6m-2026",
+   "nivel": "verde",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-11-30",
+   "ambito": "Canarias",
+   "organismo": "Servicio Canario de la Salud — Consejería de Sanidad",
+   "titulo": "Canarias autoriza 15,6 M€ para un acuerdo marco de stents coronarios para seis hospitales",
+   "resumen": "El Consejo de Gobierno de Canarias autorizó a la Consejería de Sanidad a destinar 15.629.100 € a la contratación del suministro de stents coronarios para seis hospitales del Servicio Canario de la Salud, mediante acuerdo marco por procedimiento abierto, con un plazo de ejecución de dos años prorrogable otros dos. La tramitará la Dirección General de Recursos Económicos.",
+   "accion": "Los fabricantes de stents coronarios deben preparar documentación y precios: la licitación saldrá en los próximos meses en la Plataforma de Contratación.",
+   "fuente": {
+    "nombre": "Canarias7",
+    "url": "https://www.canarias7.es/sociedad/salud/canarias-destina-156-millones-adquirir-stents-coronarios-20261130134609-nt.html"
+   },
+   "etapa": "plan",
+   "claves": [
+    "SCS stents coronarios 2027-2028"
+   ],
+   "renglones_total": 1,
+   "licitaciones": [
+    {
+     "numero": "SCS stents coronarios 2027-2028",
+     "objeto": "Acuerdo marco de stents coronarios para 6 hospitales del SCS (2 años + 2)",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Framework agreement for coronary stents for 6 SCS hospitals (2 years + 2)"
+      }
+     },
+     "monto": "15.629.100 €",
+     "lugar": "Canarias"
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "Canary Islands approves €15.6M for a coronary stent framework agreement for six hospitals",
+     "resumen": "The Canary Islands Government authorized the Health Department to spend €15,629,100 on a coronary stent supply contract for six Canary Health Service hospitals, through an open-procedure framework agreement lasting two years, extendable by two more. The General Directorate of Economic Resources will run the procedure.",
+     "accion": "Coronary stent manufacturers should prepare documents and pricing: the tender will be published on the procurement platform in the coming months."
+    }
+   }
+  },
+  {
    "id": "es-aemps-sevoflurano-ascendencia-venezolana-nov2026",
    "nivel": "rojo",
    "tipo": "prohibicion",
@@ -3520,6 +3535,48 @@
    }
   },
   {
+   "id": "es-navarra-hemodinamica-hun-255-2027",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-11-26",
+   "ambito": "Navarra",
+   "organismo": "Servicio Navarro de Salud — Osasunbidea",
+   "titulo": "Navarra licita material de hemodinámica para el Hospital Universitario de Navarra por 16,1 M€",
+   "resumen": "El Servicio Navarro de Salud – Osasunbidea licita el expediente SD APRO 255/2027 para el suministro de material sanitario con destino a la Sección de Hemodinámica del Hospital Universitario de Navarra, con un presupuesto base de 16.123.395,73 €. El plazo de presentación se abrió el 26/11/2026 y el anuncio lo muestra abierto hasta el 01/03/2031.",
+   "accion": "Proveedores de stents, balones, guías, catéteres e introductores deben revisar los lotes en el Portal de Contratación de Navarra y presentar oferta mientras el plazo siga abierto.",
+   "fuente": {
+    "nombre": "Infoconcurso (anuncio SD APRO 255/2027)",
+    "url": "https://www.infoconcurso.com/2026/2422903-sd-apro-255-2027-suministro-de-material-sanitario-con-destino-la-seccion-de-hemodinamica-del-hospital-universitario-de-navarra"
+   },
+   "etapa": "nueva",
+   "claves": [
+    "SD APRO 255/2027"
+   ],
+   "renglones_total": 1,
+   "licitaciones": [
+    {
+     "numero": "SD APRO 255/2027",
+     "objeto": "Material sanitario para la Sección de Hemodinámica del Hospital Universitario de Navarra",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Medical supplies for the Cath Lab Section of Navarra University Hospital"
+      }
+     },
+     "monto": "16.123.395,73 €",
+     "lugar": "Hospital Universitario de Navarra"
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "Navarra tenders €16.1M of cath lab supplies for Navarra University Hospital",
+     "resumen": "The Navarra Health Service – Osasunbidea is tendering file SD APRO 255/2027 for medical supplies for the Hemodynamics (cath lab) Section of Navarra University Hospital, with a base budget of €16,123,395.73. The bidding period opened on 11/26/2026 and the notice shows it open until 03/01/2031.",
+     "accion": "Stent, balloon, guidewire, catheter and introducer suppliers should review the lots on the Navarra procurement portal and bid while the period remains open."
+    }
+   }
+  },
+  {
    "id": "es-aemps-ps-49-2026-minimed-go-android15",
    "nivel": "rojo",
    "tipo": "prohibicion",
@@ -3599,6 +3656,50 @@
      "titulo": "AEMPS: alert 2026-584 on Physio-Control's LIFEPAK 35 monitor/defibrillator",
      "resumen": "On 26/11/2026 AEMPS published vigilance alert 2026-584 on the LIFEPAK 35 monitor/defibrillator (reference 70335-000XXXX, UDI-DI 08858251006948UP) from Physio-Control Inc. (USA). The measures to apply are in the company's field safety notice attached to the alert.",
      "accion": "Emergency, ICU, cardiology and pre-hospital services using LIFEPAK 35: review Physio-Control's notice and follow its instructions."
+    }
+   }
+  },
+  {
+   "id": "es-bellvitge-bombas-extracorporeas-2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-11-25",
+   "ambito": "Cataluña",
+   "organismo": "Institut Català de la Salut — Hospital Universitari de Bellvitge",
+   "titulo": "Bellvitge licita bombas extracorpóreas para los quirófanos de cirugía cardíaca: ofertas hasta el 28 de diciembre",
+   "resumen": "El Institut Català de la Salut licita el expediente CS/AH02/1101488334/27/MAR para el suministro de bombas extracorpóreas para los quirófanos de cardiología del Hospital Universitari de Bellvitge, con un presupuesto base de 960.000. El plazo de presentación se abrió el 25/11/2026 y cierra el 28/12/2026 a las 13:00.",
+   "accion": "Fabricantes de máquinas de circulación extracorpórea deben ofertar antes del 28/12 a las 13:00 en la plataforma de contratación pública de Cataluña.",
+   "fuente": {
+    "nombre": "Infoconcurso (anuncio CS/AH02/1101488334/27/MAR)",
+    "url": "https://www.infoconcurso.com/2026/2421992-subministrament-de-bombes-extracorpories-pels-quirofans-de-cardiologia-de-l-hospital-universitari-de-bellvitge"
+   },
+   "etapa": "nueva",
+   "claves": [
+    "CS/AH02/1101488334/27/MAR"
+   ],
+   "renglones_total": 1,
+   "licitaciones": [
+    {
+     "numero": "CS/AH02/1101488334/27/MAR",
+     "objeto": "Bombas extracorpóreas para quirófanos de cirugía cardíaca",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Extracorporeal pumps for cardiac surgery operating rooms"
+      }
+     },
+     "apertura": "2026-12-28",
+     "hora": "13:00",
+     "monto": "960.000",
+     "lugar": "Hospital Universitari de Bellvitge"
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "Bellvitge tenders extracorporeal pumps for its cardiac surgery operating rooms: bids due December 28",
+     "resumen": "The Catalan Health Institute is tendering file CS/AH02/1101488334/27/MAR for extracorporeal pumps for the cardiology operating rooms of Bellvitge University Hospital, with a base budget of 960,000. The bidding period opened on 11/25/2026 and closes on 12/28/2026 at 13:00.",
+     "accion": "Heart-lung machine manufacturers should bid before 12/28 at 13:00 on the Catalan public procurement platform."
     }
    }
   },

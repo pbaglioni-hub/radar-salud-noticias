@@ -2,25 +2,423 @@
  "actualizado": "2026-12-21",
  "noticias": [
   {
-   "id": "it-ministero-piano-governance-dispositivi-medici-dic2026",
+   "id": "it-ted-eebe72f2-a3b0-4bf9-bca5-dffc8599649b",
    "nivel": "amarillo",
-   "tipo": "otro",
-   "rubro": "dispositivos",
-   "fecha": "2026-12-16",
-   "ambito": "Nacional",
-   "organismo": "Ministero della Salute",
-   "titulo": "El Ministerio de Salud italiano presenta un nuevo Plan de governance de los dispositivos médicos hasta 2029",
-   "resumen": "El 16 de diciembre de 2026 el Ministerio de Salud presentó un nuevo Plan para la governance de los dispositivos médicos, con horizonte de intervención hasta 2029. Según Confindustria Dispositivi Medici, que lo recibió favorablemente, el plan busca pasar de una gestión centrada en contener el gasto a una programación basada en necesidades asistenciales y en el valor de las tecnologías, con más integración de datos y más peso de la evaluación HTA, con efectos en LEA, tarifas y compras. El sector mueve casi 18.100 M€, con 4.618 empresas. Llega mientras la ley de presupuesto 2027 eleva el techo de gasto en dispositivos al 4,7 %.",
-   "accion": "Empresas de dispositivos: preparar evidencia de valor clínico y económico (HTA) para las compras públicas; seguir los decretos de aplicación del plan.",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "adjudicacion",
+   "fecha": "2026-12-22",
+   "ambito": "Rieti",
+   "organismo": "ASL Rieti",
+   "titulo": "Stents, endoprótesis / aorta, hemodinamia y más: ASL Rieti adjudica 24 renglones cardiovasculares por 8.773.515 €",
+   "resumen": "ASL Rieti publicó \"AQ DM CHIRURGIA VASCOLARE 2025\" (24 de 57 renglones son cardiovasculares). Productos: stents, endoprótesis / aorta, hemodinamia y más. Valor estimado de los renglones cardiovasculares: 8.773.515 €. Detectado automáticamente en TED.",
+   "accion": "Revisar los renglones y los anexos del proceso.",
+   "licitaciones": [
+    {
+     "numero": "Lote 1 (TED 890051-2026)",
+     "objeto": "STENT PREMONTATO A BASSO PROFILO CON RIVESTIMENTO ANALLERGICO",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "STENT PREMONTATO A BASSO PROFILO CON RIVESTIMENTO ANALLERGICO"
+      }
+     },
+     "monto": "11.310 €"
+    },
+    {
+     "numero": "Lote 3 (TED 890051-2026)",
+     "objeto": "SISTEMA DI ENDOPROTESI PER PROCEDURA FEVAR",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "SISTEMA DI ENDOPROTESI PER PROCEDURA FEVAR"
+      }
+     },
+     "monto": "685.125 €"
+    },
+    {
+     "numero": "Lote 4 (TED 890051-2026)",
+     "objeto": "SISTEMA STENT AUTOESPANDIBILE PER TRATTAMENTO DI OCCLUSIONE DELLA VENEA ILIACA/FEMORALE",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "SISTEMA STENT AUTOESPANDIBILE PER TRATTAMENTO DI OCCLUSIONE DELLA VENEA ILIACA/FEMORALE"
+      }
+     },
+     "monto": "167.475 €"
+    },
+    {
+     "numero": "Lote 5 (TED 890051-2026)",
+     "objeto": "CATETERI ANGIOGRAFICI DIAGNOSTICI STANDARD",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "CATETERI ANGIOGRAFICI DIAGNOSTICI STANDARD"
+      }
+     },
+     "monto": "13.050 €"
+    },
+    {
+     "numero": "Lote 6 (TED 890051-2026)",
+     "objeto": "MICROCATETERI",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "MICROCATETERI"
+      }
+     },
+     "monto": "69.600 €"
+    },
+    {
+     "numero": "Lote 9 (TED 890051-2026)",
+     "objeto": "ENDOPROTESI TORACICA",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "ENDOPROTESI TORACICA"
+      }
+     },
+     "monto": "934.380 €"
+    },
+    {
+     "numero": "Lote 10 (TED 890051-2026)",
+     "objeto": "Endoprotesi biforcata tri-modulare Sovrarenale",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Endoprotesi biforcata tri-modulare Sovrarenale"
+      }
+     },
+     "monto": "3.593.100 €"
+    },
+    {
+     "numero": "Lote 12 (TED 890051-2026)",
+     "objeto": "Endoprotesi aortica sottorenale trimodulare",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Endoprotesi aortica sottorenale trimodulare"
+      }
+     },
+     "monto": "430.650 €"
+    },
+    {
+     "numero": "Lote 15 (TED 890051-2026)",
+     "objeto": "STENT CAROTIDEO CELLE APERTE IN VERSIONE TRONCO/CONICA",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "STENT CAROTIDEO CELLE APERTE IN VERSIONE TRONCO/CONICA"
+      }
+     },
+     "monto": "130.500 €"
+    },
+    {
+     "numero": "Lote 16 (TED 890051-2026)",
+     "objeto": "PALLONI MODELLANTI PER ENDOPROTESI TORACICHE E ADDOMINALI",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "PALLONI MODELLANTI PER ENDOPROTESI TORACICHE E ADDOMINALI"
+      }
+     },
+     "monto": "182.700 €"
+    },
+    {
+     "numero": "Lote 18 (TED 890051-2026)",
+     "objeto": "KIT ANGIOGRAFICO",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "KIT ANGIOGRAFICO"
+      }
+     },
+     "monto": "78.300 €"
+    },
+    {
+     "numero": "Lote 23 (TED 890051-2026)",
+     "objeto": "KIT ANGIOGRAFICO PER SISTEMA INIEZIONE MEZZO DI CONTRASTO AUTOMATICO PER INIETTORE",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "KIT ANGIOGRAFICO PER SISTEMA INIEZIONE MEZZO DI CONTRASTO AUTOMATICO PER INIETTORE"
+      }
+     },
+     "monto": "137.025 €"
+    },
+    {
+     "numero": "Lote 25 (TED 890051-2026)",
+     "objeto": "STENT TIBIALE A RILASCIO DI FARMACO",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "STENT TIBIALE A RILASCIO DI FARMACO"
+      }
+     },
+     "monto": "156.600 €"
+    },
+    {
+     "numero": "Lote 26 (TED 890051-2026)",
+     "objeto": "CATETERE A PALLONCINO PER PTA DISTRETTO ILIACO-FEMORALE,POPLITEO E SOTTOGENICOLARE",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "CATETERE A PALLONCINO PER PTA DISTRETTO ILIACO-FEMORALE,POPLITEO E SOTTOGENICOLARE"
+      }
+     },
+     "monto": "60.900 €"
+    },
+    {
+     "numero": "Lote 30 (TED 890051-2026)",
+     "objeto": "KIT PER ATERECTOMIA ROTAZIONALE",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "KIT PER ATERECTOMIA ROTAZIONALE"
+      }
+     },
+     "monto": "60.900 €"
+    },
+    {
+     "numero": "Lote 35 (TED 890051-2026)",
+     "objeto": "GUIDE ANGIOGRAFICHE IDROFILE",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "GUIDE ANGIOGRAFICHE IDROFILE"
+      }
+     },
+     "monto": "448.050 €"
+    },
+    {
+     "numero": "Lote 37 (TED 890051-2026)",
+     "objeto": "INTRODUTTORI VASCOLARI CON ARMATURA E MICROPUNTURA",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "INTRODUTTORI VASCOLARI CON ARMATURA E MICROPUNTURA"
+      }
+     },
+     "monto": "208.800 €"
+    },
+    {
+     "numero": "Lote 39 (TED 890051-2026)",
+     "objeto": "SISTEMA DI CATETERE GUIDA PER ACCESSI A BASSA INVASIVITA'",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "SISTEMA DI CATETERE GUIDA PER ACCESSI A BASSA INVASIVITA'"
+      }
+     },
+     "monto": "217.500 €"
+    },
+    {
+     "numero": "Lote 42 (TED 890051-2026)",
+     "objeto": "SISTEMA DI ABLAZIONE ENDOVENOSO PER SAFENA",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "SISTEMA DI ABLAZIONE ENDOVENOSO PER SAFENA"
+      }
+     },
+     "monto": "435.000 €"
+    },
+    {
+     "numero": "Lote 45 (TED 890051-2026)",
+     "objeto": "STENT PREMONTATO SU PALLONE A BASSO PROFILO",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "STENT PREMONTATO SU PALLONE A BASSO PROFILO"
+      }
+     },
+     "monto": "26.100 €"
+    },
+    {
+     "numero": "Lote 46 (TED 890051-2026)",
+     "objeto": "CATETERE A PALLONCINO A RILASCIO DI FARMACO SIROLIMUS",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "CATETERE A PALLONCINO A RILASCIO DI FARMACO SIROLIMUS"
+      }
+     },
+     "monto": "508.950 €"
+    },
+    {
+     "numero": "Lote 50 (TED 890051-2026)",
+     "objeto": "CATETERI A PALLONCINO PER ANGIOPLASTICA CAROTIDEA MONORAIL SEMICOMPLIANTI",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "CATETERI A PALLONCINO PER ANGIOPLASTICA CAROTIDEA MONORAIL SEMICOMPLIANTI"
+      }
+     },
+     "monto": "62.640 €"
+    },
+    {
+     "numero": "Lote 54 (TED 890051-2026)",
+     "objeto": "FISSAGGIO MECCANICO ENDOPROTESI",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "FISSAGGIO MECCANICO ENDOPROTESI"
+      }
+     },
+     "monto": "139.200 €"
+    },
+    {
+     "numero": "Lote 58 (TED 890051-2026)",
+     "objeto": "Kit introduttori vascolari con valvola emostatica e guida.",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Kit introduttori vascolari con valvola emostatica e guida."
+      }
+     },
+     "monto": "15.660 €"
+    }
+   ],
+   "renglones_total": 57,
+   "claves": [
+    "ted:890051-2026",
+    "tedproc:eebe72f2-a3b0-4bf9-bca5-dffc8599649b"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 890051-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/890051-2026/pdf"
+    }
+   ],
    "fuente": {
-    "nombre": "Mondosanità / Euroborsa",
-    "url": "https://www.mondosanita.it/news/sanita/119967/sanita-la-manovra-aumenta-i-fondi-ma-non-finanzia-nuove-indennita-dal-bonus-anziani-alle-liste-dattesa-cosa-cambia-nel-2027.html"
+    "nombre": "TED (Diario Oficial de la UE) – 890051-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/890051-2026"
    },
+   "automatica": true,
    "trad": {
     "en": {
-     "titulo": "Italy's Health Ministry presents a new medical device governance plan through 2029",
-     "resumen": "On December 16, 2026, Italy's Health Ministry presented a new Plan for medical device governance, running through 2029. According to Confindustria Dispositivi Medici, which welcomed it, the plan aims to move from spending-containment management to planning based on care needs and technology value, with more data integration and a greater role for HTA, affecting the essential benefits (LEA), tariffs and procurement. The sector is worth almost EUR 18.1bn, with 4,618 companies. It comes as the 2027 budget law raises the device spending cap to 4.7%.",
-     "accion": "Device companies: prepare clinical and economic value evidence (HTA) for public procurement; follow the plan's implementing decrees."
+     "titulo": "Stents, endografts / aorta, cath lab supplies and more: ASL Rieti awards 24 cardiovascular items worth 8.773.515 €",
+     "resumen": "ASL Rieti published \"AQ DM CHIRURGIA VASCOLARE 2025\" (24 of 57 items are cardiovascular). Products: stents, endografts / aorta, cath lab supplies and more. Estimated value of the cardiovascular items: 8.773.515 €. Detected automatically on TED.",
+     "accion": "Review the items and attachments of the procedure."
+    }
+   }
+  },
+  {
+   "id": "it-ted-078c4493-50df-4de6-9fc9-eb56ae667034",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "adjudicacion",
+   "fecha": "2026-12-21",
+   "ambito": "Firenze",
+   "organismo": "ESTAR - Ente di Supporto Tecnico Amministrativo Regionale",
+   "titulo": "Electrofisiología: ESTAR - Ente di Supporto Tecnico Amministrativo Regionale adjudica 5 renglones cardiovasculares por 46.702 €",
+   "resumen": "ESTAR - Ente di Supporto Tecnico Amministrativo Regionale publicó \"Elettrodi per Elettrofisiologia\" (5 de 49 renglones son cardiovasculares). Productos: electrofisiología. Valor estimado de los renglones cardiovasculares: 46.702 €. Detectado automáticamente en TED.",
+   "accion": "Revisar los renglones y los anexos del proceso.",
+   "licitaciones": [
+    {
+     "numero": "Lote 36 (TED 887324-2026)",
+     "objeto": "Inserti auricolari",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Inserti auricolari"
+      }
+     },
+     "monto": "10.440 €"
+    },
+    {
+     "numero": "Lote 37 (TED 887324-2026)",
+     "objeto": "Elettrodo a filo con cavo",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Elettrodo a filo con cavo"
+      }
+     },
+     "monto": "9280 €"
+    },
+    {
+     "numero": "Lote 38 (TED 887324-2026)",
+     "objeto": "Clip per elettrificazione con cavo",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Clip per elettrificazione con cavo"
+      }
+     },
+     "monto": "3550 €"
+    },
+    {
+     "numero": "Lote 39 (TED 887324-2026)",
+     "objeto": "Adattatore in schiuma per occhialini PEV",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Adattatore in schiuma per occhialini PEV"
+      }
+     },
+     "monto": "1160 €"
+    },
+    {
+     "numero": "Lote 50 (TED 887324-2026)",
+     "objeto": "Crema o pasta abrasiva sgrassante per esami elettrofisiologici",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Crema o pasta abrasiva sgrassante per esami elettrofisiologici"
+      }
+     },
+     "monto": "22.272 €"
+    }
+   ],
+   "renglones_total": 49,
+   "claves": [
+    "ted:887324-2026",
+    "tedproc:078c4493-50df-4de6-9fc9-eb56ae667034",
+    "ted:887591-2026",
+    "ted:887801-2026",
+    "ted:888074-2026",
+    "ted:889684-2026"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 887324-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/887324-2026/pdf"
+    },
+    {
+     "titulo": "Aviso TED 887591-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/887591-2026/pdf"
+    },
+    {
+     "titulo": "Aviso TED 887801-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/887801-2026/pdf"
+    },
+    {
+     "titulo": "Aviso TED 888074-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/888074-2026/pdf"
+    },
+    {
+     "titulo": "Aviso TED 889684-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/889684-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 887324-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/889684-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Electrophysiology: ESTAR - Ente di Supporto Tecnico Amministrativo Regionale awards 5 cardiovascular items worth 46.702 €",
+     "resumen": "ESTAR - Ente di Supporto Tecnico Amministrativo Regionale published \"Elettrodi per Elettrofisiologia\" (5 of 49 items are cardiovascular). Products: electrophysiology. Estimated value of the cardiovascular items: 46.702 €. Detected automatically on TED.",
+     "accion": "Review the items and attachments of the procedure."
     }
    }
   },
@@ -151,124 +549,6 @@
      "titulo": "Campania and Sardinia: the €489.6M stent and vascular/coronary device mega-tender closed bids and is under evaluation",
      "resumen": "So.Re.Sa., together with the Autonomous Region of Sardinia, ran an open tender for stents and vascular and coronary devices for the health authorities of Campania and Sardinia, worth €489,557,838. The bid deadline was 11/12/2026, so the process is now under evaluation.",
      "accion": "Bidders should watch for results on the So.Re.Sa. platform; others can approach the future winners as distributors."
-    }
-   }
-  },
-  {
-   "id": "it-ted-078c4493-50df-4de6-9fc9-eb56ae667034",
-   "nivel": "amarillo",
-   "tipo": "licitacion",
-   "rubro": "cardiovascular",
-   "etapa": "adjudicacion",
-   "fecha": "2026-12-21",
-   "ambito": "Firenze",
-   "organismo": "ESTAR - Ente di Supporto Tecnico Amministrativo Regionale",
-   "titulo": "Electrofisiología: ESTAR - Ente di Supporto Tecnico Amministrativo Regionale adjudica 5 renglones cardiovasculares por 46.702 €",
-   "resumen": "ESTAR - Ente di Supporto Tecnico Amministrativo Regionale publicó \"Elettrodi per Elettrofisiologia\" (5 de 49 renglones son cardiovasculares). Productos: electrofisiología. Valor estimado de los renglones cardiovasculares: 46.702 €. Detectado automáticamente en TED.",
-   "accion": "Revisar los renglones y los anexos del proceso.",
-   "licitaciones": [
-    {
-     "numero": "Lote 36 (TED 887324-2026)",
-     "objeto": "Inserti auricolari",
-     "rubro": "cardiovascular",
-     "trad": {
-      "en": {
-       "objeto": "Inserti auricolari"
-      }
-     },
-     "monto": "10.440 €"
-    },
-    {
-     "numero": "Lote 37 (TED 887324-2026)",
-     "objeto": "Elettrodo a filo con cavo",
-     "rubro": "cardiovascular",
-     "trad": {
-      "en": {
-       "objeto": "Elettrodo a filo con cavo"
-      }
-     },
-     "monto": "9280 €"
-    },
-    {
-     "numero": "Lote 38 (TED 887324-2026)",
-     "objeto": "Clip per elettrificazione con cavo",
-     "rubro": "cardiovascular",
-     "trad": {
-      "en": {
-       "objeto": "Clip per elettrificazione con cavo"
-      }
-     },
-     "monto": "3550 €"
-    },
-    {
-     "numero": "Lote 39 (TED 887324-2026)",
-     "objeto": "Adattatore in schiuma per occhialini PEV",
-     "rubro": "cardiovascular",
-     "trad": {
-      "en": {
-       "objeto": "Adattatore in schiuma per occhialini PEV"
-      }
-     },
-     "monto": "1160 €"
-    },
-    {
-     "numero": "Lote 50 (TED 887324-2026)",
-     "objeto": "Crema o pasta abrasiva sgrassante per esami elettrofisiologici",
-     "rubro": "cardiovascular",
-     "trad": {
-      "en": {
-       "objeto": "Crema o pasta abrasiva sgrassante per esami elettrofisiologici"
-      }
-     },
-     "monto": "22.272 €"
-    }
-   ],
-   "renglones_total": 49,
-   "claves": [
-    "ted:887324-2026",
-    "tedproc:078c4493-50df-4de6-9fc9-eb56ae667034",
-    "ted:887591-2026",
-    "ted:887801-2026",
-    "ted:888074-2026",
-    "ted:889684-2026"
-   ],
-   "anexos": [
-    {
-     "titulo": "Aviso TED 887324-2026 (PDF)",
-     "tipo": "aviso",
-     "url": "https://ted.europa.eu/it/notice/887324-2026/pdf"
-    },
-    {
-     "titulo": "Aviso TED 887591-2026 (PDF)",
-     "tipo": "aviso",
-     "url": "https://ted.europa.eu/it/notice/887591-2026/pdf"
-    },
-    {
-     "titulo": "Aviso TED 887801-2026 (PDF)",
-     "tipo": "aviso",
-     "url": "https://ted.europa.eu/it/notice/887801-2026/pdf"
-    },
-    {
-     "titulo": "Aviso TED 888074-2026 (PDF)",
-     "tipo": "aviso",
-     "url": "https://ted.europa.eu/it/notice/888074-2026/pdf"
-    },
-    {
-     "titulo": "Aviso TED 889684-2026 (PDF)",
-     "tipo": "aviso",
-     "url": "https://ted.europa.eu/it/notice/889684-2026/pdf"
-    }
-   ],
-   "fuente": {
-    "nombre": "TED (Diario Oficial de la UE) – 887324-2026",
-    "url": "https://ted.europa.eu/it/notice/-/detail/889684-2026"
-   },
-   "automatica": true,
-   "trad": {
-    "en": {
-     "titulo": "Electrophysiology: ESTAR - Ente di Supporto Tecnico Amministrativo Regionale awards 5 cardiovascular items worth 46.702 €",
-     "resumen": "ESTAR - Ente di Supporto Tecnico Amministrativo Regionale published \"Elettrodi per Elettrofisiologia\" (5 of 49 items are cardiovascular). Products: electrophysiology. Estimated value of the cardiovascular items: 46.702 €. Detected automatically on TED.",
-     "accion": "Review the items and attachments of the procedure."
     }
    }
   },
@@ -1641,6 +1921,29 @@
      "titulo": "Cath lab supplies, endografts / aorta, balloons and more: ASL Viterbo awards 25 cardiovascular items worth 11.375.585 €",
      "resumen": "ASL Viterbo published \"FORNITURA DI DEVICE PER RADIOLOGIA INTERVENTISTICA VASCOLARE ED EXTRAVASCOLARE, PER INTERVENTISTICA ENDOVASCOLARE, PER NEURORADIOLOGIA INTERVENTISTICA VASCOLARE E SPINALE E PER CHIRURGIA VASCOLARE\" (25 of 174 items are cardiovascular). Products: cath lab supplies, endografts / aorta, balloons and more. Estimated value of the cardiovascular items: 11.375.585 €. Detected automatically on TED.",
      "accion": "Review the items and attachments of the procedure."
+    }
+   }
+  },
+  {
+   "id": "it-ministero-piano-governance-dispositivi-medici-dic2026",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "dispositivos",
+   "fecha": "2026-12-16",
+   "ambito": "Nacional",
+   "organismo": "Ministero della Salute",
+   "titulo": "El Ministerio de Salud italiano presenta un nuevo Plan de governance de los dispositivos médicos hasta 2029",
+   "resumen": "El 16 de diciembre de 2026 el Ministerio de Salud presentó un nuevo Plan para la governance de los dispositivos médicos, con horizonte de intervención hasta 2029. Según Confindustria Dispositivi Medici, que lo recibió favorablemente, el plan busca pasar de una gestión centrada en contener el gasto a una programación basada en necesidades asistenciales y en el valor de las tecnologías, con más integración de datos y más peso de la evaluación HTA, con efectos en LEA, tarifas y compras. El sector mueve casi 18.100 M€, con 4.618 empresas. Llega mientras la ley de presupuesto 2027 eleva el techo de gasto en dispositivos al 4,7 %.",
+   "accion": "Empresas de dispositivos: preparar evidencia de valor clínico y económico (HTA) para las compras públicas; seguir los decretos de aplicación del plan.",
+   "fuente": {
+    "nombre": "Mondosanità / Euroborsa",
+    "url": "https://www.mondosanita.it/news/sanita/119967/sanita-la-manovra-aumenta-i-fondi-ma-non-finanzia-nuove-indennita-dal-bonus-anziani-alle-liste-dattesa-cosa-cambia-nel-2027.html"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Italy's Health Ministry presents a new medical device governance plan through 2029",
+     "resumen": "On December 16, 2026, Italy's Health Ministry presented a new Plan for medical device governance, running through 2029. According to Confindustria Dispositivi Medici, which welcomed it, the plan aims to move from spending-containment management to planning based on care needs and technology value, with more data integration and a greater role for HTA, affecting the essential benefits (LEA), tariffs and procurement. The sector is worth almost EUR 18.1bn, with 4,618 companies. It comes as the 2027 budget law raises the device spending cap to 4.7%.",
+     "accion": "Device companies: prepare clinical and economic value evidence (HTA) for public procurement; follow the plan's implementing decrees."
     }
    }
   },

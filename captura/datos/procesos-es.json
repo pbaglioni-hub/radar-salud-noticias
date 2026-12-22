@@ -1,6 +1,124 @@
 {
- "actualizado": "2026-12-21",
+ "actualizado": "2026-12-22",
  "procesos": [
+  {
+   "id": "es-ted-76c7f84d-4e84-4ef4-bee9-3cb0cb0c22d3",
+   "pais": "es",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:890426-2026",
+    "tedproc:76c7f84d-4e84-4ef4-bee9-3cb0cb0c22d3",
+    "exp:es:SAS_Z3_2027_PA_021"
+   ],
+   "titulo": "Catéteres con balón para Hemodinámica",
+   "comprador": "Gerencia Sector Sanitario de Zaragoza 3",
+   "lugar": "Zaragoza",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-22",
+   "fechaCierre": null,
+   "montoEstimado": null,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/es/notice/-/detail/890426-2026",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote ",
+     "descripcion": "Catéteres con balón para Hemodinámica",
+     "especialidad": "hemodinamia",
+     "cpv": "33140000",
+     "valorTotalEstimado": null,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 890426-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/890426-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "Abbott Medical España, S.A.",
+    "B.BRAUN SURGICAL, SA",
+    "BIOGEN DIAGNÓSTICA, S.L.",
+    "BOSTON SCIENTIFIC IBÉRICA, S.A.",
+    "Biosensors Iberia, S.L",
+    "CARDIVA 2, S.L.",
+    "DUMAN MEDICAL S.L.U.",
+    "Medtronic Iberica",
+    "Orbusneich Medical, S.L.U.",
+    "PALEX MEDICAL, S.A.",
+    "SAHAJANAND MEDICAL TECHNOLOGIES IBERIA, SL",
+    "Teleflex Medical, S.A.U.",
+    "WORLD MEDICA, S.L.U."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 890426-2026: Abbott Medical España, S.A., B.BRAUN SURGICAL, SA, BIOGEN DIAGNÓSTICA, S.L., BOSTON SCIENTIFIC IBÉRICA, S.A., Biosensors Iberia, S.L, CARDIVA 2, S.L.",
+   "historial": [
+    {
+     "fecha": "2026-12-22",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-22",
+   "actualizado": "2026-12-22"
+  },
+  {
+   "id": "es-ted-64ed4133-12f6-4de3-89f5-175ada747846",
+   "pais": "es",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:892861-2026",
+    "tedproc:64ed4133-12f6-4de3-89f5-175ada747846",
+    "exp:es:A/SUM-041809/2026"
+   ],
+   "titulo": "SUMINISTRO, INSTALACIÓN Y PUESTA EN FUNCIONAMIENTO DE UNA PLATAFORMA DE PERFUSIÓN NORMOTÉRMICA PARA DONACIÓN EN ASISTOLIA CONTROLADA Y RECUPERACIÓN REGIONAL NORMOTÉRMICA PARA EL SERVICIO DE CIRUGÍA CARDIACA Y PROGRAMA DE TRANSPLANTES DEL HOSPITAL GENERAL UNIVERSITARIO GREGORIO MARAÑÓN",
+   "comprador": "Hospital General Universitario Gregorio Marañón",
+   "lugar": "Madrid",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-22",
+   "fechaCierre": null,
+   "montoEstimado": 245385,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/es/notice/-/detail/892861-2026",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "SUMINISTRO, INSTALACIÓN Y PUESTA EN FUNCIONAMIENTO DE UNA PLATAFORMA DE PERFUSIÓN NORMOTÉRMICA PARA DONACIÓN EN ASISTOLIA CONTROLADA Y RECUPERACIÓN REGIONAL NORMOTÉRMICA PARA EL SERVICIO DE CIRUGÍA CARDIACA Y PROGRAMA DE TRANSPLANTES DEL HOSPITAL GENERAL UNIVERSITARIO GREGORIO MARAÑÓN",
+     "especialidad": "valvula_quirurgica",
+     "cpv": "33186000",
+     "valorTotalEstimado": 245385,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 892861-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/892861-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "Biogen Dianóstica, S.L."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 892861-2026: Biogen Dianóstica, S.L.",
+   "historial": [
+    {
+     "fecha": "2026-12-22",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-22",
+   "actualizado": "2026-12-22"
+  },
   {
    "id": "es-ted-d3da54a8-9231-4f1f-9b34-295ed371fa24",
    "pais": "es",

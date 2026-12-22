@@ -347,6 +347,74 @@
    }
   },
   {
+   "id": "br-pncp-46377800000127-1-000062-2027",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-21",
+   "ambito": "São Paulo - SP",
+   "organismo": "ESP-CENTRO MEDICO",
+   "titulo": "Hemodinamia: ESP-CENTRO MEDICO licita 2 renglones cardiovasculares por R$ 5.210,00",
+   "resumen": "ESP-CENTRO MEDICO publicó \"Formação de Ata de Registro de Preço para a aquisição  de correlatos 21(vinte e um ) itens para o Centro Médico da Polícia Militar Estado de São Paulo.\" (2 de 21 renglones son cardiovasculares). Productos: hemodinamia. Valor estimado de los renglones cardiovasculares: R$ 5.210,00. Cierre de ofertas: 13/1/2027 09:00. Detectado automáticamente en PNCP.",
+   "accion": "Proveedores de hemodinamia: revisar los renglones y los anexos y ofertar antes del 13/1/2027.",
+   "licitaciones": [
+    {
+     "numero": "Item 9 (PNCP 46377800000127-1-000062/2027)",
+     "objeto": "Cateter P/ Hemodinâmica aplicação: embolectomia, material: polímero, dimensões: cerca de 4 fr x 80, modelo: tipo fogarty, componente 1: balão de látex natural, esterilidade: estéril, uso único Conforme TR 210/2026",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Cateter P/ Hemodinâmica aplicação: embolectomia, material: polímero, dimensões: cerca de 4 fr x 80, modelo: tipo fogarty, componente 1: balão de látex natural, esterilidade: estéril, uso único Conforme TR 210/2026"
+      }
+     },
+     "apertura": "2027-01-13",
+     "hora": "09:00",
+     "lugar": "PNCP · encerramento das propostas",
+     "monto": "R$ 2.660,00"
+    },
+    {
+     "numero": "Item 10 (PNCP 46377800000127-1-000062/2027)",
+     "objeto": "Cateter P/ Hemodinâmica aplicação: embolectomia, material: polímero, dimensões: cerca de 6 fr x 80, modelo: tipo fogarty, componente 1: balão de látex natural, esterilidade: estéril, uso único Conforme TR 210/2026",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Cateter P/ Hemodinâmica aplicação: embolectomia, material: polímero, dimensões: cerca de 6 fr x 80, modelo: tipo fogarty, componente 1: balão de látex natural, esterilidade: estéril, uso único Conforme TR 210/2026"
+      }
+     },
+     "apertura": "2027-01-13",
+     "hora": "09:00",
+     "lugar": "PNCP · encerramento das propostas",
+     "monto": "R$ 2.550,00"
+    }
+   ],
+   "renglones_total": 21,
+   "claves": [
+    "pncp:46377800000127-1-000062/2027",
+    "proc:46377800000127:20260496290"
+   ],
+   "anexos": [
+    {
+     "titulo": "edital assinado e anexos juntos.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46377800000127/compras/2027/62/arquivos/1",
+     "fecha": "2026-12-21"
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas) – 46377800000127-1-000062/2027",
+    "url": "https://pncp.gov.br/app/editais/46377800000127/2027/62"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Cath lab supplies: ESP-CENTRO MEDICO tenders 2 cardiovascular items worth R$ 5.210,00",
+     "resumen": "ESP-CENTRO MEDICO published \"Formação de Ata de Registro de Preço para a aquisição  de correlatos 21(vinte e um ) itens para o Centro Médico da Polícia Militar Estado de São Paulo.\" (2 of 21 items are cardiovascular). Products: cath lab supplies. Estimated value of the cardiovascular items: R$ 5.210,00. Bid deadline: 13/1/2027 09:00. Detected automatically on PNCP.",
+     "accion": "Suppliers of cath lab supplies: review the items and attachments and bid before 13/1/2027."
+    }
+   }
+  },
+  {
    "id": "br-pncp-36507127000149-1-000252-2026",
    "nivel": "amarillo",
    "tipo": "licitacion",
@@ -393,6 +461,12 @@
      "tipo": "Edital",
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/36507127000149/compras/2026/252/arquivos/1",
      "fecha": "2026-12-17"
+    },
+    {
+     "titulo": "Termo de Homologacao",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/36507127000149/compras/2026/252/arquivos/2",
+     "fecha": "2026-12-18"
     }
    ],
    "fuente": {

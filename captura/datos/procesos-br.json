@@ -1,6 +1,164 @@
 {
- "actualizado": "2026-12-21",
+ "actualizado": "2026-12-22",
  "procesos": [
+  {
+   "id": "br-pncp-36507127000149-1-000252-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:36507127000149-1-000252/2026",
+    "proc:36507127000149:00001165/2026"
+   ],
+   "titulo": "AQUISIÇÃO DE EQUIPAMENTOS E MATERIAL PERMANENTE PARA ATENDER A UNIDADE DE ATENÇÃO ESPECIALIZADA EM SAÚDE (UPA)",
+   "comprador": "Fundo Municipal de Saúde de Barra Mansa",
+   "organismo": "FUNDO MUNICIPAL DE SAUDE",
+   "lugar": "Barra Mansa - RJ",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-17",
+   "fechaApertura": "2026-09-30T09:00",
+   "fechaCierre": "2026-09-30T09:01",
+   "montoEstimado": 1228479.99,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/36507127000149/2026/252",
+   "renglonesTotal": 109,
+   "renglones": [
+    {
+     "numero": "Item 32",
+     "descripcion": "CARDIODESFIBRILADOR C/ MARCA PASSO E MONITOR DE ELETROCARDIOGMA.",
+     "especialidad": "cdi",
+     "cantidad": 2,
+     "unidad": "UNIDADE",
+     "valorUnitarioEstimado": 24205.39,
+     "valorTotalEstimado": 48410.78,
+     "estado": "Homologado",
+     "adjudicado": {
+      "proveedor": "STARMEDICAL IMPORTACAO E EXPORTACAO DE PRODUTOS HOSPITALARES LTDA",
+      "valorUnitario": 18500,
+      "valorTotal": 37000,
+      "fecha": "2026-12-10"
+     }
+    },
+    {
+     "numero": "Item 74",
+     "descripcion": "MARCAPASSO CARDÍACO EXTERNO",
+     "especialidad": "marcapasos",
+     "cantidad": 1,
+     "unidad": "UNIDADE",
+     "valorUnitarioEstimado": 13209.75,
+     "valorTotalEstimado": 13209.75,
+     "estado": "Homologado",
+     "adjudicado": {
+      "proveedor": "FLORESCE MERCANTIL LTDA",
+      "valorUnitario": 13000,
+      "valorTotal": 13000,
+      "fecha": "2026-12-10"
+     }
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Edital",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/36507127000149/compras/2026/252/arquivos/1",
+     "fecha": "2026-12-17"
+    },
+    {
+     "titulo": "Termo de Homologacao",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/36507127000149/compras/2026/252/arquivos/2",
+     "fecha": "2026-12-18"
+    }
+   ],
+   "ganadores": [
+    "STARMEDICAL IMPORTACAO E EXPORTACAO DE PRODUTOS HOSPITALARES LTDA",
+    "FLORESCE MERCANTIL LTDA"
+   ],
+   "etapa": "adjudicacion",
+   "actualizacionFuente": "2026-12-17T10:26:30",
+   "historial": [
+    {
+     "fecha": "2026-12-17",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-22",
+     "etapa": "adjudicacion",
+     "detalle": "Modificación publicada en PNCP"
+    }
+   ],
+   "detectado": "2026-12-17",
+   "actualizado": "2026-12-22"
+  },
+  {
+   "id": "br-pncp-46377800000127-1-000062-2027",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:46377800000127-1-000062/2027",
+    "proc:46377800000127:20260496290"
+   ],
+   "titulo": "Formação de Ata de Registro de Preço para a aquisição  de correlatos 21(vinte e um ) itens para o Centro Médico da Polícia Militar Estado de São Paulo.",
+   "comprador": "ESP-CENTRO MEDICO",
+   "organismo": "SAO PAULO SECRETARIA DA SEGURANCA PUBLICA",
+   "lugar": "São Paulo - SP",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-21",
+   "fechaApertura": "2026-12-23T08:00",
+   "fechaCierre": "2027-01-13T09:00",
+   "montoEstimado": 622378.7,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/46377800000127/2027/62",
+   "renglonesTotal": 21,
+   "renglones": [
+    {
+     "numero": "Item 9",
+     "descripcion": "Cateter P/ Hemodinâmica aplicação: embolectomia, material: polímero, dimensões: cerca de 4 fr x 80, modelo: tipo fogarty, componente 1: balão de látex natural, esterilidade: estéril, uso único Conforme TR 210/2026",
+     "especialidad": "hemodinamia",
+     "cantidad": 20,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 133,
+     "valorTotalEstimado": 2660,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 10",
+     "descripcion": "Cateter P/ Hemodinâmica aplicação: embolectomia, material: polímero, dimensões: cerca de 6 fr x 80, modelo: tipo fogarty, componente 1: balão de látex natural, esterilidade: estéril, uso único Conforme TR 210/2026",
+     "especialidad": "hemodinamia",
+     "cantidad": 20,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 127.5,
+     "valorTotalEstimado": 2550,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "edital assinado e anexos juntos.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46377800000127/compras/2027/62/arquivos/1",
+     "fecha": "2026-12-21"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-21T22:28:18",
+   "historial": [
+    {
+     "fecha": "2026-12-22",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-22",
+   "actualizado": "2026-12-22"
+  },
   {
    "id": "br-pncp-38111778000140-1-000001-2027",
    "pais": "br",
@@ -1830,87 +1988,6 @@
    "actualizado": "2026-12-17"
   },
   {
-   "id": "br-pncp-36507127000149-1-000252-2026",
-   "pais": "br",
-   "fuentes": [
-    "PNCP"
-   ],
-   "claves": [
-    "pncp:36507127000149-1-000252/2026",
-    "proc:36507127000149:00001165/2026"
-   ],
-   "titulo": "AQUISIÇÃO DE EQUIPAMENTOS E MATERIAL PERMANENTE PARA ATENDER A UNIDADE DE ATENÇÃO ESPECIALIZADA EM SAÚDE (UPA)",
-   "comprador": "Fundo Municipal de Saúde de Barra Mansa",
-   "organismo": "FUNDO MUNICIPAL DE SAUDE",
-   "lugar": "Barra Mansa - RJ",
-   "modalidad": "Pregão - Eletrônico",
-   "situacion": "Divulgada no PNCP",
-   "fechaPublicacion": "2026-12-17",
-   "fechaApertura": "2026-09-30T09:00",
-   "fechaCierre": "2026-09-30T09:01",
-   "montoEstimado": 1228479.99,
-   "moneda": "BRL",
-   "url": "https://pncp.gov.br/app/editais/36507127000149/2026/252",
-   "renglonesTotal": 109,
-   "renglones": [
-    {
-     "numero": "Item 32",
-     "descripcion": "CARDIODESFIBRILADOR C/ MARCA PASSO E MONITOR DE ELETROCARDIOGMA.",
-     "especialidad": "cdi",
-     "cantidad": 2,
-     "unidad": "UNIDADE",
-     "valorUnitarioEstimado": 24205.39,
-     "valorTotalEstimado": 48410.78,
-     "estado": "Homologado",
-     "adjudicado": {
-      "proveedor": "STARMEDICAL IMPORTACAO E EXPORTACAO DE PRODUTOS HOSPITALARES LTDA",
-      "valorUnitario": 18500,
-      "valorTotal": 37000,
-      "fecha": "2026-12-10"
-     }
-    },
-    {
-     "numero": "Item 74",
-     "descripcion": "MARCAPASSO CARDÍACO EXTERNO",
-     "especialidad": "marcapasos",
-     "cantidad": 1,
-     "unidad": "UNIDADE",
-     "valorUnitarioEstimado": 13209.75,
-     "valorTotalEstimado": 13209.75,
-     "estado": "Homologado",
-     "adjudicado": {
-      "proveedor": "FLORESCE MERCANTIL LTDA",
-      "valorUnitario": 13000,
-      "valorTotal": 13000,
-      "fecha": "2026-12-10"
-     }
-    }
-   ],
-   "anexos": [
-    {
-     "titulo": "Edital",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/36507127000149/compras/2026/252/arquivos/1",
-     "fecha": "2026-12-17"
-    }
-   ],
-   "ganadores": [
-    "STARMEDICAL IMPORTACAO E EXPORTACAO DE PRODUTOS HOSPITALARES LTDA",
-    "FLORESCE MERCANTIL LTDA"
-   ],
-   "etapa": "adjudicacion",
-   "actualizacionFuente": "2026-12-17T10:26:30",
-   "historial": [
-    {
-     "fecha": "2026-12-17",
-     "etapa": "adjudicacion",
-     "detalle": "Detectado"
-    }
-   ],
-   "detectado": "2026-12-17",
-   "actualizado": "2026-12-17"
-  },
-  {
    "id": "br-pncp-82951351000142-1-000829-2026",
    "pais": "br",
    "fuentes": [
@@ -2983,7 +3060,7 @@
    "organismo": "MINISTERIO DA SAUDE",
    "lugar": "Rio de Janeiro - RJ",
    "modalidad": "Pregão - Eletrônico",
-   "situacion": "Divulgada no PNCP",
+   "situacion": "Suspensa",
    "fechaPublicacion": "2026-12-15",
    "fechaApertura": "2026-12-15T08:00",
    "fechaCierre": "2027-01-22T10:00",
