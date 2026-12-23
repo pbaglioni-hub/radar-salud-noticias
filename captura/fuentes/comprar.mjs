@@ -1,6 +1,7 @@
 // Argentina — COMPR.AR, lista pública "procesos con apertura próxima" (ASP.NET, sin login).
 // La lista trae el nombre del proceso (no los renglones) y no hay enlace directo a cada uno.
 import { clasificar } from '../lib/rubros.mjs';
+import { conReintentos } from '../lib/red.mjs';
 
 const BASE = 'https://comprar.gob.ar/';
 export const LISTA = `${BASE}Compras.aspx?qs=W1HXHGHtH10=`;
@@ -11,7 +12,9 @@ const des = (s) => String(s).replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromC
 const limpio = (s) => des(s.replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim();
 
 const galletas = new Map();
-async function pedirHtml(url, cuerpo) {
+// COMPR.AR corta conexiones sueltas: cada pedido se reintenta.
+const pedirHtml = (url, cuerpo) => conReintentos(() => pedirUna(url, cuerpo));
+async function pedirUna(url, cuerpo) {
   let actual = url, body = cuerpo;
   for (let salto = 0; salto < 6; salto++) {
     const r = await fetch(actual, {
@@ -19,6 +22,7 @@ async function pedirHtml(url, cuerpo) {
       redirect: 'manual',
       headers: {
         'User-Agent': 'RadarSalud/1.0 (+https://radarsalud.app)',
+        Connection: 'close',
         Cookie: [...galletas].map(([k, v]) => `${k}=${v}`).join('; '),
         ...(body ? { 'Content-Type': 'application/x-www-form-urlencoded' } : {}),
       },

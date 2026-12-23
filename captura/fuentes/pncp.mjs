@@ -110,10 +110,11 @@ export async function capturar(store, { dias = 2, log = console.log, maxPorModal
   const fin = new Date();
   const ini = new Date(Date.now() - (dias - 1) * 86400000);
   let revisadas = 0, deSalud = 0, conCardio = 0;
+  const caidas = [];
   for (const mod of MODALIDADES) {
     for (let pag = 1; pag <= maxPorModalidad; pag++) {
       const url = `${CONSULTA}/contratacoes/publicacao?dataInicial=${ymd(ini)}&dataFinal=${ymd(fin)}&codigoModalidadeContratacao=${mod}&pagina=${pag}&tamanhoPagina=50`;
-      const d = await pedir(url).catch((e) => (log(`PNCP mod ${mod} pág ${pag}: ${e.message}`), null));
+      const d = await pedir(url).catch((e) => (log(`PNCP mod ${mod} pág ${pag}: ${e.message}`), caidas.push(mod), null));
       if (!d?.data?.length) break;
       for (const c of d.data) {
         revisadas++;
@@ -130,6 +131,7 @@ export async function capturar(store, { dias = 2, log = console.log, maxPorModal
     }
   }
   log(`PNCP captura: ${revisadas} compras revisadas, ${deSalud} de salud abiertas por renglón, ${conCardio} con renglones de los rubros de Radar, nuevas o cambiadas`);
+  if (caidas.length) throw new Error(`PNCP no respondió en ${caidas.length} de ${MODALIDADES.length} modalidades: puede faltar algo de Brasil`);
 }
 
 // Proceso 3: seguimiento de lo que ya tenemos (resultados, atas, cambios) hasta 180 días.

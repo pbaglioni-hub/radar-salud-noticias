@@ -10,8 +10,8 @@ import { NOMBRES } from './lib/rubros.mjs';
 
 const RAIZ = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATOS = path.join(RAIZ, 'captura', 'datos');
-const ARCH = { br: ['noticias-br.json', 'adjudicaciones-br.json'], it: ['noticias-it.json', 'adjudicaciones-it.json'], es: ['noticias-es.json', 'adjudicaciones-es.json'], ar: ['noticias.json', 'adjudicaciones.json'] };
-const PAIS_ES = { br: 'Brasil', it: 'Italia', es: 'España', ar: 'Argentina' };
+const ARCH = { br: ['noticias-br.json', 'adjudicaciones-br.json'], it: ['noticias-it.json', 'adjudicaciones-it.json'], es: ['noticias-es.json', 'adjudicaciones-es.json'], ar: ['noticias.json', 'adjudicaciones.json'], mx: ['noticias-mx.json', 'adjudicaciones-mx.json'] };
+const PAIS_ES = { br: 'Brasil', it: 'Italia', es: 'España', ar: 'Argentina', mx: 'México' };
 const ESP_EN = { diabetes: 'diabetes', imagenes: 'diagnostic imaging', cirugia: 'general surgery', tavi: 'TAVI', mitral: 'mitral interventions', tricuspide: 'tricuspid interventions', soporte: 'circulatory support', electrofisiologia: 'electrophysiology', cdi: 'defibrillators / CRT-D', marcapasos: 'pacemakers / CRT-P', valvula_quirurgica: 'cardiac surgery', endoprotesis: 'endografts / aorta', oclusor: 'occluders', stent: 'stents', balon: 'balloons', hemodinamia: 'cath lab supplies' };
 const ETAPA_ES = { nueva: 'licita', modificacion: 'modifica la licitación de', plan: 'anuncia la compra de', adjudicacion: 'adjudica', orden_compra: 'firma acta/contrato de', prorroga: 'prorroga el contrato de' };
 const ETAPA_EN = { nueva: 'tenders', modificacion: 'amends its tender for', plan: 'announces a future purchase of', adjudicacion: 'awards', orden_compra: 'signs a price-registration/contract for', prorroga: 'extends the contract for' };
@@ -122,7 +122,9 @@ function noticiaDe(p) {
       },
     },
   };
-  return p.fuentes.includes('COMPR.AR') ? deComprar(noticia, p, listaEsp(esps), listaEsp(esps, true)) : noticia;
+  if (p.fuentes.includes('COMPR.AR')) return deComprar(noticia, p, listaEsp(esps), listaEsp(esps, true));
+  if (p.pais === 'mx') return deMexico(noticia, p, listaEsp(esps), listaEsp(esps, true));
+  return noticia;
 }
 
 // COMPR.AR publica el nombre del proceso, no los renglones: textos sin cantidades.
@@ -148,6 +150,83 @@ function deComprar(n, p, esp, espEn) {
       },
     },
   };
+}
+
+const mayus = (t) => t.replace(/^./, (c) => c.toUpperCase());
+const cuando = (iso, en) => (iso ? `${fechaDMA(iso.slice(0, 10))}${iso.length > 10 ? (en ? ' ' : ' a las ') + iso.slice(11, 16) : ''}` : '');
+
+// México: ComprasMX (partidas leídas en Postor Abierto) y portales estatales.
+function deMexico(n, p, esp, espEn) {
+  const numero = p.claves[0].slice(p.claves[0].indexOf(':') + 1);
+  const portal = p.fuentes[0] === 'ComprasMX' ? 'ComprasMX' : `el portal de compras de ${p.lugar}`;
+  const portalEn = p.fuentes[0] === 'ComprasMX' ? 'ComprasMX' : `the ${p.lugar} procurement portal`;
+  const k = p.renglones.length;
+  const deRubro = n.rubro === 'cardiovascular' ? 'cardiovasculares' : NOMBRES[n.rubro].deEs;
+  const deRubroEn = n.rubro === 'cardiovascular' ? 'cardiovascular' : NOMBRES[n.rubro].deEn;
+  const parte = p.renglonesTotal > 1 ? ` ${k} de sus ${p.renglonesTotal} partidas ${k === 1 ? 'es' : 'son'} ${k === 1 && n.rubro === 'cardiovascular' ? 'cardiovascular' : deRubro}.` : '';
+  const parteEn = p.renglonesTotal > 1 ? ` ${k} of its ${p.renglonesTotal} items ${k === 1 ? 'is' : 'are'} ${deRubroEn}.` : '';
+  const c = cuando(p.fechaCierre), cEn = cuando(p.fechaCierre, true);
+  return {
+    ...n,
+    titulo: `${mayus(esp)}: ${corto(p.comprador, 70)} – ${corto(p.titulo, 90)}`,
+    resumen: `${mayus((p.modalidad || 'licitación').toLowerCase())} ${numero} en ${portal}: "${corto(p.titulo, 220)}".${parte}${c ? ` Presentación y apertura de propuestas: ${c} (hora local).` : ''} Detectada automáticamente.`,
+    accion: `Revisar las partidas y las bases en ${portal} y presentar la propuesta${c ? ` antes del ${c}` : ''}.`,
+    licitaciones: p.renglones.slice(0, 60).map((r) => ({ numero: `${numero}${p.renglonesTotal > 1 ? ' – ' + r.numero : ''}`, objeto: corto(r.descripcion, 220), rubro: n.rubro, ...(p.fechaCierre ? { apertura: p.fechaCierre.slice(0, 10), ...(p.fechaCierre.length > 10 ? { hora: p.fechaCierre.slice(11, 16) } : {}) } : {}), lugar: p.fuentes[0] === 'ComprasMX' ? 'ComprasMX' : p.lugar, trad: { en: { objeto: corto(r.descripcion, 220) } } })),
+    fuente: { nombre: `Postor Abierto (datos de ${p.fuentes[0] === 'ComprasMX' ? 'ComprasMX' : 'portales estatales'}) – ${numero}`, url: p.url },
+    trad: { en: {
+      titulo: `${mayus(espEn)}: ${corto(p.comprador, 70)} – ${corto(p.titulo, 90)}`,
+      resumen: `Tender ${numero} on ${portalEn}: "${corto(p.titulo, 220)}".${parteEn}${cEn ? ` Bid submission and opening: ${cEn} (local time).` : ''} Detected automatically.`,
+      accion: `Review the items and terms on ${portalEn} and submit your bid${cEn ? ` before ${cEn}` : ''}.`,
+    } },
+  };
+}
+
+// PAMI: una noticia por delegación y rubro con todas sus compras abiertas (son muchas y chicas).
+function dePami(procesos, manual) {
+  const grupos = new Map();
+  for (const p of procesos) {
+    if (!p.fuentes?.includes('PAMI') || (p.fechaCierre || '').slice(0, 10) < hoy) continue;
+    const r = p.renglones[0];
+    // Nivel Central: si la tarea diaria ya cargó a mano la compra, no se repite.
+    if (p.destino === 'Nivel Central' && manual.includes(r.numero)) continue;
+    const k = `${p.destino}|${r.rubro}`;
+    if (!grupos.has(k)) grupos.set(k, []);
+    grupos.get(k).push(p);
+  }
+  return [...grupos.entries()].map(([k, ps]) => {
+    const [destino, rubro] = k.split('|');
+    ps.sort((a, b) => a.fechaCierre.localeCompare(b.fechaCierre) || a.id.localeCompare(b.id));
+    const esps = ps.map((p) => p.renglones[0].especialidad);
+    const esp = listaEsp(esps), espEn = listaEsp(esps, true);
+    const n = ps.length, una = n === 1;
+    const ini = cuando(ps[0].fechaCierre), fin = cuando(ps[n - 1].fechaCierre), iniEn = cuando(ps[0].fechaCierre, true), finEn = cuando(ps[n - 1].fechaCierre, true);
+    const fechas = una || ini === fin ? `Apertura: ${ini}` : `Aperturas del ${ini} al ${fin}`;
+    const fechasEn = una || ini === fin ? `Opening: ${iniEn}` : `Openings from ${iniEn} to ${finEn}`;
+    const muestra = ps.slice(0, 3).map((p) => `${p.renglones[0].numero} (${corto(p.titulo, 110)})`).join('; ');
+    return {
+      id: `ar-pami-${destino.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/-$/, '')}-${rubro}`,
+      nivel: 'amarillo',
+      tipo: 'licitacion',
+      rubro,
+      etapa: 'nueva',
+      fecha: ps.map((p) => p.detectado).sort().pop() || hoy,
+      ambito: destino === 'Nivel Central' ? 'Nación' : destino,
+      organismo: `PAMI – ${destino}`,
+      titulo: `${mayus(esp)}: PAMI ${destino} tiene ${una ? 'una compra abierta' : n + ' compras abiertas'}`,
+      resumen: `PAMI (${destino}) tiene en curso ${una ? 'una compra' : n + ' compras'} de ${esp}. ${fechas}. ${una ? 'Objeto' : 'Entre ellas'}: ${muestra}. Detectadas automáticamente en el buscador de compras de PAMI.`,
+      accion: 'Buscar el número en el buscador de compras de PAMI, bajar el pliego y cotizar antes de la apertura.',
+      licitaciones: ps.map((p) => ({ numero: `${p.modalidad} ${p.renglones[0].numero}`, objeto: corto(p.titulo, 220), rubro, apertura: p.fechaCierre.slice(0, 10), hora: p.fechaCierre.slice(11, 16), lugar: `PAMI ${destino}`, trad: { en: { objeto: corto(p.titulo, 220) } } })),
+      renglones_total: n,
+      claves: ps.flatMap((p) => p.claves),
+      fuente: { nombre: 'PAMI – Prestadores (buscador de compras)', url: ps[0].url },
+      automatica: true,
+      trad: { en: {
+        titulo: `${mayus(espEn)}: PAMI ${destino} has ${una ? 'one open purchase' : n + ' open purchases'}`,
+        resumen: `PAMI (${destino}) has ${una ? 'one ongoing purchase' : n + ' ongoing purchases'} for ${espEn}. ${fechasEn}. ${una ? 'Item' : 'Including'}: ${muestra}. Detected automatically in PAMI's purchasing search.`,
+        accion: "Look up the number in PAMI's purchasing search, download the documents and quote before the opening.",
+      } },
+    };
+  });
 }
 
 // Adjudicaciones con precio por ítem (PNCP trae proveedor y precio homologado por ítem).
@@ -198,7 +277,8 @@ for (const [pais, [fNot, fAdj]] of Object.entries(ARCH)) {
   const not = leer(path.join(RAIZ, fNot));
   const adj = leer(path.join(RAIZ, fAdj));
   // Limpieza: noticias/adjudicaciones automáticas cuyo proceso ya no está en la captura (filtro más fino).
-  const vigentes = new Set(leer(fp).procesos.flatMap((p) => porRubro(p).map((g) => g.idNoticia)));
+  const pami = pais === 'ar' ? dePami(leer(fp).procesos, JSON.stringify(not.noticias.filter((x) => !x.automatica && /PAMI/.test(x.organismo)))) : [];
+  const vigentes = new Set([...leer(fp).procesos.flatMap((p) => porRubro(p).map((g) => g.idNoticia)), ...pami.map((n) => n.id)]);
   const idsProceso = leer(fp).procesos.map((p) => p.id);
   const antesN = not.noticias.length, antesA = adj.adjudicaciones.length;
   not.noticias = not.noticias.filter((x) => !x.automatica || vigentes.has(x.id));
@@ -207,12 +287,18 @@ for (const [pais, [fNot, fAdj]] of Object.entries(ARCH)) {
   const textoNot = JSON.stringify(not.noticias);
   const textoAdj = JSON.stringify(adj.adjudicaciones);
   let nuevas = 0, actualizadas = 0, adjNuevas = 0;
+  for (const n of pami) {
+    const i = not.noticias.findIndex((x) => x.id === n.id);
+    if (i < 0) not.noticias.push(n), nuevas++;
+    else if (JSON.stringify(not.noticias[i]) !== JSON.stringify(n)) (not.noticias[i] = n), actualizadas++;
+  }
   for (const p of procs) {
+    if (p.fuentes.includes('PAMI')) continue;
     for (const g of porRubro(p)) {
     // En los rubros nuevos solo entran licitaciones abiertas (o ya publicadas, para actualizarlas).
     const abierta = g.renglones.some((r) => (r.cierre || g.fechaCierre || '').slice(0, 10) >= hoy);
     // De la plataforma española entran solo abiertas: publica miles de compras chicas ya cerradas.
-    if ((g.rubro !== 'cardiovascular' || ['PLACSP', 'COMPR.AR'].includes(g.fuentes.join())) && !abierta && !not.noticias.some((x) => x.id === g.idNoticia)) continue;
+    if ((g.rubro !== 'cardiovascular' || ['PLACSP', 'COMPR.AR', 'ComprasMX', 'Portal estatal'].includes(g.fuentes.join())) && !abierta && !not.noticias.some((x) => x.id === g.idNoticia)) continue;
     const n = noticiaDe(g);
     const i = not.noticias.findIndex((x) => x.id === n.id);
     if (i >= 0) {

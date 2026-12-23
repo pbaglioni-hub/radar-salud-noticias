@@ -41,7 +41,9 @@ node captura/run.mjs --solo ted --dias 15
 node captura/run.mjs --solo pncp --dias 1 --sin-seguimiento
 ```
 
-## Fuentes agregadas el 22/12/2026
+## Fuentes agregadas el 22 y 23/12/2026
 
-- `fuentes/placsp.mjs`: España, feed de datos abiertos de la Plataforma de Contratación. Lee desde la última entrada procesada (`estado.placsp.hasta`).
-- `fuentes/comprar.mjs`: Argentina, lista "apertura próxima" de COMPR.AR.
+- `fuentes/placsp.mjs`: España, dos feeds de datos abiertos (organismos del Estado y autonomías). Descarga en paralelo; si algo falla, la próxima corrida vuelve a leer desde el mismo punto (`estado.placsp`, `estado.placspAutonomias`).
+- `fuentes/comprar.mjs`: Argentina, lista "apertura próxima" de COMPR.AR, con reintentos.
+- `fuentes/pami.mjs`: Argentina, buscador de compras en curso de PAMI.
+- `fuentes/postor.mjs`: México, API pública de Postor Abierto (CC BY 4.0).
