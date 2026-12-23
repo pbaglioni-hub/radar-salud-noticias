@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22",
+ "actualizado": "2026-12-23",
  "procesos": [
   {
    "id": "it-ted-811c1975-1c74-41b8-8989-67f8da534b43",
@@ -499,10 +499,646 @@
      "fecha": "2026-12-22",
      "etapa": "adjudicacion",
      "detalle": "Datos actualizados"
+    },
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Datos actualizados"
     }
    ],
    "detectado": "2026-12-16",
-   "actualizado": "2026-12-22"
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "it-ted-6aa3f163-a519-4268-b3eb-7843cbefea51",
+   "pais": "it",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:895404-2026",
+    "tedproc:6aa3f163-a519-4268-b3eb-7843cbefea51",
+    "exp:it:833 - Ecotomografi 3"
+   ],
+   "titulo": "Fornitura di ecotomografi per le Aziende Sanitarie della Regione Emilia-Romagna",
+   "comprador": "INTERCENT-ER AGENZIA REGIONALE DI SVILUPPO DEI MERCATI TELEMATICI",
+   "lugar": "Bologna",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-23",
+   "fechaCierre": null,
+   "montoEstimado": 67601342.18,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/it/notice/-/detail/895404-2026",
+   "renglonesTotal": 5,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Fornitura in acquisto e a noleggio di ecotomografi multidisciplinari e servizio di manutenzione connesso",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33112000",
+     "valorTotalEstimado": 19578720,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 2",
+     "descripcion": "Fornitura in acquisto e a noleggio di ecotomografi cardiologici e servizio di manutenzione connesso",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33112000",
+     "valorTotalEstimado": 17454000,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 3",
+     "descripcion": "Fornitura in acquisto e a noleggio di ecotomografi ostetrico – ginecologici e servizio di manutenzione connesso",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33112000",
+     "valorTotalEstimado": 16076162.18,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 4",
+     "descripcion": "Fornitura in acquisto e a noleggio di ecotomografi portatili e servizio di manutenzione connesso",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33112000",
+     "valorTotalEstimado": 8476860,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 5",
+     "descripcion": "Fornitura in acquisto e a noleggio di ecotomografi per anestesia e rianimazione e servizio di manutenzione connesso",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33112000",
+     "valorTotalEstimado": 6015600,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 895404-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/895404-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "GE MEDICAL SYSTEMS ITALIA S.P.A",
+    "SAMSUNG ELECTRONICS ITALIA S.P.A.",
+    "ESAOTE S.P.A.",
+    "GE MEDICAL SYSTEMS ITALIA S.P.A",
+    "S.I.D.EM. SPA",
+    "GE MEDICAL SYSTEMS ITALIA S.P.A",
+    "SAMSUNG ELECTRONICS ITALIA S.P.A.",
+    "GE MEDICAL SYSTEMS ITALIA S.P.A",
+    "SAMSUNG ELECTRONICS ITALIA S.P.A.",
+    "MINDRAY MEDICAL ITALY S.R.L.",
+    "GE MEDICAL SYSTEMS ITALIA S.P.A",
+    "ESAOTE S.P.A."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 895404-2026: GE MEDICAL SYSTEMS ITALIA S.P.A, SAMSUNG ELECTRONICS ITALIA S.P.A., ESAOTE S.P.A., GE MEDICAL SYSTEMS ITALIA S.P.A, S.I.D.EM. SPA, GE MEDICAL SYSTEMS ITALIA S.P.A (valor 56.334.451,82 EUR)",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "it-ted-7e3663fb-43d2-4135-b3de-d7156b899a4b",
+   "pais": "it",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:896375-2026",
+    "tedproc:7e3663fb-43d2-4135-b3de-d7156b899a4b",
+    "exp:it:6748723"
+   ],
+   "titulo": "Fornitura di n. 2 Tomografi a Risonanza Magnetica",
+   "comprador": "AZIENDA SANITARIA PROVINCIALE DI REGGIO CALABRIA",
+   "lugar": "REGGIO DI CALABRIA",
+   "modalidad": "cn-standard",
+   "fechaPublicacion": "2026-12-23",
+   "fechaCierre": "2026-12-30",
+   "montoEstimado": 799077.48,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/it/notice/-/detail/896375-2026",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Tomografi a risonanza magnetica completo di accessori e servizi connessi",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33113000",
+     "valorTotalEstimado": 799077.48,
+     "cierre": "2026-12-30"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 896375-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/896375-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "it-ted-d7403be2-ed6f-4e10-89c8-2a314e05dea8",
+   "pais": "it",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:895292-2026",
+    "tedproc:d7403be2-ed6f-4e10-89c8-2a314e05dea8",
+    "exp:it:GA-00128"
+   ],
+   "titulo": "Pacemaker e Defibrillatori",
+   "comprador": "C.U.C. Regione Molise",
+   "lugar": "Campobasso",
+   "modalidad": "cn-standard",
+   "fechaPublicacion": "2026-12-23",
+   "fechaCierre": "2027-02-19",
+   "montoEstimado": 72868400,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/it/notice/-/detail/895292-2026",
+   "renglonesTotal": 48,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Sistema di stimolazione transcatetere monocamerale VVI leadless RMI compatibile total body",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 936000,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 2",
+     "descripcion": "Sistema di stimolazione transcatetere monocamerale leadless RMI compatibile total body VDD",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 1056000,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 3",
+     "descripcion": "Sistema di stimolazione transcatetere monocamerale leadless RMI compatibile total body AAI",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 840000,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 4",
+     "descripcion": "Pacemaker monocamerale bassa fascia RMI con relativo catetere",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 316800,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 5",
+     "descripcion": "Pacemaker monocamerale alta fascia RMI, con relativo catetere e dispositivo per controllo remoto",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 292800,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 6",
+     "descripcion": "Pacemaker bicamerale bassa fascia RMI con relativi elettrocateteri e possibilità di dispositivo per controllo remoto",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 840000,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 7",
+     "descripcion": "Pacemaker bicamerale alta fascia RMI con relativi elettrocateteri e possibilità di dispositivo per controllo remoto",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 2856000,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 8",
+     "descripcion": "Pacemaker biventricolare alta fascia RMI con relativi elettrocateteri e possibilità di dispositivo per controllo remoto",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 456000,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 9",
+     "descripcion": "Defibrillatore monocamerale bassa fascia RMI compatibili con relativi cateteri e possibilità di dispositivo per controllo remoto",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 852000,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 10",
+     "descripcion": "Defibrillatore monocamerale alta fascia RMI compatibili in grado di immagazzinare almeno 40J con relativi cateteri e possibilità di dispositivo per controllo remoto",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 3936000,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 11",
+     "descripcion": "Defibrillatore bicamerale bassa fascia RMI compatibile con relativi elettrocateteri e possibilità di dispositivo per controllo remoto",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 2520000,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 12",
+     "descripcion": "Defibrillatore bicamerale alta fascia RMI compatibile in grado di immagazzinare almeno 40 J, con relativi elettrocateteri e possibilità di dispositivo per controllo remoto",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 10080000,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 13",
+     "descripcion": "Defibrillatore biventricolare bassa fascia RMI compatibile con relativi elettrocateteri e possibilità di dispositivo per il controllo remoto",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 2760000,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 14",
+     "descripcion": "Defibrillatore biventricolare alta fascia RMI compatibile in grado di immagazzinare almeno 40J, con relativi elettrocateteri e possibilità di dispositivo per il controllo remoto",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 6240000,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 15",
+     "descripcion": "Dispositivo per la modulazione della contrattilità miocardica per il trattamento dello scompenso cardiaco pacing",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 2040000,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 16",
+     "descripcion": "Defibrillatore esterno, indossabile temporaneo",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 15984000,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 17",
+     "descripcion": "Defibrillatore impiantabile senza catetere trans venoso",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 3200000,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 18",
+     "descripcion": "Loop recorder iniettabile durata minima 2,5 anni",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 2640000,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 19",
+     "descripcion": "Cateteri da elettrostimolazione e/o defibrillazione posizionabili sul sistema di conduzione cardiaco con relativo delivery system",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 480000,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 20",
+     "descripcion": "Cateteri studio elettrofisiologico orientabili quadripolari e decapolari",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 510000,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 21",
+     "descripcion": "Cateteri studio elettrofisiologico curva fissa",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 128000,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 22",
+     "descripcion": "Elettrocateteri multipolari diagnostici per mappaggio ad alta densità con tecnologia contact e sensore magnetico",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 456000,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 23",
+     "descripcion": "Elettrocateteri multipolari diagnostici per mappaggio ad alta densità",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 136000,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 24",
+     "descripcion": "Kit dotato di ablatore irrigato e patch di mappaggio ed ablazione con sistema elettroanatomico per aritmie complesse (elettrodo rigido in punta)",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 256000,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 25",
+     "descripcion": "Kit dotato di ablatore irrigato e patch di mappaggio ed ablazione con sistema elettroanatomico per aritmie complesse",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 152000,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 26",
+     "descripcion": "Kit dotato di ablatore lineare per l'ablazione RF e PFA delle aritmie cardiache dotato di sensore magnetico",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 760000,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 27",
+     "descripcion": "Kit dotato di ablatore irrigato e patch di mappaggio ed ablazione con sistema elettroanatomico per aritmie complesse (elettrodo flessibile in punta)",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 1280000,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 28",
+     "descripcion": "Cateteri ablazione TC one shot forma Pallone PFA",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 1320000,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 29",
+     "descripcion": "Cateteri ablazione non irrigati",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 60000,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 30",
+     "descripcion": "Introduttori curva fissa per puntura transettale",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 60000,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 31",
+     "descripcion": "Aghi BRK puntura transettale",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 80000,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 32",
+     "descripcion": "Introduttori transettali curva mobile",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 120000,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 33",
+     "descripcion": "Cateteri ablazione TC one shot PFA",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 320000,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 34",
+     "descripcion": "Elettrocatere ablazione PFA",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 600000,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 35",
+     "descripcion": "Kit per crioablazione con catetere a pallone dotato di 7 sensori",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 320000,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 36",
+     "descripcion": "Sistema di Occlusione percutanea Auricola Sx",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 320000,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 37",
+     "descripcion": "Soluzione antimicrobica contro biofilm ed infezioni dei CIED",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 512000,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 38",
+     "descripcion": "Dispositivo medico per emostasi, completamente riassorbibile, costituito da una matrice di collagene bovino purificato impregnata di gentamicina solfato (un antibiotico aminoglicosidico)",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 1200000,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 39",
+     "descripcion": "Sistema con indicazione alla prevenzione delle infezioni per dispositivi impiantabili a rilascio costante di antibiotico",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 3840000,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 40",
+     "descripcion": "Set elettrobisturi al titanio e sua piastra dedicata + generatore in service gratuito",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33123000",
+     "valorTotalEstimado": 480000,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 41",
+     "descripcion": "Coppie piastre per defibrillazione /cardioversione/ stimolazione",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 64000,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 42",
+     "descripcion": "Kit monouso per impianto PM e icd personalizzabile",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 224000,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 43",
+     "descripcion": "Introduttori Peel away vari french e lunghezza per impianto PM ed ICD",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 120000,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 44",
+     "descripcion": "Cateteri bipolari di varie curve per elettrostimolazione provvisoria ventricolare dx",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 216000,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 45",
+     "descripcion": "Introduttori valvolati per accesso venoso ed arterioso",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 100000,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 46",
+     "descripcion": "Bendaggio compressivo per tasca chirurgica: dispositivo medico monouso progettato specificamente per applicare una compressione mirata e uniforme sulla \"tasca\" sottocutanea in cui viene inserito pacemaker o ICD, cuscinetto di schiuma",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 640000,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 47",
+     "descripcion": "Stimolatore cardiaco per elettrofisiologia",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 134400,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 48",
+     "descripcion": "Poligrafo da elettrofisiologia",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cpv": "33123000",
+     "valorTotalEstimado": 134400,
+     "cierre": "2027-02-19"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 895292-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/895292-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
   },
   {
    "id": "it-ted-eebe72f2-a3b0-4bf9-bca5-dffc8599649b",

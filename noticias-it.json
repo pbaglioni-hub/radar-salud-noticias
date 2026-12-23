@@ -2,46 +2,759 @@
  "actualizado": "2026-12-23",
  "noticias": [
   {
-   "id": "it-sardegna-rtcgm-897030-2026",
+   "id": "it-ted-7e3663fb-43d2-4135-b3de-d7156b899a4b-imagenes",
    "nivel": "amarillo",
    "tipo": "licitacion",
-   "rubro": "diabetes",
+   "rubro": "imagenes",
    "etapa": "nueva",
    "fecha": "2026-12-23",
-   "ambito": "Cagliari (Cerdeña)",
-   "organismo": "Regione Autonoma della Sardegna",
-   "titulo": "Diabetes: Cerdeña licita monitoreo continuo de glucosa (rtCGM) por 44 millones de euros",
-   "resumen": "La Región Autónoma de Cerdeña publicó en TED (aviso 897030-2026) la licitación \"Diabetologia Territoriale\": un lote de sistemas de monitoreo de glucosa en tiempo real (rtCGM) para pacientes adultos y pediátricos, con un valor estimado de 44.017.609 €. Cierre de ofertas: 17 de febrero de 2027.",
-   "accion": "Proveedores de monitoreo continuo de glucosa: revisar los pliegos y ofertar antes del 17 de febrero.",
-   "fuente": {
-    "nombre": "TED (Diario Oficial de la UE) – 897030-2026",
-    "url": "https://ted.europa.eu/es/notice/-/detail/897030-2026"
-   },
+   "ambito": "REGGIO DI CALABRIA",
+   "organismo": "AZIENDA SANITARIA PROVINCIALE DI REGGIO CALABRIA",
+   "titulo": "Diagnóstico por imágenes: AZIENDA SANITARIA PROVINCIALE DI REGGIO CALABRIA licita 1 renglón de diagnóstico por imágenes por 799.077 €",
+   "resumen": "AZIENDA SANITARIA PROVINCIALE DI REGGIO CALABRIA publicó \"Fornitura di n. 2 Tomografi a Risonanza Magnetica\" (1 renglón). Productos: diagnóstico por imágenes. Valor estimado de los renglones de diagnóstico por imágenes: 799.077 €. Cierre de ofertas: 30/12/2026. Detectado automáticamente en TED.",
+   "accion": "Proveedores de diagnóstico por imágenes: revisar los renglones y los anexos y ofertar antes del 30/12/2026.",
    "licitaciones": [
     {
-     "numero": "Lote 1 (TED 897030-2026)",
-     "objeto": "Sistemas de monitoreo glucémico en tiempo real (rtCGM) para adultos y pediátricos",
-     "apertura": "2027-02-17",
-     "rubro": "diabetes",
-     "lugar": "TED · cierre de ofertas",
+     "numero": "Lote 1 (TED 896375-2026)",
+     "objeto": "Tomografi a risonanza magnetica completo di accessori e servizi connessi",
+     "rubro": "imagenes",
      "trad": {
       "en": {
-       "objeto": "Real-time glucose monitoring systems (rtCGM) for adult and pediatric patients"
+       "objeto": "Tomografi a risonanza magnetica completo di accessori e servizi connessi"
       }
      },
-     "monto": "44.017.609 €"
+     "apertura": "2026-12-30",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "799.077 €"
     }
    ],
-   "claves": [
-    "ted:897030-2026",
-    "tedproc:59cf6b2b-39eb-4622-b419-3f7603463509"
-   ],
    "renglones_total": 1,
+   "claves": [
+    "ted:896375-2026",
+    "tedproc:7e3663fb-43d2-4135-b3de-d7156b899a4b",
+    "exp:it:6748723"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 896375-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/896375-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 896375-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/896375-2026"
+   },
+   "automatica": true,
    "trad": {
     "en": {
-     "titulo": "Diabetes: Sardinia tenders real-time continuous glucose monitoring (rtCGM) worth EUR 44 million",
-     "resumen": "The Autonomous Region of Sardinia published the \"Diabetologia Territoriale\" tender on TED (notice 897030-2026): one lot of real-time glucose monitoring systems (rtCGM) for adult and pediatric patients, with an estimated value of EUR 44,017,609. Bids close on February 17, 2027.",
-     "accion": "Continuous glucose monitoring suppliers: review the tender documents and bid before February 17."
+     "titulo": "Diagnostic imaging: AZIENDA SANITARIA PROVINCIALE DI REGGIO CALABRIA tenders 1 imaging item worth 799.077 €",
+     "resumen": "AZIENDA SANITARIA PROVINCIALE DI REGGIO CALABRIA published \"Fornitura di n. 2 Tomografi a Risonanza Magnetica\" (1 item). Products: diagnostic imaging. Estimated value of the imaging items: 799.077 €. Bid deadline: 30/12/2026. Detected automatically on TED.",
+     "accion": "Suppliers of diagnostic imaging: review the items and attachments and bid before 30/12/2026."
+    }
+   }
+  },
+  {
+   "id": "it-ted-d7403be2-ed6f-4e10-89c8-2a314e05dea8",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-23",
+   "ambito": "Campobasso",
+   "organismo": "C.U.C. Regione Molise",
+   "titulo": "Marcapasos / CRT-P, desfibriladores / CRT-D, electrofisiología: C.U.C. Regione Molise licita 47 renglones cardiovasculares por 72.388.400 €",
+   "resumen": "C.U.C. Regione Molise publicó \"Pacemaker e Defibrillatori\" (47 de 48 renglones son cardiovasculares). Productos: marcapasos / CRT-P, desfibriladores / CRT-D, electrofisiología. Valor estimado de los renglones cardiovasculares: 72.388.400 €. Cierre de ofertas: 19/2/2027. Detectado automáticamente en TED.",
+   "accion": "Proveedores de marcapasos / CRT-P, desfibriladores / CRT-D, electrofisiología: revisar los renglones y los anexos y ofertar antes del 19/2/2027.",
+   "licitaciones": [
+    {
+     "numero": "Lote 1 (TED 895292-2026)",
+     "objeto": "Sistema di stimolazione transcatetere monocamerale VVI leadless RMI compatibile total body",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Sistema di stimolazione transcatetere monocamerale VVI leadless RMI compatibile total body"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "936.000 €"
+    },
+    {
+     "numero": "Lote 2 (TED 895292-2026)",
+     "objeto": "Sistema di stimolazione transcatetere monocamerale leadless RMI compatibile total body VDD",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Sistema di stimolazione transcatetere monocamerale leadless RMI compatibile total body VDD"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "1.056.000 €"
+    },
+    {
+     "numero": "Lote 3 (TED 895292-2026)",
+     "objeto": "Sistema di stimolazione transcatetere monocamerale leadless RMI compatibile total body AAI",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Sistema di stimolazione transcatetere monocamerale leadless RMI compatibile total body AAI"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "840.000 €"
+    },
+    {
+     "numero": "Lote 4 (TED 895292-2026)",
+     "objeto": "Pacemaker monocamerale bassa fascia RMI con relativo catetere",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Pacemaker monocamerale bassa fascia RMI con relativo catetere"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "316.800 €"
+    },
+    {
+     "numero": "Lote 5 (TED 895292-2026)",
+     "objeto": "Pacemaker monocamerale alta fascia RMI, con relativo catetere e dispositivo per controllo remoto",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Pacemaker monocamerale alta fascia RMI, con relativo catetere e dispositivo per controllo remoto"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "292.800 €"
+    },
+    {
+     "numero": "Lote 6 (TED 895292-2026)",
+     "objeto": "Pacemaker bicamerale bassa fascia RMI con relativi elettrocateteri e possibilità di dispositivo per controllo remoto",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Pacemaker bicamerale bassa fascia RMI con relativi elettrocateteri e possibilità di dispositivo per controllo remoto"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "840.000 €"
+    },
+    {
+     "numero": "Lote 7 (TED 895292-2026)",
+     "objeto": "Pacemaker bicamerale alta fascia RMI con relativi elettrocateteri e possibilità di dispositivo per controllo remoto",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Pacemaker bicamerale alta fascia RMI con relativi elettrocateteri e possibilità di dispositivo per controllo remoto"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "2.856.000 €"
+    },
+    {
+     "numero": "Lote 8 (TED 895292-2026)",
+     "objeto": "Pacemaker biventricolare alta fascia RMI con relativi elettrocateteri e possibilità di dispositivo per controllo remoto",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Pacemaker biventricolare alta fascia RMI con relativi elettrocateteri e possibilità di dispositivo per controllo remoto"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "456.000 €"
+    },
+    {
+     "numero": "Lote 9 (TED 895292-2026)",
+     "objeto": "Defibrillatore monocamerale bassa fascia RMI compatibili con relativi cateteri e possibilità di dispositivo per controllo remoto",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Defibrillatore monocamerale bassa fascia RMI compatibili con relativi cateteri e possibilità di dispositivo per controllo remoto"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "852.000 €"
+    },
+    {
+     "numero": "Lote 10 (TED 895292-2026)",
+     "objeto": "Defibrillatore monocamerale alta fascia RMI compatibili in grado di immagazzinare almeno 40J con relativi cateteri e possibilità di dispositivo per controllo remoto",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Defibrillatore monocamerale alta fascia RMI compatibili in grado di immagazzinare almeno 40J con relativi cateteri e possibilità di dispositivo per controllo remoto"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "3.936.000 €"
+    },
+    {
+     "numero": "Lote 11 (TED 895292-2026)",
+     "objeto": "Defibrillatore bicamerale bassa fascia RMI compatibile con relativi elettrocateteri e possibilità di dispositivo per controllo remoto",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Defibrillatore bicamerale bassa fascia RMI compatibile con relativi elettrocateteri e possibilità di dispositivo per controllo remoto"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "2.520.000 €"
+    },
+    {
+     "numero": "Lote 12 (TED 895292-2026)",
+     "objeto": "Defibrillatore bicamerale alta fascia RMI compatibile in grado di immagazzinare almeno 40 J, con relativi elettrocateteri e possibilità di dispositivo per controllo remoto",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Defibrillatore bicamerale alta fascia RMI compatibile in grado di immagazzinare almeno 40 J, con relativi elettrocateteri e possibilità di dispositivo per controllo remoto"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "10.080.000 €"
+    },
+    {
+     "numero": "Lote 13 (TED 895292-2026)",
+     "objeto": "Defibrillatore biventricolare bassa fascia RMI compatibile con relativi elettrocateteri e possibilità di dispositivo per il controllo remoto",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Defibrillatore biventricolare bassa fascia RMI compatibile con relativi elettrocateteri e possibilità di dispositivo per il controllo remoto"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "2.760.000 €"
+    },
+    {
+     "numero": "Lote 14 (TED 895292-2026)",
+     "objeto": "Defibrillatore biventricolare alta fascia RMI compatibile in grado di immagazzinare almeno 40J, con relativi elettrocateteri e possibilità di dispositivo per il controllo remoto",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Defibrillatore biventricolare alta fascia RMI compatibile in grado di immagazzinare almeno 40J, con relativi elettrocateteri e possibilità di dispositivo per il controllo remoto"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "6.240.000 €"
+    },
+    {
+     "numero": "Lote 15 (TED 895292-2026)",
+     "objeto": "Dispositivo per la modulazione della contrattilità miocardica per il trattamento dello scompenso cardiaco pacing",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Dispositivo per la modulazione della contrattilità miocardica per il trattamento dello scompenso cardiaco pacing"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "2.040.000 €"
+    },
+    {
+     "numero": "Lote 16 (TED 895292-2026)",
+     "objeto": "Defibrillatore esterno, indossabile temporaneo",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Defibrillatore esterno, indossabile temporaneo"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "15.984.000 €"
+    },
+    {
+     "numero": "Lote 17 (TED 895292-2026)",
+     "objeto": "Defibrillatore impiantabile senza catetere trans venoso",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Defibrillatore impiantabile senza catetere trans venoso"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "3.200.000 €"
+    },
+    {
+     "numero": "Lote 18 (TED 895292-2026)",
+     "objeto": "Loop recorder iniettabile durata minima 2,5 anni",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Loop recorder iniettabile durata minima 2,5 anni"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "2.640.000 €"
+    },
+    {
+     "numero": "Lote 19 (TED 895292-2026)",
+     "objeto": "Cateteri da elettrostimolazione e/o defibrillazione posizionabili sul sistema di conduzione cardiaco con relativo delivery system",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Cateteri da elettrostimolazione e/o defibrillazione posizionabili sul sistema di conduzione cardiaco con relativo delivery system"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "480.000 €"
+    },
+    {
+     "numero": "Lote 20 (TED 895292-2026)",
+     "objeto": "Cateteri studio elettrofisiologico orientabili quadripolari e decapolari",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Cateteri studio elettrofisiologico orientabili quadripolari e decapolari"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "510.000 €"
+    },
+    {
+     "numero": "Lote 21 (TED 895292-2026)",
+     "objeto": "Cateteri studio elettrofisiologico curva fissa",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Cateteri studio elettrofisiologico curva fissa"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "128.000 €"
+    },
+    {
+     "numero": "Lote 22 (TED 895292-2026)",
+     "objeto": "Elettrocateteri multipolari diagnostici per mappaggio ad alta densità con tecnologia contact e sensore magnetico",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Elettrocateteri multipolari diagnostici per mappaggio ad alta densità con tecnologia contact e sensore magnetico"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "456.000 €"
+    },
+    {
+     "numero": "Lote 23 (TED 895292-2026)",
+     "objeto": "Elettrocateteri multipolari diagnostici per mappaggio ad alta densità",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Elettrocateteri multipolari diagnostici per mappaggio ad alta densità"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "136.000 €"
+    },
+    {
+     "numero": "Lote 24 (TED 895292-2026)",
+     "objeto": "Kit dotato di ablatore irrigato e patch di mappaggio ed ablazione con sistema elettroanatomico per aritmie complesse (elettrodo rigido in punta)",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Kit dotato di ablatore irrigato e patch di mappaggio ed ablazione con sistema elettroanatomico per aritmie complesse (elettrodo rigido in punta)"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "256.000 €"
+    },
+    {
+     "numero": "Lote 25 (TED 895292-2026)",
+     "objeto": "Kit dotato di ablatore irrigato e patch di mappaggio ed ablazione con sistema elettroanatomico per aritmie complesse",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Kit dotato di ablatore irrigato e patch di mappaggio ed ablazione con sistema elettroanatomico per aritmie complesse"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "152.000 €"
+    },
+    {
+     "numero": "Lote 26 (TED 895292-2026)",
+     "objeto": "Kit dotato di ablatore lineare per l'ablazione RF e PFA delle aritmie cardiache dotato di sensore magnetico",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Kit dotato di ablatore lineare per l'ablazione RF e PFA delle aritmie cardiache dotato di sensore magnetico"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "760.000 €"
+    },
+    {
+     "numero": "Lote 27 (TED 895292-2026)",
+     "objeto": "Kit dotato di ablatore irrigato e patch di mappaggio ed ablazione con sistema elettroanatomico per aritmie complesse (elettrodo flessibile in punta)",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Kit dotato di ablatore irrigato e patch di mappaggio ed ablazione con sistema elettroanatomico per aritmie complesse (elettrodo flessibile in punta)"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "1.280.000 €"
+    },
+    {
+     "numero": "Lote 28 (TED 895292-2026)",
+     "objeto": "Cateteri ablazione TC one shot forma Pallone PFA",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Cateteri ablazione TC one shot forma Pallone PFA"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "1.320.000 €"
+    },
+    {
+     "numero": "Lote 29 (TED 895292-2026)",
+     "objeto": "Cateteri ablazione non irrigati",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Cateteri ablazione non irrigati"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "60.000 €"
+    },
+    {
+     "numero": "Lote 30 (TED 895292-2026)",
+     "objeto": "Introduttori curva fissa per puntura transettale",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Introduttori curva fissa per puntura transettale"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "60.000 €"
+    },
+    {
+     "numero": "Lote 31 (TED 895292-2026)",
+     "objeto": "Aghi BRK puntura transettale",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Aghi BRK puntura transettale"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "80.000 €"
+    },
+    {
+     "numero": "Lote 32 (TED 895292-2026)",
+     "objeto": "Introduttori transettali curva mobile",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Introduttori transettali curva mobile"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "120.000 €"
+    },
+    {
+     "numero": "Lote 33 (TED 895292-2026)",
+     "objeto": "Cateteri ablazione TC one shot PFA",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Cateteri ablazione TC one shot PFA"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "320.000 €"
+    },
+    {
+     "numero": "Lote 34 (TED 895292-2026)",
+     "objeto": "Elettrocatere ablazione PFA",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Elettrocatere ablazione PFA"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "600.000 €"
+    },
+    {
+     "numero": "Lote 35 (TED 895292-2026)",
+     "objeto": "Kit per crioablazione con catetere a pallone dotato di 7 sensori",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Kit per crioablazione con catetere a pallone dotato di 7 sensori"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "320.000 €"
+    },
+    {
+     "numero": "Lote 36 (TED 895292-2026)",
+     "objeto": "Sistema di Occlusione percutanea Auricola Sx",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Sistema di Occlusione percutanea Auricola Sx"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "320.000 €"
+    },
+    {
+     "numero": "Lote 37 (TED 895292-2026)",
+     "objeto": "Soluzione antimicrobica contro biofilm ed infezioni dei CIED",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Soluzione antimicrobica contro biofilm ed infezioni dei CIED"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "512.000 €"
+    },
+    {
+     "numero": "Lote 38 (TED 895292-2026)",
+     "objeto": "Dispositivo medico per emostasi, completamente riassorbibile, costituito da una matrice di collagene bovino purificato impregnata di gentamicina solfato (un antibiotico aminoglicosidico)",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Dispositivo medico per emostasi, completamente riassorbibile, costituito da una matrice di collagene bovino purificato impregnata di gentamicina solfato (un antibiotico aminoglicosidico)"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "1.200.000 €"
+    },
+    {
+     "numero": "Lote 39 (TED 895292-2026)",
+     "objeto": "Sistema con indicazione alla prevenzione delle infezioni per dispositivi impiantabili a rilascio costante di antibiotico",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Sistema con indicazione alla prevenzione delle infezioni per dispositivi impiantabili a rilascio costante di antibiotico"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "3.840.000 €"
+    },
+    {
+     "numero": "Lote 41 (TED 895292-2026)",
+     "objeto": "Coppie piastre per defibrillazione /cardioversione/ stimolazione",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Coppie piastre per defibrillazione /cardioversione/ stimolazione"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "64.000 €"
+    },
+    {
+     "numero": "Lote 42 (TED 895292-2026)",
+     "objeto": "Kit monouso per impianto PM e icd personalizzabile",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Kit monouso per impianto PM e icd personalizzabile"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "224.000 €"
+    },
+    {
+     "numero": "Lote 43 (TED 895292-2026)",
+     "objeto": "Introduttori Peel away vari french e lunghezza per impianto PM ed ICD",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Introduttori Peel away vari french e lunghezza per impianto PM ed ICD"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "120.000 €"
+    },
+    {
+     "numero": "Lote 44 (TED 895292-2026)",
+     "objeto": "Cateteri bipolari di varie curve per elettrostimolazione provvisoria ventricolare dx",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Cateteri bipolari di varie curve per elettrostimolazione provvisoria ventricolare dx"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "216.000 €"
+    },
+    {
+     "numero": "Lote 45 (TED 895292-2026)",
+     "objeto": "Introduttori valvolati per accesso venoso ed arterioso",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Introduttori valvolati per accesso venoso ed arterioso"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "100.000 €"
+    },
+    {
+     "numero": "Lote 46 (TED 895292-2026)",
+     "objeto": "Bendaggio compressivo per tasca chirurgica: dispositivo medico monouso progettato specificamente per applicare una compressione mirata e uniforme sulla \"tasca\" sottocutanea in cui viene inserito pacemaker o ICD, cuscine…",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Bendaggio compressivo per tasca chirurgica: dispositivo medico monouso progettato specificamente per applicare una compressione mirata e uniforme sulla \"tasca\" sottocutanea in cui viene inserito pacemaker o ICD, cuscine…"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "640.000 €"
+    },
+    {
+     "numero": "Lote 47 (TED 895292-2026)",
+     "objeto": "Stimolatore cardiaco per elettrofisiologia",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Stimolatore cardiaco per elettrofisiologia"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "134.400 €"
+    },
+    {
+     "numero": "Lote 48 (TED 895292-2026)",
+     "objeto": "Poligrafo da elettrofisiologia",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Poligrafo da elettrofisiologia"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "134.400 €"
+    }
+   ],
+   "renglones_total": 48,
+   "claves": [
+    "ted:895292-2026",
+    "tedproc:d7403be2-ed6f-4e10-89c8-2a314e05dea8",
+    "exp:it:GA-00128"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 895292-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/895292-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 895292-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/895292-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Pacemakers / CRT-P, defibrillators / CRT-D, electrophysiology: C.U.C. Regione Molise tenders 47 cardiovascular items worth 72.388.400 €",
+     "resumen": "C.U.C. Regione Molise published \"Pacemaker e Defibrillatori\" (47 of 48 items are cardiovascular). Products: pacemakers / CRT-P, defibrillators / CRT-D, electrophysiology. Estimated value of the cardiovascular items: 72.388.400 €. Bid deadline: 19/2/2027. Detected automatically on TED.",
+     "accion": "Suppliers of pacemakers / CRT-P, defibrillators / CRT-D, electrophysiology: review the items and attachments and bid before 19/2/2027."
+    }
+   }
+  },
+  {
+   "id": "it-ted-d7403be2-ed6f-4e10-89c8-2a314e05dea8-cirugia",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cirugia",
+   "etapa": "nueva",
+   "fecha": "2026-12-23",
+   "ambito": "Campobasso",
+   "organismo": "C.U.C. Regione Molise",
+   "titulo": "Cirugía general: C.U.C. Regione Molise licita 1 renglón de cirugía general por 480.000 €",
+   "resumen": "C.U.C. Regione Molise publicó \"Pacemaker e Defibrillatori\" (1 de 48 renglones son de cirugía general). Productos: cirugía general. Valor estimado de los renglones de cirugía general: 480.000 €. Cierre de ofertas: 19/2/2027. Detectado automáticamente en TED.",
+   "accion": "Proveedores de cirugía general: revisar los renglones y los anexos y ofertar antes del 19/2/2027.",
+   "licitaciones": [
+    {
+     "numero": "Lote 40 (TED 895292-2026)",
+     "objeto": "Set elettrobisturi al titanio e sua piastra dedicata + generatore in service gratuito",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Set elettrobisturi al titanio e sua piastra dedicata + generatore in service gratuito"
+      }
+     },
+     "apertura": "2027-02-19",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "480.000 €"
+    }
+   ],
+   "renglones_total": 48,
+   "claves": [
+    "ted:895292-2026",
+    "tedproc:d7403be2-ed6f-4e10-89c8-2a314e05dea8",
+    "exp:it:GA-00128"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 895292-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/895292-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 895292-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/895292-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "General surgery: C.U.C. Regione Molise tenders 1 general surgery item worth 480.000 €",
+     "resumen": "C.U.C. Regione Molise published \"Pacemaker e Defibrillatori\" (1 of 48 items are general surgery). Products: general surgery. Estimated value of the general surgery items: 480.000 €. Bid deadline: 19/2/2027. Detected automatically on TED.",
+     "accion": "Suppliers of general surgery: review the items and attachments and bid before 19/2/2027."
     }
    }
   },

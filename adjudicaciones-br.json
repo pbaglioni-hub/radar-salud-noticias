@@ -1,6 +1,312 @@
 {
- "actualizado": "2026-12-22",
+ "actualizado": "2026-12-23",
  "adjudicaciones": [
+  {
+   "id": "br-pncp-11409678000149-1-000029-2026-diabetes-jc-medicamentos",
+   "fecha": "2026-12-22",
+   "ambito": "Pirenópolis - GO",
+   "organismo": "SECRETARIA INTEGRADA DE SAÚDE, ASSISTÊNCIA SOCIAL, ESPORTE E LAZER",
+   "procedimiento": "Dispensa (PNCP 11409678000149-1-000029/2026)",
+   "objeto": "AQUISIÇÃO EMERGENCIAL DE SISTEMA DE MONITORIZAÇÃO CONTÍNUA DE GLICOSE (FREESTYLE LIBRE 2 E FREESTYLE LIBRE 2 PLUS) PARA CUMPRIMENTO DE DECISÃO JUDICIAL PARA ATENDIMENTO DAS DEMANDAS DA SECRETARIA MUNI",
+   "rubro": "diabetes",
+   "proveedor": "JC MEDICAMENTOS",
+   "monto": 9597.6,
+   "moneda": "BRL",
+   "detalle": "Item 2: 24 x R$ 399,90 = R$ 9.597,60 (SENSOR DE MONITORIZAÇÃO CONTÍNUA DE GLICOSE FREESTYLE LIBRE 2 PLUS (ABBOTT) — F…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "SENSOR DE MONITORIZAÇÃO CONTÍNUA DE GLICOSE FREESTYLE LIBRE 2 PLUS (ABBOTT) — FORNECIMENTO CONTÍNUO E ININTERRUPTO DE 0…",
+     "precio": 399.9,
+     "cantidad": 24,
+     "trad": {
+      "en": {
+       "item": "SENSOR DE MONITORIZAÇÃO CONTÍNUA DE GLICOSE FREESTYLE LIBRE 2 PLUS (ABBOTT) — FORNECIMENTO CONTÍNUO E ININTERRUPTO DE 0…"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/11409678000149/2026/29"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "AQUISIÇÃO EMERGENCIAL DE SISTEMA DE MONITORIZAÇÃO CONTÍNUA DE GLICOSE (FREESTYLE LIBRE 2 E FREESTYLE LIBRE 2 PLUS) PARA CUMPRIMENTO DE DECISÃO JUDICIAL PARA ATENDIMENTO DAS DEMANDAS DA SECRETARIA MUNI",
+     "detalle": "Item 2: 24 x R$ 399,90 = R$ 9.597,60 (SENSOR DE MONITORIZAÇÃO CONTÍNUA DE GLICOSE FREESTYLE LIBRE 2 PLUS (ABBOTT) — F…)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-24082016000159-1-000860-2026-cirugia-esquadro-suprimentos-de-papelaria-e-limp",
+   "fecha": "2026-12-22",
+   "ambito": "Marília - SP",
+   "organismo": "ESP-HOSP. CLIN FAC. MED. MARILIA - HC FAMEMA",
+   "procedimiento": "Dispensa (PNCP 24082016000159-1-000860/2026)",
+   "objeto": "Aquisição de GRAMPO PARA GRAMPEADOR",
+   "rubro": "cirugia",
+   "proveedor": "ESQUADRO SUPRIMENTOS DE PAPELARIA E LIMPEZA LTDA.",
+   "monto": 3060,
+   "moneda": "BRL",
+   "detalle": "Item 1: 900 x R$ 3,40 = R$ 3.060,00 (Grampo Grampeador material: metal, tratamento superficial: galvanizado, tamanho…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Grampo Grampeador material: metal, tratamento superficial: galvanizado, tamanho: 26/6",
+     "precio": 3.4,
+     "cantidad": 900,
+     "trad": {
+      "en": {
+       "item": "Grampo Grampeador material: metal, tratamento superficial: galvanizado, tamanho: 26/6"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/24082016000159/2026/860"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Aquisição de GRAMPO PARA GRAMPEADOR",
+     "detalle": "Item 1: 900 x R$ 3,40 = R$ 3.060,00 (Grampo Grampeador material: metal, tratamento superficial: galvanizado, tamanho…)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-18241356000182-1-000120-2026-imagenes-mn-d-ribeira-o-ltda",
+   "fecha": "2026-12-22",
+   "ambito": "Pratápolis - MG",
+   "organismo": "PREFEITURA MUNICIPAL DE PRATAPOLIS",
+   "procedimiento": "Dispensa (PNCP 18241356000182-1-000120/2026)",
+   "objeto": "Contratação do Município de Pratápolis/MG, com fundamento na autorização da autoridade competente, torna pública a presente Dispensa de Licitação para contratação emergencial de empresa especializada…",
+   "rubro": "imagenes",
+   "proveedor": "MN & D- RIBEIRÃO LTDA",
+   "monto": 4500,
+   "moneda": "BRL",
+   "detalle": "Item 1: 1 x R$ 4.500,00 = R$ 4.500,00 (EXAME PET-CT COM PSMA)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "EXAME PET-CT COM PSMA",
+     "precio": 4500,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "EXAME PET-CT COM PSMA"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/18241356000182/2026/120"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Contratação do Município de Pratápolis/MG, com fundamento na autorização da autoridade competente, torna pública a presente Dispensa de Licitação para contratação emergencial de empresa especializada…",
+     "detalle": "Item 1: 1 x R$ 4.500,00 = R$ 4.500,00 (EXAME PET-CT COM PSMA)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-46374500000194-1-010489-2026-diabetes-farmacia-droga-sao-jose-ltda",
+   "fecha": "2026-12-22",
+   "ambito": "Registro - SP",
+   "organismo": "ESP-DEPTO.REG.SAUDE - DRS-XII REGISTRO",
+   "procedimiento": "Dispensa (PNCP 46374500000194-1-010489/2026)",
+   "objeto": "Aquisição de medicamentos - Demanda Judicial",
+   "rubro": "diabetes",
+   "proveedor": "FARMACIA DROGA SAO JOSE LTDA",
+   "monto": 640,
+   "moneda": "BRL",
+   "detalle": "Item 1: 4 x R$ 160,00 = R$ 640,00 (Insulina tipo: glulisina, concentração: 100, forma farmaceutica: solução injetá…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Insulina tipo: glulisina, concentração: 100, forma farmaceutica: solução injetável",
+     "precio": 160,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "Insulina tipo: glulisina, concentração: 100, forma farmaceutica: solução injetável"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/46374500000194/2026/10489"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Aquisição de medicamentos - Demanda Judicial",
+     "detalle": "Item 1: 4 x R$ 160,00 = R$ 640,00 (Insulina tipo: glulisina, concentração: 100, forma farmaceutica: solução injetá…)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-08493371000164-1-000181-2026-cirugia-cirufarma-comercial-ltda",
+   "fecha": "2026-12-22",
+   "ambito": "Natal - RN",
+   "organismo": "ASSEMBLEIA LEGISLATIVA",
+   "procedimiento": "Dispensa (PNCP 08493371000164-1-000181/2026)",
+   "objeto": "Aquisição de medicamentos e materiais hospitalares.",
+   "rubro": "cirugia",
+   "proveedor": "Cirufarma Comercial Ltda",
+   "monto": 34.48,
+   "moneda": "BRL",
+   "detalle": "Item 8: 1 x R$ 34,48 = R$ 34,48 (FIO DE SUTURA, MATERIAL:NYLON MONOFILAMENTO, TIPO FIO:3-0,  COR:PRETA, COMPRIME…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "FIO DE SUTURA, MATERIAL:NYLON MONOFILAMENTO, TIPO FIO:3-0,  COR:PRETA, COMPRIMENTO:45 CM, CARACTERÍSTICAS ADICIONAIS:CO…",
+     "precio": 34.48,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "FIO DE SUTURA, MATERIAL:NYLON MONOFILAMENTO, TIPO FIO:3-0,  COR:PRETA, COMPRIMENTO:45 CM, CARACTERÍSTICAS ADICIONAIS:CO…"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/08493371000164/2026/182"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Aquisição de medicamentos e materiais hospitalares.",
+     "detalle": "Item 8: 1 x R$ 34,48 = R$ 34,48 (FIO DE SUTURA, MATERIAL:NYLON MONOFILAMENTO, TIPO FIO:3-0,  COR:PRETA, COMPRIME…)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-08493371000164-1-000181-2026-cirugia-artmed-comercial-ltda",
+   "fecha": "2026-12-22",
+   "ambito": "Natal - RN",
+   "organismo": "ASSEMBLEIA LEGISLATIVA",
+   "procedimiento": "Dispensa (PNCP 08493371000164-1-000181/2026)",
+   "objeto": "Aquisição de medicamentos e materiais hospitalares.",
+   "rubro": "cirugia",
+   "proveedor": "ARTMED COMERCIAL LTDA",
+   "monto": 33.28,
+   "moneda": "BRL",
+   "detalle": "Item 24: 1 x R$ 33,28 = R$ 33,28 (LÂMINA DE BISTURI, DESCARTÁVEL AÇO INOX Nº11. Caixa com 100 unidades.)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "LÂMINA DE BISTURI, DESCARTÁVEL AÇO INOX Nº11. Caixa com 100 unidades.",
+     "precio": 33.28,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "LÂMINA DE BISTURI, DESCARTÁVEL AÇO INOX Nº11. Caixa com 100 unidades."
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/08493371000164/2026/182"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Aquisição de medicamentos e materiais hospitalares.",
+     "detalle": "Item 24: 1 x R$ 33,28 = R$ 33,28 (LÂMINA DE BISTURI, DESCARTÁVEL AÇO INOX Nº11. Caixa com 100 unidades.)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-46634333000173-1-001318-2026-cirugia-thiago-leudanscas-33226662805",
+   "fecha": "2026-12-22",
+   "ambito": "São Miguel Arcanjo - SP",
+   "organismo": "SECRETARIA DE SAUDE",
+   "procedimiento": "Dispensa (PNCP 46634333000173-1-001318/2026)",
+   "objeto": "Aquisição de peças/acessórios para manutenção nos veículos N° E-23, 220, 204, 191, 266, E-22, 123 e 137 da frota municipal, ambos pertencentes a Secretaria de Saúde.",
+   "rubro": "cirugia",
+   "proveedor": "THIAGO LEUDANSCAS 33226662805",
+   "monto": 600,
+   "moneda": "BRL",
+   "detalle": "Item 25: 1 x R$ 600,00 = R$ 600,00 (SERVIÇO - Serviço de acerto de instalação do elevador e limpador, serviço de tr…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "SERVIÇO - Serviço de acerto de instalação do elevador e limpador, serviço de trocar farol, veíc. N° 123",
+     "precio": 600,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "SERVIÇO - Serviço de acerto de instalação do elevador e limpador, serviço de trocar farol, veíc. N° 123"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/46634333000173/2026/1318"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Aquisição de peças/acessórios para manutenção nos veículos N° E-23, 220, 204, 191, 266, E-22, 123 e 137 da frota municipal, ambos pertencentes a Secretaria de Saúde.",
+     "detalle": "Item 25: 1 x R$ 600,00 = R$ 600,00 (SERVIÇO - Serviço de acerto de instalação do elevador e limpador, serviço de tr…)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-19843929000100-1-001062-2026-cirugia-bioline-fios-cirurgicos-ltda",
+   "fecha": "2026-12-22",
+   "ambito": "Belo Horizonte - MG",
+   "organismo": "GELC/DPGF/FHEMIG/ADC",
+   "procedimiento": "Inexigibilidade (PNCP 19843929000100-1-001062/2026)",
+   "objeto": "MATERIAIS HOSPITALARES - CURATIVOS",
+   "rubro": "cirugia",
+   "proveedor": "BIOLINE FIOS CIRURGICOS LTDA",
+   "monto": 2917.25,
+   "moneda": "BRL",
+   "detalle": "Item 19: 20 x R$ 81,10 = R$ 1.622,00 (TELA PARA CIRURGIA DE HERNIA - MATERIA PRIMA: POLIPROPILENO; TIPO: MALEÁVEL, CO…); Item 54: 15 x R$ 86,35 = R$ 1.295,25 (TELA PARA POS CIRURGIA ABDOMINAL - MATERIA PRIMA: POLIPROPILENO; TIPO: INORGÂNI…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "TELA PARA CIRURGIA DE HERNIA - MATERIA PRIMA: POLIPROPILENO; TIPO: MALEÁVEL, COM POROSIDADE UNIFORME; MEDIDAS: 15 CM X…",
+     "precio": 81.1,
+     "cantidad": 20,
+     "trad": {
+      "en": {
+       "item": "TELA PARA CIRURGIA DE HERNIA - MATERIA PRIMA: POLIPROPILENO; TIPO: MALEÁVEL, COM POROSIDADE UNIFORME; MEDIDAS: 15 CM X…"
+      }
+     }
+    },
+    {
+     "item": "TELA PARA POS CIRURGIA ABDOMINAL - MATERIA PRIMA: POLIPROPILENO; TIPO: INORGÂNICA; MEDIDAS: 15 X 15 CM; FINALIDADE: REC…",
+     "precio": 86.35,
+     "cantidad": 15,
+     "trad": {
+      "en": {
+       "item": "TELA PARA POS CIRURGIA ABDOMINAL - MATERIA PRIMA: POLIPROPILENO; TIPO: INORGÂNICA; MEDIDAS: 15 X 15 CM; FINALIDADE: REC…"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/19843929000100/2026/1062"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "MATERIAIS HOSPITALARES - CURATIVOS",
+     "detalle": "Item 19: 20 x R$ 81,10 = R$ 1.622,00 (TELA PARA CIRURGIA DE HERNIA - MATERIA PRIMA: POLIPROPILENO; TIPO: MALEÁVEL, CO…); Item 54: 15 x R$ 86,35 = R$ 1.295,25 (TELA PARA POS CIRURGIA ABDOMINAL - MATERIA PRIMA: POLIPROPILENO; TIPO: INORGÂNI…)"
+    }
+   }
+  },
   {
    "id": "br-pncp-14156774000110-1-000017-2026-cirugia-associac-ao-de-caridade-sao-vicente-de-p",
    "fecha": "2026-12-21",
@@ -212,6 +518,241 @@
     "en": {
      "objeto": "AQUISIÇÃO DE SISTEMA MINIMED DE INFUSÃO DE INSULINA E DISPOSITIVO SUBCUTÂNEO IPORT para cumprimento das determinações judiciais pelo período de 12 meses",
      "detalle": "Item 1: 2520 x R$ 68,00 = R$ 171.360,00 (Aplicador Para Medicamento aplicação: uso c/ carpule de insulina, dose: c/ ajus…); Item 2: 60 x R$ 407,00 = R$ 24.420,00 (Acessório Bomba Insulina característica adicional: p/ inserção c/ aplicador, co…); Item 3: 120 x R$ 28,00 = R$ 3.360,00 (Acessório Bomba Insulina capacidade: cerca de 3, compatibilidade específica: c/…); Item 4: 1 x R$ 3.850,00 = R$ 3.850,00 (Acessório Bomba Insulina característica adicional: monitorização contínua de gl…); Item 5: 60 x R$ 488,00 = R$ 29.280,00 (Acessório Bomba Insulina característica adicional: monitorização contínua de gl…); Item 6: 120 x R$ 143,50 = R$ 17.220,00 (Acessório Bomba Insulina componente: c/ agulha introdutora, material: polímero,…); Item 7: 120 x R$ 24,00 = R$ 2.880,00 (Acessório Bomba Insulina capacidade: cerca de 3, compatibilidade específica: c/…); Item 8: 1 x R$ 20.700,00 = R$ 20.700,00 (Acessório Bomba Insulina componente: conector usb, tipo acessório: dispositivo…); Item 9: 1 x R$ 3.850,00 = R$ 3.850,00 (Acessório Bomba Insulina característica adicional: monitorização contínua de gl…); Item 10: 60 x R$ 488,00 = R$ 29.280,00 (Acessório Bomba Insulina característica adicional: monitorização contínua de gl…); Item 11: 120 x R$ 28,00 = R$ 3.360,00 (Acessório Bomba Insulina capacidade: cerca de 3, compatibilidade específica: c/…); Item 12: 60 x R$ 409,00 = R$ 24.540,00 (Acessório Bomba Insulina característica adicional: p/ inserção c/ aplicador, co…); Item 14: 1 x R$ 140,00 = R$ 140,00 (Acessório Bomba Insulina característica adicional: c/ dispositivo de segurança,…); Item 15: 1 x R$ 120,00 = R$ 120,00 (Acessório Bomba Insulina característica adicional: fixação em velcro, material:…); Item 16: 1 x R$ 125,00 = R$ 125,00 (Acessório Bomba Insulina material: silicone, tipo acessório: capa protetora)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-08778268000160-1-000792-2026-cirugia-aline-de-souza-bezerra-ferreira-eireli",
+   "fecha": "2026-12-21",
+   "ambito": "Queimadas - PB",
+   "organismo": "HOSPITAL GERAL DE QUEIMADAS",
+   "procedimiento": "Dispensa (PNCP 08778268000160-1-000792/2026)",
+   "objeto": "DISPENSA EMERGENCIAL - LOCAÇÃO DE CAIXAS DE INSTRUMENTAÇÃO CIRÚRGICA",
+   "rubro": "cirugia",
+   "proveedor": "ALINE DE SOUZA BEZERRA FERREIRA EIRELI",
+   "monto": 56035.8,
+   "moneda": "BRL",
+   "detalle": "Item 1: 4 x R$ 3.924,00 = R$ 15.696,00 (LOCAÇÃO de caixa de instrumental cirúrgico para especialidade geral - básica gr…); Item 2: 3 x R$ 1.789,08 = R$ 5.367,24 (LOCAÇÃO de caixa de instrumental cirúrgico para especialidade geral - para pequ…); Item 3: 2 x R$ 7.760,28 = R$ 15.520,56 (LOCAÇÃO de caixa de instrumental cirúrgico para especialidade histerectomia, co…); Item 4: 2 x R$ 9.726,00 = R$ 19.452,00 (LOCAÇÃO de caixa de instrumental cirúrgico diverso, conforme detalhado em Termo…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "LOCAÇÃO de caixa de instrumental cirúrgico para especialidade geral - básica grande, conforme detalhado em termo de ref…",
+     "precio": 3924,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOCAÇÃO de caixa de instrumental cirúrgico para especialidade geral - básica grande, conforme detalhado em termo de ref…"
+      }
+     }
+    },
+    {
+     "item": "LOCAÇÃO de caixa de instrumental cirúrgico para especialidade geral - para pequenas cirurgias, conforme detalhado em te…",
+     "precio": 1789.08,
+     "cantidad": 3,
+     "trad": {
+      "en": {
+       "item": "LOCAÇÃO de caixa de instrumental cirúrgico para especialidade geral - para pequenas cirurgias, conforme detalhado em te…"
+      }
+     }
+    },
+    {
+     "item": "LOCAÇÃO de caixa de instrumental cirúrgico para especialidade histerectomia, conforme detalhado em Termo de Referência.",
+     "precio": 7760.28,
+     "cantidad": 2,
+     "trad": {
+      "en": {
+       "item": "LOCAÇÃO de caixa de instrumental cirúrgico para especialidade histerectomia, conforme detalhado em Termo de Referência."
+      }
+     }
+    },
+    {
+     "item": "LOCAÇÃO de caixa de instrumental cirúrgico diverso, conforme detalhado em Termo de Referência.",
+     "precio": 9726,
+     "cantidad": 2,
+     "trad": {
+      "en": {
+       "item": "LOCAÇÃO de caixa de instrumental cirúrgico diverso, conforme detalhado em Termo de Referência."
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/08778268000160/2026/792"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "DISPENSA EMERGENCIAL - LOCAÇÃO DE CAIXAS DE INSTRUMENTAÇÃO CIRÚRGICA",
+     "detalle": "Item 1: 4 x R$ 3.924,00 = R$ 15.696,00 (LOCAÇÃO de caixa de instrumental cirúrgico para especialidade geral - básica gr…); Item 2: 3 x R$ 1.789,08 = R$ 5.367,24 (LOCAÇÃO de caixa de instrumental cirúrgico para especialidade geral - para pequ…); Item 3: 2 x R$ 7.760,28 = R$ 15.520,56 (LOCAÇÃO de caixa de instrumental cirúrgico para especialidade histerectomia, co…); Item 4: 2 x R$ 9.726,00 = R$ 19.452,00 (LOCAÇÃO de caixa de instrumental cirúrgico diverso, conforme detalhado em Termo…)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-75904524000106-1-000505-2026-imagenes-tomoimagem-medicina-diagnostica-ltda-epp",
+   "fecha": "2026-12-21",
+   "ambito": "Campo Mourão - PR",
+   "organismo": "Gabinete do Secretário da Saúde",
+   "procedimiento": "Dispensa (PNCP 75904524000106-1-000505/2026)",
+   "objeto": "CONTRATAÇÃO DE EXAME DE ULTRASSONOGRAFIA TRANSFONTANELAR (USG-TF), COM EMISSÃO DE LAUDO MÉDICO ESPECIALIZADO E REGISTRO DE IMAGENS, EM DECORRÊNCIA DE MANDADO JUDICIAL. SECRETARIA MUNICIPAL DE SAÚDE -…",
+   "rubro": "imagenes",
+   "proveedor": "TOMOIMAGEM - MEDICINA DIAGNOSTICA LTDA - EPP",
+   "monto": 350,
+   "moneda": "BRL",
+   "detalle": "Item 1: 1 x R$ 350,00 = R$ 350,00 (EXAME DE ULTRASSONOGRAFIA TRANSFONTANELAR (USG-TF), COM EMISSÃO DE LAUDO MÉDICO…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "EXAME DE ULTRASSONOGRAFIA TRANSFONTANELAR (USG-TF), COM EMISSÃO DE LAUDO MÉDICO ESPECIALIZADO E REGISTRO DE IMAGENS, EM…",
+     "precio": 350,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "EXAME DE ULTRASSONOGRAFIA TRANSFONTANELAR (USG-TF), COM EMISSÃO DE LAUDO MÉDICO ESPECIALIZADO E REGISTRO DE IMAGENS, EM…"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/75904524000106/2026/505"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "CONTRATAÇÃO DE EXAME DE ULTRASSONOGRAFIA TRANSFONTANELAR (USG-TF), COM EMISSÃO DE LAUDO MÉDICO ESPECIALIZADO E REGISTRO DE IMAGENS, EM DECORRÊNCIA DE MANDADO JUDICIAL. SECRETARIA MUNICIPAL DE SAÚDE -…",
+     "detalle": "Item 1: 1 x R$ 350,00 = R$ 350,00 (EXAME DE ULTRASSONOGRAFIA TRANSFONTANELAR (USG-TF), COM EMISSÃO DE LAUDO MÉDICO…)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-92902154000197-1-000061-2026-imagenes-ass-hospitalar-manoel-francisco-guerreir",
+   "fecha": "2026-12-21",
+   "ambito": "União da Serra - RS",
+   "organismo": "MRS-PREFEITURA MUNICIPAL DE UNIAO DA SERRA",
+   "procedimiento": "Dispensa (PNCP 92902154000197-1-000061/2026)",
+   "objeto": "CONTRATAÇÃO DE INSTITUIÇÃO ESPECIALIZADA PARA REALIZAÇÃO DE EXAMES DE MAMOGRAFIA BILATERAL PARA MULHERES DO MUNICÍPIO DE UNIÃO DA SERRA/RS.",
+   "rubro": "imagenes",
+   "proveedor": "ASS.HOSPITALAR MANOEL FRANCISCO GUERREIRO",
+   "monto": 3500,
+   "moneda": "BRL",
+   "detalle": "Item 1001: 50 x R$ 70,00 = R$ 3.500,00 (MAMOGRAFIA BILATERAL PARA RASTREAMENTO)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "MAMOGRAFIA BILATERAL PARA RASTREAMENTO",
+     "precio": 70,
+     "cantidad": 50,
+     "trad": {
+      "en": {
+       "item": "MAMOGRAFIA BILATERAL PARA RASTREAMENTO"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/92902154000197/2026/61"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "CONTRATAÇÃO DE INSTITUIÇÃO ESPECIALIZADA PARA REALIZAÇÃO DE EXAMES DE MAMOGRAFIA BILATERAL PARA MULHERES DO MUNICÍPIO DE UNIÃO DA SERRA/RS.",
+     "detalle": "Item 1001: 50 x R$ 70,00 = R$ 3.500,00 (MAMOGRAFIA BILATERAL PARA RASTREAMENTO)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-06158455000116-1-000160-2026-imagenes-sos-medicaltec-ltda",
+   "fecha": "2026-12-21",
+   "ambito": "Imperatriz - MA",
+   "organismo": "Secretaria Municipal de Saúde",
+   "procedimiento": "Dispensa (PNCP 06158455000116-1-000160/2026)",
+   "objeto": "Contratação emergencial de empresa especializada para a locação de equipamentos de radiologia (Raio-X), incluindo instalação, disponibilização, manutenção preventiva e corretiva, assistência técnica…",
+   "rubro": "imagenes",
+   "proveedor": "SOS MEDICALTEC LTDA",
+   "monto": 229440,
+   "moneda": "BRL",
+   "detalle": "Item 1: 1 x R$ 8.420,00 = R$ 101.040,00 (CR, sistema para digitalização de raio-x com estação de trabalho com monitor de…); Item 4: 1 x R$ 5.450,00 = R$ 65.400,00 (Locação de sistema PACS/RIS para gerenciamento, armazenamento, distribuição e v…); Item 5: 375 x R$ 5.250,00 = R$ 63.000,00 (Emissão e impressão de laudos médicos por médicos radiologistas devidamente hab…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "CR, sistema para digitalização de raio-x com estação de trabalho com monitor de no mínimo 17 polegadas e nobreak. 6 cas…",
+     "precio": 8420,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "CR, sistema para digitalização de raio-x com estação de trabalho com monitor de no mínimo 17 polegadas e nobreak. 6 cas…"
+      }
+     }
+    },
+    {
+     "item": "Locação de sistema PACS/RIS para gerenciamento, armazenamento, distribuição e visualização de imagens médicas, com suas…",
+     "precio": 5450,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "Locação de sistema PACS/RIS para gerenciamento, armazenamento, distribuição e visualização de imagens médicas, com suas…"
+      }
+     }
+    },
+    {
+     "item": "Emissão e impressão de laudos médicos por médicos radiologistas devidamente habilitados, mediante interpretação dos exa…",
+     "precio": 5250,
+     "cantidad": 375,
+     "trad": {
+      "en": {
+       "item": "Emissão e impressão de laudos médicos por médicos radiologistas devidamente habilitados, mediante interpretação dos exa…"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/06158455000116/2026/160"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Contratação emergencial de empresa especializada para a locação de equipamentos de radiologia (Raio-X), incluindo instalação, disponibilização, manutenção preventiva e corretiva, assistência técnica…",
+     "detalle": "Item 1: 1 x R$ 8.420,00 = R$ 101.040,00 (CR, sistema para digitalização de raio-x com estação de trabalho com monitor de…); Item 4: 1 x R$ 5.450,00 = R$ 65.400,00 (Locação de sistema PACS/RIS para gerenciamento, armazenamento, distribuição e v…); Item 5: 375 x R$ 5.250,00 = R$ 63.000,00 (Emissão e impressão de laudos médicos por médicos radiologistas devidamente hab…)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-46634473000141-1-000267-2026-imagenes-top-imagem-medicina-diagnostica-s-s-ltda",
+   "fecha": "2026-12-21",
+   "ambito": "Pilar do Sul - SP",
+   "organismo": "MUNICÍPIO DE PILAR DO SUL",
+   "procedimiento": "Dispensa (PNCP 46634473000141-1-000267/2026)",
+   "objeto": "Contratação de empresa especializada na realização de exames de mamografia complementares à rede de saúde municipal, em atendimento à Secretaria Municipal de Saúde e Bem-Estar",
+   "rubro": "imagenes",
+   "proveedor": "TOP IMAGEM MEDICINA DIAGNOSTICA S/S LTDA - EPP",
+   "monto": 27000,
+   "moneda": "BRL",
+   "detalle": "Item 1: 300 x R$ 90,00 = R$ 27.000,00 (EXAME DE MAMOGRAFIA BILATEERAL PARA RASTREAMENTO (COM EMISSÃO DE LAÚDO MÉDICO))",
+   "vence": null,
+   "precios": [
+    {
+     "item": "EXAME DE MAMOGRAFIA BILATEERAL PARA RASTREAMENTO (COM EMISSÃO DE LAÚDO MÉDICO)",
+     "precio": 90,
+     "cantidad": 300,
+     "trad": {
+      "en": {
+       "item": "EXAME DE MAMOGRAFIA BILATEERAL PARA RASTREAMENTO (COM EMISSÃO DE LAÚDO MÉDICO)"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/46634473000141/2026/267"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Contratação de empresa especializada na realização de exames de mamografia complementares à rede de saúde municipal, em atendimento à Secretaria Municipal de Saúde e Bem-Estar",
+     "detalle": "Item 1: 300 x R$ 90,00 = R$ 27.000,00 (EXAME DE MAMOGRAFIA BILATEERAL PARA RASTREAMENTO (COM EMISSÃO DE LAÚDO MÉDICO))"
     }
    }
   },
@@ -833,6 +1374,43 @@
     "en": {
      "objeto": "Contratação da profissional CAROLINE SANCHES BORGES, para prestação de serviços de TÉCNICO EM RADIOLOGIA, no Hospital e Maternidade Municipal de São José dos Pinhais (HMMSJP), de acordo com as diretr…",
      "detalle": "Item 1: 384 x R$ 33,77 = R$ 12.967,68 (Radiologia Geral Radiologia Geral)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-46634341000110-1-000314-2026-cirugia-motorbus-veiculos-eireli-",
+   "fecha": "2026-12-18",
+   "ambito": "Sarapuí - SP",
+   "organismo": "DIRETORIA DE SAÚDE",
+   "procedimiento": "Dispensa (PNCP 46634341000110-1-000314/2026)",
+   "objeto": "REVISÃO PREVENTIVA DE 30.000 KM DO MICRO-ÔNIBUSMARCOPOLO/VOLARE V8L ON, CHASSI 93PB43A10TS506893, PLACA UGP1C77 DA DIRETORIA MUNICIPAL DE SAÚDE DE SARAPUÍ, COM FORNECIMENTO DE PEÇAS E INSUMOS, MÃO DE…",
+   "rubro": "cirugia",
+   "proveedor": "MOTORBUS VEICULOS EIRELI ",
+   "monto": 3840,
+   "moneda": "BRL",
+   "detalle": "Item 19: 1 x R$ 3.840,00 = R$ 3.840,00 (FAZER REVISAO DE 30 MIL\r\n2 3904 REVISAR CUBOS (4 RODAS) 240,000 1.280,00\r\n4 390…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "FAZER REVISAO DE 30 MIL\r\n2 3904 REVISAR CUBOS (4 RODAS) 240,000 1.280,00\r\n4 3904 EXECUTAR REGENERAÇÃO 120,000 640,00\r\n5…",
+     "precio": 3840,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "FAZER REVISAO DE 30 MIL\r\n2 3904 REVISAR CUBOS (4 RODAS) 240,000 1.280,00\r\n4 3904 EXECUTAR REGENERAÇÃO 120,000 640,00\r\n5…"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/46634341000110/2026/314"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "REVISÃO PREVENTIVA DE 30.000 KM DO MICRO-ÔNIBUSMARCOPOLO/VOLARE V8L ON, CHASSI 93PB43A10TS506893, PLACA UGP1C77 DA DIRETORIA MUNICIPAL DE SAÚDE DE SARAPUÍ, COM FORNECIMENTO DE PEÇAS E INSUMOS, MÃO DE…",
+     "detalle": "Item 19: 1 x R$ 3.840,00 = R$ 3.840,00 (FAZER REVISAO DE 30 MIL\r\n2 3904 REVISAR CUBOS (4 RODAS) 240,000 1.280,00\r\n4 390…)"
     }
    }
   },
@@ -2403,6 +2981,90 @@
    }
   },
   {
+   "id": "br-pncp-46223699000150-1-004931-2026-diabetes-v-barbosa-drogaria",
+   "fecha": "2026-12-15",
+   "ambito": "Piraju - SP",
+   "organismo": "PREF MUN DA ESTANCIA TURISTICA DE PIRAJU",
+   "procedimiento": "Dispensa (PNCP 46223699000150-1-004931/2026)",
+   "objeto": "AQUISICAO DE MEDICAMENTOS, EQUIPAMENTOS, INSUMOS E EXAMES PARA ATENDIMENTO DE PACIENTES CADASTRADOS NO SERVICO SOCIAL DESAU",
+   "rubro": "diabetes",
+   "proveedor": "V. BARBOSA DROGARIA",
+   "monto": 540,
+   "moneda": "BRL",
+   "detalle": "Item 9: 6 x R$ 90,00 = R$ 540,00 (JARDIANCE 25MG - EMPAGLIFLOZINA  - BOEHRINGER INGELHEIN CAIXA COM 30 CP - PARA…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "JARDIANCE 25MG - EMPAGLIFLOZINA  - BOEHRINGER INGELHEIN CAIXA COM 30 CP - PARA 3 MESES",
+     "precio": 90,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "JARDIANCE 25MG - EMPAGLIFLOZINA  - BOEHRINGER INGELHEIN CAIXA COM 30 CP - PARA 3 MESES"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/46223699000150/2026/4931"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "AQUISICAO DE MEDICAMENTOS, EQUIPAMENTOS, INSUMOS E EXAMES PARA ATENDIMENTO DE PACIENTES CADASTRADOS NO SERVICO SOCIAL DESAU",
+     "detalle": "Item 9: 6 x R$ 90,00 = R$ 540,00 (JARDIANCE 25MG - EMPAGLIFLOZINA  - BOEHRINGER INGELHEIN CAIXA COM 30 CP - PARA…)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-46223699000150-1-004934-2026-diabetes-auto-suture-do-brasil-ltda",
+   "fecha": "2026-12-15",
+   "ambito": "Piraju - SP",
+   "organismo": "PREF MUN DA ESTANCIA TURISTICA DE PIRAJU",
+   "procedimiento": "Dispensa (PNCP 46223699000150-1-004934/2026)",
+   "objeto": "AQUISICAO DE  INSUMOS DE GLICEMIA DESTINADOS AO CUMPRIMENTO DE DETERMINACOES JUDICIAIS",
+   "rubro": "diabetes",
+   "proveedor": "AUTO SUTURE DO BRASIL LTDA",
+   "monto": 3350,
+   "moneda": "BRL",
+   "detalle": "Item 2: 2 x R$ 240,00 = R$ 480,00 (RESERVATORIO BOMBA DE INSULINA  - MMT 332A); Item 3: 2 x R$ 1.435,00 = R$ 2.870,00 (CATETER BOMBA DE INSULINA - MMT 397A)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "RESERVATORIO BOMBA DE INSULINA  - MMT 332A",
+     "precio": 240,
+     "cantidad": 2,
+     "trad": {
+      "en": {
+       "item": "RESERVATORIO BOMBA DE INSULINA  - MMT 332A"
+      }
+     }
+    },
+    {
+     "item": "CATETER BOMBA DE INSULINA - MMT 397A",
+     "precio": 1435,
+     "cantidad": 2,
+     "trad": {
+      "en": {
+       "item": "CATETER BOMBA DE INSULINA - MMT 397A"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/46223699000150/2026/4934"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "AQUISICAO DE  INSUMOS DE GLICEMIA DESTINADOS AO CUMPRIMENTO DE DETERMINACOES JUDICIAIS",
+     "detalle": "Item 2: 2 x R$ 240,00 = R$ 480,00 (RESERVATORIO BOMBA DE INSULINA  - MMT 332A); Item 3: 2 x R$ 1.435,00 = R$ 2.870,00 (CATETER BOMBA DE INSULINA - MMT 397A)"
+    }
+   }
+  },
+  {
    "id": "br-pncp-33663683000116-1-000728-2026-as2-comercio-importacao-e-exportacao-ltd",
    "fecha": "2026-12-14",
    "ambito": "Rio de Janeiro - RJ",
@@ -2604,6 +3266,274 @@
     "en": {
      "objeto": "Aquisição de materiais e equipamentos para utilização nos setores de enfermagem e clínicos da Assembleia Legislativa do Estado de Santa Catarina.",
      "detalle": "Item 14: 2 x R$ 39,00 = R$ 78,00 (FIO DE SUTURA 3-0 SEDA caixa 24 unidades)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-12332979000184-1-000020-2026-diabetes-moreira-distribuidora-de-medicamentos-lt",
+   "fecha": "2026-12-14",
+   "ambito": "Santana do Mundaú - AL",
+   "organismo": "MUNICIPIO DE SANTANA DO MUNDAU",
+   "procedimiento": "Pregão - Eletrônico (PNCP 12332979000184-1-000020/2026)",
+   "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA PARA O FORNECIMENTO DE MEDICAMENTOS E CORRELATOS, PARA ATENDER ÀS NECESSIDADES DO MUNICÍPIO DE SANTANA DO MUNDAÚ/AL",
+   "rubro": "diabetes",
+   "proveedor": "MOREIRA DISTRIBUIDORA DE MEDICAMENTOS LTDA",
+   "monto": 4323165.6,
+   "moneda": "BRL",
+   "detalle": "Item 8: 40000 x R$ 1,42 = R$ 56.800,00 (GLICLAZIDA 60MG); Item 17: 100 x R$ 37,25 = R$ 3.725,00 (AGULHA 4MM PARA CANETA DE INSULINA, CAIXA COM 100 UNIDADES); Item 66: 90300 x R$ 44,69 = R$ 4.035.507,00 (LANCETA INOXIDÁVEL, COM DISPARO AUTOMÁTICO, CAIXA COM 100 UNIDADES); Item 86: 390 x R$ 100,53 = R$ 39.206,70 (MONITOR PARA GLICEMIA CAPILAR, ON CALL PLUS); Item 87: 30 x R$ 151,65 = R$ 4.549,50 (MONITOR PARA GLICEMIA CAPILAR, ACCU CHECK); Item 95: 72000 x R$ 0,51 = R$ 36.720,00 (SERINGA PARA INSULINA 1ML, DESCARTÁVEL COM AGULHA 13X0,45, UNIDADE); Item 96: 20 x R$ 388,47 = R$ 7.769,40 (SERINGA PARA INSULINA 1ML, COM AGULHA FIXA, 8X0,30MM, CAIXA C/100); Item 139: 1800 x R$ 77,16 = R$ 138.888,00 (TIRAS PARA GLICEMIA (ON CALL PLUS), CAIXA COM 50 TIRAS)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "GLICLAZIDA 60MG",
+     "precio": 1.42,
+     "cantidad": 40000,
+     "trad": {
+      "en": {
+       "item": "GLICLAZIDA 60MG"
+      }
+     }
+    },
+    {
+     "item": "AGULHA 4MM PARA CANETA DE INSULINA, CAIXA COM 100 UNIDADES",
+     "precio": 37.25,
+     "cantidad": 100,
+     "trad": {
+      "en": {
+       "item": "AGULHA 4MM PARA CANETA DE INSULINA, CAIXA COM 100 UNIDADES"
+      }
+     }
+    },
+    {
+     "item": "LANCETA INOXIDÁVEL, COM DISPARO AUTOMÁTICO, CAIXA COM 100 UNIDADES",
+     "precio": 44.69,
+     "cantidad": 90300,
+     "trad": {
+      "en": {
+       "item": "LANCETA INOXIDÁVEL, COM DISPARO AUTOMÁTICO, CAIXA COM 100 UNIDADES"
+      }
+     }
+    },
+    {
+     "item": "MONITOR PARA GLICEMIA CAPILAR, ON CALL PLUS",
+     "precio": 100.53,
+     "cantidad": 390,
+     "trad": {
+      "en": {
+       "item": "MONITOR PARA GLICEMIA CAPILAR, ON CALL PLUS"
+      }
+     }
+    },
+    {
+     "item": "MONITOR PARA GLICEMIA CAPILAR, ACCU CHECK",
+     "precio": 151.65,
+     "cantidad": 30,
+     "trad": {
+      "en": {
+       "item": "MONITOR PARA GLICEMIA CAPILAR, ACCU CHECK"
+      }
+     }
+    },
+    {
+     "item": "SERINGA PARA INSULINA 1ML, DESCARTÁVEL COM AGULHA 13X0,45, UNIDADE",
+     "precio": 0.51,
+     "cantidad": 72000,
+     "trad": {
+      "en": {
+       "item": "SERINGA PARA INSULINA 1ML, DESCARTÁVEL COM AGULHA 13X0,45, UNIDADE"
+      }
+     }
+    },
+    {
+     "item": "SERINGA PARA INSULINA 1ML, COM AGULHA FIXA, 8X0,30MM, CAIXA C/100",
+     "precio": 388.47,
+     "cantidad": 20,
+     "trad": {
+      "en": {
+       "item": "SERINGA PARA INSULINA 1ML, COM AGULHA FIXA, 8X0,30MM, CAIXA C/100"
+      }
+     }
+    },
+    {
+     "item": "TIRAS PARA GLICEMIA (ON CALL PLUS), CAIXA COM 50 TIRAS",
+     "precio": 77.16,
+     "cantidad": 1800,
+     "trad": {
+      "en": {
+       "item": "TIRAS PARA GLICEMIA (ON CALL PLUS), CAIXA COM 50 TIRAS"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/12332979000184/2026/20"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA PARA O FORNECIMENTO DE MEDICAMENTOS E CORRELATOS, PARA ATENDER ÀS NECESSIDADES DO MUNICÍPIO DE SANTANA DO MUNDAÚ/AL",
+     "detalle": "Item 8: 40000 x R$ 1,42 = R$ 56.800,00 (GLICLAZIDA 60MG); Item 17: 100 x R$ 37,25 = R$ 3.725,00 (AGULHA 4MM PARA CANETA DE INSULINA, CAIXA COM 100 UNIDADES); Item 66: 90300 x R$ 44,69 = R$ 4.035.507,00 (LANCETA INOXIDÁVEL, COM DISPARO AUTOMÁTICO, CAIXA COM 100 UNIDADES); Item 86: 390 x R$ 100,53 = R$ 39.206,70 (MONITOR PARA GLICEMIA CAPILAR, ON CALL PLUS); Item 87: 30 x R$ 151,65 = R$ 4.549,50 (MONITOR PARA GLICEMIA CAPILAR, ACCU CHECK); Item 95: 72000 x R$ 0,51 = R$ 36.720,00 (SERINGA PARA INSULINA 1ML, DESCARTÁVEL COM AGULHA 13X0,45, UNIDADE); Item 96: 20 x R$ 388,47 = R$ 7.769,40 (SERINGA PARA INSULINA 1ML, COM AGULHA FIXA, 8X0,30MM, CAIXA C/100); Item 139: 1800 x R$ 77,16 = R$ 138.888,00 (TIRAS PARA GLICEMIA (ON CALL PLUS), CAIXA COM 50 TIRAS)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-12332979000184-1-000020-2026-cirugia-moreira-distribuidora-de-medicamentos-lt",
+   "fecha": "2026-12-14",
+   "ambito": "Santana do Mundaú - AL",
+   "organismo": "MUNICIPIO DE SANTANA DO MUNDAU",
+   "procedimiento": "Pregão - Eletrônico (PNCP 12332979000184-1-000020/2026)",
+   "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA PARA O FORNECIMENTO DE MEDICAMENTOS E CORRELATOS, PARA ATENDER ÀS NECESSIDADES DO MUNICÍPIO DE SANTANA DO MUNDAÚ/AL",
+   "rubro": "cirugia",
+   "proveedor": "MOREIRA DISTRIBUIDORA DE MEDICAMENTOS LTDA",
+   "monto": 52730,
+   "moneda": "BRL",
+   "detalle": "Item 56: 2500 x R$ 2,64 = R$ 6.600,00 (FIO DE SUTURA, NYLON 3.0, MONOFILAMENTO PRETO, FIO 45CM, COM AGULHA, CAIXA COM…); Item 57: 2500 x R$ 2,61 = R$ 6.525,00 (FIO DE SUTURA, NYLON 4.0, MONOFILAMENTO PRETO, FIO 45CM, COM AGULHA, CAIXA COM…); Item 133: 100 x R$ 151,93 = R$ 15.193,00 (FIO DE SUTURA MONONYLON Nº 2- 0, MONOFILAMENTO PRETO, COM AGULHA TRIANGULAR DE…); Item 142: 100 x R$ 81,90 = R$ 8.190,00 (LÂMINA DE BISTURI ESTÉRIL Nº 15, CAIXA COM 100 UNIDADES); Item 143: 100 x R$ 84,01 = R$ 8.401,00 (LÂMINA DE BISTURI ESTÉRIL Nº 20, CAIXA COM 100 UNIDADES); Item 144: 100 x R$ 78,21 = R$ 7.821,00 (LÂMINA DE BISTURI ESTÉRIL Nº 21, CAIXA COM 100 UNIDADES)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "FIO DE SUTURA, NYLON 3.0, MONOFILAMENTO PRETO, FIO 45CM, COM AGULHA, CAIXA COM 24 UNIDADES",
+     "precio": 2.64,
+     "cantidad": 2500,
+     "trad": {
+      "en": {
+       "item": "FIO DE SUTURA, NYLON 3.0, MONOFILAMENTO PRETO, FIO 45CM, COM AGULHA, CAIXA COM 24 UNIDADES"
+      }
+     }
+    },
+    {
+     "item": "FIO DE SUTURA, NYLON 4.0, MONOFILAMENTO PRETO, FIO 45CM, COM AGULHA, CAIXA COM 24 UNIDADES",
+     "precio": 2.61,
+     "cantidad": 2500,
+     "trad": {
+      "en": {
+       "item": "FIO DE SUTURA, NYLON 4.0, MONOFILAMENTO PRETO, FIO 45CM, COM AGULHA, CAIXA COM 24 UNIDADES"
+      }
+     }
+    },
+    {
+     "item": "FIO DE SUTURA MONONYLON Nº 2- 0, MONOFILAMENTO PRETO, COM AGULHA TRIANGULAR DE 1,5 CM, FIO 45 CM, EMBALADOS INDIVIDUALM…",
+     "precio": 151.93,
+     "cantidad": 100,
+     "trad": {
+      "en": {
+       "item": "FIO DE SUTURA MONONYLON Nº 2- 0, MONOFILAMENTO PRETO, COM AGULHA TRIANGULAR DE 1,5 CM, FIO 45 CM, EMBALADOS INDIVIDUALM…"
+      }
+     }
+    },
+    {
+     "item": "LÂMINA DE BISTURI ESTÉRIL Nº 15, CAIXA COM 100 UNIDADES",
+     "precio": 81.9,
+     "cantidad": 100,
+     "trad": {
+      "en": {
+       "item": "LÂMINA DE BISTURI ESTÉRIL Nº 15, CAIXA COM 100 UNIDADES"
+      }
+     }
+    },
+    {
+     "item": "LÂMINA DE BISTURI ESTÉRIL Nº 20, CAIXA COM 100 UNIDADES",
+     "precio": 84.01,
+     "cantidad": 100,
+     "trad": {
+      "en": {
+       "item": "LÂMINA DE BISTURI ESTÉRIL Nº 20, CAIXA COM 100 UNIDADES"
+      }
+     }
+    },
+    {
+     "item": "LÂMINA DE BISTURI ESTÉRIL Nº 21, CAIXA COM 100 UNIDADES",
+     "precio": 78.21,
+     "cantidad": 100,
+     "trad": {
+      "en": {
+       "item": "LÂMINA DE BISTURI ESTÉRIL Nº 21, CAIXA COM 100 UNIDADES"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/12332979000184/2026/20"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA PARA O FORNECIMENTO DE MEDICAMENTOS E CORRELATOS, PARA ATENDER ÀS NECESSIDADES DO MUNICÍPIO DE SANTANA DO MUNDAÚ/AL",
+     "detalle": "Item 56: 2500 x R$ 2,64 = R$ 6.600,00 (FIO DE SUTURA, NYLON 3.0, MONOFILAMENTO PRETO, FIO 45CM, COM AGULHA, CAIXA COM…); Item 57: 2500 x R$ 2,61 = R$ 6.525,00 (FIO DE SUTURA, NYLON 4.0, MONOFILAMENTO PRETO, FIO 45CM, COM AGULHA, CAIXA COM…); Item 133: 100 x R$ 151,93 = R$ 15.193,00 (FIO DE SUTURA MONONYLON Nº 2- 0, MONOFILAMENTO PRETO, COM AGULHA TRIANGULAR DE…); Item 142: 100 x R$ 81,90 = R$ 8.190,00 (LÂMINA DE BISTURI ESTÉRIL Nº 15, CAIXA COM 100 UNIDADES); Item 143: 100 x R$ 84,01 = R$ 8.401,00 (LÂMINA DE BISTURI ESTÉRIL Nº 20, CAIXA COM 100 UNIDADES); Item 144: 100 x R$ 78,21 = R$ 7.821,00 (LÂMINA DE BISTURI ESTÉRIL Nº 21, CAIXA COM 100 UNIDADES)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-12332979000184-1-000020-2026-imagenes-moreira-distribuidora-de-medicamentos-lt",
+   "fecha": "2026-12-14",
+   "ambito": "Santana do Mundaú - AL",
+   "organismo": "MUNICIPIO DE SANTANA DO MUNDAU",
+   "procedimiento": "Pregão - Eletrônico (PNCP 12332979000184-1-000020/2026)",
+   "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA PARA O FORNECIMENTO DE MEDICAMENTOS E CORRELATOS, PARA ATENDER ÀS NECESSIDADES DO MUNICÍPIO DE SANTANA DO MUNDAÚ/AL",
+   "rubro": "imagenes",
+   "proveedor": "MOREIRA DISTRIBUIDORA DE MEDICAMENTOS LTDA",
+   "monto": 11766.6,
+   "moneda": "BRL",
+   "detalle": "Item 137: 540 x R$ 21,79 = R$ 11.766,60 (GEL PARA ULTRASSONOGRAFIA, FRASCO 1 LITRO)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "GEL PARA ULTRASSONOGRAFIA, FRASCO 1 LITRO",
+     "precio": 21.79,
+     "cantidad": 540,
+     "trad": {
+      "en": {
+       "item": "GEL PARA ULTRASSONOGRAFIA, FRASCO 1 LITRO"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/12332979000184/2026/20"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA PARA O FORNECIMENTO DE MEDICAMENTOS E CORRELATOS, PARA ATENDER ÀS NECESSIDADES DO MUNICÍPIO DE SANTANA DO MUNDAÚ/AL",
+     "detalle": "Item 137: 540 x R$ 21,79 = R$ 11.766,60 (GEL PARA ULTRASSONOGRAFIA, FRASCO 1 LITRO)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-46223699000150-1-004926-2026-tgr-cardiologia-diagnostica-ltda",
+   "fecha": "2026-12-14",
+   "ambito": "Piraju - SP",
+   "organismo": "PREF MUN DA ESTANCIA TURISTICA DE PIRAJU",
+   "procedimiento": "Dispensa (PNCP 46223699000150-1-004926/2026)",
+   "objeto": "ATENDIMENTO  MEDICO NA ESPECIALIDADE DE CARDIOLOGISTA INTERVENCIONISTA   DESTINADO AO CUMPRIMENTO DE DETERMINACAO JUDICIAL - PROCESSO NOVO",
+   "rubro": "cardiovascular",
+   "proveedor": "TGR CARDIOLOGIA DIAGNOSTICA LTDA",
+   "monto": 800,
+   "moneda": "BRL",
+   "detalle": "Item 1: 1 x R$ 800,00 = R$ 800,00 (ATENDIMENTO MEDICO - PARA AVALIACAO - NA ESPECIALIDADE DE DE CARDIOLOGIA INTERV…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "ATENDIMENTO MEDICO - PARA AVALIACAO - NA ESPECIALIDADE DE DE CARDIOLOGIA INTERVENCIONISTA",
+     "precio": 800,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "ATENDIMENTO MEDICO - PARA AVALIACAO - NA ESPECIALIDADE DE DE CARDIOLOGIA INTERVENCIONISTA"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/46223699000150/2026/4926"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "ATENDIMENTO  MEDICO NA ESPECIALIDADE DE CARDIOLOGISTA INTERVENCIONISTA   DESTINADO AO CUMPRIMENTO DE DETERMINACAO JUDICIAL - PROCESSO NOVO",
+     "detalle": "Item 1: 1 x R$ 800,00 = R$ 800,00 (ATENDIMENTO MEDICO - PARA AVALIACAO - NA ESPECIALIDADE DE DE CARDIOLOGIA INTERV…)"
     }
    }
   },
@@ -3442,6 +4372,43 @@
    }
   },
   {
+   "id": "br-pncp-04543783000100-1-000138-2026-diabetes-elitemed-dist-ltda",
+   "fecha": "2026-12-09",
+   "ambito": "São João da Barra - RJ",
+   "organismo": "FUNDO MUNICIPAL DE SAÚDE DE SÃO JOÃO DA BARRA/RJ",
+   "procedimiento": "Dispensa (PNCP 04543783000100-1-000138/2026)",
+   "objeto": "AQUISIÇÃO DE MEDICAMENTOS POR ORDEM JUDICIAL, PROC. Nº 0004616-92.2019.8.19.0053 e 0800312-70.2023.8.19.0053",
+   "rubro": "diabetes",
+   "proveedor": "ELITEMED DIST. LTDA",
+   "monto": 619.2,
+   "moneda": "BRL",
+   "detalle": "Item 6: 180 x R$ 3,44 = R$ 619,20 (EMPAGLIFLOZINA 25MG)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "EMPAGLIFLOZINA 25MG",
+     "precio": 3.44,
+     "cantidad": 180,
+     "trad": {
+      "en": {
+       "item": "EMPAGLIFLOZINA 25MG"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/04543783000100/2026/138"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "AQUISIÇÃO DE MEDICAMENTOS POR ORDEM JUDICIAL, PROC. Nº 0004616-92.2019.8.19.0053 e 0800312-70.2023.8.19.0053",
+     "detalle": "Item 6: 180 x R$ 3,44 = R$ 619,20 (EMPAGLIFLOZINA 25MG)"
+    }
+   }
+  },
+  {
    "id": "br-pncp-39223581000166-1-000151-2026-cirugia-nova-linea-comercio-de-produtos-farmaceu",
    "fecha": "2026-12-07",
    "ambito": "Rio das Ostras - RJ",
@@ -3549,6 +4516,80 @@
     "en": {
      "objeto": "AQUISIÇÃO DE INSUMOS PARA ATENDIMENTO DE LIMINAR JUDICIAL.",
      "detalle": "Item 4: 24 x R$ 138,00 = R$ 3.312,00 (LANCETA ACCU-CHEK FASTCLIX CAIXA COM 200 + 4)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-07804588000185-1-000043-2026-imagenes-microlaser-comercio-e-servicos-ltda",
+   "fecha": "2026-12-07",
+   "ambito": "Itauçu - GO",
+   "organismo": "FUNDO MUNICIPAL DE SAUDE",
+   "procedimiento": "Dispensa (PNCP 07804588000185-1-000043/2026)",
+   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A LOCAÇÃO DE EQUIPAMENTOS RADIOLÓGICOS DESTINADOS AO HOSPITAL MUNICIPAL DE ITAUÇU-GO, COMPREENDENDO DIGITALIZADOR, 35X43CM, CR PARA IMAGENS DE RAIOS RADIOLÓG…",
+   "rubro": "imagenes",
+   "proveedor": "MICROLASER COMERCIO E SERVICOS LTDA",
+   "monto": 63840,
+   "moneda": "BRL",
+   "detalle": "Item 1: 12 x R$ 5.320,00 = R$ 63.840,00 (DIGITALIZADOR, 35X43CM, CR PARA IMAGENS DE RAIOS RADIOLÓGICAS, MODELO 110HQ, CO…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "DIGITALIZADOR, 35X43CM, CR PARA IMAGENS DE RAIOS RADIOLÓGICAS, MODELO 110HQ, COM NOBREAK E ESTAÇÃO DE TRABALHO E IMPRES…",
+     "precio": 5320,
+     "cantidad": 12,
+     "trad": {
+      "en": {
+       "item": "DIGITALIZADOR, 35X43CM, CR PARA IMAGENS DE RAIOS RADIOLÓGICAS, MODELO 110HQ, COM NOBREAK E ESTAÇÃO DE TRABALHO E IMPRES…"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/07804588000185/2026/43"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A LOCAÇÃO DE EQUIPAMENTOS RADIOLÓGICOS DESTINADOS AO HOSPITAL MUNICIPAL DE ITAUÇU-GO, COMPREENDENDO DIGITALIZADOR, 35X43CM, CR PARA IMAGENS DE RAIOS RADIOLÓG…",
+     "detalle": "Item 1: 12 x R$ 5.320,00 = R$ 63.840,00 (DIGITALIZADOR, 35X43CM, CR PARA IMAGENS DE RAIOS RADIOLÓGICAS, MODELO 110HQ, CO…)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-07804588000185-1-000044-2026-imagenes-microlaser-comercio-e-servicos-ltda",
+   "fecha": "2026-12-07",
+   "ambito": "Itauçu - GO",
+   "organismo": "FUNDO MUNICIPAL DE SAUDE",
+   "procedimiento": "Dispensa (PNCP 07804588000185-1-000044/2026)",
+   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE ASSISTÊNCIA TÉCNICA PREVENTIVA E CORRETIVA DOS SEGUINTES EQUIPAMENTOS: 01 LEITOR DIGITAL PARA DE RAIOS X, MODELO 110HQ E 01 IMPRESSO…",
+   "rubro": "imagenes",
+   "proveedor": "MICROLASER COMERCIO E SERVICOS LTDA",
+   "monto": 53760,
+   "moneda": "BRL",
+   "detalle": "Item 1: 12 x R$ 4.480,00 = R$ 53.760,00 (ASSISTÊNCIA PREVENTIVA: SERÁ REALIZADA ATRAVÉS DE UMA REVISÃO SEMESTRAL, A FIM…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "ASSISTÊNCIA PREVENTIVA: SERÁ REALIZADA ATRAVÉS DE UMA REVISÃO SEMESTRAL, A FIM DE MANTER OS EQUIPAMENTOS EM PERFEITAS C…",
+     "precio": 4480,
+     "cantidad": 12,
+     "trad": {
+      "en": {
+       "item": "ASSISTÊNCIA PREVENTIVA: SERÁ REALIZADA ATRAVÉS DE UMA REVISÃO SEMESTRAL, A FIM DE MANTER OS EQUIPAMENTOS EM PERFEITAS C…"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/07804588000185/2026/44"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE ASSISTÊNCIA TÉCNICA PREVENTIVA E CORRETIVA DOS SEGUINTES EQUIPAMENTOS: 01 LEITOR DIGITAL PARA DE RAIOS X, MODELO 110HQ E 01 IMPRESSO…",
+     "detalle": "Item 1: 12 x R$ 4.480,00 = R$ 53.760,00 (ASSISTÊNCIA PREVENTIVA: SERÁ REALIZADA ATRAVÉS DE UMA REVISÃO SEMESTRAL, A FIM…)"
     }
    }
   },
@@ -4117,6 +5158,43 @@
    }
   },
   {
+   "id": "br-pncp-46582185000190-1-000092-2026-imagenes-climelp-servicos-medicos-ltda",
+   "fecha": "2026-11-19",
+   "ambito": "Jacupiranga - SP",
+   "organismo": "PREFEITURA MUNICIPAL DE JACUPIRANGA - SP",
+   "procedimiento": "Dispensa (PNCP 46582185000190-1-000092/2026)",
+   "objeto": "Contratação de empresa especializada para prestação de serviços de Exames \r\nde Ultrassonografia em atendimento as demandas da Secretaria Municipal de \r\nSaúde enquanto aguardamos conclusão de processo…",
+   "rubro": "imagenes",
+   "proveedor": "CLIMELP SERVICOS MEDICOS LTDA",
+   "monto": 45000,
+   "moneda": "BRL",
+   "detalle": "Item 1: 300 x R$ 150,00 = R$ 45.000,00 (EXAME DE ULTRASSONOGRAFIA CONVENCIONAL- ABDOMEN TOTAL, ABDOMEN SUPERIOR, APAREL…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "EXAME DE ULTRASSONOGRAFIA CONVENCIONAL- ABDOMEN TOTAL, ABDOMEN SUPERIOR, APARELHO URINÁRIO, BOLSA ESCROTAL, MAMARIA BIL…",
+     "precio": 150,
+     "cantidad": 300,
+     "trad": {
+      "en": {
+       "item": "EXAME DE ULTRASSONOGRAFIA CONVENCIONAL- ABDOMEN TOTAL, ABDOMEN SUPERIOR, APARELHO URINÁRIO, BOLSA ESCROTAL, MAMARIA BIL…"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/46582185000190/2026/92"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Contratação de empresa especializada para prestação de serviços de Exames \r\nde Ultrassonografia em atendimento as demandas da Secretaria Municipal de \r\nSaúde enquanto aguardamos conclusão de processo…",
+     "detalle": "Item 1: 300 x R$ 150,00 = R$ 45.000,00 (EXAME DE ULTRASSONOGRAFIA CONVENCIONAL- ABDOMEN TOTAL, ABDOMEN SUPERIOR, APAREL…)"
+    }
+   }
+  },
+  {
    "id": "br-unicamp-ata00824-2026-gadali-cateter-balao",
    "fecha": "2026-11-18",
    "ambito": "estadual (Campinas, SP)",
@@ -4471,6 +5549,110 @@
    }
   },
   {
+   "id": "br-pncp-45148699000170-1-000006-2026-diabetes-medprime-medicamentos-ltda",
+   "fecha": "2026-10-20",
+   "ambito": "Onda Verde - SP",
+   "organismo": "PREFEITURA MUNICIPAL",
+   "procedimiento": "Pregão - Eletrônico (PNCP 45148699000170-1-000006/2026)",
+   "objeto": "FORNECIMENTO DE INSUMOS PARA DIABÉTICOS",
+   "rubro": "diabetes",
+   "proveedor": "MEDPRIME MEDICAMENTOS LTDA",
+   "monto": 69170,
+   "moneda": "BRL",
+   "detalle": "Item 1: 12000 x R$ 0,15 = R$ 1.800,00 (AGULHA PARA CANETA DE INSULINA 32 G – 0,23 X 4MM); Item 2: 1000 x R$ 3,50 = R$ 3.500,00 (LANCETA DESCARTÁVEL PARA PUNÇÃO DIGITAL. CX C/ 100 UNIDADES); Item 4: 3000 x R$ 21,29 = R$ 63.870,00 (TIRA REAGENTE PARA DETERMINAÇÃO QUANTITATIVA DE GLICOSE EM AMOSTRA DE SANGUE CA…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "AGULHA PARA CANETA DE INSULINA 32 G – 0,23 X 4MM",
+     "precio": 0.15,
+     "cantidad": 12000,
+     "trad": {
+      "en": {
+       "item": "AGULHA PARA CANETA DE INSULINA 32 G – 0,23 X 4MM"
+      }
+     }
+    },
+    {
+     "item": "LANCETA DESCARTÁVEL PARA PUNÇÃO DIGITAL. CX C/ 100 UNIDADES",
+     "precio": 3.5,
+     "cantidad": 1000,
+     "trad": {
+      "en": {
+       "item": "LANCETA DESCARTÁVEL PARA PUNÇÃO DIGITAL. CX C/ 100 UNIDADES"
+      }
+     }
+    },
+    {
+     "item": "TIRA REAGENTE PARA DETERMINAÇÃO QUANTITATIVA DE GLICOSE EM AMOSTRA DE SANGUE CAPILAR. AUTO CODIFICADO, SEM USO DE CHIP…",
+     "precio": 21.29,
+     "cantidad": 3000,
+     "trad": {
+      "en": {
+       "item": "TIRA REAGENTE PARA DETERMINAÇÃO QUANTITATIVA DE GLICOSE EM AMOSTRA DE SANGUE CAPILAR. AUTO CODIFICADO, SEM USO DE CHIP…"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/45148699000170/2026/6"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "FORNECIMENTO DE INSUMOS PARA DIABÉTICOS",
+     "detalle": "Item 1: 12000 x R$ 0,15 = R$ 1.800,00 (AGULHA PARA CANETA DE INSULINA 32 G – 0,23 X 4MM); Item 2: 1000 x R$ 3,50 = R$ 3.500,00 (LANCETA DESCARTÁVEL PARA PUNÇÃO DIGITAL. CX C/ 100 UNIDADES); Item 4: 3000 x R$ 21,29 = R$ 63.870,00 (TIRA REAGENTE PARA DETERMINAÇÃO QUANTITATIVA DE GLICOSE EM AMOSTRA DE SANGUE CA…)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-45709896000110-1-000065-2026-diabetes-brasil-farmaon-medicamentos-farmaceutico",
+   "fecha": "2026-10-09",
+   "ambito": "Terra Roxa - SP",
+   "organismo": "MUNICIPIO DE TERRA ROXA",
+   "procedimiento": "Dispensa (PNCP 45709896000110-1-000065/2026)",
+   "objeto": "AQUISIÇÃO DE MEDICAMENTOS E INSUMOS PARA ATENDIMENTO DE DEMANDAS JUDICIAIS, CONFORME A SOLICITAÇÃO DE COMPRA Nº 1265/2026, PARA SUPRIR ITENS FRACASSADOS/DESERTOS NO PREGÃO ELETRÔNICO Nº 017/2026 - PR…",
+   "rubro": "diabetes",
+   "proveedor": "BRASIL FARMAON MEDICAMENTOS FARMACEUTICOS LTDA",
+   "monto": 5612.68,
+   "moneda": "BRL",
+   "detalle": "Item 1: 28 x R$ 171,76 = R$ 4.809,28 (INSULINA ASPARTE 100U/ML, CAIXA COM 1 FRASCO-AMPOLA COM 10ML DE SOLU??O DE USO…); Item 10: 60 x R$ 13,39 = R$ 803,40 (EMPAGLIFLOZINA + LINAGLIPTINA 25/5 MG - COMPR.)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "INSULINA ASPARTE 100U/ML, CAIXA COM 1 FRASCO-AMPOLA COM 10ML DE SOLU??O DE USO SUBCUT?NEO",
+     "precio": 171.76,
+     "cantidad": 28,
+     "trad": {
+      "en": {
+       "item": "INSULINA ASPARTE 100U/ML, CAIXA COM 1 FRASCO-AMPOLA COM 10ML DE SOLU??O DE USO SUBCUT?NEO"
+      }
+     }
+    },
+    {
+     "item": "EMPAGLIFLOZINA + LINAGLIPTINA 25/5 MG - COMPR.",
+     "precio": 13.39,
+     "cantidad": 60,
+     "trad": {
+      "en": {
+       "item": "EMPAGLIFLOZINA + LINAGLIPTINA 25/5 MG - COMPR."
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/45709896000110/2026/65"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "AQUISIÇÃO DE MEDICAMENTOS E INSUMOS PARA ATENDIMENTO DE DEMANDAS JUDICIAIS, CONFORME A SOLICITAÇÃO DE COMPRA Nº 1265/2026, PARA SUPRIR ITENS FRACASSADOS/DESERTOS NO PREGÃO ELETRÔNICO Nº 017/2026 - PR…",
+     "detalle": "Item 1: 28 x R$ 171,76 = R$ 4.809,28 (INSULINA ASPARTE 100U/ML, CAIXA COM 1 FRASCO-AMPOLA COM 10ML DE SOLU??O DE USO…); Item 10: 60 x R$ 13,39 = R$ 803,40 (EMPAGLIFLOZINA + LINAGLIPTINA 25/5 MG - COMPR.)"
+    }
+   }
+  },
+  {
    "id": "br-fmusp-ata90450-2026-microport-stent",
    "fecha": "2026-10-01",
    "ambito": "estadual (São Paulo)",
@@ -4567,6 +5749,80 @@
     "es": {
      "objeto": "Registro de precios de semaglutida (Wegovy) en plumas inyectables de 0,25/0,5/1,0/1,7/2,4 mg para el tratamiento de la obesidad bajo el PCDT estadual (código 3135)",
      "detalle": "Cinco ítems registrados: ítem 1, semaglutida 0,25 mg, 804 unidades a R$595,14; ítem 2, semaglutida 0,5 mg, 804 unidades a R$595,14; ítem 3, semaglutida 1,0 mg, 804 unidades a R$595,14; ítem 4, semaglutida 1,7 mg, 1.608 unidades a R$891,47 = R$1.433.483,76; ítem 5, semaglutida 2,4 mg, 5.604 unidades a R$1.146,61 = R$6.425.602,44. El pregão se publicó el 30 de julio de 2026; el acta se firmó en Goiânia el 8 de septiembre de 2026, con firmas electrónicas el 9 y el 18 de septiembre de 2026. La vigencia es de un año desde el primer día hábil posterior a la publicación en el PNCP, prorrogable por igual período."
+    }
+   }
+  },
+  {
+   "id": "br-pncp-45148699000170-1-000012-2026-diabetes-timeh-produtos-hospitalares-ltda",
+   "fecha": "2026-09-02",
+   "ambito": "Onda Verde - SP",
+   "organismo": "PREFEITURA MUNICIPAL",
+   "procedimiento": "Pregão - Eletrônico (PNCP 45148699000170-1-000012/2026)",
+   "objeto": "FORNECIMENTO DE MEDICAMENTOS COMUM",
+   "rubro": "diabetes",
+   "proveedor": "TIMEH PRODUTOS HOSPITALARES LTDA",
+   "monto": 450,
+   "moneda": "BRL",
+   "detalle": "Item 41: 15000 x R$ 0,03 = R$ 450,00 (GLIBENCLAMIDA 5 MG)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "GLIBENCLAMIDA 5 MG",
+     "precio": 0.03,
+     "cantidad": 15000,
+     "trad": {
+      "en": {
+       "item": "GLIBENCLAMIDA 5 MG"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/45148699000170/2026/12"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "FORNECIMENTO DE MEDICAMENTOS COMUM",
+     "detalle": "Item 41: 15000 x R$ 0,03 = R$ 450,00 (GLIBENCLAMIDA 5 MG)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-12640342000155-1-000093-2026-diabetes-pontal-farma-de-paraty-ltda",
+   "fecha": "2026-09-02",
+   "ambito": "Paraty - RJ",
+   "organismo": "FUNDO MUNICIPAL DE SAUDE DE PARATY",
+   "procedimiento": "Dispensa (PNCP 12640342000155-1-000093/2026)",
+   "objeto": "AQUISIÇÃO DE MEDICAMENTOS E INSUMOS PARA ATENDER A DEMANDA JUDICIAL PELO PERÍODO DE 06 (SEIS) MESES",
+   "rubro": "diabetes",
+   "proveedor": "PONTAL FARMA DE PARATY LTDA",
+   "monto": 3222.24,
+   "moneda": "BRL",
+   "detalle": "Item 1: 12 x R$ 268,52 = R$ 3.222,24 (INSULINA TRESIBA (DEGLUDECA))",
+   "vence": null,
+   "precios": [
+    {
+     "item": "INSULINA TRESIBA (DEGLUDECA)",
+     "precio": 268.52,
+     "cantidad": 12,
+     "trad": {
+      "en": {
+       "item": "INSULINA TRESIBA (DEGLUDECA)"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/12640342000155/2026/93"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "AQUISIÇÃO DE MEDICAMENTOS E INSUMOS PARA ATENDER A DEMANDA JUDICIAL PELO PERÍODO DE 06 (SEIS) MESES",
+     "detalle": "Item 1: 12 x R$ 268,52 = R$ 3.222,24 (INSULINA TRESIBA (DEGLUDECA))"
     }
    }
   },
@@ -5195,6 +6451,43 @@
    }
   },
   {
+   "id": "br-pncp-12609221000140-1-000015-2026-imagenes-emporio-do-papel-eireli",
+   "fecha": "2026-07-13",
+   "ambito": "Camocim - CE",
+   "organismo": "ECE-CONSORCIO PUB.DE SAU. MICROREGIAO CAMOCIM",
+   "procedimiento": "Dispensa (PNCP 12609221000140-1-000015/2026)",
+   "objeto": "CONTRATAÇÃO DOS SERVIÇOS DE CONFECÇÃO DE MATERIAL GRÁFICO PARA ATENDER AS DEMANDAS DO CENTRO DE ESPECIALIDADES ODONTOLÓGICAS DE CAMOCIM - JOSÉ HINDEMBURG SABINO DE AGUIAR JUNTO AO CONSÓRCIO PÚBLICO D…",
+   "rubro": "imagenes",
+   "proveedor": "EMPORIO DO PAPEL EIRELI",
+   "monto": 565,
+   "moneda": "BRL",
+   "detalle": "Item 33: 50 x R$ 11,30 = R$ 565,00 (SOLICITAÇÃO DE RADIOGRAFIA - TAMANHO 14X20)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "SOLICITAÇÃO DE RADIOGRAFIA - TAMANHO 14X20",
+     "precio": 11.3,
+     "cantidad": 50,
+     "trad": {
+      "en": {
+       "item": "SOLICITAÇÃO DE RADIOGRAFIA - TAMANHO 14X20"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/12609221000140/2026/15"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "CONTRATAÇÃO DOS SERVIÇOS DE CONFECÇÃO DE MATERIAL GRÁFICO PARA ATENDER AS DEMANDAS DO CENTRO DE ESPECIALIDADES ODONTOLÓGICAS DE CAMOCIM - JOSÉ HINDEMBURG SABINO DE AGUIAR JUNTO AO CONSÓRCIO PÚBLICO D…",
+     "detalle": "Item 33: 50 x R$ 11,30 = R$ 565,00 (SOLICITAÇÃO DE RADIOGRAFIA - TAMANHO 14X20)"
+    }
+   }
+  },
+  {
    "id": "br-pncp-01612348000100-1-000058-2026-diabetes-w-serejo-e-muniz-ltda",
    "fecha": "2026-07-08",
    "ambito": "São Roberto - MA",
@@ -5605,6 +6898,43 @@
    }
   },
   {
+   "id": "br-pncp-44428506000171-1-000736-2026-cirugia-patricia-silveira-alves-de-souza",
+   "fecha": "2026-03-30",
+   "ambito": "Andradina - SP",
+   "organismo": "SEC.AGRICULT,MEIO AMBIENTE,PROD E AGR.FAMILIAR",
+   "procedimiento": "Dispensa (PNCP 44428506000171-1-000736/2026)",
+   "objeto": "TROCAR EMBREAGEM NO TRATOR NEW HOLLAND TL 85",
+   "rubro": "cirugia",
+   "proveedor": "PATRICIA SILVEIRA ALVES DE SOUZA",
+   "monto": 2300,
+   "moneda": "BRL",
+   "detalle": "Item 1: 1 x R$ 2.300,00 = R$ 2.300,00 (SERVIÇO DE TROCAR - DE EMBREAGEM)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "SERVIÇO DE TROCAR - DE EMBREAGEM",
+     "precio": 2300,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "SERVIÇO DE TROCAR - DE EMBREAGEM"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/44428506000171/2026/736"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "TROCAR EMBREAGEM NO TRATOR NEW HOLLAND TL 85",
+     "detalle": "Item 1: 1 x R$ 2.300,00 = R$ 2.300,00 (SERVIÇO DE TROCAR - DE EMBREAGEM)"
+    }
+   }
+  },
+  {
    "id": "br-pncp-06554067000154-1-000202-2025-diabetes-piaui-hospitalar-ltda",
    "fecha": "2026-02-03",
    "ambito": "Floriano - PI",
@@ -5772,6 +7102,43 @@
     "en": {
      "objeto": "ADESÃO A ATA DE REGISTRO DE PREÇOS Nº 04.017/2025 – PMLC, REFERENTE AO PREGÃO ELETRÔNICO SRP Nº 017/2025 DO MUNICÍPIO DE LUIS CORREIA, QUE TEM COM OBJETO A CONTRATAÇÃO DE EMPRESA PARA AQUISIÇÃO DE ME…",
      "detalle": "Item 238: 10 x R$ 502,74 = R$ 5.027,40 (FILME RAIO X 35 X 35CM C/100 UND)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-07663941000154-1-000099-2026-diabetes-prohospital-comercio-holanda-ltda",
+   "fecha": "2026-01-29",
+   "ambito": "Itarema - CE",
+   "organismo": "SECRETARIA MUNICIPAL DE SAÚDE",
+   "procedimiento": "Dispensa (PNCP 07663941000154-1-000099/2026)",
+   "objeto": "AQUISIÇÃO DE KITS DE MONITORAMENTO BÁSICO DE SAÚDE DESTINADOS AOS PARTICIPANTES DO CURSO “MAIS SAÚDE COM AGENTE”, SOB A RESPONSABILIDADE DA SECRETARIA MUNICIPAL DE SAÚDE DE ITAREMA, CEARÁ.",
+   "rubro": "diabetes",
+   "proveedor": "PROHOSPITAL COMERCIO HOLANDA LTDA",
+   "monto": 8145,
+   "moneda": "BRL",
+   "detalle": "Item 4: 150 x R$ 54,30 = R$ 8.145,00 (MONITOR DE GLICOSE - DISPOSITIVO DE MONITORAMENTO GLICÊMICO COM TEMPO DE LEITUR…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "MONITOR DE GLICOSE - DISPOSITIVO DE MONITORAMENTO GLICÊMICO COM TEMPO DE LEITURA DE 5 SEGUNDOS, CAPACIDADE DE ARMAZENAM…",
+     "precio": 54.3,
+     "cantidad": 150,
+     "trad": {
+      "en": {
+       "item": "MONITOR DE GLICOSE - DISPOSITIVO DE MONITORAMENTO GLICÊMICO COM TEMPO DE LEITURA DE 5 SEGUNDOS, CAPACIDADE DE ARMAZENAM…"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/07663941000154/2026/99"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "AQUISIÇÃO DE KITS DE MONITORAMENTO BÁSICO DE SAÚDE DESTINADOS AOS PARTICIPANTES DO CURSO “MAIS SAÚDE COM AGENTE”, SOB A RESPONSABILIDADE DA SECRETARIA MUNICIPAL DE SAÚDE DE ITAREMA, CEARÁ.",
+     "detalle": "Item 4: 150 x R$ 54,30 = R$ 8.145,00 (MONITOR DE GLICOSE - DISPOSITIVO DE MONITORAMENTO GLICÊMICO COM TEMPO DE LEITUR…)"
     }
    }
   },

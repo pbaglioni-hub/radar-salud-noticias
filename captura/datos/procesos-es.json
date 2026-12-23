@@ -1,6 +1,3512 @@
 {
- "actualizado": "2026-12-22",
+ "actualizado": "2026-12-23",
  "procesos": [
+  {
+   "id": "es-ted-3c6a0333-1f21-4613-a6e1-aa5dbcc74ed2",
+   "pais": "es",
+   "fuentes": [
+    "TED",
+    "PLACSP"
+   ],
+   "claves": [
+    "ted:868311-2026",
+    "tedproc:3c6a0333-1f21-4613-a6e1-aa5dbcc74ed2",
+    "exp:es:CMAYOR/2027/HGUV0/0179/L23",
+    "placsp:21168453"
+   ],
+   "titulo": "Suministro del material fungible y puesta a disposición del equipamiento necesario para el intervencionismo coronario en hemodinámica del Consorcio Hospital General Universitario de Valencia.",
+   "comprador": "Consorcio Hospital General Universitario de Valencia",
+   "lugar": "Valencia",
+   "modalidad": "PUB",
+   "fechaPublicacion": "2026-12-15",
+   "fechaCierre": "2027-02-08T23:59",
+   "montoEstimado": 3145297.35,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=kA3LFFj9gglrSd8H4b2soA%3D%3D",
+   "renglonesTotal": 23,
+   "renglones": [
+    {
+     "numero": "Lote 2",
+     "descripcion": "Kit adaptador en Y con guía introductora y válvula hemostática.",
+     "especialidad": "hemodinamia",
+     "cpv": "33141000",
+     "valorTotalEstimado": 46300,
+     "cierre": "2027-02-08",
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 5",
+     "descripcion": "Catéter extensor de catéter guía de intercambio rápido para oclusiones totales.",
+     "especialidad": "hemodinamia",
+     "cpv": "33141000",
+     "valorTotalEstimado": 32850,
+     "cierre": "2027-02-08",
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 6",
+     "descripcion": "Catéter extensor de catéter guía de intercambio rápido para intervencionismo complejo.",
+     "especialidad": "hemodinamia",
+     "cpv": "33141000",
+     "valorTotalEstimado": 11400,
+     "cierre": "2027-02-08",
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 11",
+     "descripcion": "Balón de alta presión, no compliante, punta esférica para postdilatación de stents.",
+     "especialidad": "stent",
+     "cpv": "33141000",
+     "valorTotalEstimado": 80462.8,
+     "cierre": "2027-02-08",
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 12",
+     "descripcion": "Balón de angioplastia híbrido.",
+     "especialidad": "balon",
+     "cpv": "33141000",
+     "valorTotalEstimado": 36450,
+     "cierre": "2027-02-08",
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 13",
+     "descripcion": "Balón de corte para modificación de placa.",
+     "especialidad": "balon",
+     "cpv": "33141000",
+     "valorTotalEstimado": 68800,
+     "cierre": "2027-02-08",
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 14",
+     "descripcion": "Catéter balón de intercambio rápido liberador de paclitaxel con recubrimiento hidrofílico, alta capacidad de empuje y entrega.",
+     "especialidad": "balon",
+     "cpv": "33141000",
+     "valorTotalEstimado": 71500,
+     "cierre": "2027-02-08",
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 15",
+     "descripcion": "Catéter balón liberador de sirolimus con portador altamente biocompatible y de liberación controlada.",
+     "especialidad": "balon",
+     "cpv": "33141000",
+     "valorTotalEstimado": 44500,
+     "cierre": "2027-02-08",
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 21",
+     "descripcion": "Catéter de ultrasonidos para ecografía intracoronaria.",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33141000",
+     "valorTotalEstimado": 207000,
+     "cierre": "2027-02-08"
+    },
+    {
+     "numero": "Lote 22",
+     "descripcion": "Catéter balón liberador de paclitaxel con excipiente altamente biocompatible y de liberación controlada.",
+     "especialidad": "balon",
+     "cpv": "33141000",
+     "valorTotalEstimado": 88000,
+     "cierre": "2027-02-08",
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 23",
+     "descripcion": "Catéter de tomografía de coherencia óptica.",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33141000",
+     "valorTotalEstimado": 300000,
+     "cierre": "2027-02-08"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 868311-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/868311-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-22",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "fecha": "2026-12-23",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-ted-1127d0d0-324e-490e-beb2-45a8c20c2534",
+   "pais": "es",
+   "fuentes": [
+    "TED",
+    "PLACSP"
+   ],
+   "claves": [
+    "ted:878837-2026",
+    "tedproc:1127d0d0-324e-490e-beb2-45a8c20c2534",
+    "exp:es:SUM/2026/0000205605",
+    "placsp:21154657"
+   ],
+   "titulo": "Suministro de oxigenadores de membrana para el Servicio de Cirugia Cardiaca",
+   "comprador": "Dirección Gerencia del Complejo Hospitalario Universitario de Canarias",
+   "lugar": "Santa Cruz de Tenerife",
+   "modalidad": "PUB",
+   "fechaPublicacion": "2026-12-17",
+   "fechaCierre": "2027-01-18T23:59",
+   "montoEstimado": 346700,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=kn8fsP8ZSb7CfVQHDepjGQ%3D%3D",
+   "renglonesTotal": 2,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Oxigenador membra...dulto superficie 2m2",
+     "especialidad": "soporte",
+     "cpv": "33186100",
+     "valorTotalEstimado": 243500,
+     "cierre": "2027-01-18",
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 2",
+     "descripcion": "Oxigenador membra...lto superficie 2,4m2",
+     "especialidad": "soporte",
+     "cpv": "33186100",
+     "valorTotalEstimado": 103200,
+     "cierre": "2027-01-18",
+     "rubro": "cardiovascular"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 878837-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/878837-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-22",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "fecha": "2026-12-23",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    }
+   ],
+   "detectado": "2026-12-16",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-ted-b5aa57b6-5ce7-48b7-af04-78d27d7cc3b8",
+   "pais": "es",
+   "fuentes": [
+    "TED",
+    "PLACSP"
+   ],
+   "claves": [
+    "ted:880639-2026",
+    "tedproc:b5aa57b6-5ce7-48b7-af04-78d27d7cc3b8",
+    "exp:es:HIL/2026/01/072",
+    "placsp:21154635"
+   ],
+   "titulo": "Acuerdo Marco para la homologación de proveedores que llevarán a cabo las sucesivas adquisiciones de Implantes quirúrgicos para el tratamiento de lesiones musculoesqueléticas, bien por técnicas de cirugía abierta, implantes percutáneos o artroscópicos, etc, con destino al Servicio de Quirófano del Hospital Intermutual de Levante.",
+   "comprador": "Gerencia del Hospital Intermutual de Levante",
+   "lugar": "San Antonio de Benagéber (Valencia)",
+   "modalidad": "PUB",
+   "fechaPublicacion": "2026-12-18",
+   "fechaCierre": "2027-01-20T14:00",
+   "montoEstimado": 10413887.89,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Tzg6w%2F6yMFWP66GS%2BONYvQ%3D%3D",
+   "renglonesTotal": 10,
+   "renglones": [
+    {
+     "numero": "Lote 4",
+     "descripcion": "Implantes artroscópicos.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33140000",
+     "valorTotalEstimado": 3822476.72,
+     "cierre": "2027-01-18"
+    },
+    {
+     "numero": "Lote 5",
+     "descripcion": "Sutura meniscal.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33140000",
+     "valorTotalEstimado": 782580,
+     "cierre": "2027-01-20"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 880639-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/880639-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-22",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-23",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    }
+   ],
+   "detectado": "2026-12-22",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-ted-76a9df55-354a-477b-8326-50b361e9cf16",
+   "pais": "es",
+   "fuentes": [
+    "TED",
+    "PLACSP"
+   ],
+   "claves": [
+    "ted:886464-2026",
+    "tedproc:76a9df55-354a-477b-8326-50b361e9cf16",
+    "exp:es:CS/03/1126078914/26/PNSP",
+    "placsp:21166563"
+   ],
+   "titulo": "Suministro e instalación de nuevo hardware y software para la actualización tecnológica y ampliación de prestaciones del equipo de resonancia magnética ubicado en el Hospital Don Benito Villanueva de la serena.",
+   "comprador": "Gerencia del Área de Salud de Don Benito",
+   "lugar": "Don Benito",
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-12-21",
+   "fechaCierre": "2026-12-28T23:59",
+   "montoEstimado": 258000,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=gqf%2BQTZs84lWhbmkna2nXQ%3D%3D",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote ",
+     "descripcion": "Suministro e instalación de nuevo hardware y software para la actualización tecnológica y ampliación de prestaciones del equipo de resonancia magnética ubicado en el Hospital Don Benito Villanueva de la serena.",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33111610",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 1",
+     "descripcion": "Suministro e instalación de nuevo hardware y software para la actualización tecnológica y ampliación de prestaciones del equipo de resonancia magnética ubicado en el Hospital Don Benito Villanueva de la serena.",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33111610",
+     "valorTotalEstimado": 258000,
+     "cierre": "2026-12-28"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 886464-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/886464-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "GE HEALTHCARE, S.A.U"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 886464-2026: GE HEALTHCARE, S.A.U",
+   "historial": [
+    {
+     "fecha": "2026-12-22",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en PLACSP: GE HEALTHCARE, S.A.U"
+    }
+   ],
+   "detectado": "2026-12-22",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-ted-a690eccc-1e52-42d8-afad-af3317e0b752",
+   "pais": "es",
+   "fuentes": [
+    "TED",
+    "PLACSP"
+   ],
+   "claves": [
+    "ted:890368-2026",
+    "tedproc:a690eccc-1e52-42d8-afad-af3317e0b752",
+    "exp:es:CP00145/2025",
+    "placsp:18412157"
+   ],
+   "titulo": "Suministro de material de suturas, hemostáticos, mallas quirúrgicas y otros para los Hospitales y CCAA de ASEPEYO",
+   "comprador": "Subdirección General Sanitaria de ASEPEYO. Mutua Colaboradora con la Seguridad Social. num. 151",
+   "lugar": "Barcelona",
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-12-22",
+   "fechaCierre": "2025-12-19T14:00",
+   "montoEstimado": 338793.32,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=XBuj3zo2i77I8aL3PRS10Q%3D%3D",
+   "renglonesTotal": 12,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Suturas para técnica artroscópica para hosp. de Sant Cugat, Coslada y Sevilla",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33141121",
+     "valorTotalEstimado": 110694.14,
+     "cierre": "2025-12-19"
+    },
+    {
+     "numero": "Lote 2",
+     "descripcion": "Suturas, agujas de suturas, sistemas de autorretención y otros para HOSP y CCAA",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33141121",
+     "valorTotalEstimado": 145386.14,
+     "cierre": "2025-12-19"
+    },
+    {
+     "numero": "Lote 3",
+     "descripcion": "Suturas no absorbibles de monofilamentos de poliamida para HOSP. Y CCAA",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33141121",
+     "valorTotalEstimado": 18960.34,
+     "cierre": "2025-12-19"
+    },
+    {
+     "numero": "Lote 4",
+     "descripcion": "Suturas no absorbibles de polietileno de trenzado plano para hosp. Coslada",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33141121",
+     "valorTotalEstimado": 473.12,
+     "cierre": "2025-12-19"
+    },
+    {
+     "numero": "Lote 5",
+     "descripcion": "Suturas mecánicas para oclusión de vasos para hosp. Sant Cugat y Coslada",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33141121",
+     "valorTotalEstimado": 30460,
+     "cierre": "2025-12-19"
+    },
+    {
+     "numero": "Lote 6",
+     "descripcion": "Sutura cutánea adhesiva porosa para HOSP. Y CCAA",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33141121",
+     "valorTotalEstimado": 5167.5,
+     "cierre": "2025-12-19"
+    },
+    {
+     "numero": "Lote 8",
+     "descripcion": "Kit para sutura de tendón plano para hosp. Coslada",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33141121",
+     "valorTotalEstimado": 700,
+     "cierre": "2025-12-19"
+    },
+    {
+     "numero": "Lote 10",
+     "descripcion": "Malla no preformada  de polipropileno monofilar para hosp. Sant Cugat, Coslada y Sevilla",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33141121",
+     "valorTotalEstimado": 4433,
+     "cierre": "2025-12-19"
+    },
+    {
+     "numero": "Lote 11",
+     "descripcion": "Suturas no absorbibles de polipropileno con aguja tipo Visiblack® o similar para hosp. Sant Cugat y Coslada",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33141121",
+     "valorTotalEstimado": 1935.36,
+     "cierre": "2025-12-19"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 890368-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/890368-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "ARTHREX ESPAÑA, S.L.",
+    "B.BRAUN SURGICAL,S.A",
+    "CAHNOS, S.L.",
+    "ZIMMER BIOMET SPAIN, S.L.U.",
+    "CARDIOLINK, S.L.",
+    "LABORATORIO ARAGO, S.L."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 890368-2026",
+   "historial": [
+    {
+     "fecha": "2026-12-22",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en PLACSP: ARTHREX ESPAÑA, S.L., B.BRAUN SURGICAL,S.A, CAHNOS, S.L., ZIMMER BIOMET SPAIN, S.L.U., CARDIOLINK, S.L., LABORATORIO ARAGO, S.L."
+    }
+   ],
+   "detectado": "2026-12-22",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-ted-3629e365-5223-4a25-bc0e-28b437d9daf5",
+   "pais": "es",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:895719-2026",
+    "tedproc:3629e365-5223-4a25-bc0e-28b437d9daf5",
+    "exp:es:2026/A/SUM/0323"
+   ],
+   "titulo": "Suministro de diversas especialidades farmacéuticas con destino al servicio de farmacia del hospital de MAZ M.C.S.S. Nº11.",
+   "comprador": "Gerencia de MAZ Mútua de Accidentes de Trabajo y Enfermedades Profesionales de la Seguridad Social nº 11",
+   "lugar": "Zaragoza",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-23",
+   "fechaCierre": null,
+   "montoEstimado": 726375.6600000001,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/es/notice/-/detail/895719-2026",
+   "renglonesTotal": 44,
+   "renglones": [
+    {
+     "numero": "Lote 18",
+     "descripcion": "Lote 18 Contraste para resonancia Gadolinio",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33600000",
+     "valorTotalEstimado": 38640.24,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 895719-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/895719-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "MAPE ASESORES, S.A.",
+    "MEDICARE PHARMA S.L.",
+    "MAPE ASESORES, S.A.",
+    "LABORATORIOS NORMON, S.A.",
+    "ABBVIE SPAIN, S.L.U.",
+    "KERN PHARMA, S.L.",
+    "TEVA PHARMA SLU",
+    "MEDOCHEMIE IBERIA SA SUCURSAL EN ESPAÑA",
+    "MEDOCHEMIE IBERIA SA SUCURSAL EN ESPAÑA",
+    "MAPE ASESORES, S.A.",
+    "LABORATORIO REIG JOFRE, S.A.",
+    "LABORATORIOS NORMON, S.A.",
+    "B. BRAUN MEDICAL, S.A.",
+    "B. BRAUN MEDICAL, S.A.",
+    "LABORATORIOS FARMACÉUTICOS GUERBET, S.A.",
+    "ACCORD HEALTHCARE, SLU",
+    "Baxter, S.L.",
+    "FIDIA FARMACÉUTICA, S.L.U.",
+    "B. BRAUN MEDICAL, S.A.",
+    "LABORATORIOS NORMON, S.A.",
+    "KERN PHARMA, S.L.",
+    "CORZA MEDICAL S.L.",
+    "LABORATORIOS NORMON, S.A.",
+    "LABORATORIOS NORMON, S.A.",
+    "B. BRAUN MEDICAL, S.A.",
+    "CSL BEHRING, S.A.",
+    "ALTAN PHARMACEUTICALS, S.A.",
+    "LABORATORIOS NORMON, S.A.",
+    "HOSPIMED SL",
+    "CSL BEHRING, S.A.",
+    "LABORATORIOS NORMON, S.A.",
+    "B. BRAUN MEDICAL, S.A.",
+    "ALTAN PHARMACEUTICALS, S.A.",
+    "LABORATORIOS NORMON, S.A.",
+    "LABORATORIO REIG JOFRE, S.A.",
+    "MANA PHARMA SL",
+    "LABORATORIOS NORMON, S.A.",
+    "ALTAN PHARMACEUTICALS, S.A.",
+    "MAPE ASESORES, S.A.",
+    "TEVA PHARMA SLU",
+    "KERN PHARMA, S.L.",
+    "HOSPIMED SL",
+    "LABORATORIO REIG JOFRE, S.A.",
+    "Otsuka Pharmaceutical, S.A."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 895719-2026: MAPE ASESORES, S.A., MEDICARE PHARMA S.L., MAPE ASESORES, S.A., LABORATORIOS NORMON, S.A., ABBVIE SPAIN, S.L.U., KERN PHARMA, S.L.",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-ted-201f56c0-2797-49ff-ba92-83dfd5a48132",
+   "pais": "es",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:896389-2026",
+    "tedproc:201f56c0-2797-49ff-ba92-83dfd5a48132",
+    "exp:es:2026/01742"
+   ],
+   "titulo": "Suministro equipamiento alta tecnología para el edificio Protonterapia_Euskadi",
+   "comprador": "OSAKIDETZA - Servicio Vasco de Salud - Organización Central",
+   "lugar": "Vitoria-Gasteiz",
+   "modalidad": "cn-standard",
+   "fechaPublicacion": "2026-12-23",
+   "fechaCierre": "2027-01-21",
+   "montoEstimado": null,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/es/notice/-/detail/896389-2026",
+   "renglonesTotal": 2,
+   "renglones": [
+    {
+     "numero": "Lote 2",
+     "descripcion": "2 - Resonancia Magnética para el edificio Protonterapia Euskadi",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33100000",
+     "valorTotalEstimado": null,
+     "cierre": "2027-01-21"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 896389-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/896389-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-ted-87c508e0-30bc-43d9-aed4-c863ffeabdc8",
+   "pais": "es",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:896870-2026",
+    "tedproc:87c508e0-30bc-43d9-aed4-c863ffeabdc8",
+    "exp:es:SAS_Z2_2027_PA_89"
+   ],
+   "titulo": "Suministro de Material Coronario para el Servicio de Hemodinámica/Cardiología del Hospital Universitario Miguel Servet de Zaragoza",
+   "comprador": "Gerencia Sector Sanitario de Zaragoza 2",
+   "lugar": "Zaragoza",
+   "modalidad": "cn-standard",
+   "fechaPublicacion": "2026-12-23",
+   "fechaCierre": "2027-01-25",
+   "montoEstimado": 3606829.37,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/es/notice/-/detail/896870-2026",
+   "renglonesTotal": 43,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Lote 1: Guia para Actp de 190 Cm. De L. 0'014 D. Cuerpo Proximal Acero Inox. Recubierto de Ptfe Hidrocoat. Alma Distal de Elastinite Intermedia y Punta Recubierta Espirales. Punta 3 Cm. Radiopaca En J. Avance Atraumatico. Esteril.",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 16641.15,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 2",
+     "descripcion": "Lote 10: Guia Actp Recta para Angioplastia Coronaria de 0,014\" de D. de 180 Cm. de L. De Acero Inoxidable. Cubierta Hidrofilica y Ptfe. Diseño con Posibilidad de Rotar en 3d. Tipo Asahision o Equivalente. Esteril.",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 653520,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 3",
+     "descripcion": "Lote 11: Guia Angiografica Alto Soporte De 300 Cm. de L. 0,14\". Recta. Con Punta J 30 Mm. Tipo Midalenweight Universal II o Equivalente. Esteril",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 373440,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 4",
+     "descripcion": "Lote 12: Guia Actp para Angioplastia Coronaria Punta Recta 3 Cm. de 0,010\" De D. de 330 Cm. de L. De Acero Inoxidable. Cubierta Hidrofilica y Silicona. Tipo Asahi Rg3 o Equivalente. Esteril.",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 7432.36,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 5",
+     "descripcion": "Lote 13: Guia Actp. para Angioplastia Coronaria de 0,014\" de D. De 200 Cm. de L. Punta de 12 G Peso sin Cubrir Hidrofilicamente. De Acero Inoxidable, Platino y Ptfe. Diseño para Perforacion en Oclusion Cronica. Tipo Asahi Confianza Pro 12 O Equivalente. Esteril.",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 4667.99,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 6",
+     "descripcion": "Lote 14: Guia Actp para Angioplastia Coronaria.Punta Micro-Conificada de 1,7 G.de Peso. De 0,014\" de D. de 190 Cm. De L. Flexible. De Acero Inoxidable. Cubierta Hidrofilica y Ptfe. Tipo Asahi Gaia First o Equivalente. Esteril.",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 7477.8,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 7",
+     "descripcion": "Lote 15: Guia Actp para Angioplastia Coronaria de 0,014\" de D. de 180 Cm. De L. Punta De Radiopaca de 11 Cm y 3 G Peso. Nucleo de Acero. Recubrimiento Hidrofilico. Tipo Asahi Ultimat o Equivalente. Esteril",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 18672.02,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 8",
+     "descripcion": "Lote 16: Extension de Guia de Actp. 0,014\" D. 165 Cm L.",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 18672.02,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 9",
+     "descripcion": "Lote 17: Guia Recta Actp. para Angioplastia Coronaria de 0,014\" de 190 Cm. de L. Recubierta de Ptfe. Coil Radiopaco de Platino de 16 Cm. Punta Conificada 0,23 Mm. Alta Navegabilidad. Tipo Fielder Xt-R o Equivalente. Esteril.",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 46680.01,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 10",
+     "descripcion": "Lote 18: Guia Actp para Angioplastia Coronaria.Punta Micro-Conificada de 3,5 G.De Peso. De 0,011\" de D. de 190 Cm. De L. Flexible. De Acero Inoxidable. Cubierta Hidrofilica y Ptfe. Tipo Asahi Gaia Second o Equivalente. Esteril.",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 29911.29,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 11",
+     "descripcion": "Lote 19: Guia Actp para Angioplastia Coronaria.Punta Micro-Conificada de 4,5 G.De Peso. De 0,012\" De D. de 190 Cm. De L. Flexible. De Acero Inoxidable. Cubierta Hidrofilica y Ptfe. Tipo Asahi Gaia Third o Equivalente. Esteril.",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 22433.46,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 12",
+     "descripcion": "Lote 2: Guia de Angioplastia, de Acero Inoxidable de 190cm. De Longitud y 0'014\" De Diametro. Punta Radiopaca En \"J\", De 3 Cm. Flexible. Con Recubrimiento Hidrofilico.Alma Distal de Elastine. de Un Solo Uso. Esteril",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 15449.46,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 13",
+     "descripcion": "Lote 20: Guia Actp para Angioplastia Coronaria.Punta Micro-Conificada de 0,3g.De Peso. De 0,014\" De D. De 190 Cm. De L. Flexible. De Acero Inoxidable. Cubierta Hidrofilica y Ptfe. Tipo Asahi Gaia First o Equivalente. Esteril",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 33445.81,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 14",
+     "descripcion": "Lote 21: Guia de Angioplastia Coronaria de Alto Soporte de 0,014\" de Diametro y de 190 o 300 Cm de Longitud. Punta Recta o en J. Radiopacidad de Punta 4,5 Cm. Recubrimiento Distal Hidrofilico. Nucleo de Elastinite. Esteril",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 9273.44,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 15",
+     "descripcion": "Lote 22: Guia P/Angioplastia Coronaria Transluminal Percutanea (Actp). De 0,014\" de D. y de 190/300 Cm de Longitud. Punta Conificada de 14 G Peso con Recubrimiento Hidrofilico. Gran Capacidad de Penetracion. Acero Inoxidable. Tipo Hornet 14 o Equiv. Esteril.",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 14080,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 16",
+     "descripcion": "Lote 23: Guia de Angioplastia P/Aterectomia Rotacional de Gran Soporte Long. 330 Cm. Punta Espiral Diam. 0,014\" y Long. 2,2 Cm.",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 30591.26,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 17",
+     "descripcion": "Lote 24: Guia de Angioplastia P/Aterectomia Rotacional de Gran Soporte Long. 330 Cm, Punta Espiral Diam. 0,014\" y Long. 2,8 Cm",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 30591.26,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 18",
+     "descripcion": "Lote 25: Guia de Alto Soporte de 0,035\" de D. De 260 Cm de L. Curva Distal Pre- Configurada. Para Implantacion de Valvula Aortica Transcateter. Esteril.",
+     "especialidad": "tavi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 13576.38,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 19",
+     "descripcion": "Lote 26: Guia de Extrema Rigidez. Doble Curvatura. De 0'35 y 200cm. Tipo Lundarquist o Equivalente. Esteril",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 12780.01,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 20",
+     "descripcion": "Lote 27: Guia Angioplastia Periferica. De Nitinol y Ptfe. De 0,0018\" y 400 Cm de L. Tipo Radiodyn O Equivalente. Libre de Latex. Esteril.",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 3895.27,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 21",
+     "descripcion": "Lote 28: Microcateter con Punta de Platino Dirigible 90º. Compatible con Guia De 6 F. Vascular Coronario y Periferico. Tipo Venture o Equivalente. Esteril",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 107069.07,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 22",
+     "descripcion": "Lote 29: Cateter de Infusion P/Angioplastia Primaria, Cateter Hipotubo P/Iam (Infarto Agudo de Miocardio)",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 86901.82,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 23",
+     "descripcion": "Lote 3: Extension de Guia P/Actp De 145 Cm Long. Compatible con Guias Diametro entre 0,014\" y 0,018\"",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 7418.75,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 24",
+     "descripcion": "Lote 30: Microcateter Hibrido para Oclusion Coronaria de 2,6f D. Externo 2,8f D Interno. Guia 0,014\". Longitud 135 Cm. Trenzado Especifico. Tipo Asahi Corsair o Equivalente. Esteril.",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 76862.84,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 25",
+     "descripcion": "Lote 31: Microcateter Hibrido para Oclusion Coronaria de 2,6f D. Externo 2,8f D Interno. Guia 0,014\". Longitud 150 Cm. Trenzado Especifico. Tipo Asahi Corsair o Equivalente. Esteril.",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 84114.04,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 26",
+     "descripcion": "Lote 32: Cateter Coronario Doble Luz. Coaxial. Monorail. De 3 F. Y 140 Cm de L. Para Guia de 0,014\". Con Recubrimiento Hidrofilico y Marcas Dradiopacas. Tipo Twin-Pass o Equivalente. Libre de Latex. Esteril",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 47133.1,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 27",
+     "descripcion": "Lote 33: Microcateter Coronario de 0,43/0,55 Mm de Diametro Distal/Proximal y 135 Cm de Longitud.De Acero Inoxidable y Punta Conificada de Poliuretano y Tungsteno.Recubrimiento de Ptfe. Tipo Caravel o Equivalente. Esteril.",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 97528.73,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 28",
+     "descripcion": "Lote 34: Microcateter Coronario de 0,43/0,55 Mm de Diametro Distal/Proximal y 150 Cm de Longitud.De Acero Inoxidable y Punta Conificada de Poliuretano y Tungsteno.Recubrimiento de Ptfe. Tipo Caravel o Equivalente. Esteril",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 39011.49,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 29",
+     "descripcion": "Lote 35: Extension de Cateter Guia. Compatible con Cateter de Diferentes Diametros. De 135 Cm de Longitud Total. Distal 20 Cm. De Pebax Esqueleto Metalico. Recubrimiento Interno Teflon, Externo de Silicona. Marcadores de Posicion Tipo Guideliver o Equ. Esteril.",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 311803.62,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 30",
+     "descripcion": "Lote 36: Microcateter Coronario-Periferico. Diferentes Diametros Distal/Proximal. De 110 A 170 Cm. de Longitud. De 1 A 3 Marcadores. Diferentes Curvas. Malla Interna de Acero Inoxidable Recubierta De Ptfe. Tipo Elong o Equivalente. Esteril.",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 272826.93,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 31",
+     "descripcion": "Lote 37: Microcatéter Coronario-Coaxial de 130 Cm de Longitud De Alta Flexibilidad Distal, Navegable y Conformbale, con Punta Conificada 1.7f",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 94687.26,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 32",
+     "descripcion": "Lote 38: Dispositivo Rotatorio de Angioplastia (Aterectoromia) . Con Fresa Eliptica Recubierta de Diamante de 1,25 A 2,15 Mm de D. Tipo Rotalink Plus o Equivalente. Esteril.",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 154772.73,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 33",
+     "descripcion": "Lote 39: Llave Multiflujo Manifold Doble de Alta Presion 2frr35",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 2861.82,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 34",
+     "descripcion": "Lote 4: Guiasp/Actp De 0,014\" Diametro y 190 Cm Long. Punta En \"J\" Radiopaca Conificada En Espiral en Los Ultimos 3 Cm",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 9273.44,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 35",
+     "descripcion": "Lote 40: Set de Monitorizacion Presion Invasiva. Linea A Paciente de 120 Cm. Compatible con Transductor Logical o Equivalente. Libre de Latex. Esteril.",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 22661.82,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 36",
+     "descripcion": "Lote 41: Cateter Guia-Coronario Izquierdo-Derecho. De Diferentes Medidas. Con Diferente Tipos de Curvas y/o Soporte Adicional. Sin/Con Orificios Laterales. Tipo Active o Equivalente. Esteril",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 75229.09,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 37",
+     "descripcion": "Lote 42: Cateter Guia-Coronario Izquierdo-Derecho. De Diferentes Medidas. Con Diferente Tipos de Curvas y/o Soporte Adicional. Tipo Nx Balance o Equivalente. Esteril",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 601832.74,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 38",
+     "descripcion": "Lote 43: Cateter Guia Coronario de Amplio Volumen. Izquierdo-Derecho. De Diferentes Medidas con Diferentes Tipos De Curvas y/o Soporte Adicional. Tipo Launcher o Equivalente.",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 37614.54,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 39",
+     "descripcion": "Lote 5: Guia P/Actp de Alto Soporte de 0,014\" Diam. Y 190 Cm Long. Punta en \"J\" Radiopaca.",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 69338.16,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 40",
+     "descripcion": "Lote 6: Guia Recta Actp. Para Angioplastia Coronaria de 0,014\" De 190 Cm. De L. Recubierta de Ptfe. Coil Radiopaco de Platino de 16 Cm. Punta Conificada 0,23 Mm. Alta Penetracion. Tipo Fielder Xt-A o Equivalente. Esteril.",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 21472.79,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 41",
+     "descripcion": "Lote 7: Guia para Actp(Angioplastia-Cardiaca-Transluminal-Percutanea) de Punta Recta Whisper(Soporte Medio) de 190cm de Kibgutyd T 0'014\" de Diametro.Con Alma Durastel Recubierta de Polimero. Hidrofilico.Punta Atraumatica Radiopaca en 3cm Distales.",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 13910.16,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 42",
+     "descripcion": "Lote 8: Guia Angioplastia (Actp) De 0,014\" de 190 Cm. de Longitud. Punta Recta Hidrofilica. Penetracion 80 Kg/In2. Gramaje 9,7 Gr. Tipo Ht Progress 80 o Equivalente. Esteril.",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 4636.72,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 43",
+     "descripcion": "Lote 9: Guia Angioplastia (Actp) De 0,014\" y 190 Cm de Longitud.Punta Recta-Conificada Hidrofilica. Penetracion 140 Kg/In2. Gramaje 12,5. Tipo Progress 140 o Equivalente. Esteril.",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 4636.72,
+     "cierre": "2027-01-25"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 896870-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/896870-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-ted-52c1b64a-fd82-4794-8943-3ae4627daf62",
+   "pais": "es",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:894603-2026",
+    "tedproc:52c1b64a-fd82-4794-8943-3ae4627daf62",
+    "exp:es:CONTR 2026 416898_CB"
+   ],
+   "titulo": "CONTR 2026 416898 CBAM-8 EXP AMC 1055/2023 HEMODINAMICA",
+   "comprador": "Servicio Andaluz de Salud. Hospital Universitario Virgen de las Nieves",
+   "lugar": "Granada",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-23",
+   "fechaCierre": null,
+   "montoEstimado": 709976.74,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/es/notice/-/detail/894603-2026",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "CBAM-8 EXP AMC 1055/2023 HEMODINAMICA",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33141000",
+     "valorTotalEstimado": 709976.74,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 894603-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/894603-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "MEDTRONIC IBERICA, S.A"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 894603-2026: MEDTRONIC IBERICA, S.A",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-ted-ef5b5e9c-1376-4210-a753-88b723296160",
+   "pais": "es",
+   "fuentes": [
+    "TED",
+    "PLACSP"
+   ],
+   "claves": [
+    "ted:894943-2026",
+    "tedproc:ef5b5e9c-1376-4210-a753-88b723296160",
+    "exp:es:SAS_Z3_2027_PA_022",
+    "placsp:20287563"
+   ],
+   "titulo": "Material para aterectomía, contrapulsación intraortica, valvuloplastia y otro material para uso en Hemodinámica",
+   "comprador": "Gerencia Sector Sanitario de Zaragoza 3",
+   "lugar": "Zaragoza",
+   "modalidad": "ADJ",
+   "fechaPublicacion": "2026-12-23",
+   "fechaCierre": "2026-09-24T14:00",
+   "montoEstimado": 1045049.5,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2FVLdpAO0y7yExvMJXBMHHQ%3D%3D",
+   "renglonesTotal": 4,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Lote 1: Material para aterectomía rotacional",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33140000",
+     "valorTotalEstimado": 28732,
+     "cierre": "2026-09-24"
+    },
+    {
+     "numero": "Lote 2",
+     "descripcion": "Lote 2: Material para valvuloplastia",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33140000",
+     "valorTotalEstimado": 6942.15,
+     "cierre": "2026-09-24"
+    },
+    {
+     "numero": "Lote 3",
+     "descripcion": "Lote 3: Balones de contrapulsación",
+     "especialidad": "soporte",
+     "rubro": "cardiovascular",
+     "cpv": "33140000",
+     "valorTotalEstimado": 27024.79,
+     "cierre": "2026-09-24"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 894943-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/894943-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "BOSTON SCIENTIFIC IBÉRICA, S.A.",
+    "Abbott Medical España, S.A.",
+    "Cordis Medical Spain SLU",
+    "EVOMED, S.L.U",
+    "PALEX MEDICAL, S.A.",
+    "SAHAJANAND MEDICAL TECHNOLOGIES IBERIA, SL",
+    "SWAV MEDICAL SPAIN, S.L"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 894943-2026: BOSTON SCIENTIFIC IBÉRICA, S.A., Abbott Medical España, S.A., Abbott Medical España, S.A., Abbott Medical España, S.A., Abbott Medical España, S.A., Abbott Medical España, S.A.",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en PLACSP: BOSTON SCIENTIFIC IBÉRICA, S.A., Abbott Medical España, S.A., EVOMED, S.L.U, SAHAJANAND MEDICAL TECHNOLOGIES IBERIA, SL, Cordis Medical Spain SLU, SWAV MEDICAL SPAIN, S.L"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-ted-39acc6ed-3562-4e1c-a804-13a8eb9045f8",
+   "pais": "es",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:895818-2026",
+    "tedproc:39acc6ed-3562-4e1c-a804-13a8eb9045f8",
+    "exp:es:CONTR 2026 416836_CB"
+   ],
+   "titulo": "CONTR 2026 416836 CBAM-8 EXP AMC 1055/2023 HEMODINAMICA",
+   "comprador": "Servicio Andaluz de Salud. Hospital Universitario Virgen de las Nieves",
+   "lugar": "Granada",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-23",
+   "fechaCierre": null,
+   "montoEstimado": 527767,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/es/notice/-/detail/895818-2026",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "CBAM-8 EXP AMC 1055/2023 HEMODINAMICA",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33141000",
+     "valorTotalEstimado": 527767,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 895818-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/895818-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "BOSTON SCIENTIFIC IBERICA, S.A."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 895818-2026: BOSTON SCIENTIFIC IBERICA, S.A.",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-ted-cc37f9e9-eb49-43e2-a560-666cca1c1ead",
+   "pais": "es",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:896884-2026",
+    "tedproc:cc37f9e9-eb49-43e2-a560-666cca1c1ead",
+    "exp:es:CONTR 2026 416806_CB"
+   ],
+   "titulo": "CONTR 2026 416806 CBAM-8 EXP AMC 1055/2023 HEMODINAMICA",
+   "comprador": "Servicio Andaluz de Salud. Hospital Universitario Virgen de las Nieves",
+   "lugar": "Granada",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-23",
+   "fechaCierre": null,
+   "montoEstimado": 409037.65,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/es/notice/-/detail/896884-2026",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "CBAM-8 EXP AMC 1055/2023 HEMODINAMICA",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33141000",
+     "valorTotalEstimado": 409037.65,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 896884-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/896884-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "ABBOTT MEDICAL ESPAÑA, S.A."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 896884-2026: ABBOTT MEDICAL ESPAÑA, S.A.",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-ted-4b839f5b-56d4-4bd8-ac66-11c773c9dec6",
+   "pais": "es",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:897128-2026",
+    "tedproc:4b839f5b-56d4-4bd8-ac66-11c773c9dec6",
+    "exp:es:CONTR 2026 418366_CB"
+   ],
+   "titulo": "CONTR 2026 418366 CBAM-8 EXP AMC 1055/2023 HEMODINAMICA",
+   "comprador": "Servicio Andaluz de Salud. Hospital Universitario Virgen de las Nieves",
+   "lugar": "Granada",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-23",
+   "fechaCierre": null,
+   "montoEstimado": 239788,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/es/notice/-/detail/897128-2026",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "CBAM-8 EXP AMC 1055/2023 HEMODINAMICA",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33141000",
+     "valorTotalEstimado": 239788,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 897128-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/897128-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "MERCÉ V. ELECTROMEDICINA S.L."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 897128-2026: MERCÉ V. ELECTROMEDICINA S.L.",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-ted-e15aa9b3-36ac-4d40-8ffe-3c6adbe4f014",
+   "pais": "es",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:897255-2026",
+    "tedproc:e15aa9b3-36ac-4d40-8ffe-3c6adbe4f014",
+    "exp:es:CONTR 2026 416903_CB"
+   ],
+   "titulo": "CONTR 2026 416903 CBAM-8 EXP AMC 1055/2023 HEMODINAMICA",
+   "comprador": "Servicio Andaluz de Salud. Hospital Universitario Virgen de las Nieves",
+   "lugar": "Granada",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-23",
+   "fechaCierre": null,
+   "montoEstimado": 487414.55,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/es/notice/-/detail/897255-2026",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "CBAM-8 EXP AMC 1055/2023 HEMODINAMICA",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33141000",
+     "valorTotalEstimado": 487414.55,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 897255-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/897255-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "GRIFOLS MOVACO, S.A."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 897255-2026: GRIFOLS MOVACO, S.A.",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-ted-6f3fb8ce-2776-461a-9225-e738ea65156a",
+   "pais": "es",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:897329-2026",
+    "tedproc:6f3fb8ce-2776-461a-9225-e738ea65156a",
+    "exp:es:CONTR 2026 419156_CB"
+   ],
+   "titulo": "CONTR 2026 419156 CBAM-8 EXP AMC 1055/2023 HEMODINAMICA",
+   "comprador": "Servicio Andaluz de Salud. Hospital Universitario Virgen de las Nieves",
+   "lugar": "Granada",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-23",
+   "fechaCierre": null,
+   "montoEstimado": 248177.42,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/es/notice/-/detail/897329-2026",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "CBAM-8 EXP AMC 1055/2023 HEMODINAMICA",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33141000",
+     "valorTotalEstimado": 248177.42,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 897329-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/897329-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "TERUMO EUROPE ESPAÑA S.L."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 897329-2026: TERUMO EUROPE ESPAÑA S.L.",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-ted-c9a02832-c8d3-457e-b201-52ac27ab9189",
+   "pais": "es",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:899013-2026",
+    "tedproc:c9a02832-c8d3-457e-b201-52ac27ab9189",
+    "exp:es:CONTR 2026 419172_CB"
+   ],
+   "titulo": "CONTR 2026 419172 CBAM-8 EXP AMC 1055/2023 HEMODINAMICA",
+   "comprador": "Servicio Andaluz de Salud. Hospital Universitario Virgen de las Nieves",
+   "lugar": "Granada",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-23",
+   "fechaCierre": null,
+   "montoEstimado": 228854.96,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/es/notice/-/detail/899013-2026",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "CBAM-8 EXP AMC 1055/2023 HEMODINAMICA",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33141000",
+     "valorTotalEstimado": 228854.96,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 899013-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/899013-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "WORLD MEDICAL S.L."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 899013-2026: WORLD MEDICAL S.L.",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-ted-fce6f10e-882e-419f-b837-cb62e9fe79ca",
+   "pais": "es",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:894836-2026",
+    "tedproc:fce6f10e-882e-419f-b837-cb62e9fe79ca",
+    "exp:es:2026/01147"
+   ],
+   "titulo": "Suministro de equipamiento médico para varios servicios del Hospital Universitario Araba Txagorritxu",
+   "comprador": "OSAKIDETZA - Servicio Vasco de Salud - Organización Central",
+   "lugar": "Vitoria-Gasteiz",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-23",
+   "fechaCierre": null,
+   "montoEstimado": null,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/es/notice/-/detail/894836-2026",
+   "renglonesTotal": 11,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "1 - Ecógrafos alta gama uso general ambulatorio Radiología",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33100000",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 2",
+     "descripcion": "2 - Ecógrafos alta gama traslados Radiología Pediatría y Urgencias",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33100000",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 3",
+     "descripcion": "3 - Ecógrafos alta gama MSK Radiología",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33100000",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 4",
+     "descripcion": "4 - Ecógrafos portátiles Radiología",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33100000",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 5",
+     "descripcion": "5 - Estaciones de trabajo TAC/Resonancia y Mamografía",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33100000",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 7",
+     "descripcion": "7 - Ecógrafos inalámbricos Rehabilitación",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33100000",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 9",
+     "descripcion": "9 - Ecógrafos Diálisis",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33100000",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 10",
+     "descripcion": "10 - Ecógrafos portátiles Diálisis",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33100000",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 11",
+     "descripcion": "11 - Ecógrafos inalámbricos Diálisis",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33100000",
+     "valorTotalEstimado": null,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 894836-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/894836-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "MARTIMEDIC SUMINISTROS MEDICO QUIRURGICOS SL",
+    "MARTIMEDIC SUMINISTROS MEDICO QUIRURGICOS SL",
+    "MARTIMEDIC SUMINISTROS MEDICO QUIRURGICOS SL",
+    "MARTIMEDIC SUMINISTROS MEDICO QUIRURGICOS SL",
+    "MARTIMEDIC SUMINISTROS MEDICO QUIRURGICOS SL",
+    "MARTIMEDIC SUMINISTROS MEDICO QUIRURGICOS SL",
+    "MARTIMEDIC SUMINISTROS MEDICO QUIRURGICOS SL",
+    "MARTIMEDIC SUMINISTROS MEDICO QUIRURGICOS SL",
+    "MARTIMEDIC SUMINISTROS MEDICO QUIRURGICOS SL",
+    "FUJIFILM SONOSITE IBÉRICA, S.L.",
+    "FUJIFILM SONOSITE IBÉRICA, S.L.",
+    "AGFA HEALTHCARE SPAIN, S.A.U.",
+    "ESTABLECIMIENTOS SUMISAN, S.A.",
+    "MATCLINIC S L",
+    "GENERAL ELECTRIC HEALTHCARE ESPAÑA, S.A.",
+    "GENERAL ELECTRIC HEALTHCARE ESPAÑA, S.A.",
+    "CANON MEDICAL SYSTEMS, S.A.",
+    "FUJIFILM SONOSITE IBÉRICA, S.L.",
+    "FUJIFILM SONOSITE IBÉRICA, S.L.",
+    "GENERAL ELECTRIC HEALTHCARE ESPAÑA, S.A.",
+    "GENERAL ELECTRIC HEALTHCARE ESPAÑA, S.A."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 894836-2026: MARTIMEDIC SUMINISTROS MEDICO QUIRURGICOS SL, MARTIMEDIC SUMINISTROS MEDICO QUIRURGICOS SL, MARTIMEDIC SUMINISTROS MEDICO QUIRURGICOS SL, MARTIMEDIC SUMINISTROS MEDICO QUIRURGICOS SL, MARTIMEDIC SUMINISTROS MEDICO QUIRURGICOS SL, MARTIMEDIC SUMINISTROS MEDICO QUIRURGICOS SL",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-placsp-20611453",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:20611453",
+    "exp:es:2026060"
+   ],
+   "titulo": "Contrato del suministro, instalación y puesta en marcha de un ecógrafo de altas prestaciones para investigación en cardiología pediátrica.",
+   "comprador": "Gerencia Fundación para la Investigación de Málaga en Biomedicina y Salud (FIMABIS)",
+   "lugar": "Málaga",
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-10-02",
+   "fechaCierre": "2026-10-19T13:00",
+   "montoEstimado": 121487.6,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=6ipdsU6jpteHCIsjvJ3rhQ%3D%3D",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Contrato del suministro, instalación y puesta en marcha de un ecógrafo de altas prestaciones para investigación en cardiología pediátrica.",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33100000",
+     "valorTotalEstimado": 121487.6,
+     "cierre": "2026-10-19"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "PHILIPS IBÉRICA SAU"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: PHILIPS IBÉRICA SAU",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-placsp-21154669",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21154669",
+    "exp:es:SAS_Z1-2026-50049"
+   ],
+   "titulo": "Adquisición de un Ecógrafo  Ultraportátil para la Unidad de Rehabilitación del Hospital Universitario Nuestra Señora de Gracia - Plan AMAT-I",
+   "comprador": "Gerencia Sector Sanitario de Zaragoza 1",
+   "lugar": "Zaragoza",
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-12-18",
+   "fechaCierre": null,
+   "montoEstimado": 5900,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=7cb1LuMjrfp4zIRvjBVCSw%3D%3D",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Adquisición de un Ecógrafo  Ultraportátil para la Unidad de Rehabilitación del Hospital Universitario Nuestra Señora de Gracia - Plan AMAT-I",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33112000",
+     "valorTotalEstimado": 5900,
+     "cierre": null
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "GENERAL ELECTRIC HEALTHCARE ESPAÑA SAU"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: GENERAL ELECTRIC HEALTHCARE ESPAÑA SAU",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-placsp-21154656",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21154656",
+    "exp:es:CS/01/1126080542/26/PNSP"
+   ],
+   "titulo": "Contrato basado en el Acuerdo Marco 2026/030 para el suministro de un angiógrafo biplano Philips Azurion 7 B20/15 con destino al Servicio de Radiología Intervencionista del Área de Salud de Badajoz.",
+   "comprador": "Gerencia del Área de Salud de Badajoz",
+   "lugar": "Badajoz",
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-12-14",
+   "fechaCierre": null,
+   "montoEstimado": 920000,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=G3EvExRyh535Rey58Yagpg%3D%3D",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Contrato basado en el Acuerdo Marco 2026/030 para el suministro de un angiógrafo biplano Philips Azurion 7 B20/15 con destino al Servicio de Radiología Intervencionista del Área de Salud de Badajoz.",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33111720",
+     "valorTotalEstimado": 920000,
+     "cierre": null
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "PHILIPS IBÉRICA SAU"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: PHILIPS IBÉRICA SAU",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-placsp-14351386",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:14351386",
+    "exp:es:2023/00074"
+   ],
+   "titulo": "Establecimiento de un sistema dinámico de adquisición suministros de equipamiento científico en la Universidad de Córdoba.",
+   "comprador": "Rectorado de la Universidad de Córdoba",
+   "lugar": "Córdoba",
+   "modalidad": "EV",
+   "fechaPublicacion": "2024-02-15",
+   "fechaCierre": "2028-03-31T14:00",
+   "montoEstimado": 1250000,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=r8qxHGbDRe%2BcCF8sV%2BqtYA%3D%3D",
+   "renglonesTotal": 11,
+   "renglones": [
+    {
+     "numero": "Lote 8",
+     "descripcion": "33696000-Reactivos y medios de contraste.",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33696000",
+     "valorTotalEstimado": 1250000,
+     "cierre": "2028-03-31"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-placsp-15078791",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:15078791",
+    "exp:es:HIL/2024/01/0005"
+   ],
+   "titulo": "ACUERDO MARCO para la homologación de proveedores que llevarán a cabo las sucesivas adquisiciones, mediante contratos basados, de IMPLANTES ARTROSCÓPICOS Y FIJACIÓN ÓSEA, PRÓTESIS ARTICULARES Y PRODUCTOS DE OSTEOSÍNTESIS, con destino al Servicio de Quirófano del Hospital Intermutual de Levante.",
+   "comprador": "Gerencia del Hospital Intermutual de Levante",
+   "lugar": "San Antonio de Benagéber (Valencia)",
+   "modalidad": "RES",
+   "fechaPublicacion": "2024-06-07",
+   "fechaCierre": "2024-07-08T14:00",
+   "montoEstimado": 6352492.54,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=bAVxzDKJ6RAIYE3ZiZ%2BxmQ%3D%3D",
+   "renglonesTotal": 46,
+   "renglones": [
+    {
+     "numero": "Lote 16",
+     "descripcion": "16. anclaje metálico con sutura",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33140000",
+     "valorTotalEstimado": 27500,
+     "cierre": "2024-07-08"
+    },
+    {
+     "numero": "Lote 32",
+     "descripcion": "32. menisco (sutura meniscal)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33140000",
+     "valorTotalEstimado": 292289.25,
+     "cierre": "2024-07-08"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "VORTROM, SRL",
+    "SMITH&NEPHEW SAU",
+    "MEDCOMTECH, S.A.",
+    "JOHNSON & JOHNSON SA",
+    "BIOTECNIA SANITARIA SLU",
+    "STRYKER IBERIA,SL",
+    "ARTHREX ESPAÑA, S.L.",
+    "NEWCLIP IBERIA S.L",
+    "ORBIMED, S.A.",
+    "ACUÑA Y FOMBONA SA",
+    "SANHITECH 2017 LEVANTE SL",
+    "PRIM, S.A.",
+    "Osteoplac Innovations S.L.U.",
+    "Exactech Ibérica S.L.U.",
+    "B.BRAUN SURGICAL, SA",
+    "NEWCLIP IBERIA, S.L.",
+    "MBA INCORPORADO S.L."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: VORTROM, SRL, SMITH&NEPHEW SAU, MEDCOMTECH, S.A., JOHNSON & JOHNSON SA, BIOTECNIA SANITARIA SLU, STRYKER IBERIA,SL",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-placsp-21154457",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21154457",
+    "exp:es:BAT/2026/0000222659"
+   ],
+   "titulo": "Suministro de Sistemas de monitorización de glucosa básicos (Lote 1). del Acuerdo Marco de suministros de sistemas de monitorización de glucosa y de infusión de insulina con destino a los centros y unidades dependientes de la Gerencia de Atención Primaria del Área de Salud de Tenerife, carácter anticipado del gasto y tramitación ordinaria",
+   "comprador": "Gerencia de Atención Primaria del Area de Salud de Tenerife",
+   "lugar": "Santa Cruz de Tenerife",
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-12-18",
+   "fechaCierre": null,
+   "montoEstimado": 2426175,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qu%2Fl6Q9Fu7hVYjgxA4nMUw%3D%3D",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Suministro de Sistemas de monitorización de glucosa básicos (Lote 1). del Acuerdo Marco de suministros de sistemas de monitorización de glucosa y de infusión de insulina con destino a los centros y unidades dependientes de la Gerencia de Atención Primaria del Área de Salud de Tenerife, carácter anticipado del gasto y tramitación ordinaria",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cpv": "33195000",
+     "valorTotalEstimado": 2426175,
+     "cierre": null
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "ABBOTT LABORATORIES, SA"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: ABBOTT LABORATORIES, SA",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-placsp-20338237",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:20338237",
+    "exp:es:LICT/99/159/2025/0128"
+   ],
+   "titulo": "Contratación del suministro de un equipo de rayos X digital para el Centro Sanitario de Algemesí de FREMAP, Mutua Colaboradora con la Seguridad Social Nº 61",
+   "comprador": "Director Gerente de FREMAP",
+   "lugar": "Majadahonda (Madrid)",
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-08-24",
+   "fechaCierre": "2026-09-11T14:00",
+   "montoEstimado": 84538.75,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=cmQ%2FSGjY5BFJ8Trn0ZPzLw%3D%3D",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Contratación del suministro de un equipo de rayos X digital para el Centro Sanitario de Algemesí de FREMAP, Mutua Colaboradora con la Seguridad Social Nº 61",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33100000",
+     "valorTotalEstimado": 84538.75,
+     "cierre": "2026-09-11"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "RADIOLOGIA S.A."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: RADIOLOGIA S.A.",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-placsp-21154404",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21154404",
+    "exp:es:BAM 2372/2026 AM 2024/006 LOTE 1"
+   ],
+   "titulo": "Suministro de un ecógrafo ultraportátil con carro para el Servicio de Psiquiatría del Hospital General Universitario Dr. Balmis de Alicante",
+   "comprador": "Departamento de Salud Alicante. Dirección Económica-Gerencia",
+   "lugar": "Alicante",
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-12-18",
+   "fechaCierre": null,
+   "montoEstimado": 6890,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=FMona5fLmnXL1rX3q%2FMAPA%3D%3D",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Suministro de un ecógrafo ultraportátil con carro para el Servicio de Psiquiatría del Hospital General Universitario Dr. Balmis de Alicante",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33100000",
+     "valorTotalEstimado": 6890,
+     "cierre": null
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "GENERAL ELECTRIC HEALTHCARE ESPAÑA SAU"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: GENERAL ELECTRIC HEALTHCARE ESPAÑA SAU",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-placsp-21154389",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21154389",
+    "exp:es:BAT/2026/0000222605"
+   ],
+   "titulo": "Suministro de Sistemas de monitorización de glucosa básicos (Lote 1). del Acuerdo Marco de suministros de sistemas de monitorización de glucosa y de infusión de insulina con destino a los centros y unidades dependientes de la Gerencia de Atención Primaria del Área de Salud de Tenerife, carácter anticipado del gasto y tramitación ordinaria",
+   "comprador": "Gerencia de Atención Primaria del Area de Salud de Tenerife",
+   "lugar": "Santa Cruz de Tenerife",
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-12-18",
+   "fechaCierre": null,
+   "montoEstimado": 38500,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=AoTtbXnIB5N%2FR5QFTlaM4A%3D%3D",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Suministro de Sistemas de monitorización de glucosa básicos (Lote 1). del Acuerdo Marco de suministros de sistemas de monitorización de glucosa y de infusión de insulina con destino a los centros y unidades dependientes de la Gerencia de Atención Primaria del Área de Salud de Tenerife, carácter anticipado del gasto y tramitación ordinaria",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cpv": "33692000",
+     "valorTotalEstimado": 38500,
+     "cierre": null
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "FRESENIUS KABI ESPAÑA, S.A.U."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: FRESENIUS KABI ESPAÑA, S.A.U.",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-placsp-21154380",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21154380",
+    "exp:es:CESDA 2290/2026 CAT 7"
+   ],
+   "titulo": "Suministro de electrobisturí para endoscopias y monitores con desfribilador",
+   "comprador": "Departamento de Salud de Manises. Dirección Económica-Gerencia",
+   "lugar": "Manises",
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-12-18",
+   "fechaCierre": "2026-12-04T23:59",
+   "montoEstimado": 27500,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=tjM5r6C31WQl5NjlNci%2BtA%3D%3D",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Suministro de electrobisturí para endoscopias y monitores con desfribilador",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33100000",
+     "valorTotalEstimado": 27500,
+     "cierre": "2026-12-04"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "DEXTRO MEDICA S.L."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: DEXTRO MEDICA S.L.",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-placsp-20854682",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:20854682",
+    "exp:es:LICT/99/139/2026/0138"
+   ],
+   "titulo": "Contratación del suministro para artroscopia de hombro(anclaje todo sutura, anclaje de peek,anclaje peek sin nudos, anclaje de polietileno de alto peso molecular), para los Hospitales de FREMAP, Mutua Colaboradora con la Seguridad Social nº 61",
+   "comprador": "Director Gerente de FREMAP",
+   "lugar": "Majadahonda (Madrid)",
+   "modalidad": "ADJ",
+   "fechaPublicacion": "2026-11-06",
+   "fechaCierre": "2026-11-24T14:00",
+   "montoEstimado": 100856.8,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=oQ1hmcEo%2FFBWhbmkna2nXQ%3D%3D",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Contratación del suministro para artroscopia de hombro(anclaje todo sutura, anclaje de peek,anclaje peek sin nudos, anclaje de polietileno de alto peso molecular), para los Hospitales de FREMAP, Mutua Colaboradora con la Seguridad Social nº 61",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33184100",
+     "valorTotalEstimado": 100856.8,
+     "cierre": "2026-11-24"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "ConMed Iberia, S.L."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: ConMed Iberia, S.L.",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-placsp-20846241",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:20846241",
+    "exp:es:CG-2026/3001/0089"
+   ],
+   "titulo": "Suministro Material Sanitario No fungible para Centros de Espinardo y Albacete, asi como Material de Protección Radiologico para Centros de Molina de Segura y Cartagena.",
+   "comprador": "Dirección General de IBERMUTUA, Mutua Colaboradora con la Seguridad Social nº 274",
+   "lugar": "Madrid",
+   "modalidad": "EV",
+   "fechaPublicacion": "2026-11-05",
+   "fechaCierre": "2026-11-17T12:00",
+   "montoEstimado": 13840,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=EtKesdpuwvP%2Fa9DgO%2BoYKQ%3D%3D",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Suministro Material Sanitario No fungible para Centros de Espinardo y Albacete, asi como Material de Protección Radiologico para Centros de Molina de Segura y Cartagena.",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33140000",
+     "valorTotalEstimado": 13840,
+     "cierre": "2026-11-17"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-placsp-21154356",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21154356",
+    "exp:es:BAT/2026/0000222667"
+   ],
+   "titulo": "Suministro de Sistemas de monitorización de glucosa básicos (Lote 1). del Acuerdo Marco de suministros de sistemas de monitorización de glucosa y de infusión de insulina con destino a los centros y unidades dependientes de la Gerencia de Atención Primaria del Área de Salud de Tenerife, carácter anticipado del gasto y tramitación ordinaria",
+   "comprador": "Gerencia de Atención Primaria del Area de Salud de Tenerife",
+   "lugar": "Santa Cruz de Tenerife",
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-12-18",
+   "fechaCierre": null,
+   "montoEstimado": 124488,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3LAJafzsNuY2wEhQbcAqug%3D%3D",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Suministro de Sistemas de monitorización de glucosa básicos (Lote 1). del Acuerdo Marco de suministros de sistemas de monitorización de glucosa y de infusión de insulina con destino a los centros y unidades dependientes de la Gerencia de Atención Primaria del Área de Salud de Tenerife, carácter anticipado del gasto y tramitación ordinaria",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cpv": "33195000",
+     "valorTotalEstimado": 124488,
+     "cierre": null
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "LIESNO BUNO SL"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: LIESNO BUNO SL",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-placsp-21154316",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21154316",
+    "exp:es:CESDA 2290/2026 CAT 6"
+   ],
+   "titulo": "Suministro de electrobisturí para endoscopias y monitores con desfribilador",
+   "comprador": "Departamento de Salud de Manises. Dirección Económica-Gerencia",
+   "lugar": "Manises",
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-12-18",
+   "fechaCierre": "2026-12-03T23:59",
+   "montoEstimado": 20247.93,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=wpUzJFN1SkB6nTs9LZ9RhQ%3D%3D",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Suministro de electrobisturí para endoscopias y monitores con desfribilador",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33100000",
+     "valorTotalEstimado": 20247.93,
+     "cierre": "2026-12-03"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "OLYMPUS IBERIA S.A.U."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: OLYMPUS IBERIA S.A.U.",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-placsp-13465515",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:13465515",
+    "exp:es:AM PA SCS 2023/74"
+   ],
+   "titulo": "Suministro de material fungible para el tratamiento integral de la Diabetes Mellitus tipo I, tipo II y otras  patologías insulinodependientes para los usuarios del Servicio Cántabro de Salud",
+   "comprador": "Servicio Cántabro de Salud",
+   "lugar": "Santander",
+   "modalidad": "ADJ",
+   "fechaPublicacion": "2023-10-04",
+   "fechaCierre": "2023-11-20T13:00",
+   "montoEstimado": 13490854.8,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=C2VTxWyNBGrIGlsa0Wad%2Bw%3D%3D",
+   "renglonesTotal": 12,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "1 Sistemas de monitorización intermitente de glucosa intersticial",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cpv": "33600000",
+     "valorTotalEstimado": 6676380,
+     "cierre": "2023-11-20"
+    },
+    {
+     "numero": "Lote 2",
+     "descripcion": "2 Sensor implantable de monitorización continua de glucosa en tiempo real de duración prolongada",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cpv": "33600000",
+     "valorTotalEstimado": 116072.8,
+     "cierre": "2023-11-20"
+    },
+    {
+     "numero": "Lote 3",
+     "descripcion": "3 Sistema de monitorización continua de glucosa intersticial básico",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cpv": "33600000",
+     "valorTotalEstimado": 2280000,
+     "cierre": "2023-11-20"
+    },
+    {
+     "numero": "Lote 4",
+     "descripcion": "4 Sistema de monitorización continua de glucosa intersticial avanzado",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cpv": "33600000",
+     "valorTotalEstimado": 402000,
+     "cierre": "2023-11-20"
+    },
+    {
+     "numero": "Lote 5",
+     "descripcion": "5 Sistema de monitorización continua de glucosa intersticial para población pediátrica",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cpv": "33600000",
+     "valorTotalEstimado": 342000,
+     "cierre": "2023-11-20"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "ABBOTT LABORATORIES, S.A.",
+    "Air Liquide Healthcare España, S.L.",
+    "Medtronic Iberica",
+    "YPSOMED DIABETES, S.L.U.",
+    "ASCENSIA DIABETES CARE SPAIN, S.L.",
+    "LIESNO BUNO SL",
+    "Roche Diabetes Care Spain S.L.U."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: ABBOTT LABORATORIES, S.A., Air Liquide Healthcare España, S.L., Medtronic Iberica, YPSOMED DIABETES, S.L.U., ASCENSIA DIABETES CARE SPAIN, S.L., LIESNO BUNO SL",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-placsp-20010671",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:20010671",
+    "exp:es:SUM/2026/0000095703"
+   ],
+   "titulo": "Suministro, instalación y puesta en funcionamiento de ecógrafos con destino a diversos servicios del Complejo Hospitalario Universitario de Canarias.",
+   "comprador": "Dirección Gerencia del Complejo Hospitalario Universitario de Canarias",
+   "lugar": "Santa Cruz de Tenerife",
+   "modalidad": "ADJ",
+   "fechaPublicacion": "2026-07-09",
+   "fechaCierre": "2026-08-10T23:59",
+   "montoEstimado": 484850,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=wJKvJJj%2BTcKopEMYCmrbmw%3D%3D",
+   "renglonesTotal": 6,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "ecógrafo de gama baja",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33124100",
+     "valorTotalEstimado": 23950,
+     "cierre": "2026-08-10"
+    },
+    {
+     "numero": "Lote 2",
+     "descripcion": "ecógrafo de gama media",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33124100",
+     "valorTotalEstimado": 64000,
+     "cierre": "2026-08-10"
+    },
+    {
+     "numero": "Lote 3",
+     "descripcion": "ecógrafo de gama alta",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33124100",
+     "valorTotalEstimado": 159900,
+     "cierre": "2026-08-10"
+    },
+    {
+     "numero": "Lote 4",
+     "descripcion": "ecógrafo para braquiterapia",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33124100",
+     "valorTotalEstimado": 138000,
+     "cierre": "2026-08-10"
+    },
+    {
+     "numero": "Lote 5",
+     "descripcion": "Ecógrafo para urología con 2 transductores",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33124100",
+     "valorTotalEstimado": 44000,
+     "cierre": "2026-08-10"
+    },
+    {
+     "numero": "Lote 6",
+     "descripcion": "Ecógrafo para urología con 3 transductores",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33124100",
+     "valorTotalEstimado": 55000,
+     "cierre": "2026-08-10"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "GENERAL ELECTRIC HEALTHCARE ESPAÑA S.A.U",
+    "PHILIPS IBÉRICA SAU",
+    "FUJIFILM Healthcare España S.L."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: GENERAL ELECTRIC HEALTHCARE ESPAÑA S.A.U, PHILIPS IBÉRICA SAU, FUJIFILM Healthcare España S.L.",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-placsp-15792868",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:15792868",
+    "exp:es:LICT/99/139/2024/0075"
+   ],
+   "titulo": "Contratación del suministro material fungible y no fungible con destino a los Hospitales de FREMAP, Mutua colaboradora con la Seguridad Social nº 61.",
+   "comprador": "Director Gerente de FREMAP",
+   "lugar": "Majadahonda (Madrid)",
+   "modalidad": "RES",
+   "fechaPublicacion": "2024-10-06",
+   "fechaCierre": "2024-11-07T14:00",
+   "montoEstimado": 136771.01,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=N2LQ%2FKQMICq8ebB%2FXTwy0A%3D%3D",
+   "renglonesTotal": 10,
+   "renglones": [
+    {
+     "numero": "Lote 8",
+     "descripcion": "Contratación del suministro de set ecógrafo con destino a los Hospitales de FREMAP, Mutua colaboradora con la Seguridad Social nº 61.",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33100000",
+     "valorTotalEstimado": 15513.6,
+     "cierre": "2024-11-07"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "VYGON SAU",
+    "B.BRAUN MEDICAL, SA",
+    "KCI CLINIC SPAIN SL",
+    "BAYER HISPANIA S.L.",
+    "OYASAMA SL"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: VYGON SAU, B.BRAUN MEDICAL, SA, KCI CLINIC SPAIN SL, BAYER HISPANIA S.L., OYASAMA SL",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-placsp-21154125",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21154125",
+    "exp:es:CS/99/1126080546/26/PSNP"
+   ],
+   "titulo": "Contratación del suministro, instalación y puesta en funcionamiento de sistema de actualización tecnológica de resonancia magnética funcional de Siemens del Hospital Universitario de Badajoz y bobinas para resonancia magnética de Siemens con destino a diferentes Centros Sanitarios del Servicio Extremeño de Salud",
+   "comprador": "Dirección General de Planificación Económica",
+   "lugar": "Mérida",
+   "modalidad": "ADJ",
+   "fechaPublicacion": "2026-12-18",
+   "fechaCierre": "2027-01-11T23:59",
+   "montoEstimado": 575763.5,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Xpb3c9Dkixb%2B3JAijKO%2Bkg%3D%3D",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Contratación del suministro, instalación y puesta en funcionamiento de sistema de actualización tecnológica de resonancia magnética funcional de Siemens del Hospital Universitario de Badajoz y bobinas para resonancia magnética de Siemens con destino a diferentes Centros Sanitarios del Servicio Extremeño de Salud",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33100000",
+     "valorTotalEstimado": 575763.5,
+     "cierre": "2027-01-11"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "SIEMENS HEALTHCARE, S.L.U."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: SIEMENS HEALTHCARE, S.L.U.",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-placsp-19972492",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:19972492",
+    "exp:es:SAS_CGIPC-2027-50004"
+   ],
+   "titulo": "Material desechable para cirugía endoscópica y laparoscópica",
+   "comprador": "Centro de Gestion Integrada y Proyectos Corporativos",
+   "lugar": "Zaragoza",
+   "modalidad": "EV",
+   "fechaPublicacion": "2026-07-02",
+   "fechaCierre": "2026-10-26T14:00",
+   "montoEstimado": 6932029.02,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=SfL8f1L92iXgL1BHd3qjQA%3D%3D",
+   "renglonesTotal": 7,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "1. Trócares de 10x100 mm.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33141000",
+     "valorTotalEstimado": 385611,
+     "cierre": "2026-10-26"
+    },
+    {
+     "numero": "Lote 2",
+     "descripcion": "2. Trócares de 5x100 mm.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33141000",
+     "valorTotalEstimado": 392291.25,
+     "cierre": "2026-10-26"
+    },
+    {
+     "numero": "Lote 3",
+     "descripcion": "3. Trócares de 12x100 mm",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33141000",
+     "valorTotalEstimado": 337581,
+     "cierre": "2026-10-26"
+    },
+    {
+     "numero": "Lote 4",
+     "descripcion": "4. Trócares de 3x65 mm.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33141000",
+     "valorTotalEstimado": 6049.5,
+     "cierre": "2026-10-26"
+    },
+    {
+     "numero": "Lote 5",
+     "descripcion": "5. Instrumental desechable para cirugía endoscópica/laparoscópica.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33141000",
+     "valorTotalEstimado": 5629001.73,
+     "cierre": "2026-10-26"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-placsp-21168460",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21168460",
+    "exp:es:2026/043615"
+   ],
+   "titulo": "Contratación del suministro de una mesa quirúrgica para el Hospital General de Tomelloso",
+   "comprador": "Gerencia de Atención Integrada de Tomelloso",
+   "lugar": "Tomelloso",
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-12-21",
+   "fechaCierre": null,
+   "montoEstimado": 48166.17,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=kuDfv4x6d4omMOlAXxDEjw%3D%3D",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Contratación del suministro de una mesa quirúrgica para el Hospital General de Tomelloso",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33192230",
+     "valorTotalEstimado": 48166.17,
+     "cierre": null
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "GETINGE GROUP SPAIN, S.L.U."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: GETINGE GROUP SPAIN, S.L.U.",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-placsp-21168451",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21168451",
+    "exp:es:CS/01/1126080599/26/PNSP"
+   ],
+   "titulo": "Contrato basado en el Acuerdo Marco 2024/006 para el suministro de un ecógrafo Fujifilm SonoSite Edge II con destino al Punto de Atención Continuada del Hospital Perpetuo Socorro del Área de Salud de Badajoz.",
+   "comprador": "Gerencia del Área de Salud de Badajoz",
+   "lugar": "Badajoz",
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-12-14",
+   "fechaCierre": null,
+   "montoEstimado": 18590,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=sWvVOJa3ZXB9PLkba5eRog%3D%3D",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Contrato basado en el Acuerdo Marco 2024/006 para el suministro de un ecógrafo Fujifilm SonoSite Edge II con destino al Punto de Atención Continuada del Hospital Perpetuo Socorro del Área de Salud de Badajoz.",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33112200",
+     "valorTotalEstimado": 18590,
+     "cierre": null
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "FUJIFILM SONOSITE IBERICA SLU"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: FUJIFILM SONOSITE IBERICA SLU",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-placsp-21166500",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21166500",
+    "exp:es:CS/99/1126077361/26/PNSP"
+   ],
+   "titulo": "Adquisición de Equipos de Ecografía para varios centros sanitarios de atención especializada dependientes del Servicio Extremeño de Salud, mediante contrato basado en el lote 5 del AM 2024/006 de suministro, respetuoso con el medio ambiente, de equipos de ecografía para varias Comunidades Autónomas, centros del Ingesa en Ceuta y Melilla y Organismos de la Administración del Estado",
+   "comprador": "Dirección General de Planificación Económica",
+   "lugar": "Mérida",
+   "modalidad": "ADJ",
+   "fechaPublicacion": "2026-12-18",
+   "fechaCierre": null,
+   "montoEstimado": 472800,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QKwTeOsqL%2B7E6P%2FuLemXRw%3D%3D",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Adquisición de Equipos de Ecografía para varios centros sanitarios de atención especializada dependientes del Servicio Extremeño de Salud, mediante contrato basado en el lote 5 del AM 2024/006 de suministro, respetuoso con el medio ambiente, de equipos de ecografía para varias Comunidades Autónomas, centros del Ingesa en Ceuta y Melilla y Organismos de la Administración del Estado",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33100000",
+     "valorTotalEstimado": 472800,
+     "cierre": null
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "CANON MEDICAL SYSTEMS S.A."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: CANON MEDICAL SYSTEMS S.A.",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-placsp-21026957",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21026957",
+    "exp:es:0048/2026/2005"
+   ],
+   "titulo": "Suministro de dispositivos de punción (catéteres, agujas, agujas con jeringa y lancetas)",
+   "comprador": "Gerencia de Atención Especializada de Aranda de Duero",
+   "lugar": "Aranda de Duero",
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-11-30",
+   "fechaCierre": "2026-06-23T23:59",
+   "montoEstimado": 86213.1,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=TK4q4N1S4ovN3k3tjedSGw%3D%3D",
+   "renglonesTotal": 12,
+   "renglones": [
+    {
+     "numero": "Lote 27",
+     "descripcion": "27. Aguja para pluma, bolígrafo y jeringa precargada de insulina, con dispositivo de seguridad",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cpv": "33141320",
+     "valorTotalEstimado": 700,
+     "cierre": "2026-06-23"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "SANIDAD BURGALESA, S.L.",
+    "ICU MEDICAL PRODUCTOS FARMACEUTICOS Y HOSPITALARIOS, S.L.",
+    "BECTON DICKINSON, S.A.U.",
+    "TEXTIL PLANAS OLIVERAS, S.A.",
+    "B. BRAUN MEDICAL, S.A."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: SANIDAD BURGALESA, S.L., ICU MEDICAL PRODUCTOS FARMACEUTICOS Y HOSPITALARIOS, S.L., BECTON DICKINSON, S.A.U., TEXTIL PLANAS OLIVERAS, S.A., B. BRAUN MEDICAL, S.A.",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-placsp-21154181",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21154181",
+    "exp:es:2040002817"
+   ],
+   "titulo": "Suministro de un ecógrafo portátil completo, Tipo 2-B Lote 3 con destino el Servicio de Endocrinología y Nutrición del Hospital Clínico Universitario de Valladolid, basado en el Acuerdo Marco 2024/006",
+   "comprador": "Gerencia de Atención Especializada Hospital Clínico Univ. de Valladolid",
+   "lugar": "Valladolid",
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-12-17",
+   "fechaCierre": null,
+   "montoEstimado": 34000,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=01B1V%2B1Tu2A3vLk2DU2Ddg%3D%3D",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Suministro de un ecógrafo portátil completo, Tipo 2-B Lote 3 con destino el Servicio de Endocrinología y Nutrición del Hospital Clínico Universitario de Valladolid, basado en el Acuerdo Marco 2024/006",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33112000",
+     "valorTotalEstimado": 34000,
+     "cierre": null
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "CANON MEDICAL SYSTEMS S.A."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: CANON MEDICAL SYSTEMS S.A.",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-placsp-20689782",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:20689782",
+    "exp:es:SAS_Z2_2026_PA_216"
+   ],
+   "titulo": "Suministro e instalación de un ecógrafo portable para el quirófano de Urología del Hospital Universitario Miguel Servet de Zaragoza",
+   "comprador": "Gerencia Sector Sanitario de Zaragoza 2",
+   "lugar": "Zaragoza",
+   "modalidad": "ADJ",
+   "fechaPublicacion": "2026-10-14",
+   "fechaCierre": "2026-11-02T14:00",
+   "montoEstimado": 165289.26,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2BnMIaNja4%2Bkl5NjlNci%2BtA%3D%3D",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Suministro e instalación de un ecógrafo portable para el quirófano de Urología del Hospital Universitario Miguel Servet de Zaragoza",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33100000",
+     "valorTotalEstimado": 165289.26,
+     "cierre": "2026-11-02"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "FUJIFILM Healthcare España S.L."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: FUJIFILM Healthcare España S.L.",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-placsp-20757873",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:20757873",
+    "exp:es:SAS_Z2_2027_PA_84"
+   ],
+   "titulo": "Suministro de Material de Perfusión para Cirugía Cardiaca del Hospital Universitario Miguel Servet de Zaragoza",
+   "comprador": "Gerencia Sector Sanitario de Zaragoza 2",
+   "lugar": "Zaragoza",
+   "modalidad": "EV",
+   "fechaPublicacion": "2026-10-22",
+   "fechaCierre": "2026-11-23T14:00",
+   "montoEstimado": 336760.29,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Qke3fBxf77S7JOCXkOhcDg%3D%3D",
+   "renglonesTotal": 4,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Lote 1:: Oxigenador Membr. Pediat. C/RES. 1800ML",
+     "especialidad": "soporte",
+     "rubro": "cardiovascular",
+     "cpv": "33000000",
+     "valorTotalEstimado": 21759.85,
+     "cierre": "2026-11-23"
+    },
+    {
+     "numero": "Lote 2",
+     "descripcion": "Lote 2:: Oxigenador Membrana CEC NEO. S. Abierto",
+     "especialidad": "soporte",
+     "rubro": "cardiovascular",
+     "cpv": "33000000",
+     "valorTotalEstimado": 12564,
+     "cierre": "2026-11-23"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-placsp-21017695",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21017695",
+    "exp:es:2040002812"
+   ],
+   "titulo": "Suministro de un equipo Sala de Radiología digital robotizada con suspensión de techo y 2 paneles planos  con destino al Servicio de Radiodiagnóstico del Hospital Clínico Universitario de Valladolid,",
+   "comprador": "Gerencia de Atención Especializada Hospital Clínico Univ. de Valladolid",
+   "lugar": "Valladolid",
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-11-26",
+   "fechaCierre": null,
+   "montoEstimado": 168800,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=UTSo6kx%2Bko9t5r0ngvMetA%3D%3D",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Suministro de un equipo Sala de Radiología digital robotizada con suspensión de techo y 2 paneles planos  con destino al Servicio de Radiodiagnóstico del Hospital Clínico Universitario de Valladolid,",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33100000",
+     "valorTotalEstimado": 168800,
+     "cierre": null
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "SIEMENS HEALTHCARE, S.L.U."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: SIEMENS HEALTHCARE, S.L.U.",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-placsp-21168116",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21168116",
+    "exp:es:CS/99/1126080448/26/PSNP"
+   ],
+   "titulo": "Contratación del suministro con instalación y puesta en funcionamiento de la actualización tecnológica de tres salas de hemodinámica Philips Azurion mediante Smartiq y Uniguide 3d Live Guidance (Hospital Universitario de Badajoz y Hospital de Mérida), y del TAC espectral Philips del Hospital Universitario de Badajoz mediante Spectral Precise Image",
+   "comprador": "Dirección General de Planificación Económica",
+   "lugar": "Mérida",
+   "modalidad": "ADJ",
+   "fechaPublicacion": "2026-12-21",
+   "fechaCierre": "2027-01-11T23:59",
+   "montoEstimado": 380000,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3a2SEIrsjaM36J9Lctlsuw%3D%3D",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Contratación del suministro con instalación y puesta en funcionamiento de la actualización tecnológica de tres salas de hemodinámica Philips Azurion mediante Smartiq y Uniguide 3d Live Guidance (Hospital Universitario de Badajoz y Hospital de Mérida), y del TAC espectral Philips del Hospital Universitario de Badajoz mediante Spectral Precise Image",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33100000",
+     "valorTotalEstimado": 380000,
+     "cierre": "2027-01-11"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "PHILIPS IBÉRICA S.A."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: PHILIPS IBÉRICA S.A.",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-placsp-21154353",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21154353",
+    "exp:es:CS/04/1126071455/26/PNSP"
+   ],
+   "titulo": "Suministro de cuatro bobinas dedicadas para la resonancia magnética Siemens MAGNETOM Sola instalada en el Hospital de Llerena, destinadas a estudios de rodilla, hombro, pie/tobillo y mano/muñeca en el Servicio de Radiodiagnóstico del Área de Salud de Llerena-Zafra.",
+   "comprador": "Gerencia del Área de Salud de Llerena-Zafra",
+   "lugar": "Llerena",
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-12-18",
+   "fechaCierre": "2026-11-30T23:59",
+   "montoEstimado": 80000,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=RJQ7qYIfPHWExvMJXBMHHQ%3D%3D",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Suministro de cuatro bobinas dedicadas para la resonancia magnética Siemens MAGNETOM Sola instalada en el Hospital de Llerena, destinadas a estudios de rodilla, hombro, pie/tobillo y mano/muñeca en el Servicio de Radiodiagnóstico del Área de Salud de Llerena-Zafra.",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33111000",
+     "valorTotalEstimado": 80000,
+     "cierre": "2026-11-30"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "SIEMENS HEALTHCARE, S.L"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: SIEMENS HEALTHCARE, S.L",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-placsp-21168095",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21168095",
+    "exp:es:CS/01/1126080641/26/PNSP"
+   ],
+   "titulo": "Contrato basado en el Acuerdo Marco 2024/006 para el suministro de un ecógrafo Philips Compact 5000 con destino al Servicio de Cardiología del Área de Salud de Badajoz.",
+   "comprador": "Gerencia del Área de Salud de Badajoz",
+   "lugar": "Badajoz",
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-12-15",
+   "fechaCierre": null,
+   "montoEstimado": 34070,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=L0YWkUcPJGIUqXM96WStVA%3D%3D",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Contrato basado en el Acuerdo Marco 2024/006 para el suministro de un ecógrafo Philips Compact 5000 con destino al Servicio de Cardiología del Área de Salud de Badajoz.",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33112200",
+     "valorTotalEstimado": 34070,
+     "cierre": null
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "PHILIPS IBÉRICA SAU"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: PHILIPS IBÉRICA SAU",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-placsp-20816052",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:20816052",
+    "exp:es:SUM/2026/0000213713"
+   ],
+   "titulo": "Suministro con instalación y puesta en funcionamiento de un Ortopantomógrafo digital con tecnología CONEBEAM CBCT, destinado al Servicio de Cirugía Oral y Maxilofacial del Complejo Hospitalario Universitario Insular-Materno Infantil CHUIMI.",
+   "comprador": "Dirección Gerencia del Complejo Hospitalario Universitario Insular Materno Infantil",
+   "lugar": "Las Palmas de Gran Canaria",
+   "modalidad": "ADJ",
+   "fechaPublicacion": "2026-10-30",
+   "fechaCierre": "2026-11-16T23:59",
+   "montoEstimado": 69352.9,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=NO2dCa2NrVs%2B1TMyIiZmzw%3D%3D",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Suministro con instalación y puesta en funcionamiento de un Ortopantomógrafo digital con tecnología CONEBEAM CBCT, destinado al Servicio de Cirugía Oral y Maxilofacial del Complejo Hospitalario Universitario Insular-Materno Infantil CHUIMI.",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33100000",
+     "valorTotalEstimado": 69352.9,
+     "cierre": "2026-11-16"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "ARAGUANEY DENTAL SL"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: ARAGUANEY DENTAL SL",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-placsp-21168028",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21168028",
+    "exp:es:2040002824"
+   ],
+   "titulo": "Suministro de un ecógrafo de uso necesidades especiales tipo 4B lote para el servicio de Radiodiagnóstico del Hospital Clínico Universitario de Valladolid",
+   "comprador": "Gerencia de Atención Especializada Hospital Clínico Univ. de Valladolid",
+   "lugar": "Valladolid",
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-12-21",
+   "fechaCierre": null,
+   "montoEstimado": 67000,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=vHCjSkDDlsZQFSeKCRun4Q%3D%3D",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Suministro de un ecógrafo de uso necesidades especiales tipo 4B lote para el servicio de Radiodiagnóstico del Hospital Clínico Universitario de Valladolid",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33112000",
+     "valorTotalEstimado": 67000,
+     "cierre": null
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "CANON MEDICAL SYSTEMS S.A."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: CANON MEDICAL SYSTEMS S.A.",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-placsp-20287654",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:20287654",
+    "exp:es:SAS_Z3_2027_PA_020"
+   ],
+   "titulo": "Material diverso para Hemodinámica: catéteres, guías e introductores",
+   "comprador": "Gerencia Sector Sanitario de Zaragoza 3",
+   "lugar": "Zaragoza",
+   "modalidad": "ADJ",
+   "fechaPublicacion": "2026-08-11",
+   "fechaCierre": "2026-09-10T14:00",
+   "montoEstimado": 2053480.99,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=vo9Ads%2BpEZQ2wEhQbcAqug%3D%3D",
+   "renglonesTotal": 7,
+   "renglones": [
+    {
+     "numero": "Lote 4",
+     "descripcion": "Lote 4: Microcatéteres para oclusión coronaria",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33140000",
+     "valorTotalEstimado": 15123.97,
+     "cierre": "2026-09-10"
+    },
+    {
+     "numero": "Lote 5",
+     "descripcion": "Lote 5: Microcatéteres coronarios",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33140000",
+     "valorTotalEstimado": 58595.04,
+     "cierre": "2026-09-10"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "TERUMO EUROPE ESPAÑA SL",
+    "Cordis Medical Spain SLU",
+    "Teleflex Medical, S.A.U.",
+    "Medtronic Iberica",
+    "B.BRAUN SURGICAL, SA",
+    "WORLD MEDICA, S.L.U.",
+    "IBERHOSPITEX, S.A.",
+    "BValue8 SL",
+    "BOSTON SCIENTIFIC IBÉRICA, S.A.",
+    "Abbott Medical España, S.A.",
+    "PHILIPS IBÉRICA SAU",
+    "W.L. GORE Y ASOCIADOS, S.L."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: TERUMO EUROPE ESPAÑA SL, Cordis Medical Spain SLU, Teleflex Medical, S.A.U., Medtronic Iberica, B.BRAUN SURGICAL, SA, WORLD MEDICA, S.L.U.",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-placsp-21168009",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21168009",
+    "exp:es:CS/01/1126080622/26/PNSP"
+   ],
+   "titulo": "Contrato basado en el Acuerdo Marco 2024/006 para el suministro de un ecógrafo Canon Aplio ME con destino al Servicio de Radiología Intervencionista del Área de Salud de Badajoz.",
+   "comprador": "Gerencia del Área de Salud de Badajoz",
+   "lugar": "Badajoz",
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-12-15",
+   "fechaCierre": null,
+   "montoEstimado": 34000,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=oyo5gje1TstPpzdqOdhuWg%3D%3D",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Contrato basado en el Acuerdo Marco 2024/006 para el suministro de un ecógrafo Canon Aplio ME con destino al Servicio de Radiología Intervencionista del Área de Salud de Badajoz.",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33112200",
+     "valorTotalEstimado": 34000,
+     "cierre": null
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "CANON MEDICAL SYSTEMS S.A."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: CANON MEDICAL SYSTEMS S.A.",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "id": "es-placsp-20233081",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:20233081",
+    "exp:es:HSLL232/2026"
+   ],
+   "titulo": "Suministro de un ecógrafo endoanal para la Unidad de Coloproctología del Hospital Universitario Son Llàtzer",
+   "comprador": "Servicio de Salud de las Illes Balears",
+   "lugar": "Palma",
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-07-31",
+   "fechaCierre": "2026-08-17T11:00",
+   "montoEstimado": 87000,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ViaDMUUc6a5Whbmkna2nXQ%3D%3D",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Suministro de un ecógrafo endoanal para la Unidad de Coloproctología del Hospital Universitario Son Llàtzer",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33124000",
+     "valorTotalEstimado": 87000,
+     "cierre": "2026-08-17"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "PALEX MEDICAL, S.A."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: PALEX MEDICAL, S.A.",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
   {
    "id": "es-ted-76c7f84d-4e84-4ef4-bee9-3cb0cb0c22d3",
    "pais": "es",
@@ -919,152 +4425,6 @@
    "actualizado": "2026-12-22"
   },
   {
-   "id": "es-ted-3c6a0333-1f21-4613-a6e1-aa5dbcc74ed2",
-   "pais": "es",
-   "fuentes": [
-    "TED"
-   ],
-   "claves": [
-    "ted:868311-2026",
-    "tedproc:3c6a0333-1f21-4613-a6e1-aa5dbcc74ed2",
-    "exp:es:CMAYOR/2027/HGUV0/0179/L23"
-   ],
-   "titulo": "Suministro del material fungible y puesta a disposición del equipamiento necesario para el intervencionismo coronario en hemodinámica del Consorcio Hospital General Universitario de Valencia.",
-   "comprador": "Consorcio Hospital General Universitario de Valencia",
-   "lugar": "Valencia",
-   "modalidad": "cn-standard",
-   "fechaPublicacion": "2026-12-15",
-   "fechaCierre": "2027-01-25",
-   "montoEstimado": 6919654.17,
-   "moneda": "EUR",
-   "url": "https://ted.europa.eu/es/notice/-/detail/868311-2026",
-   "renglonesTotal": 23,
-   "renglones": [
-    {
-     "numero": "Lote 2",
-     "descripcion": "Kit adaptador en Y con guía introductora y válvula hemostática.",
-     "especialidad": "hemodinamia",
-     "cpv": "33141000",
-     "valorTotalEstimado": 101860,
-     "cierre": "2027-01-25",
-     "rubro": "cardiovascular"
-    },
-    {
-     "numero": "Lote 5",
-     "descripcion": "Catéter extensor de catéter guía de intercambio rápido para oclusiones totales.",
-     "especialidad": "hemodinamia",
-     "cpv": "33141000",
-     "valorTotalEstimado": 72270,
-     "cierre": "2027-01-25",
-     "rubro": "cardiovascular"
-    },
-    {
-     "numero": "Lote 6",
-     "descripcion": "Catéter extensor de catéter guía de intercambio rápido para intervencionismo complejo.",
-     "especialidad": "hemodinamia",
-     "cpv": "33141000",
-     "valorTotalEstimado": 25080,
-     "cierre": "2027-01-25",
-     "rubro": "cardiovascular"
-    },
-    {
-     "numero": "Lote 11",
-     "descripcion": "Balón de alta presión, no compliante, punta esférica para postdilatación de stents.",
-     "especialidad": "stent",
-     "cpv": "33141000",
-     "valorTotalEstimado": 177018.16,
-     "cierre": "2027-01-25",
-     "rubro": "cardiovascular"
-    },
-    {
-     "numero": "Lote 12",
-     "descripcion": "Balón de angioplastia híbrido.",
-     "especialidad": "balon",
-     "cpv": "33141000",
-     "valorTotalEstimado": 80190,
-     "cierre": "2027-01-25",
-     "rubro": "cardiovascular"
-    },
-    {
-     "numero": "Lote 13",
-     "descripcion": "Balón de corte para modificación de placa.",
-     "especialidad": "balon",
-     "cpv": "33141000",
-     "valorTotalEstimado": 151360,
-     "cierre": "2027-01-25",
-     "rubro": "cardiovascular"
-    },
-    {
-     "numero": "Lote 14",
-     "descripcion": "Catéter balón de intercambio rápido liberador de paclitaxel con recubrimiento hidrofílico, alta capacidad de empuje y entrega.",
-     "especialidad": "balon",
-     "cpv": "33141000",
-     "valorTotalEstimado": 157300,
-     "cierre": "2027-01-25",
-     "rubro": "cardiovascular"
-    },
-    {
-     "numero": "Lote 15",
-     "descripcion": "Catéter balón liberador de sirolimus con portador altamente biocompatible y de liberación controlada.",
-     "especialidad": "balon",
-     "cpv": "33141000",
-     "valorTotalEstimado": 97900,
-     "cierre": "2027-01-25",
-     "rubro": "cardiovascular"
-    },
-    {
-     "numero": "Lote 21",
-     "descripcion": "Catéter de ultrasonidos para ecografía intracoronaria.",
-     "especialidad": "imagenes",
-     "rubro": "imagenes",
-     "cpv": "33141000",
-     "valorTotalEstimado": 455400,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 22",
-     "descripcion": "Catéter balón liberador de paclitaxel con excipiente altamente biocompatible y de liberación controlada.",
-     "especialidad": "balon",
-     "cpv": "33141000",
-     "valorTotalEstimado": 193600,
-     "cierre": "2027-01-25",
-     "rubro": "cardiovascular"
-    },
-    {
-     "numero": "Lote 23",
-     "descripcion": "Catéter de tomografía de coherencia óptica.",
-     "especialidad": "imagenes",
-     "rubro": "imagenes",
-     "cpv": "33141000",
-     "valorTotalEstimado": 660000,
-     "cierre": "2027-01-25"
-    }
-   ],
-   "anexos": [
-    {
-     "titulo": "Aviso TED 868311-2026 (PDF)",
-     "tipo": "aviso",
-     "url": "https://ted.europa.eu/es/notice/868311-2026/pdf"
-    }
-   ],
-   "ganadores": [],
-   "etapa": "nueva",
-   "historial": [
-    {
-     "fecha": "2026-12-16",
-     "etapa": "nueva",
-     "detalle": "Detectado"
-    },
-    {
-     "fecha": "2026-12-22",
-     "etapa": "nueva",
-     "detalle": "Datos actualizados"
-    }
-   ],
-   "detectado": "2026-12-16",
-   "actualizado": "2026-12-22"
-  },
-  {
    "id": "es-ted-59135516-9ddb-4c03-a99e-1d81255d2b85",
    "pais": "es",
    "fuentes": [
@@ -1455,71 +4815,6 @@
      "fecha": "2026-12-22",
      "etapa": "adjudicacion",
      "detalle": "Adjudicación publicada en TED 871932-2026: PHILIPS IBÉRICA SAU"
-    }
-   ],
-   "detectado": "2026-12-16",
-   "actualizado": "2026-12-22"
-  },
-  {
-   "id": "es-ted-1127d0d0-324e-490e-beb2-45a8c20c2534",
-   "pais": "es",
-   "fuentes": [
-    "TED"
-   ],
-   "claves": [
-    "ted:878837-2026",
-    "tedproc:1127d0d0-324e-490e-beb2-45a8c20c2534",
-    "exp:es:SUM/2026/0000205605"
-   ],
-   "titulo": "Suministro de oxigenadores de membrana para el Servicio de Cirugia Cardiaca",
-   "comprador": "Dirección Gerencia del Complejo Hospitalario Universitario de Canarias",
-   "lugar": "Santa Cruz de Tenerife",
-   "modalidad": "cn-standard",
-   "fechaPublicacion": "2026-12-17",
-   "fechaCierre": "2027-01-18",
-   "montoEstimado": 866750,
-   "moneda": "EUR",
-   "url": "https://ted.europa.eu/es/notice/-/detail/878837-2026",
-   "renglonesTotal": 2,
-   "renglones": [
-    {
-     "numero": "Lote 1",
-     "descripcion": "Oxigenador membra...dulto superficie 2m2",
-     "especialidad": "soporte",
-     "cpv": "33186100",
-     "valorTotalEstimado": 608750,
-     "cierre": "2027-01-18",
-     "rubro": "cardiovascular"
-    },
-    {
-     "numero": "Lote 2",
-     "descripcion": "Oxigenador membra...lto superficie 2,4m2",
-     "especialidad": "soporte",
-     "cpv": "33186100",
-     "valorTotalEstimado": 258000,
-     "cierre": "2027-01-18",
-     "rubro": "cardiovascular"
-    }
-   ],
-   "anexos": [
-    {
-     "titulo": "Aviso TED 878837-2026 (PDF)",
-     "tipo": "aviso",
-     "url": "https://ted.europa.eu/es/notice/878837-2026/pdf"
-    }
-   ],
-   "ganadores": [],
-   "etapa": "nueva",
-   "historial": [
-    {
-     "fecha": "2026-12-16",
-     "etapa": "nueva",
-     "detalle": "Detectado"
-    },
-    {
-     "fecha": "2026-12-22",
-     "etapa": "nueva",
-     "detalle": "Datos actualizados"
     }
    ],
    "detectado": "2026-12-16",
@@ -2024,120 +5319,6 @@
    "actualizado": "2026-12-22"
   },
   {
-   "id": "es-ted-b5aa57b6-5ce7-48b7-af04-78d27d7cc3b8",
-   "pais": "es",
-   "fuentes": [
-    "TED"
-   ],
-   "claves": [
-    "ted:880639-2026",
-    "tedproc:b5aa57b6-5ce7-48b7-af04-78d27d7cc3b8",
-    "exp:es:HIL/2026/01/072"
-   ],
-   "titulo": "Acuerdo Marco para la homologación de proveedores que llevarán a cabo las sucesivas adquisiciones de Implantes quirúrgicos para el tratamiento de lesiones musculoesqueléticas, bien por técnicas de cirugía abierta, implantes percutáneos o artroscópicos, etc, con destino al Servicio de Quirófano del Hospital Intermutual de Levante.",
-   "comprador": "Gerencia del Hospital Intermutual de Levante",
-   "lugar": "San Antonio de Benagéber (Valencia)",
-   "modalidad": "cn-standard",
-   "fechaPublicacion": "2026-12-18",
-   "fechaCierre": "2027-01-18",
-   "montoEstimado": 17703609.41,
-   "moneda": "EUR",
-   "url": "https://ted.europa.eu/es/notice/-/detail/880639-2026",
-   "renglonesTotal": 10,
-   "renglones": [
-    {
-     "numero": "Lote 4",
-     "descripcion": "Implantes artroscópicos.",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cpv": "33140000",
-     "valorTotalEstimado": 3822476.72,
-     "cierre": "2027-01-18"
-    },
-    {
-     "numero": "Lote 5",
-     "descripcion": "Sutura meniscal.",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cpv": "33140000",
-     "valorTotalEstimado": 1330386,
-     "cierre": "2027-01-18"
-    }
-   ],
-   "anexos": [
-    {
-     "titulo": "Aviso TED 880639-2026 (PDF)",
-     "tipo": "aviso",
-     "url": "https://ted.europa.eu/es/notice/880639-2026/pdf"
-    }
-   ],
-   "ganadores": [],
-   "etapa": "nueva",
-   "historial": [
-    {
-     "fecha": "2026-12-22",
-     "etapa": "nueva",
-     "detalle": "Detectado"
-    }
-   ],
-   "detectado": "2026-12-22",
-   "actualizado": "2026-12-22"
-  },
-  {
-   "id": "es-ted-76a9df55-354a-477b-8326-50b361e9cf16",
-   "pais": "es",
-   "fuentes": [
-    "TED"
-   ],
-   "claves": [
-    "ted:886464-2026",
-    "tedproc:76a9df55-354a-477b-8326-50b361e9cf16",
-    "exp:es:CS/03/1126078914/26/PNSP"
-   ],
-   "titulo": "Suministro e instalación de nuevo hardware y software para la actualización tecnológica y ampliación de prestaciones del equipo de resonancia magnética ubicado en el Hospital Don Benito Villanueva de la serena.",
-   "comprador": "Gerencia del Área de Salud de Don Benito",
-   "lugar": "Don Benito",
-   "modalidad": "can-standard",
-   "fechaPublicacion": "2026-12-21",
-   "fechaCierre": null,
-   "montoEstimado": null,
-   "moneda": "EUR",
-   "url": "https://ted.europa.eu/es/notice/-/detail/886464-2026",
-   "renglonesTotal": 1,
-   "renglones": [
-    {
-     "numero": "Lote ",
-     "descripcion": "Suministro e instalación de nuevo hardware y software para la actualización tecnológica y ampliación de prestaciones del equipo de resonancia magnética ubicado en el Hospital Don Benito Villanueva de la serena.",
-     "especialidad": "imagenes",
-     "rubro": "imagenes",
-     "cpv": "33111610",
-     "valorTotalEstimado": null,
-     "cierre": null
-    }
-   ],
-   "anexos": [
-    {
-     "titulo": "Aviso TED 886464-2026 (PDF)",
-     "tipo": "aviso",
-     "url": "https://ted.europa.eu/es/notice/886464-2026/pdf"
-    }
-   ],
-   "ganadores": [
-    "GE HEALTHCARE, S.A.U"
-   ],
-   "etapa": "adjudicacion",
-   "detalleCambio": "Adjudicación publicada en TED 886464-2026: GE HEALTHCARE, S.A.U",
-   "historial": [
-    {
-     "fecha": "2026-12-22",
-     "etapa": "adjudicacion",
-     "detalle": "Detectado"
-    }
-   ],
-   "detectado": "2026-12-22",
-   "actualizado": "2026-12-22"
-  },
-  {
    "id": "es-ted-49dd9b0a-8d05-4d7e-870e-086a66ddd4b1",
    "pais": "es",
    "fuentes": [
@@ -2224,58 +5405,6 @@
    "ganadores": [],
    "etapa": "adjudicacion",
    "detalleCambio": "Adjudicación publicada en TED 887727-2026",
-   "historial": [
-    {
-     "fecha": "2026-12-22",
-     "etapa": "adjudicacion",
-     "detalle": "Detectado"
-    }
-   ],
-   "detectado": "2026-12-22",
-   "actualizado": "2026-12-22"
-  },
-  {
-   "id": "es-ted-a690eccc-1e52-42d8-afad-af3317e0b752",
-   "pais": "es",
-   "fuentes": [
-    "TED"
-   ],
-   "claves": [
-    "ted:890368-2026",
-    "tedproc:a690eccc-1e52-42d8-afad-af3317e0b752",
-    "exp:es:CP00145/2025"
-   ],
-   "titulo": "Suministro de material de suturas, hemostáticos, mallas quirúrgicas y otros para los Hospitales y CCAA de ASEPEYO",
-   "comprador": "Subdirección General Sanitaria de ASEPEYO. Mutua Colaboradora con la Seguridad Social. num. 151",
-   "lugar": "Barcelona",
-   "modalidad": "can-modif",
-   "fechaPublicacion": "2026-12-22",
-   "fechaCierre": null,
-   "montoEstimado": null,
-   "moneda": "EUR",
-   "url": "https://ted.europa.eu/es/notice/-/detail/890368-2026",
-   "renglonesTotal": 1,
-   "renglones": [
-    {
-     "numero": "Lote 1",
-     "descripcion": "Suturas para técnica artroscópica para hosp. de Sant Cugat, Coslada y Sevilla",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cpv": "33141121",
-     "valorTotalEstimado": null,
-     "cierre": null
-    }
-   ],
-   "anexos": [
-    {
-     "titulo": "Aviso TED 890368-2026 (PDF)",
-     "tipo": "aviso",
-     "url": "https://ted.europa.eu/es/notice/890368-2026/pdf"
-    }
-   ],
-   "ganadores": [],
-   "etapa": "adjudicacion",
-   "detalleCambio": "Adjudicación publicada en TED 890368-2026",
    "historial": [
     {
      "fecha": "2026-12-22",

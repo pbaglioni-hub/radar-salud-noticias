@@ -1,17 +1,18 @@
 {
  "ultimaCorrida": {
-  "fecha": "2026-12-22T13:03:37.398Z",
-  "dias": 7,
-  "segundos": 3989,
-  "cambios": 313,
+  "fecha": "2026-12-23T11:35:12.307Z",
+  "dias": 2,
+  "segundos": 8019,
+  "cambios": 187,
   "errores": [
-   "COMPR.AR: fetch failed"
+   "COMPR.AR: fetch failed",
+   "PLACSP: lectura incompleta: se cortó tras 13 archivos"
   ]
  },
  "placsp": {
-  "hasta": "2026-12-14T20:18:15.580+01:00",
-  "atrasoDias": 7,
-  "archivos": 8,
-  "completo": true
+  "hasta": "2026-12-22T21:10:33.936+01:00",
+  "atrasoDias": 0,
+  "archivos": 13,
+  "completo": false
  }
 }

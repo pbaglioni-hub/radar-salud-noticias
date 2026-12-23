@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22",
+ "actualizado": "2026-12-23",
  "predicciones": [
   {
    "id": "pred-auto-br-fundacao-saude-rj-contrato190-2025-bfm-stent",
@@ -122,6 +122,42 @@
    ],
    "url": "https://pncp.gov.br/app/editais/11264342000135/2026/1",
    "adjudicacionId": "br-pncp-11264342000135-1-000001-2026-cirugia-v-a-descartaveis-ltda",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-br-pncp-44428506000171-1-000736-2026-cirugia-patricia-silveira-alves-de-souza",
+   "pais": "br",
+   "comprador": "SEC.AGRICULT,MEIO AMBIENTE,PROD E AGR.FAMILIAR",
+   "lugar": "Andradina - SP",
+   "productoId": "cirugia",
+   "producto": "TROCAR EMBREAGEM NO TRATOR NEW HOLLAND TL 85",
+   "producto_en": "TROCAR EMBREAGEM NO TRATOR NEW HOLLAND TL 85",
+   "rubro": "cirugia",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-01-29",
+   "hasta": "2027-05-29",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-03-30",
+    "proveedor": "PATRICIA SILVEIRA ALVES DE SOUZA",
+    "monto": 2300,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "TROCAR EMBREAGEM NO TRATOR NEW HOLLAND TL 85",
+    "ref": "Dispensa (PNCP 44428506000171-1-000736/2026)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-03-30",
+     "proveedor": "PATRICIA SILVEIRA ALVES DE SOUZA",
+     "monto": 2300
+    }
+   ],
+   "url": "https://pncp.gov.br/app/editais/44428506000171/2026/736",
+   "adjudicacionId": "br-pncp-44428506000171-1-000736-2026-cirugia-patricia-silveira-alves-de-souza",
    "fuente": "Radar · adjudicaciones"
   },
   {
@@ -564,6 +600,42 @@
    "fuente": "Radar · adjudicaciones"
   },
   {
+   "id": "pred-auto-br-pncp-12609221000140-1-000015-2026-imagenes-emporio-do-papel-eireli",
+   "pais": "br",
+   "comprador": "ECE-CONSORCIO PUB.DE SAU. MICROREGIAO CAMOCIM",
+   "lugar": "Camocim - CE",
+   "productoId": "imagenes",
+   "producto": "CONTRATAÇÃO DOS SERVIÇOS DE CONFECÇÃO DE MATERIAL GRÁFICO PARA ATENDER AS DEMANDAS DO CENTRO DE ESPECIALIDADES ODONTOLÓGICAS DE CAMOCIM - JOSÉ HINDEMBURG SABINO DE AGUIAR JUNTO AO CONSÓRCIO PÚBLICO D…",
+   "producto_en": "CONTRATAÇÃO DOS SERVIÇOS DE CONFECÇÃO DE MATERIAL GRÁFICO PARA ATENDER AS DEMANDAS DO CENTRO DE ESPECIALIDADES ODONTOLÓGICAS DE CAMOCIM - JOSÉ HINDEMBURG SABINO DE AGUIAR JUNTO AO CONSÓRCIO PÚBLICO D…",
+   "rubro": "imagenes",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-05-14",
+   "hasta": "2027-09-11",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-07-13",
+    "proveedor": "EMPORIO DO PAPEL EIRELI",
+    "monto": 565,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "CONTRATAÇÃO DOS SERVIÇOS DE CONFECÇÃO DE MATERIAL GRÁFICO PARA ATENDER AS DEMANDAS DO CENTRO DE ESPECIALIDADES ODONTOLÓGICAS DE CAMOCIM - JOSÉ HINDEMBURG SABINO DE AGUIAR JUNTO AO CONSÓRCIO PÚBLICO D…",
+    "ref": "Dispensa (PNCP 12609221000140-1-000015/2026)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-07-13",
+     "proveedor": "EMPORIO DO PAPEL EIRELI",
+     "monto": 565
+    }
+   ],
+   "url": "https://pncp.gov.br/app/editais/12609221000140/2026/15",
+   "adjudicacionId": "br-pncp-12609221000140-1-000015-2026-imagenes-emporio-do-papel-eireli",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
    "id": "pred-adj-br-inc-arp-339-2026-aframed",
    "pais": "br",
    "comprador": "Instituto Nacional de Cardiologia (INC)",
@@ -854,6 +926,78 @@
    "fuente": "Radar · adjudicaciones"
   },
   {
+   "id": "pred-auto-br-pncp-45148699000170-1-000012-2026-diabetes-timeh-produtos-hospitalares-ltda",
+   "pais": "br",
+   "comprador": "PREFEITURA MUNICIPAL",
+   "lugar": "Onda Verde - SP",
+   "productoId": "diabetes",
+   "producto": "FORNECIMENTO DE MEDICAMENTOS COMUM",
+   "producto_en": "FORNECIMENTO DE MEDICAMENTOS COMUM",
+   "rubro": "diabetes",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-07-04",
+   "hasta": "2027-11-01",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-09-02",
+    "proveedor": "TIMEH PRODUTOS HOSPITALARES LTDA",
+    "monto": 450,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "FORNECIMENTO DE MEDICAMENTOS COMUM",
+    "ref": "Pregão - Eletrônico (PNCP 45148699000170-1-000012/2026)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-09-02",
+     "proveedor": "TIMEH PRODUTOS HOSPITALARES LTDA",
+     "monto": 450
+    }
+   ],
+   "url": "https://pncp.gov.br/app/editais/45148699000170/2026/12",
+   "adjudicacionId": "br-pncp-45148699000170-1-000012-2026-diabetes-timeh-produtos-hospitalares-ltda",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-br-pncp-12640342000155-1-000093-2026-diabetes-pontal-farma-de-paraty-ltda",
+   "pais": "br",
+   "comprador": "FUNDO MUNICIPAL DE SAUDE DE PARATY",
+   "lugar": "Paraty - RJ",
+   "productoId": "diabetes",
+   "producto": "AQUISIÇÃO DE MEDICAMENTOS E INSUMOS PARA ATENDER A DEMANDA JUDICIAL PELO PERÍODO DE 06 (SEIS) MESES",
+   "producto_en": "AQUISIÇÃO DE MEDICAMENTOS E INSUMOS PARA ATENDER A DEMANDA JUDICIAL PELO PERÍODO DE 06 (SEIS) MESES",
+   "rubro": "diabetes",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-07-04",
+   "hasta": "2027-11-01",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-09-02",
+    "proveedor": "PONTAL FARMA DE PARATY LTDA",
+    "monto": 3222.24,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "AQUISIÇÃO DE MEDICAMENTOS E INSUMOS PARA ATENDER A DEMANDA JUDICIAL PELO PERÍODO DE 06 (SEIS) MESES",
+    "ref": "Dispensa (PNCP 12640342000155-1-000093/2026)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-09-02",
+     "proveedor": "PONTAL FARMA DE PARATY LTDA",
+     "monto": 3222.24
+    }
+   ],
+   "url": "https://pncp.gov.br/app/editais/12640342000155/2026/93",
+   "adjudicacionId": "br-pncp-12640342000155-1-000093-2026-diabetes-pontal-farma-de-paraty-ltda",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
    "id": "pred-auto-br-goias-ata118-2026-novonordisk-semaglutida-wegovy",
    "pais": "br",
    "comprador": "Secretaria de Estado da Saúde de Goiás (SES-GO)",
@@ -964,6 +1108,78 @@
    "fuente": "Radar · adjudicaciones"
   },
   {
+   "id": "pred-auto-br-pncp-45709896000110-1-000065-2026-diabetes-brasil-farmaon-medicamentos-farmaceutico",
+   "pais": "br",
+   "comprador": "MUNICIPIO DE TERRA ROXA",
+   "lugar": "Terra Roxa - SP",
+   "productoId": "diabetes",
+   "producto": "AQUISIÇÃO DE MEDICAMENTOS E INSUMOS PARA ATENDIMENTO DE DEMANDAS JUDICIAIS, CONFORME A SOLICITAÇÃO DE COMPRA Nº 1265/2026, PARA SUPRIR ITENS FRACASSADOS/DESERTOS NO PREGÃO ELETRÔNICO Nº 017/2026 - PR…",
+   "producto_en": "AQUISIÇÃO DE MEDICAMENTOS E INSUMOS PARA ATENDIMENTO DE DEMANDAS JUDICIAIS, CONFORME A SOLICITAÇÃO DE COMPRA Nº 1265/2026, PARA SUPRIR ITENS FRACASSADOS/DESERTOS NO PREGÃO ELETRÔNICO Nº 017/2026 - PR…",
+   "rubro": "diabetes",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-08-10",
+   "hasta": "2027-12-08",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-10-09",
+    "proveedor": "BRASIL FARMAON MEDICAMENTOS FARMACEUTICOS LTDA",
+    "monto": 5612.68,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "AQUISIÇÃO DE MEDICAMENTOS E INSUMOS PARA ATENDIMENTO DE DEMANDAS JUDICIAIS, CONFORME A SOLICITAÇÃO DE COMPRA Nº 1265/2026, PARA SUPRIR ITENS FRACASSADOS/DESERTOS NO PREGÃO ELETRÔNICO Nº 017/2026 - PR…",
+    "ref": "Dispensa (PNCP 45709896000110-1-000065/2026)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-10-09",
+     "proveedor": "BRASIL FARMAON MEDICAMENTOS FARMACEUTICOS LTDA",
+     "monto": 5612.68
+    }
+   ],
+   "url": "https://pncp.gov.br/app/editais/45709896000110/2026/65",
+   "adjudicacionId": "br-pncp-45709896000110-1-000065-2026-diabetes-brasil-farmaon-medicamentos-farmaceutico",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-br-pncp-45148699000170-1-000006-2026-diabetes-medprime-medicamentos-ltda",
+   "pais": "br",
+   "comprador": "PREFEITURA MUNICIPAL",
+   "lugar": "Onda Verde - SP",
+   "productoId": "diabetes",
+   "producto": "FORNECIMENTO DE INSUMOS PARA DIABÉTICOS",
+   "producto_en": "FORNECIMENTO DE INSUMOS PARA DIABÉTICOS",
+   "rubro": "diabetes",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-08-21",
+   "hasta": "2027-12-19",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-10-20",
+    "proveedor": "MEDPRIME MEDICAMENTOS LTDA",
+    "monto": 69170,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "FORNECIMENTO DE INSUMOS PARA DIABÉTICOS",
+    "ref": "Pregão - Eletrônico (PNCP 45148699000170-1-000006/2026)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-10-20",
+     "proveedor": "MEDPRIME MEDICAMENTOS LTDA",
+     "monto": 69170
+    }
+   ],
+   "url": "https://pncp.gov.br/app/editais/45148699000170/2026/6",
+   "adjudicacionId": "br-pncp-45148699000170-1-000006-2026-diabetes-medprime-medicamentos-ltda",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
    "id": "pred-adj-br-unicamp-ata00824-2026-gadali-cateter-balao",
    "pais": "br",
    "comprador": "UNICAMP",
@@ -1054,6 +1270,42 @@
    ],
    "url": "https://pncp.gov.br/app/editais/11534361000134/2026/58",
    "adjudicacionId": "br-pncp-11534361000134-1-000058-2026-diabetes-jr-distribuidora-de-produtos-med-hospita",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-br-pncp-46582185000190-1-000092-2026-imagenes-climelp-servicos-medicos-ltda",
+   "pais": "br",
+   "comprador": "PREFEITURA MUNICIPAL DE JACUPIRANGA - SP",
+   "lugar": "Jacupiranga - SP",
+   "productoId": "imagenes",
+   "producto": "Contratação de empresa especializada para prestação de serviços de Exames \r\nde Ultrassonografia em atendimento as demandas da Secretaria Municipal de \r\nSaúde enquanto aguardamos conclusão de processo…",
+   "producto_en": "Contratação de empresa especializada para prestação de serviços de Exames \r\nde Ultrassonografia em atendimento as demandas da Secretaria Municipal de \r\nSaúde enquanto aguardamos conclusão de processo…",
+   "rubro": "imagenes",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-09-20",
+   "hasta": "2028-01-18",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-11-19",
+    "proveedor": "CLIMELP SERVICOS MEDICOS LTDA",
+    "monto": 45000,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "Contratação de empresa especializada para prestação de serviços de Exames \r\nde Ultrassonografia em atendimento as demandas da Secretaria Municipal de \r\nSaúde enquanto aguardamos conclusão de processo…",
+    "ref": "Dispensa (PNCP 46582185000190-1-000092/2026)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-11-19",
+     "proveedor": "CLIMELP SERVICOS MEDICOS LTDA",
+     "monto": 45000
+    }
+   ],
+   "url": "https://pncp.gov.br/app/editais/46582185000190/2026/92",
+   "adjudicacionId": "br-pncp-46582185000190-1-000092-2026-imagenes-climelp-servicos-medicos-ltda",
    "fuente": "Radar · adjudicaciones"
   },
   {
@@ -1267,6 +1519,78 @@
    "fuente": "Radar · adjudicaciones"
   },
   {
+   "id": "pred-auto-br-pncp-07804588000185-1-000043-2026-imagenes-microlaser-comercio-e-servicos-ltda",
+   "pais": "br",
+   "comprador": "FUNDO MUNICIPAL DE SAUDE",
+   "lugar": "Itauçu - GO",
+   "productoId": "imagenes",
+   "producto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A LOCAÇÃO DE EQUIPAMENTOS RADIOLÓGICOS DESTINADOS AO HOSPITAL MUNICIPAL DE ITAUÇU-GO, COMPREENDENDO DIGITALIZADOR, 35X43CM, CR PARA IMAGENS DE RAIOS RADIOLÓG…",
+   "producto_en": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A LOCAÇÃO DE EQUIPAMENTOS RADIOLÓGICOS DESTINADOS AO HOSPITAL MUNICIPAL DE ITAUÇU-GO, COMPREENDENDO DIGITALIZADOR, 35X43CM, CR PARA IMAGENS DE RAIOS RADIOLÓG…",
+   "rubro": "imagenes",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-08",
+   "hasta": "2028-02-05",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-12-07",
+    "proveedor": "MICROLASER COMERCIO E SERVICOS LTDA",
+    "monto": 63840,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A LOCAÇÃO DE EQUIPAMENTOS RADIOLÓGICOS DESTINADOS AO HOSPITAL MUNICIPAL DE ITAUÇU-GO, COMPREENDENDO DIGITALIZADOR, 35X43CM, CR PARA IMAGENS DE RAIOS RADIOLÓG…",
+    "ref": "Dispensa (PNCP 07804588000185-1-000043/2026)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-12-07",
+     "proveedor": "MICROLASER COMERCIO E SERVICOS LTDA",
+     "monto": 63840
+    }
+   ],
+   "url": "https://pncp.gov.br/app/editais/07804588000185/2026/43",
+   "adjudicacionId": "br-pncp-07804588000185-1-000043-2026-imagenes-microlaser-comercio-e-servicos-ltda",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-br-pncp-07804588000185-1-000044-2026-imagenes-microlaser-comercio-e-servicos-ltda",
+   "pais": "br",
+   "comprador": "FUNDO MUNICIPAL DE SAUDE",
+   "lugar": "Itauçu - GO",
+   "productoId": "imagenes",
+   "producto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE ASSISTÊNCIA TÉCNICA PREVENTIVA E CORRETIVA DOS SEGUINTES EQUIPAMENTOS: 01 LEITOR DIGITAL PARA DE RAIOS X, MODELO 110HQ E 01 IMPRESSO…",
+   "producto_en": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE ASSISTÊNCIA TÉCNICA PREVENTIVA E CORRETIVA DOS SEGUINTES EQUIPAMENTOS: 01 LEITOR DIGITAL PARA DE RAIOS X, MODELO 110HQ E 01 IMPRESSO…",
+   "rubro": "imagenes",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-08",
+   "hasta": "2028-02-05",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-12-07",
+    "proveedor": "MICROLASER COMERCIO E SERVICOS LTDA",
+    "monto": 53760,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE ASSISTÊNCIA TÉCNICA PREVENTIVA E CORRETIVA DOS SEGUINTES EQUIPAMENTOS: 01 LEITOR DIGITAL PARA DE RAIOS X, MODELO 110HQ E 01 IMPRESSO…",
+    "ref": "Dispensa (PNCP 07804588000185-1-000044/2026)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-12-07",
+     "proveedor": "MICROLASER COMERCIO E SERVICOS LTDA",
+     "monto": 53760
+    }
+   ],
+   "url": "https://pncp.gov.br/app/editais/07804588000185/2026/44",
+   "adjudicacionId": "br-pncp-07804588000185-1-000044-2026-imagenes-microlaser-comercio-e-servicos-ltda",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
    "id": "pred-auto-br-pncp-67172437000183-1-001307-2026-diabetes-lm-produtos-hospitalares-ltda",
    "pais": "br",
    "comprador": "MUNICIPIO DE HOLAMBRA",
@@ -1351,6 +1675,42 @@
    ],
    "url": "https://pncp.gov.br/app/editais/08309536000103/2026/111",
    "adjudicacionId": "br-pncp-08309536000103-1-000111-2026-diabetes-artmed-comercial-ltda",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-br-pncp-04543783000100-1-000138-2026-diabetes-elitemed-dist-ltda",
+   "pais": "br",
+   "comprador": "FUNDO MUNICIPAL DE SAÚDE DE SÃO JOÃO DA BARRA/RJ",
+   "lugar": "São João da Barra - RJ",
+   "productoId": "diabetes",
+   "producto": "AQUISIÇÃO DE MEDICAMENTOS POR ORDEM JUDICIAL, PROC. Nº 0004616-92.2019.8.19.0053 e 0800312-70.2023.8.19.0053",
+   "producto_en": "AQUISIÇÃO DE MEDICAMENTOS POR ORDEM JUDICIAL, PROC. Nº 0004616-92.2019.8.19.0053 e 0800312-70.2023.8.19.0053",
+   "rubro": "diabetes",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-10",
+   "hasta": "2028-02-07",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-12-09",
+    "proveedor": "ELITEMED DIST. LTDA",
+    "monto": 619.2,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "AQUISIÇÃO DE MEDICAMENTOS POR ORDEM JUDICIAL, PROC. Nº 0004616-92.2019.8.19.0053 e 0800312-70.2023.8.19.0053",
+    "ref": "Dispensa (PNCP 04543783000100-1-000138/2026)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-12-09",
+     "proveedor": "ELITEMED DIST. LTDA",
+     "monto": 619.2
+    }
+   ],
+   "url": "https://pncp.gov.br/app/editais/04543783000100/2026/138",
+   "adjudicacionId": "br-pncp-04543783000100-1-000138-2026-diabetes-elitemed-dist-ltda",
    "fuente": "Radar · adjudicaciones"
   },
   {
@@ -1708,6 +2068,88 @@
    "fuente": "Radar · adjudicaciones"
   },
   {
+   "id": "pred-auto-br-pncp-12332979000184-1-000020-2026-diabetes-moreira-distribuidora-de-medicamentos-lt",
+   "pais": "br",
+   "comprador": "MUNICIPIO DE SANTANA DO MUNDAU",
+   "lugar": "Santana do Mundaú - AL",
+   "productoId": "diabetes",
+   "producto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA PARA O FORNECIMENTO DE MEDICAMENTOS E CORRELATOS, PARA ATENDER ÀS NECESSIDADES DO MUNICÍPIO DE SANTANA DO MUNDAÚ/AL",
+   "producto_en": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA PARA O FORNECIMENTO DE MEDICAMENTOS E CORRELATOS, PARA ATENDER ÀS NECESSIDADES DO MUNICÍPIO DE SANTANA DO MUNDAÚ/AL",
+   "rubro": "diabetes",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-15",
+   "hasta": "2028-02-12",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-12-14",
+    "proveedor": "MOREIRA DISTRIBUIDORA DE MEDICAMENTOS LTDA",
+    "monto": 4323165.6,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA PARA O FORNECIMENTO DE MEDICAMENTOS E CORRELATOS, PARA ATENDER ÀS NECESSIDADES DO MUNICÍPIO DE SANTANA DO MUNDAÚ/AL",
+    "ref": "Pregão - Eletrônico (PNCP 12332979000184-1-000020/2026)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-12-14",
+     "proveedor": "MOREIRA DISTRIBUIDORA DE MEDICAMENTOS LTDA",
+     "monto": 4323165.6
+    },
+    {
+     "fecha": "2026-12-14",
+     "proveedor": "MOREIRA DISTRIBUIDORA DE MEDICAMENTOS LTDA",
+     "monto": 52730
+    },
+    {
+     "fecha": "2026-12-14",
+     "proveedor": "MOREIRA DISTRIBUIDORA DE MEDICAMENTOS LTDA",
+     "monto": 11766.6
+    }
+   ],
+   "url": "https://pncp.gov.br/app/editais/12332979000184/2026/20",
+   "adjudicacionId": "br-pncp-12332979000184-1-000020-2026-diabetes-moreira-distribuidora-de-medicamentos-lt",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-br-pncp-46223699000150-1-004926-2026-tgr-cardiologia-diagnostica-ltda",
+   "pais": "br",
+   "comprador": "PREF MUN DA ESTANCIA TURISTICA DE PIRAJU",
+   "lugar": "Piraju - SP",
+   "productoId": "cardiovascular",
+   "producto": "ATENDIMENTO  MEDICO NA ESPECIALIDADE DE CARDIOLOGISTA INTERVENCIONISTA   DESTINADO AO CUMPRIMENTO DE DETERMINACAO JUDICIAL - PROCESSO NOVO",
+   "producto_en": "ATENDIMENTO  MEDICO NA ESPECIALIDADE DE CARDIOLOGISTA INTERVENCIONISTA   DESTINADO AO CUMPRIMENTO DE DETERMINACAO JUDICIAL - PROCESSO NOVO",
+   "rubro": "cardiovascular",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-15",
+   "hasta": "2028-02-12",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-12-14",
+    "proveedor": "TGR CARDIOLOGIA DIAGNOSTICA LTDA",
+    "monto": 800,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "ATENDIMENTO  MEDICO NA ESPECIALIDADE DE CARDIOLOGISTA INTERVENCIONISTA   DESTINADO AO CUMPRIMENTO DE DETERMINACAO JUDICIAL - PROCESSO NOVO",
+    "ref": "Dispensa (PNCP 46223699000150-1-004926/2026)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-12-14",
+     "proveedor": "TGR CARDIOLOGIA DIAGNOSTICA LTDA",
+     "monto": 800
+    }
+   ],
+   "url": "https://pncp.gov.br/app/editais/46223699000150/2026/4926",
+   "adjudicacionId": "br-pncp-46223699000150-1-004926-2026-tgr-cardiologia-diagnostica-ltda",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
    "id": "pred-auto-br-pncp-46854998000192-1-000803-2026-medicsolution-produtos-medico-hospitalar",
    "pais": "br",
    "comprador": "PMSP - HOSPITAL DO SERVIDOR PÚBLICO MUNICIPAL",
@@ -1849,6 +2291,78 @@
    ],
    "url": "https://pncp.gov.br/app/editais/82951245000169/2026/145",
    "adjudicacionId": "br-pncp-82951245000169-1-000145-2026-diabetes-torre-forte-atacado-e-varejo-ltda",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-br-pncp-46223699000150-1-004931-2026-diabetes-v-barbosa-drogaria",
+   "pais": "br",
+   "comprador": "PREF MUN DA ESTANCIA TURISTICA DE PIRAJU",
+   "lugar": "Piraju - SP",
+   "productoId": "diabetes",
+   "producto": "AQUISICAO DE MEDICAMENTOS, EQUIPAMENTOS, INSUMOS E EXAMES PARA ATENDIMENTO DE PACIENTES CADASTRADOS NO SERVICO SOCIAL DESAU",
+   "producto_en": "AQUISICAO DE MEDICAMENTOS, EQUIPAMENTOS, INSUMOS E EXAMES PARA ATENDIMENTO DE PACIENTES CADASTRADOS NO SERVICO SOCIAL DESAU",
+   "rubro": "diabetes",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-16",
+   "hasta": "2028-02-13",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-12-15",
+    "proveedor": "V. BARBOSA DROGARIA",
+    "monto": 540,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "AQUISICAO DE MEDICAMENTOS, EQUIPAMENTOS, INSUMOS E EXAMES PARA ATENDIMENTO DE PACIENTES CADASTRADOS NO SERVICO SOCIAL DESAU",
+    "ref": "Dispensa (PNCP 46223699000150-1-004931/2026)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-12-15",
+     "proveedor": "V. BARBOSA DROGARIA",
+     "monto": 540
+    }
+   ],
+   "url": "https://pncp.gov.br/app/editais/46223699000150/2026/4931",
+   "adjudicacionId": "br-pncp-46223699000150-1-004931-2026-diabetes-v-barbosa-drogaria",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-br-pncp-46223699000150-1-004934-2026-diabetes-auto-suture-do-brasil-ltda",
+   "pais": "br",
+   "comprador": "PREF MUN DA ESTANCIA TURISTICA DE PIRAJU",
+   "lugar": "Piraju - SP",
+   "productoId": "diabetes",
+   "producto": "AQUISICAO DE  INSUMOS DE GLICEMIA DESTINADOS AO CUMPRIMENTO DE DETERMINACOES JUDICIAIS",
+   "producto_en": "AQUISICAO DE  INSUMOS DE GLICEMIA DESTINADOS AO CUMPRIMENTO DE DETERMINACOES JUDICIAIS",
+   "rubro": "diabetes",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-16",
+   "hasta": "2028-02-13",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-12-15",
+    "proveedor": "AUTO SUTURE DO BRASIL LTDA",
+    "monto": 3350,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "AQUISICAO DE  INSUMOS DE GLICEMIA DESTINADOS AO CUMPRIMENTO DE DETERMINACOES JUDICIAIS",
+    "ref": "Dispensa (PNCP 46223699000150-1-004934/2026)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-12-15",
+     "proveedor": "AUTO SUTURE DO BRASIL LTDA",
+     "monto": 3350
+    }
+   ],
+   "url": "https://pncp.gov.br/app/editais/46223699000150/2026/4934",
+   "adjudicacionId": "br-pncp-46223699000150-1-004934-2026-diabetes-auto-suture-do-brasil-ltda",
    "fuente": "Radar · adjudicaciones"
   },
   {
@@ -3296,6 +3810,42 @@
    "fuente": "Radar · adjudicaciones"
   },
   {
+   "id": "pred-auto-br-pncp-46634341000110-1-000314-2026-cirugia-motorbus-veiculos-eireli-",
+   "pais": "br",
+   "comprador": "DIRETORIA DE SAÚDE",
+   "lugar": "Sarapuí - SP",
+   "productoId": "cirugia",
+   "producto": "REVISÃO PREVENTIVA DE 30.000 KM DO MICRO-ÔNIBUSMARCOPOLO/VOLARE V8L ON, CHASSI 93PB43A10TS506893, PLACA UGP1C77 DA DIRETORIA MUNICIPAL DE SAÚDE DE SARAPUÍ, COM FORNECIMENTO DE PEÇAS E INSUMOS, MÃO DE…",
+   "producto_en": "REVISÃO PREVENTIVA DE 30.000 KM DO MICRO-ÔNIBUSMARCOPOLO/VOLARE V8L ON, CHASSI 93PB43A10TS506893, PLACA UGP1C77 DA DIRETORIA MUNICIPAL DE SAÚDE DE SARAPUÍ, COM FORNECIMENTO DE PEÇAS E INSUMOS, MÃO DE…",
+   "rubro": "cirugia",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-19",
+   "hasta": "2028-02-16",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-12-18",
+    "proveedor": "MOTORBUS VEICULOS EIRELI ",
+    "monto": 3840,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "REVISÃO PREVENTIVA DE 30.000 KM DO MICRO-ÔNIBUSMARCOPOLO/VOLARE V8L ON, CHASSI 93PB43A10TS506893, PLACA UGP1C77 DA DIRETORIA MUNICIPAL DE SAÚDE DE SARAPUÍ, COM FORNECIMENTO DE PEÇAS E INSUMOS, MÃO DE…",
+    "ref": "Dispensa (PNCP 46634341000110-1-000314/2026)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-12-18",
+     "proveedor": "MOTORBUS VEICULOS EIRELI ",
+     "monto": 3840
+    }
+   ],
+   "url": "https://pncp.gov.br/app/editais/46634341000110/2026/314",
+   "adjudicacionId": "br-pncp-46634341000110-1-000314-2026-cirugia-motorbus-veiculos-eireli-",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
    "id": "pred-auto-br-pncp-14156774000110-1-000017-2026-cirugia-associac-ao-de-caridade-sao-vicente-de-p",
    "pais": "br",
    "comprador": "FUNDO MUNICIPAL DE SAÚDE DE SANTA TEREZINHA",
@@ -3365,6 +3915,407 @@
    ],
    "url": "https://pncp.gov.br/app/editais/08993917000146/2026/284",
    "adjudicacionId": "br-pncp-08993917000146-1-000284-2026-diabetes-auto-suture-do-brasil-ltda-",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-br-pncp-08778268000160-1-000792-2026-cirugia-aline-de-souza-bezerra-ferreira-eireli",
+   "pais": "br",
+   "comprador": "HOSPITAL GERAL DE QUEIMADAS",
+   "lugar": "Queimadas - PB",
+   "productoId": "cirugia",
+   "producto": "DISPENSA EMERGENCIAL - LOCAÇÃO DE CAIXAS DE INSTRUMENTAÇÃO CIRÚRGICA",
+   "producto_en": "DISPENSA EMERGENCIAL - LOCAÇÃO DE CAIXAS DE INSTRUMENTAÇÃO CIRÚRGICA",
+   "rubro": "cirugia",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-22",
+   "hasta": "2028-02-19",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-12-21",
+    "proveedor": "ALINE DE SOUZA BEZERRA FERREIRA EIRELI",
+    "monto": 56035.8,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "DISPENSA EMERGENCIAL - LOCAÇÃO DE CAIXAS DE INSTRUMENTAÇÃO CIRÚRGICA",
+    "ref": "Dispensa (PNCP 08778268000160-1-000792/2026)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-12-21",
+     "proveedor": "ALINE DE SOUZA BEZERRA FERREIRA EIRELI",
+     "monto": 56035.8
+    }
+   ],
+   "url": "https://pncp.gov.br/app/editais/08778268000160/2026/792",
+   "adjudicacionId": "br-pncp-08778268000160-1-000792-2026-cirugia-aline-de-souza-bezerra-ferreira-eireli",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-br-pncp-75904524000106-1-000505-2026-imagenes-tomoimagem-medicina-diagnostica-ltda-epp",
+   "pais": "br",
+   "comprador": "Gabinete do Secretário da Saúde",
+   "lugar": "Campo Mourão - PR",
+   "productoId": "imagenes",
+   "producto": "CONTRATAÇÃO DE EXAME DE ULTRASSONOGRAFIA TRANSFONTANELAR (USG-TF), COM EMISSÃO DE LAUDO MÉDICO ESPECIALIZADO E REGISTRO DE IMAGENS, EM DECORRÊNCIA DE MANDADO JUDICIAL. SECRETARIA MUNICIPAL DE SAÚDE -…",
+   "producto_en": "CONTRATAÇÃO DE EXAME DE ULTRASSONOGRAFIA TRANSFONTANELAR (USG-TF), COM EMISSÃO DE LAUDO MÉDICO ESPECIALIZADO E REGISTRO DE IMAGENS, EM DECORRÊNCIA DE MANDADO JUDICIAL. SECRETARIA MUNICIPAL DE SAÚDE -…",
+   "rubro": "imagenes",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-22",
+   "hasta": "2028-02-19",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-12-21",
+    "proveedor": "TOMOIMAGEM - MEDICINA DIAGNOSTICA LTDA - EPP",
+    "monto": 350,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "CONTRATAÇÃO DE EXAME DE ULTRASSONOGRAFIA TRANSFONTANELAR (USG-TF), COM EMISSÃO DE LAUDO MÉDICO ESPECIALIZADO E REGISTRO DE IMAGENS, EM DECORRÊNCIA DE MANDADO JUDICIAL. SECRETARIA MUNICIPAL DE SAÚDE -…",
+    "ref": "Dispensa (PNCP 75904524000106-1-000505/2026)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-12-21",
+     "proveedor": "TOMOIMAGEM - MEDICINA DIAGNOSTICA LTDA - EPP",
+     "monto": 350
+    }
+   ],
+   "url": "https://pncp.gov.br/app/editais/75904524000106/2026/505",
+   "adjudicacionId": "br-pncp-75904524000106-1-000505-2026-imagenes-tomoimagem-medicina-diagnostica-ltda-epp",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-br-pncp-92902154000197-1-000061-2026-imagenes-ass-hospitalar-manoel-francisco-guerreir",
+   "pais": "br",
+   "comprador": "MRS-PREFEITURA MUNICIPAL DE UNIAO DA SERRA",
+   "lugar": "União da Serra - RS",
+   "productoId": "imagenes",
+   "producto": "CONTRATAÇÃO DE INSTITUIÇÃO ESPECIALIZADA PARA REALIZAÇÃO DE EXAMES DE MAMOGRAFIA BILATERAL PARA MULHERES DO MUNICÍPIO DE UNIÃO DA SERRA/RS.",
+   "producto_en": "CONTRATAÇÃO DE INSTITUIÇÃO ESPECIALIZADA PARA REALIZAÇÃO DE EXAMES DE MAMOGRAFIA BILATERAL PARA MULHERES DO MUNICÍPIO DE UNIÃO DA SERRA/RS.",
+   "rubro": "imagenes",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-22",
+   "hasta": "2028-02-19",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-12-21",
+    "proveedor": "ASS.HOSPITALAR MANOEL FRANCISCO GUERREIRO",
+    "monto": 3500,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "CONTRATAÇÃO DE INSTITUIÇÃO ESPECIALIZADA PARA REALIZAÇÃO DE EXAMES DE MAMOGRAFIA BILATERAL PARA MULHERES DO MUNICÍPIO DE UNIÃO DA SERRA/RS.",
+    "ref": "Dispensa (PNCP 92902154000197-1-000061/2026)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-12-21",
+     "proveedor": "ASS.HOSPITALAR MANOEL FRANCISCO GUERREIRO",
+     "monto": 3500
+    }
+   ],
+   "url": "https://pncp.gov.br/app/editais/92902154000197/2026/61",
+   "adjudicacionId": "br-pncp-92902154000197-1-000061-2026-imagenes-ass-hospitalar-manoel-francisco-guerreir",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-br-pncp-06158455000116-1-000160-2026-imagenes-sos-medicaltec-ltda",
+   "pais": "br",
+   "comprador": "Secretaria Municipal de Saúde",
+   "lugar": "Imperatriz - MA",
+   "productoId": "imagenes",
+   "producto": "Contratação emergencial de empresa especializada para a locação de equipamentos de radiologia (Raio-X), incluindo instalação, disponibilização, manutenção preventiva e corretiva, assistência técnica…",
+   "producto_en": "Contratação emergencial de empresa especializada para a locação de equipamentos de radiologia (Raio-X), incluindo instalação, disponibilização, manutenção preventiva e corretiva, assistência técnica…",
+   "rubro": "imagenes",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-22",
+   "hasta": "2028-02-19",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-12-21",
+    "proveedor": "SOS MEDICALTEC LTDA",
+    "monto": 229440,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "Contratação emergencial de empresa especializada para a locação de equipamentos de radiologia (Raio-X), incluindo instalação, disponibilização, manutenção preventiva e corretiva, assistência técnica…",
+    "ref": "Dispensa (PNCP 06158455000116-1-000160/2026)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-12-21",
+     "proveedor": "SOS MEDICALTEC LTDA",
+     "monto": 229440
+    }
+   ],
+   "url": "https://pncp.gov.br/app/editais/06158455000116/2026/160",
+   "adjudicacionId": "br-pncp-06158455000116-1-000160-2026-imagenes-sos-medicaltec-ltda",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-br-pncp-46634473000141-1-000267-2026-imagenes-top-imagem-medicina-diagnostica-s-s-ltda",
+   "pais": "br",
+   "comprador": "MUNICÍPIO DE PILAR DO SUL",
+   "lugar": "Pilar do Sul - SP",
+   "productoId": "imagenes",
+   "producto": "Contratação de empresa especializada na realização de exames de mamografia complementares à rede de saúde municipal, em atendimento à Secretaria Municipal de Saúde e Bem-Estar",
+   "producto_en": "Contratação de empresa especializada na realização de exames de mamografia complementares à rede de saúde municipal, em atendimento à Secretaria Municipal de Saúde e Bem-Estar",
+   "rubro": "imagenes",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-22",
+   "hasta": "2028-02-19",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-12-21",
+    "proveedor": "TOP IMAGEM MEDICINA DIAGNOSTICA S/S LTDA - EPP",
+    "monto": 27000,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "Contratação de empresa especializada na realização de exames de mamografia complementares à rede de saúde municipal, em atendimento à Secretaria Municipal de Saúde e Bem-Estar",
+    "ref": "Dispensa (PNCP 46634473000141-1-000267/2026)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-12-21",
+     "proveedor": "TOP IMAGEM MEDICINA DIAGNOSTICA S/S LTDA - EPP",
+     "monto": 27000
+    }
+   ],
+   "url": "https://pncp.gov.br/app/editais/46634473000141/2026/267",
+   "adjudicacionId": "br-pncp-46634473000141-1-000267-2026-imagenes-top-imagem-medicina-diagnostica-s-s-ltda",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-br-pncp-24082016000159-1-000860-2026-cirugia-esquadro-suprimentos-de-papelaria-e-limp",
+   "pais": "br",
+   "comprador": "ESP-HOSP. CLIN FAC. MED. MARILIA - HC FAMEMA",
+   "lugar": "Marília - SP",
+   "productoId": "cirugia",
+   "producto": "Aquisição de GRAMPO PARA GRAMPEADOR",
+   "producto_en": "Aquisição de GRAMPO PARA GRAMPEADOR",
+   "rubro": "cirugia",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-23",
+   "hasta": "2028-02-20",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-12-22",
+    "proveedor": "ESQUADRO SUPRIMENTOS DE PAPELARIA E LIMPEZA LTDA.",
+    "monto": 3060,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "Aquisição de GRAMPO PARA GRAMPEADOR",
+    "ref": "Dispensa (PNCP 24082016000159-1-000860/2026)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-12-22",
+     "proveedor": "ESQUADRO SUPRIMENTOS DE PAPELARIA E LIMPEZA LTDA.",
+     "monto": 3060
+    }
+   ],
+   "url": "https://pncp.gov.br/app/editais/24082016000159/2026/860",
+   "adjudicacionId": "br-pncp-24082016000159-1-000860-2026-cirugia-esquadro-suprimentos-de-papelaria-e-limp",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-br-pncp-18241356000182-1-000120-2026-imagenes-mn-d-ribeira-o-ltda",
+   "pais": "br",
+   "comprador": "PREFEITURA MUNICIPAL DE PRATAPOLIS",
+   "lugar": "Pratápolis - MG",
+   "productoId": "imagenes",
+   "producto": "Contratação do Município de Pratápolis/MG, com fundamento na autorização da autoridade competente, torna pública a presente Dispensa de Licitação para contratação emergencial de empresa especializada…",
+   "producto_en": "Contratação do Município de Pratápolis/MG, com fundamento na autorização da autoridade competente, torna pública a presente Dispensa de Licitação para contratação emergencial de empresa especializada…",
+   "rubro": "imagenes",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-23",
+   "hasta": "2028-02-20",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-12-22",
+    "proveedor": "MN & D- RIBEIRÃO LTDA",
+    "monto": 4500,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "Contratação do Município de Pratápolis/MG, com fundamento na autorização da autoridade competente, torna pública a presente Dispensa de Licitação para contratação emergencial de empresa especializada…",
+    "ref": "Dispensa (PNCP 18241356000182-1-000120/2026)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-12-22",
+     "proveedor": "MN & D- RIBEIRÃO LTDA",
+     "monto": 4500
+    }
+   ],
+   "url": "https://pncp.gov.br/app/editais/18241356000182/2026/120",
+   "adjudicacionId": "br-pncp-18241356000182-1-000120-2026-imagenes-mn-d-ribeira-o-ltda",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-br-pncp-46374500000194-1-010489-2026-diabetes-farmacia-droga-sao-jose-ltda",
+   "pais": "br",
+   "comprador": "ESP-DEPTO.REG.SAUDE - DRS-XII REGISTRO",
+   "lugar": "Registro - SP",
+   "productoId": "diabetes",
+   "producto": "Aquisição de medicamentos - Demanda Judicial",
+   "producto_en": "Aquisição de medicamentos - Demanda Judicial",
+   "rubro": "diabetes",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-23",
+   "hasta": "2028-02-20",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-12-22",
+    "proveedor": "FARMACIA DROGA SAO JOSE LTDA",
+    "monto": 640,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "Aquisição de medicamentos - Demanda Judicial",
+    "ref": "Dispensa (PNCP 46374500000194-1-010489/2026)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-12-22",
+     "proveedor": "FARMACIA DROGA SAO JOSE LTDA",
+     "monto": 640
+    }
+   ],
+   "url": "https://pncp.gov.br/app/editais/46374500000194/2026/10489",
+   "adjudicacionId": "br-pncp-46374500000194-1-010489-2026-diabetes-farmacia-droga-sao-jose-ltda",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-br-pncp-08493371000164-1-000181-2026-cirugia-cirufarma-comercial-ltda",
+   "pais": "br",
+   "comprador": "ASSEMBLEIA LEGISLATIVA",
+   "lugar": "Natal - RN",
+   "productoId": "cirugia",
+   "producto": "Aquisição de medicamentos e materiais hospitalares.",
+   "producto_en": "Aquisição de medicamentos e materiais hospitalares.",
+   "rubro": "cirugia",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-23",
+   "hasta": "2028-02-20",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-12-22",
+    "proveedor": "Cirufarma Comercial Ltda",
+    "monto": 34.48,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "Aquisição de medicamentos e materiais hospitalares.",
+    "ref": "Dispensa (PNCP 08493371000164-1-000181/2026)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-12-22",
+     "proveedor": "Cirufarma Comercial Ltda",
+     "monto": 34.48
+    },
+    {
+     "fecha": "2026-12-22",
+     "proveedor": "ARTMED COMERCIAL LTDA",
+     "monto": 33.28
+    }
+   ],
+   "url": "https://pncp.gov.br/app/editais/08493371000164/2026/182",
+   "adjudicacionId": "br-pncp-08493371000164-1-000181-2026-cirugia-cirufarma-comercial-ltda",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-br-pncp-46634333000173-1-001318-2026-cirugia-thiago-leudanscas-33226662805",
+   "pais": "br",
+   "comprador": "SECRETARIA DE SAUDE",
+   "lugar": "São Miguel Arcanjo - SP",
+   "productoId": "cirugia",
+   "producto": "Aquisição de peças/acessórios para manutenção nos veículos N° E-23, 220, 204, 191, 266, E-22, 123 e 137 da frota municipal, ambos pertencentes a Secretaria de Saúde.",
+   "producto_en": "Aquisição de peças/acessórios para manutenção nos veículos N° E-23, 220, 204, 191, 266, E-22, 123 e 137 da frota municipal, ambos pertencentes a Secretaria de Saúde.",
+   "rubro": "cirugia",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-23",
+   "hasta": "2028-02-20",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-12-22",
+    "proveedor": "THIAGO LEUDANSCAS 33226662805",
+    "monto": 600,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "Aquisição de peças/acessórios para manutenção nos veículos N° E-23, 220, 204, 191, 266, E-22, 123 e 137 da frota municipal, ambos pertencentes a Secretaria de Saúde.",
+    "ref": "Dispensa (PNCP 46634333000173-1-001318/2026)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-12-22",
+     "proveedor": "THIAGO LEUDANSCAS 33226662805",
+     "monto": 600
+    }
+   ],
+   "url": "https://pncp.gov.br/app/editais/46634333000173/2026/1318",
+   "adjudicacionId": "br-pncp-46634333000173-1-001318-2026-cirugia-thiago-leudanscas-33226662805",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-br-pncp-19843929000100-1-001062-2026-cirugia-bioline-fios-cirurgicos-ltda",
+   "pais": "br",
+   "comprador": "GELC/DPGF/FHEMIG/ADC",
+   "lugar": "Belo Horizonte - MG",
+   "productoId": "cirugia",
+   "producto": "MATERIAIS HOSPITALARES - CURATIVOS",
+   "producto_en": "MATERIAIS HOSPITALARES - CURATIVOS",
+   "rubro": "cirugia",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-23",
+   "hasta": "2028-02-20",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-12-22",
+    "proveedor": "BIOLINE FIOS CIRURGICOS LTDA",
+    "monto": 2917.25,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "MATERIAIS HOSPITALARES - CURATIVOS",
+    "ref": "Inexigibilidade (PNCP 19843929000100-1-001062/2026)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-12-22",
+     "proveedor": "BIOLINE FIOS CIRURGICOS LTDA",
+     "monto": 2917.25
+    }
+   ],
+   "url": "https://pncp.gov.br/app/editais/19843929000100/2026/1062",
+   "adjudicacionId": "br-pncp-19843929000100-1-001062-2026-cirugia-bioline-fios-cirurgicos-ltda",
    "fuente": "Radar · adjudicaciones"
   }
  ]
