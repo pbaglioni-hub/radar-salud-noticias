@@ -1516,7 +1516,7 @@
    ],
    "fuente": {
     "nombre": "TED (Diario Oficial de la UE) – 886464-2026",
-    "url": "https://ted.europa.eu/es/notice/-/detail/886464-2026"
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=gqf%2BQTZs84lWhbmkna2nXQ%3D%3D"
    },
    "automatica": true,
    "trad": {
@@ -3819,6 +3819,108 @@
    }
   },
   {
+   "id": "es-placsp-21164287-cirugia",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cirugia",
+   "etapa": "nueva",
+   "fecha": "2026-12-10",
+   "ambito": "España",
+   "organismo": "Institut d'Assistència Sanitària (IAS)",
+   "titulo": "Cirugía general: Institut d'Assistència Sanitària (IAS) licita 2 renglones de cirugía general",
+   "resumen": "Institut d'Assistència Sanitària (IAS) publicó \"Subministrament de material fungible per cures : benes, gases, cel·lulosa, apòsits de fixació de vies venoses, esparadraps, immobilitzadors, embenats i altres materials complementaris, per a l'IAS\" (2 de 52 renglones son de cirugía general). Productos: cirugía general. Cierre de ofertas: 12/1/2027 14:00. Detectado automáticamente en PLACSP.",
+   "accion": "Proveedores de cirugía general: revisar los renglones y los anexos y ofertar antes del 12/1/2027.",
+   "licitaciones": [
+    {
+     "numero": "Lote 25 (PLACSP 21164287)",
+     "objeto": "Tira sutura cutània - 6 tires",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Tira sutura cutània - 6 tires"
+      }
+     },
+     "apertura": "2027-01-12",
+     "lugar": "PLACSP · cierre de ofertas"
+    },
+    {
+     "numero": "Lote 26 (PLACSP 21164287)",
+     "objeto": "Tira sutura cutània - 3 tires",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Tira sutura cutània - 3 tires"
+      }
+     },
+     "apertura": "2027-01-12",
+     "lugar": "PLACSP · cierre de ofertas"
+    }
+   ],
+   "renglones_total": 52,
+   "claves": [
+    "placsp:21164287",
+    "exp:es:CONTR/2026/000000175"
+   ],
+   "anexos": [],
+   "fuente": {
+    "nombre": "Plataforma de Contratación del Sector Público – expediente CONTR/2026/000000175",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/d37154e3-73c7-42db-8ff5-9a37ef15893e/300980169"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "General surgery: Institut d'Assistència Sanitària (IAS) tenders 2 general surgery items",
+     "resumen": "Institut d'Assistència Sanitària (IAS) published \"Subministrament de material fungible per cures : benes, gases, cel·lulosa, apòsits de fixació de vies venoses, esparadraps, immobilitzadors, embenats i altres materials complementaris, per a l'IAS\" (2 of 52 items are general surgery). Products: general surgery. Bid deadline: 12/1/2027 14:00. Detected automatically on PLACSP.",
+     "accion": "Suppliers of general surgery: review the items and attachments and bid before 12/1/2027."
+    }
+   }
+  },
+  {
+   "id": "es-placsp-21164287-diabetes",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "diabetes",
+   "etapa": "nueva",
+   "fecha": "2026-12-10",
+   "ambito": "España",
+   "organismo": "Institut d'Assistència Sanitària (IAS)",
+   "titulo": "Diabetes: Institut d'Assistència Sanitària (IAS) licita 1 renglón de diabetes",
+   "resumen": "Institut d'Assistència Sanitària (IAS) publicó \"Subministrament de material fungible per cures : benes, gases, cel·lulosa, apòsits de fixació de vies venoses, esparadraps, immobilitzadors, embenats i altres materials complementaris, per a l'IAS\" (1 de 52 renglones son de diabetes). Productos: diabetes. Cierre de ofertas: 12/1/2027 14:00. Detectado automáticamente en PLACSP.",
+   "accion": "Proveedores de diabetes: revisar los renglones y los anexos y ofertar antes del 12/1/2027.",
+   "licitaciones": [
+    {
+     "numero": "Lote 34 (PLACSP 21164287)",
+     "objeto": "Feltre descàrrega peu diabètic",
+     "rubro": "diabetes",
+     "trad": {
+      "en": {
+       "objeto": "Feltre descàrrega peu diabètic"
+      }
+     },
+     "apertura": "2027-01-12",
+     "lugar": "PLACSP · cierre de ofertas"
+    }
+   ],
+   "renglones_total": 52,
+   "claves": [
+    "placsp:21164287",
+    "exp:es:CONTR/2026/000000175"
+   ],
+   "anexos": [],
+   "fuente": {
+    "nombre": "Plataforma de Contratación del Sector Público – expediente CONTR/2026/000000175",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/d37154e3-73c7-42db-8ff5-9a37ef15893e/300980169"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Diabetes: Institut d'Assistència Sanitària (IAS) tenders 1 diabetes item",
+     "resumen": "Institut d'Assistència Sanitària (IAS) published \"Subministrament de material fungible per cures : benes, gases, cel·lulosa, apòsits de fixació de vies venoses, esparadraps, immobilitzadors, embenats i altres materials complementaris, per a l'IAS\" (1 of 52 items are diabetes). Products: diabetes. Bid deadline: 12/1/2027 14:00. Detected automatically on PLACSP.",
+     "accion": "Suppliers of diabetes: review the items and attachments and bid before 12/1/2027."
+    }
+   }
+  },
+  {
    "id": "es-aemps-ps-51-2026-consejo-ue-reglamento-productos-sanitarios-dic-2026",
    "nivel": "amarillo",
    "tipo": "otro",
@@ -5695,6 +5797,51 @@
      "titulo": "AEMPS: alert 2026-589 on Datascope (Getinge) Cardiosave Hybrid and Cardiosave Rescue intra-aortic balloon pumps",
      "resumen": "On 1/12/2026 AEMPS published vigilance alert 2026-589 on the Cardiosave Hybrid and Cardiosave Rescue intra-aortic balloon pumps made by Datascope Corp. (USA, Getinge group). The affected product codes and UDIs are listed in the company's field safety notice, attached together with AEMPS's information.",
      "accion": "Coronary units, cath labs, cardiac surgery and ICUs using Cardiosave pumps: check whether your units are listed in Datascope's notice and apply the stated measures. Distributors: contact the centres you supplied."
+    }
+   }
+  },
+  {
+   "id": "es-placsp-21038579-imagenes",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "imagenes",
+   "etapa": "nueva",
+   "fecha": "2026-12-01",
+   "ambito": "España",
+   "organismo": "Consorci Corporació Sanitària Parc Taulí de Sabadell",
+   "titulo": "Diagnóstico por imágenes: Consorci Corporació Sanitària Parc Taulí de Sabadell licita 1 renglón de diagnóstico por imágenes",
+   "resumen": "Consorci Corporació Sanitària Parc Taulí de Sabadell publicó \"material neuroradiología intervencionista\" (1 de 5 renglones son de diagnóstico por imágenes). Productos: diagnóstico por imágenes. Cierre de ofertas: 29/12/2026 13:00. Detectado automáticamente en PLACSP.",
+   "accion": "Proveedores de diagnóstico por imágenes: revisar los renglones y los anexos y ofertar antes del 29/12/2026.",
+   "licitaciones": [
+    {
+     "numero": "Lote 2 (PLACSP 21038579)",
+     "objeto": "Ne22-catéter diagnóstico para neuroradiologia",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "Ne22-catéter diagnóstico para neuroradiologia"
+      }
+     },
+     "apertura": "2026-12-29",
+     "lugar": "PLACSP · cierre de ofertas"
+    }
+   ],
+   "renglones_total": 5,
+   "claves": [
+    "placsp:21038579",
+    "exp:es:27SM0053P"
+   ],
+   "anexos": [],
+   "fuente": {
+    "nombre": "Plataforma de Contratación del Sector Público – expediente 27SM0053P",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/41748c7f-27ce-4613-a220-cd1d4ec631d2/300954122"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Diagnostic imaging: Consorci Corporació Sanitària Parc Taulí de Sabadell tenders 1 imaging item",
+     "resumen": "Consorci Corporació Sanitària Parc Taulí de Sabadell published \"material neuroradiología intervencionista\" (1 of 5 items are imaging). Products: diagnostic imaging. Bid deadline: 29/12/2026 13:00. Detected automatically on PLACSP.",
+     "accion": "Suppliers of diagnostic imaging: review the items and attachments and bid before 29/12/2026."
     }
    }
   },
