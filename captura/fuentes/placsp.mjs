@@ -128,7 +128,7 @@ async function leerFeed(store, { nombre, url, clave, dias, log, maxArchivos = 12
     if (!c.publicado) throw new Error(`${nombre}: archivo sin fecha (¿cambió el formato?)`);
     if (!hasta) {
       hasta = c.publicado;
-      if (!desde) desde = Date.parse(hasta) - dias * 86400000;
+      if (!desde) desde = Date.parse(hasta) - Math.max(dias, 25) * 86400000; // primera corrida
     }
     if (Date.parse(c.publicado) <= desde) {
       completo = true;
