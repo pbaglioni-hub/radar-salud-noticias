@@ -1381,6 +1381,42 @@
    "fuente": "Radar · adjudicaciones"
   },
   {
+   "id": "pred-auto-br-pncp-44763928000101-1-000532-2026-diabetes-drogal-farmaceutica-ltda",
+   "pais": "br",
+   "comprador": "Prefeitura Municipal de Mococa",
+   "lugar": "Mococa - SP",
+   "productoId": "diabetes",
+   "producto": "ACAO JUDICIAL - AQUISICAO DE MEDICAMENTO S",
+   "producto_en": "ACAO JUDICIAL - AQUISICAO DE MEDICAMENTO S",
+   "rubro": "diabetes",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-01",
+   "hasta": "2028-01-29",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-11-30",
+    "proveedor": "DROGAL FARMACEUTICA LTDA",
+    "monto": 3220.09,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "ACAO JUDICIAL - AQUISICAO DE MEDICAMENTO S",
+    "ref": "Dispensa (PNCP 44763928000101-1-000532/2026)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-11-30",
+     "proveedor": "DROGAL FARMACEUTICA LTDA",
+     "monto": 3220.09
+    }
+   ],
+   "url": "https://pncp.gov.br/app/editais/44763928000101/2026/532",
+   "adjudicacionId": "br-pncp-44763928000101-1-000532-2026-diabetes-drogal-farmaceutica-ltda",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
    "id": "pred-auto-br-pncp-18602045000100-1-000110-2026-cirugia-cirurgica-uniao-ltda",
    "pais": "br",
    "comprador": "SECRETARIA MUNICIPAL DE EDUCAÇÃO",
@@ -2323,6 +2359,11 @@
      "fecha": "2026-12-15",
      "proveedor": "V. BARBOSA DROGARIA",
      "monto": 540
+    },
+    {
+     "fecha": "2026-12-15",
+     "proveedor": "HELOISE DE ANDRADE - ME",
+     "monto": 419.7
     }
    ],
    "url": "https://pncp.gov.br/app/editais/46223699000150/2026/4931",
@@ -3846,6 +3887,47 @@
    "fuente": "Radar · adjudicaciones"
   },
   {
+   "id": "pred-auto-br-pncp-46223699000150-1-004909-2026-diabetes-ribeiro-pegorer-drogaria-ltda",
+   "pais": "br",
+   "comprador": "PREF MUN DA ESTANCIA TURISTICA DE PIRAJU",
+   "lugar": "Piraju - SP",
+   "productoId": "diabetes",
+   "producto": "MEDICAMENTOS PARA ATENDER PACIENTES ASSISTIDOS PELO SERVICO SOCIAL DESAU",
+   "producto_en": "MEDICAMENTOS PARA ATENDER PACIENTES ASSISTIDOS PELO SERVICO SOCIAL DESAU",
+   "rubro": "diabetes",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-19",
+   "hasta": "2028-02-16",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-12-18",
+    "proveedor": "RIBEIRO PEGORER DROGARIA LTDA",
+    "monto": 540,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "MEDICAMENTOS PARA ATENDER PACIENTES ASSISTIDOS PELO SERVICO SOCIAL DESAU",
+    "ref": "Dispensa (PNCP 46223699000150-1-004909/2026)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-12-18",
+     "proveedor": "RIBEIRO PEGORER DROGARIA LTDA",
+     "monto": 540
+    },
+    {
+     "fecha": "2026-12-18",
+     "proveedor": "RIBEIRO PEGORER DROGARIA LTDA",
+     "monto": 270
+    }
+   ],
+   "url": "https://pncp.gov.br/app/editais/46223699000150/2026/4909",
+   "adjudicacionId": "br-pncp-46223699000150-1-004909-2026-diabetes-ribeiro-pegorer-drogaria-ltda",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
    "id": "pred-auto-br-pncp-14156774000110-1-000017-2026-cirugia-associac-ao-de-caridade-sao-vicente-de-p",
    "pais": "br",
    "comprador": "FUNDO MUNICIPAL DE SAÚDE DE SANTA TEREZINHA",
@@ -4316,6 +4398,78 @@
    ],
    "url": "https://pncp.gov.br/app/editais/19843929000100/2026/1062",
    "adjudicacionId": "br-pncp-19843929000100-1-001062-2026-cirugia-bioline-fios-cirurgicos-ltda",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-br-pncp-46523270000188-1-000676-2026-diabetes-gemeli-medical-ltda",
+   "pais": "br",
+   "comprador": "PREFEITURA MUNICIPAL DE MOGI DAS CRUZES - SP",
+   "lugar": "Mogi das Cruzes - SP",
+   "productoId": "diabetes",
+   "producto": "AQUISIÇÃO DE BROMAZEPAM 6 MG e SENSOR FREESTYLE LIBRE® 2 PLUS",
+   "producto_en": "AQUISIÇÃO DE BROMAZEPAM 6 MG e SENSOR FREESTYLE LIBRE® 2 PLUS",
+   "rubro": "diabetes",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-23",
+   "hasta": "2028-02-20",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-12-22",
+    "proveedor": "GEMELI MEDICAL LTDA",
+    "monto": 4380,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "AQUISIÇÃO DE BROMAZEPAM 6 MG e SENSOR FREESTYLE LIBRE® 2 PLUS",
+    "ref": "Dispensa (PNCP 46523270000188-1-000676/2026)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-12-22",
+     "proveedor": "GEMELI MEDICAL LTDA",
+     "monto": 4380
+    }
+   ],
+   "url": "https://pncp.gov.br/app/editais/46523270000188/2026/676",
+   "adjudicacionId": "br-pncp-46523270000188-1-000676-2026-diabetes-gemeli-medical-ltda",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-br-pncp-24672727000183-1-000041-2026-diabetes-domenech-lucena-e-cia-ltda",
+   "pais": "br",
+   "comprador": "CÂMARA MUNICIPAL PRIMAVERA DO LESTE - MT ",
+   "lugar": "Primavera do Leste - MT",
+   "productoId": "diabetes",
+   "producto": "[LICITANET] - REGISTRO DE PREÇOS para futura e eventual contratação de serviços  de Saúde e Segurança do Trabalho (SST)",
+   "producto_en": "[LICITANET] - REGISTRO DE PREÇOS para futura e eventual contratação de serviços  de Saúde e Segurança do Trabalho (SST)",
+   "rubro": "diabetes",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-24",
+   "hasta": "2028-02-21",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-12-23",
+    "proveedor": "DOMENECH LUCENA E CIA LTDA",
+    "monto": 60,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "[LICITANET] - REGISTRO DE PREÇOS para futura e eventual contratação de serviços  de Saúde e Segurança do Trabalho (SST)",
+    "ref": "Dispensa (PNCP 24672727000183-1-000041/2026)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "proveedor": "DOMENECH LUCENA E CIA LTDA",
+     "monto": 60
+    }
+   ],
+   "url": "https://pncp.gov.br/app/editais/24672727000183/2026/41",
+   "adjudicacionId": "br-pncp-24672727000183-1-000041-2026-diabetes-domenech-lucena-e-cia-ltda",
    "fuente": "Radar · adjudicaciones"
   }
  ]

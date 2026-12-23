@@ -1,21 +1,24 @@
 {
  "ultimaCorrida": {
-  "fecha": "2026-12-23T14:03:41.749Z",
+  "fecha": "2026-12-23T14:10:36.270Z",
   "dias": 2,
-  "segundos": 1115,
-  "cambios": 439,
-  "errores": []
+  "segundos": 6859,
+  "cambios": 213,
+  "errores": [
+   "España: PLACSP: lectura incompleta (70 de 81 archivos fallaron)",
+   "España autonomías: PLACSP autonomías: lectura incompleta (17 de 28 archivos fallaron)"
+  ]
  },
  "placsp": {
-  "hasta": "2026-12-22T21:10:33.936+01:00",
+  "hasta": null,
   "atrasoDias": 0,
   "archivos": 81,
-  "completo": true
+  "completo": false
  },
  "placspAutonomias": {
-  "hasta": "2026-12-23T03:00:39.323+01:00",
+  "hasta": null,
   "atrasoDias": 0,
   "archivos": 28,
-  "completo": true
+  "completo": false
  }
 }

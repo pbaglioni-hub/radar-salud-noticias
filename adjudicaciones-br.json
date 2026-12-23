@@ -2,6 +2,43 @@
  "actualizado": "2026-12-23",
  "adjudicaciones": [
   {
+   "id": "br-pncp-24672727000183-1-000041-2026-diabetes-domenech-lucena-e-cia-ltda",
+   "fecha": "2026-12-23",
+   "ambito": "Primavera do Leste - MT",
+   "organismo": "CÂMARA MUNICIPAL PRIMAVERA DO LESTE - MT ",
+   "procedimiento": "Dispensa (PNCP 24672727000183-1-000041/2026)",
+   "objeto": "[LICITANET] - REGISTRO DE PREÇOS para futura e eventual contratação de serviços  de Saúde e Segurança do Trabalho (SST)",
+   "rubro": "diabetes",
+   "proveedor": "DOMENECH LUCENA E CIA LTDA",
+   "monto": 60,
+   "moneda": "BRL",
+   "detalle": "Item 8338025: 5 x R$ 12,00 = R$ 60,00 (EXAME DE GLICEMIA)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "EXAME DE GLICEMIA",
+     "precio": 12,
+     "cantidad": 5,
+     "trad": {
+      "en": {
+       "item": "EXAME DE GLICEMIA"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/24672727000183/2026/41"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "[LICITANET] - REGISTRO DE PREÇOS para futura e eventual contratação de serviços  de Saúde e Segurança do Trabalho (SST)",
+     "detalle": "Item 8338025: 5 x R$ 12,00 = R$ 60,00 (EXAME DE GLICEMIA)"
+    }
+   }
+  },
+  {
    "id": "br-pncp-11409678000149-1-000029-2026-diabetes-jc-medicamentos",
    "fecha": "2026-12-22",
    "ambito": "Pirenópolis - GO",
@@ -304,6 +341,43 @@
     "en": {
      "objeto": "MATERIAIS HOSPITALARES - CURATIVOS",
      "detalle": "Item 19: 20 x R$ 81,10 = R$ 1.622,00 (TELA PARA CIRURGIA DE HERNIA - MATERIA PRIMA: POLIPROPILENO; TIPO: MALEÁVEL, CO…); Item 54: 15 x R$ 86,35 = R$ 1.295,25 (TELA PARA POS CIRURGIA ABDOMINAL - MATERIA PRIMA: POLIPROPILENO; TIPO: INORGÂNI…)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-46523270000188-1-000676-2026-diabetes-gemeli-medical-ltda",
+   "fecha": "2026-12-22",
+   "ambito": "Mogi das Cruzes - SP",
+   "organismo": "PREFEITURA MUNICIPAL DE MOGI DAS CRUZES - SP",
+   "procedimiento": "Dispensa (PNCP 46523270000188-1-000676/2026)",
+   "objeto": "AQUISIÇÃO DE BROMAZEPAM 6 MG e SENSOR FREESTYLE LIBRE® 2 PLUS",
+   "rubro": "diabetes",
+   "proveedor": "GEMELI MEDICAL LTDA",
+   "monto": 4380,
+   "moneda": "BRL",
+   "detalle": "Item 2: 12 x R$ 365,00 = R$ 4.380,00 (SENSOR FREESTYLE LIBRE® 2 PLUS - ABBOTT (ORDEM JUDICIAL))",
+   "vence": null,
+   "precios": [
+    {
+     "item": "SENSOR FREESTYLE LIBRE® 2 PLUS - ABBOTT (ORDEM JUDICIAL)",
+     "precio": 365,
+     "cantidad": 12,
+     "trad": {
+      "en": {
+       "item": "SENSOR FREESTYLE LIBRE® 2 PLUS - ABBOTT (ORDEM JUDICIAL)"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/46523270000188/2026/676"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "AQUISIÇÃO DE BROMAZEPAM 6 MG e SENSOR FREESTYLE LIBRE® 2 PLUS",
+     "detalle": "Item 2: 12 x R$ 365,00 = R$ 4.380,00 (SENSOR FREESTYLE LIBRE® 2 PLUS - ABBOTT (ORDEM JUDICIAL))"
     }
    }
   },
@@ -1411,6 +1485,80 @@
     "en": {
      "objeto": "REVISÃO PREVENTIVA DE 30.000 KM DO MICRO-ÔNIBUSMARCOPOLO/VOLARE V8L ON, CHASSI 93PB43A10TS506893, PLACA UGP1C77 DA DIRETORIA MUNICIPAL DE SAÚDE DE SARAPUÍ, COM FORNECIMENTO DE PEÇAS E INSUMOS, MÃO DE…",
      "detalle": "Item 19: 1 x R$ 3.840,00 = R$ 3.840,00 (FAZER REVISAO DE 30 MIL\r\n2 3904 REVISAR CUBOS (4 RODAS) 240,000 1.280,00\r\n4 390…)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-46223699000150-1-004909-2026-diabetes-ribeiro-pegorer-drogaria-ltda",
+   "fecha": "2026-12-18",
+   "ambito": "Piraju - SP",
+   "organismo": "PREF MUN DA ESTANCIA TURISTICA DE PIRAJU",
+   "procedimiento": "Dispensa (PNCP 46223699000150-1-004909/2026)",
+   "objeto": "MEDICAMENTOS PARA ATENDER PACIENTES ASSISTIDOS PELO SERVICO SOCIAL DESAU",
+   "rubro": "diabetes",
+   "proveedor": "RIBEIRO PEGORER DROGARIA LTDA",
+   "monto": 540,
+   "moneda": "BRL",
+   "detalle": "Item 8: 6 x R$ 90,00 = R$ 540,00 (LINAGLIPTINA 5MG)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "LINAGLIPTINA 5MG",
+     "precio": 90,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "LINAGLIPTINA 5MG"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/46223699000150/2026/4909"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "MEDICAMENTOS PARA ATENDER PACIENTES ASSISTIDOS PELO SERVICO SOCIAL DESAU",
+     "detalle": "Item 8: 6 x R$ 90,00 = R$ 540,00 (LINAGLIPTINA 5MG)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-46223699000150-1-004912-2026-diabetes-ribeiro-pegorer-drogaria-ltda",
+   "fecha": "2026-12-18",
+   "ambito": "Piraju - SP",
+   "organismo": "PREF MUN DA ESTANCIA TURISTICA DE PIRAJU",
+   "procedimiento": "Dispensa (PNCP 46223699000150-1-004912/2026)",
+   "objeto": "MEDICAMENTOS PARA ATENDER PACIENTES ASSISTIDOS PELO SERVICO SOCIAL",
+   "rubro": "diabetes",
+   "proveedor": "RIBEIRO PEGORER DROGARIA LTDA",
+   "monto": 270,
+   "moneda": "BRL",
+   "detalle": "Item 2: 3 x R$ 90,00 = R$ 270,00 (LINAGLIPTINA 5MG CX C/30 CP)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "LINAGLIPTINA 5MG CX C/30 CP",
+     "precio": 90,
+     "cantidad": 3,
+     "trad": {
+      "en": {
+       "item": "LINAGLIPTINA 5MG CX C/30 CP"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/46223699000150/2026/4912"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "MEDICAMENTOS PARA ATENDER PACIENTES ASSISTIDOS PELO SERVICO SOCIAL",
+     "detalle": "Item 2: 3 x R$ 90,00 = R$ 270,00 (LINAGLIPTINA 5MG CX C/30 CP)"
     }
    }
   },
@@ -3061,6 +3209,43 @@
     "en": {
      "objeto": "AQUISICAO DE  INSUMOS DE GLICEMIA DESTINADOS AO CUMPRIMENTO DE DETERMINACOES JUDICIAIS",
      "detalle": "Item 2: 2 x R$ 240,00 = R$ 480,00 (RESERVATORIO BOMBA DE INSULINA  - MMT 332A); Item 3: 2 x R$ 1.435,00 = R$ 2.870,00 (CATETER BOMBA DE INSULINA - MMT 397A)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-46223699000150-1-004930-2026-diabetes-heloise-de-andrade-me",
+   "fecha": "2026-12-15",
+   "ambito": "Piraju - SP",
+   "organismo": "PREF MUN DA ESTANCIA TURISTICA DE PIRAJU",
+   "procedimiento": "Dispensa (PNCP 46223699000150-1-004930/2026)",
+   "objeto": "AQUISICAO DE MEDICAMENTOS, EQUIPAMENTOS, INSUMOS E EXAMES PARA ATENDIMENTO DE PACIENTES CADASTRADOS NO SERVICO SOCIAL DESAU.",
+   "rubro": "diabetes",
+   "proveedor": "HELOISE DE ANDRADE - ME",
+   "monto": 419.7,
+   "moneda": "BRL",
+   "detalle": "Item 3: 3 x R$ 139,90 = R$ 419,70 (SITAGLIPTINA + METIFORMINA 50/1000 MG CAIXA COM 30CP - PARA 3 MESES)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "SITAGLIPTINA + METIFORMINA 50/1000 MG CAIXA COM 30CP - PARA 3 MESES",
+     "precio": 139.9,
+     "cantidad": 3,
+     "trad": {
+      "en": {
+       "item": "SITAGLIPTINA + METIFORMINA 50/1000 MG CAIXA COM 30CP - PARA 3 MESES"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/46223699000150/2026/4930"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "AQUISICAO DE MEDICAMENTOS, EQUIPAMENTOS, INSUMOS E EXAMES PARA ATENDIMENTO DE PACIENTES CADASTRADOS NO SERVICO SOCIAL DESAU.",
+     "detalle": "Item 3: 3 x R$ 139,90 = R$ 419,70 (SITAGLIPTINA + METIFORMINA 50/1000 MG CAIXA COM 30CP - PARA 3 MESES)"
     }
    }
   },
@@ -5080,6 +5265,43 @@
     "en": {
      "objeto": "REGISTRO DE PREÇOS PARA FORNECIMENTO PARCELADO E PROGRAMADO DE INSUMOS HOSPITALARES EM GERAL, PARA REPOSIÇÃO DE ESTOQUES DO ALMOXARIFADO DA SAÚDE - DEPARTAMENTO DE SAÚDE, PELO PERÍODO DE 12 (DOZE) ME…",
      "detalle": "Item 111: 720 x R$ 2,20 = R$ 1.584,00 (FIO DE SUTURA MONONYLON N° 5)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-44763928000101-1-000532-2026-diabetes-drogal-farmaceutica-ltda",
+   "fecha": "2026-11-30",
+   "ambito": "Mococa - SP",
+   "organismo": "Prefeitura Municipal de Mococa",
+   "procedimiento": "Dispensa (PNCP 44763928000101-1-000532/2026)",
+   "objeto": "ACAO JUDICIAL - AQUISICAO DE MEDICAMENTO S",
+   "rubro": "diabetes",
+   "proveedor": "DROGAL FARMACEUTICA LTDA",
+   "monto": 3220.09,
+   "moneda": "BRL",
+   "detalle": "Item 1: 360 x R$ 8,94 = R$ 3.220,09 (LINAGLIPTINA 5 MG - REF. TRAYENTA 1345 LINAGLIPTINA 5 MG  - REF. TRAYENTA)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "LINAGLIPTINA 5 MG - REF. TRAYENTA 1345 LINAGLIPTINA 5 MG  - REF. TRAYENTA",
+     "precio": 8.94,
+     "cantidad": 360,
+     "trad": {
+      "en": {
+       "item": "LINAGLIPTINA 5 MG - REF. TRAYENTA 1345 LINAGLIPTINA 5 MG  - REF. TRAYENTA"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/44763928000101/2026/532"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "ACAO JUDICIAL - AQUISICAO DE MEDICAMENTO S",
+     "detalle": "Item 1: 360 x R$ 8,94 = R$ 3.220,09 (LINAGLIPTINA 5 MG - REF. TRAYENTA 1345 LINAGLIPTINA 5 MG  - REF. TRAYENTA)"
     }
    }
   },
@@ -7215,6 +7437,201 @@
     "en": {
      "objeto": "2026-PBWXC - Processo proveniente do EDITAL DE CREDENCIAMENTO SRSV/NRA - TRS Nº 002/2025, Edocs 2025-G5V6P, para solicitação de empenho e celebração do contrato com a Empresa INSTITUTO CAPIXABA DE GE…",
      "detalle": "Item 8: 216 x R$ 9,50 = R$ 2.052,00 (Radiologia geral Radiologia geral)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-14073463000198-1-000015-2024-diabetes-elitemed-dist-ltda",
+   "fecha": "2025-02-17",
+   "ambito": "Bom Jesus do Norte - ES",
+   "organismo": "FUNDO MUNICIPAL DE SAÚDE DE BOM JESUS DO NORTE - ES",
+   "procedimiento": "Pregão - Eletrônico (PNCP 14073463000198-1-000015/2024)",
+   "objeto": "REGISTRO DE PREÇOS PARA FUTUIRA  EVENTUAL AQUISIÇÃO DE MEDICAMENTOS DA FARMÁCIA BÁSICA - REMUME A PEDIDO DO FUNDO MUNICIPAL DE SAÚDE.",
+   "rubro": "diabetes",
+   "proveedor": "ELITEMED DIST. LTDA",
+   "monto": 19030,
+   "moneda": "BRL",
+   "detalle": "Item 73: 100 x R$ 62,30 = R$ 6.230,00 (INSULINA NPH SUSP. INJ. 100UI/ML Susp. Inj. 100UI/ml frs c/ 10 mls); Item 142: 10000 x R$ 1,28 = R$ 12.800,00 (FOSFATO DE SITAGLIPTINA COMPRIMIDOS 50MG Comprimidos 50mg)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "INSULINA NPH SUSP. INJ. 100UI/ML Susp. Inj. 100UI/ml frs c/ 10 mls",
+     "precio": 62.3,
+     "cantidad": 100,
+     "trad": {
+      "en": {
+       "item": "INSULINA NPH SUSP. INJ. 100UI/ML Susp. Inj. 100UI/ml frs c/ 10 mls"
+      }
+     }
+    },
+    {
+     "item": "FOSFATO DE SITAGLIPTINA COMPRIMIDOS 50MG Comprimidos 50mg",
+     "precio": 1.28,
+     "cantidad": 10000,
+     "trad": {
+      "en": {
+       "item": "FOSFATO DE SITAGLIPTINA COMPRIMIDOS 50MG Comprimidos 50mg"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/14073463000198/2024/15"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "REGISTRO DE PREÇOS PARA FUTUIRA  EVENTUAL AQUISIÇÃO DE MEDICAMENTOS DA FARMÁCIA BÁSICA - REMUME A PEDIDO DO FUNDO MUNICIPAL DE SAÚDE.",
+     "detalle": "Item 73: 100 x R$ 62,30 = R$ 6.230,00 (INSULINA NPH SUSP. INJ. 100UI/ML Susp. Inj. 100UI/ml frs c/ 10 mls); Item 142: 10000 x R$ 1,28 = R$ 12.800,00 (FOSFATO DE SITAGLIPTINA COMPRIMIDOS 50MG Comprimidos 50mg)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-14073463000198-1-000015-2024-diabetes-centermedi-comercio-de-produtos-hospital",
+   "fecha": "2025-02-17",
+   "ambito": "Bom Jesus do Norte - ES",
+   "organismo": "FUNDO MUNICIPAL DE SAÚDE DE BOM JESUS DO NORTE - ES",
+   "procedimiento": "Pregão - Eletrônico (PNCP 14073463000198-1-000015/2024)",
+   "objeto": "REGISTRO DE PREÇOS PARA FUTUIRA  EVENTUAL AQUISIÇÃO DE MEDICAMENTOS DA FARMÁCIA BÁSICA - REMUME A PEDIDO DO FUNDO MUNICIPAL DE SAÚDE.",
+   "rubro": "diabetes",
+   "proveedor": "CENTERMEDI COMERCIO DE PRODUTOS HOSPITALARES LTDA",
+   "monto": 2220,
+   "moneda": "BRL",
+   "detalle": "Item 143: 30000 x R$ 0,07 = R$ 2.220,00 (GLIMEPIRIDA COMPRIMIDOS 2MG Comprimidos 2mg)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "GLIMEPIRIDA COMPRIMIDOS 2MG Comprimidos 2mg",
+     "precio": 0.074,
+     "cantidad": 30000,
+     "trad": {
+      "en": {
+       "item": "GLIMEPIRIDA COMPRIMIDOS 2MG Comprimidos 2mg"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/14073463000198/2024/15"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "REGISTRO DE PREÇOS PARA FUTUIRA  EVENTUAL AQUISIÇÃO DE MEDICAMENTOS DA FARMÁCIA BÁSICA - REMUME A PEDIDO DO FUNDO MUNICIPAL DE SAÚDE.",
+     "detalle": "Item 143: 30000 x R$ 0,07 = R$ 2.220,00 (GLIMEPIRIDA COMPRIMIDOS 2MG Comprimidos 2mg)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-14073463000198-1-000015-2024-diabetes-inovamed-hospitalar-ltda",
+   "fecha": "2025-02-11",
+   "ambito": "Bom Jesus do Norte - ES",
+   "organismo": "FUNDO MUNICIPAL DE SAÚDE DE BOM JESUS DO NORTE - ES",
+   "procedimiento": "Pregão - Eletrônico (PNCP 14073463000198-1-000015/2024)",
+   "objeto": "REGISTRO DE PREÇOS PARA FUTUIRA  EVENTUAL AQUISIÇÃO DE MEDICAMENTOS DA FARMÁCIA BÁSICA - REMUME A PEDIDO DO FUNDO MUNICIPAL DE SAÚDE.",
+   "rubro": "diabetes",
+   "proveedor": "INOVAMED HOSPITALAR LTDA",
+   "monto": 645,
+   "moneda": "BRL",
+   "detalle": "Item 40: 5000 x R$ 0,13 = R$ 645,00 (CLORIDRATO DE METFORMINA COMPRIMIDOS 850MG Comprimidos 850mg)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "CLORIDRATO DE METFORMINA COMPRIMIDOS 850MG Comprimidos 850mg",
+     "precio": 0.129,
+     "cantidad": 5000,
+     "trad": {
+      "en": {
+       "item": "CLORIDRATO DE METFORMINA COMPRIMIDOS 850MG Comprimidos 850mg"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/14073463000198/2024/15"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "REGISTRO DE PREÇOS PARA FUTUIRA  EVENTUAL AQUISIÇÃO DE MEDICAMENTOS DA FARMÁCIA BÁSICA - REMUME A PEDIDO DO FUNDO MUNICIPAL DE SAÚDE.",
+     "detalle": "Item 40: 5000 x R$ 0,13 = R$ 645,00 (CLORIDRATO DE METFORMINA COMPRIMIDOS 850MG Comprimidos 850mg)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-14073463000198-1-000015-2024-diabetes-top-norte-comercio-de-material-medico-ho",
+   "fecha": "2025-02-11",
+   "ambito": "Bom Jesus do Norte - ES",
+   "organismo": "FUNDO MUNICIPAL DE SAÚDE DE BOM JESUS DO NORTE - ES",
+   "procedimiento": "Pregão - Eletrônico (PNCP 14073463000198-1-000015/2024)",
+   "objeto": "REGISTRO DE PREÇOS PARA FUTUIRA  EVENTUAL AQUISIÇÃO DE MEDICAMENTOS DA FARMÁCIA BÁSICA - REMUME A PEDIDO DO FUNDO MUNICIPAL DE SAÚDE.",
+   "rubro": "diabetes",
+   "proveedor": "TOP NORTE COMERCIO DE MATERIAL MEDICO HOSPITALAR LTDA",
+   "monto": 165,
+   "moneda": "BRL",
+   "detalle": "Item 64: 5000 x R$ 0,03 = R$ 165,00 (GLIBENCLAMIDA COMPRIMIDOS 5MG Comprimidos 5mg)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "GLIBENCLAMIDA COMPRIMIDOS 5MG Comprimidos 5mg",
+     "precio": 0.033,
+     "cantidad": 5000,
+     "trad": {
+      "en": {
+       "item": "GLIBENCLAMIDA COMPRIMIDOS 5MG Comprimidos 5mg"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/14073463000198/2024/15"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "REGISTRO DE PREÇOS PARA FUTUIRA  EVENTUAL AQUISIÇÃO DE MEDICAMENTOS DA FARMÁCIA BÁSICA - REMUME A PEDIDO DO FUNDO MUNICIPAL DE SAÚDE.",
+     "detalle": "Item 64: 5000 x R$ 0,03 = R$ 165,00 (GLIBENCLAMIDA COMPRIMIDOS 5MG Comprimidos 5mg)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-14073463000198-1-000015-2024-diabetes-aca-cia-come-rcio-de-medicamentos-ltda",
+   "fecha": "2025-02-11",
+   "ambito": "Bom Jesus do Norte - ES",
+   "organismo": "FUNDO MUNICIPAL DE SAÚDE DE BOM JESUS DO NORTE - ES",
+   "procedimiento": "Pregão - Eletrônico (PNCP 14073463000198-1-000015/2024)",
+   "objeto": "REGISTRO DE PREÇOS PARA FUTUIRA  EVENTUAL AQUISIÇÃO DE MEDICAMENTOS DA FARMÁCIA BÁSICA - REMUME A PEDIDO DO FUNDO MUNICIPAL DE SAÚDE.",
+   "rubro": "diabetes",
+   "proveedor": "ACÁCIA COMÉRCIO DE MEDICAMENTOS LTDA",
+   "monto": 4500,
+   "moneda": "BRL",
+   "detalle": "Item 65: 50000 x R$ 0,09 = R$ 4.500,00 (GLICLAZIDA MR COMPRIMIDOS 30MG Comprimidos 30mg)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "GLICLAZIDA MR COMPRIMIDOS 30MG Comprimidos 30mg",
+     "precio": 0.09,
+     "cantidad": 50000,
+     "trad": {
+      "en": {
+       "item": "GLICLAZIDA MR COMPRIMIDOS 30MG Comprimidos 30mg"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/14073463000198/2024/15"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "REGISTRO DE PREÇOS PARA FUTUIRA  EVENTUAL AQUISIÇÃO DE MEDICAMENTOS DA FARMÁCIA BÁSICA - REMUME A PEDIDO DO FUNDO MUNICIPAL DE SAÚDE.",
+     "detalle": "Item 65: 50000 x R$ 0,09 = R$ 4.500,00 (GLICLAZIDA MR COMPRIMIDOS 30MG Comprimidos 30mg)"
     }
    }
   }
