@@ -1,26 +1,327 @@
 {
- "actualizado": "2026-12-22",
+ "actualizado": "2026-12-23",
  "noticias": [
   {
-   "id": "ar-santacruz-puerto-santa-cruz-equipos-imagen-2026",
-   "nivel": "verde",
-   "tipo": "otro",
-   "rubro": "imagenes",
-   "fecha": "2026-12-15",
-   "ambito": "Santa Cruz",
-   "organismo": "Ministerio de Salud y Ambiente de Santa Cruz",
-   "titulo": "Santa Cruz licita equipos de diagnóstico por imágenes para el hospital de Puerto Santa Cruz: adjudicación prevista en enero",
-   "resumen": "Licitación con presupuesto oficial de $866 millones por un equipo de rayos digital fijo, uno portátil, un ecógrafo, un panorámico dental y un mamógrafo. La apertura de sobres se fijó para el 18 de diciembre de 2026 (ya no admite ofertas) y el Gobierno espera anunciar la compra en enero.",
-   "accion": "Seguir la adjudicación en enero; sirve como referencia de presupuesto para equipos similares.",
+   "id": "ar-pami-ugl-sensores-glucosa-dic-2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "diabetes",
+   "etapa": "nueva",
+   "fecha": "2026-12-23",
+   "ambito": "Buenos Aires y Santa Fe",
+   "organismo": "PAMI – UGL Azul, Rosario, Junín y Mar del Plata",
+   "titulo": "Diabetes: PAMI abre 10 compulsas de sensores de glucosa el 28 y 29 de diciembre",
+   "resumen": "Cuatro delegaciones de PAMI tienen en curso 10 compulsas abreviadas de sensores de glucosa: cinco de Azul y dos de Rosario abren el 28/12, y dos de Junín y una de Mar del Plata abren el 29/12. Casi todas piden FreeStyle Libre 2 Plus; una de Junín suma cánulas y reservorios Accu-Chek Solo. Son compras para afiliados, de poca cantidad.",
+   "accion": "Proveedores de sensores de glucosa: buscar cada número en el buscador de compras de las UGL de PAMI, bajar el pliego y cotizar antes de la apertura.",
    "fuente": {
-    "nombre": "Examedia",
-    "url": "https://www.examedia.com.ar/portada/post/88432880"
+    "nombre": "PAMI – Prestadores (Buscador de compras de las UGL)",
+    "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2"
    },
+   "licitaciones": [
+    {
+     "numero": "CA 1026/26 (UGL XXX Azul)",
+     "objeto": "Sensor de glucosa FreeStyle Libre 2 Plus",
+     "rubro": "diabetes",
+     "trad": {
+      "en": {
+       "objeto": "FreeStyle Libre 2 Plus glucose sensor"
+      }
+     },
+     "apertura": "2026-12-28",
+     "hora": "10:00",
+     "lugar": "PAMI UGL XXX Azul"
+    },
+    {
+     "numero": "CA 1028/26 (UGL XXX Azul)",
+     "objeto": "Sensor de glucosa FreeStyle Libre 2 Plus (EX-2026-112625099)",
+     "rubro": "diabetes",
+     "trad": {
+      "en": {
+       "objeto": "FreeStyle Libre 2 Plus glucose sensor (EX-2026-112625099)"
+      }
+     },
+     "apertura": "2026-12-28",
+     "hora": "10:30",
+     "lugar": "PAMI UGL XXX Azul"
+    },
+    {
+     "numero": "CA 1028/26 (UGL XXX Azul)",
+     "objeto": "Sensor de glucosa FreeStyle Libre 2 Plus (EX-2026-116568588)",
+     "rubro": "diabetes",
+     "trad": {
+      "en": {
+       "objeto": "FreeStyle Libre 2 Plus glucose sensor (EX-2026-116568588)"
+      }
+     },
+     "apertura": "2026-12-28",
+     "hora": "11:00",
+     "lugar": "PAMI UGL XXX Azul"
+    },
+    {
+     "numero": "CA 1029/26 (UGL XXX Azul)",
+     "objeto": "Sensor de glucosa FreeStyle Libre 2 Plus",
+     "rubro": "diabetes",
+     "trad": {
+      "en": {
+       "objeto": "FreeStyle Libre 2 Plus glucose sensor"
+      }
+     },
+     "apertura": "2026-12-28",
+     "hora": "11:30",
+     "lugar": "PAMI UGL XXX Azul"
+    },
+    {
+     "numero": "CA 1030/26 (UGL XXX Azul)",
+     "objeto": "Lector y sensor de glucosa FreeStyle Libre 2 Plus",
+     "rubro": "diabetes",
+     "trad": {
+      "en": {
+       "objeto": "FreeStyle Libre 2 Plus reader and glucose sensor"
+      }
+     },
+     "apertura": "2026-12-28",
+     "hora": "12:00",
+     "lugar": "PAMI UGL XXX Azul"
+    },
+    {
+     "numero": "CA 1547/26 (UGL IX Rosario)",
+     "objeto": "6 sensores FreeStyle Libre 2 Plus",
+     "rubro": "diabetes",
+     "trad": {
+      "en": {
+       "objeto": "6 FreeStyle Libre 2 Plus sensors"
+      }
+     },
+     "apertura": "2026-12-28",
+     "hora": "11:00",
+     "lugar": "PAMI UGL IX Rosario"
+    },
+    {
+     "numero": "CA 1548/26 (UGL IX Rosario)",
+     "objeto": "1 medidor y 6 sensores FreeStyle Libre 2 Plus",
+     "rubro": "diabetes",
+     "trad": {
+      "en": {
+       "objeto": "1 meter and 6 FreeStyle Libre 2 Plus sensors"
+      }
+     },
+     "apertura": "2026-12-28",
+     "hora": "11:30",
+     "lugar": "PAMI UGL IX Rosario"
+    },
+    {
+     "numero": "CA 949/26 (UGL XXXI Junín)",
+     "objeto": "Sensor y lector FreeStyle Libre 2 Plus",
+     "rubro": "diabetes",
+     "trad": {
+      "en": {
+       "objeto": "FreeStyle Libre 2 Plus sensor and reader"
+      }
+     },
+     "apertura": "2026-12-29",
+     "hora": "08:00",
+     "lugar": "PAMI UGL XXXI Junín"
+    },
+    {
+     "numero": "CA 952/26 (UGL XXXI Junín)",
+     "objeto": "Cánulas y reservorios Accu-Chek Solo y sensor FreeStyle Libre 2 Plus",
+     "rubro": "diabetes",
+     "trad": {
+      "en": {
+       "objeto": "Accu-Chek Solo cannulas and reservoirs and FreeStyle Libre 2 Plus sensor"
+      }
+     },
+     "apertura": "2026-12-29",
+     "hora": "10:00",
+     "lugar": "PAMI UGL XXXI Junín"
+    },
+    {
+     "numero": "CA 2024/26 (UGL XI Mar del Plata)",
+     "objeto": "Sensores FreeStyle",
+     "rubro": "diabetes",
+     "trad": {
+      "en": {
+       "objeto": "FreeStyle sensors"
+      }
+     },
+     "apertura": "2026-12-29",
+     "hora": "10:00",
+     "lugar": "PAMI UGL XI Mar del Plata"
+    }
+   ],
+   "claves": [
+    "CA 1026/26 (UGL XXX Azul)",
+    "CA 1028/26 (UGL XXX Azul)",
+    "CA 1029/26 (UGL XXX Azul)",
+    "CA 1030/26 (UGL XXX Azul)",
+    "CA 1547/26 (UGL IX Rosario)",
+    "CA 1548/26 (UGL IX Rosario)",
+    "CA 2024/26 (UGL XI Mar del Plata)",
+    "CA 949/26 (UGL XXXI Junín)",
+    "CA 952/26 (UGL XXXI Junín)"
+   ],
+   "renglones_total": 10,
    "trad": {
     "en": {
-     "titulo": "Santa Cruz tenders diagnostic imaging equipment for Puerto Santa Cruz hospital; award expected in January",
-     "resumen": "Tender with an official budget of ARS 866 million for fixed and portable digital X-ray units, an ultrasound scanner, a dental panoramic unit and a mammography unit. Bid opening was set for 18 December 2026 (closed to new bids); the award is expected in January.",
-     "accion": "Track the January award; useful budget reference for similar equipment."
+     "titulo": "Diabetes: PAMI opens 10 glucose sensor purchases on December 28 and 29",
+     "resumen": "Four PAMI branches have 10 ongoing short-form tenders for glucose sensors: five from Azul and two from Rosario open on December 28, and two from Junín and one from Mar del Plata open on December 29. Almost all request FreeStyle Libre 2 Plus; one from Junín adds Accu-Chek Solo cannulas and reservoirs. These are small purchases for individual members.",
+     "accion": "Glucose sensor suppliers: look up each number in PAMI's branch purchasing search, download the documents and quote before the opening."
+    }
+   }
+  },
+  {
+   "id": "ar-pami-ugl-bombas-insulina-dic-2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "diabetes",
+   "etapa": "nueva",
+   "fecha": "2026-12-23",
+   "ambito": "CABA y Santa Fe",
+   "organismo": "PAMI – UGL Capital Federal y Rosario",
+   "titulo": "Diabetes: PAMI compra insumos para bombas de insulina en Capital Federal y Rosario",
+   "resumen": "PAMI tiene en curso tres compulsas abreviadas de insumos para bombas de insulina (sensores MMT-7040, sets de infusión MMT-397 y reservorios MMT-332): Capital Federal abre el 28/12 a las 10:00 y Rosario el 29/12 a las 11:30 y el 5/1/2027 a las 10:30.",
+   "accion": "Proveedores de insumos para bombas de insulina: buscar cada número en el buscador de compras de las UGL de PAMI y cotizar antes de la apertura.",
+   "fuente": {
+    "nombre": "PAMI – Prestadores (Buscador de compras de las UGL)",
+    "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2"
+   },
+   "licitaciones": [
+    {
+     "numero": "CA 3875/26 (UGL VI Capital Federal)",
+     "objeto": "Insumos de bomba de insulina: Guardian Sensor 4 MMT-7040 (6 cajas x5), Quick-Set MMT-397 (6 cajas x10) y reservorio MMT-332 (6 cajas x10)",
+     "rubro": "diabetes",
+     "trad": {
+      "en": {
+       "objeto": "Insulin pump supplies: Guardian Sensor 4 MMT-7040 (6 boxes of 5), Quick-Set MMT-397 (6 boxes of 10) and MMT-332 reservoir (6 boxes of 10)"
+      }
+     },
+     "apertura": "2026-12-28",
+     "hora": "10:00",
+     "lugar": "PAMI UGL VI Capital Federal"
+    },
+    {
+     "numero": "CA 1568/26 (UGL IX Rosario)",
+     "objeto": "Reservorios MMT-332, sensores MMT-7040 y sets de infusión MMT-397 (entrega en Casilda)",
+     "rubro": "diabetes",
+     "trad": {
+      "en": {
+       "objeto": "MMT-332 reservoirs, MMT-7040 sensors and MMT-397 infusion sets (delivery in Casilda)"
+      }
+     },
+     "apertura": "2026-12-29",
+     "hora": "11:30",
+     "lugar": "PAMI UGL IX Rosario"
+    },
+    {
+     "numero": "CA 1579/26 (UGL IX Rosario)",
+     "objeto": "Reservorios MMT-332, sets de infusión MMT-397 y sensores MMT-7040 (CAP Totoras)",
+     "rubro": "diabetes",
+     "trad": {
+      "en": {
+       "objeto": "MMT-332 reservoirs, MMT-397 infusion sets and MMT-7040 sensors (Totoras)"
+      }
+     },
+     "apertura": "2027-01-05",
+     "hora": "10:30",
+     "lugar": "PAMI UGL IX Rosario"
+    }
+   ],
+   "claves": [
+    "CA 1568/26 (UGL IX Rosario)",
+    "CA 1579/26 (UGL IX Rosario)",
+    "CA 3875/26 (UGL VI Capital Federal)"
+   ],
+   "renglones_total": 3,
+   "trad": {
+    "en": {
+     "titulo": "Diabetes: PAMI buys insulin pump supplies in Buenos Aires City and Rosario",
+     "resumen": "PAMI has three ongoing short-form tenders for insulin pump supplies (MMT-7040 sensors, MMT-397 infusion sets and MMT-332 reservoirs): Buenos Aires City opens on December 28 at 10:00 and Rosario on December 29 at 11:30 and January 5, 2027 at 10:30.",
+     "accion": "Insulin pump supply vendors: look up each number in PAMI's branch purchasing search and quote before the opening."
+    }
+   }
+  },
+  {
+   "id": "ar-pami-ugl-insumos-diabetologia-dic-2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "diabetes",
+   "etapa": "nueva",
+   "fecha": "2026-12-23",
+   "ambito": "Buenos Aires y Córdoba",
+   "organismo": "PAMI – UGL San Martín, Córdoba, Lanús y Río Cuarto",
+   "titulo": "Diabetes: cuatro delegaciones de PAMI licitan insumos de diabetología con apertura el 29 y 30 de diciembre",
+   "resumen": "San Martín (29/12, 8:30), Córdoba (29/12, 10:20), Lanús (30/12, 8:00) y Río Cuarto (30/12, 14:00) tienen en curso compulsas abreviadas de insumos de diabetología. El detalle de productos está en el pliego de cada una.",
+   "accion": "Proveedores de insumos de diabetes: bajar el pliego desde el buscador de compras de las UGL de PAMI y cotizar antes de la apertura.",
+   "fuente": {
+    "nombre": "PAMI – Prestadores (Buscador de compras de las UGL)",
+    "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2"
+   },
+   "licitaciones": [
+    {
+     "numero": "CA 2415/26 (UGL VIII San Martín)",
+     "objeto": "Insumo de diabetología y nutrición por vía de excepción",
+     "rubro": "diabetes",
+     "trad": {
+      "en": {
+       "objeto": "Diabetology and nutrition supply (exception route)"
+      }
+     },
+     "apertura": "2026-12-29",
+     "hora": "08:30",
+     "lugar": "PAMI UGL VIII San Martín"
+    },
+    {
+     "numero": "CA 1981/26 (UGL III Córdoba)",
+     "objeto": "Insumos de diabetología detallados en el Anexo I (SII 540569)",
+     "rubro": "diabetes",
+     "trad": {
+      "en": {
+       "objeto": "Diabetology supplies detailed in Annex I (SII 540569)"
+      }
+     },
+     "apertura": "2026-12-29",
+     "hora": "10:20",
+     "lugar": "PAMI UGL III Córdoba"
+    },
+    {
+     "numero": "CA 3027/26 (UGL X Lanús)",
+     "objeto": "Insumos de diabetología",
+     "rubro": "diabetes",
+     "trad": {
+      "en": {
+       "objeto": "Diabetology supplies"
+      }
+     },
+     "apertura": "2026-12-30",
+     "hora": "08:00",
+     "lugar": "PAMI UGL X Lanús"
+    },
+    {
+     "numero": "CA 569/26 (UGL XXXVI Río Cuarto)",
+     "objeto": "Insumos de diabetología y nutrición",
+     "rubro": "diabetes",
+     "trad": {
+      "en": {
+       "objeto": "Diabetology and nutrition supplies"
+      }
+     },
+     "apertura": "2026-12-30",
+     "hora": "14:00",
+     "lugar": "PAMI UGL XXXVI Río Cuarto"
+    }
+   ],
+   "claves": [
+    "CA 1981/26 (UGL III Córdoba)",
+    "CA 2415/26 (UGL VIII San Martín)",
+    "CA 3027/26 (UGL X Lanús)",
+    "CA 569/26 (UGL XXXVI Río Cuarto)"
+   ],
+   "renglones_total": 4,
+   "trad": {
+    "en": {
+     "titulo": "Diabetes: four PAMI branches tender diabetology supplies opening December 29 and 30",
+     "resumen": "San Martín (December 29, 8:30), Córdoba (December 29, 10:20), Lanús (December 30, 8:00) and Río Cuarto (December 30, 14:00) have ongoing short-form tenders for diabetology supplies. Product details are in each tender document.",
+     "accion": "Diabetes supply vendors: download the documents from PAMI's branch purchasing search and quote before the opening."
     }
    }
   },
@@ -226,6 +527,72 @@
    }
   },
   {
+   "id": "ar-camara-federal-resistencia-pami-cobertura-insuficiencia-cardiaca-chagas",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "cardiovascular",
+   "fecha": "2026-12-20",
+   "ambito": "Chaco (fuero federal)",
+   "organismo": "Cámara Federal de Apelaciones de Resistencia",
+   "titulo": "La Justicia federal de Resistencia confirma una cautelar y obliga a PAMI a cubrir al 100% la medicación de un afiliado con insuficiencia cardíaca chagásica",
+   "resumen": "La Cámara Federal de Resistencia (jueces García, Ise y Alcalá) rechazó la apelación de PAMI y confirmó una medida cautelar que ordena cubrir al 100% y sin trabas administrativas la medicación de un afiliado con insuficiencia cardíaca de etiología chagásica (fracción de eyección del 50%, con dos internaciones por descompensación en agosto y septiembre de 2026). PAMI había alegado que el afiliado no figuraba en su padrón de diabéticos (\"dispensa restringida\"); el tribunal respondió que esa falta administrativa no alcanza para negar la cobertura de una patología cardíaca no controvertida, y que las exigencias internas de la obra social no pueden prevalecer sobre el bloque normativo de jerarquía constitucional en salud.",
+   "accion": "Afiliados de PAMI con insuficiencia cardíaca a quienes se les niegue cobertura por no figurar en un padrón administrativo pueden citar este antecedente judicial (expte. \"B., O. R. c/ PAMI s/ INC apelación\") para reclamar la cobertura al 100%.",
+   "fuente": {
+    "nombre": "Diario Judicial",
+    "url": "https://www.diariojudicial.com/news-104988-el-tramite-que-le-faltaba-al-corazon"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Federal appeals court in Resistencia upholds injunction forcing PAMI to fully cover a member's Chagas-related heart failure treatment",
+     "resumen": "The Federal Court of Appeals of Resistencia rejected PAMI's appeal and upheld an injunction ordering 100% coverage, with no administrative hurdles, of medication for a member with Chagas-related heart failure (ejection fraction 50%, two hospitalizations for decompensation in August and September 2026). PAMI had argued the member was not listed in its diabetics registry (\"restricted dispensing\"); the court replied that this administrative gap does not justify denying coverage for an uncontested cardiac condition, and that the insurer's internal requirements cannot override constitutionally-ranked health-care rules.",
+     "accion": "PAMI members with heart failure denied coverage for not appearing on an administrative registry can cite this ruling (case \"B., O. R. v. PAMI, appeal\") to claim full coverage."
+    }
+   }
+  },
+  {
+   "id": "ar-undp-pba-equipamiento-medico-menor-lpi03-dic2026",
+   "nivel": "verde",
+   "tipo": "licitacion",
+   "rubro": "otros",
+   "fecha": "2026-12-18",
+   "ambito": "Provincia de Buenos Aires",
+   "organismo": "Ministerio de Salud de la Provincia de Buenos Aires (PNUD/ARG/23/002)",
+   "titulo": "El PNUD licita para la Provincia de Buenos Aires la adquisición de equipamiento médico menor",
+   "resumen": "El PNUD publicó el 11 de diciembre de 2026 la Licitación Pública Internacional N° 03/2026 'Adquisición de Equipamiento Médico Menor', en el marco del proyecto PNUD/ARG/23/002 de mejora del sistema integrado de salud de la Provincia de Buenos Aires. Los pliegos están disponibles desde el 14 de diciembre en la página de adquisiciones de PNUD Argentina; las ofertas se reciben hasta las 10:00 del 20 de enero de 2027 y la apertura (transmitida por Google Meet) es a las 11:00 del mismo día, en la sede del Ministerio de Salud bonaerense en La Plata.",
+   "accion": "Proveedores de equipamiento médico menor: solicitar el pliego LPI 03/2026 a contratacionesucp@gmail.com antes del 20 de enero de 2027.",
+   "fuente": {
+    "nombre": "UNGM (Naciones Unidas)",
+    "url": "https://www.ungm.org/Public/Notice/325539"
+   },
+   "etapa": "convocatoria",
+   "claves": [
+    "LPI 03/2026"
+   ],
+   "renglones_total": 1,
+   "licitaciones": [
+    {
+     "numero": "LPI 03/2026",
+     "objeto": "Adquisición de Equipamiento Médico Menor para el sistema de salud de la Provincia de Buenos Aires",
+     "apertura": "2027-01-20",
+     "hora": "11:00",
+     "rubro": "otros",
+     "lugar": "Ministerio de Salud de la Provincia de Buenos Aires, La Plata (PNUD)",
+     "trad": {
+      "en": {
+       "objeto": "Acquisition of minor medical equipment for the Buenos Aires Province health system"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "UNDP tenders minor medical equipment for Buenos Aires Province",
+     "resumen": "On December 11, 2026, UNDP published International Public Tender No. 03/2026, 'Acquisition of Minor Medical Equipment', under project PNUD/ARG/23/002 to improve the integrated health system of Buenos Aires Province. Tender documents have been available since December 14 on the UNDP Argentina procurement page; bids are due by 10:00 on January 20, 2027, with the opening (streamed via Google Meet) at 11:00 the same day, at the Buenos Aires provincial Ministry of Health in La Plata.",
+     "accion": "Minor medical equipment suppliers should request tender LPI 03/2026 documents from contratacionesucp@gmail.com before January 20, 2027."
+    }
+   }
+  },
+  {
    "id": "ar-anmat-7973-pk-distribuidora-interjurisdiccional-dic2026",
    "nivel": "amarillo",
    "tipo": "prohibicion",
@@ -332,6 +699,70 @@
      "titulo": "PAMI opens six cardiovascular quick tenders between December 17 and 23: TAVI, edge-to-edge mitral repair and rotational atherectomy",
      "resumen": "PAMI's quick-tender calendar (Central Level) adds six new cardiovascular openings, all at 11:00: CA 1629/26 (percutaneous edge-to-edge mitral repair system) and CA 1631/26 (balloon-expandable aortic valve) on 12/17; CA 1627/26 (transcatheter aortic valve, SII 537023) and CA 1639/26 (peripheral rotational atherectomy kit, SII 535268) on 12/18; CA 1640/26 (transcatheter mitral repair for small annuli with 22 F delivery, SII 537493) on 12/21; and CA 1666/26 (edge-to-edge mitral repair with transseptal puncture set) on 12/23.",
      "accion": "TAVI, mitral repair (TEER) and rotational atherectomy suppliers should quote on PAMI's provider portal before each opening; today's (12/18) close at 11:00."
+    }
+   }
+  },
+  {
+   "id": "ar-pami-lp-22-2026-glucometros-audibles",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "diabetes",
+   "etapa": "nueva",
+   "fecha": "2026-12-17",
+   "ambito": "Nación",
+   "organismo": "PAMI",
+   "titulo": "Diabetes: PAMI recibió tres ofertas en la licitación nacional de glucómetros con guías audibles y tiras reactivas",
+   "resumen": "PAMI abrió el 17 de diciembre de 2026 la Licitación Pública 22/26, provisión de glucómetros con guías audibles y tiras reactivas para afiliados de todo el país por 12 meses, con opción a prórroga por igual período. Se presentaron tres ofertas en dólares: Medcore SA (US$ 2.061.000), Magno Salud S.A. (US$ 3.541.500) y Laboratorio Schafer SA (US$ 4.950.150). La recepción de ofertas ya cerró; falta la adjudicación.",
+   "accion": "Proveedores de glucómetros: usar el acta de apertura como referencia de precios y seguir la adjudicación.",
+   "fuente": {
+    "nombre": "PAMI – Acta de apertura LP 22/26",
+    "url": "https://compraselectronicas.pami.org.ar/php/acta_apertura.php?id_compra=661690"
+   },
+   "licitaciones": [
+    {
+     "numero": "LP 22/26",
+     "objeto": "Glucómetros con guías audibles y tiras reactivas, 12 meses (en evaluación)",
+     "rubro": "diabetes",
+     "trad": {
+      "en": {
+       "objeto": "Audible glucometers and test strips, 12 months (under evaluation)"
+      }
+     }
+    }
+   ],
+   "claves": [
+    "LP 22/26 PAMI",
+    "EX-2026-12472946"
+   ],
+   "renglones_total": 1,
+   "trad": {
+    "en": {
+     "titulo": "Diabetes: PAMI received three bids in its national tender for audible glucometers and test strips",
+     "resumen": "On December 17, 2026 PAMI opened Public Tender 22/26 for glucometers with audible guidance and test strips for members nationwide for 12 months, extendable for the same period. Three bids were submitted in US dollars: Medcore SA (US$2,061,000), Magno Salud S.A. (US$3,541,500) and Laboratorio Schafer SA (US$4,950,150). Bidding is closed; the award is pending.",
+     "accion": "Glucometer suppliers: use the opening record as a price reference and follow the award."
+    }
+   }
+  },
+  {
+   "id": "ar-santacruz-puerto-santa-cruz-equipos-imagen-2026",
+   "nivel": "verde",
+   "tipo": "otro",
+   "rubro": "imagenes",
+   "fecha": "2026-12-15",
+   "ambito": "Santa Cruz",
+   "organismo": "Ministerio de Salud y Ambiente de Santa Cruz",
+   "titulo": "Santa Cruz licita equipos de diagnóstico por imágenes para el hospital de Puerto Santa Cruz: adjudicación prevista en enero",
+   "resumen": "Licitación con presupuesto oficial de $866 millones por un equipo de rayos digital fijo, uno portátil, un ecógrafo, un panorámico dental y un mamógrafo. La apertura de sobres se fijó para el 18 de diciembre de 2026 (ya no admite ofertas) y el Gobierno espera anunciar la compra en enero.",
+   "accion": "Seguir la adjudicación en enero; sirve como referencia de presupuesto para equipos similares.",
+   "fuente": {
+    "nombre": "Examedia",
+    "url": "https://www.examedia.com.ar/portada/post/88432880"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Santa Cruz tenders diagnostic imaging equipment for Puerto Santa Cruz hospital; award expected in January",
+     "resumen": "Tender with an official budget of ARS 866 million for fixed and portable digital X-ray units, an ultrasound scanner, a dental panoramic unit and a mammography unit. Bid opening was set for 18 December 2026 (closed to new bids); the award is expected in January.",
+     "accion": "Track the January award; useful budget reference for similar equipment."
     }
    }
   },
@@ -4996,72 +5427,6 @@
     }
    },
    "accion": "Proveedores de mesas quirúrgicas y equipamiento bariátrico: seguir concursos de precios similares en hospitales municipales bonaerenses."
-  },
-  {
-   "id": "ar-undp-pba-equipamiento-medico-menor-lpi03-dic2026",
-   "nivel": "verde",
-   "tipo": "licitacion",
-   "rubro": "otros",
-   "fecha": "2026-12-18",
-   "ambito": "Provincia de Buenos Aires",
-   "organismo": "Ministerio de Salud de la Provincia de Buenos Aires (PNUD/ARG/23/002)",
-   "titulo": "El PNUD licita para la Provincia de Buenos Aires la adquisición de equipamiento médico menor",
-   "resumen": "El PNUD publicó el 11 de diciembre de 2026 la Licitación Pública Internacional N° 03/2026 'Adquisición de Equipamiento Médico Menor', en el marco del proyecto PNUD/ARG/23/002 de mejora del sistema integrado de salud de la Provincia de Buenos Aires. Los pliegos están disponibles desde el 14 de diciembre en la página de adquisiciones de PNUD Argentina; las ofertas se reciben hasta las 10:00 del 20 de enero de 2027 y la apertura (transmitida por Google Meet) es a las 11:00 del mismo día, en la sede del Ministerio de Salud bonaerense en La Plata.",
-   "accion": "Proveedores de equipamiento médico menor: solicitar el pliego LPI 03/2026 a contratacionesucp@gmail.com antes del 20 de enero de 2027.",
-   "fuente": {
-    "nombre": "UNGM (Naciones Unidas)",
-    "url": "https://www.ungm.org/Public/Notice/325539"
-   },
-   "etapa": "convocatoria",
-   "claves": [
-    "LPI 03/2026"
-   ],
-   "renglones_total": 1,
-   "licitaciones": [
-    {
-     "numero": "LPI 03/2026",
-     "objeto": "Adquisición de Equipamiento Médico Menor para el sistema de salud de la Provincia de Buenos Aires",
-     "apertura": "2027-01-20",
-     "hora": "11:00",
-     "rubro": "otros",
-     "lugar": "Ministerio de Salud de la Provincia de Buenos Aires, La Plata (PNUD)",
-     "trad": {
-      "en": {
-       "objeto": "Acquisition of minor medical equipment for the Buenos Aires Province health system"
-      }
-     }
-    }
-   ],
-   "trad": {
-    "en": {
-     "titulo": "UNDP tenders minor medical equipment for Buenos Aires Province",
-     "resumen": "On December 11, 2026, UNDP published International Public Tender No. 03/2026, 'Acquisition of Minor Medical Equipment', under project PNUD/ARG/23/002 to improve the integrated health system of Buenos Aires Province. Tender documents have been available since December 14 on the UNDP Argentina procurement page; bids are due by 10:00 on January 20, 2027, with the opening (streamed via Google Meet) at 11:00 the same day, at the Buenos Aires provincial Ministry of Health in La Plata.",
-     "accion": "Minor medical equipment suppliers should request tender LPI 03/2026 documents from contratacionesucp@gmail.com before January 20, 2027."
-    }
-   }
-  },
-  {
-   "id": "ar-camara-federal-resistencia-pami-cobertura-insuficiencia-cardiaca-chagas",
-   "nivel": "amarillo",
-   "tipo": "otro",
-   "rubro": "cardiovascular",
-   "fecha": "2026-12-20",
-   "ambito": "Chaco (fuero federal)",
-   "organismo": "Cámara Federal de Apelaciones de Resistencia",
-   "titulo": "La Justicia federal de Resistencia confirma una cautelar y obliga a PAMI a cubrir al 100% la medicación de un afiliado con insuficiencia cardíaca chagásica",
-   "resumen": "La Cámara Federal de Resistencia (jueces García, Ise y Alcalá) rechazó la apelación de PAMI y confirmó una medida cautelar que ordena cubrir al 100% y sin trabas administrativas la medicación de un afiliado con insuficiencia cardíaca de etiología chagásica (fracción de eyección del 50%, con dos internaciones por descompensación en agosto y septiembre de 2026). PAMI había alegado que el afiliado no figuraba en su padrón de diabéticos (\"dispensa restringida\"); el tribunal respondió que esa falta administrativa no alcanza para negar la cobertura de una patología cardíaca no controvertida, y que las exigencias internas de la obra social no pueden prevalecer sobre el bloque normativo de jerarquía constitucional en salud.",
-   "accion": "Afiliados de PAMI con insuficiencia cardíaca a quienes se les niegue cobertura por no figurar en un padrón administrativo pueden citar este antecedente judicial (expte. \"B., O. R. c/ PAMI s/ INC apelación\") para reclamar la cobertura al 100%.",
-   "fuente": {
-    "nombre": "Diario Judicial",
-    "url": "https://www.diariojudicial.com/news-104988-el-tramite-que-le-faltaba-al-corazon"
-   },
-   "trad": {
-    "en": {
-     "titulo": "Federal appeals court in Resistencia upholds injunction forcing PAMI to fully cover a member's Chagas-related heart failure treatment",
-     "resumen": "The Federal Court of Appeals of Resistencia rejected PAMI's appeal and upheld an injunction ordering 100% coverage, with no administrative hurdles, of medication for a member with Chagas-related heart failure (ejection fraction 50%, two hospitalizations for decompensation in August and September 2026). PAMI had argued the member was not listed in its diabetics registry (\"restricted dispensing\"); the court replied that this administrative gap does not justify denying coverage for an uncontested cardiac condition, and that the insurer's internal requirements cannot override constitutionally-ranked health-care rules.",
-     "accion": "PAMI members with heart failure denied coverage for not appearing on an administrative registry can cite this ruling (case \"B., O. R. v. PAMI, appeal\") to claim full coverage."
-    }
-   }
   }
  ]
 }

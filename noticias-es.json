@@ -178,6 +178,29 @@
    }
   },
   {
+   "id": "es-aemps-ps54-2026-freestyle-libre-perdida-senal",
+   "nivel": "rojo",
+   "tipo": "otro",
+   "rubro": "diabetes",
+   "fecha": "2026-12-22",
+   "ambito": "Nacional",
+   "organismo": "AEMPS",
+   "titulo": "La AEMPS informa de problemas de seguridad y pérdida de señal en las apps para diabetes FreeStyle Libre 3 y Libre, de Abbott",
+   "resumen": "Nota Informativa PS 54/2026 (22/12/2026): una vulnerabilidad de ciberseguridad y una actualización de octubre de 2026 causaron pérdida persistente de señal del sensor en versiones de las apps FreeStyle Libre 3 (iOS 3.4.0-3.6.8, Android 3.3.1-3.6.8) y Libre (iOS/Android 1.4.0-1.4.1), usadas para el monitoreo continuo de glucosa en diabetes. Abbott publicó una nueva versión que corrige ambos problemas.",
+   "accion": "Actualizar a FreeStyle Libre 3 versión 3.6.10 o posterior, o Libre versión 1.4.2 o posterior; si la lectura no coincide con los síntomas, verificar con glucómetro de punción digital. Los profesionales sanitarios deben informar a los usuarios y pedirles que actualicen la app. Notificar incidentes por NotificaPS (notificaps.aemps.es).",
+   "fuente": {
+    "nombre": "AEMPS - Nota Informativa PS 54/2026",
+    "url": "https://www.aemps.gob.es/informa/la-aemps-informa-de-problemas-de-seguridad-y-perdida-de-senal-en-las-aplicaciones-para-la-diabetes-freestyle-libre-3-y-libre-de-abbott/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "AEMPS reports security problems and signal loss in Abbott's FreeStyle Libre 3 and Libre diabetes apps",
+     "resumen": "Safety Notice PS 54/2026 (12/22/2026): a cybersecurity vulnerability and an October 2026 update caused persistent sensor signal loss in versions of the FreeStyle Libre 3 app (iOS 3.4.0-3.6.8, Android 3.3.1-3.6.8) and the Libre app (iOS/Android 1.4.0-1.4.1), used for continuous glucose monitoring in diabetes. Abbott released a new version fixing both issues.",
+     "accion": "Update to FreeStyle Libre 3 version 3.6.10 or later, or Libre version 1.4.2 or later; if the reading doesn't match symptoms, verify with a fingerstick blood glucose meter. Healthcare professionals should inform users and ask them to update the app. Report incidents through NotificaPS (notificaps.aemps.es)."
+    }
+   }
+  },
+  {
    "id": "es-aemps-informe-anual-vigilancia-ps-2025",
    "nivel": "amarillo",
    "tipo": "otro",
@@ -1020,6 +1043,110 @@
    }
   },
   {
+   "id": "es-sas-monitorizacion-glucosa-contr-2026-320294",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "diabetes",
+   "etapa": "nueva",
+   "fecha": "2026-12-18",
+   "ambito": "Andalucía",
+   "organismo": "Servicio Andaluz de Salud",
+   "titulo": "Diabetes: Andalucía evalúa ofertas para el suministro de sensores de glucosa por 129,3 millones de euros",
+   "resumen": "El Servicio Andaluz de Salud tiene en evaluación el acuerdo marco CONTR 2026 0000320294 para sistemas de monitorización de glucosa intersticial en personas con diabetes tipo 1, tipo 2 y otras en tratamiento con insulina, por 129.263.227 € sin IVA. La plataforma registra el cierre de ofertas el 9 de diciembre de 2026 y el expediente se actualizó el 18 de diciembre. Falta la adjudicación.",
+   "accion": "Fabricantes y distribuidores de monitorización de glucosa: seguir la adjudicación, que define el suministro en todos los centros andaluces.",
+   "fuente": {
+    "nombre": "Junta de Andalucía – Perfil de contratante",
+    "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1007356"
+   },
+   "licitaciones": [
+    {
+     "numero": "CONTR 2026 0000320294",
+     "objeto": "Sistemas de monitorización de glucosa intersticial (en evaluación)",
+     "rubro": "diabetes",
+     "trad": {
+      "en": {
+       "objeto": "Interstitial glucose monitoring systems (under evaluation)"
+      }
+     },
+     "monto": "129.263.227 €"
+    }
+   ],
+   "claves": [
+    "placsp:20450587",
+    "exp:es:CONTR 2026 0000320294",
+    "ted:759041-2026"
+   ],
+   "renglones_total": 1,
+   "trad": {
+    "en": {
+     "titulo": "Diabetes: Andalusia evaluates bids for EUR 129.3 million of glucose sensors",
+     "resumen": "The Andalusian Health Service is evaluating framework agreement CONTR 2026 0000320294 for interstitial glucose monitoring systems for people with type 1, type 2 and other insulin-treated diabetes, worth EUR 129,263,227 excluding VAT. The platform records the bid deadline as December 9, 2026 and the file was updated on December 18. The award is pending.",
+     "accion": "Glucose monitoring manufacturers and distributors: follow the award, which sets supply for all Andalusian centers."
+    }
+   }
+  },
+  {
+   "id": "es-hufa-asa-cerrada-sara-sum-066-26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "diabetes",
+   "etapa": "nueva",
+   "fecha": "2026-12-18",
+   "ambito": "Alcorcón (Madrid)",
+   "organismo": "Hospital Universitario Fundación Alcorcón",
+   "titulo": "Diabetes: el Hospital Fundación Alcorcón evalúa ofertas de bombas de insulina y sistemas de asa cerrada",
+   "resumen": "El Hospital Universitario Fundación Alcorcón tiene en evaluación el expediente SARA SUM 066/26, por 461.730 € sin IVA: tres lotes de kits para bombas de insulina, sistemas tipo parche sin catéter y sistemas integrados con monitorización continua de glucosa. Las ofertas cerraron el 30 de noviembre de 2026. Falta la adjudicación.",
+   "accion": "Proveedores de bombas de insulina: seguir la adjudicación en el portal de la Comunidad de Madrid.",
+   "fuente": {
+    "nombre": "Comunidad de Madrid – Contratos públicos",
+    "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-equipos-sistemas-infusion-automatizada-insulina-o-asa-cerrada-pacientes"
+   },
+   "licitaciones": [
+    {
+     "numero": "SARA SUM 066/26 – Lote 1",
+     "objeto": "Kit mensual para bomba de insulina con monitorización continua (en evaluación)",
+     "rubro": "diabetes",
+     "trad": {
+      "en": {
+       "objeto": "Monthly kit for insulin pump with continuous monitoring (under evaluation)"
+      }
+     }
+    },
+    {
+     "numero": "SARA SUM 066/26 – Lote 2",
+     "objeto": "Kit para bomba tipo parche sin catéter (en evaluación)",
+     "rubro": "diabetes",
+     "trad": {
+      "en": {
+       "objeto": "Kit for tubeless patch pump (under evaluation)"
+      }
+     }
+    },
+    {
+     "numero": "SARA SUM 066/26 – Lote 3",
+     "objeto": "Kit para bomba integrada con algoritmo propio (en evaluación)",
+     "rubro": "diabetes",
+     "trad": {
+      "en": {
+       "objeto": "Kit for integrated pump with on-board algorithm (under evaluation)"
+      }
+     }
+    }
+   ],
+   "claves": [
+    "placsp:20820097",
+    "exp:es:SARA SUM 066/26"
+   ],
+   "renglones_total": 3,
+   "trad": {
+    "en": {
+     "titulo": "Diabetes: Fundación Alcorcón Hospital evaluates bids for insulin pumps and closed-loop systems",
+     "resumen": "Fundación Alcorcón University Hospital is evaluating file SARA SUM 066/26, worth EUR 461,730 excluding VAT: three lots of kits for insulin pumps, tubeless patch systems and systems integrated with continuous glucose monitoring. Bidding closed on November 30, 2026. The award is pending.",
+     "accion": "Insulin pump suppliers: follow the award on the Community of Madrid portal."
+    }
+   }
+  },
+  {
    "id": "es-ted-1127d0d0-324e-490e-beb2-45a8c20c2534",
    "nivel": "amarillo",
    "tipo": "licitacion",
@@ -1371,6 +1498,51 @@
      "titulo": "Cath lab supplies: Gerencia del Área de Salud de Cáceres awards 1 cardiovascular item",
      "resumen": "Gerencia del Área de Salud de Cáceres published \"Adquisición de un angiógrafo para el complejo hospitalario universitario de Cáceres del área de salud de Cáceres, mediante contrato basado en el lote 1, variante 3, del AM para el suministro, respetuoso con el medio amb…\" (1 item). Products: cath lab supplies. Awarded to: PHILIPS IBÉRICA SAU. Detected automatically on TED.",
      "accion": "Review the items and attachments of the procedure."
+    }
+   }
+  },
+  {
+   "id": "es-sespa-sda-puncion-diabetes-2025000517",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "diabetes",
+   "etapa": "nueva",
+   "fecha": "2026-12-16",
+   "ambito": "Oviedo (Asturias)",
+   "organismo": "Servicio de Salud del Principado de Asturias (SESPA)",
+   "titulo": "Diabetes: Asturias mantiene abierta hasta 2027 la compra de material de punción para diabetes",
+   "resumen": "El Servicio de Salud del Principado de Asturias tiene abierto un sistema dinámico de adquisición de material desechable de enfermería (expediente 2025000517) con 14 lotes. El lote 14 es material de punción para diabetes, con un presupuesto de 76.828 €. Se publicó en 2025, pero los proveedores pueden sumarse hasta el 29 de septiembre de 2027; su ficha se actualizó el 16 de diciembre de 2026.",
+   "accion": "Proveedores de lancetas y material de punción: pedir la admisión al sistema dinámico en la Plataforma de Contratación para poder ofertar en cada compra.",
+   "fuente": {
+    "nombre": "Plataforma de Contratación del Sector Público – expediente 2025000517",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=j%2Bk6VT60UKiTylGzYmBF9Q%3D%3D"
+   },
+   "licitaciones": [
+    {
+     "numero": "Lote 14 (PLACSP 18074262)",
+     "objeto": "Material de punción para diabetes",
+     "rubro": "diabetes",
+     "trad": {
+      "en": {
+       "objeto": "Diabetes lancing supplies"
+      }
+     },
+     "apertura": "2027-09-29",
+     "hora": "23:59",
+     "lugar": "Sistema dinámico · admisión de proveedores",
+     "monto": "76.828 €"
+    }
+   ],
+   "claves": [
+    "placsp:18074262",
+    "exp:es:2025000517"
+   ],
+   "renglones_total": 14,
+   "trad": {
+    "en": {
+     "titulo": "Diabetes: Asturias keeps its diabetes lancing supplies purchase open until 2027",
+     "resumen": "The Asturias Health Service has an open dynamic purchasing system for disposable nursing supplies (file 2025000517) with 14 lots. Lot 14 covers diabetes lancing supplies, with a budget of EUR 76,828. It was published in 2025, but suppliers can join until September 29, 2027; its record was updated on December 16, 2026.",
+     "accion": "Lancet and lancing supply vendors: apply for admission to the dynamic system on Spain's public procurement platform in order to bid in each purchase."
     }
    }
   },
@@ -4831,75 +5003,6 @@
      "titulo": "Cardiovascular: SERMAS transcatheter valve framework agreement (TAVI, mitral, tricuspid and pulmonary) results, in force until December 2026",
      "resumen": "Framework agreement AM PA SUM 13/2025 for transcatheter valve replacement and repair implants (estimated value EUR 137,358,826 excl. tax; 11 lots; 12 months) was signed on 12/22/2025. Awardees per the record: lot 1 (balloon-expandable aortic) Edwards and CathMedical; lot 2 (self-expanding aortic, bovine pericardium) Biosensors, Palex, Epycardio, Abbott and SMT Iberia; lot 3 (self-expanding aortic, porcine pericardium) Medtronic; lots 4–5 (pulmonary) Edwards, Medtronic and Izasa; lot 6 (mitral) Edwards; lot 8 (tricuspid) Edwards; lot 9 (mitral repair) Abbott and Edwards; lot 10 (tricuspid edge-to-edge repair) Abbott. Lots 7 and 11 received no bids. The record does not publish amounts per awardee.",
      "accion": "Transcatheter valve manufacturers: the agreement expires around 12/21/2026 (calculated: signing + 12 months) unless extended; watch for the extension or a new tender, and for the void lots 7 and 11, which may be re-tendered."
-    }
-   }
-  },
-  {
-   "id": "es-placsp-18074262-diabetes",
-   "nivel": "amarillo",
-   "tipo": "licitacion",
-   "rubro": "diabetes",
-   "etapa": "nueva",
-   "fecha": "2025-09-30",
-   "ambito": "Oviedo",
-   "organismo": "Servicio de Salud - Servicios Centrales",
-   "titulo": "Diabetes: Servicio de Salud - Servicios Centrales licita 1 renglón de diabetes por 76.828 €",
-   "resumen": "Servicio de Salud - Servicios Centrales publicó \"CCompras_Sistema Dinámico de Adquisición para la contratación del suministro de material desechable sanitario de enfermería para el Servicio de Salud del Principado de Asturias\" (1 de 14 renglones son de diabetes). Productos: diabetes. Valor estimado de los renglones de diabetes: 76.828 €. Cierre de ofertas: 29/9/2027 23:59. Detectado automáticamente en PLACSP.",
-   "accion": "Proveedores de diabetes: revisar los renglones y los anexos y ofertar antes del 29/9/2027.",
-   "licitaciones": [
-    {
-     "numero": "Lote 14 (PLACSP 18074262)",
-     "objeto": "Material de punción para diabetes",
-     "rubro": "diabetes",
-     "trad": {
-      "en": {
-       "objeto": "Material de punción para diabetes"
-      }
-     },
-     "apertura": "2027-09-29",
-     "lugar": "PLACSP · cierre de ofertas",
-     "monto": "76.828 €"
-    }
-   ],
-   "renglones_total": 14,
-   "claves": [
-    "placsp:18074262",
-    "exp:es:2025000517"
-   ],
-   "anexos": [],
-   "fuente": {
-    "nombre": "Plataforma de Contratación del Sector Público – expediente 2025000517",
-    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=j%2Bk6VT60UKiTylGzYmBF9Q%3D%3D"
-   },
-   "automatica": true,
-   "trad": {
-    "en": {
-     "titulo": "Diabetes: Servicio de Salud - Servicios Centrales tenders 1 diabetes item worth 76.828 €",
-     "resumen": "Servicio de Salud - Servicios Centrales published \"CCompras_Sistema Dinámico de Adquisición para la contratación del suministro de material desechable sanitario de enfermería para el Servicio de Salud del Principado de Asturias\" (1 of 14 items are diabetes). Products: diabetes. Estimated value of the diabetes items: 76.828 €. Bid deadline: 29/9/2027 23:59. Detected automatically on PLACSP.",
-     "accion": "Suppliers of diabetes: review the items and attachments and bid before 29/9/2027."
-    }
-   }
-  },
-  {
-   "id": "es-aemps-ps54-2026-freestyle-libre-perdida-senal",
-   "nivel": "rojo",
-   "tipo": "otro",
-   "rubro": "diabetes",
-   "fecha": "2026-12-22",
-   "ambito": "Nacional",
-   "organismo": "AEMPS",
-   "titulo": "La AEMPS informa de problemas de seguridad y pérdida de señal en las apps para diabetes FreeStyle Libre 3 y Libre, de Abbott",
-   "resumen": "Nota Informativa PS 54/2026 (22/12/2026): una vulnerabilidad de ciberseguridad y una actualización de octubre de 2026 causaron pérdida persistente de señal del sensor en versiones de las apps FreeStyle Libre 3 (iOS 3.4.0-3.6.8, Android 3.3.1-3.6.8) y Libre (iOS/Android 1.4.0-1.4.1), usadas para el monitoreo continuo de glucosa en diabetes. Abbott publicó una nueva versión que corrige ambos problemas.",
-   "accion": "Actualizar a FreeStyle Libre 3 versión 3.6.10 o posterior, o Libre versión 1.4.2 o posterior; si la lectura no coincide con los síntomas, verificar con glucómetro de punción digital. Los profesionales sanitarios deben informar a los usuarios y pedirles que actualicen la app. Notificar incidentes por NotificaPS (notificaps.aemps.es).",
-   "fuente": {
-    "nombre": "AEMPS - Nota Informativa PS 54/2026",
-    "url": "https://www.aemps.gob.es/informa/la-aemps-informa-de-problemas-de-seguridad-y-perdida-de-senal-en-las-aplicaciones-para-la-diabetes-freestyle-libre-3-y-libre-de-abbott/"
-   },
-   "trad": {
-    "en": {
-     "titulo": "AEMPS reports security problems and signal loss in Abbott's FreeStyle Libre 3 and Libre diabetes apps",
-     "resumen": "Safety Notice PS 54/2026 (12/22/2026): a cybersecurity vulnerability and an October 2026 update caused persistent sensor signal loss in versions of the FreeStyle Libre 3 app (iOS 3.4.0-3.6.8, Android 3.3.1-3.6.8) and the Libre app (iOS/Android 1.4.0-1.4.1), used for continuous glucose monitoring in diabetes. Abbott released a new version fixing both issues.",
-     "accion": "Update to FreeStyle Libre 3 version 3.6.10 or later, or Libre version 1.4.2 or later; if the reading doesn't match symptoms, verify with a fingerstick blood glucose meter. Healthcare professionals should inform users and ask them to update the app. Report incidents through NotificaPS (notificaps.aemps.es)."
     }
    }
   }
