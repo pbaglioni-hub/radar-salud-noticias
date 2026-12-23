@@ -1,6 +1,67 @@
 {
  "corridas": [
   {
+   "fecha": "2026-12-23T19:34:55.387Z",
+   "cambios": [
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-89677819-inssjp-gad-inssjp-1707-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-122636050-inssjp-gad-inssjp-1705-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-123200761-inssjp-ugliii-inssjp-1995-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-123106470-inssjp-uglv-inssjp-1781-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-118033725-inssjp-uglxiii-inssjp-655-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-123221973-3126-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-119448444-inssjp-uglxi-inssjp-2038-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "actualizado",
+     "pais": "it",
+     "id": "it-ted-811c1975-1c74-41b8-8989-67f8da534b43",
+     "etapa": "adjudicacion",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "tipo": "actualizado",
+     "pais": "it",
+     "id": "it-ted-811c1975-1c74-41b8-8989-67f8da534b43",
+     "etapa": "adjudicacion",
+     "detalle": "Datos actualizados"
+    }
+   ]
+  },
+  {
    "fecha": "2026-12-23T15:24:14.590Z",
    "cambios": [
     {
@@ -5366,10 +5427,6 @@
   },
   {
    "fecha": "2026-12-20T14:02:34.248Z",
-   "cambios": []
-  },
-  {
-   "fecha": "2026-12-19T13:36:28.957Z",
    "cambios": []
   }
  ]
