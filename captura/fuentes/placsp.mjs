@@ -119,7 +119,7 @@ const cabecera = (url) =>
   });
 
 // Cada conexión baja muy lento, pero el portal admite muchas a la vez: se arma la lista y se baja en paralelo.
-async function leerFeed(store, { nombre, url, clave, dias, log, maxArchivos = 120, paralelo = 24 }) {
+async function leerFeed(store, { nombre, url, clave, dias, log, maxArchivos = 120, tandas = [10, 4] }) {
   const previo = store.estado[clave]?.hasta;
   const lista = [];
   let hasta = null, desde = previo ? Date.parse(previo) : null, sig = url, completo = false;
@@ -134,18 +134,22 @@ async function leerFeed(store, { nombre, url, clave, dias, log, maxArchivos = 12
       completo = true;
       break;
     }
-    lista.push(sig);
+    lista.push({ u: sig, publicado: c.publicado });
     sig = c.sig;
   }
   if (!sig) completo = true;
   const procesos = new Map();
   const fallidos = [];
   let revisadas = 0;
-  const cola = [...lista];
+  // De la más vieja a la más nueva; lo que falla se reintenta en una segunda tanda con menos conexiones.
+  const leidos = new Set();
+  for (const paralelo of tandas) {
+  fallidos.length = 0;
+  const cola = lista.filter((x) => !leidos.has(x.u)).reverse();
   await Promise.all(
     Array.from({ length: Math.min(paralelo, cola.length) }, async () => {
       while (cola.length) {
-        const u = cola.shift();
+        const { u } = cola.shift();
         try {
           const xml = await bajar(u);
           for (const e of xml.split('<entry>').slice(1)) {
@@ -155,18 +159,27 @@ async function leerFeed(store, { nombre, url, clave, dias, log, maxArchivos = 12
             const p = aProceso(e);
             if (p && (!procesos.has(p.id) || procesos.get(p.id).act < act)) procesos.set(p.id, { act, p });
           }
+          leidos.add(u);
         } catch (e) {
           fallidos.push(e.message);
         }
       }
     }),
   );
+  if (!fallidos.length) break;
+  log(`${nombre}: ${fallidos.length} archivos fallaron con ${paralelo} conexiones (${fallidos[0]})`);
+  }
   let cambios = 0;
   for (const { p } of [...procesos.values()].sort((a, b) => a.act.localeCompare(b.act))) if (store.guardar(p)) cambios++;
   const ok = completo && !fallidos.length;
   const atraso = Math.floor((Date.now() - Date.parse(hasta)) / 86400000);
-  // Si algo falló, la próxima corrida vuelve a leer desde el mismo punto.
-  store.estado[clave] = { hasta: ok ? hasta : (previo ?? null), atrasoDias: atraso, archivos: lista.length, completo: ok };
+  // Si algo falló, la próxima corrida sigue desde el último archivo leído sin huecos.
+  let avance = previo ?? null;
+  if (completo) for (const x of [...lista].reverse()) {
+    if (!leidos.has(x.u)) break;
+    avance = x.publicado;
+  }
+  store.estado[clave] = { hasta: ok ? hasta : avance, atrasoDias: atraso, archivos: lista.length, completo: ok };
   log(`${nombre}: ${lista.length} archivos, ${revisadas} entradas revisadas, ${cambios} procesos nuevos o cambiados, datos hasta ${hasta} (${atraso} días de atraso)`);
   if (!ok) throw new Error(`${nombre}: lectura incompleta (${fallidos.length} de ${lista.length} archivos fallaron${completo ? '' : ', quedaron más viejos sin leer'})`);
 }

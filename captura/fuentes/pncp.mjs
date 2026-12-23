@@ -107,6 +107,9 @@ async function procesarCompra(c, store, log, { forzar = false } = {}) {
 
 // Proceso 1 + 2 + 4: compras publicadas en los últimos `dias` días.
 export async function capturar(store, { dias = 2, log = console.log, maxPorModalidad = 60 } = {}) {
+  // Si las corridas anteriores fallaron, se retrocede hasta el último día leído completo (máximo 10).
+  const ultima = store.estado.pncp?.ok;
+  if (ultima) dias = Math.min(10, Math.max(dias, Math.ceil((Date.now() - Date.parse(ultima)) / 86400000) + 1));
   const fin = new Date();
   const ini = new Date(Date.now() - (dias - 1) * 86400000);
   let revisadas = 0, deSalud = 0, conCardio = 0;
@@ -132,19 +135,23 @@ export async function capturar(store, { dias = 2, log = console.log, maxPorModal
   }
   log(`PNCP captura: ${revisadas} compras revisadas, ${deSalud} de salud abiertas por renglón, ${conCardio} con renglones de los rubros de Radar, nuevas o cambiadas`);
   if (caidas.length) throw new Error(`PNCP no respondió en ${caidas.length} de ${MODALIDADES.length} modalidades: puede faltar algo de Brasil`);
+  store.estado.pncp = { ok: fin.toISOString() };
 }
 
 // Proceso 3: seguimiento de lo que ya tenemos (resultados, atas, cambios) hasta 180 días.
 export async function seguir(store, { log = console.log } = {}) {
   const limite = new Date(Date.now() - 180 * 86400000).toISOString().slice(0, 10);
   const abiertos = store.abiertos('br', 'PNCP').filter((p) => (p.fechaPublicacion || p.detectado) >= limite);
-  let cambios = 0;
+  let cambios = 0, seguidas = 0, revisados = 0;
   for (const p of abiertos) {
     const ctrl = p.claves.find((k) => k.startsWith('pncp:'))?.slice(5);
     const m = ctrl?.match(/^(\d{14})-\d+-(\d+)\/(\d{4})$/);
     if (!m) continue;
     const [, cnpj, seq, ano] = m;
-    const c = await pedir(`${CONSULTA}/orgaos/${cnpj}/compras/${ano}/${Number(seq)}`).catch(() => null);
+    const c = await pedir(`${CONSULTA}/orgaos/${cnpj}/compras/${ano}/${Number(seq)}`).then((x) => ((seguidas = 0), x), () => (seguidas++, null));
+    // Si el portal no contesta, se corta acá en vez de esperar horas.
+    if (seguidas >= 5) throw new Error(`PNCP dejó de responder en el seguimiento (${revisados} de ${abiertos.length} revisados)`);
+    revisados++;
     if (!c) continue;
     const proc = await procesarCompra(c, store, log, { forzar: true }).catch(() => null);
     if (!proc) continue;
