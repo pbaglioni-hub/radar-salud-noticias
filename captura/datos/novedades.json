@@ -1,6 +1,68 @@
 {
  "corridas": [
   {
+   "fecha": "2026-12-23T15:13:39.230Z",
+   "cambios": [
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-89677819-inssjp-gad-inssjp-107-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-89850745-1836-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-117258479-inssjp-uglvii-inssjp-2429-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-123109880-inssjp-uglvi-inssjp-3887-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-111992287-1843-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-123022113-inssjp-ugliii-inssjp-1987-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "actualizado",
+     "pais": "it",
+     "id": "it-ted-811c1975-1c74-41b8-8989-67f8da534b43",
+     "etapa": "adjudicacion",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "tipo": "actualizado",
+     "pais": "it",
+     "id": "it-ted-811c1975-1c74-41b8-8989-67f8da534b43",
+     "etapa": "adjudicacion",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "tipo": "actualizado",
+     "pais": "es",
+     "id": "es-ted-ef5b5e9c-1376-4210-a753-88b723296160",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en TED 894943-2026: BOSTON SCIENTIFIC IBÉRICA, S.A., Abbott Medical España, S.A., Abbott Medical España, S.A., Abbott Medical España, S.A., Abbott Medical España, S.A., Abbott Medical España, S.A."
+    }
+   ]
+  },
+  {
    "fecha": "2026-12-23T14:10:36.285Z",
    "cambios": [
     {
@@ -4902,71 +4964,6 @@
      "id": "it-ted-550074d0-0dac-4b21-9041-dc776279bb7d",
      "etapa": "adjudicacion",
      "detalle": "Adjudicación publicada en TED 882132-2026: BOSTON SCIENTIFIC S.P.A., JOHNSON & JOHNSON MEDICAL SpA, JOHNSON & JOHNSON MEDICAL SpA, ABBOTT MEDICAL ITALIA S.R.L., JOHNSON & JOHNSON MEDICAL SpA, BOSTON SCIENTIFIC S.P.A."
-    }
-   ]
-  },
-  {
-   "fecha": "2026-12-18T09:31:57.117Z",
-   "cambios": [
-    {
-     "tipo": "nuevo",
-     "pais": "it",
-     "id": "it-ted-c4685bb4-024f-4d1d-b7d4-14cf855226f1",
-     "etapa": "adjudicacion"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "it",
-     "id": "it-ted-550074d0-0dac-4b21-9041-dc776279bb7d",
-     "etapa": "adjudicacion"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "es",
-     "id": "es-ted-9e4216cd-d920-4733-9491-8f5d5f28eb0e",
-     "etapa": "adjudicacion"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "br",
-     "id": "br-pncp-08715618000140-1-000001-2027",
-     "etapa": "nueva"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "br",
-     "id": "br-pncp-82951245000169-1-000139-2026",
-     "etapa": "adjudicacion"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "br",
-     "id": "br-pncp-46854998000192-1-000003-2027",
-     "etapa": "nueva"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "br",
-     "id": "br-pncp-46854998000192-1-000006-2027",
-     "etapa": "nueva"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "br",
-     "id": "br-pncp-46068425000133-1-000087-2027",
-     "etapa": "nueva"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "br",
-     "id": "br-pncp-92787118000120-1-001174-2026",
-     "etapa": "nueva"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "br",
-     "id": "br-pncp-92787118000120-1-001177-2026",
-     "etapa": "nueva"
     }
    ]
   }

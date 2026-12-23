@@ -1,13 +1,10 @@
 {
  "ultimaCorrida": {
-  "fecha": "2026-12-23T14:10:36.270Z",
+  "fecha": "2026-12-23T15:13:39.222Z",
   "dias": 2,
-  "segundos": 6859,
-  "cambios": 213,
-  "errores": [
-   "España: PLACSP: lectura incompleta (70 de 81 archivos fallaron)",
-   "España autonomías: PLACSP autonomías: lectura incompleta (17 de 28 archivos fallaron)"
-  ]
+  "segundos": 159,
+  "cambios": 9,
+  "errores": []
  },
  "placsp": {
   "hasta": null,
