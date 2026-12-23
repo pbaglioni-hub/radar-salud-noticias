@@ -2,6 +2,126 @@
  "actualizado": "2026-12-23",
  "noticias": [
   {
+   "id": "cl-hdelsalvador-stent-protesis-vasculares-dic2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-12-18",
+   "ambito": "Región Metropolitana",
+   "organismo": "Servicio de Salud Oriente - Hospital del Salvador",
+   "titulo": "El Hospital del Salvador licitó convenios de 36 meses para stents, prótesis vasculares e introductores arteriales",
+   "resumen": "El Hospital del Salvador (Servicio de Salud Oriente, Providencia) tuvo el 17 de diciembre de 2026 el cierre de ofertas de tres convenios de suministro por 36 meses: stents vasculares (ID 1057489-363-LP26, monto estimado $191.114.000), prótesis vasculares (ID 1057489-360-LP26, $219.912.000) e introductores arteriales (ID 1057489-362-LP26, $178.385.760), todos categorizados en Mercado Público bajo cardiología intervencional y laboratorio de cateterización cardíaca. En paralelo, el Hospital Dr. Hernán Henríquez Aravena de Temuco cerró el mismo día la licitación 2133-109-LP26 por el servicio de coronariografía y angioplastia ($359.645.700, 3 meses).",
+   "accion": "Proveedores de stents, prótesis vasculares e introductores arteriales: seguir la adjudicación de los convenios 1057489-363/360/362-LP26 en Mercado Público.",
+   "fuente": {
+    "nombre": "Mercado Público (vía GestorPúblico)",
+    "url": "https://www.mercadopublico.cl/fichaLicitacion.html?idLicitacion=1057489-363-LP26"
+   },
+   "etapa": "apertura realizada",
+   "claves": [
+    "1057489-363-LP26",
+    "1057489-360-LP26",
+    "1057489-362-LP26"
+   ],
+   "renglones_total": 3,
+   "licitaciones": [
+    {
+     "numero": "1057489-363-LP26",
+     "objeto": "Convenio de suministro de stents vasculares, 36 meses",
+     "apertura": "2026-12-17",
+     "hora": "15:00",
+     "monto": "$191.114.000",
+     "rubro": "cardiovascular",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "trad": {
+      "en": {
+       "objeto": "36-month supply agreement for vascular stents"
+      }
+     }
+    },
+    {
+     "numero": "1057489-360-LP26",
+     "objeto": "Convenio de suministro de prótesis vasculares, 36 meses",
+     "apertura": "2026-12-17",
+     "hora": "15:00",
+     "monto": "$219.912.000",
+     "rubro": "cardiovascular",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "trad": {
+      "en": {
+       "objeto": "36-month supply agreement for vascular prostheses"
+      }
+     }
+    },
+    {
+     "numero": "1057489-362-LP26",
+     "objeto": "Convenio de suministro de introductores arteriales, 36 meses",
+     "apertura": "2026-12-17",
+     "hora": "14:00",
+     "monto": "$178.385.760",
+     "rubro": "cardiovascular",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "trad": {
+      "en": {
+       "objeto": "36-month supply agreement for arterial introducers"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "Hospital del Salvador tenders 36-month agreements for stents, vascular prostheses and arterial introducers",
+     "resumen": "Hospital del Salvador (Servicio de Salud Oriente, Providencia) closed bidding on December 17, 2026, for three 36-month supply agreements: vascular stents (ID 1057489-363-LP26, estimated CLP 191,114,000), vascular prostheses (ID 1057489-360-LP26, CLP 219,912,000) and arterial introducers (ID 1057489-362-LP26, CLP 178,385,760), all categorized on Mercado Público under interventional cardiology and cardiac catheterization lab. The same day, Hospital Dr. Hernán Henríquez Aravena in Temuco closed tender 2133-109-LP26 for coronary angiography and angioplasty services (CLP 359,645,700, 3 months).",
+     "accion": "Vascular stent, prosthesis and arterial introducer suppliers should follow the award of agreements 1057489-363/360/362-LP26 on Mercado Público."
+    }
+   }
+  },
+  {
+   "id": "cl-hospital-el-carmen-plan-estrategico-2026-2030",
+   "nivel": "verde",
+   "tipo": "otro",
+   "rubro": "otros",
+   "fecha": "2026-12-18",
+   "ambito": "Región Metropolitana (Maipú / Cerrillos)",
+   "organismo": "Hospital El Carmen Dr. Luis Valentín Ferrada",
+   "titulo": "Hospital El Carmen presenta su Plan Estratégico Institucional 2026-2030 para mejorar su servicio",
+   "resumen": "El Hospital El Carmen Dr. Luis Valentín Ferrada (Maipú/Cerrillos) presentó, en su último Consejo Técnico Ampliado del año, el Plan Estratégico Institucional 2026-2030, elaborado durante un año junto al Instituto de Salud Pública de la Universidad Andrés Bello. El plan organiza 15 iniciativas en dos etapas (normalización y desarrollo), con foco en disciplina presupuestaria, mejora de procesos asistenciales, clima organizacional y reacreditación institucional. El director, Cristián Gálvez López, mencionó además el objetivo de reducir listas de espera y mejorar la eficiencia de camas y pabellones quirúrgicos.",
+   "accion": "Sin acción directa para proveedores; el plan es un antecedente institucional a seguir para licitaciones futuras de equipamiento y procesos del hospital.",
+   "fuente": {
+    "nombre": "G5 Noticias",
+    "url": "https://g5noticias.cl/2026/12/18/hospital-el-carmen-presenta-estrategias-para-mejorar-su-servicio-y-replicar-buenas-practicas/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Hospital El Carmen presents its 2026-2030 Strategic Plan to improve its service",
+     "resumen": "The Hospital El Carmen Dr. Luis Valentín Ferrada (Maipú/Cerrillos) presented, at its last extended technical council meeting of the year, its 2026-2030 Institutional Strategic Plan, developed over a year with the Universidad Andrés Bello's Institute of Public Health. The plan organizes 15 initiatives in two stages (normalization and development), focused on budget discipline, improved care processes, organizational climate and institutional re-accreditation. The director, Cristián Gálvez López, also mentioned the goal of reducing waiting lists and improving bed and operating-theatre efficiency.",
+     "accion": "No direct action for suppliers; the plan is institutional background to watch for future equipment and process tenders at the hospital."
+    }
+   }
+  },
+  {
+   "id": "cl-isp-retiro-circuitos-respiratorios-alma-lisa-dic2026",
+   "nivel": "rojo",
+   "tipo": "otro",
+   "rubro": "dispositivos",
+   "fecha": "2026-12-18",
+   "ambito": "Nacional",
+   "organismo": "ISP (Instituto de Salud Pública de Chile)",
+   "titulo": "ISP dispone el retiro del mercado de circuitos respiratorios Alma Lisa (Smoothbore), de Intersurgical",
+   "resumen": "Alerta ISP N° 127 840-26, en seguimiento (18/12/2026): retiro del mercado de los circuitos respiratorios marca Alma Lisa (Smoothbore), fabricados por Intersurgical Limited (Reino Unido).",
+   "accion": "Los establecimientos de salud deben verificar existencias del producto y disponer su retiro según la alerta del ISP; reportar incidentes al sistema de tecnovigilancia.",
+   "fuente": {
+    "nombre": "ISP Chile",
+    "url": "https://www.ispch.gob.cl/alerta/circuitos-respiratorios-alma-lisa-smoothbore/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "ISP orders market withdrawal of Alma Lisa (Smoothbore) breathing circuits, made by Intersurgical",
+     "resumen": "ISP Alert No. 127 840-26, under follow-up (12/18/2026): market withdrawal of Alma Lisa (Smoothbore) brand breathing circuits, manufactured by Intersurgical Limited (United Kingdom).",
+     "accion": "Health facilities must verify stock of the product and withdraw it per the ISP alert; report incidents to the technovigilance system."
+    }
+   }
+  },
+  {
    "id": "cl-minsal-plan-nacional-inversiones-salud-2026-2036",
    "nivel": "verde",
    "tipo": "otro",
@@ -21,6 +141,240 @@
      "titulo": "Chile's Health Ministry presents the 2026-2036 National Health Investment Plan: 1,464 initiatives and 35 hospitals under construction",
      "resumen": "On December 17, 2026, Chile's Health Ministry presented a roadmap for investment in infrastructure, medical equipment and health vehicles over the next decade. The plan lists 1,464 initiatives (223 under way) and more than CLP 19.9 trillion for infrastructure alone. It includes 35 hospital projects under construction (34 replacements and one new build), 14 in design to start works from 2029 and 18 in pre-investment. On equipment it mentions a diagnostic plan of USD 5 million a year for four years (3D mammography, dental radiology, ultrasound) and raising radiotherapy units from 46 to 84.",
      "accion": "Medical equipment suppliers: review the pipeline of hospitals under construction and in design to anticipate equipment tenders in the coming years."
+    }
+   }
+  },
+  {
+   "id": "cl-antofagasta-cintas-glucosa-cetona-2258-200-lr26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "diabetes",
+   "etapa": "nueva",
+   "fecha": "2026-12-17",
+   "ambito": "Región de Antofagasta",
+   "organismo": "Hospital Regional de Antofagasta",
+   "titulo": "Diabetes: el Hospital Regional de Antofagasta licita cintas de glucosa y cetona con glucómetros en comodato",
+   "resumen": "El Hospital Regional de Antofagasta publicó el 17 de diciembre de 2026 la licitación 2258-200-LR26 para comprar cintas de glucosa en sangre y de cetona capilar con glucómetros en comodato: 301.920 frascos x25 para pacientes DM1 y DM2, 58.128 frascos x50 para hospitalizados y 240 frascos x10 de cetona pediátrica. Monto estimado igual o superior a 5.000 UTM; el plazo fue extendido. Cierre de ofertas: 19 de enero de 2027.",
+   "accion": "Proveedores de cintas, cetonemia y glucómetros: revisar las bases en Mercado Público y ofertar antes del 19 de enero.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/2258-200-LR26/cintas-para-determinar-glucosa-en-sangre-y-cetona"
+   },
+   "licitaciones": [
+    {
+     "numero": "2258-200-LR26",
+     "objeto": "Cintas de glucosa en sangre y cetona capilar con glucómetros en comodato (3 renglones)",
+     "apertura": "2027-01-19",
+     "rubro": "diabetes",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "trad": {
+      "en": {
+       "objeto": "Blood glucose and capillary ketone test strips with loaned glucometers (3 items)"
+      }
+     }
+    }
+   ],
+   "claves": [
+    "mp:2258-200-LR26"
+   ],
+   "renglones_total": 1,
+   "trad": {
+    "en": {
+     "titulo": "Diabetes: Antofagasta Regional Hospital tenders glucose and ketone strips with loaned glucometers",
+     "resumen": "Antofagasta Regional Hospital published tender 2258-200-LR26 on December 17, 2026 for blood glucose and capillary ketone test strips with loaned glucometers: 301,920 vials of 25 for type 1 and type 2 diabetes patients, 58,128 vials of 50 for inpatients and 240 vials of 10 pediatric ketone strips. Estimated amount of 5,000 UTM or more; the deadline was extended. Bids close on January 19, 2027.",
+     "accion": "Test strip, ketone and glucometer suppliers: review the terms on Mercado Público and bid before January 19."
+    }
+   }
+  },
+  {
+   "id": "cl-penalolen-tiras-lancetas-514862-170-le26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "diabetes",
+   "etapa": "nueva",
+   "fecha": "2026-12-17",
+   "ambito": "Región Metropolitana",
+   "organismo": "Corporación Municipal de Peñalolén (Cormup)",
+   "titulo": "Diabetes: la Corporación Municipal de Peñalolén licita tiras para glicemia, lancetas y tiras de cetona por $25 millones",
+   "resumen": "La Corporación Municipal de Peñalolén publicó el 17 de diciembre de 2026 la licitación 514862-170-LE26 (Insumos Grupo IV – glucómetros): 96.000 tiras reactivas para glicemia, 22.000 lancetas y 2.000 tiras de cetonas en sangre, con un monto estimado de $25.000.000. Cierre de ofertas: 4 de enero de 2027.",
+   "accion": "Proveedores de tiras, lancetas y glucómetros: revisar las bases en Mercado Público y ofertar antes del 4 de enero.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/514862-170-LE26/10033140-insumos-grupo-iv-glucometros"
+   },
+   "licitaciones": [
+    {
+     "numero": "514862-170-LE26",
+     "objeto": "Tiras para glicemia (96.000), lancetas (22.000) y tiras de cetonas (2.000)",
+     "apertura": "2027-01-04",
+     "rubro": "diabetes",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "trad": {
+      "en": {
+       "objeto": "Blood glucose strips (96,000), lancets (22,000) and ketone strips (2,000)"
+      }
+     },
+     "monto": "$25.000.000"
+    }
+   ],
+   "claves": [
+    "mp:514862-170-LE26"
+   ],
+   "renglones_total": 1,
+   "trad": {
+    "en": {
+     "titulo": "Diabetes: Peñalolén Municipal Corporation tenders glucose strips, lancets and ketone strips for CLP 25 million",
+     "resumen": "Peñalolén Municipal Corporation published tender 514862-170-LE26 (Group IV supplies – glucometers) on December 17, 2026: 96,000 blood glucose test strips, 22,000 lancets and 2,000 blood ketone strips, with an estimated amount of CLP 25,000,000. Bids close on January 4, 2027.",
+     "accion": "Strip, lancet and glucometer suppliers: review the terms on Mercado Público and bid before January 4."
+    }
+   }
+  },
+  {
+   "id": "cl-mop-entrega-hospital-salvador-geriatria-dic2026",
+   "nivel": "verde",
+   "tipo": "otro",
+   "rubro": "otros",
+   "fecha": "2026-12-15",
+   "ambito": "Region Metropolitana (Santiago)",
+   "organismo": "Ministerio de Salud / MOP (concesion Hospital del Salvador)",
+   "titulo": "El MOP hace entrega formal al Minsal de las nuevas instalaciones del Hospital del Salvador y el Instituto Nacional de Geriatria",
+   "resumen": "El 15 de diciembre de 2026 el Ministerio de Obras Publicas (MOP) entrego formalmente al Ministerio de Salud las llaves de las nuevas instalaciones del Hospital del Salvador y el Instituto Nacional de Geriatria, dando por terminada la construccion e iniciando la etapa de habilitacion. El complejo (concesion de aproximadamente US$400 millones) suma 641 camas en 172.500 m2: el Hospital del Salvador tendra 360 camas de adultos, 44 de pensionado, 71 de UPC, 30 agudos y 24 de psiquiatria en 26 pabellones, mas resonancia magnetica y dialisis; el Instituto de Geriatria sumara 100 camas de adultos y 12 de pensionado. La apertura al publico sigue prevista para el primer o segundo trimestre de 2027. Participaron la ministra de Salud Ximena Aguilera, el ministro de Obras Publicas Jessica Lopez, los subsecretarios Nicolas Balmaceda (MOP) y Julio Montt (Redes Asistenciales), y la directora general de Concesiones Lorena Herrera.",
+   "accion": "Proveedores de equipamiento medico y servicios para el nuevo Hospital del Salvador: con la entrega de obra civil completada, se espera que avancen en los proximos meses las licitaciones de equipamiento y puesta en marcha antes de la apertura prevista para 2027.",
+   "fuente": {
+    "nombre": "Minsal.cl",
+    "url": "https://www.minsal.cl/ministerio-de-salud-recibe-del-mop-las-nuevas-instalaciones-del-hospital-del-salvador-y-el-instituto-nacional-de-geriatria/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "MOP formally hands over the new Hospital del Salvador and National Geriatrics Institute facilities to Minsal",
+     "resumen": "On December 15, 2026, Chile's Ministry of Public Works (MOP) formally handed over the keys of the new Hospital del Salvador and National Geriatrics Institute facilities to the Ministry of Health, completing construction and starting the commissioning phase. The complex (a roughly US$400 million concession) totals 641 beds across 172,500 m2: Hospital del Salvador will have 360 adult beds, 44 pensioner beds, 71 critical-care beds, 30 acute beds and 24 psychiatry beds across 26 operating rooms, plus MRI and dialysis services; the Geriatrics Institute adds 100 adult beds and 12 pensioner beds. Public opening remains scheduled for Q1-Q2 2027. Health Minister Ximena Aguilera, Public Works Minister Jessica Lopez, undersecretaries Nicolas Balmaceda (MOP) and Julio Montt (Care Networks), and concessions director Lorena Herrera took part.",
+     "accion": "Medical equipment and service suppliers for the new Hospital del Salvador: with civil works now delivered, equipment tenders and commissioning are expected to advance over the coming months ahead of the 2027 opening."
+    }
+   }
+  },
+  {
+   "id": "cl-curico-cintas-glicemia-1003473-62-lr26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "diabetes",
+   "etapa": "nueva",
+   "fecha": "2026-12-15",
+   "ambito": "Región del Maule",
+   "organismo": "Servicio de Salud del Maule – Hospital de Curicó",
+   "titulo": "Diabetes: el Hospital de Curicó licita 4,3 millones de cintas para glicemia capilar",
+   "resumen": "El Hospital de Curicó (Servicio de Salud del Maule) publicó el 15 de diciembre de 2026 la licitación 1003473-62-LR26, contrato de suministro de cintas para determinación de glicemia capilar: 4.320.000 unidades. Monto estimado igual o superior a 5.000 UTM. Cierre de ofertas: 14 de enero de 2027.",
+   "accion": "Proveedores de cintas y glucómetros: revisar las bases (artículo 47, especificaciones técnicas) en Mercado Público y ofertar antes del 14 de enero.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1003473-62-LR26/contrato-de-suministro-cintas-determinacion-glicemia"
+   },
+   "licitaciones": [
+    {
+     "numero": "1003473-62-LR26",
+     "objeto": "Cintas para determinación de glicemia capilar (4.320.000 unidades)",
+     "apertura": "2027-01-14",
+     "rubro": "diabetes",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "trad": {
+      "en": {
+       "objeto": "Capillary blood glucose test strips (4,320,000 units)"
+      }
+     }
+    }
+   ],
+   "claves": [
+    "mp:1003473-62-LR26"
+   ],
+   "renglones_total": 1,
+   "trad": {
+    "en": {
+     "titulo": "Diabetes: Curicó Hospital tenders 4.3 million capillary glucose test strips",
+     "resumen": "Curicó Hospital (Maule Health Service) published tender 1003473-62-LR26 on December 15, 2026, a supply contract for capillary blood glucose test strips: 4,320,000 units. Estimated amount of 5,000 UTM or more. Bids close on January 14, 2027.",
+     "accion": "Test strip and glucometer suppliers: review the terms (article 47, technical specifications) on Mercado Público and bid before January 14."
+    }
+   }
+  },
+  {
+   "id": "cl-hggb-sensores-glucosa-886954-359-lp26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "diabetes",
+   "etapa": "nueva",
+   "fecha": "2026-12-15",
+   "ambito": "Región del Biobío",
+   "organismo": "Hospital Guillermo Grant Benavente (Concepción)",
+   "titulo": "Diabetes: el Hospital Guillermo Grant Benavente licita 9.470 sensores de monitoreo de glucosa",
+   "resumen": "El Hospital Guillermo Grant Benavente de Concepción publicó el 15 de diciembre de 2026 la licitación 886954-359-LP26, convenio de suministro de sensores de glucosa para Pediatría y Diabetología: 9.470 sensores para monitoreo de glucosa libre. Monto estimado entre 1.000 y 2.000 UTM. Cierre de ofertas: 5 de enero de 2027.",
+   "accion": "Proveedores de monitoreo continuo de glucosa: revisar las bases en Mercado Público y ofertar antes del 5 de enero.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/886954-359-LP26/convenio-de-suministro-sensores-de-glucosa-pediatriadiabetologia"
+   },
+   "licitaciones": [
+    {
+     "numero": "886954-359-LP26",
+     "objeto": "Sensores para monitoreo de glucosa (9.470 unidades), Pediatría y Diabetología",
+     "apertura": "2027-01-05",
+     "rubro": "diabetes",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "trad": {
+      "en": {
+       "objeto": "Glucose monitoring sensors (9,470 units), Pediatrics and Diabetology"
+      }
+     }
+    }
+   ],
+   "claves": [
+    "mp:886954-359-LP26"
+   ],
+   "renglones_total": 1,
+   "trad": {
+    "en": {
+     "titulo": "Diabetes: Guillermo Grant Benavente Hospital tenders 9,470 glucose monitoring sensors",
+     "resumen": "Guillermo Grant Benavente Hospital in Concepción published tender 886954-359-LP26 on December 15, 2026, a supply agreement for glucose sensors for Pediatrics and Diabetology: 9,470 glucose monitoring sensors. Estimated amount between 1,000 and 2,000 UTM. Bids close on January 5, 2027.",
+     "accion": "Continuous glucose monitoring suppliers: review the terms on Mercado Público and bid before January 5."
+    }
+   }
+  },
+  {
+   "id": "cl-angol-hemoglucotest-cgm-1075337-57-lr26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "diabetes",
+   "etapa": "nueva",
+   "fecha": "2026-12-14",
+   "ambito": "Región de La Araucanía",
+   "organismo": "Hospital Dr. Mauricio Heyermann Torres de Angol",
+   "titulo": "Diabetes: el Hospital de Angol licita cintas de glucosa y cetona y sensores de monitoreo continuo",
+   "resumen": "El Hospital Dr. Mauricio Heyermann Torres de Angol publicó el 14 de diciembre de 2026 la licitación 1075337-57-LR26, suministro de cintas de hemoglucotest y cetonas con equipo en comodato. Incluye cinta de glucosa para pacientes ambulatorios y hospitalizados, cinta de cetona y sensor de monitoreo continuo de glucosa. Monto estimado igual o superior a 5.000 UTM; el plazo fue extendido. Cierre de ofertas: 14 de enero de 2027.",
+   "accion": "Proveedores de cintas, cetonemia y monitoreo continuo de glucosa: revisar las bases en Mercado Público y ofertar antes del 14 de enero.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1075337-57-LR26/sum-cintas-de-hemoglucotest-hospital-de-angol"
+   },
+   "licitaciones": [
+    {
+     "numero": "1075337-57-LR26",
+     "objeto": "Cintas de glucosa y cetona con equipo en comodato y sensor de monitoreo continuo (4 renglones)",
+     "apertura": "2027-01-14",
+     "rubro": "diabetes",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "trad": {
+      "en": {
+       "objeto": "Glucose and ketone strips with loaned meters and continuous glucose monitoring sensor (4 items)"
+      }
+     }
+    }
+   ],
+   "claves": [
+    "mp:1075337-57-LR26"
+   ],
+   "renglones_total": 1,
+   "trad": {
+    "en": {
+     "titulo": "Diabetes: Angol Hospital tenders glucose and ketone strips and continuous glucose monitoring sensors",
+     "resumen": "Dr. Mauricio Heyermann Torres Hospital in Angol published tender 1075337-57-LR26 on December 14, 2026 for glucose meter strips and ketone strips with loaned equipment. It covers glucose strips for outpatients and inpatients, ketone strips and a continuous glucose monitoring sensor. Estimated amount of 5,000 UTM or more; the deadline was extended. Bids close on January 14, 2027.",
+     "accion": "Strip, ketone and CGM suppliers: review the terms on Mercado Público and bid before January 14."
     }
    }
   },
@@ -90,6 +444,52 @@
      "titulo": "Chile restricts entry of travelers from the Democratic Republic of Congo over Ebola outbreak",
      "resumen": "Through Exempt Resolution No. 1,404 (11/24/2026), Minsal set exceptional entry measures in force until 1/31/2027: non-resident foreigners who were in the DR Congo in the previous 21 days cannot enter (except for humanitarian authorization), and Chilean citizens/residents who were there must undergo a 21-day quarantine. Travelers from 9 other at-risk countries (Angola, Burundi, Central African Republic, Congo, Rwanda, South Sudan, Tanzania, Uganda, Zambia) receive daily epidemiological follow-up. According to the WHO, as of 11/3/2026 there were 10,668 confirmed cases and 5,198 deaths in the DR Congo (48.7% fatality rate) from Bundibugyo ebolavirus, with no approved vaccine or specific treatment; Chile reports no local transmission.",
      "accion": "Travelers must declare their itinerary; those coming from the DR Congo must undergo 21-day home quarantine; travelers from the 9 at-risk countries receive epidemiological evaluation and daily follow-up."
+    }
+   }
+  },
+  {
+   "id": "cl-chilecompra-convenio-marco-insumos-dispositivos-dic2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "dispositivos",
+   "fecha": "2026-12-10",
+   "ambito": "Nacional",
+   "organismo": "Direccion ChileCompra (Ministerio de Hacienda)",
+   "titulo": "ChileCompra licita el nuevo Convenio Marco de Insumos y Dispositivos Medicos, que amplia de 113 a mas de 400 tipos de productos",
+   "resumen": "ChileCompra publico el 3 de diciembre de 2026 la licitacion 2239-8-LR26 para renovar el Convenio Marco de Insumos y Dispositivos Medicos (reemplaza al convenio 2239-21-LR23), ampliando la cobertura de 113 a mas de 400 tipos de productos para hospitales y servicios de salud del pais. El cierre de ofertas es el 26 de enero de 2027 a las 15:15 horas, con apertura tecnica el mismo dia a las 15:30. El convenio excluye protesis y endoprotesis (stents, valvulas), que se siguen comprando por el Convenio Marco de Endoprotesis (2239-15-LR25).",
+   "accion": "Proveedores de insumos y dispositivos medicos generales: revisar las bases en Mercado Publico y ofertar antes del 26 de enero de 2027. Proveedores de endoprotesis/stents/valvulas deben seguir el convenio 2239-15-LR25 por separado.",
+   "fuente": {
+    "nombre": "ChileCompra",
+    "url": "https://www.chilecompra.gob.cl/2026/12/oferta-en-la-licitacion-para-el-nuevo-convenio-marco-de-insumos-y-dispositivos-medicos/"
+   },
+   "licitaciones": [
+    {
+     "numero": "2239-8-LR26",
+     "objeto": "Convenio Marco de Insumos y Dispositivos Medicos (renovacion, de 113 a mas de 400 tipos de productos)",
+     "apertura": "2027-01-26",
+     "hora": "15:30",
+     "rubro": "dispositivos",
+     "lugar": "Mercado Publico (ChileCompra)",
+     "trad": {
+      "en": {
+       "objeto": "Framework Agreement for Medical Supplies and Devices (renewal, expanding from 113 to over 400 product types)"
+      }
+     }
+    }
+   ],
+   "etapa": "publicada, recepcion de ofertas abierta hasta 26/01/2027",
+   "claves": [
+    "convenio marco",
+    "insumos medicos",
+    "dispositivos medicos",
+    "excluye endoprotesis/stents/valvulas"
+   ],
+   "renglones_total": 1,
+   "trad": {
+    "en": {
+     "titulo": "ChileCompra tenders new Medical Supplies and Devices Framework Agreement, expanding from 113 to over 400 product types",
+     "resumen": "ChileCompra published tender 2239-8-LR26 on December 3, 2026 to renew the Medical Supplies and Devices Framework Agreement (replacing agreement 2239-21-LR23), expanding coverage from 113 to over 400 product types for the country's hospitals and health services. Bids close January 26, 2027 at 15:15, with technical opening the same day at 15:30. The agreement excludes prostheses and stent-grafts (stents, valves), which remain under the separate Endoprostheses Framework Agreement (2239-15-LR25).",
+     "accion": "General medical supply and device suppliers: review the terms on Mercado Publico and bid before January 26, 2027. Stent-graft/stent/valve suppliers should follow agreement 2239-15-LR25 separately."
     }
    }
   },
@@ -1100,195 +1500,6 @@
      "titulo": "Trauma: ChileCompra awards new Framework Agreement for Orthopedic and Trauma Endoprostheses to 36 suppliers",
      "resumen": "Chile's Public Procurement Directorate (ChileCompra) awarded the new Framework Agreement for Orthopedic and Trauma Endoprostheses (tender 2239-15-LR25) to 36 suppliers, who will supply the public health network with 268 products across four categories: trauma and orthopedic endoprostheses (hip, knee and shoulder prostheses), surgical support equipment, osteosynthesis devices, and trauma fixation systems. The agreement allows in-transit and consignment purchases, with per-order values between 30 and 25,000 UTM, and runs for 36 months, extendable by a further 12. The agreement's electronic store went live on Mercado Público starting in April 2026, once suppliers were accredited.",
      "accion": "Suppliers of endoprostheses, osteosynthesis and trauma fixation devices should check whether they are among the 36 awarded suppliers and review the 268-product catalog enabled on the Mercado Público electronic store (framework agreement 2239-15-LR25) to take part in purchase orders from hospitals nationwide."
-    }
-   }
-  },
-  {
-   "id": "cl-chilecompra-convenio-marco-insumos-dispositivos-dic2026",
-   "nivel": "amarillo",
-   "tipo": "licitacion",
-   "rubro": "dispositivos",
-   "fecha": "2026-12-10",
-   "ambito": "Nacional",
-   "organismo": "Direccion ChileCompra (Ministerio de Hacienda)",
-   "titulo": "ChileCompra licita el nuevo Convenio Marco de Insumos y Dispositivos Medicos, que amplia de 113 a mas de 400 tipos de productos",
-   "resumen": "ChileCompra publico el 3 de diciembre de 2026 la licitacion 2239-8-LR26 para renovar el Convenio Marco de Insumos y Dispositivos Medicos (reemplaza al convenio 2239-21-LR23), ampliando la cobertura de 113 a mas de 400 tipos de productos para hospitales y servicios de salud del pais. El cierre de ofertas es el 26 de enero de 2027 a las 15:15 horas, con apertura tecnica el mismo dia a las 15:30. El convenio excluye protesis y endoprotesis (stents, valvulas), que se siguen comprando por el Convenio Marco de Endoprotesis (2239-15-LR25).",
-   "accion": "Proveedores de insumos y dispositivos medicos generales: revisar las bases en Mercado Publico y ofertar antes del 26 de enero de 2027. Proveedores de endoprotesis/stents/valvulas deben seguir el convenio 2239-15-LR25 por separado.",
-   "fuente": {
-    "nombre": "ChileCompra",
-    "url": "https://www.chilecompra.gob.cl/2026/12/oferta-en-la-licitacion-para-el-nuevo-convenio-marco-de-insumos-y-dispositivos-medicos/"
-   },
-   "licitaciones": [
-    {
-     "numero": "2239-8-LR26",
-     "objeto": "Convenio Marco de Insumos y Dispositivos Medicos (renovacion, de 113 a mas de 400 tipos de productos)",
-     "apertura": "2027-01-26",
-     "hora": "15:30",
-     "rubro": "dispositivos",
-     "lugar": "Mercado Publico (ChileCompra)",
-     "trad": {
-      "en": {
-       "objeto": "Framework Agreement for Medical Supplies and Devices (renewal, expanding from 113 to over 400 product types)"
-      }
-     }
-    }
-   ],
-   "etapa": "publicada, recepcion de ofertas abierta hasta 26/01/2027",
-   "claves": [
-    "convenio marco",
-    "insumos medicos",
-    "dispositivos medicos",
-    "excluye endoprotesis/stents/valvulas"
-   ],
-   "renglones_total": 1,
-   "trad": {
-    "en": {
-     "titulo": "ChileCompra tenders new Medical Supplies and Devices Framework Agreement, expanding from 113 to over 400 product types",
-     "resumen": "ChileCompra published tender 2239-8-LR26 on December 3, 2026 to renew the Medical Supplies and Devices Framework Agreement (replacing agreement 2239-21-LR23), expanding coverage from 113 to over 400 product types for the country's hospitals and health services. Bids close January 26, 2027 at 15:15, with technical opening the same day at 15:30. The agreement excludes prostheses and stent-grafts (stents, valves), which remain under the separate Endoprostheses Framework Agreement (2239-15-LR25).",
-     "accion": "General medical supply and device suppliers: review the terms on Mercado Publico and bid before January 26, 2027. Stent-graft/stent/valve suppliers should follow agreement 2239-15-LR25 separately."
-    }
-   }
-  },
-  {
-   "id": "cl-mop-entrega-hospital-salvador-geriatria-dic2026",
-   "nivel": "verde",
-   "tipo": "otro",
-   "rubro": "otros",
-   "fecha": "2026-12-15",
-   "ambito": "Region Metropolitana (Santiago)",
-   "organismo": "Ministerio de Salud / MOP (concesion Hospital del Salvador)",
-   "titulo": "El MOP hace entrega formal al Minsal de las nuevas instalaciones del Hospital del Salvador y el Instituto Nacional de Geriatria",
-   "resumen": "El 15 de diciembre de 2026 el Ministerio de Obras Publicas (MOP) entrego formalmente al Ministerio de Salud las llaves de las nuevas instalaciones del Hospital del Salvador y el Instituto Nacional de Geriatria, dando por terminada la construccion e iniciando la etapa de habilitacion. El complejo (concesion de aproximadamente US$400 millones) suma 641 camas en 172.500 m2: el Hospital del Salvador tendra 360 camas de adultos, 44 de pensionado, 71 de UPC, 30 agudos y 24 de psiquiatria en 26 pabellones, mas resonancia magnetica y dialisis; el Instituto de Geriatria sumara 100 camas de adultos y 12 de pensionado. La apertura al publico sigue prevista para el primer o segundo trimestre de 2027. Participaron la ministra de Salud Ximena Aguilera, el ministro de Obras Publicas Jessica Lopez, los subsecretarios Nicolas Balmaceda (MOP) y Julio Montt (Redes Asistenciales), y la directora general de Concesiones Lorena Herrera.",
-   "accion": "Proveedores de equipamiento medico y servicios para el nuevo Hospital del Salvador: con la entrega de obra civil completada, se espera que avancen en los proximos meses las licitaciones de equipamiento y puesta en marcha antes de la apertura prevista para 2027.",
-   "fuente": {
-    "nombre": "Minsal.cl",
-    "url": "https://www.minsal.cl/ministerio-de-salud-recibe-del-mop-las-nuevas-instalaciones-del-hospital-del-salvador-y-el-instituto-nacional-de-geriatria/"
-   },
-   "trad": {
-    "en": {
-     "titulo": "MOP formally hands over the new Hospital del Salvador and National Geriatrics Institute facilities to Minsal",
-     "resumen": "On December 15, 2026, Chile's Ministry of Public Works (MOP) formally handed over the keys of the new Hospital del Salvador and National Geriatrics Institute facilities to the Ministry of Health, completing construction and starting the commissioning phase. The complex (a roughly US$400 million concession) totals 641 beds across 172,500 m2: Hospital del Salvador will have 360 adult beds, 44 pensioner beds, 71 critical-care beds, 30 acute beds and 24 psychiatry beds across 26 operating rooms, plus MRI and dialysis services; the Geriatrics Institute adds 100 adult beds and 12 pensioner beds. Public opening remains scheduled for Q1-Q2 2027. Health Minister Ximena Aguilera, Public Works Minister Jessica Lopez, undersecretaries Nicolas Balmaceda (MOP) and Julio Montt (Care Networks), and concessions director Lorena Herrera took part.",
-     "accion": "Medical equipment and service suppliers for the new Hospital del Salvador: with civil works now delivered, equipment tenders and commissioning are expected to advance over the coming months ahead of the 2027 opening."
-    }
-   }
-  },
-  {
-   "id": "cl-hdelsalvador-stent-protesis-vasculares-dic2026",
-   "nivel": "amarillo",
-   "tipo": "licitacion",
-   "rubro": "cardiovascular",
-   "fecha": "2026-12-18",
-   "ambito": "Región Metropolitana",
-   "organismo": "Servicio de Salud Oriente - Hospital del Salvador",
-   "titulo": "El Hospital del Salvador licitó convenios de 36 meses para stents, prótesis vasculares e introductores arteriales",
-   "resumen": "El Hospital del Salvador (Servicio de Salud Oriente, Providencia) tuvo el 17 de diciembre de 2026 el cierre de ofertas de tres convenios de suministro por 36 meses: stents vasculares (ID 1057489-363-LP26, monto estimado $191.114.000), prótesis vasculares (ID 1057489-360-LP26, $219.912.000) e introductores arteriales (ID 1057489-362-LP26, $178.385.760), todos categorizados en Mercado Público bajo cardiología intervencional y laboratorio de cateterización cardíaca. En paralelo, el Hospital Dr. Hernán Henríquez Aravena de Temuco cerró el mismo día la licitación 2133-109-LP26 por el servicio de coronariografía y angioplastia ($359.645.700, 3 meses).",
-   "accion": "Proveedores de stents, prótesis vasculares e introductores arteriales: seguir la adjudicación de los convenios 1057489-363/360/362-LP26 en Mercado Público.",
-   "fuente": {
-    "nombre": "Mercado Público (vía GestorPúblico)",
-    "url": "https://www.mercadopublico.cl/fichaLicitacion.html?idLicitacion=1057489-363-LP26"
-   },
-   "etapa": "apertura realizada",
-   "claves": [
-    "1057489-363-LP26",
-    "1057489-360-LP26",
-    "1057489-362-LP26"
-   ],
-   "renglones_total": 3,
-   "licitaciones": [
-    {
-     "numero": "1057489-363-LP26",
-     "objeto": "Convenio de suministro de stents vasculares, 36 meses",
-     "apertura": "2026-12-17",
-     "hora": "15:00",
-     "monto": "$191.114.000",
-     "rubro": "cardiovascular",
-     "lugar": "Mercado Público · cierre de ofertas",
-     "trad": {
-      "en": {
-       "objeto": "36-month supply agreement for vascular stents"
-      }
-     }
-    },
-    {
-     "numero": "1057489-360-LP26",
-     "objeto": "Convenio de suministro de prótesis vasculares, 36 meses",
-     "apertura": "2026-12-17",
-     "hora": "15:00",
-     "monto": "$219.912.000",
-     "rubro": "cardiovascular",
-     "lugar": "Mercado Público · cierre de ofertas",
-     "trad": {
-      "en": {
-       "objeto": "36-month supply agreement for vascular prostheses"
-      }
-     }
-    },
-    {
-     "numero": "1057489-362-LP26",
-     "objeto": "Convenio de suministro de introductores arteriales, 36 meses",
-     "apertura": "2026-12-17",
-     "hora": "14:00",
-     "monto": "$178.385.760",
-     "rubro": "cardiovascular",
-     "lugar": "Mercado Público · cierre de ofertas",
-     "trad": {
-      "en": {
-       "objeto": "36-month supply agreement for arterial introducers"
-      }
-     }
-    }
-   ],
-   "trad": {
-    "en": {
-     "titulo": "Hospital del Salvador tenders 36-month agreements for stents, vascular prostheses and arterial introducers",
-     "resumen": "Hospital del Salvador (Servicio de Salud Oriente, Providencia) closed bidding on December 17, 2026, for three 36-month supply agreements: vascular stents (ID 1057489-363-LP26, estimated CLP 191,114,000), vascular prostheses (ID 1057489-360-LP26, CLP 219,912,000) and arterial introducers (ID 1057489-362-LP26, CLP 178,385,760), all categorized on Mercado Público under interventional cardiology and cardiac catheterization lab. The same day, Hospital Dr. Hernán Henríquez Aravena in Temuco closed tender 2133-109-LP26 for coronary angiography and angioplasty services (CLP 359,645,700, 3 months).",
-     "accion": "Vascular stent, prosthesis and arterial introducer suppliers should follow the award of agreements 1057489-363/360/362-LP26 on Mercado Público."
-    }
-   }
-  },
-  {
-   "id": "cl-hospital-el-carmen-plan-estrategico-2026-2030",
-   "nivel": "verde",
-   "tipo": "otro",
-   "rubro": "otros",
-   "fecha": "2026-12-18",
-   "ambito": "Región Metropolitana (Maipú / Cerrillos)",
-   "organismo": "Hospital El Carmen Dr. Luis Valentín Ferrada",
-   "titulo": "Hospital El Carmen presenta su Plan Estratégico Institucional 2026-2030 para mejorar su servicio",
-   "resumen": "El Hospital El Carmen Dr. Luis Valentín Ferrada (Maipú/Cerrillos) presentó, en su último Consejo Técnico Ampliado del año, el Plan Estratégico Institucional 2026-2030, elaborado durante un año junto al Instituto de Salud Pública de la Universidad Andrés Bello. El plan organiza 15 iniciativas en dos etapas (normalización y desarrollo), con foco en disciplina presupuestaria, mejora de procesos asistenciales, clima organizacional y reacreditación institucional. El director, Cristián Gálvez López, mencionó además el objetivo de reducir listas de espera y mejorar la eficiencia de camas y pabellones quirúrgicos.",
-   "accion": "Sin acción directa para proveedores; el plan es un antecedente institucional a seguir para licitaciones futuras de equipamiento y procesos del hospital.",
-   "fuente": {
-    "nombre": "G5 Noticias",
-    "url": "https://g5noticias.cl/2026/12/18/hospital-el-carmen-presenta-estrategias-para-mejorar-su-servicio-y-replicar-buenas-practicas/"
-   },
-   "trad": {
-    "en": {
-     "titulo": "Hospital El Carmen presents its 2026-2030 Strategic Plan to improve its service",
-     "resumen": "The Hospital El Carmen Dr. Luis Valentín Ferrada (Maipú/Cerrillos) presented, at its last extended technical council meeting of the year, its 2026-2030 Institutional Strategic Plan, developed over a year with the Universidad Andrés Bello's Institute of Public Health. The plan organizes 15 initiatives in two stages (normalization and development), focused on budget discipline, improved care processes, organizational climate and institutional re-accreditation. The director, Cristián Gálvez López, also mentioned the goal of reducing waiting lists and improving bed and operating-theatre efficiency.",
-     "accion": "No direct action for suppliers; the plan is institutional background to watch for future equipment and process tenders at the hospital."
-    }
-   }
-  },
-  {
-   "id": "cl-isp-retiro-circuitos-respiratorios-alma-lisa-dic2026",
-   "nivel": "rojo",
-   "tipo": "otro",
-   "rubro": "dispositivos",
-   "fecha": "2026-12-18",
-   "ambito": "Nacional",
-   "organismo": "ISP (Instituto de Salud Pública de Chile)",
-   "titulo": "ISP dispone el retiro del mercado de circuitos respiratorios Alma Lisa (Smoothbore), de Intersurgical",
-   "resumen": "Alerta ISP N° 127 840-26, en seguimiento (18/12/2026): retiro del mercado de los circuitos respiratorios marca Alma Lisa (Smoothbore), fabricados por Intersurgical Limited (Reino Unido).",
-   "accion": "Los establecimientos de salud deben verificar existencias del producto y disponer su retiro según la alerta del ISP; reportar incidentes al sistema de tecnovigilancia.",
-   "fuente": {
-    "nombre": "ISP Chile",
-    "url": "https://www.ispch.gob.cl/alerta/circuitos-respiratorios-alma-lisa-smoothbore/"
-   },
-   "trad": {
-    "en": {
-     "titulo": "ISP orders market withdrawal of Alma Lisa (Smoothbore) breathing circuits, made by Intersurgical",
-     "resumen": "ISP Alert No. 127 840-26, under follow-up (12/18/2026): market withdrawal of Alma Lisa (Smoothbore) brand breathing circuits, manufactured by Intersurgical Limited (United Kingdom).",
-     "accion": "Health facilities must verify stock of the product and withdraw it per the ISP alert; report incidents to the technovigilance system."
     }
    }
   }
