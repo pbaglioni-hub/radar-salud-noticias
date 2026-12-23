@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22",
+ "actualizado": "2026-12-23",
  "noticias": [
   {
    "id": "es-ted-76c7f84d-4e84-4ef4-bee9-3cb0cb0c22d3",
@@ -4877,6 +4877,29 @@
      "titulo": "Diabetes: Servicio de Salud - Servicios Centrales tenders 1 diabetes item worth 76.828 €",
      "resumen": "Servicio de Salud - Servicios Centrales published \"CCompras_Sistema Dinámico de Adquisición para la contratación del suministro de material desechable sanitario de enfermería para el Servicio de Salud del Principado de Asturias\" (1 of 14 items are diabetes). Products: diabetes. Estimated value of the diabetes items: 76.828 €. Bid deadline: 29/9/2027 23:59. Detected automatically on PLACSP.",
      "accion": "Suppliers of diabetes: review the items and attachments and bid before 29/9/2027."
+    }
+   }
+  },
+  {
+   "id": "es-aemps-ps54-2026-freestyle-libre-perdida-senal",
+   "nivel": "rojo",
+   "tipo": "otro",
+   "rubro": "diabetes",
+   "fecha": "2026-12-22",
+   "ambito": "Nacional",
+   "organismo": "AEMPS",
+   "titulo": "La AEMPS informa de problemas de seguridad y pérdida de señal en las apps para diabetes FreeStyle Libre 3 y Libre, de Abbott",
+   "resumen": "Nota Informativa PS 54/2026 (22/12/2026): una vulnerabilidad de ciberseguridad y una actualización de octubre de 2026 causaron pérdida persistente de señal del sensor en versiones de las apps FreeStyle Libre 3 (iOS 3.4.0-3.6.8, Android 3.3.1-3.6.8) y Libre (iOS/Android 1.4.0-1.4.1), usadas para el monitoreo continuo de glucosa en diabetes. Abbott publicó una nueva versión que corrige ambos problemas.",
+   "accion": "Actualizar a FreeStyle Libre 3 versión 3.6.10 o posterior, o Libre versión 1.4.2 o posterior; si la lectura no coincide con los síntomas, verificar con glucómetro de punción digital. Los profesionales sanitarios deben informar a los usuarios y pedirles que actualicen la app. Notificar incidentes por NotificaPS (notificaps.aemps.es).",
+   "fuente": {
+    "nombre": "AEMPS - Nota Informativa PS 54/2026",
+    "url": "https://www.aemps.gob.es/informa/la-aemps-informa-de-problemas-de-seguridad-y-perdida-de-senal-en-las-aplicaciones-para-la-diabetes-freestyle-libre-3-y-libre-de-abbott/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "AEMPS reports security problems and signal loss in Abbott's FreeStyle Libre 3 and Libre diabetes apps",
+     "resumen": "Safety Notice PS 54/2026 (12/22/2026): a cybersecurity vulnerability and an October 2026 update caused persistent sensor signal loss in versions of the FreeStyle Libre 3 app (iOS 3.4.0-3.6.8, Android 3.3.1-3.6.8) and the Libre app (iOS/Android 1.4.0-1.4.1), used for continuous glucose monitoring in diabetes. Abbott released a new version fixing both issues.",
+     "accion": "Update to FreeStyle Libre 3 version 3.6.10 or later, or Libre version 1.4.2 or later; if the reading doesn't match symptoms, verify with a fingerstick blood glucose meter. Healthcare professionals should inform users and ask them to update the app. Report incidents through NotificaPS (notificaps.aemps.es)."
     }
    }
   }

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22",
+ "actualizado": "2026-12-23",
  "noticias": [
   {
    "id": "cl-minsal-plan-nacional-inversiones-salud-2026-2036",
@@ -1266,6 +1266,29 @@
      "titulo": "Hospital El Carmen presents its 2026-2030 Strategic Plan to improve its service",
      "resumen": "The Hospital El Carmen Dr. Luis Valentín Ferrada (Maipú/Cerrillos) presented, at its last extended technical council meeting of the year, its 2026-2030 Institutional Strategic Plan, developed over a year with the Universidad Andrés Bello's Institute of Public Health. The plan organizes 15 initiatives in two stages (normalization and development), focused on budget discipline, improved care processes, organizational climate and institutional re-accreditation. The director, Cristián Gálvez López, also mentioned the goal of reducing waiting lists and improving bed and operating-theatre efficiency.",
      "accion": "No direct action for suppliers; the plan is institutional background to watch for future equipment and process tenders at the hospital."
+    }
+   }
+  },
+  {
+   "id": "cl-isp-retiro-circuitos-respiratorios-alma-lisa-dic2026",
+   "nivel": "rojo",
+   "tipo": "otro",
+   "rubro": "dispositivos",
+   "fecha": "2026-12-18",
+   "ambito": "Nacional",
+   "organismo": "ISP (Instituto de Salud Pública de Chile)",
+   "titulo": "ISP dispone el retiro del mercado de circuitos respiratorios Alma Lisa (Smoothbore), de Intersurgical",
+   "resumen": "Alerta ISP N° 127 840-26, en seguimiento (18/12/2026): retiro del mercado de los circuitos respiratorios marca Alma Lisa (Smoothbore), fabricados por Intersurgical Limited (Reino Unido).",
+   "accion": "Los establecimientos de salud deben verificar existencias del producto y disponer su retiro según la alerta del ISP; reportar incidentes al sistema de tecnovigilancia.",
+   "fuente": {
+    "nombre": "ISP Chile",
+    "url": "https://www.ispch.gob.cl/alerta/circuitos-respiratorios-alma-lisa-smoothbore/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "ISP orders market withdrawal of Alma Lisa (Smoothbore) breathing circuits, made by Intersurgical",
+     "resumen": "ISP Alert No. 127 840-26, under follow-up (12/18/2026): market withdrawal of Alma Lisa (Smoothbore) brand breathing circuits, manufactured by Intersurgical Limited (United Kingdom).",
+     "accion": "Health facilities must verify stock of the product and withdraw it per the ISP alert; report incidents to the technovigilance system."
     }
    }
   }
