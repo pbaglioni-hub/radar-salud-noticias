@@ -1,6 +1,407 @@
 {
  "corridas": [
   {
+   "fecha": "2026-12-23T13:46:27.999Z",
+   "cambios": [
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-comprar-38-37-0622-lpu26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-119940789-inssjp-gad-inssjp-1666-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-118989295-inssjp-gad-inssjp-1694-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-119009035-inssjp-gad-inssjp-1687-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-62956777-inssjp-gad-inssjp-1689-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-71605805-inssjp-gad-inssjp-1696-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-89581594-inssjp-gad-inssjp-1699-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-121060509-inssjp-ugliii-inssjp-1958-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-118900776-inssjp-uglxxvi-inssjp-762-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-117066950-inssjp-uglxx-inssjp-887-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-121715345-inssjp-uglxvii-inssjp-920-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-121752003-inssjp-uglxvii-inssjp-921-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-121026004-inssjp-uglxvii-inssjp-924-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-107148140-inssjp-uglxv-inssjp-1499-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-117798556-inssjp-uglix-inssjp-1547-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-114104718-inssjp-uglix-inssjp-1548-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-120727414-inssjp-uglxvi-inssjp-2032-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2024-26373961-3097-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-122334445-inssjp-uglxxviii-inssj-443-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-120025129-inssjp-uglxxx-inssjp-1026-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-112625099-inssjp-uglxxx-inssjp-1028-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-120258941-inssjp-uglvi-inssjp-3873-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-116568588-inssjp-uglxxx-inssjp-1028-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-120000939-inssjp-uglxxx-inssjp-1029-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-114503466-inssjp-uglxxx-inssjp-1030-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-117159648-inssjp-uglxxxiv-inssjp-361-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-91040763-inssjp-uglvi-inssjp-3875-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-117966317-inssjp-uglxiv-inssjp-1389-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-122712419-inssjp-uglvi-inssjp-3861-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-117146964-inssjp-uglxiii-inssjp-652-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-115661495-inssjp-uglxiii-inssjp-653-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-120762228-inssjp-uglvi-inssjp-3847-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-119062902-inssjp-uglxxxi-inssjp-949-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-118814667-inssjp-uglxxxi-inssjp-952-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-119433707-inssjp-ugliii-inssjp-1981-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-116131521-inssjp-uglvii-inssjp-2421-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-11505614-1568-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-119687819-inssjp-uglxi-inssjp-2024-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-118507264-inssjp-uglviii-inssjp-2415-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-89850745-1836-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-117258479-inssjp-uglvii-inssjp-2429-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-123109880-inssjp-uglvi-inssjp-3887-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-56452776-inssjp-uglx-inssjp-3027-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-123022113-inssjp-ugliii-inssjp-1987-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-108768285-inssjp-uglix-inssjp-1579-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-91740443-inssjp-gesp-inssjp-136-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "mx",
+     "id": "mx-comprasmx-la-07-110-007000999-t-66-2027",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "mx",
+     "id": "mx-comprasmx-la-07-110-007000999-t-64-2027",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "mx",
+     "id": "mx-comprasmx-la-07-110-007000999-t-80-2027",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "mx",
+     "id": "mx-comprasmx-la-50-gyr-050gyr036-n-57-2026",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "mx",
+     "id": "mx-comprasmx-la-50-gyr-050gyr018-t-35-2027",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "mx",
+     "id": "mx-comprasmx-la-50-gyr-050gyr002-t-35-2027",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "mx",
+     "id": "mx-comprasmx-la-56-ayo-056ayo939-n-1-2027",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "mx",
+     "id": "mx-comprasmx-la-50-gyr-050gyr028-n-38-2027",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "mx",
+     "id": "mx-comprasmx-la-50-gyr-050gyr013-n-40-2027",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "mx",
+     "id": "mx-comprasmx-la-56-ayo-056ayo954-n-257-2026",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "mx",
+     "id": "mx-comprasmx-la-50-gyr-050gyr063-n-5-2027",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "mx",
+     "id": "mx-comprasmx-la-50-gyr-050gyr031-n-29-2027",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "mx",
+     "id": "mx-comprasmx-la-50-gyr-050gyr059-t-5-2027",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "mx",
+     "id": "mx-comprasmx-la-50-gyr-050gyr003-t-14-2027",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "mx",
+     "id": "mx-comprasmx-la-50-gyr-050gyr023-n-18-2027",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "mx",
+     "id": "mx-comprasmx-la-50-gyr-050gyr058-n-286-2026",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "mx",
+     "id": "mx-comprasmx-la-50-gyr-050gyr998-t-8-2027",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "mx",
+     "id": "mx-comprasmx-la-50-gyr-050gyr058-t-287-2026",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "mx",
+     "id": "mx-comprasmx-ia-50-gyr-050gyr055-n-19-2027",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "mx",
+     "id": "mx-comprasmx-la-56-ayo-056ayo932-n-1-2027",
+     "etapa": "nueva"
+    }
+   ]
+  },
+  {
    "fecha": "2026-12-23T11:35:12.329Z",
    "cambios": [
     {
@@ -3633,23 +4034,6 @@
      "tipo": "nuevo",
      "pais": "br",
      "id": "br-pncp-92787118000120-1-001177-2026",
-     "etapa": "nueva"
-    }
-   ]
-  },
-  {
-   "fecha": "2026-12-17T14:51:10.966Z",
-   "cambios": [
-    {
-     "tipo": "nuevo",
-     "pais": "br",
-     "id": "br-pncp-36507127000149-1-000252-2026",
-     "etapa": "adjudicacion"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "br",
-     "id": "br-pncp-82951351000142-1-000829-2026",
      "etapa": "nueva"
     }
    ]
