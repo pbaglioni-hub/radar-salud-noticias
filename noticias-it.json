@@ -759,6 +759,50 @@
    }
   },
   {
+   "id": "it-sardegna-rtcgm-897030-2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "diabetes",
+   "etapa": "nueva",
+   "fecha": "2026-12-23",
+   "ambito": "Cagliari (Cerdeña)",
+   "organismo": "Regione Autonoma della Sardegna",
+   "titulo": "Diabetes: Cerdeña licita monitoreo continuo de glucosa (rtCGM) por 44 millones de euros",
+   "resumen": "La Región Autónoma de Cerdeña publicó en TED (aviso 897030-2026) la licitación \"Diabetologia Territoriale\": un lote de sistemas de monitoreo de glucosa en tiempo real (rtCGM) para pacientes adultos y pediátricos, con un valor estimado de 44.017.609 €. Cierre de ofertas: 17 de febrero de 2027.",
+   "accion": "Proveedores de monitoreo continuo de glucosa: revisar los pliegos y ofertar antes del 17 de febrero.",
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 897030-2026",
+    "url": "https://ted.europa.eu/es/notice/-/detail/897030-2026"
+   },
+   "licitaciones": [
+    {
+     "numero": "Lote 1 (TED 897030-2026)",
+     "objeto": "Sistemas de monitoreo glucémico en tiempo real (rtCGM) para adultos y pediátricos",
+     "apertura": "2027-02-17",
+     "rubro": "diabetes",
+     "lugar": "TED · cierre de ofertas",
+     "trad": {
+      "en": {
+       "objeto": "Real-time glucose monitoring systems (rtCGM) for adult and pediatric patients"
+      }
+     },
+     "monto": "44.017.609 €"
+    }
+   ],
+   "claves": [
+    "ted:897030-2026",
+    "tedproc:59cf6b2b-39eb-4622-b419-3f7603463509"
+   ],
+   "renglones_total": 1,
+   "trad": {
+    "en": {
+     "titulo": "Diabetes: Sardinia tenders real-time continuous glucose monitoring (rtCGM) worth EUR 44 million",
+     "resumen": "The Autonomous Region of Sardinia published the \"Diabetologia Territoriale\" tender on TED (notice 897030-2026): one lot of real-time glucose monitoring systems (rtCGM) for adult and pediatric patients, with an estimated value of EUR 44,017,609. Bids close on February 17, 2027.",
+     "accion": "Continuous glucose monitoring suppliers: review the tender documents and bid before February 17."
+    }
+   }
+  },
+  {
    "id": "it-ted-eebe72f2-a3b0-4bf9-bca5-dffc8599649b",
    "nivel": "amarillo",
    "tipo": "licitacion",
