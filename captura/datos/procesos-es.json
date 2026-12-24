@@ -1,6 +1,786 @@
 {
- "actualizado": "2026-12-23",
+ "actualizado": "2026-12-24",
  "procesos": [
+  {
+   "id": "es-ted-3629e365-5223-4a25-bc0e-28b437d9daf5",
+   "pais": "es",
+   "fuentes": [
+    "TED",
+    "PLACSP"
+   ],
+   "claves": [
+    "ted:895719-2026",
+    "tedproc:3629e365-5223-4a25-bc0e-28b437d9daf5",
+    "exp:es:2026/A/SUM/0323",
+    "placsp:19988190"
+   ],
+   "titulo": "Suministro de diversas especialidades farmacéuticas con destino al servicio de farmacia del hospital de MAZ M.C.S.S. Nº11.",
+   "comprador": "Gerencia de MAZ Mútua de Accidentes de Trabajo y Enfermedades Profesionales de la Seguridad Social nº 11",
+   "lugar": "Zaragoza",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-23",
+   "fechaCierre": "2026-08-21T23:59",
+   "montoEstimado": 726375.6600000001,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/es/notice/-/detail/895719-2026",
+   "renglonesTotal": 51,
+   "renglones": [
+    {
+     "numero": "Lote 18",
+     "descripcion": "Lote 18 Contraste para resonancia Gadolinio",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33600000",
+     "valorTotalEstimado": 38640.24,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 895719-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/895719-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "MAPE ASESORES, S.A.",
+    "MEDICARE PHARMA S.L.",
+    "LABORATORIOS NORMON, S.A.",
+    "ABBVIE SPAIN, S.L.U.",
+    "KERN PHARMA, S.L.",
+    "TEVA PHARMA SLU",
+    "MEDOCHEMIE IBERIA SA SUCURSAL EN ESPAÑA",
+    "LABORATORIO REIG JOFRE, S.A.",
+    "B. BRAUN MEDICAL, S.A.",
+    "LABORATORIOS FARMACÉUTICOS GUERBET, S.A.",
+    "ACCORD HEALTHCARE, SLU",
+    "Baxter, S.L.",
+    "FIDIA FARMACÉUTICA, S.L.U.",
+    "CORZA MEDICAL S.L.",
+    "CSL BEHRING, S.A.",
+    "ALTAN PHARMACEUTICALS, S.A.",
+    "HOSPIMED SL",
+    "MANA PHARMA SL",
+    "Otsuka Pharmaceutical, S.A."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 895719-2026: MAPE ASESORES, S.A., MEDICARE PHARMA S.L., MAPE ASESORES, S.A., LABORATORIOS NORMON, S.A., ABBVIE SPAIN, S.L.U., KERN PHARMA, S.L.",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en TED 895719-2026: MAPE ASESORES, S.A., MEDICARE PHARMA S.L., MAPE ASESORES, S.A., LABORATORIOS NORMON, S.A., ABBVIE SPAIN, S.L.U., KERN PHARMA, S.L."
+    },
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en PLACSP: MAPE ASESORES, S.A., MEDICARE PHARMA S.L., LABORATORIOS NORMON, S.A., ABBVIE SPAIN, S.L.U., KERN PHARMA, S.L., TEVA PHARMA SLU"
+    },
+    {
+     "fecha": "2026-12-24",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en TED 895719-2026: MAPE ASESORES, S.A., MEDICARE PHARMA S.L., MAPE ASESORES, S.A., LABORATORIOS NORMON, S.A., ABBVIE SPAIN, S.L.U., KERN PHARMA, S.L."
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-24"
+  },
+  {
+   "id": "es-ted-87c508e0-30bc-43d9-aed4-c863ffeabdc8",
+   "pais": "es",
+   "fuentes": [
+    "TED",
+    "PLACSP"
+   ],
+   "claves": [
+    "ted:896870-2026",
+    "tedproc:87c508e0-30bc-43d9-aed4-c863ffeabdc8",
+    "exp:es:SAS_Z2_2027_PA_89",
+    "placsp:21193284"
+   ],
+   "titulo": "Suministro de Material Coronario para el Servicio de Hemodinámica/Cardiología del Hospital Universitario Miguel Servet de Zaragoza",
+   "comprador": "Gerencia Sector Sanitario de Zaragoza 2",
+   "lugar": "Zaragoza",
+   "modalidad": "cn-standard",
+   "fechaPublicacion": "2026-12-23",
+   "fechaCierre": "2027-01-25",
+   "montoEstimado": 3606829.37,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/es/notice/-/detail/896870-2026",
+   "renglonesTotal": 43,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Lote 1: Guia para Actp de 190 Cm. De L. 0'014 D. Cuerpo Proximal Acero Inox. Recubierto de Ptfe Hidrocoat. Alma Distal de Elastinite Intermedia y Punta Recubierta Espirales. Punta 3 Cm. Radiopaca En J. Avance Atraumatico. Esteril.",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 16641.15,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 2",
+     "descripcion": "Lote 10: Guia Actp Recta para Angioplastia Coronaria de 0,014\" de D. de 180 Cm. de L. De Acero Inoxidable. Cubierta Hidrofilica y Ptfe. Diseño con Posibilidad de Rotar en 3d. Tipo Asahision o Equivalente. Esteril.",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 653520,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 3",
+     "descripcion": "Lote 11: Guia Angiografica Alto Soporte De 300 Cm. de L. 0,14\". Recta. Con Punta J 30 Mm. Tipo Midalenweight Universal II o Equivalente. Esteril",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 373440,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 4",
+     "descripcion": "Lote 12: Guia Actp para Angioplastia Coronaria Punta Recta 3 Cm. de 0,010\" De D. de 330 Cm. de L. De Acero Inoxidable. Cubierta Hidrofilica y Silicona. Tipo Asahi Rg3 o Equivalente. Esteril.",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 7432.36,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 5",
+     "descripcion": "Lote 13: Guia Actp. para Angioplastia Coronaria de 0,014\" de D. De 200 Cm. de L. Punta de 12 G Peso sin Cubrir Hidrofilicamente. De Acero Inoxidable, Platino y Ptfe. Diseño para Perforacion en Oclusion Cronica. Tipo Asahi Confianza Pro 12 O Equivalente. Esteril.",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 4667.99,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 6",
+     "descripcion": "Lote 14: Guia Actp para Angioplastia Coronaria.Punta Micro-Conificada de 1,7 G.de Peso. De 0,014\" de D. de 190 Cm. De L. Flexible. De Acero Inoxidable. Cubierta Hidrofilica y Ptfe. Tipo Asahi Gaia First o Equivalente. Esteril.",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 7477.8,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 7",
+     "descripcion": "Lote 15: Guia Actp para Angioplastia Coronaria de 0,014\" de D. de 180 Cm. De L. Punta De Radiopaca de 11 Cm y 3 G Peso. Nucleo de Acero. Recubrimiento Hidrofilico. Tipo Asahi Ultimat o Equivalente. Esteril",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 18672.02,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 8",
+     "descripcion": "Lote 16: Extension de Guia de Actp. 0,014\" D. 165 Cm L.",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 18672.02,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 9",
+     "descripcion": "Lote 17: Guia Recta Actp. para Angioplastia Coronaria de 0,014\" de 190 Cm. de L. Recubierta de Ptfe. Coil Radiopaco de Platino de 16 Cm. Punta Conificada 0,23 Mm. Alta Navegabilidad. Tipo Fielder Xt-R o Equivalente. Esteril.",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 46680.01,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 10",
+     "descripcion": "Lote 18: Guia Actp para Angioplastia Coronaria.Punta Micro-Conificada de 3,5 G.De Peso. De 0,011\" de D. de 190 Cm. De L. Flexible. De Acero Inoxidable. Cubierta Hidrofilica y Ptfe. Tipo Asahi Gaia Second o Equivalente. Esteril.",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 29911.29,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 11",
+     "descripcion": "Lote 19: Guia Actp para Angioplastia Coronaria.Punta Micro-Conificada de 4,5 G.De Peso. De 0,012\" De D. de 190 Cm. De L. Flexible. De Acero Inoxidable. Cubierta Hidrofilica y Ptfe. Tipo Asahi Gaia Third o Equivalente. Esteril.",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 22433.46,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 12",
+     "descripcion": "Lote 2: Guia de Angioplastia, de Acero Inoxidable de 190cm. De Longitud y 0'014\" De Diametro. Punta Radiopaca En \"J\", De 3 Cm. Flexible. Con Recubrimiento Hidrofilico.Alma Distal de Elastine. de Un Solo Uso. Esteril",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 15449.46,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 13",
+     "descripcion": "Lote 20: Guia Actp para Angioplastia Coronaria.Punta Micro-Conificada de 0,3g.De Peso. De 0,014\" De D. De 190 Cm. De L. Flexible. De Acero Inoxidable. Cubierta Hidrofilica y Ptfe. Tipo Asahi Gaia First o Equivalente. Esteril",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 33445.81,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 14",
+     "descripcion": "Lote 21: Guia de Angioplastia Coronaria de Alto Soporte de 0,014\" de Diametro y de 190 o 300 Cm de Longitud. Punta Recta o en J. Radiopacidad de Punta 4,5 Cm. Recubrimiento Distal Hidrofilico. Nucleo de Elastinite. Esteril",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 9273.44,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 15",
+     "descripcion": "Lote 22: Guia P/Angioplastia Coronaria Transluminal Percutanea (Actp). De 0,014\" de D. y de 190/300 Cm de Longitud. Punta Conificada de 14 G Peso con Recubrimiento Hidrofilico. Gran Capacidad de Penetracion. Acero Inoxidable. Tipo Hornet 14 o Equiv. Esteril.",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 14080,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 16",
+     "descripcion": "Lote 23: Guia de Angioplastia P/Aterectomia Rotacional de Gran Soporte Long. 330 Cm. Punta Espiral Diam. 0,014\" y Long. 2,2 Cm.",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 30591.26,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 17",
+     "descripcion": "Lote 24: Guia de Angioplastia P/Aterectomia Rotacional de Gran Soporte Long. 330 Cm, Punta Espiral Diam. 0,014\" y Long. 2,8 Cm",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 30591.26,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 18",
+     "descripcion": "Lote 25: Guia de Alto Soporte de 0,035\" de D. De 260 Cm de L. Curva Distal Pre- Configurada. Para Implantacion de Valvula Aortica Transcateter. Esteril.",
+     "especialidad": "tavi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 13576.38,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 19",
+     "descripcion": "Lote 26: Guia de Extrema Rigidez. Doble Curvatura. De 0'35 y 200cm. Tipo Lundarquist o Equivalente. Esteril",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 12780.01,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 20",
+     "descripcion": "Lote 27: Guia Angioplastia Periferica. De Nitinol y Ptfe. De 0,0018\" y 400 Cm de L. Tipo Radiodyn O Equivalente. Libre de Latex. Esteril.",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 3895.27,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 21",
+     "descripcion": "Lote 28: Microcateter con Punta de Platino Dirigible 90º. Compatible con Guia De 6 F. Vascular Coronario y Periferico. Tipo Venture o Equivalente. Esteril",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 107069.07,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 22",
+     "descripcion": "Lote 29: Cateter de Infusion P/Angioplastia Primaria, Cateter Hipotubo P/Iam (Infarto Agudo de Miocardio)",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 86901.82,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 23",
+     "descripcion": "Lote 3: Extension de Guia P/Actp De 145 Cm Long. Compatible con Guias Diametro entre 0,014\" y 0,018\"",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 7418.75,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 24",
+     "descripcion": "Lote 30: Microcateter Hibrido para Oclusion Coronaria de 2,6f D. Externo 2,8f D Interno. Guia 0,014\". Longitud 135 Cm. Trenzado Especifico. Tipo Asahi Corsair o Equivalente. Esteril.",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 76862.84,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 25",
+     "descripcion": "Lote 31: Microcateter Hibrido para Oclusion Coronaria de 2,6f D. Externo 2,8f D Interno. Guia 0,014\". Longitud 150 Cm. Trenzado Especifico. Tipo Asahi Corsair o Equivalente. Esteril.",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 84114.04,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 26",
+     "descripcion": "Lote 32: Cateter Coronario Doble Luz. Coaxial. Monorail. De 3 F. Y 140 Cm de L. Para Guia de 0,014\". Con Recubrimiento Hidrofilico y Marcas Dradiopacas. Tipo Twin-Pass o Equivalente. Libre de Latex. Esteril",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 47133.1,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 27",
+     "descripcion": "Lote 33: Microcateter Coronario de 0,43/0,55 Mm de Diametro Distal/Proximal y 135 Cm de Longitud.De Acero Inoxidable y Punta Conificada de Poliuretano y Tungsteno.Recubrimiento de Ptfe. Tipo Caravel o Equivalente. Esteril.",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 97528.73,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 28",
+     "descripcion": "Lote 34: Microcateter Coronario de 0,43/0,55 Mm de Diametro Distal/Proximal y 150 Cm de Longitud.De Acero Inoxidable y Punta Conificada de Poliuretano y Tungsteno.Recubrimiento de Ptfe. Tipo Caravel o Equivalente. Esteril",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 39011.49,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 29",
+     "descripcion": "Lote 35: Extension de Cateter Guia. Compatible con Cateter de Diferentes Diametros. De 135 Cm de Longitud Total. Distal 20 Cm. De Pebax Esqueleto Metalico. Recubrimiento Interno Teflon, Externo de Silicona. Marcadores de Posicion Tipo Guideliver o Equ. Esteril.",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 311803.62,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 30",
+     "descripcion": "Lote 36: Microcateter Coronario-Periferico. Diferentes Diametros Distal/Proximal. De 110 A 170 Cm. de Longitud. De 1 A 3 Marcadores. Diferentes Curvas. Malla Interna de Acero Inoxidable Recubierta De Ptfe. Tipo Elong o Equivalente. Esteril.",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 272826.93,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 31",
+     "descripcion": "Lote 37: Microcatéter Coronario-Coaxial de 130 Cm de Longitud De Alta Flexibilidad Distal, Navegable y Conformbale, con Punta Conificada 1.7f",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 94687.26,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 32",
+     "descripcion": "Lote 38: Dispositivo Rotatorio de Angioplastia (Aterectoromia) . Con Fresa Eliptica Recubierta de Diamante de 1,25 A 2,15 Mm de D. Tipo Rotalink Plus o Equivalente. Esteril.",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 154772.73,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 33",
+     "descripcion": "Lote 39: Llave Multiflujo Manifold Doble de Alta Presion 2frr35",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 2861.82,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 34",
+     "descripcion": "Lote 4: Guiasp/Actp De 0,014\" Diametro y 190 Cm Long. Punta En \"J\" Radiopaca Conificada En Espiral en Los Ultimos 3 Cm",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 9273.44,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 35",
+     "descripcion": "Lote 40: Set de Monitorizacion Presion Invasiva. Linea A Paciente de 120 Cm. Compatible con Transductor Logical o Equivalente. Libre de Latex. Esteril.",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 22661.82,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 36",
+     "descripcion": "Lote 41: Cateter Guia-Coronario Izquierdo-Derecho. De Diferentes Medidas. Con Diferente Tipos de Curvas y/o Soporte Adicional. Sin/Con Orificios Laterales. Tipo Active o Equivalente. Esteril",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 75229.09,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 37",
+     "descripcion": "Lote 42: Cateter Guia-Coronario Izquierdo-Derecho. De Diferentes Medidas. Con Diferente Tipos de Curvas y/o Soporte Adicional. Tipo Nx Balance o Equivalente. Esteril",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 601832.74,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 38",
+     "descripcion": "Lote 43: Cateter Guia Coronario de Amplio Volumen. Izquierdo-Derecho. De Diferentes Medidas con Diferentes Tipos De Curvas y/o Soporte Adicional. Tipo Launcher o Equivalente.",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 37614.54,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 39",
+     "descripcion": "Lote 5: Guia P/Actp de Alto Soporte de 0,014\" Diam. Y 190 Cm Long. Punta en \"J\" Radiopaca.",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 69338.16,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 40",
+     "descripcion": "Lote 6: Guia Recta Actp. Para Angioplastia Coronaria de 0,014\" De 190 Cm. De L. Recubierta de Ptfe. Coil Radiopaco de Platino de 16 Cm. Punta Conificada 0,23 Mm. Alta Penetracion. Tipo Fielder Xt-A o Equivalente. Esteril.",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 21472.79,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 41",
+     "descripcion": "Lote 7: Guia para Actp(Angioplastia-Cardiaca-Transluminal-Percutanea) de Punta Recta Whisper(Soporte Medio) de 190cm de Kibgutyd T 0'014\" de Diametro.Con Alma Durastel Recubierta de Polimero. Hidrofilico.Punta Atraumatica Radiopaca en 3cm Distales.",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 13910.16,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 42",
+     "descripcion": "Lote 8: Guia Angioplastia (Actp) De 0,014\" de 190 Cm. de Longitud. Punta Recta Hidrofilica. Penetracion 80 Kg/In2. Gramaje 9,7 Gr. Tipo Ht Progress 80 o Equivalente. Esteril.",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 4636.72,
+     "cierre": "2027-01-25"
+    },
+    {
+     "numero": "Lote 43",
+     "descripcion": "Lote 9: Guia Angioplastia (Actp) De 0,014\" y 190 Cm de Longitud.Punta Recta-Conificada Hidrofilica. Penetracion 140 Kg/In2. Gramaje 12,5. Tipo Progress 140 o Equivalente. Esteril.",
+     "especialidad": "cdi",
+     "rubro": "cardiovascular",
+     "cpv": "33182100",
+     "valorTotalEstimado": 4636.72,
+     "cierre": "2027-01-25"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 896870-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/896870-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-23",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "fecha": "2026-12-24",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-24"
+  },
+  {
+   "id": "es-ted-ef5b5e9c-1376-4210-a753-88b723296160",
+   "pais": "es",
+   "fuentes": [
+    "TED",
+    "PLACSP"
+   ],
+   "claves": [
+    "ted:894943-2026",
+    "tedproc:ef5b5e9c-1376-4210-a753-88b723296160",
+    "exp:es:SAS_Z3_2027_PA_022",
+    "placsp:20287563"
+   ],
+   "titulo": "Material para aterectomía, contrapulsación intraortica, valvuloplastia y otro material para uso en Hemodinámica",
+   "comprador": "Gerencia Sector Sanitario de Zaragoza 3",
+   "lugar": "Zaragoza",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-23",
+   "fechaCierre": "2026-09-24T14:00",
+   "montoEstimado": 1832444.63,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/es/notice/-/detail/894943-2026",
+   "renglonesTotal": 4,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Lote 1: Material para aterectomía rotacional",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33140000",
+     "valorTotalEstimado": 51718.02,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 2",
+     "descripcion": "Lote 2: Material para valvuloplastia",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33140000",
+     "valorTotalEstimado": 12495.87,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 3",
+     "descripcion": "Lote 3: Balones de contrapulsación",
+     "especialidad": "soporte",
+     "rubro": "cardiovascular",
+     "cpv": "33140000",
+     "valorTotalEstimado": 27024.79,
+     "cierre": "2026-09-24"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 894943-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/894943-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "BOSTON SCIENTIFIC IBÉRICA, S.A.",
+    "Abbott Medical España, S.A.",
+    "Cordis Medical Spain SLU",
+    "EVOMED, S.L.U",
+    "PALEX MEDICAL, S.A.",
+    "SAHAJANAND MEDICAL TECHNOLOGIES IBERIA, SL",
+    "SWAV MEDICAL SPAIN, S.L"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 894943-2026: BOSTON SCIENTIFIC IBÉRICA, S.A., Abbott Medical España, S.A., Abbott Medical España, S.A., Abbott Medical España, S.A., Abbott Medical España, S.A., Abbott Medical España, S.A.",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en PLACSP: BOSTON SCIENTIFIC IBÉRICA, S.A., Abbott Medical España, S.A., EVOMED, S.L.U, SAHAJANAND MEDICAL TECHNOLOGIES IBERIA, SL, Cordis Medical Spain SLU, SWAV MEDICAL SPAIN, S.L"
+    },
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en TED 894943-2026: BOSTON SCIENTIFIC IBÉRICA, S.A., Abbott Medical España, S.A., Abbott Medical España, S.A., Abbott Medical España, S.A., Abbott Medical España, S.A., Abbott Medical España, S.A."
+    },
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en PLACSP: BOSTON SCIENTIFIC IBÉRICA, S.A., Abbott Medical España, S.A., EVOMED, S.L.U, SAHAJANAND MEDICAL TECHNOLOGIES IBERIA, SL, Cordis Medical Spain SLU, SWAV MEDICAL SPAIN, S.L"
+    },
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en TED 894943-2026: BOSTON SCIENTIFIC IBÉRICA, S.A., Abbott Medical España, S.A., Abbott Medical España, S.A., Abbott Medical España, S.A., Abbott Medical España, S.A., Abbott Medical España, S.A."
+    },
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en PLACSP: BOSTON SCIENTIFIC IBÉRICA, S.A., Abbott Medical España, S.A., Cordis Medical Spain SLU, SWAV MEDICAL SPAIN, S.L, SAHAJANAND MEDICAL TECHNOLOGIES IBERIA, SL, EVOMED, S.L.U"
+    },
+    {
+     "fecha": "2026-12-24",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en TED 894943-2026: BOSTON SCIENTIFIC IBÉRICA, S.A., Abbott Medical España, S.A., Abbott Medical España, S.A., Abbott Medical España, S.A., Abbott Medical España, S.A., Abbott Medical España, S.A."
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-24"
+  },
+  {
+   "id": "es-placsp-21154125",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP",
+    "TED"
+   ],
+   "claves": [
+    "placsp:21154125",
+    "exp:es:CS/99/1126080546/26/PSNP",
+    "ted:902616-2026",
+    "tedproc:0b516c50-d43c-4a80-a274-08d80233bafe"
+   ],
+   "titulo": "Contratación del suministro, instalación y puesta en funcionamiento de sistema de actualización tecnológica de resonancia magnética funcional de Siemens del Hospital Universitario de Badajoz y bobinas para resonancia magnética de Siemens con destino a diferentes Centros Sanitarios del Servicio Extremeño de Salud",
+   "comprador": "Dirección General de Planificación Económica",
+   "lugar": "Mérida",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-18",
+   "fechaCierre": "2027-01-11T23:59",
+   "montoEstimado": 575763.5,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/es/notice/-/detail/902616-2026",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote ",
+     "descripcion": "Contratación del suministro, instalación y puesta en funcionamiento de sistema de actualización tecnológica de resonancia magnética funcional de Siemens del Hospital Universitario de Badajoz y bobinas para resonancia magnética de Siemens con destino a diferentes Centros Sanitarios del Servicio Extremeño de Salud",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33100000",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 1",
+     "descripcion": "Contratación del suministro, instalación y puesta en funcionamiento de sistema de actualización tecnológica de resonancia magnética funcional de Siemens del Hospital Universitario de Badajoz y bobinas para resonancia magnética de Siemens con destino a diferentes Centros Sanitarios del Servicio Extremeño de Salud",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33100000",
+     "valorTotalEstimado": 575763.5,
+     "cierre": "2027-01-11"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 902616-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/902616-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "SIEMENS HEALTHCARE, S.L.U."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: SIEMENS HEALTHCARE, S.L.U.",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-24",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en TED 902616-2026: SIEMENS HEALTHCARE, S.L.U."
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-24"
+  },
+  {
+   "id": "es-placsp-21168116",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP",
+    "TED"
+   ],
+   "claves": [
+    "placsp:21168116",
+    "exp:es:CS/99/1126080448/26/PSNP",
+    "ted:901114-2026",
+    "tedproc:452cc0df-20fd-4e63-9874-058eea583123"
+   ],
+   "titulo": "Contratación del suministro con instalación y puesta en funcionamiento de la actualización tecnológica de tres salas de hemodinámica Philips Azurion mediante Smartiq y Uniguide 3d Live Guidance (Hospital Universitario de Badajoz y Hospital de Mérida), y del TAC espectral Philips del Hospital Universitario de Badajoz mediante Spectral Precise Image",
+   "comprador": "Dirección General de Planificación Económica",
+   "lugar": "Mérida",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-21",
+   "fechaCierre": "2027-01-11T23:59",
+   "montoEstimado": 380000,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/es/notice/-/detail/901114-2026",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote ",
+     "descripcion": "Contratación del suministro con instalación y puesta en funcionamiento de la actualización tecnológica de tres salas de hemodinámica Philips Azurion mediante Smartiq y Uniguide 3d Live Guidance (Hospital Universitario de Badajoz y Hospital de Mérida), y del TAC espectral Philips del Hospital Universitario de Badajoz mediante Spectral Precise Image",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33100000",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 1",
+     "descripcion": "Contratación del suministro con instalación y puesta en funcionamiento de la actualización tecnológica de tres salas de hemodinámica Philips Azurion mediante Smartiq y Uniguide 3d Live Guidance (Hospital Universitario de Badajoz y Hospital de Mérida), y del TAC espectral Philips del Hospital Universitario de Badajoz mediante Spectral Precise Image",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33100000",
+     "valorTotalEstimado": 380000,
+     "cierre": "2027-01-11"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 901114-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/901114-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "PHILIPS IBÉRICA S.A."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: PHILIPS IBÉRICA S.A.",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-24",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en TED 901114-2026: PHILIPS IBÉRICA S.A."
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-24"
+  },
   {
    "id": "es-ted-3c6a0333-1f21-4613-a6e1-aa5dbcc74ed2",
    "pais": "es",
@@ -309,12 +1089,12 @@
    "titulo": "Suministro e instalación de nuevo hardware y software para la actualización tecnológica y ampliación de prestaciones del equipo de resonancia magnética ubicado en el Hospital Don Benito Villanueva de la serena.",
    "comprador": "Gerencia del Área de Salud de Don Benito",
    "lugar": "Don Benito",
-   "modalidad": "RES",
+   "modalidad": "can-standard",
    "fechaPublicacion": "2026-12-21",
    "fechaCierre": "2026-12-28T23:59",
    "montoEstimado": 258000,
    "moneda": "EUR",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=gqf%2BQTZs84lWhbmkna2nXQ%3D%3D",
+   "url": "https://ted.europa.eu/es/notice/-/detail/886464-2026",
    "renglonesTotal": 1,
    "renglones": [
     {
@@ -379,12 +1159,12 @@
    "titulo": "Suministro de material de suturas, hemostáticos, mallas quirúrgicas y otros para los Hospitales y CCAA de ASEPEYO",
    "comprador": "Subdirección General Sanitaria de ASEPEYO. Mutua Colaboradora con la Seguridad Social. num. 151",
    "lugar": "Barcelona",
-   "modalidad": "RES",
+   "modalidad": "can-modif",
    "fechaPublicacion": "2026-12-22",
    "fechaCierre": "2025-12-19T14:00",
    "montoEstimado": 338793.32,
    "moneda": "EUR",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=XBuj3zo2i77I8aL3PRS10Q%3D%3D",
+   "url": "https://ted.europa.eu/es/notice/-/detail/890368-2026",
    "renglonesTotal": 12,
    "renglones": [
     {
@@ -512,90 +1292,6 @@
    "actualizado": "2026-12-23"
   },
   {
-   "id": "es-ted-3629e365-5223-4a25-bc0e-28b437d9daf5",
-   "pais": "es",
-   "fuentes": [
-    "TED",
-    "PLACSP"
-   ],
-   "claves": [
-    "ted:895719-2026",
-    "tedproc:3629e365-5223-4a25-bc0e-28b437d9daf5",
-    "exp:es:2026/A/SUM/0323",
-    "placsp:19988190"
-   ],
-   "titulo": "Suministro de diversas especialidades farmacéuticas con destino al servicio de farmacia del hospital de MAZ M.C.S.S. Nº11.",
-   "comprador": "Gerencia de MAZ Mútua de Accidentes de Trabajo y Enfermedades Profesionales de la Seguridad Social nº 11",
-   "lugar": "Zaragoza",
-   "modalidad": "RES",
-   "fechaPublicacion": "2026-12-23",
-   "fechaCierre": "2026-08-21T23:59",
-   "montoEstimado": 699180.42,
-   "moneda": "EUR",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ZnETm2wuWfJrSd8H4b2soA%3D%3D",
-   "renglonesTotal": 51,
-   "renglones": [
-    {
-     "numero": "Lote 18",
-     "descripcion": "Lote 18 Contraste para resonancia Gadolinio",
-     "especialidad": "imagenes",
-     "rubro": "imagenes",
-     "cpv": "33600000",
-     "valorTotalEstimado": 32200.2,
-     "cierre": "2026-08-21"
-    }
-   ],
-   "anexos": [
-    {
-     "titulo": "Aviso TED 895719-2026 (PDF)",
-     "tipo": "aviso",
-     "url": "https://ted.europa.eu/es/notice/895719-2026/pdf"
-    }
-   ],
-   "ganadores": [
-    "MAPE ASESORES, S.A.",
-    "MEDICARE PHARMA S.L.",
-    "LABORATORIOS NORMON, S.A.",
-    "ABBVIE SPAIN, S.L.U.",
-    "KERN PHARMA, S.L.",
-    "TEVA PHARMA SLU",
-    "MEDOCHEMIE IBERIA SA SUCURSAL EN ESPAÑA",
-    "LABORATORIO REIG JOFRE, S.A.",
-    "B. BRAUN MEDICAL, S.A.",
-    "LABORATORIOS FARMACÉUTICOS GUERBET, S.A.",
-    "ACCORD HEALTHCARE, SLU",
-    "Baxter, S.L.",
-    "FIDIA FARMACÉUTICA, S.L.U.",
-    "CORZA MEDICAL S.L.",
-    "CSL BEHRING, S.A.",
-    "ALTAN PHARMACEUTICALS, S.A.",
-    "HOSPIMED SL",
-    "MANA PHARMA SL",
-    "Otsuka Pharmaceutical, S.A."
-   ],
-   "etapa": "adjudicacion",
-   "detalleCambio": "Adjudicación publicada en TED 895719-2026: MAPE ASESORES, S.A., MEDICARE PHARMA S.L., MAPE ASESORES, S.A., LABORATORIOS NORMON, S.A., ABBVIE SPAIN, S.L.U., KERN PHARMA, S.L.",
-   "historial": [
-    {
-     "fecha": "2026-12-23",
-     "etapa": "adjudicacion",
-     "detalle": "Detectado"
-    },
-    {
-     "fecha": "2026-12-23",
-     "etapa": "adjudicacion",
-     "detalle": "Adjudicación publicada en TED 895719-2026: MAPE ASESORES, S.A., MEDICARE PHARMA S.L., MAPE ASESORES, S.A., LABORATORIOS NORMON, S.A., ABBVIE SPAIN, S.L.U., KERN PHARMA, S.L."
-    },
-    {
-     "fecha": "2026-12-23",
-     "etapa": "adjudicacion",
-     "detalle": "Adjudicación publicada en PLACSP: MAPE ASESORES, S.A., MEDICARE PHARMA S.L., LABORATORIOS NORMON, S.A., ABBVIE SPAIN, S.L.U., KERN PHARMA, S.L., TEVA PHARMA SLU"
-    }
-   ],
-   "detectado": "2026-12-23",
-   "actualizado": "2026-12-23"
-  },
-  {
    "id": "es-ted-201f56c0-2797-49ff-ba92-83dfd5a48132",
    "pais": "es",
    "fuentes": [
@@ -641,442 +1337,6 @@
      "fecha": "2026-12-23",
      "etapa": "nueva",
      "detalle": "Detectado"
-    }
-   ],
-   "detectado": "2026-12-23",
-   "actualizado": "2026-12-23"
-  },
-  {
-   "id": "es-ted-87c508e0-30bc-43d9-aed4-c863ffeabdc8",
-   "pais": "es",
-   "fuentes": [
-    "TED",
-    "PLACSP"
-   ],
-   "claves": [
-    "ted:896870-2026",
-    "tedproc:87c508e0-30bc-43d9-aed4-c863ffeabdc8",
-    "exp:es:SAS_Z2_2027_PA_89",
-    "placsp:21193284"
-   ],
-   "titulo": "Suministro de Material Coronario para el Servicio de Hemodinámica/Cardiología del Hospital Universitario Miguel Servet de Zaragoza",
-   "comprador": "Gerencia Sector Sanitario de Zaragoza 2",
-   "lugar": "Zaragoza",
-   "modalidad": "PUB",
-   "fechaPublicacion": "2026-12-23",
-   "fechaCierre": "2027-01-25T14:00",
-   "montoEstimado": 3278935.79,
-   "moneda": "EUR",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OJgOuoVa67j5Rey58Yagpg%3D%3D",
-   "renglonesTotal": 43,
-   "renglones": [
-    {
-     "numero": "Lote 1",
-     "descripcion": "Lote 1: Guia para Actp de 190 Cm. De L. 0'014 D. Cuerpo Proximal Acero Inox. Recubierto de Ptfe Hidrocoat. Alma Distal de Elastinite Intermedia y Punta Recubierta Espirales. Punta 3 Cm. Radiopaca En J. Avance Atraumatico. Esteril.",
-     "especialidad": "cdi",
-     "rubro": "cardiovascular",
-     "cpv": "33182100",
-     "valorTotalEstimado": 16641.15,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 2",
-     "descripcion": "Lote 10: Guia Actp Recta para Angioplastia Coronaria de 0,014\" de D. de 180 Cm. de L. De Acero Inoxidable. Cubierta Hidrofilica y Ptfe. Diseño con Posibilidad de Rotar en 3d. Tipo Asahision o Equivalente. Esteril.",
-     "especialidad": "cdi",
-     "rubro": "cardiovascular",
-     "cpv": "33182100",
-     "valorTotalEstimado": 653520,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 3",
-     "descripcion": "Lote 3: Extension de Guia P/Actp De 145 Cm Long. Compatible con Guias Diametro entre 0,014\" y 0,018\"",
-     "especialidad": "hemodinamia",
-     "rubro": "cardiovascular",
-     "cpv": "33182100",
-     "valorTotalEstimado": 6744.32,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 4",
-     "descripcion": "Lote 4: Guiasp/Actp De 0,014\" Diametro y 190 Cm Long. Punta En \"J\" Radiopaca Conificada En Espiral en Los Ultimos 3 Cm",
-     "especialidad": "hemodinamia",
-     "rubro": "cardiovascular",
-     "cpv": "33182100",
-     "valorTotalEstimado": 8430.4,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 5",
-     "descripcion": "Lote 13: Guia Actp. para Angioplastia Coronaria de 0,014\" de D. De 200 Cm. de L. Punta de 12 G Peso sin Cubrir Hidrofilicamente. De Acero Inoxidable, Platino y Ptfe. Diseño para Perforacion en Oclusion Cronica. Tipo Asahi Confianza Pro 12 O Equivalente. Esteril.",
-     "especialidad": "cdi",
-     "rubro": "cardiovascular",
-     "cpv": "33182100",
-     "valorTotalEstimado": 4667.99,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 6",
-     "descripcion": "Lote 14: Guia Actp para Angioplastia Coronaria.Punta Micro-Conificada de 1,7 G.de Peso. De 0,014\" de D. de 190 Cm. De L. Flexible. De Acero Inoxidable. Cubierta Hidrofilica y Ptfe. Tipo Asahi Gaia First o Equivalente. Esteril.",
-     "especialidad": "cdi",
-     "rubro": "cardiovascular",
-     "cpv": "33182100",
-     "valorTotalEstimado": 7477.8,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 7",
-     "descripcion": "Lote 15: Guia Actp para Angioplastia Coronaria de 0,014\" de D. de 180 Cm. De L. Punta De Radiopaca de 11 Cm y 3 G Peso. Nucleo de Acero. Recubrimiento Hidrofilico. Tipo Asahi Ultimat o Equivalente. Esteril",
-     "especialidad": "cdi",
-     "rubro": "cardiovascular",
-     "cpv": "33182100",
-     "valorTotalEstimado": 18672.02,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 8",
-     "descripcion": "Lote 16: Extension de Guia de Actp. 0,014\" D. 165 Cm L.",
-     "especialidad": "cdi",
-     "rubro": "cardiovascular",
-     "cpv": "33182100",
-     "valorTotalEstimado": 18672.02,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 9",
-     "descripcion": "Lote 17: Guia Recta Actp. para Angioplastia Coronaria de 0,014\" de 190 Cm. de L. Recubierta de Ptfe. Coil Radiopaco de Platino de 16 Cm. Punta Conificada 0,23 Mm. Alta Navegabilidad. Tipo Fielder Xt-R o Equivalente. Esteril.",
-     "especialidad": "cdi",
-     "rubro": "cardiovascular",
-     "cpv": "33182100",
-     "valorTotalEstimado": 46680.01,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 10",
-     "descripcion": "Lote 18: Guia Actp para Angioplastia Coronaria.Punta Micro-Conificada de 3,5 G.De Peso. De 0,011\" de D. de 190 Cm. De L. Flexible. De Acero Inoxidable. Cubierta Hidrofilica y Ptfe. Tipo Asahi Gaia Second o Equivalente. Esteril.",
-     "especialidad": "cdi",
-     "rubro": "cardiovascular",
-     "cpv": "33182100",
-     "valorTotalEstimado": 29911.29,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 11",
-     "descripcion": "Lote 11: Guia Angiografica Alto Soporte De 300 Cm. de L. 0,14\". Recta. Con Punta J 30 Mm. Tipo Midalenweight Universal II o Equivalente. Esteril",
-     "especialidad": "hemodinamia",
-     "rubro": "cardiovascular",
-     "cpv": "33182100",
-     "valorTotalEstimado": 339490.91,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 12",
-     "descripcion": "Lote 2: Guia de Angioplastia, de Acero Inoxidable de 190cm. De Longitud y 0'014\" De Diametro. Punta Radiopaca En \"J\", De 3 Cm. Flexible. Con Recubrimiento Hidrofilico.Alma Distal de Elastine. de Un Solo Uso. Esteril",
-     "especialidad": "cdi",
-     "rubro": "cardiovascular",
-     "cpv": "33182100",
-     "valorTotalEstimado": 15449.46,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 13",
-     "descripcion": "Lote 20: Guia Actp para Angioplastia Coronaria.Punta Micro-Conificada de 0,3g.De Peso. De 0,014\" De D. De 190 Cm. De L. Flexible. De Acero Inoxidable. Cubierta Hidrofilica y Ptfe. Tipo Asahi Gaia First o Equivalente. Esteril",
-     "especialidad": "cdi",
-     "rubro": "cardiovascular",
-     "cpv": "33182100",
-     "valorTotalEstimado": 33445.81,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 14",
-     "descripcion": "Lote 21: Guia de Angioplastia Coronaria de Alto Soporte de 0,014\" de Diametro y de 190 o 300 Cm de Longitud. Punta Recta o en J. Radiopacidad de Punta 4,5 Cm. Recubrimiento Distal Hidrofilico. Nucleo de Elastinite. Esteril",
-     "especialidad": "cdi",
-     "rubro": "cardiovascular",
-     "cpv": "33182100",
-     "valorTotalEstimado": 9273.44,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 15",
-     "descripcion": "Lote 22: Guia P/Angioplastia Coronaria Transluminal Percutanea (Actp). De 0,014\" de D. y de 190/300 Cm de Longitud. Punta Conificada de 14 G Peso con Recubrimiento Hidrofilico. Gran Capacidad de Penetracion. Acero Inoxidable. Tipo Hornet 14 o Equiv. Esteril.",
-     "especialidad": "cdi",
-     "rubro": "cardiovascular",
-     "cpv": "33182100",
-     "valorTotalEstimado": 14080,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 16",
-     "descripcion": "Lote 23: Guia de Angioplastia P/Aterectomia Rotacional de Gran Soporte Long. 330 Cm. Punta Espiral Diam. 0,014\" y Long. 2,2 Cm.",
-     "especialidad": "hemodinamia",
-     "rubro": "cardiovascular",
-     "cpv": "33182100",
-     "valorTotalEstimado": 30591.26,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 17",
-     "descripcion": "Lote 24: Guia de Angioplastia P/Aterectomia Rotacional de Gran Soporte Long. 330 Cm, Punta Espiral Diam. 0,014\" y Long. 2,8 Cm",
-     "especialidad": "hemodinamia",
-     "rubro": "cardiovascular",
-     "cpv": "33182100",
-     "valorTotalEstimado": 30591.26,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 18",
-     "descripcion": "Lote 25: Guia de Alto Soporte de 0,035\" de D. De 260 Cm de L. Curva Distal Pre- Configurada. Para Implantacion de Valvula Aortica Transcateter. Esteril.",
-     "especialidad": "tavi",
-     "rubro": "cardiovascular",
-     "cpv": "33182100",
-     "valorTotalEstimado": 13576.38,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 19",
-     "descripcion": "Lote 26: Guia de Extrema Rigidez. Doble Curvatura. De 0'35 y 200cm. Tipo Lundarquist o Equivalente. Esteril",
-     "especialidad": "cdi",
-     "rubro": "cardiovascular",
-     "cpv": "33182100",
-     "valorTotalEstimado": 12780.01,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 20",
-     "descripcion": "Lote 27: Guia Angioplastia Periferica. De Nitinol y Ptfe. De 0,0018\" y 400 Cm de L. Tipo Radiodyn O Equivalente. Libre de Latex. Esteril.",
-     "especialidad": "cdi",
-     "rubro": "cardiovascular",
-     "cpv": "33182100",
-     "valorTotalEstimado": 3895.27,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 21",
-     "descripcion": "Lote 28: Microcateter con Punta de Platino Dirigible 90º. Compatible con Guia De 6 F. Vascular Coronario y Periferico. Tipo Venture o Equivalente. Esteril",
-     "especialidad": "hemodinamia",
-     "rubro": "cardiovascular",
-     "cpv": "33182100",
-     "valorTotalEstimado": 107069.07,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 22",
-     "descripcion": "Lote 29: Cateter de Infusion P/Angioplastia Primaria, Cateter Hipotubo P/Iam (Infarto Agudo de Miocardio)",
-     "especialidad": "cdi",
-     "rubro": "cardiovascular",
-     "cpv": "33182100",
-     "valorTotalEstimado": 86901.82,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 23",
-     "descripcion": "Lote 23: Guia de Angioplastia P/Aterectomia Rotacional de Gran Soporte Long. 330 Cm. Punta Espiral Diam. 0,014\" y Long. 2,2 Cm.",
-     "especialidad": "hemodinamia",
-     "rubro": "cardiovascular",
-     "cpv": "33182100",
-     "valorTotalEstimado": 27810.24,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 24",
-     "descripcion": "Lote 24: Guia de Angioplastia P/Aterectomia Rotacional de Gran Soporte Long. 330 Cm, Punta Espiral Diam. 0,014\" y Long. 2,8 Cm",
-     "especialidad": "hemodinamia",
-     "rubro": "cardiovascular",
-     "cpv": "33182100",
-     "valorTotalEstimado": 27810.24,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 25",
-     "descripcion": "Lote 25: Guia de Alto Soporte de 0,035\" de D. De 260 Cm de L. Curva Distal Pre- Configurada. Para Implantacion de Valvula Aortica Transcateter. Esteril.",
-     "especialidad": "tavi",
-     "rubro": "cardiovascular",
-     "cpv": "33182100",
-     "valorTotalEstimado": 12342.16,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 26",
-     "descripcion": "Lote 32: Cateter Coronario Doble Luz. Coaxial. Monorail. De 3 F. Y 140 Cm de L. Para Guia de 0,014\". Con Recubrimiento Hidrofilico y Marcas Dradiopacas. Tipo Twin-Pass o Equivalente. Libre de Latex. Esteril",
-     "especialidad": "hemodinamia",
-     "rubro": "cardiovascular",
-     "cpv": "33182100",
-     "valorTotalEstimado": 47133.1,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 27",
-     "descripcion": "Lote 33: Microcateter Coronario de 0,43/0,55 Mm de Diametro Distal/Proximal y 135 Cm de Longitud.De Acero Inoxidable y Punta Conificada de Poliuretano y Tungsteno.Recubrimiento de Ptfe. Tipo Caravel o Equivalente. Esteril.",
-     "especialidad": "hemodinamia",
-     "rubro": "cardiovascular",
-     "cpv": "33182100",
-     "valorTotalEstimado": 97528.73,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 28",
-     "descripcion": "Lote 28: Microcateter con Punta de Platino Dirigible 90º. Compatible con Guia De 6 F. Vascular Coronario y Periferico. Tipo Venture o Equivalente. Esteril",
-     "especialidad": "hemodinamia",
-     "rubro": "cardiovascular",
-     "cpv": "33182100",
-     "valorTotalEstimado": 97335.52,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 29",
-     "descripcion": "Lote 35: Extension de Cateter Guia. Compatible con Cateter de Diferentes Diametros. De 135 Cm de Longitud Total. Distal 20 Cm. De Pebax Esqueleto Metalico. Recubrimiento Interno Teflon, Externo de Silicona. Marcadores de Posicion Tipo Guideliver o Equ. Esteril.",
-     "especialidad": "hemodinamia",
-     "rubro": "cardiovascular",
-     "cpv": "33182100",
-     "valorTotalEstimado": 311803.62,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 30",
-     "descripcion": "Lote 30: Microcateter Hibrido para Oclusion Coronaria de 2,6f D. Externo 2,8f D Interno. Guia 0,014\". Longitud 135 Cm. Trenzado Especifico. Tipo Asahi Corsair o Equivalente. Esteril.",
-     "especialidad": "hemodinamia",
-     "rubro": "cardiovascular",
-     "cpv": "33182100",
-     "valorTotalEstimado": 69875.31,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 31",
-     "descripcion": "Lote 31: Microcateter Hibrido para Oclusion Coronaria de 2,6f D. Externo 2,8f D Interno. Guia 0,014\". Longitud 150 Cm. Trenzado Especifico. Tipo Asahi Corsair o Equivalente. Esteril.",
-     "especialidad": "hemodinamia",
-     "rubro": "cardiovascular",
-     "cpv": "33182100",
-     "valorTotalEstimado": 76467.31,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 32",
-     "descripcion": "Lote 32: Cateter Coronario Doble Luz. Coaxial. Monorail. De 3 F. Y 140 Cm de L. Para Guia de 0,014\". Con Recubrimiento Hidrofilico y Marcas Dradiopacas. Tipo Twin-Pass o Equivalente. Libre de Latex. Esteril",
-     "especialidad": "hemodinamia",
-     "rubro": "cardiovascular",
-     "cpv": "33182100",
-     "valorTotalEstimado": 42848.27,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 33",
-     "descripcion": "Lote 33: Microcateter Coronario de 0,43/0,55 Mm de Diametro Distal/Proximal y 135 Cm de Longitud.De Acero Inoxidable y Punta Conificada de Poliuretano y Tungsteno.Recubrimiento de Ptfe. Tipo Caravel o Equivalente. Esteril.",
-     "especialidad": "hemodinamia",
-     "rubro": "cardiovascular",
-     "cpv": "33182100",
-     "valorTotalEstimado": 88662.48,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 34",
-     "descripcion": "Lote 34: Microcateter Coronario de 0,43/0,55 Mm de Diametro Distal/Proximal y 150 Cm de Longitud.De Acero Inoxidable y Punta Conificada de Poliuretano y Tungsteno.Recubrimiento de Ptfe. Tipo Caravel o Equivalente. Esteril",
-     "especialidad": "hemodinamia",
-     "rubro": "cardiovascular",
-     "cpv": "33182100",
-     "valorTotalEstimado": 35464.99,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 35",
-     "descripcion": "Lote 35: Extension de Cateter Guia. Compatible con Cateter de Diferentes Diametros. De 135 Cm de Longitud Total. Distal 20 Cm. De Pebax Esqueleto Metalico. Recubrimiento Interno Teflon, Externo de Silicona. Marcadores de Posicion Tipo Guideliver o Equ. Esteril.",
-     "especialidad": "hemodinamia",
-     "rubro": "cardiovascular",
-     "cpv": "33182100",
-     "valorTotalEstimado": 283457.84,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 36",
-     "descripcion": "Lote 36: Microcateter Coronario-Periferico. Diferentes Diametros Distal/Proximal. De 110 A 170 Cm. de Longitud. De 1 A 3 Marcadores. Diferentes Curvas. Malla Interna de Acero Inoxidable Recubierta De Ptfe. Tipo Elong o Equivalente. Esteril.",
-     "especialidad": "hemodinamia",
-     "rubro": "cardiovascular",
-     "cpv": "33182100",
-     "valorTotalEstimado": 248024.48,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 37",
-     "descripcion": "Lote 37: Microcatéter Coronario-Coaxial de 130 Cm de Longitud De Alta Flexibilidad Distal, Navegable y Conformbale, con Punta Conificada 1.7f",
-     "especialidad": "hemodinamia",
-     "rubro": "cardiovascular",
-     "cpv": "33182100",
-     "valorTotalEstimado": 86079.33,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 38",
-     "descripcion": "Lote 43: Cateter Guia Coronario de Amplio Volumen. Izquierdo-Derecho. De Diferentes Medidas con Diferentes Tipos De Curvas y/o Soporte Adicional. Tipo Launcher o Equivalente.",
-     "especialidad": "hemodinamia",
-     "rubro": "cardiovascular",
-     "cpv": "33182100",
-     "valorTotalEstimado": 37614.54,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 39",
-     "descripcion": "Lote 5: Guia P/Actp de Alto Soporte de 0,014\" Diam. Y 190 Cm Long. Punta en \"J\" Radiopaca.",
-     "especialidad": "cdi",
-     "rubro": "cardiovascular",
-     "cpv": "33182100",
-     "valorTotalEstimado": 69338.16,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 40",
-     "descripcion": "Lote 6: Guia Recta Actp. Para Angioplastia Coronaria de 0,014\" De 190 Cm. De L. Recubierta de Ptfe. Coil Radiopaco de Platino de 16 Cm. Punta Conificada 0,23 Mm. Alta Penetracion. Tipo Fielder Xt-A o Equivalente. Esteril.",
-     "especialidad": "cdi",
-     "rubro": "cardiovascular",
-     "cpv": "33182100",
-     "valorTotalEstimado": 21472.79,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 41",
-     "descripcion": "Lote 41: Cateter Guia-Coronario Izquierdo-Derecho. De Diferentes Medidas. Con Diferente Tipos de Curvas y/o Soporte Adicional. Sin/Con Orificios Laterales. Tipo Active o Equivalente. Esteril",
-     "especialidad": "hemodinamia",
-     "rubro": "cardiovascular",
-     "cpv": "33182100",
-     "valorTotalEstimado": 68390.08,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 42",
-     "descripcion": "Lote 42: Cateter Guia-Coronario Izquierdo-Derecho. De Diferentes Medidas. Con Diferente Tipos de Curvas y/o Soporte Adicional. Tipo Nx Balance o Equivalente. Esteril",
-     "especialidad": "hemodinamia",
-     "rubro": "cardiovascular",
-     "cpv": "33182100",
-     "valorTotalEstimado": 547120.67,
-     "cierre": "2027-01-25"
-    },
-    {
-     "numero": "Lote 43",
-     "descripcion": "Lote 43: Cateter Guia Coronario de Amplio Volumen. Izquierdo-Derecho. De Diferentes Medidas con Diferentes Tipos De Curvas y/o Soporte Adicional. Tipo Launcher o Equivalente.",
-     "especialidad": "hemodinamia",
-     "rubro": "cardiovascular",
-     "cpv": "33182100",
-     "valorTotalEstimado": 34195.04,
-     "cierre": "2027-01-25"
-    }
-   ],
-   "anexos": [
-    {
-     "titulo": "Aviso TED 896870-2026 (PDF)",
-     "tipo": "aviso",
-     "url": "https://ted.europa.eu/es/notice/896870-2026/pdf"
-    }
-   ],
-   "ganadores": [],
-   "etapa": "nueva",
-   "historial": [
-    {
-     "fecha": "2026-12-23",
-     "etapa": "nueva",
-     "detalle": "Detectado"
-    },
-    {
-     "fecha": "2026-12-23",
-     "etapa": "nueva",
-     "detalle": "Datos actualizados"
     }
    ],
    "detectado": "2026-12-23",
@@ -1131,111 +1391,6 @@
      "fecha": "2026-12-23",
      "etapa": "adjudicacion",
      "detalle": "Detectado"
-    }
-   ],
-   "detectado": "2026-12-23",
-   "actualizado": "2026-12-23"
-  },
-  {
-   "id": "es-ted-ef5b5e9c-1376-4210-a753-88b723296160",
-   "pais": "es",
-   "fuentes": [
-    "TED",
-    "PLACSP"
-   ],
-   "claves": [
-    "ted:894943-2026",
-    "tedproc:ef5b5e9c-1376-4210-a753-88b723296160",
-    "exp:es:SAS_Z3_2027_PA_022",
-    "placsp:20287563"
-   ],
-   "titulo": "Material para aterectomía, contrapulsación intraortica, valvuloplastia y otro material para uso en Hemodinámica",
-   "comprador": "Gerencia Sector Sanitario de Zaragoza 3",
-   "lugar": "Zaragoza",
-   "modalidad": "RES",
-   "fechaPublicacion": "2026-12-23",
-   "fechaCierre": "2026-09-24T14:00",
-   "montoEstimado": 1045049.5,
-   "moneda": "EUR",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2FVLdpAO0y7yExvMJXBMHHQ%3D%3D",
-   "renglonesTotal": 4,
-   "renglones": [
-    {
-     "numero": "Lote 1",
-     "descripcion": "Lote 1: Material para aterectomía rotacional",
-     "especialidad": "hemodinamia",
-     "rubro": "cardiovascular",
-     "cpv": "33140000",
-     "valorTotalEstimado": 28732,
-     "cierre": "2026-09-24"
-    },
-    {
-     "numero": "Lote 2",
-     "descripcion": "Lote 2: Material para valvuloplastia",
-     "especialidad": "balon",
-     "rubro": "cardiovascular",
-     "cpv": "33140000",
-     "valorTotalEstimado": 6942.15,
-     "cierre": "2026-09-24"
-    },
-    {
-     "numero": "Lote 3",
-     "descripcion": "Lote 3: Balones de contrapulsación",
-     "especialidad": "soporte",
-     "rubro": "cardiovascular",
-     "cpv": "33140000",
-     "valorTotalEstimado": 27024.79,
-     "cierre": "2026-09-24"
-    }
-   ],
-   "anexos": [
-    {
-     "titulo": "Aviso TED 894943-2026 (PDF)",
-     "tipo": "aviso",
-     "url": "https://ted.europa.eu/es/notice/894943-2026/pdf"
-    }
-   ],
-   "ganadores": [
-    "BOSTON SCIENTIFIC IBÉRICA, S.A.",
-    "Abbott Medical España, S.A.",
-    "Cordis Medical Spain SLU",
-    "EVOMED, S.L.U",
-    "PALEX MEDICAL, S.A.",
-    "SAHAJANAND MEDICAL TECHNOLOGIES IBERIA, SL",
-    "SWAV MEDICAL SPAIN, S.L"
-   ],
-   "etapa": "adjudicacion",
-   "detalleCambio": "Adjudicación publicada en TED 894943-2026: BOSTON SCIENTIFIC IBÉRICA, S.A., Abbott Medical España, S.A., Abbott Medical España, S.A., Abbott Medical España, S.A., Abbott Medical España, S.A., Abbott Medical España, S.A.",
-   "historial": [
-    {
-     "fecha": "2026-12-23",
-     "etapa": "adjudicacion",
-     "detalle": "Detectado"
-    },
-    {
-     "fecha": "2026-12-23",
-     "etapa": "adjudicacion",
-     "detalle": "Adjudicación publicada en PLACSP: BOSTON SCIENTIFIC IBÉRICA, S.A., Abbott Medical España, S.A., EVOMED, S.L.U, SAHAJANAND MEDICAL TECHNOLOGIES IBERIA, SL, Cordis Medical Spain SLU, SWAV MEDICAL SPAIN, S.L"
-    },
-    {
-     "fecha": "2026-12-23",
-     "etapa": "adjudicacion",
-     "detalle": "Adjudicación publicada en TED 894943-2026: BOSTON SCIENTIFIC IBÉRICA, S.A., Abbott Medical España, S.A., Abbott Medical España, S.A., Abbott Medical España, S.A., Abbott Medical España, S.A., Abbott Medical España, S.A."
-    },
-    {
-     "fecha": "2026-12-23",
-     "etapa": "adjudicacion",
-     "detalle": "Adjudicación publicada en PLACSP: BOSTON SCIENTIFIC IBÉRICA, S.A., Abbott Medical España, S.A., EVOMED, S.L.U, SAHAJANAND MEDICAL TECHNOLOGIES IBERIA, SL, Cordis Medical Spain SLU, SWAV MEDICAL SPAIN, S.L"
-    },
-    {
-     "fecha": "2026-12-23",
-     "etapa": "adjudicacion",
-     "detalle": "Adjudicación publicada en TED 894943-2026: BOSTON SCIENTIFIC IBÉRICA, S.A., Abbott Medical España, S.A., Abbott Medical España, S.A., Abbott Medical España, S.A., Abbott Medical España, S.A., Abbott Medical España, S.A."
-    },
-    {
-     "fecha": "2026-12-23",
-     "etapa": "adjudicacion",
-     "detalle": "Adjudicación publicada en PLACSP: BOSTON SCIENTIFIC IBÉRICA, S.A., Abbott Medical España, S.A., Cordis Medical Spain SLU, SWAV MEDICAL SPAIN, S.L, SAHAJANAND MEDICAL TECHNOLOGIES IBERIA, SL, EVOMED, S.L.U"
     }
    ],
    "detectado": "2026-12-23",
@@ -2624,53 +2779,6 @@
    "actualizado": "2026-12-23"
   },
   {
-   "id": "es-placsp-21154125",
-   "pais": "es",
-   "fuentes": [
-    "PLACSP"
-   ],
-   "claves": [
-    "placsp:21154125",
-    "exp:es:CS/99/1126080546/26/PSNP"
-   ],
-   "titulo": "Contratación del suministro, instalación y puesta en funcionamiento de sistema de actualización tecnológica de resonancia magnética funcional de Siemens del Hospital Universitario de Badajoz y bobinas para resonancia magnética de Siemens con destino a diferentes Centros Sanitarios del Servicio Extremeño de Salud",
-   "comprador": "Dirección General de Planificación Económica",
-   "lugar": "Mérida",
-   "modalidad": "ADJ",
-   "fechaPublicacion": "2026-12-18",
-   "fechaCierre": "2027-01-11T23:59",
-   "montoEstimado": 575763.5,
-   "moneda": "EUR",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Xpb3c9Dkixb%2B3JAijKO%2Bkg%3D%3D",
-   "renglonesTotal": 1,
-   "renglones": [
-    {
-     "numero": "Lote 1",
-     "descripcion": "Contratación del suministro, instalación y puesta en funcionamiento de sistema de actualización tecnológica de resonancia magnética funcional de Siemens del Hospital Universitario de Badajoz y bobinas para resonancia magnética de Siemens con destino a diferentes Centros Sanitarios del Servicio Extremeño de Salud",
-     "especialidad": "imagenes",
-     "rubro": "imagenes",
-     "cpv": "33100000",
-     "valorTotalEstimado": 575763.5,
-     "cierre": "2027-01-11"
-    }
-   ],
-   "anexos": [],
-   "ganadores": [
-    "SIEMENS HEALTHCARE, S.L.U."
-   ],
-   "etapa": "adjudicacion",
-   "detalleCambio": "Adjudicación publicada en PLACSP: SIEMENS HEALTHCARE, S.L.U.",
-   "historial": [
-    {
-     "fecha": "2026-12-23",
-     "etapa": "adjudicacion",
-     "detalle": "Detectado"
-    }
-   ],
-   "detectado": "2026-12-23",
-   "actualizado": "2026-12-23"
-  },
-  {
    "id": "es-placsp-19972492",
    "pais": "es",
    "fuentes": [
@@ -3136,53 +3244,6 @@
      "fecha": "2026-12-23",
      "etapa": "adjudicacion",
      "detalle": "Adjudicación publicada en PLACSP: SIEMENS HEALTHCARE, S.L.U."
-    }
-   ],
-   "detectado": "2026-12-23",
-   "actualizado": "2026-12-23"
-  },
-  {
-   "id": "es-placsp-21168116",
-   "pais": "es",
-   "fuentes": [
-    "PLACSP"
-   ],
-   "claves": [
-    "placsp:21168116",
-    "exp:es:CS/99/1126080448/26/PSNP"
-   ],
-   "titulo": "Contratación del suministro con instalación y puesta en funcionamiento de la actualización tecnológica de tres salas de hemodinámica Philips Azurion mediante Smartiq y Uniguide 3d Live Guidance (Hospital Universitario de Badajoz y Hospital de Mérida), y del TAC espectral Philips del Hospital Universitario de Badajoz mediante Spectral Precise Image",
-   "comprador": "Dirección General de Planificación Económica",
-   "lugar": "Mérida",
-   "modalidad": "ADJ",
-   "fechaPublicacion": "2026-12-21",
-   "fechaCierre": "2027-01-11T23:59",
-   "montoEstimado": 380000,
-   "moneda": "EUR",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3a2SEIrsjaM36J9Lctlsuw%3D%3D",
-   "renglonesTotal": 1,
-   "renglones": [
-    {
-     "numero": "Lote 1",
-     "descripcion": "Contratación del suministro con instalación y puesta en funcionamiento de la actualización tecnológica de tres salas de hemodinámica Philips Azurion mediante Smartiq y Uniguide 3d Live Guidance (Hospital Universitario de Badajoz y Hospital de Mérida), y del TAC espectral Philips del Hospital Universitario de Badajoz mediante Spectral Precise Image",
-     "especialidad": "hemodinamia",
-     "rubro": "cardiovascular",
-     "cpv": "33100000",
-     "valorTotalEstimado": 380000,
-     "cierre": "2027-01-11"
-    }
-   ],
-   "anexos": [],
-   "ganadores": [
-    "PHILIPS IBÉRICA S.A."
-   ],
-   "etapa": "adjudicacion",
-   "detalleCambio": "Adjudicación publicada en PLACSP: PHILIPS IBÉRICA S.A.",
-   "historial": [
-    {
-     "fecha": "2026-12-23",
-     "etapa": "adjudicacion",
-     "detalle": "Detectado"
     }
    ],
    "detectado": "2026-12-23",
@@ -4919,14 +4980,14 @@
     "placsp:17358477"
    ],
    "titulo": "Suministro de material fungible para cirugía laparoscópica con destino a la OSI Araba",
-   "comprador": "OSAKIDETZA - Servicio Vasco de Salud -Director Gerente",
+   "comprador": "OSAKIDETZA - Servicio Vasco de Salud - OSI Araba (Impulsora)",
    "lugar": "Vitoria-Gasteiz",
-   "modalidad": "RES",
+   "modalidad": "can-modif",
    "fechaPublicacion": "2026-12-21",
    "fechaCierre": "2025-03-17T18:00",
    "montoEstimado": 1156040,
    "moneda": "EUR",
-   "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/exposakisap2024002828/es_doc/index.html",
+   "url": "https://ted.europa.eu/es/notice/-/detail/887727-2026",
    "renglonesTotal": 43,
    "renglones": [
     {
@@ -14944,12 +15005,12 @@
    "titulo": "Catéteres con balón para Hemodinámica",
    "comprador": "Gerencia Sector Sanitario de Zaragoza 3",
    "lugar": "Zaragoza",
-   "modalidad": "RES",
+   "modalidad": "can-standard",
    "fechaPublicacion": "2026-12-22",
    "fechaCierre": "2026-09-10T14:00",
    "montoEstimado": 2622195.04,
    "moneda": "EUR",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=xrEYP1%2FdozTzAq95uGTrDQ%3D%3D",
+   "url": "https://ted.europa.eu/es/notice/-/detail/890426-2026",
    "renglonesTotal": 1,
    "renglones": [
     {

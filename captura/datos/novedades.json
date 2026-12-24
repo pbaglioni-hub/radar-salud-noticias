@@ -1,6 +1,147 @@
 {
  "corridas": [
   {
+   "fecha": "2026-12-24T09:24:03.678Z",
+   "cambios": [
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-comprar-38-17-1465-lpr26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "mx",
+     "id": "mx-comprasmx-la-07-110-007000999-t-91-2027",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "mx",
+     "id": "mx-comprasmx-la-07-110-007000999-t-807-2026",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "actualizado",
+     "pais": "mx",
+     "id": "mx-comprasmx-la-50-gyr-050gyr058-n-286-2026",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "mx",
+     "id": "mx-estatal-6788d4e5-01b8-50d4-8a44-541d241d15b1",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "actualizado",
+     "pais": "it",
+     "id": "it-ted-811c1975-1c74-41b8-8989-67f8da534b43",
+     "etapa": "adjudicacion",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "tipo": "actualizado",
+     "pais": "it",
+     "id": "it-ted-811c1975-1c74-41b8-8989-67f8da534b43",
+     "etapa": "adjudicacion",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "it",
+     "id": "it-ted-68c4e19a-db5f-41ef-95f0-625301d19470",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "it",
+     "id": "it-ted-803b151b-07ee-474e-ad2f-51ab566d0979",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "it",
+     "id": "it-ted-ae0e284d-d3be-45b9-85fe-3c40578a2225",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "it",
+     "id": "it-ted-51030013-63a7-44c6-a5b7-a8cbb52acc12",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "it",
+     "id": "it-ted-04d9b3d2-5d0d-4c09-94a5-cc51c90559f1",
+     "etapa": "adjudicacion"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "it",
+     "id": "it-ted-781b71eb-07c0-46c5-9fc1-2838a99824a2",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "actualizado",
+     "pais": "it",
+     "id": "it-ted-811c1975-1c74-41b8-8989-67f8da534b43",
+     "etapa": "adjudicacion",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "tipo": "actualizado",
+     "pais": "it",
+     "id": "it-ted-811c1975-1c74-41b8-8989-67f8da534b43",
+     "etapa": "adjudicacion",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "it",
+     "id": "it-ted-57297a22-80ad-411c-86d9-11a4d6e0b9b7",
+     "etapa": "adjudicacion"
+    },
+    {
+     "tipo": "actualizado",
+     "pais": "es",
+     "id": "es-ted-3629e365-5223-4a25-bc0e-28b437d9daf5",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en TED 895719-2026: MAPE ASESORES, S.A., MEDICARE PHARMA S.L., MAPE ASESORES, S.A., LABORATORIOS NORMON, S.A., ABBVIE SPAIN, S.L.U., KERN PHARMA, S.L."
+    },
+    {
+     "tipo": "actualizado",
+     "pais": "es",
+     "id": "es-ted-87c508e0-30bc-43d9-aed4-c863ffeabdc8",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "tipo": "actualizado",
+     "pais": "es",
+     "id": "es-ted-ef5b5e9c-1376-4210-a753-88b723296160",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en TED 894943-2026: BOSTON SCIENTIFIC IBÉRICA, S.A., Abbott Medical España, S.A., Abbott Medical España, S.A., Abbott Medical España, S.A., Abbott Medical España, S.A., Abbott Medical España, S.A."
+    },
+    {
+     "tipo": "actualizado",
+     "pais": "es",
+     "id": "es-placsp-21168116",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en TED 901114-2026: PHILIPS IBÉRICA S.A."
+    },
+    {
+     "tipo": "actualizado",
+     "pais": "es",
+     "id": "es-placsp-21154125",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en TED 902616-2026: SIEMENS HEALTHCARE, S.L.U."
+    }
+   ]
+  },
+  {
    "fecha": "2026-12-23T20:46:47.689Z",
    "cambios": [
     {
@@ -7704,10 +7845,6 @@
   },
   {
    "fecha": "2026-12-21T17:29:01.526Z",
-   "cambios": []
-  },
-  {
-   "fecha": "2026-12-21T09:23:52.738Z",
    "cambios": []
   }
  ]

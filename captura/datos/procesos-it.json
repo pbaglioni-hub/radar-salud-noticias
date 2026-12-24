@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23",
+ "actualizado": "2026-12-24",
  "procesos": [
   {
    "id": "it-ted-811c1975-1c74-41b8-8989-67f8da534b43",
@@ -15,63 +15,67 @@
     "tedproc:6b32e691-f7fd-4678-86b4-658ecaafbe39",
     "ted:894324-2026",
     "ted:890191-2026",
-    "tedproc:a0281003-b939-42e5-9c83-48c1f7fce71e"
+    "tedproc:a0281003-b939-42e5-9c83-48c1f7fce71e",
+    "ted:900596-2026",
+    "tedproc:a6f2d619-bf21-4f3c-ab35-abb108ad7029",
+    "ted:900225-2026",
+    "tedproc:f19b40a1-3c07-4200-a498-22c9ebc4672e"
    ],
-   "titulo": "Medicazioni Speciali Ed.1",
+   "titulo": "Aghi e Siringhe ed. 4",
    "comprador": "Regione Autonoma della Sardegna",
    "lugar": "Cagliari",
    "modalidad": "cn-standard",
    "fechaPublicacion": "2026-12-03",
-   "fechaCierre": "2027-02-25",
-   "montoEstimado": 154397269.75,
+   "fechaCierre": "2027-02-23",
+   "montoEstimado": 61624267.80000001,
    "moneda": "EUR",
-   "url": "https://ted.europa.eu/it/notice/-/detail/890191-2026",
+   "url": "https://ted.europa.eu/it/notice/-/detail/900225-2026",
    "renglonesTotal": 138,
    "renglones": [
     {
      "numero": "Lote 1",
-     "descripcion": "Sistema di stimolazione transcatetere monocamerale leadless RMI compatibile total body",
-     "especialidad": "marcapasos",
-     "cpv": "33123000",
-     "valorTotalEstimado": 13770000,
-     "cierre": "2027-03-02",
-     "rubro": "cardiovascular"
+     "descripcion": "Sistema per la gestione della glicemia composto da pompa per insulina con catetere, integrata a sensore CGM e ad algoritmo di controllo automatico di infusione di insulina in grado di ottimizzare il compenso glicemico (Hybrid Closed Loop e Advanced Hybrid Closed Loop) + relativo materiale di consumo per pompa e sensore.",
+     "especialidad": "diabetes",
+     "cpv": "33194100",
+     "valorTotalEstimado": 35419392,
+     "cierre": "2027-01-26",
+     "rubro": "diabetes"
     },
     {
      "numero": "Lote 2",
-     "descripcion": "Sistema di stimolazione transcatetere monocamerale leadless RMI compatibile total body VDD",
-     "especialidad": "marcapasos",
-     "cpv": "33123000",
-     "valorTotalEstimado": 12480000,
-     "cierre": "2027-03-02",
-     "rubro": "cardiovascular"
+     "descripcion": "Aghi ipodermici per penna da insulina con sistema di sicurezza – misure standard",
+     "especialidad": "diabetes",
+     "cpv": "33140000",
+     "valorTotalEstimado": 51087.6,
+     "cierre": "2027-02-23",
+     "rubro": "diabetes"
     },
     {
      "numero": "Lote 3",
-     "descripcion": "Sistema di stimolazione transcatetere monocamerale leadless RMI compatibile total body AAI",
-     "especialidad": "marcapasos",
-     "cpv": "33123000",
-     "valorTotalEstimado": 8460000,
-     "cierre": "2027-03-02",
-     "rubro": "cardiovascular"
+     "descripcion": "Aghi ipodermici per penna da insulina con sistema di sicurezza – misure standard",
+     "especialidad": "diabetes",
+     "cpv": "33140000",
+     "valorTotalEstimado": 25254,
+     "cierre": "2027-02-23",
+     "rubro": "diabetes"
     },
     {
      "numero": "Lote 4",
-     "descripcion": "Pacemaker monocamerale bassa fascia RMI con relativo catetere",
-     "especialidad": "marcapasos",
-     "cpv": "33123000",
-     "valorTotalEstimado": 1377000,
-     "cierre": "2027-03-02",
-     "rubro": "cardiovascular"
+     "descripcion": "Sensore per il monitoraggio continuo real time del glucosio interstiziale(CGM) con allarmi acustici e con vibrazione soglia per ipo e per iperglicemia",
+     "especialidad": "diabetes",
+     "cpv": "33194100",
+     "valorTotalEstimado": 10189800,
+     "cierre": "2027-01-26",
+     "rubro": "diabetes"
     },
     {
      "numero": "Lote 5",
-     "descripcion": "Pacemaker monocamerale alta fascia RMI, con relativo catetere e dispositivo per controllo remoto",
-     "especialidad": "marcapasos",
-     "cpv": "33123000",
-     "valorTotalEstimado": 3120000,
-     "cierre": "2027-03-02",
-     "rubro": "cardiovascular"
+     "descripcion": "Sensore per il monitoraggio continuo real time del glucosio interstiziale (CGM) con allarmi predittivi acustici e con vibrazioni per ipoglicemia.",
+     "especialidad": "diabetes",
+     "cpv": "33194100",
+     "valorTotalEstimado": 7659000,
+     "cierre": "2027-01-26",
+     "rubro": "diabetes"
     },
     {
      "numero": "Lote 6",
@@ -209,13 +213,31 @@
      "cierre": "2027-03-02"
     },
     {
+     "numero": "Lote 23",
+     "descripcion": "Siringhe per insulina di sicurezza con ago staccabile con spazio morto",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cpv": "33140000",
+     "valorTotalEstimado": 64497.6,
+     "cierre": "2027-02-23"
+    },
+    {
+     "numero": "Lote 25",
+     "descripcion": "Siringhe per insulina di sicurezza con ago termosaldato senza spazio morto",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cpv": "33140000",
+     "valorTotalEstimado": 189756,
+     "cierre": "2027-02-23"
+    },
+    {
      "numero": "Lote 26",
-     "descripcion": "Stent graft espanbili con pallone in cromo cobalto/ptfe per distretto arterioso",
-     "especialidad": "endoprotesis",
-     "cpv": "33190000",
-     "valorTotalEstimado": 1978368,
-     "cierre": null,
-     "rubro": "cardiovascular"
+     "descripcion": "Siringhe per insulina di sicurezza con ago termosaldato senza spazio morto",
+     "especialidad": "diabetes",
+     "cpv": "33140000",
+     "valorTotalEstimado": 7398,
+     "cierre": "2027-02-23",
+     "rubro": "diabetes"
     },
     {
      "numero": "Lote 27",
@@ -345,12 +367,48 @@
     },
     {
      "numero": "Lote 61",
-     "descripcion": "Introduttori valvolati per accesso venoso ed arterioso",
-     "especialidad": "hemodinamia",
-     "cpv": "33123000",
-     "valorTotalEstimado": 417600,
-     "cierre": "2027-03-02",
-     "rubro": "cardiovascular"
+     "descripcion": "Kit di biopsia riutilizzabile per sonda ecografica e materiale di consumo (almeno 2 angoli)",
+     "especialidad": "imagenes",
+     "cpv": "33140000",
+     "valorTotalEstimado": 155460,
+     "cierre": "2027-02-23",
+     "rubro": "imagenes"
+    },
+    {
+     "numero": "Lote 62",
+     "descripcion": "Kit di biopsia riutilizzabile per sonda ecografica e materiale di consumo (almeno 5 angoli)",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33140000",
+     "valorTotalEstimado": 206340,
+     "cierre": "2027-02-23"
+    },
+    {
+     "numero": "Lote 63",
+     "descripcion": "Kit di biopsia monuouso per sonda ecografica (almeno 2 angoli)",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33140000",
+     "valorTotalEstimado": 77634,
+     "cierre": "2027-02-23"
+    },
+    {
+     "numero": "Lote 64",
+     "descripcion": "Kit di biopsia monouso per sonda ecografica (almeno 5 angoli)",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33140000",
+     "valorTotalEstimado": 86850,
+     "cierre": "2027-02-23"
+    },
+    {
+     "numero": "Lote 65",
+     "descripcion": "Ago introduttore coassiale con stiletto smusso a molla e stiletto trocar",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33140000",
+     "valorTotalEstimado": 164808,
+     "cierre": "2027-02-23"
     },
     {
      "numero": "Lote 66",
@@ -362,6 +420,24 @@
      "rubro": "cardiovascular"
     },
     {
+     "numero": "Lote 68",
+     "descripcion": "Aghi ipodermici per penna da insulina con sistema di sicurezza – misure standard",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cpv": "33140000",
+     "valorTotalEstimado": 496800,
+     "cierre": "2027-02-23"
+    },
+    {
+     "numero": "Lote 69",
+     "descripcion": "Aghi ipodermici per penna da insulina con sistema di sicurezza – misure standard",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cpv": "33140000",
+     "valorTotalEstimado": 306360,
+     "cierre": "2027-02-23"
+    },
+    {
      "numero": "Lote 87",
      "descripcion": "Cellulosa ossidata e rigenerata in polvere con rapido effetto emostatico, in applicatore pronto alluso con un sistema di erogazione con valvola di ritenzione in grado di erogare completamente in modo semplice e senza sprechi lintero contenuto sia in procedure open che laparoscopiche con apposita punta dedicata direzionabile",
      "especialidad": "cirugia",
@@ -369,6 +445,33 @@
      "cpv": "33140000",
      "valorTotalEstimado": 1338000,
      "cierre": "2027-02-25"
+    },
+    {
+     "numero": "Lote 89",
+     "descripcion": "Siringhe per insulina di sicurezza con ago staccabile con spazio morto",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cpv": "33140000",
+     "valorTotalEstimado": 315144,
+     "cierre": "2027-02-23"
+    },
+    {
+     "numero": "Lote 91",
+     "descripcion": "Siringhe per insulina di sicurezza con ago termosaldato senza spazio morto",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cpv": "33140000",
+     "valorTotalEstimado": 291870,
+     "cierre": "2027-02-23"
+    },
+    {
+     "numero": "Lote 92",
+     "descripcion": "Siringhe per insulina di sicurezza con ago termosaldato senza spazio morto",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cpv": "33140000",
+     "valorTotalEstimado": 255679.2,
+     "cierre": "2027-02-23"
     },
     {
      "numero": "Lote 100",
@@ -396,6 +499,51 @@
      "cpv": "33140000",
      "valorTotalEstimado": 1367025,
      "cierre": "2027-02-25"
+    },
+    {
+     "numero": "Lote 127",
+     "descripcion": "Kit di biopsia riutilizzabile per sonda ecografica e materiale di consumo (almeno 2 angoli)",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33140000",
+     "valorTotalEstimado": 99000,
+     "cierre": "2027-02-23"
+    },
+    {
+     "numero": "Lote 128",
+     "descripcion": "Kit di biopsia riutilizzabile per sonda ecografica e materiale di consumo (almeno 5 angoli)",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33140000",
+     "valorTotalEstimado": 65700,
+     "cierre": "2027-02-23"
+    },
+    {
+     "numero": "Lote 129",
+     "descripcion": "Kit di biopsia monouso per sonda ecografica (almeno 2 angoli)",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33140000",
+     "valorTotalEstimado": 138168,
+     "cierre": "2027-02-23"
+    },
+    {
+     "numero": "Lote 130",
+     "descripcion": "Kit di biopsia monouso per sonda ecografica (almeno 5 angoli)",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33140000",
+     "valorTotalEstimado": 90900,
+     "cierre": "2027-02-23"
+    },
+    {
+     "numero": "Lote 131",
+     "descripcion": "Ago introduttore coassiale con stiletto smusso a molla e stiletto trocar",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33140000",
+     "valorTotalEstimado": 209160,
+     "cierre": "2027-02-23"
     }
    ],
    "anexos": [
@@ -418,6 +566,16 @@
      "titulo": "Aviso TED 890191-2026 (PDF)",
      "tipo": "aviso",
      "url": "https://ted.europa.eu/it/notice/890191-2026/pdf"
+    },
+    {
+     "titulo": "Aviso TED 900596-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/900596-2026/pdf"
+    },
+    {
+     "titulo": "Aviso TED 900225-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/900225-2026/pdf"
     }
    ],
    "ganadores": [
@@ -539,10 +697,728 @@
      "fecha": "2026-12-23",
      "etapa": "adjudicacion",
      "detalle": "Datos actualizados"
+    },
+    {
+     "fecha": "2026-12-24",
+     "etapa": "adjudicacion",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "fecha": "2026-12-24",
+     "etapa": "adjudicacion",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "fecha": "2026-12-24",
+     "etapa": "adjudicacion",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "fecha": "2026-12-24",
+     "etapa": "adjudicacion",
+     "detalle": "Datos actualizados"
     }
    ],
    "detectado": "2026-12-16",
-   "actualizado": "2026-12-23"
+   "actualizado": "2026-12-24"
+  },
+  {
+   "id": "it-ted-68c4e19a-db5f-41ef-95f0-625301d19470",
+   "pais": "it",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:899809-2026",
+    "tedproc:68c4e19a-db5f-41ef-95f0-625301d19470",
+    "exp:it:605 - Suture 2"
+   ],
+   "titulo": "Suture chirurgiche riassorbibili 2",
+   "comprador": "INTERCENT-ER AGENZIA REGIONALE DI SVILUPPO DEI MERCATI TELEMATICI",
+   "lugar": "Bologna",
+   "modalidad": "cn-standard",
+   "fechaPublicacion": "2026-12-24",
+   "fechaCierre": "2027-02-23",
+   "montoEstimado": 36443394,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/it/notice/-/detail/899809-2026",
+   "renglonesTotal": 12,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Sutura sintetica riassorbibile plurifilamento, premontata, a base di acido glicolico o acido glicolico e acido lattico",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33141121",
+     "valorTotalEstimado": 2650986,
+     "cierre": "2027-02-23"
+    },
+    {
+     "numero": "Lote 2",
+     "descripcion": "Sutura sintetica riassorbibile plurifilamento, premontata, a base di acido glicolico o acido glicolico e acido lattico con antibatterico",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33141121",
+     "valorTotalEstimado": 10855026,
+     "cierre": "2027-02-23"
+    },
+    {
+     "numero": "Lote 3",
+     "descripcion": "Sutura sintetica riassorbibile plurifilamento, non montata e rivestita, a base di acido glicolico o acido glicolico e acido lattico - bobina",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33141121",
+     "valorTotalEstimado": 1544400,
+     "cierre": "2027-02-23"
+    },
+    {
+     "numero": "Lote 4",
+     "descripcion": "Sutura sintetica riassorbibile monofilamento, a media perdita di resistenza tensile, premontata, a base di copolimeri dell'acido glicolico e/o ε-caprolattone e/o equivalenti",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33141121",
+     "valorTotalEstimado": 1602900,
+     "cierre": "2027-02-23"
+    },
+    {
+     "numero": "Lote 5",
+     "descripcion": "Sutura sintetica riassorbibile monofilamento, a media perdita di resistenza tensile, premontata, a base di copolimeri dell'acido glicolico e/o ε-caprolattone e/o equivalenti, con antibatterico",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33141121",
+     "valorTotalEstimado": 1140516,
+     "cierre": "2027-02-23"
+    },
+    {
+     "numero": "Lote 6",
+     "descripcion": "Sutura sintetica riassorbibile plurifilamento, a rapida perdita di resistenza tensile rivestita, premontata, a base di copolimeri dell'acido glicolico e/o ε-caprolattone e/o equivalenti",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33141121",
+     "valorTotalEstimado": 1488240,
+     "cierre": "2027-02-23"
+    },
+    {
+     "numero": "Lote 7",
+     "descripcion": "Sutura sintetica riassorbibile monofilamento, premontata, a base di copolimeri dell’acido glicolico o a base di polidiossanone e/o equivalenti",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33141121",
+     "valorTotalEstimado": 1628172,
+     "cierre": "2027-02-23"
+    },
+    {
+     "numero": "Lote 8",
+     "descripcion": "Sutura sintetica riassorbibile monofilamento, premontata, a base di copolimeri dell’acido glicolico o a base di polidiossanone e/o equivalenti, con antibatterico",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33141121",
+     "valorTotalEstimado": 1630512,
+     "cierre": "2027-02-23"
+    },
+    {
+     "numero": "Lote 9",
+     "descripcion": "Sutura sintetica riassorbibile monofilamento, autobloccante, a medio tempo di assorbimento, premontata, a base di di copolimeri dell'acido glicolico e/o ε-caprolattone e/o equivalenti",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33141121",
+     "valorTotalEstimado": 3027492,
+     "cierre": "2027-02-23"
+    },
+    {
+     "numero": "Lote 10",
+     "descripcion": "Sutura sintetica riassorbibile monofilamento, autobloccante, a medio tempo di assorbimento, premontata, a base di copolimeri dell'acido glicolico e/o ε-caprolattone e/o equivalenti con antibatterico",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33141121",
+     "valorTotalEstimado": 2672982,
+     "cierre": "2027-02-23"
+    },
+    {
+     "numero": "Lote 11",
+     "descripcion": "Sutura sintetica riassorbibile monofilamento, autobloccante, a lungo tempo di assorbimento, premontata, a base di copolimeri dell’acido glicolico o a base di polidiossanone e/o equivalenti",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33141121",
+     "valorTotalEstimado": 3825900,
+     "cierre": "2027-02-23"
+    },
+    {
+     "numero": "Lote 12",
+     "descripcion": "Sutura sintetica riassorbibile monofilamento, autobloccante, a lungo tempo di assorbimento, premontata, a base di copolimeri dell’acido glicolico o a base di polidiossanone e/o equivalenti , con antibatterico",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33141121",
+     "valorTotalEstimado": 4376268,
+     "cierre": "2027-02-23"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 899809-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/899809-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-24",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-24",
+   "actualizado": "2026-12-24"
+  },
+  {
+   "id": "it-ted-803b151b-07ee-474e-ad2f-51ab566d0979",
+   "pais": "it",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:900319-2026",
+    "tedproc:803b151b-07ee-474e-ad2f-51ab566d0979",
+    "exp:it:6958700 - ID SIGEF 3023"
+   ],
+   "titulo": "Gara a procedura aperta per l’affidamento di un Accordo Quadro avente ad oggetto la fornitura di valvole cardiache impiantabili per via trans-catetere (TAVI) per le Pubbliche Amministrazioni - ID 3023",
+   "comprador": "CONSIP SPA",
+   "lugar": "ROMA",
+   "modalidad": "cn-standard",
+   "fechaPublicacion": "2026-12-24",
+   "fechaCierre": "2027-02-16",
+   "montoEstimado": 457008000,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/it/notice/-/detail/900319-2026",
+   "renglonesTotal": 2,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "lotto 1 TAVI auto-espandibili",
+     "especialidad": "tavi",
+     "rubro": "cardiovascular",
+     "cpv": "33182220",
+     "valorTotalEstimado": 259980000,
+     "cierre": "2027-02-16"
+    },
+    {
+     "numero": "Lote 2",
+     "descripcion": "Lotto 2 TAVI non auto-espandibili",
+     "especialidad": "tavi",
+     "rubro": "cardiovascular",
+     "cpv": "33182220",
+     "valorTotalEstimado": 197028000,
+     "cierre": "2027-02-16"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 900319-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/900319-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-24",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-24",
+   "actualizado": "2026-12-24"
+  },
+  {
+   "id": "it-ted-ae0e284d-d3be-45b9-85fe-3c40578a2225",
+   "pais": "it",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:900910-2026",
+    "tedproc:ae0e284d-d3be-45b9-85fe-3c40578a2225",
+    "exp:it:7037755 - ID SIGEF 3022"
+   ],
+   "titulo": "Stent coronarici e palloni medicati (ID 3022)",
+   "comprador": "CONSIP SPA",
+   "lugar": "ROMA",
+   "modalidad": "cn-standard",
+   "fechaPublicacion": "2026-12-24",
+   "fechaCierre": "2027-02-16",
+   "montoEstimado": 144878400,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/it/notice/-/detail/900910-2026",
+   "renglonesTotal": 6,
+   "renglones": [
+    {
+     "numero": "Lote 5",
+     "descripcion": "Palloni medicati a base di Paclitaxel",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33111730",
+     "valorTotalEstimado": 24153600,
+     "cierre": "2027-02-16"
+    },
+    {
+     "numero": "Lote 6",
+     "descripcion": "Palloni medicati a base di Sirolimus",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33111730",
+     "valorTotalEstimado": 20822400,
+     "cierre": "2027-02-16"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 900910-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/900910-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-24",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-24",
+   "actualizado": "2026-12-24"
+  },
+  {
+   "id": "it-ted-51030013-63a7-44c6-a5b7-a8cbb52acc12",
+   "pais": "it",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:901996-2026",
+    "tedproc:51030013-63a7-44c6-a5b7-a8cbb52acc12"
+   ],
+   "titulo": "PROCEDURA APERTA TELEMATICA IN AMBITO COMUNITARIO AI SENSI DELL ART. 71 DEL D. LGS. N. 36/2023, PER L’AFFIDAMENTO DELLA FORNITURA E INSTALLAZIONE DI N.11 LOTTI DI APPARECCHIATURE MEDICHE COMPRENSIVA D",
+   "comprador": "A.O. San Giovanni Addolorata",
+   "lugar": "Roma",
+   "modalidad": "cn-standard",
+   "fechaPublicacion": "2026-12-24",
+   "fechaCierre": "2027-01-21",
+   "montoEstimado": 2109836.07,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/it/notice/-/detail/901996-2026",
+   "renglonesTotal": 11,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Angiografo per uso cardiologico, vascolare e di elettrofisiologia, con ecotomografo di fascia alta",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cpv": "33111720",
+     "valorTotalEstimado": 807836.07,
+     "cierre": "2027-01-21"
+    },
+    {
+     "numero": "Lote 2",
+     "descripcion": "Portatile per radioscopia (Arco a C) mobile",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33111600",
+     "valorTotalEstimado": 180000,
+     "cierre": "2027-01-21"
+    },
+    {
+     "numero": "Lote 3",
+     "descripcion": "Tavoli operatori multidisciplinari",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33162100",
+     "valorTotalEstimado": 230000,
+     "cierre": "2027-01-21"
+    },
+    {
+     "numero": "Lote 6",
+     "descripcion": "Colonna laparoscopica 4k specifica per interventi in Urologia",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33168100",
+     "valorTotalEstimado": 140000,
+     "cierre": "2027-01-21"
+    },
+    {
+     "numero": "Lote 8",
+     "descripcion": "Ecotomografo di fascia alta specifico per indagini cardiologiche",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33112340",
+     "valorTotalEstimado": 110000,
+     "cierre": "2027-01-21"
+    },
+    {
+     "numero": "Lote 9",
+     "descripcion": "Ecotomografi multispecialistici di fascia alta",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33112300",
+     "valorTotalEstimado": 140000,
+     "cierre": "2027-01-21"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 901996-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/901996-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-24",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-24",
+   "actualizado": "2026-12-24"
+  },
+  {
+   "id": "it-ted-04d9b3d2-5d0d-4c09-94a5-cc51c90559f1",
+   "pais": "it",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:902977-2026",
+    "tedproc:04d9b3d2-5d0d-4c09-94a5-cc51c90559f1"
+   ],
+   "titulo": "ID GARA 25A139 Procedura apertaper la fornitura di N. 2 fluorangiografi per l’Azienda Ospedale – Università Padova.",
+   "comprador": "Azienda Ospedale-Università Padova",
+   "lugar": "PADOVA",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-24",
+   "fechaCierre": null,
+   "montoEstimado": 472000,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/it/notice/-/detail/902977-2026",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "ID GARA 25A139 Procedura apertaper la fornitura di N. 2 fluorangiografi per l’Azienda Ospedale – Università Padova.",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33111720",
+     "valorTotalEstimado": 472000,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 902977-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/902977-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "Vedi Vision Srl"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 902977-2026: Vedi Vision Srl",
+   "historial": [
+    {
+     "fecha": "2026-12-24",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-24",
+   "actualizado": "2026-12-24"
+  },
+  {
+   "id": "it-ted-781b71eb-07c0-46c5-9fc1-2838a99824a2",
+   "pais": "it",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:901078-2026",
+    "tedproc:781b71eb-07c0-46c5-9fc1-2838a99824a2"
+   ],
+   "titulo": "Custom pack sterili - lotti infruttuosi",
+   "comprador": "A.O.U. Policlinico BARI",
+   "lugar": "Bari",
+   "modalidad": "cn-standard",
+   "fechaPublicacion": "2026-12-24",
+   "fechaCierre": "2027-02-01",
+   "montoEstimado": 1065600,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/it/notice/-/detail/901078-2026",
+   "renglonesTotal": 3,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Kit, sterile, monouso per EMODINAMICA",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 727605,
+     "cierre": "2027-02-01"
+    },
+    {
+     "numero": "Lote 2",
+     "descripcion": "Kit sterile, monouso per Elettrofisiologia",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 330225,
+     "cierre": "2027-02-01"
+    },
+    {
+     "numero": "Lote 3",
+     "descripcion": "Telo angiografico",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 7770,
+     "cierre": "2027-02-01"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 901078-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/901078-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-24",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-24",
+   "actualizado": "2026-12-24"
+  },
+  {
+   "id": "it-ted-57297a22-80ad-411c-86d9-11a4d6e0b9b7",
+   "pais": "it",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:901467-2026",
+    "tedproc:57297a22-80ad-411c-86d9-11a4d6e0b9b7"
+   ],
+   "titulo": "Fornitura in somministrazione quinquennale (oltre eventuale proroga per un periodo non superiore a 12 mesi) di \"Dispositivi medici e materiale per chirurgia, anestesia e rianimazione e UFA\" occorrenti all'ASP di Trapani",
+   "comprador": "ASP DI TRAPANI - U.O.C. PROVVEDITORATO",
+   "lugar": "TRAPANI (TP)",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-24",
+   "fechaCierre": null,
+   "montoEstimado": 16758067.2,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/it/notice/-/detail/901467-2026",
+   "renglonesTotal": 88,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Bisturi circolare per biopsia cutanea - lotto composto (vd. Elenco)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33140000",
+     "valorTotalEstimado": 4200,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 8",
+     "descripcion": "Catetere in PVC termosensibile preassemblato al trocar - lotto composto (vd. Elenco)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33140000",
+     "valorTotalEstimado": 114800,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 16",
+     "descripcion": "Manipolo elettrochirurgico per sistema a radiofrequenza a tre modalità - lotto singolo (vd. Elenco)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33140000",
+     "valorTotalEstimado": 227500,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 17",
+     "descripcion": "Placche per elettrobisturi bipartite monouso - lotto composto (vd. Elenco)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33140000",
+     "valorTotalEstimado": 81081,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 19",
+     "descripcion": "Cavo per pinza monopolare per elettrobisturi Erbe - lotto composto (vd. Elenco)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33140000",
+     "valorTotalEstimado": 120575,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 20",
+     "descripcion": "Cavo per pinza bipolare per elettrobisturi Erbe - lotto composto (vd. Elenco)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33140000",
+     "valorTotalEstimado": 159250,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 22",
+     "descripcion": "Dispositivo di chiusura degli accessi laparoscopici tipo Carter-Thomason - lotto composto (vd. Elenco)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33140000",
+     "valorTotalEstimado": 287000,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 23",
+     "descripcion": "Contenitore di sicurezza per il conteggio di aghi, lame e bisturi - lotto singolo (vd. Elenco)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33140000",
+     "valorTotalEstimado": 126000,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 31",
+     "descripcion": "Sistema di copertura per Tavolo Operatorio - lotto composto (vd. Elenco)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33140000",
+     "valorTotalEstimado": 308000,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 39",
+     "descripcion": "Tamponi/Spugnette sterili con adesivo per la rimozione di impurità della lama del bisturi durante l'intervento - lotto singolo (vd. Elenco)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33140000",
+     "valorTotalEstimado": 140000,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 64",
+     "descripcion": "Bisturi chirurgico con lama al plasma con punta rivestita in fibra di vetro - lotto singolo (vd. Elenco)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33140000",
+     "valorTotalEstimado": 196560,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 901467-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/901467-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "Giustepa S.a.s. di Buscemi Giuseppe",
+    "Giustepa S.a.s. di Buscemi Giuseppe",
+    "GIMAS SRL",
+    "FIRA MEDICALE DI FINOCCHIARO AGATINO & C. S.A.S.",
+    "GIMAS SRL",
+    "GIMAS SRL",
+    "Giustepa S.a.s. di Buscemi Giuseppe",
+    "GIMAS SRL",
+    "GIMAS SRL",
+    "GIMAS SRL",
+    "CHIRMEDICAL S.R.L.",
+    "FIAB SPA",
+    "MEDTRONIC ITALIA S.P.A.",
+    "MEDTRONIC ITALIA S.P.A.",
+    "SORAMED SRL",
+    "MEDTRONIC ITALIA S.P.A.",
+    "EFFEBI HOSPITAL S.R.L.",
+    "EFFEBI HOSPITAL S.R.L.",
+    "EFFEBI HOSPITAL S.R.L.",
+    "TELEFLEX MEDICAL SRL",
+    "EFFEBI HOSPITAL S.R.L.",
+    "DE ROSA Danilo",
+    "UNIONFARMA SRL",
+    "ALMA MEDICAL SRL",
+    "GIOVANNI SCIBILIA E FIGLIO S.P.A.",
+    "BETATEX SPA",
+    "BRUNO BARBATO MEDICALI S.R.L.",
+    "BRUNO BARBATO MEDICALI S.R.L.",
+    "SEDA S.P.A. CON SOCIO UNICO",
+    "MEDICAL SUD SRL",
+    "IPA SRL",
+    "IDS SRL",
+    "EFFEBI HOSPITAL S.R.L.",
+    "TEGEA SRL",
+    "UNIONFARMA SRL",
+    "TAU MEDICA SRL",
+    "SIRIUS MEDICAL S.R.L.",
+    "DE ROSA Danilo",
+    "MEDLINE INTERNATIONAL ITALY SRL UNIP.",
+    "Aiesi Hospital Service Sas",
+    "BECTON DICKINSON ITALIA SPA",
+    "M.& G. Int'l s.r.l.",
+    "IDS SRL",
+    "IDS SRL",
+    "IDS SRL",
+    "ITALSANITARIA SRL",
+    "ITALSANITARIA SRL",
+    "ITALSANITARIA SRL",
+    "Giustepa S.a.s. di Buscemi Giuseppe",
+    "BENEFIS S.R.L.",
+    "BENEFIS S.R.L.",
+    "GIMAS SRL",
+    "M.T.V. MEDICAL S.R.L.",
+    "DEAS SRL",
+    "HAROL SRL",
+    "Novamedisan Italia srl",
+    "A. PANZICA Srl",
+    "Intermedica di G. lo Giudice e Co. s.a.s.",
+    "CARDINAL HEALTH ITALY 509 S.R.L.",
+    "BIOH GROUP FILTRAZIONE SRL",
+    "EFFEBI HOSPITAL S.R.L.",
+    "MEDLINE INTERNATIONAL ITALY SRL UNIP.",
+    "BETATEX SPA",
+    "GIMAS SRL",
+    "A. PANZICA Srl",
+    "A. PANZICA Srl",
+    "A. PANZICA Srl",
+    "ANESTHESIOLOGY DEVICES S.R.L.",
+    "Novamedisan Italia srl",
+    "DGMed S.r.l."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 901467-2026: Giustepa S.a.s. di Buscemi Giuseppe, Giustepa S.a.s. di Buscemi Giuseppe, GIMAS SRL, FIRA MEDICALE DI FINOCCHIARO AGATINO & C. S.A.S., GIMAS SRL, GIMAS SRL",
+   "historial": [
+    {
+     "fecha": "2026-12-24",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-24",
+   "actualizado": "2026-12-24"
   },
   {
    "id": "it-ted-6aa3f163-a519-4268-b3eb-7843cbefea51",

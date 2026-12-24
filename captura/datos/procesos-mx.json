@@ -1,6 +1,496 @@
 {
- "actualizado": "2026-12-23",
+ "actualizado": "2026-12-24",
  "procesos": [
+  {
+   "id": "mx-comprasmx-la-50-gyr-050gyr058-n-286-2026",
+   "pais": "mx",
+   "fuentes": [
+    "ComprasMX"
+   ],
+   "claves": [
+    "comprasmx:LA-50-GYR-050GYR058-N-286-2026"
+   ],
+   "titulo": "N286 CONTRATACION DEL SERVICIO MEDICO INTEGRAL DE CIRUGIA CARDIOVASCULAR",
+   "comprador": "IMSS",
+   "lugar": "México",
+   "modalidad": "LICITACIÓN PÚBLICA",
+   "situacion": "EN REPREGUNTAS",
+   "fechaPublicacion": "2026-12-15",
+   "fechaCierre": "2026-12-30T12:30",
+   "moneda": "MXN",
+   "url": "https://postor.com.mx/licitacion/la-50-gyr-050gyr058-n-286-2026",
+   "renglonesTotal": 154,
+   "renglones": [
+    {
+     "numero": "Partida 6",
+     "descripcion": "PROCEDIMIENTOS CARDIOVASCULARES MENORES. (MEDIASTINITIS, PERICARDIECTOMÍA Y REINTERVENCIÓN POR SANGRADO SIN CIRCULACIÓN EXTRACORPÓREA). (25 a 50)",
+     "especialidad": "soporte",
+     "rubro": "cardiovascular",
+     "cierre": "2026-12-30"
+    },
+    {
+     "numero": "Partida 9",
+     "descripcion": "APLICACIÓN DE MARCAPASO EPICÁRDICO DEFINITIVO. (5 a 10)",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cierre": "2026-12-30"
+    },
+    {
+     "numero": "Partida 11",
+     "descripcion": "ASISTENCIA DE BALÓN INTRAAÓRTICO DE CONTRA PULSACIÓN. (10 a 20)",
+     "especialidad": "soporte",
+     "rubro": "cardiovascular",
+     "cierre": "2026-12-30"
+    },
+    {
+     "numero": "Partida 34",
+     "descripcion": "KIT PARA DRENAJE VENOSO POR ACCESO YUGULAR CALIBRES, 15, 17 Y 19 FR., INCLUYE DILATADORES, TROCAR Y GUÍA. (1 a 2)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cierre": "2026-12-30"
+    },
+    {
+     "numero": "Partida 57",
+     "descripcion": "KIT DE INSERCIÓN ACCESO ARTERIAL/YUGULAR  CON DILATADORES DE 8FR/10 FR, 12 FR/14 FR, 16 FR/18 FR, AGUJA  SELDINGER DE 18 GA, JERINGA DE 10 CC, BISTURÍ #11  Y GUÍA DE 0.038 IN  DE 100 CM  Y KIT  DE INSERCIÓN VENOSO  CON DILATADORES DE 8FR/10 FR 12 FR/14 FR, 16 FR/18 FR, AGUJA  SELDINGER DE 18 GA, JERINGA DE 10 CC, BISTURÍ #11  Y GUÍA DE 0.038 IN  DE 100 CM (1)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cierre": "2026-12-30"
+    },
+    {
+     "numero": "Partida 58",
+     "descripcion": "ANILLOS SEMICOMPLETOS PARA VALVULOPLASTÍA. (18 a 35)",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cierre": "2026-12-30"
+    },
+    {
+     "numero": "Partida 59",
+     "descripcion": "ANILLOS COMPLETOS PARA VALVULOPLASTÍA MITRAL. (13 a 25)",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cierre": "2026-12-30"
+    },
+    {
+     "numero": "Partida 60",
+     "descripcion": "ANILLO CON FLEXIBILIDAD SELECTIVA PARA VALVULOPLASTÍA TRICUSPÍDEA (20 a 40)",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cierre": "2026-12-30"
+    },
+    {
+     "numero": "Partida 61",
+     "descripcion": "ACERO, CON AGUJA DE 1/2 CÍRCULO DE CUERPO ESTRIADO, CORTANTE DE 48 MM, LONG DE LA HEBRA 45 CM, CAL DE LA SUTURA 2 O 5. (200 a 400)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cierre": "2026-12-30"
+    },
+    {
+     "numero": "Partida 66",
+     "descripcion": "NYLON CON AGUJA DE 3/8 CÍRCULO DE CUERPO ESTRIADO, REVERSO CORTANTE INCLUIR VARIAS MEDIDAS DE 11MM A 19MM, LONG DE LA HEBRA 45 CM, CAL DE LA SUTURA 2-0, 3-0, 4-0, 5-0,6-0. (2 a 4)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cierre": "2026-12-30"
+    },
+    {
+     "numero": "Partida 68",
+     "descripcion": "POLICAPRONE 25 ANTIBACTERIAL CON AGUJA DE 1/2 CÍRCULO, AHUSADA 17 MM Y 26MM, LONG DE LA HEBRA DE 45CM Y70 CM, CALIBRE DE LA SUTURA 2-0, 3-0, 4-0 Y 5-0. (1 a 2)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cierre": "2026-12-30"
+    },
+    {
+     "numero": "Partida 69",
+     "descripcion": "POLICAPRONE 25 ANTIBACTERIAL CON AGUJA REVERSO CORTANTE DE 3/8 DE CÍRCULO DE 19 MM, LONG DE LA HEBRA 45CM Y70CM, CALIBRE DE LA SUTURA 3-0, 4-0 Y 5/0. (2 a 4)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cierre": "2026-12-30"
+    },
+    {
+     "numero": "Partida 70",
+     "descripcion": "POLIDIOXANONA CON AGUJA DE 3/8 CÍRCULO, CUERPO ESTRIADO DOBLE ARMADO, AHUSADA 13 MM, LONG DE LA HEBRA 75 CM, CAL DE LA SUTURA 0, 1, 2-0, 3-0, 4-0, 5-0 Y 6-0. (4 a 8)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cierre": "2026-12-30"
+    },
+    {
+     "numero": "Partida 71",
+     "descripcion": "POLIDIOXANONA CON AGUJA DE 1/2 CÍRCULO, DOBLE ARMADO, AHUSADA 17 MM, LONG DE LA HEBRA 70 CM, CALIBRE DE LA SUTURA 4-0 Y 5-0. (4 a 8)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cierre": "2026-12-30"
+    },
+    {
+     "numero": "Partida 72",
+     "descripcion": "POLIDIOXANONA PLUS, SUTURA SINTÉTICA ABSORBIBLE DE 70 CM CON AGUJA DE ½ CÍRCULO 3-0, 4-0 Y 5-0. (4 a 8)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cierre": "2026-12-30"
+    },
+    {
+     "numero": "Partida 73",
+     "descripcion": "POLIÉSTER TRENZADO CON RECUBRIMIENTO Y PARCHE DE TEFLÓN, CON AGUJA DE 1/2 CÍRCULO, DOBLE ARMADO, AHUSADA, DE 17MM Y 25 MM O 26 MM, LONG DE LA HEBRA 75 CM Y 90 CM, CALIBRE DE LA SUTURA 2-0 Y 3-0. MÚLTIPLES HEBRAS. (4 a 7)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cierre": "2026-12-30"
+    },
+    {
+     "numero": "Partida 74",
+     "descripcion": "POLIÉSTER TRENZADO CON RECUBRIMIENTO, CON AGUJA DE 1/2 CÍRCULO DE CUERPO ESTRIADO, CORTANTE DE 40 MM Y 48MM, LONGITUD DE LA HEBRA 75 CM, CAL DE LA SUTURA 2 Y 5. (4 a 7)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cierre": "2026-12-30"
+    },
+    {
+     "numero": "Partida 75",
+     "descripcion": "KIT PARA REEEMPLAZO VALVULAR QUE INCLUYE 8 HEBRAS  DE SUTURAS DE POLIESTER TRENZADO VERDE Y 7 HEBRAS DE POLIESTER TRENZADO BLANCO CON  PULIBUTILATO CALIBRE  2-0, LONG 75 CM, AMBOS JUEGOS CON AGUJAS AHUSADAS, CON PUNTA TRONCAR V-7 26MM, 172 CIRCULO DOBLE ARMADO Y PLEDGETSTFE 6X3X 1.5MM (5 a 10)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cierre": "2026-12-30"
+    },
+    {
+     "numero": "Partida 78",
+     "descripcion": "STENT BRONQUIAL DE SILICÓN VARIAS MEDIDAS (3 a 5)",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cierre": "2026-12-30"
+    },
+    {
+     "numero": "Partida 79",
+     "descripcion": "SUTURA POLITETRAFLUOROETILENO EXPANDID (PTFE)  CON AGUJA DE 1/2 CÍRCULO DE CUERPO ESTRIADO, AHUSADO DE 24 MM LONG. DE LA HEBRA 45 CM CAL DE LA SUTURA 3-0 (2 a 3)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cierre": "2026-12-30"
+    },
+    {
+     "numero": "Partida 85",
+     "descripcion": "OXIGENADOR PARA   CIRURCULACIÓN EXTRACORPOREA, DE MEMBRANA CON RESERVORIO VENOSO, FLEXIBLE O RÍGIDO, TAMAÑO ADULTO  O ADOLESCENTE (1)",
+     "especialidad": "soporte",
+     "rubro": "cardiovascular",
+     "cierre": "2026-12-30"
+    },
+    {
+     "numero": "Partida 87",
+     "descripcion": "PINZA LAPAROSCOPICA/TORACOSCOPICA PARA BISTRURÍ ULTRASONICO DESECHABLE O REUSABLE (15 a 30)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cierre": "2026-12-30"
+    },
+    {
+     "numero": "Partida 88",
+     "descripcion": "POLI(GLICÓLIDA-CO-EPSILÓN-CAPROLACTONA) O POLIGLECCAPRONA 25 ANTIBACTERIAL  CON AGUJA DE 1/2  CIRCULO, AHUSADA 17 MM  Y 26 MM , LONG  DE LA HEBRA DE  70 CM,CALIBRE DE LA SUTURA 2-0 Ó 3-0 Ó   4-0 Ó 5-0. (2 a 3)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cierre": "2026-12-30"
+    },
+    {
+     "numero": "Partida 89",
+     "descripcion": "POLIPROPILENO CON AGUJA 1/2 CÍRCULO REVERSO CORTANTE 37 MM, 75 CM DE LONGITUD, CALIBRE DE SUTURA 1. (2 a 3)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cierre": "2026-12-30"
+    },
+    {
+     "numero": "Partida 90",
+     "descripcion": "POLIGLACTINA 910 TRENZADA, SUTURA SINTÉTICA ABSORBIBLE CON AGUJA DE 3/8 CÍRCULO DE CUERPO ESTRIADO, REVERSO CORTANTE DE 19 MM, 24MM LONG. DE LA HEBRA 45 CM CAL DE LA SUTURA 4-0. (14 a 27)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cierre": "2026-12-30"
+    },
+    {
+     "numero": "Partida 91",
+     "descripcion": "POLÍMERO DE ÁCIDO GLICÓLICO, CON AGUJA DE 3/8 CÍRCULO AHUSADA DE 17MM, 36MM LONG DE LA HEBRA 70 CM, CALIBRE DE LA SUTURA 1 Y 5-0. (2 a 4)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cierre": "2026-12-30"
+    },
+    {
+     "numero": "Partida 92",
+     "descripcion": "POLIPROPILENO CON AGUJA 3/8 CÍRCULO REVERSO CORTANTE 13MM, 19MM, 24MM Y 26MM LONGITUD DE LA HEBRA 45 CM Y 75CM, CALIBRE DE SUTURA 2-0, 3-0, 4-0, 5-0. (2 a 4)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cierre": "2026-12-30"
+    },
+    {
+     "numero": "Partida 93",
+     "descripcion": "POLIPROPILENO CON AGUJA DE 1/2 CÍRCULO DE CUERPO ESTRIADO, DOBLE ARMADO, AHUSADA DE 16 MM, 25 MM O 26MM, 37MM LONG DE LA HEBRA 75 CM Y 90CM CAL DE LA SUTURA 1, 2-0, 3-0, 4-0 Y 5-0. (2 a 4)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cierre": "2026-12-30"
+    },
+    {
+     "numero": "Partida 94",
+     "descripcion": "POLIPROPILENO CON AGUJA DE 3/8 CÍRCULO DE CUERPO ESTRIADO, DOBLE ARMADO, AHUSADA DE 6.5MM, 9.3MM, 11MM Y 13 MM, LONG DE LA HEBRA DE 45CM, 60CM,75 CM, CAL DE LA SUTURA 6-0,7-0, 8-0. (2 a 4)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cierre": "2026-12-30"
+    },
+    {
+     "numero": "Partida 95",
+     "descripcion": "SEDA CON AGUJA DE 1/2 CÍRCULO, AHUSADA DE 26MM, 36.4 MM, 37MM LONG DE LA HEBRA 75 CM, CALIBRE DE LA SUTURA 0, 1, 2-0, 3-0. (2 a 4)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cierre": "2026-12-30"
+    },
+    {
+     "numero": "Partida 96",
+     "descripcion": "SEDA CON AGUJA DE 3/8 DE CÍRCULO REVERSO CORTANTE DE 19 MM, 24MM,26MM LONG DE LA HEBRA 45 CM, CALIBRE DE LA SUTURA 2-0, 3-0,4-0. (2 a 4)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cierre": "2026-12-30"
+    },
+    {
+     "numero": "Partida 97",
+     "descripcion": "SEDA NEGRA TRENZADA, SIN AGUJA, LONG DE LA HEBRA 75 CM, CAL DE LA SUTURA 0, 1, 2-0, 3-0 Y 4-0 SOBRE CON 7 A 12 HEBRAS. (2 a 4)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cierre": "2026-12-30"
+    },
+    {
+     "numero": "Partida 98",
+     "descripcion": "ENGRAPADORA DESECHABLE CON GRAPAS HEMOSTÁTICAS DE TITANIO, FERROMAGNÉTICAS, CON PINZA DESECHABLE (POR CADA 100 CARTUCHOS) Y CARTUCHO CON GRAPAS (CON VEINTE GRAPAS C/U) TAMAÑO CHICO, MEDIANO Y GRANDE. (2 a 4)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cierre": "2026-12-30"
+    },
+    {
+     "numero": "Partida 117",
+     "descripcion": "TUBO VALVULADO PULMONAR YUGULAR BOVINO  CON Y SIN SOPORTE (1 a 2)",
+     "especialidad": "valvula_quirurgica",
+     "rubro": "cardiovascular",
+     "cierre": "2026-12-30"
+    },
+    {
+     "numero": "Partida 121",
+     "descripcion": "VÁLVULA DE RÁPIDA LIBERACIÓN  CON TRES PUNTOS DE SUTURA, AORTICA PARA CIRUGÍA ABIERTA  INCLUIR VARIAS  MEDIDAS  DE 19 A 27 MM (2 a 3)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cierre": "2026-12-30"
+    },
+    {
+     "numero": "Partida 125",
+     "descripcion": "TUBO VALVULADO AÓRTICO MECÁNICO DE CARBÓN PIROLITA. (4 a 8)",
+     "especialidad": "valvula_quirurgica",
+     "rubro": "cardiovascular",
+     "cierre": "2026-12-30"
+    },
+    {
+     "numero": "Partida 136",
+     "descripcion": "DISPOSITIVO HÍBRIDO FABRICADO CON POLIESTER TRENZADO SELLADO CON GELATINA HIDROLIZABLE CON UNA  SECCIÓN A LA QUE SE HA AÑADIDO ENDOPRÓTESIS DE ANILLO DE NITINOL, PARA ANASTOMOSIS DE GEOMETRIA RAMIFICADA O RECTO CON RAMA  LATERAL  DE PERFUSIÓN. DIÁMETROS DE 24,26.28,30,33,36 Y 40 MM (4 a 8)",
+     "especialidad": "endoprotesis",
+     "rubro": "cardiovascular",
+     "cierre": "2026-12-30"
+    },
+    {
+     "numero": "Partida 137",
+     "descripcion": "ENGRAPADORA CORTANTE, DESECHABLE PARA CIRUGÍA ABIERTA (5 a 10)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cierre": "2026-12-30"
+    },
+    {
+     "numero": "Partida 144",
+     "descripcion": "INTRODUCTOR DE MARCAPASO TIPO \"MANDRIL\" 9 FR  O MAYOR (1)",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cierre": "2026-12-30"
+    },
+    {
+     "numero": "Partida 145",
+     "descripcion": "INTRODUCTOR PARA APLICACIONES VASCULARES DE 9 FR (1)",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cierre": "2026-12-30"
+    },
+    {
+     "numero": "Partida 147",
+     "descripcion": "ENGRAPADORA CORTANTE , REUSABLE PARA CIRUGIA ABIERTA (5 a 10)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cierre": "2026-12-30"
+    },
+    {
+     "numero": "Partida 148",
+     "descripcion": "CARTUCHO PARA ENGRAPADORA CORTANTE (13 a 25)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cierre": "2026-12-30"
+    },
+    {
+     "numero": "Partida 149",
+     "descripcion": "ENGRAPADORA LINEAL ARTICULADA (8 a 15)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cierre": "2026-12-30"
+    },
+    {
+     "numero": "Partida 150",
+     "descripcion": "CARTUCHO PARA ENGRAPADORA LINEAL ARTICULADA DE 45 MM (25 a 50)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cierre": "2026-12-30"
+    },
+    {
+     "numero": "Partida 152",
+     "descripcion": "EQUIPO DE TUBERIA  PARA CIRCULACIÓN EXTRACORPOREA , PARA OXIGENADOR TAMAÑO ADULTO (1)",
+     "especialidad": "soporte",
+     "rubro": "cardiovascular",
+     "cierre": "2026-12-30"
+    },
+    {
+     "numero": "Partida 154",
+     "descripcion": "HEMOCONCENTRADOR PARA CIRCULACIÓN EXTRACORPOREA, CON LINEAS DE CONEXIÓN  Y ENTRADAS LUERLOCK, ADULTO (1)",
+     "especialidad": "soporte",
+     "rubro": "cardiovascular",
+     "cierre": "2026-12-30"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-24",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-24"
+  },
+  {
+   "id": "mx-comprasmx-la-07-110-007000999-t-91-2027",
+   "pais": "mx",
+   "fuentes": [
+    "ComprasMX"
+   ],
+   "claves": [
+    "comprasmx:LA-07-110-007000999-T-91-2027"
+   ],
+   "titulo": "ADQUISICIÓN MEDICAMENTOS ESCALONES SANITARIOS 1, 2 Y 3 NIVEL 125 PARTIDAS",
+   "comprador": "Secretaría de la Defensa Nacional (SEDENA)",
+   "lugar": "México",
+   "modalidad": "LICITACIÓN PÚBLICA",
+   "situacion": "VIGENTE JA",
+   "fechaPublicacion": "2026-12-23",
+   "fechaCierre": "2027-01-14T09:00",
+   "moneda": "MXN",
+   "url": "https://postor.com.mx/licitacion/la-07-110-007000999-t-91-2027",
+   "renglonesTotal": 125,
+   "renglones": [
+    {
+     "numero": "Partida 63",
+     "descripcion": "LINAGLIPTINA/METFORMINA, TABLETA. CADA TABLETA CONTIENE: LINAGLIPTINA 2.5 MG, CLORHIDRATO DE METFORMINA 1000 MG. ENVASE CON 60 TABLETAS. (1.370 a 3.424)",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cierre": "2027-01-14"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-24",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-24",
+   "actualizado": "2026-12-24"
+  },
+  {
+   "id": "mx-comprasmx-la-07-110-007000999-t-807-2026",
+   "pais": "mx",
+   "fuentes": [
+    "ComprasMX"
+   ],
+   "claves": [
+    "comprasmx:LA-07-110-007000999-T-807-2026"
+   ],
+   "titulo": "ADQUISICIÓN MEDICAMENTOS ESCALONES SANITARIOS 1, 2 Y 3 NIVEL PARTE I, 3/A VUELTA",
+   "comprador": "Secretaría de la Defensa Nacional (SEDENA)",
+   "lugar": "México",
+   "modalidad": "LICITACIÓN PÚBLICA",
+   "situacion": "VIGENTE JA",
+   "fechaPublicacion": "2026-12-23",
+   "fechaCierre": "2027-01-13T09:00",
+   "moneda": "MXN",
+   "url": "https://postor.com.mx/licitacion/la-07-110-007000999-t-807-2026",
+   "renglonesTotal": 17,
+   "renglones": [
+    {
+     "numero": "Partida 14",
+     "descripcion": "INSULINA LISPRO, LISPRO PROTAMINA SUSPENSION INYECTABLE (11.070)",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cierre": "2027-01-13"
+    },
+    {
+     "numero": "Partida 17",
+     "descripcion": "INSULINA DEGLUDEC 100 UI-LIRAGLUTIDA 3.6 MG SOLUCIÓN INYECTABLE (100 UI/ML Y 3.6 MG/ML), CAJA DE CARTON CON  3 PLUMAS PRECARGADAS CON 3 ML CADA UNA. (2.928)",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cierre": "2027-01-13"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-24",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-24",
+   "actualizado": "2026-12-24"
+  },
+  {
+   "id": "mx-estatal-6788d4e5-01b8-50d4-8a44-541d241d15b1",
+   "pais": "mx",
+   "fuentes": [
+    "Portal estatal"
+   ],
+   "claves": [
+    "estatalmx:SSCH-LP-02/2027"
+   ],
+   "titulo": "SERVICIO INTEGRAL DE LAPAROSCOPÍA",
+   "comprador": "Servicios de Salud de Chihuahua",
+   "lugar": "Chihuahua",
+   "modalidad": "Licitación pública",
+   "fechaPublicacion": "2026-12-23",
+   "fechaCierre": "2027-01-15T10:00",
+   "moneda": "MXN",
+   "url": "https://postor.com.mx/licitaciones-estatales/chihuahua/6788d4e5-01b8-50d4-8a44-541d241d15b1",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Objeto",
+     "descripcion": "SERVICIO INTEGRAL DE LAPAROSCOPÍA",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cierre": "2027-01-15"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-24",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-24",
+   "actualizado": "2026-12-24"
+  },
   {
    "id": "mx-comprasmx-la-07-110-007000999-t-66-2027",
    "pais": "mx",
@@ -725,7 +1215,7 @@
    "comprador": "IMSS",
    "lugar": "México",
    "modalidad": "LICITACIÓN PÚBLICA",
-   "situacion": "VIGENTE JA",
+   "situacion": "EN ACLARACIONES",
    "fechaPublicacion": "2026-12-08",
    "fechaCierre": "2026-12-30T11:00",
    "moneda": "MXN",
@@ -1095,7 +1585,7 @@
    "comprador": "IMSS",
    "lugar": "México",
    "modalidad": "LICITACIÓN PÚBLICA",
-   "situacion": "VIGENTE SIN ACTA",
+   "situacion": "VIGENTE PAP",
    "fechaPublicacion": "2026-12-14",
    "fechaCierre": "2026-12-29T08:30",
    "moneda": "MXN",
@@ -1429,362 +1919,6 @@
    "actualizado": "2026-12-23"
   },
   {
-   "id": "mx-comprasmx-la-50-gyr-050gyr058-n-286-2026",
-   "pais": "mx",
-   "fuentes": [
-    "ComprasMX"
-   ],
-   "claves": [
-    "comprasmx:LA-50-GYR-050GYR058-N-286-2026"
-   ],
-   "titulo": "N286 CONTRATACION DEL SERVICIO MEDICO INTEGRAL DE CIRUGIA CARDIOVASCULAR",
-   "comprador": "IMSS",
-   "lugar": "México",
-   "modalidad": "LICITACIÓN PÚBLICA",
-   "situacion": "EN ACLARACIONES",
-   "fechaPublicacion": "2026-12-15",
-   "fechaCierre": "2026-12-28T12:30",
-   "moneda": "MXN",
-   "url": "https://postor.com.mx/licitacion/la-50-gyr-050gyr058-n-286-2026",
-   "renglonesTotal": 154,
-   "renglones": [
-    {
-     "numero": "Partida 6",
-     "descripcion": "PROCEDIMIENTOS CARDIOVASCULARES MENORES. (MEDIASTINITIS, PERICARDIECTOMÍA Y REINTERVENCIÓN POR SANGRADO SIN CIRCULACIÓN EXTRACORPÓREA). (25 a 50)",
-     "especialidad": "soporte",
-     "rubro": "cardiovascular",
-     "cierre": "2026-12-28"
-    },
-    {
-     "numero": "Partida 9",
-     "descripcion": "APLICACIÓN DE MARCAPASO EPICÁRDICO DEFINITIVO. (5 a 10)",
-     "especialidad": "marcapasos",
-     "rubro": "cardiovascular",
-     "cierre": "2026-12-28"
-    },
-    {
-     "numero": "Partida 11",
-     "descripcion": "ASISTENCIA DE BALÓN INTRAAÓRTICO DE CONTRA PULSACIÓN. (10 a 20)",
-     "especialidad": "soporte",
-     "rubro": "cardiovascular",
-     "cierre": "2026-12-28"
-    },
-    {
-     "numero": "Partida 34",
-     "descripcion": "KIT PARA DRENAJE VENOSO POR ACCESO YUGULAR CALIBRES, 15, 17 Y 19 FR., INCLUYE DILATADORES, TROCAR Y GUÍA. (1 a 2)",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cierre": "2026-12-28"
-    },
-    {
-     "numero": "Partida 57",
-     "descripcion": "KIT DE INSERCIÓN ACCESO ARTERIAL/YUGULAR  CON DILATADORES DE 8FR/10 FR, 12 FR/14 FR, 16 FR/18 FR, AGUJA  SELDINGER DE 18 GA, JERINGA DE 10 CC, BISTURÍ #11  Y GUÍA DE 0.038 IN  DE 100 CM  Y KIT  DE INSERCIÓN VENOSO  CON DILATADORES DE 8FR/10 FR 12 FR/14 FR, 16 FR/18 FR, AGUJA  SELDINGER DE 18 GA, JERINGA DE 10 CC, BISTURÍ #11  Y GUÍA DE 0.038 IN  DE 100 CM (1)",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cierre": "2026-12-28"
-    },
-    {
-     "numero": "Partida 58",
-     "descripcion": "ANILLOS SEMICOMPLETOS PARA VALVULOPLASTÍA. (18 a 35)",
-     "especialidad": "balon",
-     "rubro": "cardiovascular",
-     "cierre": "2026-12-28"
-    },
-    {
-     "numero": "Partida 59",
-     "descripcion": "ANILLOS COMPLETOS PARA VALVULOPLASTÍA MITRAL. (13 a 25)",
-     "especialidad": "balon",
-     "rubro": "cardiovascular",
-     "cierre": "2026-12-28"
-    },
-    {
-     "numero": "Partida 60",
-     "descripcion": "ANILLO CON FLEXIBILIDAD SELECTIVA PARA VALVULOPLASTÍA TRICUSPÍDEA (20 a 40)",
-     "especialidad": "balon",
-     "rubro": "cardiovascular",
-     "cierre": "2026-12-28"
-    },
-    {
-     "numero": "Partida 61",
-     "descripcion": "ACERO, CON AGUJA DE 1/2 CÍRCULO DE CUERPO ESTRIADO, CORTANTE DE 48 MM, LONG DE LA HEBRA 45 CM, CAL DE LA SUTURA 2 O 5. (200 a 400)",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cierre": "2026-12-28"
-    },
-    {
-     "numero": "Partida 66",
-     "descripcion": "NYLON CON AGUJA DE 3/8 CÍRCULO DE CUERPO ESTRIADO, REVERSO CORTANTE INCLUIR VARIAS MEDIDAS DE 11MM A 19MM, LONG DE LA HEBRA 45 CM, CAL DE LA SUTURA 2-0, 3-0, 4-0, 5-0,6-0. (2 a 4)",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cierre": "2026-12-28"
-    },
-    {
-     "numero": "Partida 68",
-     "descripcion": "POLICAPRONE 25 ANTIBACTERIAL CON AGUJA DE 1/2 CÍRCULO, AHUSADA 17 MM Y 26MM, LONG DE LA HEBRA DE 45CM Y70 CM, CALIBRE DE LA SUTURA 2-0, 3-0, 4-0 Y 5-0. (1 a 2)",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cierre": "2026-12-28"
-    },
-    {
-     "numero": "Partida 69",
-     "descripcion": "POLICAPRONE 25 ANTIBACTERIAL CON AGUJA REVERSO CORTANTE DE 3/8 DE CÍRCULO DE 19 MM, LONG DE LA HEBRA 45CM Y70CM, CALIBRE DE LA SUTURA 3-0, 4-0 Y 5/0. (2 a 4)",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cierre": "2026-12-28"
-    },
-    {
-     "numero": "Partida 70",
-     "descripcion": "POLIDIOXANONA CON AGUJA DE 3/8 CÍRCULO, CUERPO ESTRIADO DOBLE ARMADO, AHUSADA 13 MM, LONG DE LA HEBRA 75 CM, CAL DE LA SUTURA 0, 1, 2-0, 3-0, 4-0, 5-0 Y 6-0. (4 a 8)",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cierre": "2026-12-28"
-    },
-    {
-     "numero": "Partida 71",
-     "descripcion": "POLIDIOXANONA CON AGUJA DE 1/2 CÍRCULO, DOBLE ARMADO, AHUSADA 17 MM, LONG DE LA HEBRA 70 CM, CALIBRE DE LA SUTURA 4-0 Y 5-0. (4 a 8)",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cierre": "2026-12-28"
-    },
-    {
-     "numero": "Partida 72",
-     "descripcion": "POLIDIOXANONA PLUS, SUTURA SINTÉTICA ABSORBIBLE DE 70 CM CON AGUJA DE ½ CÍRCULO 3-0, 4-0 Y 5-0. (4 a 8)",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cierre": "2026-12-28"
-    },
-    {
-     "numero": "Partida 73",
-     "descripcion": "POLIÉSTER TRENZADO CON RECUBRIMIENTO Y PARCHE DE TEFLÓN, CON AGUJA DE 1/2 CÍRCULO, DOBLE ARMADO, AHUSADA, DE 17MM Y 25 MM O 26 MM, LONG DE LA HEBRA 75 CM Y 90 CM, CALIBRE DE LA SUTURA 2-0 Y 3-0. MÚLTIPLES HEBRAS. (4 a 7)",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cierre": "2026-12-28"
-    },
-    {
-     "numero": "Partida 74",
-     "descripcion": "POLIÉSTER TRENZADO CON RECUBRIMIENTO, CON AGUJA DE 1/2 CÍRCULO DE CUERPO ESTRIADO, CORTANTE DE 40 MM Y 48MM, LONGITUD DE LA HEBRA 75 CM, CAL DE LA SUTURA 2 Y 5. (4 a 7)",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cierre": "2026-12-28"
-    },
-    {
-     "numero": "Partida 75",
-     "descripcion": "KIT PARA REEEMPLAZO VALVULAR QUE INCLUYE 8 HEBRAS  DE SUTURAS DE POLIESTER TRENZADO VERDE Y 7 HEBRAS DE POLIESTER TRENZADO BLANCO CON  PULIBUTILATO CALIBRE  2-0, LONG 75 CM, AMBOS JUEGOS CON AGUJAS AHUSADAS, CON PUNTA TRONCAR V-7 26MM, 172 CIRCULO DOBLE ARMADO Y PLEDGETSTFE 6X3X 1.5MM (5 a 10)",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cierre": "2026-12-28"
-    },
-    {
-     "numero": "Partida 78",
-     "descripcion": "STENT BRONQUIAL DE SILICÓN VARIAS MEDIDAS (3 a 5)",
-     "especialidad": "stent",
-     "rubro": "cardiovascular",
-     "cierre": "2026-12-28"
-    },
-    {
-     "numero": "Partida 79",
-     "descripcion": "SUTURA POLITETRAFLUOROETILENO EXPANDID (PTFE)  CON AGUJA DE 1/2 CÍRCULO DE CUERPO ESTRIADO, AHUSADO DE 24 MM LONG. DE LA HEBRA 45 CM CAL DE LA SUTURA 3-0 (2 a 3)",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cierre": "2026-12-28"
-    },
-    {
-     "numero": "Partida 85",
-     "descripcion": "OXIGENADOR PARA   CIRURCULACIÓN EXTRACORPOREA, DE MEMBRANA CON RESERVORIO VENOSO, FLEXIBLE O RÍGIDO, TAMAÑO ADULTO  O ADOLESCENTE (1)",
-     "especialidad": "soporte",
-     "rubro": "cardiovascular",
-     "cierre": "2026-12-28"
-    },
-    {
-     "numero": "Partida 87",
-     "descripcion": "PINZA LAPAROSCOPICA/TORACOSCOPICA PARA BISTRURÍ ULTRASONICO DESECHABLE O REUSABLE (15 a 30)",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cierre": "2026-12-28"
-    },
-    {
-     "numero": "Partida 88",
-     "descripcion": "POLI(GLICÓLIDA-CO-EPSILÓN-CAPROLACTONA) O POLIGLECCAPRONA 25 ANTIBACTERIAL  CON AGUJA DE 1/2  CIRCULO, AHUSADA 17 MM  Y 26 MM , LONG  DE LA HEBRA DE  70 CM,CALIBRE DE LA SUTURA 2-0 Ó 3-0 Ó   4-0 Ó 5-0. (2 a 3)",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cierre": "2026-12-28"
-    },
-    {
-     "numero": "Partida 89",
-     "descripcion": "POLIPROPILENO CON AGUJA 1/2 CÍRCULO REVERSO CORTANTE 37 MM, 75 CM DE LONGITUD, CALIBRE DE SUTURA 1. (2 a 3)",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cierre": "2026-12-28"
-    },
-    {
-     "numero": "Partida 90",
-     "descripcion": "POLIGLACTINA 910 TRENZADA, SUTURA SINTÉTICA ABSORBIBLE CON AGUJA DE 3/8 CÍRCULO DE CUERPO ESTRIADO, REVERSO CORTANTE DE 19 MM, 24MM LONG. DE LA HEBRA 45 CM CAL DE LA SUTURA 4-0. (14 a 27)",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cierre": "2026-12-28"
-    },
-    {
-     "numero": "Partida 91",
-     "descripcion": "POLÍMERO DE ÁCIDO GLICÓLICO, CON AGUJA DE 3/8 CÍRCULO AHUSADA DE 17MM, 36MM LONG DE LA HEBRA 70 CM, CALIBRE DE LA SUTURA 1 Y 5-0. (2 a 4)",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cierre": "2026-12-28"
-    },
-    {
-     "numero": "Partida 92",
-     "descripcion": "POLIPROPILENO CON AGUJA 3/8 CÍRCULO REVERSO CORTANTE 13MM, 19MM, 24MM Y 26MM LONGITUD DE LA HEBRA 45 CM Y 75CM, CALIBRE DE SUTURA 2-0, 3-0, 4-0, 5-0. (2 a 4)",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cierre": "2026-12-28"
-    },
-    {
-     "numero": "Partida 93",
-     "descripcion": "POLIPROPILENO CON AGUJA DE 1/2 CÍRCULO DE CUERPO ESTRIADO, DOBLE ARMADO, AHUSADA DE 16 MM, 25 MM O 26MM, 37MM LONG DE LA HEBRA 75 CM Y 90CM CAL DE LA SUTURA 1, 2-0, 3-0, 4-0 Y 5-0. (2 a 4)",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cierre": "2026-12-28"
-    },
-    {
-     "numero": "Partida 94",
-     "descripcion": "POLIPROPILENO CON AGUJA DE 3/8 CÍRCULO DE CUERPO ESTRIADO, DOBLE ARMADO, AHUSADA DE 6.5MM, 9.3MM, 11MM Y 13 MM, LONG DE LA HEBRA DE 45CM, 60CM,75 CM, CAL DE LA SUTURA 6-0,7-0, 8-0. (2 a 4)",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cierre": "2026-12-28"
-    },
-    {
-     "numero": "Partida 95",
-     "descripcion": "SEDA CON AGUJA DE 1/2 CÍRCULO, AHUSADA DE 26MM, 36.4 MM, 37MM LONG DE LA HEBRA 75 CM, CALIBRE DE LA SUTURA 0, 1, 2-0, 3-0. (2 a 4)",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cierre": "2026-12-28"
-    },
-    {
-     "numero": "Partida 96",
-     "descripcion": "SEDA CON AGUJA DE 3/8 DE CÍRCULO REVERSO CORTANTE DE 19 MM, 24MM,26MM LONG DE LA HEBRA 45 CM, CALIBRE DE LA SUTURA 2-0, 3-0,4-0. (2 a 4)",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cierre": "2026-12-28"
-    },
-    {
-     "numero": "Partida 97",
-     "descripcion": "SEDA NEGRA TRENZADA, SIN AGUJA, LONG DE LA HEBRA 75 CM, CAL DE LA SUTURA 0, 1, 2-0, 3-0 Y 4-0 SOBRE CON 7 A 12 HEBRAS. (2 a 4)",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cierre": "2026-12-28"
-    },
-    {
-     "numero": "Partida 98",
-     "descripcion": "ENGRAPADORA DESECHABLE CON GRAPAS HEMOSTÁTICAS DE TITANIO, FERROMAGNÉTICAS, CON PINZA DESECHABLE (POR CADA 100 CARTUCHOS) Y CARTUCHO CON GRAPAS (CON VEINTE GRAPAS C/U) TAMAÑO CHICO, MEDIANO Y GRANDE. (2 a 4)",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cierre": "2026-12-28"
-    },
-    {
-     "numero": "Partida 117",
-     "descripcion": "TUBO VALVULADO PULMONAR YUGULAR BOVINO  CON Y SIN SOPORTE (1 a 2)",
-     "especialidad": "valvula_quirurgica",
-     "rubro": "cardiovascular",
-     "cierre": "2026-12-28"
-    },
-    {
-     "numero": "Partida 121",
-     "descripcion": "VÁLVULA DE RÁPIDA LIBERACIÓN  CON TRES PUNTOS DE SUTURA, AORTICA PARA CIRUGÍA ABIERTA  INCLUIR VARIAS  MEDIDAS  DE 19 A 27 MM (2 a 3)",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cierre": "2026-12-28"
-    },
-    {
-     "numero": "Partida 125",
-     "descripcion": "TUBO VALVULADO AÓRTICO MECÁNICO DE CARBÓN PIROLITA. (4 a 8)",
-     "especialidad": "valvula_quirurgica",
-     "rubro": "cardiovascular",
-     "cierre": "2026-12-28"
-    },
-    {
-     "numero": "Partida 136",
-     "descripcion": "DISPOSITIVO HÍBRIDO FABRICADO CON POLIESTER TRENZADO SELLADO CON GELATINA HIDROLIZABLE CON UNA  SECCIÓN A LA QUE SE HA AÑADIDO ENDOPRÓTESIS DE ANILLO DE NITINOL, PARA ANASTOMOSIS DE GEOMETRIA RAMIFICADA O RECTO CON RAMA  LATERAL  DE PERFUSIÓN. DIÁMETROS DE 24,26.28,30,33,36 Y 40 MM (4 a 8)",
-     "especialidad": "endoprotesis",
-     "rubro": "cardiovascular",
-     "cierre": "2026-12-28"
-    },
-    {
-     "numero": "Partida 137",
-     "descripcion": "ENGRAPADORA CORTANTE, DESECHABLE PARA CIRUGÍA ABIERTA (5 a 10)",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cierre": "2026-12-28"
-    },
-    {
-     "numero": "Partida 144",
-     "descripcion": "INTRODUCTOR DE MARCAPASO TIPO \"MANDRIL\" 9 FR  O MAYOR (1)",
-     "especialidad": "marcapasos",
-     "rubro": "cardiovascular",
-     "cierre": "2026-12-28"
-    },
-    {
-     "numero": "Partida 145",
-     "descripcion": "INTRODUCTOR PARA APLICACIONES VASCULARES DE 9 FR (1)",
-     "especialidad": "hemodinamia",
-     "rubro": "cardiovascular",
-     "cierre": "2026-12-28"
-    },
-    {
-     "numero": "Partida 147",
-     "descripcion": "ENGRAPADORA CORTANTE , REUSABLE PARA CIRUGIA ABIERTA (5 a 10)",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cierre": "2026-12-28"
-    },
-    {
-     "numero": "Partida 148",
-     "descripcion": "CARTUCHO PARA ENGRAPADORA CORTANTE (13 a 25)",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cierre": "2026-12-28"
-    },
-    {
-     "numero": "Partida 149",
-     "descripcion": "ENGRAPADORA LINEAL ARTICULADA (8 a 15)",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cierre": "2026-12-28"
-    },
-    {
-     "numero": "Partida 150",
-     "descripcion": "CARTUCHO PARA ENGRAPADORA LINEAL ARTICULADA DE 45 MM (25 a 50)",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cierre": "2026-12-28"
-    },
-    {
-     "numero": "Partida 152",
-     "descripcion": "EQUIPO DE TUBERIA  PARA CIRCULACIÓN EXTRACORPOREA , PARA OXIGENADOR TAMAÑO ADULTO (1)",
-     "especialidad": "soporte",
-     "rubro": "cardiovascular",
-     "cierre": "2026-12-28"
-    },
-    {
-     "numero": "Partida 154",
-     "descripcion": "HEMOCONCENTRADOR PARA CIRCULACIÓN EXTRACORPOREA, CON LINEAS DE CONEXIÓN  Y ENTRADAS LUERLOCK, ADULTO (1)",
-     "especialidad": "soporte",
-     "rubro": "cardiovascular",
-     "cierre": "2026-12-28"
-    }
-   ],
-   "anexos": [],
-   "ganadores": [],
-   "etapa": "nueva",
-   "historial": [
-    {
-     "fecha": "2026-12-23",
-     "etapa": "nueva",
-     "detalle": "Detectado"
-    }
-   ],
-   "detectado": "2026-12-23",
-   "actualizado": "2026-12-23"
-  },
-  {
    "id": "mx-comprasmx-la-50-gyr-050gyr998-t-8-2027",
    "pais": "mx",
    "fuentes": [
@@ -1797,7 +1931,7 @@
    "comprador": "IMSS",
    "lugar": "México",
    "modalidad": "LICITACIÓN PÚBLICA",
-   "situacion": "EN REPREGUNTAS",
+   "situacion": "VIGENTE PAP",
    "fechaPublicacion": "2026-12-17",
    "fechaCierre": "2026-12-29T16:00",
    "moneda": "MXN",

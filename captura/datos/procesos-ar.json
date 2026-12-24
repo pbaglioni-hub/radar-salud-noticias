@@ -1,6 +1,46 @@
 {
- "actualizado": "2026-12-23",
+ "actualizado": "2026-12-24",
  "procesos": [
+  {
+   "id": "ar-comprar-38-17-1465-lpr26",
+   "pais": "ar",
+   "fuentes": [
+    "COMPR.AR"
+   ],
+   "claves": [
+    "comprar:38/17-1465-LPR26"
+   ],
+   "titulo": "SERVICIO DE MANT. Y REPAR. EQUIPO RAYOS X PARA LA ESCUELA NAVAL MILITAR",
+   "comprador": "Escuela Naval Militar",
+   "lugar": null,
+   "modalidad": "Licitación Privada",
+   "situacion": "Publicado",
+   "fechaCierre": "2027-01-28T08:00",
+   "moneda": "ARS",
+   "url": "https://comprar.gob.ar/Compras.aspx?qs=W1HXHGHtH10=",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "38/17-1465-LPR26",
+     "descripcion": "SERVICIO DE MANT. Y REPAR. EQUIPO RAYOS X PARA LA ESCUELA NAVAL MILITAR",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cierre": "2027-01-28"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-24",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-24",
+   "actualizado": "2026-12-24"
+  },
   {
    "id": "ar-comprar-38-37-0622-lpu26",
    "pais": "ar",

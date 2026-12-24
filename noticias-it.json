@@ -2,6 +2,657 @@
  "actualizado": "2026-12-23",
  "noticias": [
   {
+   "id": "it-ted-68c4e19a-db5f-41ef-95f0-625301d19470-cirugia",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cirugia",
+   "etapa": "nueva",
+   "fecha": "2026-12-24",
+   "ambito": "Bologna",
+   "organismo": "INTERCENT-ER AGENZIA REGIONALE DI SVILUPPO DEI MERCATI TELEMATICI",
+   "titulo": "Cirugía general: INTERCENT-ER AGENZIA REGIONALE DI SVILUPPO DEI MERCATI TELEMATICI licita 12 renglones de cirugía general por 36.443.394 €",
+   "resumen": "INTERCENT-ER AGENZIA REGIONALE DI SVILUPPO DEI MERCATI TELEMATICI publicó \"Suture chirurgiche riassorbibili 2\" (12 renglones). Productos: cirugía general. Valor estimado de los renglones de cirugía general: 36.443.394 €. Cierre de ofertas: 23/2/2027. Detectado automáticamente en TED.",
+   "accion": "Proveedores de cirugía general: revisar los renglones y los anexos y ofertar antes del 23/2/2027.",
+   "licitaciones": [
+    {
+     "numero": "Lote 1 (TED 899809-2026)",
+     "objeto": "Sutura sintetica riassorbibile plurifilamento, premontata, a base di acido glicolico o acido glicolico e acido lattico",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Sutura sintetica riassorbibile plurifilamento, premontata, a base di acido glicolico o acido glicolico e acido lattico"
+      }
+     },
+     "apertura": "2027-02-23",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "2.650.986 €"
+    },
+    {
+     "numero": "Lote 2 (TED 899809-2026)",
+     "objeto": "Sutura sintetica riassorbibile plurifilamento, premontata, a base di acido glicolico o acido glicolico e acido lattico con antibatterico",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Sutura sintetica riassorbibile plurifilamento, premontata, a base di acido glicolico o acido glicolico e acido lattico con antibatterico"
+      }
+     },
+     "apertura": "2027-02-23",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "10.855.026 €"
+    },
+    {
+     "numero": "Lote 3 (TED 899809-2026)",
+     "objeto": "Sutura sintetica riassorbibile plurifilamento, non montata e rivestita, a base di acido glicolico o acido glicolico e acido lattico - bobina",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Sutura sintetica riassorbibile plurifilamento, non montata e rivestita, a base di acido glicolico o acido glicolico e acido lattico - bobina"
+      }
+     },
+     "apertura": "2027-02-23",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "1.544.400 €"
+    },
+    {
+     "numero": "Lote 4 (TED 899809-2026)",
+     "objeto": "Sutura sintetica riassorbibile monofilamento, a media perdita di resistenza tensile, premontata, a base di copolimeri dell'acido glicolico e/o ε-caprolattone e/o equivalenti",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Sutura sintetica riassorbibile monofilamento, a media perdita di resistenza tensile, premontata, a base di copolimeri dell'acido glicolico e/o ε-caprolattone e/o equivalenti"
+      }
+     },
+     "apertura": "2027-02-23",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "1.602.900 €"
+    },
+    {
+     "numero": "Lote 5 (TED 899809-2026)",
+     "objeto": "Sutura sintetica riassorbibile monofilamento, a media perdita di resistenza tensile, premontata, a base di copolimeri dell'acido glicolico e/o ε-caprolattone e/o equivalenti, con antibatterico",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Sutura sintetica riassorbibile monofilamento, a media perdita di resistenza tensile, premontata, a base di copolimeri dell'acido glicolico e/o ε-caprolattone e/o equivalenti, con antibatterico"
+      }
+     },
+     "apertura": "2027-02-23",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "1.140.516 €"
+    },
+    {
+     "numero": "Lote 6 (TED 899809-2026)",
+     "objeto": "Sutura sintetica riassorbibile plurifilamento, a rapida perdita di resistenza tensile rivestita, premontata, a base di copolimeri dell'acido glicolico e/o ε-caprolattone e/o equivalenti",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Sutura sintetica riassorbibile plurifilamento, a rapida perdita di resistenza tensile rivestita, premontata, a base di copolimeri dell'acido glicolico e/o ε-caprolattone e/o equivalenti"
+      }
+     },
+     "apertura": "2027-02-23",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "1.488.240 €"
+    },
+    {
+     "numero": "Lote 7 (TED 899809-2026)",
+     "objeto": "Sutura sintetica riassorbibile monofilamento, premontata, a base di copolimeri dell’acido glicolico o a base di polidiossanone e/o equivalenti",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Sutura sintetica riassorbibile monofilamento, premontata, a base di copolimeri dell’acido glicolico o a base di polidiossanone e/o equivalenti"
+      }
+     },
+     "apertura": "2027-02-23",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "1.628.172 €"
+    },
+    {
+     "numero": "Lote 8 (TED 899809-2026)",
+     "objeto": "Sutura sintetica riassorbibile monofilamento, premontata, a base di copolimeri dell’acido glicolico o a base di polidiossanone e/o equivalenti, con antibatterico",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Sutura sintetica riassorbibile monofilamento, premontata, a base di copolimeri dell’acido glicolico o a base di polidiossanone e/o equivalenti, con antibatterico"
+      }
+     },
+     "apertura": "2027-02-23",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "1.630.512 €"
+    },
+    {
+     "numero": "Lote 9 (TED 899809-2026)",
+     "objeto": "Sutura sintetica riassorbibile monofilamento, autobloccante, a medio tempo di assorbimento, premontata, a base di di copolimeri dell'acido glicolico e/o ε-caprolattone e/o equivalenti",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Sutura sintetica riassorbibile monofilamento, autobloccante, a medio tempo di assorbimento, premontata, a base di di copolimeri dell'acido glicolico e/o ε-caprolattone e/o equivalenti"
+      }
+     },
+     "apertura": "2027-02-23",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "3.027.492 €"
+    },
+    {
+     "numero": "Lote 10 (TED 899809-2026)",
+     "objeto": "Sutura sintetica riassorbibile monofilamento, autobloccante, a medio tempo di assorbimento, premontata, a base di copolimeri dell'acido glicolico e/o ε-caprolattone e/o equivalenti con antibatterico",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Sutura sintetica riassorbibile monofilamento, autobloccante, a medio tempo di assorbimento, premontata, a base di copolimeri dell'acido glicolico e/o ε-caprolattone e/o equivalenti con antibatterico"
+      }
+     },
+     "apertura": "2027-02-23",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "2.672.982 €"
+    },
+    {
+     "numero": "Lote 11 (TED 899809-2026)",
+     "objeto": "Sutura sintetica riassorbibile monofilamento, autobloccante, a lungo tempo di assorbimento, premontata, a base di copolimeri dell’acido glicolico o a base di polidiossanone e/o equivalenti",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Sutura sintetica riassorbibile monofilamento, autobloccante, a lungo tempo di assorbimento, premontata, a base di copolimeri dell’acido glicolico o a base di polidiossanone e/o equivalenti"
+      }
+     },
+     "apertura": "2027-02-23",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "3.825.900 €"
+    },
+    {
+     "numero": "Lote 12 (TED 899809-2026)",
+     "objeto": "Sutura sintetica riassorbibile monofilamento, autobloccante, a lungo tempo di assorbimento, premontata, a base di copolimeri dell’acido glicolico o a base di polidiossanone e/o equivalenti , con antibatterico",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Sutura sintetica riassorbibile monofilamento, autobloccante, a lungo tempo di assorbimento, premontata, a base di copolimeri dell’acido glicolico o a base di polidiossanone e/o equivalenti , con antibatterico"
+      }
+     },
+     "apertura": "2027-02-23",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "4.376.268 €"
+    }
+   ],
+   "renglones_total": 12,
+   "claves": [
+    "ted:899809-2026",
+    "tedproc:68c4e19a-db5f-41ef-95f0-625301d19470",
+    "exp:it:605 - Suture 2"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 899809-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/899809-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 899809-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/899809-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "General surgery: INTERCENT-ER AGENZIA REGIONALE DI SVILUPPO DEI MERCATI TELEMATICI tenders 12 general surgery items worth 36.443.394 €",
+     "resumen": "INTERCENT-ER AGENZIA REGIONALE DI SVILUPPO DEI MERCATI TELEMATICI published \"Suture chirurgiche riassorbibili 2\" (12 items). Products: general surgery. Estimated value of the general surgery items: 36.443.394 €. Bid deadline: 23/2/2027. Detected automatically on TED.",
+     "accion": "Suppliers of general surgery: review the items and attachments and bid before 23/2/2027."
+    }
+   }
+  },
+  {
+   "id": "it-ted-803b151b-07ee-474e-ad2f-51ab566d0979",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-24",
+   "ambito": "ROMA",
+   "organismo": "CONSIP SPA",
+   "titulo": "TAVI: CONSIP SPA licita 2 renglones cardiovasculares por 457.008.000 €",
+   "resumen": "CONSIP SPA publicó \"Gara a procedura aperta per l’affidamento di un Accordo Quadro avente ad oggetto la fornitura di valvole cardiache impiantabili per via trans-catetere (TAVI) per le Pubbliche Amministrazioni - ID 3023\" (2 renglones). Productos: TAVI. Valor estimado de los renglones cardiovasculares: 457.008.000 €. Cierre de ofertas: 16/2/2027. Detectado automáticamente en TED.",
+   "accion": "Proveedores de TAVI: revisar los renglones y los anexos y ofertar antes del 16/2/2027.",
+   "licitaciones": [
+    {
+     "numero": "Lote 1 (TED 900319-2026)",
+     "objeto": "lotto 1 TAVI auto-espandibili",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "lotto 1 TAVI auto-espandibili"
+      }
+     },
+     "apertura": "2027-02-16",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "259.980.000 €"
+    },
+    {
+     "numero": "Lote 2 (TED 900319-2026)",
+     "objeto": "Lotto 2 TAVI non auto-espandibili",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Lotto 2 TAVI non auto-espandibili"
+      }
+     },
+     "apertura": "2027-02-16",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "197.028.000 €"
+    }
+   ],
+   "renglones_total": 2,
+   "claves": [
+    "ted:900319-2026",
+    "tedproc:803b151b-07ee-474e-ad2f-51ab566d0979",
+    "exp:it:6958700 - ID SIGEF 3023"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 900319-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/900319-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 900319-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/900319-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "TAVI: CONSIP SPA tenders 2 cardiovascular items worth 457.008.000 €",
+     "resumen": "CONSIP SPA published \"Gara a procedura aperta per l’affidamento di un Accordo Quadro avente ad oggetto la fornitura di valvole cardiache impiantabili per via trans-catetere (TAVI) per le Pubbliche Amministrazioni - ID 3023\" (2 items). Products: TAVI. Estimated value of the cardiovascular items: 457.008.000 €. Bid deadline: 16/2/2027. Detected automatically on TED.",
+     "accion": "Suppliers of TAVI: review the items and attachments and bid before 16/2/2027."
+    }
+   }
+  },
+  {
+   "id": "it-ted-ae0e284d-d3be-45b9-85fe-3c40578a2225",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-24",
+   "ambito": "ROMA",
+   "organismo": "CONSIP SPA",
+   "titulo": "Balones: CONSIP SPA licita 2 renglones cardiovasculares por 44.976.000 €",
+   "resumen": "CONSIP SPA publicó \"Stent coronarici e palloni medicati (ID 3022)\" (2 de 6 renglones son cardiovasculares). Productos: balones. Valor estimado de los renglones cardiovasculares: 44.976.000 €. Cierre de ofertas: 16/2/2027. Detectado automáticamente en TED.",
+   "accion": "Proveedores de balones: revisar los renglones y los anexos y ofertar antes del 16/2/2027.",
+   "licitaciones": [
+    {
+     "numero": "Lote 5 (TED 900910-2026)",
+     "objeto": "Palloni medicati a base di Paclitaxel",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Palloni medicati a base di Paclitaxel"
+      }
+     },
+     "apertura": "2027-02-16",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "24.153.600 €"
+    },
+    {
+     "numero": "Lote 6 (TED 900910-2026)",
+     "objeto": "Palloni medicati a base di Sirolimus",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Palloni medicati a base di Sirolimus"
+      }
+     },
+     "apertura": "2027-02-16",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "20.822.400 €"
+    }
+   ],
+   "renglones_total": 6,
+   "claves": [
+    "ted:900910-2026",
+    "tedproc:ae0e284d-d3be-45b9-85fe-3c40578a2225",
+    "exp:it:7037755 - ID SIGEF 3022"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 900910-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/900910-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 900910-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/900910-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Balloons: CONSIP SPA tenders 2 cardiovascular items worth 44.976.000 €",
+     "resumen": "CONSIP SPA published \"Stent coronarici e palloni medicati (ID 3022)\" (2 of 6 items are cardiovascular). Products: balloons. Estimated value of the cardiovascular items: 44.976.000 €. Bid deadline: 16/2/2027. Detected automatically on TED.",
+     "accion": "Suppliers of balloons: review the items and attachments and bid before 16/2/2027."
+    }
+   }
+  },
+  {
+   "id": "it-ted-51030013-63a7-44c6-a5b7-a8cbb52acc12",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-24",
+   "ambito": "Roma",
+   "organismo": "A.O. San Giovanni Addolorata",
+   "titulo": "Electrofisiología: A.O. San Giovanni Addolorata licita 1 renglón cardiovascular por 807.836 €",
+   "resumen": "A.O. San Giovanni Addolorata publicó \"PROCEDURA APERTA TELEMATICA IN AMBITO COMUNITARIO AI SENSI DELL ART. 71 DEL D. LGS. N. 36/2023, PER L’AFFIDAMENTO DELLA FORNITURA E INSTALLAZIONE DI N.11 LOTTI DI APPARECCHIATURE MEDICHE COMPRENSIVA D\" (1 de 11 renglones son cardiovasculares). Productos: electrofisiología. Valor estimado de los renglones cardiovasculares: 807.836 €. Cierre de ofertas: 21/1/2027. Detectado automáticamente en TED.",
+   "accion": "Proveedores de electrofisiología: revisar los renglones y los anexos y ofertar antes del 21/1/2027.",
+   "licitaciones": [
+    {
+     "numero": "Lote 1 (TED 901996-2026)",
+     "objeto": "Angiografo per uso cardiologico, vascolare e di elettrofisiologia, con ecotomografo di fascia alta",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Angiografo per uso cardiologico, vascolare e di elettrofisiologia, con ecotomografo di fascia alta"
+      }
+     },
+     "apertura": "2027-01-21",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "807.836 €"
+    }
+   ],
+   "renglones_total": 11,
+   "claves": [
+    "ted:901996-2026",
+    "tedproc:51030013-63a7-44c6-a5b7-a8cbb52acc12"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 901996-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/901996-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 901996-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/901996-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Electrophysiology: A.O. San Giovanni Addolorata tenders 1 cardiovascular item worth 807.836 €",
+     "resumen": "A.O. San Giovanni Addolorata published \"PROCEDURA APERTA TELEMATICA IN AMBITO COMUNITARIO AI SENSI DELL ART. 71 DEL D. LGS. N. 36/2023, PER L’AFFIDAMENTO DELLA FORNITURA E INSTALLAZIONE DI N.11 LOTTI DI APPARECCHIATURE MEDICHE COMPRENSIVA D\" (1 of 11 items are cardiovascular). Products: electrophysiology. Estimated value of the cardiovascular items: 807.836 €. Bid deadline: 21/1/2027. Detected automatically on TED.",
+     "accion": "Suppliers of electrophysiology: review the items and attachments and bid before 21/1/2027."
+    }
+   }
+  },
+  {
+   "id": "it-ted-51030013-63a7-44c6-a5b7-a8cbb52acc12-imagenes",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "imagenes",
+   "etapa": "nueva",
+   "fecha": "2026-12-24",
+   "ambito": "Roma",
+   "organismo": "A.O. San Giovanni Addolorata",
+   "titulo": "Diagnóstico por imágenes: A.O. San Giovanni Addolorata licita 3 renglones de diagnóstico por imágenes por 430.000 €",
+   "resumen": "A.O. San Giovanni Addolorata publicó \"PROCEDURA APERTA TELEMATICA IN AMBITO COMUNITARIO AI SENSI DELL ART. 71 DEL D. LGS. N. 36/2023, PER L’AFFIDAMENTO DELLA FORNITURA E INSTALLAZIONE DI N.11 LOTTI DI APPARECCHIATURE MEDICHE COMPRENSIVA D\" (3 de 11 renglones son de diagnóstico por imágenes). Productos: diagnóstico por imágenes. Valor estimado de los renglones de diagnóstico por imágenes: 430.000 €. Cierre de ofertas: 21/1/2027. Detectado automáticamente en TED.",
+   "accion": "Proveedores de diagnóstico por imágenes: revisar los renglones y los anexos y ofertar antes del 21/1/2027.",
+   "licitaciones": [
+    {
+     "numero": "Lote 2 (TED 901996-2026)",
+     "objeto": "Portatile per radioscopia (Arco a C) mobile",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "Portatile per radioscopia (Arco a C) mobile"
+      }
+     },
+     "apertura": "2027-01-21",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "180.000 €"
+    },
+    {
+     "numero": "Lote 8 (TED 901996-2026)",
+     "objeto": "Ecotomografo di fascia alta specifico per indagini cardiologiche",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "Ecotomografo di fascia alta specifico per indagini cardiologiche"
+      }
+     },
+     "apertura": "2027-01-21",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "110.000 €"
+    },
+    {
+     "numero": "Lote 9 (TED 901996-2026)",
+     "objeto": "Ecotomografi multispecialistici di fascia alta",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "Ecotomografi multispecialistici di fascia alta"
+      }
+     },
+     "apertura": "2027-01-21",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "140.000 €"
+    }
+   ],
+   "renglones_total": 11,
+   "claves": [
+    "ted:901996-2026",
+    "tedproc:51030013-63a7-44c6-a5b7-a8cbb52acc12"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 901996-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/901996-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 901996-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/901996-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Diagnostic imaging: A.O. San Giovanni Addolorata tenders 3 imaging items worth 430.000 €",
+     "resumen": "A.O. San Giovanni Addolorata published \"PROCEDURA APERTA TELEMATICA IN AMBITO COMUNITARIO AI SENSI DELL ART. 71 DEL D. LGS. N. 36/2023, PER L’AFFIDAMENTO DELLA FORNITURA E INSTALLAZIONE DI N.11 LOTTI DI APPARECCHIATURE MEDICHE COMPRENSIVA D\" (3 of 11 items are imaging). Products: diagnostic imaging. Estimated value of the imaging items: 430.000 €. Bid deadline: 21/1/2027. Detected automatically on TED.",
+     "accion": "Suppliers of diagnostic imaging: review the items and attachments and bid before 21/1/2027."
+    }
+   }
+  },
+  {
+   "id": "it-ted-51030013-63a7-44c6-a5b7-a8cbb52acc12-cirugia",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cirugia",
+   "etapa": "nueva",
+   "fecha": "2026-12-24",
+   "ambito": "Roma",
+   "organismo": "A.O. San Giovanni Addolorata",
+   "titulo": "Cirugía general: A.O. San Giovanni Addolorata licita 2 renglones de cirugía general por 370.000 €",
+   "resumen": "A.O. San Giovanni Addolorata publicó \"PROCEDURA APERTA TELEMATICA IN AMBITO COMUNITARIO AI SENSI DELL ART. 71 DEL D. LGS. N. 36/2023, PER L’AFFIDAMENTO DELLA FORNITURA E INSTALLAZIONE DI N.11 LOTTI DI APPARECCHIATURE MEDICHE COMPRENSIVA D\" (2 de 11 renglones son de cirugía general). Productos: cirugía general. Valor estimado de los renglones de cirugía general: 370.000 €. Cierre de ofertas: 21/1/2027. Detectado automáticamente en TED.",
+   "accion": "Proveedores de cirugía general: revisar los renglones y los anexos y ofertar antes del 21/1/2027.",
+   "licitaciones": [
+    {
+     "numero": "Lote 3 (TED 901996-2026)",
+     "objeto": "Tavoli operatori multidisciplinari",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Tavoli operatori multidisciplinari"
+      }
+     },
+     "apertura": "2027-01-21",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "230.000 €"
+    },
+    {
+     "numero": "Lote 6 (TED 901996-2026)",
+     "objeto": "Colonna laparoscopica 4k specifica per interventi in Urologia",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Colonna laparoscopica 4k specifica per interventi in Urologia"
+      }
+     },
+     "apertura": "2027-01-21",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "140.000 €"
+    }
+   ],
+   "renglones_total": 11,
+   "claves": [
+    "ted:901996-2026",
+    "tedproc:51030013-63a7-44c6-a5b7-a8cbb52acc12"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 901996-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/901996-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 901996-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/901996-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "General surgery: A.O. San Giovanni Addolorata tenders 2 general surgery items worth 370.000 €",
+     "resumen": "A.O. San Giovanni Addolorata published \"PROCEDURA APERTA TELEMATICA IN AMBITO COMUNITARIO AI SENSI DELL ART. 71 DEL D. LGS. N. 36/2023, PER L’AFFIDAMENTO DELLA FORNITURA E INSTALLAZIONE DI N.11 LOTTI DI APPARECCHIATURE MEDICHE COMPRENSIVA D\" (2 of 11 items are general surgery). Products: general surgery. Estimated value of the general surgery items: 370.000 €. Bid deadline: 21/1/2027. Detected automatically on TED.",
+     "accion": "Suppliers of general surgery: review the items and attachments and bid before 21/1/2027."
+    }
+   }
+  },
+  {
+   "id": "it-ted-04d9b3d2-5d0d-4c09-94a5-cc51c90559f1",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "adjudicacion",
+   "fecha": "2026-12-24",
+   "ambito": "PADOVA",
+   "organismo": "Azienda Ospedale-Università Padova",
+   "titulo": "Hemodinamia: Azienda Ospedale-Università Padova adjudica 1 renglón cardiovascular por 472.000 €",
+   "resumen": "Azienda Ospedale-Università Padova publicó \"ID GARA 25A139 Procedura apertaper la fornitura di N. 2 fluorangiografi per l’Azienda Ospedale – Università Padova.\" (1 renglón). Productos: hemodinamia. Valor estimado de los renglones cardiovasculares: 472.000 €. Adjudicatarios: Vedi Vision Srl. Detectado automáticamente en TED.",
+   "accion": "Revisar los renglones y los anexos del proceso.",
+   "licitaciones": [
+    {
+     "numero": "Lote 1 (TED 902977-2026)",
+     "objeto": "ID GARA 25A139 Procedura apertaper la fornitura di N. 2 fluorangiografi per l’Azienda Ospedale – Università Padova.",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "ID GARA 25A139 Procedura apertaper la fornitura di N. 2 fluorangiografi per l’Azienda Ospedale – Università Padova."
+      }
+     },
+     "monto": "472.000 €"
+    }
+   ],
+   "renglones_total": 1,
+   "claves": [
+    "ted:902977-2026",
+    "tedproc:04d9b3d2-5d0d-4c09-94a5-cc51c90559f1"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 902977-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/902977-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 902977-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/902977-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Cath lab supplies: Azienda Ospedale-Università Padova awards 1 cardiovascular item worth 472.000 €",
+     "resumen": "Azienda Ospedale-Università Padova published \"ID GARA 25A139 Procedura apertaper la fornitura di N. 2 fluorangiografi per l’Azienda Ospedale – Università Padova.\" (1 item). Products: cath lab supplies. Estimated value of the cardiovascular items: 472.000 €. Awarded to: Vedi Vision Srl. Detected automatically on TED.",
+     "accion": "Review the items and attachments of the procedure."
+    }
+   }
+  },
+  {
+   "id": "it-ted-781b71eb-07c0-46c5-9fc1-2838a99824a2",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-24",
+   "ambito": "Bari",
+   "organismo": "A.O.U. Policlinico BARI",
+   "titulo": "Hemodinamia, electrofisiología: A.O.U. Policlinico BARI licita 3 renglones cardiovasculares por 1.065.600 €",
+   "resumen": "A.O.U. Policlinico BARI publicó \"Custom pack sterili - lotti infruttuosi\" (3 renglones). Productos: hemodinamia, electrofisiología. Valor estimado de los renglones cardiovasculares: 1.065.600 €. Cierre de ofertas: 1/2/2027. Detectado automáticamente en TED.",
+   "accion": "Proveedores de hemodinamia, electrofisiología: revisar los renglones y los anexos y ofertar antes del 1/2/2027.",
+   "licitaciones": [
+    {
+     "numero": "Lote 1 (TED 901078-2026)",
+     "objeto": "Kit, sterile, monouso per EMODINAMICA",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Kit, sterile, monouso per EMODINAMICA"
+      }
+     },
+     "apertura": "2027-02-01",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "727.605 €"
+    },
+    {
+     "numero": "Lote 2 (TED 901078-2026)",
+     "objeto": "Kit sterile, monouso per Elettrofisiologia",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Kit sterile, monouso per Elettrofisiologia"
+      }
+     },
+     "apertura": "2027-02-01",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "330.225 €"
+    },
+    {
+     "numero": "Lote 3 (TED 901078-2026)",
+     "objeto": "Telo angiografico",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Telo angiografico"
+      }
+     },
+     "apertura": "2027-02-01",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "7770 €"
+    }
+   ],
+   "renglones_total": 3,
+   "claves": [
+    "ted:901078-2026",
+    "tedproc:781b71eb-07c0-46c5-9fc1-2838a99824a2"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 901078-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/901078-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 901078-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/901078-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Cath lab supplies, electrophysiology: A.O.U. Policlinico BARI tenders 3 cardiovascular items worth 1.065.600 €",
+     "resumen": "A.O.U. Policlinico BARI published \"Custom pack sterili - lotti infruttuosi\" (3 items). Products: cath lab supplies, electrophysiology. Estimated value of the cardiovascular items: 1.065.600 €. Bid deadline: 1/2/2027. Detected automatically on TED.",
+     "accion": "Suppliers of cath lab supplies, electrophysiology: review the items and attachments and bid before 1/2/2027."
+    }
+   }
+  },
+  {
    "id": "it-ted-7e3663fb-43d2-4135-b3de-d7156b899a4b-imagenes",
    "nivel": "amarillo",
    "tipo": "licitacion",
