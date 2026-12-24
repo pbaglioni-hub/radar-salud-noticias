@@ -755,6 +755,43 @@
    }
   },
   {
+   "id": "br-pncp-88227756000119-1-000236-2026-diabetes-cirurgica-santa-cruz-comercio-de-prod-ho",
+   "fecha": "2026-12-23",
+   "ambito": "Júlio de Castilhos - RS",
+   "organismo": "Departamento de Compras",
+   "procedimiento": "Dispensa (PNCP 88227756000119-1-000236/2026)",
+   "objeto": "Despesa com aquisicao de material para distribuicao gratuita da secretaria de saude. Conforme Processo Adm. n  705 2026.",
+   "rubro": "diabetes",
+   "proveedor": "CIRURGICA SANTA CRUZ COMERCIO DE PROD. HOSPITAL.L",
+   "monto": 8800,
+   "moneda": "BRL",
+   "detalle": "Item 1: 10000 x R$ 0,88 = R$ 8.800,00 (Seringa descartavel para insulina com agulha fixa   seringa 1 ml   agulha 8 mm…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Seringa descartavel para insulina com agulha fixa   seringa 1 ml   agulha 8 mm x 0 3 mm 30 G",
+     "precio": 0.88,
+     "cantidad": 10000,
+     "trad": {
+      "en": {
+       "item": "Seringa descartavel para insulina com agulha fixa   seringa 1 ml   agulha 8 mm x 0 3 mm 30 G"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/88227756000119/2026/236"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Despesa com aquisicao de material para distribuicao gratuita da secretaria de saude. Conforme Processo Adm. n  705 2026.",
+     "detalle": "Item 1: 10000 x R$ 0,88 = R$ 8.800,00 (Seringa descartavel para insulina com agulha fixa   seringa 1 ml   agulha 8 mm…)"
+    }
+   }
+  },
+  {
    "id": "br-pncp-11409678000149-1-000029-2026-diabetes-jc-medicamentos",
    "fecha": "2026-12-22",
    "ambito": "Pirenópolis - GO",
@@ -8442,6 +8479,73 @@
    }
   },
   {
+   "id": "br-pncp-08881567000126-1-000018-2026-diabetes-laboratorio-de-analises-clinicas-alcides",
+   "fecha": "2026-10-22",
+   "ambito": "Quixaba - PB",
+   "organismo": "Prefeitura Municipal de Quixabá",
+   "procedimiento": "Pregão - Eletrônico (PNCP 08881567000126-1-000018/2026)",
+   "objeto": "[Portal de Compras Públicas] - Contratação de empresa visando realização de exames laboratoriais, a serem coletados diariamente no município de Quixaba, para atender as necessidades da Secretaria Mun…",
+   "rubro": "diabetes",
+   "proveedor": "LABORATORIO DE ANALISES CLINICAS ALCIDES CANDEIA LTDA",
+   "monto": 12078,
+   "moneda": "BRL",
+   "detalle": "Item 20: 348 x R$ 13,00 = R$ 4.524,00 (LOTE 01 - GLICEMIA DE JEJUM); Item 21: 330 x R$ 18,00 = R$ 5.940,00 (LOTE 01 - GLICEMIA P?S DEXTROSOL); Item 22: 48 x R$ 13,00 = R$ 624,00 (LOTE 01 - GLICEMIA P?S-PRANDIAL); Item 93: 33 x R$ 30,00 = R$ 990,00 (LOTE 02 - INSULINA BASAL)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "LOTE 01 - GLICEMIA DE JEJUM",
+     "precio": 13,
+     "cantidad": 348,
+     "trad": {
+      "en": {
+       "item": "LOTE 01 - GLICEMIA DE JEJUM"
+      }
+     }
+    },
+    {
+     "item": "LOTE 01 - GLICEMIA P?S DEXTROSOL",
+     "precio": 18,
+     "cantidad": 330,
+     "trad": {
+      "en": {
+       "item": "LOTE 01 - GLICEMIA P?S DEXTROSOL"
+      }
+     }
+    },
+    {
+     "item": "LOTE 01 - GLICEMIA P?S-PRANDIAL",
+     "precio": 13,
+     "cantidad": 48,
+     "trad": {
+      "en": {
+       "item": "LOTE 01 - GLICEMIA P?S-PRANDIAL"
+      }
+     }
+    },
+    {
+     "item": "LOTE 02 - INSULINA BASAL",
+     "precio": 30,
+     "cantidad": 33,
+     "trad": {
+      "en": {
+       "item": "LOTE 02 - INSULINA BASAL"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/08881567000126/2026/18"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "[Portal de Compras Públicas] - Contratação de empresa visando realização de exames laboratoriais, a serem coletados diariamente no município de Quixaba, para atender as necessidades da Secretaria Mun…",
+     "detalle": "Item 20: 348 x R$ 13,00 = R$ 4.524,00 (LOTE 01 - GLICEMIA DE JEJUM); Item 21: 330 x R$ 18,00 = R$ 5.940,00 (LOTE 01 - GLICEMIA P?S DEXTROSOL); Item 22: 48 x R$ 13,00 = R$ 624,00 (LOTE 01 - GLICEMIA P?S-PRANDIAL); Item 93: 33 x R$ 30,00 = R$ 990,00 (LOTE 02 - INSULINA BASAL)"
+    }
+   }
+  },
+  {
    "id": "br-pncp-45148699000170-1-000006-2026-diabetes-medprime-medicamentos-ltda",
    "fecha": "2026-10-20",
    "ambito": "Onda Verde - SP",
@@ -8642,6 +8746,120 @@
     "es": {
      "objeto": "Registro de precios de semaglutida (Wegovy) en plumas inyectables de 0,25/0,5/1,0/1,7/2,4 mg para el tratamiento de la obesidad bajo el PCDT estadual (código 3135)",
      "detalle": "Cinco ítems registrados: ítem 1, semaglutida 0,25 mg, 804 unidades a R$595,14; ítem 2, semaglutida 0,5 mg, 804 unidades a R$595,14; ítem 3, semaglutida 1,0 mg, 804 unidades a R$595,14; ítem 4, semaglutida 1,7 mg, 1.608 unidades a R$891,47 = R$1.433.483,76; ítem 5, semaglutida 2,4 mg, 5.604 unidades a R$1.146,61 = R$6.425.602,44. El pregão se publicó el 30 de julio de 2026; el acta se firmó en Goiânia el 8 de septiembre de 2026, con firmas electrónicas el 9 y el 18 de septiembre de 2026. La vigencia es de un año desde el primer día hábil posterior a la publicación en el PNCP, prorrogable por igual período."
+    }
+   }
+  },
+  {
+   "id": "br-pncp-08881567000126-1-000024-2026-cirugia-allfamed-comercio-atacadista-de-medicame",
+   "fecha": "2026-09-16",
+   "ambito": "Quixaba - PB",
+   "organismo": "Prefeitura Municipal de Quixabá",
+   "procedimiento": "Pregão - Eletrônico (PNCP 08881567000126-1-000024/2026)",
+   "objeto": "[Portal de Compras Públicas] - Aquisição de material médico hospitalar para atender as necessidades do município de Quixaba/PB, nos termos da Lei nº 14.133, de 01 de abril de 2021, que regulamenta o…",
+   "rubro": "cirugia",
+   "proveedor": "ALLFAMED COMERCIO ATACADISTA DE MEDICAMENTOS LTDA",
+   "monto": 2724.6,
+   "moneda": "BRL",
+   "detalle": "Item 39: 30 x R$ 18,53 = R$ 555,90 (Lƒmina para bisturi a‡o carbono est‚ril nø 11, caixa com 100 unidades); Item 40: 30 x R$ 18,53 = R$ 555,90 (Lƒmina para bisturi a‡o carbono est‚ril nø 12, caixa com 100 unidades); Item 41: 30 x R$ 17,60 = R$ 528,00 (Lƒmina para bisturi nø 15, caixa com 100 unidades); Item 42: 30 x R$ 18,54 = R$ 556,20 (Lƒmina para bisturi nø 23, caixa, com 100 unidades); Item 43: 30 x R$ 17,62 = R$ 528,60 (Lƒmina para bisturi nø 24, caixa com 100 unidades)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Lƒmina para bisturi a‡o carbono est‚ril nø 11, caixa com 100 unidades",
+     "precio": 18.53,
+     "cantidad": 30,
+     "trad": {
+      "en": {
+       "item": "Lƒmina para bisturi a‡o carbono est‚ril nø 11, caixa com 100 unidades"
+      }
+     }
+    },
+    {
+     "item": "Lƒmina para bisturi a‡o carbono est‚ril nø 12, caixa com 100 unidades",
+     "precio": 18.53,
+     "cantidad": 30,
+     "trad": {
+      "en": {
+       "item": "Lƒmina para bisturi a‡o carbono est‚ril nø 12, caixa com 100 unidades"
+      }
+     }
+    },
+    {
+     "item": "Lƒmina para bisturi nø 15, caixa com 100 unidades",
+     "precio": 17.6,
+     "cantidad": 30,
+     "trad": {
+      "en": {
+       "item": "Lƒmina para bisturi nø 15, caixa com 100 unidades"
+      }
+     }
+    },
+    {
+     "item": "Lƒmina para bisturi nø 23, caixa, com 100 unidades",
+     "precio": 18.54,
+     "cantidad": 30,
+     "trad": {
+      "en": {
+       "item": "Lƒmina para bisturi nø 23, caixa, com 100 unidades"
+      }
+     }
+    },
+    {
+     "item": "Lƒmina para bisturi nø 24, caixa com 100 unidades",
+     "precio": 17.62,
+     "cantidad": 30,
+     "trad": {
+      "en": {
+       "item": "Lƒmina para bisturi nø 24, caixa com 100 unidades"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/08881567000126/2026/24"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "[Portal de Compras Públicas] - Aquisição de material médico hospitalar para atender as necessidades do município de Quixaba/PB, nos termos da Lei nº 14.133, de 01 de abril de 2021, que regulamenta o…",
+     "detalle": "Item 39: 30 x R$ 18,53 = R$ 555,90 (Lƒmina para bisturi a‡o carbono est‚ril nø 11, caixa com 100 unidades); Item 40: 30 x R$ 18,53 = R$ 555,90 (Lƒmina para bisturi a‡o carbono est‚ril nø 12, caixa com 100 unidades); Item 41: 30 x R$ 17,60 = R$ 528,00 (Lƒmina para bisturi nø 15, caixa com 100 unidades); Item 42: 30 x R$ 18,54 = R$ 556,20 (Lƒmina para bisturi nø 23, caixa, com 100 unidades); Item 43: 30 x R$ 17,62 = R$ 528,60 (Lƒmina para bisturi nø 24, caixa com 100 unidades)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-08881567000126-1-000024-2026-diabetes-odontomed-comercio-de-produtos-medico-ho",
+   "fecha": "2026-09-16",
+   "ambito": "Quixaba - PB",
+   "organismo": "Prefeitura Municipal de Quixabá",
+   "procedimiento": "Pregão - Eletrônico (PNCP 08881567000126-1-000024/2026)",
+   "objeto": "[Portal de Compras Públicas] - Aquisição de material médico hospitalar para atender as necessidades do município de Quixaba/PB, nos termos da Lei nº 14.133, de 01 de abril de 2021, que regulamenta o…",
+   "rubro": "diabetes",
+   "proveedor": "ODONTOMED COMERCIO DE PRODUTOS MEDICO HOSPITALARES LTDA - ME",
+   "monto": 159.3,
+   "moneda": "BRL",
+   "detalle": "Item 44: 30 x R$ 5,31 = R$ 159,30 (Lanceta descart vel para glicose, cx/100 unidades)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Lanceta descart vel para glicose, cx/100 unidades",
+     "precio": 5.31,
+     "cantidad": 30,
+     "trad": {
+      "en": {
+       "item": "Lanceta descart vel para glicose, cx/100 unidades"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/08881567000126/2026/24"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "[Portal de Compras Públicas] - Aquisição de material médico hospitalar para atender as necessidades do município de Quixaba/PB, nos termos da Lei nº 14.133, de 01 de abril de 2021, que regulamenta o…",
+     "detalle": "Item 44: 30 x R$ 5,31 = R$ 159,30 (Lanceta descart vel para glicose, cx/100 unidades)"
     }
    }
   },

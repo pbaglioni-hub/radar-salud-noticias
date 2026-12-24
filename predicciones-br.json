@@ -1419,6 +1419,47 @@
    "fuente": "Radar · adjudicaciones"
   },
   {
+   "id": "pred-auto-br-pncp-08881567000126-1-000024-2026-cirugia-allfamed-comercio-atacadista-de-medicame",
+   "pais": "br",
+   "comprador": "Prefeitura Municipal de Quixabá",
+   "lugar": "Quixaba - PB",
+   "productoId": "cirugia",
+   "producto": "[Portal de Compras Públicas] - Aquisição de material médico hospitalar para atender as necessidades do município de Quixaba/PB, nos termos da Lei nº 14.133, de 01 de abril de 2021, que regulamenta o…",
+   "producto_en": "[Portal de Compras Públicas] - Aquisição de material médico hospitalar para atender as necessidades do município de Quixaba/PB, nos termos da Lei nº 14.133, de 01 de abril de 2021, que regulamenta o…",
+   "rubro": "cirugia",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-07-18",
+   "hasta": "2027-11-15",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-09-16",
+    "proveedor": "ALLFAMED COMERCIO ATACADISTA DE MEDICAMENTOS LTDA",
+    "monto": 2724.6,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "[Portal de Compras Públicas] - Aquisição de material médico hospitalar para atender as necessidades do município de Quixaba/PB, nos termos da Lei nº 14.133, de 01 de abril de 2021, que regulamenta o…",
+    "ref": "Pregão - Eletrônico (PNCP 08881567000126-1-000024/2026)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-09-16",
+     "proveedor": "ALLFAMED COMERCIO ATACADISTA DE MEDICAMENTOS LTDA",
+     "monto": 2724.6
+    },
+    {
+     "fecha": "2026-09-16",
+     "proveedor": "ODONTOMED COMERCIO DE PRODUTOS MEDICO HOSPITALARES LTDA - ME",
+     "monto": 159.3
+    }
+   ],
+   "url": "https://pncp.gov.br/app/editais/08881567000126/2026/24",
+   "adjudicacionId": "br-pncp-08881567000126-1-000024-2026-cirugia-allfamed-comercio-atacadista-de-medicame",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
    "id": "pred-auto-br-goias-ata118-2026-novonordisk-semaglutida-wegovy",
    "pais": "br",
    "comprador": "Secretaria de Estado da Saúde de Goiás (SES-GO)",
@@ -1598,6 +1639,42 @@
    ],
    "url": "https://pncp.gov.br/app/editais/45148699000170/2026/6",
    "adjudicacionId": "br-pncp-45148699000170-1-000006-2026-diabetes-medprime-medicamentos-ltda",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-br-pncp-08881567000126-1-000018-2026-diabetes-laboratorio-de-analises-clinicas-alcides",
+   "pais": "br",
+   "comprador": "Prefeitura Municipal de Quixabá",
+   "lugar": "Quixaba - PB",
+   "productoId": "diabetes",
+   "producto": "[Portal de Compras Públicas] - Contratação de empresa visando realização de exames laboratoriais, a serem coletados diariamente no município de Quixaba, para atender as necessidades da Secretaria Mun…",
+   "producto_en": "[Portal de Compras Públicas] - Contratação de empresa visando realização de exames laboratoriais, a serem coletados diariamente no município de Quixaba, para atender as necessidades da Secretaria Mun…",
+   "rubro": "diabetes",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-08-23",
+   "hasta": "2027-12-21",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-10-22",
+    "proveedor": "LABORATORIO DE ANALISES CLINICAS ALCIDES CANDEIA LTDA",
+    "monto": 12078,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "[Portal de Compras Públicas] - Contratação de empresa visando realização de exames laboratoriais, a serem coletados diariamente no município de Quixaba, para atender as necessidades da Secretaria Mun…",
+    "ref": "Pregão - Eletrônico (PNCP 08881567000126-1-000018/2026)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-10-22",
+     "proveedor": "LABORATORIO DE ANALISES CLINICAS ALCIDES CANDEIA LTDA",
+     "monto": 12078
+    }
+   ],
+   "url": "https://pncp.gov.br/app/editais/08881567000126/2026/18",
+   "adjudicacionId": "br-pncp-08881567000126-1-000018-2026-diabetes-laboratorio-de-analises-clinicas-alcides",
    "fuente": "Radar · adjudicaciones"
   },
   {
@@ -6457,6 +6534,42 @@
    ],
    "url": "https://pncp.gov.br/app/editais/22855142000173/2026/99",
    "adjudicacionId": "br-pncp-22855142000173-1-000099-2026-diabetes-distribuidora-brasil-coml-de-produtos-me",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-br-pncp-88227756000119-1-000236-2026-diabetes-cirurgica-santa-cruz-comercio-de-prod-ho",
+   "pais": "br",
+   "comprador": "Departamento de Compras",
+   "lugar": "Júlio de Castilhos - RS",
+   "productoId": "diabetes",
+   "producto": "Despesa com aquisicao de material para distribuicao gratuita da secretaria de saude. Conforme Processo Adm. n  705 2026.",
+   "producto_en": "Despesa com aquisicao de material para distribuicao gratuita da secretaria de saude. Conforme Processo Adm. n  705 2026.",
+   "rubro": "diabetes",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-24",
+   "hasta": "2028-02-21",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-12-23",
+    "proveedor": "CIRURGICA SANTA CRUZ COMERCIO DE PROD. HOSPITAL.L",
+    "monto": 8800,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "Despesa com aquisicao de material para distribuicao gratuita da secretaria de saude. Conforme Processo Adm. n  705 2026.",
+    "ref": "Dispensa (PNCP 88227756000119-1-000236/2026)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "proveedor": "CIRURGICA SANTA CRUZ COMERCIO DE PROD. HOSPITAL.L",
+     "monto": 8800
+    }
+   ],
+   "url": "https://pncp.gov.br/app/editais/88227756000119/2026/236",
+   "adjudicacionId": "br-pncp-88227756000119-1-000236-2026-diabetes-cirurgica-santa-cruz-comercio-de-prod-ho",
    "fuente": "Radar · adjudicaciones"
   }
  ]

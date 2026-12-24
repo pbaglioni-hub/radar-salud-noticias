@@ -461,6 +461,16 @@
      "fecha": "2026-12-24",
      "etapa": "adjudicacion",
      "detalle": "Datos actualizados"
+    },
+    {
+     "fecha": "2026-12-24",
+     "etapa": "adjudicacion",
+     "detalle": "Modificación publicada en PNCP"
+    },
+    {
+     "fecha": "2026-12-24",
+     "etapa": "adjudicacion",
+     "detalle": "Datos actualizados"
     }
    ],
    "detectado": "2026-12-22",
@@ -10710,7 +10720,8 @@
    ],
    "claves": [
     "pncp:92465210000173-1-000229/2026",
-    "proc:92465210000173:187"
+    "proc:92465210000173:187",
+    "pncp:92465210000173-1-000236/2026"
    ],
    "titulo": "Aquisição de medicamentos (diabéticos, hipertensos, saúde mental, farmácia, pacientes autorizados), materiais para UBS, odontológicos e fraldas. O processo licitatório é exclusivo às empresas beneficiárias da LC Nº 123/2006.",
    "comprador": "MUNICIPIO DE DOUTOR MAURICIO CARDOSO/RS",
@@ -10851,6 +10862,66 @@
      "tipo": "Outros Documentos",
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/229/arquivos/6",
      "fecha": "2026-12-24"
+    },
+    {
+     "titulo": "Edital.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/236/arquivos/1",
+     "fecha": "2026-12-24"
+    },
+    {
+     "titulo": "Itens.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/236/arquivos/2",
+     "fecha": "2026-12-24"
+    },
+    {
+     "titulo": "Estudo_t_cnico_Preliminar.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/236/arquivos/3",
+     "fecha": "2026-12-24"
+    },
+    {
+     "titulo": "Termo_de_Refer_ncia.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/236/arquivos/4",
+     "fecha": "2026-12-24"
+    },
+    {
+     "titulo": "MINUTA_CONT._PREG_O_ELETR_NICO_053-2026_-_MEDICAMENTOS_diabeticos_hipertensos_saude_mental_farma.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/236/arquivos/5",
+     "fecha": "2026-12-24"
+    },
+    {
+     "titulo": "Calendario_de_Pagamento_2027.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/236/arquivos/6",
+     "fecha": "2026-12-24"
+    },
+    {
+     "titulo": "Edital.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/236/arquivos/7",
+     "fecha": "2026-12-24"
+    },
+    {
+     "titulo": "Itens.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/236/arquivos/8",
+     "fecha": "2026-12-24"
+    },
+    {
+     "titulo": "Termo_de_Refer_ncia.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/236/arquivos/9",
+     "fecha": "2026-12-24"
+    },
+    {
+     "titulo": "MINUTA_CONT._PREG_O_ELETR_NICO_053-2026_-_MEDICAMENTOS_diabeticos_hipertensos_saude_mental_farma.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/236/arquivos/10",
+     "fecha": "2026-12-24"
     }
    ],
    "ganadores": [],
@@ -10861,6 +10932,16 @@
      "fecha": "2026-12-24",
      "etapa": "nueva",
      "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-24",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "fecha": "2026-12-24",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
     }
    ],
    "detectado": "2026-12-24",
@@ -13243,6 +13324,442 @@
    ],
    "etapa": "adjudicacion",
    "actualizacionFuente": "2026-12-23T16:54:43",
+   "historial": [
+    {
+     "fecha": "2026-12-24",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-24",
+   "actualizado": "2026-12-24"
+  },
+  {
+   "id": "br-pncp-08881567000126-1-000018-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:08881567000126-1-000018/2026",
+    "proc:08881567000126:105/2026"
+   ],
+   "titulo": "[Portal de Compras Públicas] - Contratação de empresa visando realização de exames laboratoriais, a serem coletados diariamente no município de Quixaba, para atender as necessidades da Secretaria Municipal de Saúde, do município de Quixaba-PB, nos termos da Lei nº 14.133, de 01 de abril de 2021.",
+   "comprador": "Prefeitura Municipal de Quixabá",
+   "organismo": "MUNICIPIO DE QUIXABA",
+   "lugar": "Quixaba - PB",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-24",
+   "fechaApertura": "2026-10-06T23:59",
+   "fechaCierre": "2026-10-21T08:59",
+   "montoEstimado": 369094,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/08881567000126/2026/18",
+   "renglonesTotal": 165,
+   "renglones": [
+    {
+     "numero": "Item 20",
+     "descripcion": "LOTE 01 - GLICEMIA DE JEJUM",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 348,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 15,
+     "valorTotalEstimado": 5220,
+     "estado": "Homologado",
+     "adjudicado": {
+      "proveedor": "LABORATORIO DE ANALISES CLINICAS ALCIDES CANDEIA LTDA",
+      "valorUnitario": 13,
+      "valorTotal": 4524,
+      "fecha": "2026-10-22"
+     }
+    },
+    {
+     "numero": "Item 21",
+     "descripcion": "LOTE 01 - GLICEMIA P?S DEXTROSOL",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 330,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 20,
+     "valorTotalEstimado": 6600,
+     "estado": "Homologado",
+     "adjudicado": {
+      "proveedor": "LABORATORIO DE ANALISES CLINICAS ALCIDES CANDEIA LTDA",
+      "valorUnitario": 18,
+      "valorTotal": 5940,
+      "fecha": "2026-10-22"
+     }
+    },
+    {
+     "numero": "Item 22",
+     "descripcion": "LOTE 01 - GLICEMIA P?S-PRANDIAL",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 48,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 15,
+     "valorTotalEstimado": 720,
+     "estado": "Homologado",
+     "adjudicado": {
+      "proveedor": "LABORATORIO DE ANALISES CLINICAS ALCIDES CANDEIA LTDA",
+      "valorUnitario": 13,
+      "valorTotal": 624,
+      "fecha": "2026-10-22"
+     }
+    },
+    {
+     "numero": "Item 93",
+     "descripcion": "LOTE 02 - INSULINA BASAL",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 33,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 35,
+     "valorTotalEstimado": 1155,
+     "estado": "Homologado",
+     "adjudicado": {
+      "proveedor": "LABORATORIO DE ANALISES CLINICAS ALCIDES CANDEIA LTDA",
+      "valorUnitario": 30,
+      "valorTotal": 990,
+      "fecha": "2026-10-22"
+     }
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "EDITAL_PE_0015_2026_EXAMES_LABORAT.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08881567000126/compras/2026/18/arquivos/1",
+     "fecha": "2026-12-24"
+    },
+    {
+     "titulo": "Ata_Final_111002_241226.zip",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08881567000126/compras/2026/18/arquivos/2",
+     "fecha": "2026-12-24"
+    },
+    {
+     "titulo": "Ata_Parcial_111002_241226.zip",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08881567000126/compras/2026/18/arquivos/3",
+     "fecha": "2026-12-24"
+    }
+   ],
+   "ganadores": [
+    "LABORATORIO DE ANALISES CLINICAS ALCIDES CANDEIA LTDA"
+   ],
+   "etapa": "adjudicacion",
+   "actualizacionFuente": "2026-12-24T10:37:26",
+   "historial": [
+    {
+     "fecha": "2026-12-24",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-24",
+   "actualizado": "2026-12-24"
+  },
+  {
+   "id": "br-pncp-08881567000126-1-000024-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:08881567000126-1-000024/2026",
+    "proc:08881567000126:092/2026"
+   ],
+   "titulo": "[Portal de Compras Públicas] - Aquisição de material médico hospitalar para atender as necessidades do município de Quixaba/PB, nos termos da Lei nº 14.133, de 01 de abril de 2021, que regulamenta o pregão eletrônico, na Lei Complementar n° 123, de 14 de dezembro de 2006 e suas alterações",
+   "comprador": "Prefeitura Municipal de Quixabá",
+   "organismo": "MUNICIPIO DE QUIXABA",
+   "lugar": "Quixaba - PB",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-24",
+   "fechaApertura": "2026-08-24T23:59",
+   "fechaCierre": "2026-09-03T07:59",
+   "montoEstimado": 238423.5,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/08881567000126/2026/24",
+   "renglonesTotal": 82,
+   "renglones": [
+    {
+     "numero": "Item 37",
+     "descripcion": "Gel p/ ultrassonografia (frasco c/ 500gr), ec¢grafos e doppler, deve apresentar PH neutro, ser inodoro, incolor, e nÆo gorduroso, nÆo deve causar danos ao transdutor, acondicionados em frascos pl sticos, contendo 500gr, com tampa protetora rosque vel e bico dosador. na qual conste impresso os dados de identifica‡Æo do produto, lote, data de fabrica‡Æo e validade.",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cantidad": 5,
+     "unidad": "Frasco",
+     "valorUnitarioEstimado": 4.3,
+     "valorTotalEstimado": 21.5,
+     "estado": "Fracassado"
+    },
+    {
+     "numero": "Item 39",
+     "descripcion": "Lƒmina para bisturi a‡o carbono est‚ril nø 11, caixa com 100 unidades",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 30,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 29.59,
+     "valorTotalEstimado": 887.7,
+     "estado": "Homologado",
+     "adjudicado": {
+      "proveedor": "ALLFAMED COMERCIO ATACADISTA DE MEDICAMENTOS LTDA",
+      "valorUnitario": 18.53,
+      "valorTotal": 555.9,
+      "fecha": "2026-09-16"
+     }
+    },
+    {
+     "numero": "Item 40",
+     "descripcion": "Lƒmina para bisturi a‡o carbono est‚ril nø 12, caixa com 100 unidades",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 30,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 29.59,
+     "valorTotalEstimado": 887.7,
+     "estado": "Homologado",
+     "adjudicado": {
+      "proveedor": "ALLFAMED COMERCIO ATACADISTA DE MEDICAMENTOS LTDA",
+      "valorUnitario": 18.53,
+      "valorTotal": 555.9,
+      "fecha": "2026-09-16"
+     }
+    },
+    {
+     "numero": "Item 41",
+     "descripcion": "Lƒmina para bisturi nø 15, caixa com 100 unidades",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 30,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 29.61,
+     "valorTotalEstimado": 888.3,
+     "estado": "Homologado",
+     "adjudicado": {
+      "proveedor": "ALLFAMED COMERCIO ATACADISTA DE MEDICAMENTOS LTDA",
+      "valorUnitario": 17.6,
+      "valorTotal": 528,
+      "fecha": "2026-09-16"
+     }
+    },
+    {
+     "numero": "Item 42",
+     "descripcion": "Lƒmina para bisturi nø 23, caixa, com 100 unidades",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 30,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 29.61,
+     "valorTotalEstimado": 888.3,
+     "estado": "Homologado",
+     "adjudicado": {
+      "proveedor": "ALLFAMED COMERCIO ATACADISTA DE MEDICAMENTOS LTDA",
+      "valorUnitario": 18.54,
+      "valorTotal": 556.2,
+      "fecha": "2026-09-16"
+     }
+    },
+    {
+     "numero": "Item 43",
+     "descripcion": "Lƒmina para bisturi nø 24, caixa com 100 unidades",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 30,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 29.64,
+     "valorTotalEstimado": 889.2,
+     "estado": "Homologado",
+     "adjudicado": {
+      "proveedor": "ALLFAMED COMERCIO ATACADISTA DE MEDICAMENTOS LTDA",
+      "valorUnitario": 17.62,
+      "valorTotal": 528.6,
+      "fecha": "2026-09-16"
+     }
+    },
+    {
+     "numero": "Item 44",
+     "descripcion": "Lanceta descart vel para glicose, cx/100 unidades",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 30,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 12.72,
+     "valorTotalEstimado": 381.6,
+     "estado": "Homologado",
+     "adjudicado": {
+      "proveedor": "ODONTOMED COMERCIO DE PRODUTOS MEDICO HOSPITALARES LTDA - ME",
+      "valorUnitario": 5.31,
+      "valorTotal": 159.3,
+      "fecha": "2026-09-16"
+     }
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "EDITAL_PE_0012_2026_MAT_MED_HOSPITALAR__2_.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08881567000126/compras/2026/24/arquivos/1",
+     "fecha": "2026-12-24"
+    },
+    {
+     "titulo": "Ata_Final_105246_241226.zip",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08881567000126/compras/2026/24/arquivos/2",
+     "fecha": "2026-12-24"
+    },
+    {
+     "titulo": "Ata_Parcial_105246_241226.zip",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08881567000126/compras/2026/24/arquivos/3",
+     "fecha": "2026-12-24"
+    }
+   ],
+   "ganadores": [
+    "ALLFAMED COMERCIO ATACADISTA DE MEDICAMENTOS LTDA",
+    "ODONTOMED COMERCIO DE PRODUTOS MEDICO HOSPITALARES LTDA - ME"
+   ],
+   "etapa": "adjudicacion",
+   "actualizacionFuente": "2026-12-24T10:38:47",
+   "historial": [
+    {
+     "fecha": "2026-12-24",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-24",
+   "actualizado": "2026-12-24"
+  },
+  {
+   "id": "br-pncp-20905865000104-1-000162-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:20905865000104-1-000162/2026",
+    "proc:20905865000104:174/2026-R"
+   ],
+   "titulo": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MEDICAMENTOS MANIPULADOS, PARA ATENDER AS NECESSIDADES DA SECRETARIA SAÚDE.",
+   "comprador": "Inhapim",
+   "organismo": "MUNICIPIO DE INHAPIM",
+   "lugar": "Inhapim - MG",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-24",
+   "fechaApertura": "2026-12-24T11:00",
+   "fechaCierre": "2027-01-13T12:59",
+   "montoEstimado": 0,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/20905865000104/2026/162",
+   "renglonesTotal": 165,
+   "renglones": [
+    {
+     "numero": "Item 95",
+     "descripcion": "METFORMINA em capsulaMETFORMINA em capsula",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 547500,
+     "unidad": "Miligrama",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "EDITAL_RETIFICADO_DE_PREGAO_ELETRONICO_SRP_1202026",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/20905865000104/compras/2026/162/arquivos/1",
+     "fecha": "2026-12-24"
+    },
+    {
+     "titulo": "PARECER_TECNICO_FARMACEUTICA",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/20905865000104/compras/2026/162/arquivos/2",
+     "fecha": "2026-12-24"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-24T10:40:47",
+   "historial": [
+    {
+     "fecha": "2026-12-24",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-24",
+   "actualizado": "2026-12-24"
+  },
+  {
+   "id": "br-pncp-88227756000119-1-000236-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:88227756000119-1-000236/2026",
+    "proc:88227756000119:291"
+   ],
+   "titulo": "Despesa com aquisicao de material para distribuicao gratuita da secretaria de saude. Conforme Processo Adm. n  705 2026.",
+   "comprador": "Departamento de Compras",
+   "organismo": "MUNICIPIO DE JULIO DE CASTILHOS",
+   "lugar": "Júlio de Castilhos - RS",
+   "modalidad": "Dispensa",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-24",
+   "fechaApertura": null,
+   "fechaCierre": null,
+   "montoEstimado": 8800,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/88227756000119/2026/236",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Item 1",
+     "descripcion": "Seringa descartavel para insulina com agulha fixa   seringa 1 ml   agulha 8 mm x 0 3 mm 30 G",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 10000,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0.88,
+     "valorTotalEstimado": 8800,
+     "estado": "Homologado",
+     "adjudicado": {
+      "proveedor": "CIRURGICA SANTA CRUZ COMERCIO DE PROD. HOSPITAL.L",
+      "valorUnitario": 0.88,
+      "valorTotal": 8800,
+      "fecha": "2026-12-23"
+     }
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Dispensa no 2912026 Sec Saude",
+     "tipo": "Aviso de Contratação Direta",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/88227756000119/compras/2026/236/arquivos/1",
+     "fecha": "2026-12-24"
+    },
+    {
+     "titulo": "ETP seringas",
+     "tipo": "Estudo Técnico Preliminar",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/88227756000119/compras/2026/236/arquivos/2",
+     "fecha": "2026-12-24"
+    }
+   ],
+   "ganadores": [
+    "CIRURGICA SANTA CRUZ COMERCIO DE PROD. HOSPITAL.L"
+   ],
+   "etapa": "adjudicacion",
+   "actualizacionFuente": "2026-12-24T09:36:11",
    "historial": [
     {
      "fecha": "2026-12-24",

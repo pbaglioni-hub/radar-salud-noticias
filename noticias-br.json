@@ -1050,7 +1050,8 @@
    "renglones_total": 287,
    "claves": [
     "pncp:92465210000173-1-000229/2026",
-    "proc:92465210000173:187"
+    "proc:92465210000173:187",
+    "pncp:92465210000173-1-000236/2026"
    ],
    "anexos": [
     {
@@ -1087,6 +1088,30 @@
      "titulo": "30331_Calendario de Pagamento 2027.pdf",
      "tipo": "Outros Documentos",
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/229/arquivos/6",
+     "fecha": "2026-12-24"
+    },
+    {
+     "titulo": "Edital.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/236/arquivos/1",
+     "fecha": "2026-12-24"
+    },
+    {
+     "titulo": "Itens.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/236/arquivos/2",
+     "fecha": "2026-12-24"
+    },
+    {
+     "titulo": "Estudo_t_cnico_Preliminar.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/236/arquivos/3",
+     "fecha": "2026-12-24"
+    },
+    {
+     "titulo": "Termo_de_Refer_ncia.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/236/arquivos/4",
      "fecha": "2026-12-24"
     }
    ],
@@ -1198,7 +1223,8 @@
    "renglones_total": 287,
    "claves": [
     "pncp:92465210000173-1-000229/2026",
-    "proc:92465210000173:187"
+    "proc:92465210000173:187",
+    "pncp:92465210000173-1-000236/2026"
    ],
    "anexos": [
     {
@@ -1235,6 +1261,30 @@
      "titulo": "30331_Calendario de Pagamento 2027.pdf",
      "tipo": "Outros Documentos",
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/229/arquivos/6",
+     "fecha": "2026-12-24"
+    },
+    {
+     "titulo": "Edital.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/236/arquivos/1",
+     "fecha": "2026-12-24"
+    },
+    {
+     "titulo": "Itens.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/236/arquivos/2",
+     "fecha": "2026-12-24"
+    },
+    {
+     "titulo": "Estudo_t_cnico_Preliminar.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/236/arquivos/3",
+     "fecha": "2026-12-24"
+    },
+    {
+     "titulo": "Termo_de_Refer_ncia.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/236/arquivos/4",
      "fecha": "2026-12-24"
     }
    ],
@@ -1330,6 +1380,65 @@
      "titulo": "Diabetes: Fundo de Saúde de Ibiraçu tenders 3 diabetes items worth R$ 38.750,00",
      "resumen": "Fundo de Saúde de Ibiraçu published \"Contratação de empresa para fornecimento de Medicamento destinados a Farmácia Básica Municipal, solicitadas por meio do Processo nº 3684/2026 de 17/06/2026.\" (3 of 99 items are diabetes). Products: diabetes. Estimated value of the diabetes items: R$ 38.750,00. Bid deadline: 11/1/2027 08:05. Detected automatically on PNCP.",
      "accion": "Suppliers of diabetes: review the items and attachments and bid before 11/1/2027."
+    }
+   }
+  },
+  {
+   "id": "br-pncp-20905865000104-1-000162-2026-diabetes",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "diabetes",
+   "etapa": "nueva",
+   "fecha": "2026-12-24",
+   "ambito": "Inhapim - MG",
+   "organismo": "Inhapim",
+   "titulo": "Diabetes: Inhapim licita 1 renglón de diabetes",
+   "resumen": "Inhapim publicó \"REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MEDICAMENTOS MANIPULADOS, PARA ATENDER AS NECESSIDADES DA SECRETARIA SAÚDE.\" (1 de 165 renglones son de diabetes). Productos: diabetes. Cierre de ofertas: 13/1/2027 12:59. Detectado automáticamente en PNCP.",
+   "accion": "Proveedores de diabetes: revisar los renglones y los anexos y ofertar antes del 13/1/2027.",
+   "licitaciones": [
+    {
+     "numero": "Item 95 (PNCP 20905865000104-1-000162/2026)",
+     "objeto": "METFORMINA em capsulaMETFORMINA em capsula",
+     "rubro": "diabetes",
+     "trad": {
+      "en": {
+       "objeto": "METFORMINA em capsulaMETFORMINA em capsula"
+      }
+     },
+     "apertura": "2027-01-13",
+     "hora": "12:59",
+     "lugar": "PNCP · encerramento das propostas"
+    }
+   ],
+   "renglones_total": 165,
+   "claves": [
+    "pncp:20905865000104-1-000162/2026",
+    "proc:20905865000104:174/2026-R"
+   ],
+   "anexos": [
+    {
+     "titulo": "EDITAL_RETIFICADO_DE_PREGAO_ELETRONICO_SRP_1202026",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/20905865000104/compras/2026/162/arquivos/1",
+     "fecha": "2026-12-24"
+    },
+    {
+     "titulo": "PARECER_TECNICO_FARMACEUTICA",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/20905865000104/compras/2026/162/arquivos/2",
+     "fecha": "2026-12-24"
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas) – 20905865000104-1-000162/2026",
+    "url": "https://pncp.gov.br/app/editais/20905865000104/2026/162"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Diabetes: Inhapim tenders 1 diabetes item",
+     "resumen": "Inhapim published \"REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MEDICAMENTOS MANIPULADOS, PARA ATENDER AS NECESSIDADES DA SECRETARIA SAÚDE.\" (1 of 165 items are diabetes). Products: diabetes. Bid deadline: 13/1/2027 12:59. Detected automatically on PNCP.",
+     "accion": "Suppliers of diabetes: review the items and attachments and bid before 13/1/2027."
     }
    }
   },
