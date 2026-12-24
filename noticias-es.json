@@ -9,9 +9,9 @@
    "etapa": "nueva",
    "fecha": "2026-12-23",
    "ambito": "Vitoria-Gasteiz",
-   "organismo": "OSAKIDETZA - Servicio Vasco de Salud - Organización Central",
-   "titulo": "Diagnóstico por imágenes: OSAKIDETZA - Servicio Vasco de Salud - Organización Central licita 1 renglón de diagnóstico por imágenes",
-   "resumen": "OSAKIDETZA - Servicio Vasco de Salud - Organización Central publicó \"Suministro equipamiento alta tecnología para el edificio Protonterapia_Euskadi\" (1 de 2 renglones son de diagnóstico por imágenes). Productos: diagnóstico por imágenes. Cierre de ofertas: 21/1/2027. Detectado automáticamente en TED.",
+   "organismo": "OSAKIDETZA - Servicio Vasco de Salud -Director General",
+   "titulo": "Diagnóstico por imágenes: OSAKIDETZA - Servicio Vasco de Salud -Director General licita 2 renglones de diagnóstico por imágenes por 8.435.000 €",
+   "resumen": "OSAKIDETZA - Servicio Vasco de Salud -Director General publicó \"Suministro equipamiento alta tecnología para el edificio Protonterapia_Euskadi\" (2 renglones). Productos: diagnóstico por imágenes. Valor estimado de los renglones de diagnóstico por imágenes: 8.435.000 €. Cierre de ofertas: 21/1/2027 12:00. Detectado automáticamente en TED y PLACSP.",
    "accion": "Proveedores de diagnóstico por imágenes: revisar los renglones y los anexos y ofertar antes del 21/1/2027.",
    "licitaciones": [
     {
@@ -25,13 +25,26 @@
      },
      "apertura": "2027-01-21",
      "lugar": "TED · cierre de ofertas"
+    },
+    {
+     "numero": "Lote 675867 (TED 896389-2026)",
+     "objeto": "Resonancia Magnética para el edificio Protonterapia Euskadi",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "Resonancia Magnética para el edificio Protonterapia Euskadi"
+      }
+     },
+     "apertura": "2027-01-21",
+     "lugar": "TED · cierre de ofertas"
     }
    ],
    "renglones_total": 2,
    "claves": [
     "ted:896389-2026",
     "tedproc:201f56c0-2797-49ff-ba92-83dfd5a48132",
-    "exp:es:2026/01742"
+    "exp:es:2026/01742",
+    "placsp:21200043"
    ],
    "anexos": [
     {
@@ -42,13 +55,13 @@
    ],
    "fuente": {
     "nombre": "TED (Diario Oficial de la UE) – 896389-2026",
-    "url": "https://ted.europa.eu/es/notice/-/detail/896389-2026"
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/exposakisap2026001742/es_doc/index.html"
    },
    "automatica": true,
    "trad": {
     "en": {
-     "titulo": "Diagnostic imaging: OSAKIDETZA - Servicio Vasco de Salud - Organización Central tenders 1 imaging item",
-     "resumen": "OSAKIDETZA - Servicio Vasco de Salud - Organización Central published \"Suministro equipamiento alta tecnología para el edificio Protonterapia_Euskadi\" (1 of 2 items are imaging). Products: diagnostic imaging. Bid deadline: 21/1/2027. Detected automatically on TED.",
+     "titulo": "Diagnostic imaging: OSAKIDETZA - Servicio Vasco de Salud -Director General tenders 2 imaging items worth 8.435.000 €",
+     "resumen": "OSAKIDETZA - Servicio Vasco de Salud -Director General published \"Suministro equipamiento alta tecnología para el edificio Protonterapia_Euskadi\" (2 items). Products: diagnostic imaging. Estimated value of the imaging items: 8.435.000 €. Bid deadline: 21/1/2027 12:00. Detected automatically on TED and PLACSP.",
      "accion": "Suppliers of diagnostic imaging: review the items and attachments and bid before 21/1/2027."
     }
    }
@@ -1131,6 +1144,132 @@
    }
   },
   {
+   "id": "es-placsp-21200178-imagenes",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "imagenes",
+   "etapa": "nueva",
+   "fecha": "2026-12-23",
+   "ambito": "España",
+   "organismo": "Servicio Andaluz de Salud",
+   "titulo": "Diagnóstico por imágenes: Servicio Andaluz de Salud licita 1 renglón de diagnóstico por imágenes",
+   "resumen": "Servicio Andaluz de Salud publicó \"0000935/2026 acuerdo marco con varias empresas por el que se fijan las condiciones para la contratación de material sanitario fungible de sondas de uso genérico con destino a los centros sanitarios del servicio andaluz…\" (1 de 143 renglones son de diagnóstico por imágenes). Productos: diagnóstico por imágenes. Cierre de ofertas: 1/2/2027 15:00. Detectado automáticamente en PLACSP.",
+   "accion": "Proveedores de diagnóstico por imágenes: revisar los renglones y los anexos y ofertar antes del 1/2/2027.",
+   "licitaciones": [
+    {
+     "numero": "Lote 63 (PLACSP 21200178)",
+     "objeto": "sonda rectal p/ contraste radiológico-número de vías:[3-3];longitud:[0-75];diámetro:[45-45];capacidad del balón:100;",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "sonda rectal p/ contraste radiológico-número de vías:[3-3];longitud:[0-75];diámetro:[45-45];capacidad del balón:100;"
+      }
+     },
+     "apertura": "2027-02-01",
+     "lugar": "PLACSP · cierre de ofertas"
+    }
+   ],
+   "renglones_total": 143,
+   "claves": [
+    "placsp:21200178",
+    "exp:es:CONTR 2026 0000433091"
+   ],
+   "anexos": [],
+   "fuente": {
+    "nombre": "Plataforma de Contratación del Sector Público – expediente CONTR 2026 0000433091",
+    "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1042934"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Diagnostic imaging: Servicio Andaluz de Salud tenders 1 imaging item",
+     "resumen": "Servicio Andaluz de Salud published \"0000935/2026 acuerdo marco con varias empresas por el que se fijan las condiciones para la contratación de material sanitario fungible de sondas de uso genérico con destino a los centros sanitarios del servicio andaluz…\" (1 of 143 items are imaging). Products: diagnostic imaging. Bid deadline: 1/2/2027 15:00. Detected automatically on PLACSP.",
+     "accion": "Suppliers of diagnostic imaging: review the items and attachments and bid before 1/2/2027."
+    }
+   }
+  },
+  {
+   "id": "es-placsp-21200177-diabetes",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "diabetes",
+   "etapa": "nueva",
+   "fecha": "2026-12-23",
+   "ambito": "España",
+   "organismo": "Servicio Andaluz de Salud",
+   "titulo": "Diabetes: Servicio Andaluz de Salud licita 4 renglones de diabetes",
+   "resumen": "Servicio Andaluz de Salud publicó \"0001059/2026 acuerdo marco con varias empresas para el suministro de material genérico de infusiónextracción intravascular y percutánea (su.pc.sani.01.05) con destino a los centros asociados a la central provincial de c…\" (4 de 67 renglones son de diabetes). Productos: diabetes. Cierre de ofertas: 22/1/2027 15:00. Detectado automáticamente en PLACSP.",
+   "accion": "Proveedores de diabetes: revisar los renglones y los anexos y ofertar antes del 22/1/2027.",
+   "licitaciones": [
+    {
+     "numero": "Lote 40 (PLACSP 21200177)",
+     "objeto": "jeringa insulina 1.0ml. escala 100 unidades - gc",
+     "rubro": "diabetes",
+     "trad": {
+      "en": {
+       "objeto": "jeringa insulina 1.0ml. escala 100 unidades - gc"
+      }
+     },
+     "apertura": "2027-01-22",
+     "lugar": "PLACSP · cierre de ofertas"
+    },
+    {
+     "numero": "Lote 41 (PLACSP 21200177)",
+     "objeto": "jeringa insulina 0.5ml. escala 50 unidades con aguja de seguridad-longitud de la aguja:[5-10);diámetro de la aguja:[30-30];",
+     "rubro": "diabetes",
+     "trad": {
+      "en": {
+       "objeto": "jeringa insulina 0.5ml. escala 50 unidades con aguja de seguridad-longitud de la aguja:[5-10);diámetro de la aguja:[30-30];"
+      }
+     },
+     "apertura": "2027-01-22",
+     "lugar": "PLACSP · cierre de ofertas"
+    },
+    {
+     "numero": "Lote 42 (PLACSP 21200177)",
+     "objeto": "jeringa insulina 0.3ml. escala 30 unidades con aguja de seguridad-longitud de la aguja:[5-10);diámetro de la aguja:[31-31];",
+     "rubro": "diabetes",
+     "trad": {
+      "en": {
+       "objeto": "jeringa insulina 0.3ml. escala 30 unidades con aguja de seguridad-longitud de la aguja:[5-10);diámetro de la aguja:[31-31];"
+      }
+     },
+     "apertura": "2027-01-22",
+     "lugar": "PLACSP · cierre de ofertas"
+    },
+    {
+     "numero": "Lote 43 (PLACSP 21200177)",
+     "objeto": "aguja hipodermica para pluma insulina c/protección-longitud:[5-7);diámetro :[30-30];",
+     "rubro": "diabetes",
+     "trad": {
+      "en": {
+       "objeto": "aguja hipodermica para pluma insulina c/protección-longitud:[5-7);diámetro :[30-30];"
+      }
+     },
+     "apertura": "2027-01-22",
+     "lugar": "PLACSP · cierre de ofertas"
+    }
+   ],
+   "renglones_total": 67,
+   "claves": [
+    "placsp:21200177",
+    "exp:es:CONTR 2026 0000425723"
+   ],
+   "anexos": [],
+   "fuente": {
+    "nombre": "Plataforma de Contratación del Sector Público – expediente CONTR 2026 0000425723",
+    "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1042658"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Diabetes: Servicio Andaluz de Salud tenders 4 diabetes items",
+     "resumen": "Servicio Andaluz de Salud published \"0001059/2026 acuerdo marco con varias empresas para el suministro de material genérico de infusiónextracción intravascular y percutánea (su.pc.sani.01.05) con destino a los centros asociados a la central provincial de c…\" (4 of 67 items are diabetes). Products: diabetes. Bid deadline: 22/1/2027 15:00. Detected automatically on PLACSP.",
+     "accion": "Suppliers of diabetes: review the items and attachments and bid before 22/1/2027."
+    }
+   }
+  },
+  {
    "id": "es-ted-76c7f84d-4e84-4ef4-bee9-3cb0cb0c22d3",
    "nivel": "amarillo",
    "tipo": "licitacion",
@@ -1747,8 +1886,8 @@
    "fecha": "2026-12-18",
    "ambito": "Vitoria-Gasteiz",
    "organismo": "OSAKIDETZA - Servicio Vasco de Salud -Director General",
-   "titulo": "Hemodinamia, balones, stents: OSAKIDETZA - Servicio Vasco de Salud -Director General adjudica 93 renglones cardiovasculares",
-   "resumen": "OSAKIDETZA - Servicio Vasco de Salud -Director General publicó \"Suministro de material de neurorradiología para las Organizacione de Servicios de Osakidetza\" (93 de 119 renglones son cardiovasculares). Productos: hemodinamia, balones, stents. Detectado automáticamente en TED y PLACSP.",
+   "titulo": "Hemodinamia, balones, stents: OSAKIDETZA - Servicio Vasco de Salud -Director General adjudica 133 renglones cardiovasculares por 12.059.982 €",
+   "resumen": "OSAKIDETZA - Servicio Vasco de Salud -Director General publicó \"Suministro de material de neurorradiología para las Organizacione de Servicios de Osakidetza\" (133 renglones). Productos: hemodinamia, balones, stents. Valor estimado de los renglones cardiovasculares: 12.059.982 €. Adjudicatarios: LOGSA ENDOMEDICAL, S.L., STRYBKER IBERIA SL, ANGIONAUTIX, S.L., IZASA HOSPITAL, S.L., WORLD MEDICA S.L., BALT SPAIN MEDICAL, S.L., CARDIVA 2, S.L., DGM VASCULAR, S.L.. Detectado automáticamente en TED y PLACSP.",
    "accion": "Revisar los renglones y los anexos del proceso.",
    "licitaciones": [
     {
@@ -2373,8 +2512,8 @@
    "automatica": true,
    "trad": {
     "en": {
-     "titulo": "Cath lab supplies, balloons, stents: OSAKIDETZA - Servicio Vasco de Salud -Director General awards 93 cardiovascular items",
-     "resumen": "OSAKIDETZA - Servicio Vasco de Salud -Director General published \"Suministro de material de neurorradiología para las Organizacione de Servicios de Osakidetza\" (93 of 119 items are cardiovascular). Products: cath lab supplies, balloons, stents. Detected automatically on TED and PLACSP.",
+     "titulo": "Cath lab supplies, balloons, stents: OSAKIDETZA - Servicio Vasco de Salud -Director General awards 133 cardiovascular items worth 12.059.982 €",
+     "resumen": "OSAKIDETZA - Servicio Vasco de Salud -Director General published \"Suministro de material de neurorradiología para las Organizacione de Servicios de Osakidetza\" (133 items). Products: cath lab supplies, balloons, stents. Estimated value of the cardiovascular items: 12.059.982 €. Awarded to: LOGSA ENDOMEDICAL, S.L., STRYBKER IBERIA SL, ANGIONAUTIX, S.L., IZASA HOSPITAL, S.L., WORLD MEDICA S.L., BALT SPAIN MEDICAL, S.L., CARDIVA 2, S.L., DGM VASCULAR, S.L.. Detected automatically on TED and PLACSP.",
      "accion": "Review the items and attachments of the procedure."
     }
    }

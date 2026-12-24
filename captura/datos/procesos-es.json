@@ -782,6 +782,3120 @@
    "actualizado": "2026-12-24"
   },
   {
+   "id": "es-ted-201f56c0-2797-49ff-ba92-83dfd5a48132",
+   "pais": "es",
+   "fuentes": [
+    "TED",
+    "PLACSP"
+   ],
+   "claves": [
+    "ted:896389-2026",
+    "tedproc:201f56c0-2797-49ff-ba92-83dfd5a48132",
+    "exp:es:2026/01742",
+    "placsp:21200043"
+   ],
+   "titulo": "Suministro equipamiento alta tecnología para el edificio Protonterapia_Euskadi",
+   "comprador": "OSAKIDETZA - Servicio Vasco de Salud -Director General",
+   "lugar": "Vitoria-Gasteiz",
+   "modalidad": "PUB",
+   "fechaPublicacion": "2026-12-23",
+   "fechaCierre": "2027-01-21T12:00",
+   "montoEstimado": 8435000,
+   "moneda": "EUR",
+   "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/exposakisap2026001742/es_doc/index.html",
+   "renglonesTotal": 2,
+   "renglones": [
+    {
+     "numero": "Lote 2",
+     "descripcion": "2 - Resonancia Magnética para el edificio Protonterapia Euskadi",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33100000",
+     "valorTotalEstimado": null,
+     "cierre": "2027-01-21"
+    },
+    {
+     "numero": "Lote 675867",
+     "descripcion": "Resonancia Magnética para el edificio Protonterapia Euskadi",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2027-01-21"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 896389-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/896389-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-24",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-24"
+  },
+  {
+   "id": "es-ted-fce6f10e-882e-419f-b837-cb62e9fe79ca",
+   "pais": "es",
+   "fuentes": [
+    "TED",
+    "PLACSP"
+   ],
+   "claves": [
+    "ted:894836-2026",
+    "tedproc:fce6f10e-882e-419f-b837-cb62e9fe79ca",
+    "exp:es:2026/01147",
+    "placsp:20071395"
+   ],
+   "titulo": "Suministro de equipamiento médico para varios servicios del Hospital Universitario Araba Txagorritxu",
+   "comprador": "OSAKIDETZA - Servicio Vasco de Salud -Director General",
+   "lugar": "Vitoria-Gasteiz",
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-12-23",
+   "fechaCierre": "2026-08-17T12:00",
+   "montoEstimado": 1677928.34,
+   "moneda": "EUR",
+   "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/exposakisap2026001147/es_doc/index.html",
+   "renglonesTotal": 11,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "1 - Ecógrafos alta gama uso general ambulatorio Radiología",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33100000",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 2",
+     "descripcion": "2 - Ecógrafos alta gama traslados Radiología Pediatría y Urgencias",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33100000",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 3",
+     "descripcion": "3 - Ecógrafos alta gama MSK Radiología",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33100000",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 4",
+     "descripcion": "4 - Ecógrafos portátiles Radiología",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33100000",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 5",
+     "descripcion": "5 - Estaciones de trabajo TAC/Resonancia y Mamografía",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33100000",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 7",
+     "descripcion": "7 - Ecógrafos inalámbricos Rehabilitación",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33100000",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 9",
+     "descripcion": "9 - Ecógrafos Diálisis",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33100000",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 10",
+     "descripcion": "10 - Ecógrafos portátiles Diálisis",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33100000",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 11",
+     "descripcion": "11 - Ecógrafos inalámbricos Diálisis",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33100000",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 675812",
+     "descripcion": "Ecógrafos alta gama uso general ambulatorio Radiología",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-08-17"
+    },
+    {
+     "numero": "Lote 675813",
+     "descripcion": "Ecógrafos alta gama traslados Radiología Pediatría y Urgencias",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-08-17"
+    },
+    {
+     "numero": "Lote 675814",
+     "descripcion": "Ecógrafos alta gama MSK Radiología",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-08-17"
+    },
+    {
+     "numero": "Lote 675815",
+     "descripcion": "Ecógrafos portátiles Radiología",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-08-17"
+    },
+    {
+     "numero": "Lote 675816",
+     "descripcion": "Estaciones de trabajo TAC/Resonancia y Mamografía",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-08-17"
+    },
+    {
+     "numero": "Lote 675818",
+     "descripcion": "Ecógrafos inalámbricos Rehabilitación",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-08-17"
+    },
+    {
+     "numero": "Lote 675820",
+     "descripcion": "Ecógrafos Diálisis",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-08-17"
+    },
+    {
+     "numero": "Lote 675821",
+     "descripcion": "Ecógrafos portátiles Diálisis",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-08-17"
+    },
+    {
+     "numero": "Lote 675822",
+     "descripcion": "Ecógrafos inalámbricos Diálisis",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-08-17"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 894836-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/894836-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "MARTIMEDIC SUMINISTROS MEDICO QUIRURGICOS SL",
+    "FUJIFILM SONOSITE IBÉRICA, S.L.",
+    "AGFA HEALTHCARE SPAIN, S.A.U.",
+    "ESTABLECIMIENTOS SUMISAN, S.A.",
+    "MATCLINIC S L",
+    "GENERAL ELECTRIC HEALTHCARE ESPAÑA, S.A.",
+    "CANON MEDICAL SYSTEMS, S.A."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 894836-2026: MARTIMEDIC SUMINISTROS MEDICO QUIRURGICOS SL, MARTIMEDIC SUMINISTROS MEDICO QUIRURGICOS SL, MARTIMEDIC SUMINISTROS MEDICO QUIRURGICOS SL, MARTIMEDIC SUMINISTROS MEDICO QUIRURGICOS SL, MARTIMEDIC SUMINISTROS MEDICO QUIRURGICOS SL, MARTIMEDIC SUMINISTROS MEDICO QUIRURGICOS SL",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en TED 894836-2026: MARTIMEDIC SUMINISTROS MEDICO QUIRURGICOS SL, MARTIMEDIC SUMINISTROS MEDICO QUIRURGICOS SL, MARTIMEDIC SUMINISTROS MEDICO QUIRURGICOS SL, MARTIMEDIC SUMINISTROS MEDICO QUIRURGICOS SL, MARTIMEDIC SUMINISTROS MEDICO QUIRURGICOS SL, MARTIMEDIC SUMINISTROS MEDICO QUIRURGICOS SL"
+    },
+    {
+     "fecha": "2026-12-24",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en PLACSP: MARTIMEDIC SUMINISTROS MEDICO QUIRURGICOS SL, FUJIFILM SONOSITE IBÉRICA, S.L., AGFA HEALTHCARE SPAIN, S.A.U., ESTABLECIMIENTOS SUMISAN, S.A., MATCLINIC S L, GENERAL ELECTRIC HEALTHCARE ESPAÑA, S.A."
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-24"
+  },
+  {
+   "id": "es-ted-9e4216cd-d920-4733-9491-8f5d5f28eb0e",
+   "pais": "es",
+   "fuentes": [
+    "TED",
+    "PLACSP"
+   ],
+   "claves": [
+    "ted:881580-2026",
+    "tedproc:9e4216cd-d920-4733-9491-8f5d5f28eb0e",
+    "exp:es:2021/02389",
+    "placsp:9682559"
+   ],
+   "titulo": "Suministro de material de neurorradiología para las Organizacione de Servicios de Osakidetza",
+   "comprador": "OSAKIDETZA - Servicio Vasco de Salud -Director General",
+   "lugar": "Vitoria-Gasteiz",
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-12-18",
+   "fechaCierre": "2022-05-11T12:15",
+   "montoEstimado": 12059982,
+   "moneda": "EUR",
+   "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/exposakisap2021002389/es_doc/index.html",
+   "renglonesTotal": 119,
+   "renglones": [
+    {
+     "numero": "Lote 18",
+     "descripcion": "18 - DISP DE TROMBECTOMÍA MECÁNICA, ESTRUCTURA SUPERPUESTA, C/ MARCAS RAD DE TANTALIO Y PT P/ SU VISUALI..IAM Y 1050 MM DE LONGITUD), COMP C/ MICROCAT",
+     "especialidad": "hemodinamia",
+     "cpv": "33141240",
+     "valorTotalEstimado": null,
+     "cierre": null,
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 22",
+     "descripcion": "23 - DISP DE TROMBECTOMÍA MECÁNICA AUTEXP C/ ALTA FUERZA RAD POR SU DISEÑO Y CONFIGURACIÓN ESPECIFICA: A..ISPOSITIVO. COMP C/ MICROCATÉTER DE 0,021\",",
+     "especialidad": "hemodinamia",
+     "cpv": "33141240",
+     "valorTotalEstimado": null,
+     "cierre": null,
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 23",
+     "descripcion": "24 - DISP DE TROMBECTOMÍA MECÁNICA AUTEXP C/ ALTA FUERZA RAD POR SU DISEÑO Y CONFIGURACIÓN ESPECIFICA: C..DE DBL ALAMBRE. RADIOPACO. COMP C/ MICROCATÉ",
+     "especialidad": "hemodinamia",
+     "cpv": "33141240",
+     "valorTotalEstimado": null,
+     "cierre": null,
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 41",
+     "descripcion": "44 - CATB MALL DE DBL LUMEN DE 85 Y 95 CM DE LONGITUD. BAL ATRAUMÁTICO DE 10X10, 0,6 ML. CATB 8F C/ LUZ .. CATÉTERES DE ASPIRACIÓN. C/ CAT C/ PNT BERE",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33141210",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 42",
+     "descripcion": "45 - CATB MALL DE DBL LUMEN DE 80 Y 95 CM DE LONGITUD. BAL ATRAUMÁTICO DE 10X10, 0,6 ML. CATB 8F C/ LUZ ..E STENT CAROTÍDEO DE 7X40 EN EL TRATAM DEL I",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33141210",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 43",
+     "descripcion": "46 - CATB DIST P/ LA OCLUSIÓN Y ASPIRACIÓN PROX EN EL TRATAM DEL ICTUS CEREBRAL. C/ MARCADORES RADIOPACOS EN EL BAL DIST Y PROXIMAL. MALLADO. CONFIGUR",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33141210",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 44",
+     "descripcion": "47 - MICROCATÉTER EXTRALARGO (150 CM DE LONGITUD). C/ DIAM ENTRE 0,017\" Y 0,027\". PNT DIST REDONDEADA, R.. P/ PERMITIR UNA ADECUADA NAVEGACIÓN DE LOS",
+     "especialidad": "hemodinamia",
+     "cpv": "33141200",
+     "valorTotalEstimado": null,
+     "cierre": null,
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 45",
+     "descripcion": "49 - STENT AUTEXP DE CELDAS CERRADAS DE 16 FILAMENTOS TRENZADOS DE NITINOL, C/ MARCADORES RADIOPACOS DE .. LONGT ENTRE 12 Y 75 MM. COMP C/ MICROCATÉTE",
+     "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null,
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 46",
+     "descripcion": "50 - STENT AUTEXP DE CELDAS CERRADAS DE 16 FILAMENTOS TRENZADOS DE NITINOL, C/ MARCADORES RADIOPACOS DE ..2 Y 3 MM. LONGT ENTRE 12 Y 35 MM. COMP C/ MI",
+     "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null,
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 47",
+     "descripcion": "51 - STENT AUTEXP DE CELDAS CERRADAS C/ TRENZADO MNFILR DE NITIN Y PLATINO, C/ EXTREMOS ACAMPANADOS Y MA..OXIMALES Y DISTALES. COMP C/ MICROCATÉTER DE",
+     "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null,
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 48",
+     "descripcion": "52 - 52 - STENT AUTEXP DE CELDAS CERRADAS C/ TRENZADO MNFILR DE NITINOL, C/ MARCADORES PROXIMALES Y DISTALES ..ALES ENTRETEJIDOS. *",
+     "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null,
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 49",
+     "descripcion": "53 - STENT AUTEXP DE CELDAS CERRADAS C/ TRENZADO MNFILR DE NITINOL, C/ MARCADORES PROXIMALES Y DISTALES ..ALES ENTRETEJIDOS. COMP C/ MICROCATÉTER DE 0",
+     "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null,
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 50",
+     "descripcion": "54 - STENT AUTEXP DE CELDAS CERRADAS DE NITIN CORTADO A LÁSER, DE 3 A 6 MM DE DIAM Y VARIAS LONGITUDES, .. REENVAINABLE EN SU TOTALIDAD Y ELECTROLARGA",
+     "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null,
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 51",
+     "descripcion": "55 - STENT AUTEXP DE NITIN CORTADO A LÁSER DE CELDAS HIBRIDAS SEMIABIERTAS UNIDAS POR CUATRO CONECTORES..RES Y LONGITUDES, PRECAR EN GUÍA PORTADORA P/",
+     "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null,
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 52",
+     "descripcion": "56 - STENT AUTEXP DE NITIN CORTADO A LÁSER DE CELDAS CERRADAS, RECUB DE POLÍMERO Y MARCAS RAD DE PT EN S.. 4 MM DE CALI Y LONGT DE 16 A 39 MM. PRECAR",
+     "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null,
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 53",
+     "descripcion": "57 - STENT AUTEXP DE NITIN CORTADO A LÁSER DE CELDAS CERRADAS, REPOS P/ TRATAM DE ANEURISMAS DE CUELLO A..Y DIVERSAS LONGT COMP C/ MICROCATÉTER DE LUZ",
+     "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null,
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 54",
+     "descripcion": "58 - STENT DE NITIN CORTADO A LÁSER, CELDA ABIERTA, C/ ANLL DIST Y PROX CERRADO, COMP C/ MICROCÁTERER DE.. C/ RECUB ANTI TROMBOGÉNICO. DISPONIBLE EN D",
+     "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null,
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 55",
+     "descripcion": "59 - STENT DIVERSOR DE FL AUTEXP DE CELDAS CERRADAS DE 48 FILAMENTOS TRENZADOS DE NITIN Y ALMA DE PT C/ CALIBRES ENTRE 2,5 Y 3,5 MM Y DIVERSAS LONGT C",
+     "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null,
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 56",
+     "descripcion": "60 - STENT DIVERSOR DE FL AUTEXP DE CELDAS CERRADAS DE 48 FILAMENTOS TRENZADOS DE NITIN Y PT C/ CALIBRES..5 Y 6 MM Y DIVERSAS LONGT COMP C/ MICROCATÉT",
+     "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null,
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 57",
+     "descripcion": "61 - STENT DIVERSOR DE FL AUTEXP DE CELDAS CERRADAS DE FILAMENTOS TRENZADOS DE CR CO Y PT C/ RECUB DE FO..IBRES Y LONGT COMPATIBLES C/ MICROCATÉTERES",
+     "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null,
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 58",
+     "descripcion": "62 - STENT DIVERSOR DE FL AUTEXP DE CELDAS CERRADAS DE FILAMENTOS TRENZADOS DE CR CO Y VISIBLE EN TODA S..S CALIBRES Y LONGT COMP C/ MICROCATÉTER DE L",
+     "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null,
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 59",
+     "descripcion": "63 - STENT DIVERSOR DE FL AUTEXP DE CELDAS CERRADAS DE DBL CAPA INTEGRADA DE FILAMENTOS TRENZADOS DE NÍQ..COMPATIBLES C/ MICROCATÉTERES DE LUZ INT DE",
+     "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null,
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 60",
+     "descripcion": "64 - STENT DIVERSOR DE FL AUTEXP DE CELDAS CERRADAS DE DBL CAPA INTEGRADA DE FILAMENTOS TRENZADOS DE NÍQ... COMPATIBLES C/ MICROCATÉTERES DE LUZ INT D",
+     "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null,
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 61",
+     "descripcion": "66 - 66 - STENT DIVERSOR DE FL AUTEXP DE CELDAS CERRADAS DE FILAMENTOS TRENZADOS DE NITIN Y ALMA DE PT*",
+     "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null,
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 62",
+     "descripcion": "67 - STENT DIVERSOR DE FL DE CELDAS CERRADAS DE BJ DENS DE TRENZADO DE FILAMENTOS DE NITIN C/ TRATAM TÉR..OS ACAMPANADOS CERRADOS C/ MARCADORES, DE DI",
+     "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null,
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 63",
+     "descripcion": "68 - STENT DIVERSOR DE FL AUTEXP DE CELDAS CERRADAS DE 64 FILAMENTOS TRENZADOS DE NITIN Y ALMA DE PT C/ ... COMP C/ MICROCATÉTER DE LUZ INT DE 0.021#.",
+     "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null,
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 64",
+     "descripcion": "69 - STENT DIVERSOR DE FL AUTEXP DE CELDAS CERRADAS DE 48 FILAMENTOS TRENZADOS DE NITIN Y ALMA DE PT C/ ..ARCADORES DE PLATINO. COMP C/ MICROCATÉTER D",
+     "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null,
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 65",
+     "descripcion": "71 - STENT DIVERSOR DE FL EXPAN POR BALÓN, DE AC INOX 316L Y RECUB DE MEMBR DE POLÍMERO MICROPOROSO BIOC..UMINAL HIDRÓFOBA Y ABLUMINAL HIDRÓFILA. MARC",
+     "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null,
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 67",
+     "descripcion": "73 - STENT AUTEXP DE NITIN DE CELDAS SEMIABIERTAS CORTADO A LÁSER, CONECT TRIPLE Y 4 MARCADORES RADIOPAC..AL. PRECAR EN ST PORTADOR HIDROFÍLICO SOBRE",
+     "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null,
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 70",
+     "descripcion": "77 - DISP DE NITIN AUTEXP TIPO STENT C/ 4 O 6 PÉTALOS DISTALES EN FORMA DE CORONA Y UN BORDE EN LA BASE ..S Y DE LIBERACIÓN ELECTROLÍTICA COMP C/ MICR",
+     "especialidad": "stent",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null,
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 75",
+     "descripcion": "82 - LIQ EMBÓLICO COHESIVO Y N/ ADH DE MED VISCOS 66,5%, C/ POLVOS DE TANTALIO P/ VISUALIZACIÓN BJ FLUOROSCOPIA. VIAL DE 1,5 ML INDICADO P/ LA EMBOLIZ",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 77",
+     "descripcion": "84 - LIQ EMBÓLICO COHESIVO Y N/ ADH DE ALTA VISCOS 8% C/ POLVOS DE TANTALIO P/ VISUALIZACIÓN BJ FLUOROSCOPIA. VIAL DE 1,5 ML. INDICADO P/ LA EMBOLIZAC",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 88",
+     "descripcion": "96 - 96 - PRÓTESIS ENDVASC AUTEXP DE NITINOL, C/ MLL EXT DE PET DE 20 MICRAS, P/ UTILIZAR SOBRE GUÍA DE 0,014*",
+     "especialidad": "hemodinamia",
+     "cpv": "33184100",
+     "valorTotalEstimado": null,
+     "cierre": null,
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 89",
+     "descripcion": "97 - ST DE PROT DE EMBOLISMO DIST P/ ANGIOPLASTIA Y STENT CAROTÍDEO, MEDIANTE FIL VASC INTEGRADO EN LA P..CUB HIDROFÍLICO. DIAM DEL FIL 5 Y 7,2 MM., P",
+     "especialidad": "stent",
+     "cpv": "33141200",
+     "valorTotalEstimado": null,
+     "cierre": null,
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 90",
+     "descripcion": "98 - ST DE PROT DE EMBOLISMO DIST P/ ANGIOPLASTIA Y STENT CAROTÍDEO, MEDIANTE FIL VASC INTEGRADO EN LA P..CULAR TEMP DE 0,014\". GUÍA EN AC INOX Y FIL",
+     "especialidad": "stent",
+     "cpv": "33141200",
+     "valorTotalEstimado": null,
+     "cierre": null,
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 91",
+     "descripcion": "99 - ST DE PROT DE EMBOLISMO DIST P/ ANGIOPLASTIA Y STENT CAROTÍDEO, MEDIANTE FIL VASC DE NITIN IND DE L..DE 6 FR, COMP C/ GUÍAS DE 0,014 Y 0,018\". DI",
+     "especialidad": "stent",
+     "cpv": "33141200",
+     "valorTotalEstimado": null,
+     "cierre": null,
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 92",
+     "descripcion": "100 - ST DE PROT DE EMBOLISMO DIST P/ ANGIOPLASTIA Y STENT CAROTÍDEO, MEDIANTE FIL VASC IND DE LA MICROGU.. PLATINOIRIDIO. GUÍA DE 0,014\". COMP C/ INT",
+     "especialidad": "stent",
+     "cpv": "33141200",
+     "valorTotalEstimado": null,
+     "cierre": null,
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 93",
+     "descripcion": "101 - ST DE PROT DE EMBOLISMO DIST P/ ANGIOPLASTIA Y STENT CAROTÍDEO, MEDIANTE FIL VASC IND DE LA MICROGU..ARCADORES DE PT EN EXTREMOS DEL FILTRO. DIA",
+     "especialidad": "stent",
+     "cpv": "33141200",
+     "valorTotalEstimado": null,
+     "cierre": null,
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 94",
+     "descripcion": "103 - CAT C/ BAL DE OCLUSIÓN TEMP FL DEPENDIENTE. BAL C/ MEDIDAS DE 6 MM DE DIAM MÁXIMO POR 720 MM DE LONGITUD. CAT C/ UNA LONGT TOT DE 160 CM. SET C/",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33141210",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 95",
+     "descripcion": "104 - CAT C/ BAL DE OCLUSIÓN TEMP FL DEPENDIENTE. BAL C/ MEDIDAS DE 5 MM DE DIAM MÁXIMO POR 1030 MM DE LONGITUD. CAT C/ UNA LONGT TOT DE 160 CM. SET C",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33141210",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 96",
+     "descripcion": "105 - CAT C/ BAL DE OCLUSIÓN TEMP DE DBL LUZ. BAL C/ MEDIDAS DE 6 MM DE DIAM MÁXIMO POR 720 MM DE LONGITUD. CAT C/ UNA LONGT TOT DE 160 CM. COMP C/ GU",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33141210",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 97",
+     "descripcion": "106 - CAT C/ BAL DE OCLUSIÓN TEMPORAL. BAL C/ MEDIDAS DE 810 MM DE DIAM MÁXIMO POR 80 MM DE LONGITUD. CAT C/ UNA LONGT TOT DE 160 CM. COMP C/ GUIA DE",
+     "especialidad": "hemodinamia",
+     "cpv": "33141210",
+     "valorTotalEstimado": null,
+     "cierre": null,
+     "rubro": "cardiovascular"
+    },
+    {
+     "numero": "Lote 98",
+     "descripcion": "107 - CAT C/ BAL COAX DE OCLUSIÓN TEMP DE DBL LUZ. BAL COMPL C/ MEDIDAS DE 4 MM DE DIAM NOMINAL POR 1020 MM DE LONGITUD. CAT C/ UNA LONGT ÚTIL DE 150",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33141210",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 99",
+     "descripcion": "108 - CAT C/ BAL COAX DE OCLUSIÓN TEMP DE DBL LUZ. BAL EXTRACOMPLIANTE C/ MEDIDAS DE 4MM DE DIAM NOMINAL POR 11MM DE LONGITUD. CAT C/ UNA LONGT ÚTIL D",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33141210",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 100",
+     "descripcion": "109 - CAT C/ MICROBALÓN COMPL COAX DE OCLUSIÓN TEMP DE DBL LUZ. BAL C/ MEDIDAS DE 2,2 MM DE DIAM NOMINAL POR 9 MM DE LONGITUD. CAT C/ UNA LONGT ÚTIL D",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33141210",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 101",
+     "descripcion": "110 - CAT COAX C/ BAL DE OCLUSIÓN TEMPORAL, DE UN SOLO LUMEN. BAL COMPL C/ MEDIDAS DE 35 MM DE DIAM MÁXIMO POR 1030 MM DE LONGITUD. CAT C/ LONGT ÚTIL",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33141210",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 102",
+     "descripcion": "111 - CAT COAX C/ BAL DE OCLUSIÓN TEMP , DE UN SOLO LUMEN. BAL EXTRACOMPLIANTE C/ MEDIDAS DE 37 MM DE DIAM MÁXIMO POR 515 MM DE LONGITUD. CAT C/ LONGT",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33141210",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 103",
+     "descripcion": "112 - CAT C/ BAL DE OCLUSIÓN TEMP SOBRE GUIA DE UN SOLO LUMEN. BAL SUPERCOMPLIANTE C/ MEDIDAS DE 37 MM DE DIAM MÁXIMO POR 720 MM DE LONGITUD. CAT C/ U",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33141210",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 104",
+     "descripcion": "113 - CAT C/ BAL DE OCLUSIÓN TEMP SOBRE GUIA DE UN SOLO LUMEN. BAL COMPL C/ MEDIDAS DE 35 MM DE DIAM MÁXIMO POR 1030 MM DE LONGITUD. CAT C/ UNA LONGT",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33141210",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 105",
+     "descripcion": "114 - DISP P/ REMODELING EN EL TRATAM DE ANEURISMAS CEREBRALES, MALL DE NITIN ALTAMENTE RADIOPACO, C/ POS..CEDIMIENTO. DISP C/ DIAM DE 34,5 MM POR LON",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33141210",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 106",
+     "descripcion": "115 - RED COMPUESTA POR 30 HILOS DE NITIN + 12 HILOS DE PT RADIOPACOS C/ MARCADORES PROXIMALES Y DISTALES..E TODO EL PROCEDIMIENTO. DIAM DE VASO RECOM",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33141210",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 107",
+     "descripcion": "116 - CAT C/ BAL COAX SEMICOMPLIANTE P/ ANGIOPLASTIA INTRACRAN DE DBL LUMEN, C/ RECUB HIDROFÍLICO. BAL C/ DIAM DE 1,54,0 MM Y LONGT DE 920 MM. COMP C/",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33141210",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 108",
+     "descripcion": "117 - CAT C/ BAL COAX SEMICOMPLIANTE P/ ANGIOPLASTIA INTRACRANEAL. BAL C/ DIAM DE 1,54,0 MM Y LONGT DE 8 MM. LUZ INT DE 0,0165\". CAT C/ UNA LONGT ÚTIL",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33141210",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 109",
+     "descripcion": "118 - CAT C/ BAL SEMICOMPLIANTE, MONORAIL, P/ ANGIOPLASTIA INTRACRANEAL. DOS MARCADORES EN EL EJE DEL CAT..AL C/ DIAM DE 1,254,0 MM Y LONGT DE 1040 MM",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33141210",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 110",
+     "descripcion": "119 - CAT C/ BAL SEMICOMPLIANTE P/ ANGIOPLASTIA INTRACRANEAL, C/ RECUB HIDROFÍLICO Y LIBERACIÓN DE PACLI..EL. BAL C/ DIAM DE 1,56 MM Y LONGT DE 1030 M",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33141210",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 674828",
+     "descripcion": "Disp de trombectomía mecánica, estructura superpuesta, c/ marcas rad de tantalio y pt p/ su visuali..iam y 1050 mm de longitud), comp c/ microcatéter",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 674831",
+     "descripcion": "Disp de trombectomía mecánica, c/ esferas de recuperación situadas en un st de implantación de guía..tales. comp c/ microcatéter de 0,017\". medidas en",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 674833",
+     "descripcion": "Disp de trombectomía mecánica autexp c/ alta fuerza rad por su diseño y configuración especifica: a..ispositivo. comp c/ microcatéter de 0,021\", p/ tr",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 674834",
+     "descripcion": "Disp de trombectomía mecánica autexp c/ alta fuerza rad por su diseño y configuración especifica: c..de dbl alambre. radiopaco. comp c/ microcatéter d",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 674836",
+     "descripcion": "Disp de trombectomía mecánica de nitinol, c/ alta fuerza rad por su diseño y cofiguración especific..ales y distales radiopacos comp c/ microcatéter d",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 674856",
+     "descripcion": "Stent autexp de celdas cerradas de 16 filamentos trenzados de nitinol, c/ marcadores radiopacos de .. longt entre 12 y 75 mm. comp c/ microcatéter de",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 674858",
+     "descripcion": "Microcatéter extralargo (150 cm de longitud). c/ diam entre 0,017\" y 0,027\". pnt dist redondeada, r.. p/ permitir una adecuada navegación de los siste",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 674859",
+     "descripcion": "Microcatéter extralargo (160 cm de longitud). c/ diam int de 0,025\". pnt dist de cat biselada y atr.. p/ permitir una adecuada navegación de los siste",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 674860",
+     "descripcion": "Stent autexp de nitin cortado a láser de celdas hibridas semiabiertas unidas por cuatro conectores..res y longitudes, precar en guía portadora p/ tran",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 674861",
+     "descripcion": "Stent autexp de celdas cerradas de 16 filamentos trenzados de nitinol, c/ marcadores radiopacos de ..2 y 3 mm. longt entre 12 y 35 mm. comp c/ microca",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 674862",
+     "descripcion": "Stent autexp de celdas cerradas c/ trenzado mnfilr de nitin y platino, c/ extremos acampanados y ma..oximales y distales. comp c/ microcatéter de 0,01",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 674863",
+     "descripcion": "52 - stent autexp de celdas cerradas c/ trenzado mnfilr de nitinol, c/ marcadores proximales y distales ..ales entretejidos. *",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 674864",
+     "descripcion": "Stent autexp de celdas cerradas c/ trenzado mnfilr de nitinol, c/ marcadores proximales y distales ..ales entretejidos. comp c/ microcatéter de 0,017\"",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 674865",
+     "descripcion": "Stent autexp de celdas cerradas de nitin cortado a láser, de 3 a 6 mm de diam y varias longitudes, .. reenvainable en su totalidad y electrolargable.",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 674866",
+     "descripcion": "Stent autexp de nitin cortado a láser de celdas cerradas, recub de polímero y marcas rad de pt en s.. 4 mm de cali y longt de 16 a 39 mm. precar p/ tr",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 674867",
+     "descripcion": "Stent autexp de nitin cortado a láser de celdas cerradas, repos p/ tratam de aneurismas de cuello a..y diversas longt comp c/ microcatéter de luz int",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 674868",
+     "descripcion": "Stent diversor de fl autexp de celdas cerradas de filamentos trenzados de cr co y pt c/ recub de fo..ibres y longt compatibles c/ microcatéteres de lu",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 674869",
+     "descripcion": "Stent de nitin cortado a láser, celda abierta, c/ anll dist y prox cerrado, comp c/ microcáterer de.. c/ recub anti trombogénico. disponible en diam d",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 674870",
+     "descripcion": "Stent diversor de fl autexp de celdas cerradas de 48 filamentos trenzados de nitin y alma de pt c/ calibres entre 2,5 y 3,5 mm y diversas longt comp c",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 674871",
+     "descripcion": "Stent diversor de fl autexp de celdas cerradas de 48 filamentos trenzados de nitin y pt c/ calibres..5 y 6 mm y diversas longt comp c/ microcatéter de",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 674872",
+     "descripcion": "Stent diversor de fl autexp de celdas cerradas de filamentos trenzados de cr co y visible en toda s..s calibres y longt comp c/ microcatéter de luz in",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 674873",
+     "descripcion": "Stent diversor de fl autexp de celdas cerradas de dbl capa integrada de filamentos trenzados de níq..compatibles c/ microcatéteres de luz int de 0,027",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 674874",
+     "descripcion": "Stent diversor de fl autexp de celdas cerradas de dbl capa integrada de filamentos trenzados de níq... compatibles c/ microcatéteres de luz int de 0,0",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 674875",
+     "descripcion": "65 - stent diversor de fl autexp de celdas cerradas de dbl capa integrada de filamentos trenzados de níq*",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 674876",
+     "descripcion": "Stent diversor de fl autexp de celdas cerradas de 48 filamentos trenzados de nitin y alma de pt c/ ..arcadores de platino. comp c/ microcatéter de luz",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 674877",
+     "descripcion": "66 - stent diversor de fl autexp de celdas cerradas de filamentos trenzados de nitin y alma de pt*",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 674878",
+     "descripcion": "Stent diversor de fl de celdas cerradas de bj dens de trenzado de filamentos de nitin c/ tratam tér..os acampanados cerrados c/ marcadores, de diverso",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 674879",
+     "descripcion": "Stent diversor de fl autexp de celdas cerradas de 64 filamentos trenzados de nitin y alma de pt c/ ... comp c/ microcatéter de luz int de 0.021#. recu",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 674880",
+     "descripcion": "Stent diversor de fl autexp de celdas cerradas de filamentos trenzados de nitin y pt tunsteno, c/ a..ersos calibres y longt comp c/ microcatéteres de",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 674882",
+     "descripcion": "Stent diversor de fl expan por balón, de ac inox 316l y recub de membr de polímero microporoso bioc..uminal hidrófoba y abluminal hidrófila. marcas ra",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 674884",
+     "descripcion": "Stent autexp de nitin de celdas semiabiertas cortado a láser, conect triple y 4 marcadores radiopac..al. precar en st portador hidrofílico sobre guía",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 674886",
+     "descripcion": "Disp de nitin autexp tipo stent p/ anc y contención de mat de embolización intrasacular de aneurism..s y de liberación electrolítica comp c/ microcaté",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 674888",
+     "descripcion": "Disp de nitin autexp tipo stent c/ 4 o 6 pétalos distales en forma de corona y un borde en la base ..s y de liberación electrolítica comp c/ microcaté",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 674891",
+     "descripcion": "Liq embólico cohesivo y n/ adh de alta viscos 8% c/ polvos de tantalio p/ visualización bj fluoroscopia. vial de 1,5 ml. indicado p/ la embolización d",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 674893",
+     "descripcion": "Liq embólico cohesivo y n/ adh de med viscos 66,5%, c/ polvos de tantalio p/ visualización bj fluoroscopia. vial de 1,5 ml indicado p/ la embolización",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 674906",
+     "descripcion": "96 - prótesis endvasc autexp de nitinol, c/ mll ext de pet de 20 micras, p/ utilizar sobre guía de 0,014*",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 674908",
+     "descripcion": "St de prot de embolismo dist p/ angioplastia y stent carotídeo, mediante fil vasc integrado en la p..cub hidrofílico. diam del fil 5 y 7,2 mm., p/ tra",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 674909",
+     "descripcion": "St de prot de embolismo dist p/ angioplastia y stent carotídeo, mediante fil vasc integrado en la p..cular temp de 0,014\". guía en ac inox y fil de ni",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 674910",
+     "descripcion": "St de prot de embolismo dist p/ angioplastia y stent carotídeo, mediante fil vasc de nitin ind de l..de 6 fr, comp c/ guías de 0,014 y 0,018\". diam de",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 674911",
+     "descripcion": "St de prot de embolismo dist p/ angioplastia y stent carotídeo, mediante fil vasc ind de la microgu.. platinoiridio. guía de 0,014\". comp c/ introd de",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 674912",
+     "descripcion": "St de prot de embolismo dist p/ angioplastia y stent carotídeo, mediante fil vasc ind de la microgu..arcadores de pt en extremos del filtro. diam del",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 674917",
+     "descripcion": "Cat c/ bal de oclusión temporal. bal c/ medidas de 810 mm de diam máximo por 80 mm de longitud. cat c/ una longt tot de 160 cm. comp c/ guia de 0,014\"",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 675934",
+     "descripcion": "Disp de trombectomía mecánica, estructura superpuesta, c/ marcas rad de tantalio y pt p/ su visuali..iam y 1050 mm de longitud), comp c/ microcatéter",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 675937",
+     "descripcion": "Disp de trombectomía mecánica, c/ esferas de recuperación situadas en un st de implantación de guía..tales. comp c/ microcatéter de 0,017\". medidas en",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 675939",
+     "descripcion": "Disp de trombectomía mecánica autexp c/ alta fuerza rad por su diseño y configuración especifica: a..ispositivo. comp c/ microcatéter de 0,021\", p/ tr",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 675940",
+     "descripcion": "Disp de trombectomía mecánica autexp c/ alta fuerza rad por su diseño y configuración especifica: c..de dbl alambre. radiopaco. comp c/ microcatéter d",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 675942",
+     "descripcion": "Disp de trombectomía mecánica de nitinol, c/ alta fuerza rad por su diseño y cofiguración especific..ales y distales radiopacos comp c/ microcatéter d",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 675962",
+     "descripcion": "Stent autexp de celdas cerradas de 16 filamentos trenzados de nitinol, c/ marcadores radiopacos de .. longt entre 12 y 75 mm. comp c/ microcatéter de",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 675964",
+     "descripcion": "Microcatéter extralargo (150 cm de longitud). c/ diam entre 0,017\" y 0,027\". pnt dist redondeada, r.. p/ permitir una adecuada navegación de los siste",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 675965",
+     "descripcion": "Microcatéter extralargo (160 cm de longitud). c/ diam int de 0,025\". pnt dist de cat biselada y atr.. p/ permitir una adecuada navegación de los siste",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 675966",
+     "descripcion": "Stent autexp de nitin cortado a láser de celdas hibridas semiabiertas unidas por cuatro conectores..res y longitudes, precar en guía portadora p/ tran",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 675967",
+     "descripcion": "Stent autexp de celdas cerradas de 16 filamentos trenzados de nitinol, c/ marcadores radiopacos de ..2 y 3 mm. longt entre 12 y 35 mm. comp c/ microca",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 675968",
+     "descripcion": "Stent autexp de celdas cerradas c/ trenzado mnfilr de nitin y platino, c/ extremos acampanados y ma..oximales y distales. comp c/ microcatéter de 0,01",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 675969",
+     "descripcion": "52 - stent autexp de celdas cerradas c/ trenzado mnfilr de nitinol, c/ marcadores proximales y distales ..ales entretejidos. *",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 675970",
+     "descripcion": "Stent autexp de celdas cerradas c/ trenzado mnfilr de nitinol, c/ marcadores proximales y distales ..ales entretejidos. comp c/ microcatéter de 0,017\"",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 675971",
+     "descripcion": "Stent autexp de celdas cerradas de nitin cortado a láser, de 3 a 6 mm de diam y varias longitudes, .. reenvainable en su totalidad y electrolargable.",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 675972",
+     "descripcion": "Stent autexp de nitin cortado a láser de celdas cerradas, recub de polímero y marcas rad de pt en s.. 4 mm de cali y longt de 16 a 39 mm. precar p/ tr",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 675973",
+     "descripcion": "Stent autexp de nitin cortado a láser de celdas cerradas, repos p/ tratam de aneurismas de cuello a..y diversas longt comp c/ microcatéter de luz int",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 675974",
+     "descripcion": "Stent diversor de fl autexp de celdas cerradas de filamentos trenzados de cr co y pt c/ recub de fo..ibres y longt compatibles c/ microcatéteres de lu",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 675975",
+     "descripcion": "Stent de nitin cortado a láser, celda abierta, c/ anll dist y prox cerrado, comp c/ microcáterer de.. c/ recub anti trombogénico. disponible en diam d",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 675976",
+     "descripcion": "Stent diversor de fl autexp de celdas cerradas de 48 filamentos trenzados de nitin y alma de pt c/ calibres entre 2,5 y 3,5 mm y diversas longt comp c",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 675977",
+     "descripcion": "Stent diversor de fl autexp de celdas cerradas de 48 filamentos trenzados de nitin y pt c/ calibres..5 y 6 mm y diversas longt comp c/ microcatéter de",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 675978",
+     "descripcion": "Stent diversor de fl autexp de celdas cerradas de filamentos trenzados de cr co y visible en toda s..s calibres y longt comp c/ microcatéter de luz in",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 675979",
+     "descripcion": "Stent diversor de fl autexp de celdas cerradas de dbl capa integrada de filamentos trenzados de níq..compatibles c/ microcatéteres de luz int de 0,027",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 675980",
+     "descripcion": "Stent diversor de fl autexp de celdas cerradas de dbl capa integrada de filamentos trenzados de níq... compatibles c/ microcatéteres de luz int de 0,0",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 675981",
+     "descripcion": "65 - stent diversor de fl autexp de celdas cerradas de dbl capa integrada de filamentos trenzados de níq*",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 675982",
+     "descripcion": "Stent diversor de fl autexp de celdas cerradas de 48 filamentos trenzados de nitin y alma de pt c/ ..arcadores de platino. comp c/ microcatéter de luz",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 675983",
+     "descripcion": "66 - stent diversor de fl autexp de celdas cerradas de filamentos trenzados de nitin y alma de pt*",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 675984",
+     "descripcion": "Stent diversor de fl de celdas cerradas de bj dens de trenzado de filamentos de nitin c/ tratam tér..os acampanados cerrados c/ marcadores, de diverso",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 675985",
+     "descripcion": "Stent diversor de fl autexp de celdas cerradas de 64 filamentos trenzados de nitin y alma de pt c/ ... comp c/ microcatéter de luz int de 0.021#. recu",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 675986",
+     "descripcion": "Stent diversor de fl autexp de celdas cerradas de filamentos trenzados de nitin y pt tunsteno, c/ a..ersos calibres y longt comp c/ microcatéteres de",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 675988",
+     "descripcion": "Stent diversor de fl expan por balón, de ac inox 316l y recub de membr de polímero microporoso bioc..uminal hidrófoba y abluminal hidrófila. marcas ra",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 675990",
+     "descripcion": "Stent autexp de nitin de celdas semiabiertas cortado a láser, conect triple y 4 marcadores radiopac..al. precar en st portador hidrofílico sobre guía",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 675992",
+     "descripcion": "Disp de nitin autexp tipo stent p/ anc y contención de mat de embolización intrasacular de aneurism..s y de liberación electrolítica comp c/ microcaté",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 675994",
+     "descripcion": "Disp de nitin autexp tipo stent c/ 4 o 6 pétalos distales en forma de corona y un borde en la base ..s y de liberación electrolítica comp c/ microcaté",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 675997",
+     "descripcion": "Liq embólico cohesivo y n/ adh de alta viscos 8% c/ polvos de tantalio p/ visualización bj fluoroscopia. vial de 1,5 ml. indicado p/ la embolización d",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 675999",
+     "descripcion": "Liq embólico cohesivo y n/ adh de med viscos 66,5%, c/ polvos de tantalio p/ visualización bj fluoroscopia. vial de 1,5 ml indicado p/ la embolización",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 676012",
+     "descripcion": "96 - prótesis endvasc autexp de nitinol, c/ mll ext de pet de 20 micras, p/ utilizar sobre guía de 0,014*",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 676014",
+     "descripcion": "St de prot de embolismo dist p/ angioplastia y stent carotídeo, mediante fil vasc integrado en la p..cub hidrofílico. diam del fil 5 y 7,2 mm., p/ tra",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 676015",
+     "descripcion": "St de prot de embolismo dist p/ angioplastia y stent carotídeo, mediante fil vasc integrado en la p..cular temp de 0,014\". guía en ac inox y fil de ni",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 676016",
+     "descripcion": "St de prot de embolismo dist p/ angioplastia y stent carotídeo, mediante fil vasc de nitin ind de l..de 6 fr, comp c/ guías de 0,014 y 0,018\". diam de",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 676017",
+     "descripcion": "St de prot de embolismo dist p/ angioplastia y stent carotídeo, mediante fil vasc ind de la microgu.. platinoiridio. guía de 0,014\". comp c/ introd de",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 676018",
+     "descripcion": "St de prot de embolismo dist p/ angioplastia y stent carotídeo, mediante fil vasc ind de la microgu..arcadores de pt en extremos del filtro. diam del",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    },
+    {
+     "numero": "Lote 676023",
+     "descripcion": "Cat c/ bal de oclusión temporal. bal c/ medidas de 810 mm de diam máximo por 80 mm de longitud. cat c/ una longt tot de 160 cm. comp c/ guia de 0,014\"",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2022-05-11"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 881580-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/881580-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "LOGSA ENDOMEDICAL, S.L.",
+    "STRYBKER IBERIA SL",
+    "ANGIONAUTIX, S.L.",
+    "IZASA HOSPITAL, S.L.",
+    "WORLD MEDICA S.L.",
+    "BALT SPAIN MEDICAL, S.L.",
+    "CARDIVA 2, S.L.",
+    "DGM VASCULAR, S.L.",
+    "SUMINISTROS MEDICO QUIRURGICOS, S.A.",
+    "MERCE V ELECTROMEDICINA S L",
+    "JOHNSON & JOHNSON S A",
+    "LOGSA",
+    "ABBOTT MEDICAL ESPAÑA, S.A.",
+    "MEDTRONIC IBÉRICA, S.A.",
+    "BOSTON SCIENTIFIC IBERICA S A",
+    "CARDINAL HEALTH SPAIN 511 S L",
+    "TERUMO"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 881580-2026",
+   "historial": [
+    {
+     "fecha": "2026-12-18",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-22",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en TED 881580-2026"
+    },
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en PLACSP: LOGSA ENDOMEDICAL, S.L., STRYBKER IBERIA SL, ANGIONAUTIX, S.L., IZASA HOSPITAL, S.L., WORLD MEDICA S.L., BALT SPAIN MEDICAL, S.L."
+    },
+    {
+     "fecha": "2026-12-24",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en PLACSP: LOGSA ENDOMEDICAL, S.L., STRYBKER IBERIA SL, ANGIONAUTIX, S.L., IZASA HOSPITAL, S.L., WORLD MEDICA S.L., BALT SPAIN MEDICAL, S.L."
+    }
+   ],
+   "detectado": "2026-12-18",
+   "actualizado": "2026-12-24"
+  },
+  {
+   "id": "es-placsp-21030621",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21030621",
+    "exp:es:P.A.S. 101/2026."
+   ],
+   "titulo": "Suministro, instalación y puesta en funcionamiento de Equipos de Anestesia de Gama Alta con destino a los quirófanos de Cirugía Cardiaca del Hospital Universitario La Paz",
+   "comprador": "Hospital Universitario La Paz",
+   "lugar": null,
+   "modalidad": "ADJ",
+   "fechaPublicacion": "2026-11-30",
+   "fechaCierre": "2026-12-15T17:58",
+   "montoEstimado": 90000,
+   "moneda": "EUR",
+   "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/pas-1012026-suministro-instalacion-puesta-funcionamiento-equipos-anestesia-gama",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Suministro, instalación y puesta en funcionamiento de Equipos de Anestesia de Gama Alta con destino a los quirófanos de Cirugía Cardiaca del Hospital Universitario La Paz",
+     "especialidad": "valvula_quirurgica",
+     "rubro": "cardiovascular",
+     "cpv": "33172000",
+     "valorTotalEstimado": 90000,
+     "cierre": "2026-12-15"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "GETINGE GROUP SPAIN, S.L.U."
+   ],
+   "etapa": "adjudicacion",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-24",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en PLACSP: GETINGE GROUP SPAIN, S.L.U."
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-24"
+  },
+  {
+   "id": "es-placsp-20289640",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:20289640",
+    "exp:es:CONTR 2026 0000249975"
+   ],
+   "titulo": "0000527/2026 suministro, instalación y puesta en servicio de equipamientos médicospara los centros adscritos a la central provincial de compras de cádiz perteneciente al servicio andaluz de salud, mediante procedimiento abierto y con presentación electrónica de ofertas sujeto a regulación armonizada.",
+   "comprador": "Servicio Andaluz de Salud",
+   "lugar": null,
+   "modalidad": "EV",
+   "fechaPublicacion": "2026-08-20",
+   "fechaCierre": "2026-09-10T14:00",
+   "montoEstimado": 2245400.98,
+   "moneda": "EUR",
+   "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=982588",
+   "renglonesTotal": 34,
+   "renglones": [
+    {
+     "numero": "Lote 5",
+     "descripcion": "ECOGRAFO-Ecógrafo para aplicaciones digestivas",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-09-10"
+    },
+    {
+     "numero": "Lote 9",
+     "descripcion": "equipo de anestesia-compatible con resonancia mágnetica",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-09-10"
+    },
+    {
+     "numero": "Lote 11",
+     "descripcion": "torre de laparoscopia-p/ginecologia. resolución 4k. compatible icg",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-09-10"
+    },
+    {
+     "numero": "Lote 29",
+     "descripcion": "Maniquí-simulador-Para control de calidad de tomografía computerizada.",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-09-10"
+    },
+    {
+     "numero": "Lote 32",
+     "descripcion": "ortopantomógrafo-ortopanto 3d",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-09-10"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-24",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-24"
+  },
+  {
+   "id": "es-placsp-20421103",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:20421103",
+    "exp:es:3184_HUN-OT07/2026"
+   ],
+   "titulo": "HUN-OT07/2026-Suministro de un ecógrafo para coloproctología para el Sº de Radiología del HUN",
+   "comprador": "Director Gerente de Servicio Navarro de Salud-Osasunbidea",
+   "lugar": null,
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-08-28",
+   "fechaCierre": null,
+   "montoEstimado": 105000,
+   "moneda": "EUR",
+   "url": "https://hacienda.navarra.es/sicpportal/ctaDatosAdjudicacion.aspx?cod=3184&Ticket=261223094031349636A3",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "HUN-OT07/2026-Suministro de un ecógrafo para coloproctología para el Sº de Radiología del HUN",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33112000",
+     "valorTotalEstimado": 105000,
+     "cierre": null
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "Palex Medical, S.A.U."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: Palex Medical, S.A.U.",
+   "historial": [
+    {
+     "fecha": "2026-12-24",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-24",
+   "actualizado": "2026-12-24"
+  },
+  {
+   "id": "es-placsp-20733933",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:20733933",
+    "exp:es:PcPG/2026/829398"
+   ],
+   "titulo": "AB-ASF1-26-019. Suministro de un equipo de radiología digital portátil para los diferentes servicios de él Hospital Naval",
+   "comprador": "Consellería de Sanidade- SERGAS",
+   "lugar": null,
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-10-20",
+   "fechaCierre": "2026-11-05T14:00",
+   "montoEstimado": 119790,
+   "moneda": "EUR",
+   "url": "https://www.contratosdegalicia.gal/licitacion?N=829398",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 0",
+     "descripcion": "L0 - AB-ASF1-26-019. Suministro de un equipo de radiología digital portátil para los diferentes servicios ...",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-11-05"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "SUBCONTRATACION Y SERVICIOS MADRID SL"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: SUBCONTRATACION Y SERVICIOS MADRID SL",
+   "historial": [
+    {
+     "fecha": "2026-12-24",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-24",
+   "actualizado": "2026-12-24"
+  },
+  {
+   "id": "es-placsp-20733932",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:20733932",
+    "exp:es:PcPG/2026/829399"
+   ],
+   "titulo": "AB-ASF1-26-022. Suministro de un equipo radioquirúrgico digital portátil para fluoroscopia: Conjunto soporte con arco en C móvil con detector de panel plano que permita técnicas de Radiografía y Radioscopia con destino al bloque quirúrgico de él hospital Arquitecto Marcide de él Área Sanitario de Ferrol.",
+   "comprador": "Consellería de Sanidade- SERGAS",
+   "lugar": null,
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-10-20",
+   "fechaCierre": "2026-11-05T14:00",
+   "montoEstimado": 119790,
+   "moneda": "EUR",
+   "url": "https://www.contratosdegalicia.gal/licitacion?N=829399",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 0",
+     "descripcion": "L0 - AB-ASF1-26-022. Suministro de un equipo radioquirúrgico digital portátil para fluoroscopia: Conjunto ...",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-11-05"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "ZIEHM IMAGING SPAIN SLU"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: ZIEHM IMAGING SPAIN SLU",
+   "historial": [
+    {
+     "fecha": "2026-12-24",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-24",
+   "actualizado": "2026-12-24"
+  },
+  {
+   "id": "es-placsp-12521331",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:12521331",
+    "exp:es:2023/00925"
+   ],
+   "titulo": "Suministro de Material para el Servicio de Cuidados Intensivos de Pediatría de la Organización Sanitaria Integrada Ezkerraldea Enkarterri Cruces",
+   "comprador": "OSAKIDETZA - Servicio Vasco de Salud -Director Gerente",
+   "lugar": null,
+   "modalidad": "RES",
+   "fechaPublicacion": "2023-04-11",
+   "fechaCierre": "2023-05-16T14:30",
+   "montoEstimado": 442616.28,
+   "moneda": "EUR",
+   "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/exposakisap2023000925/es_doc/index.html",
+   "renglonesTotal": 25,
+   "renglones": [
+    {
+     "numero": "Lote 675665",
+     "descripcion": "Aguja intraósea punta trócar para infusión 45º 18g ±30mm",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2023-05-16"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "NACIL MEDICA 4 GROUP S.L.",
+    "GETINGE GROUP SPAIN, S.L.",
+    "IZASA HOSPITAL SLU",
+    "VYGON SA",
+    "TELEFLEX MEDICAL, S.A.",
+    "B F MEDICA S L",
+    "FISHER AND PAYKEL HEALTHCARE SAS SUCURSA",
+    "WERFEN ESPAÑA, S.A.",
+    "COOK ESPAÑA, S.L.",
+    "BRAUN SURGICAL",
+    "MASIMO EUROPE LIMITED SUCURSAL EN E",
+    "FIRMA AMBU, S.L.",
+    "VYAIRE MEDICAL SL"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: NACIL MEDICA 4 GROUP S.L., GETINGE GROUP SPAIN, S.L., IZASA HOSPITAL SLU, VYGON SA, TELEFLEX MEDICAL, S.A., B F MEDICA S L",
+   "historial": [
+    {
+     "fecha": "2026-12-24",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-24",
+   "actualizado": "2026-12-24"
+  },
+  {
+   "id": "es-placsp-21200178",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21200178",
+    "exp:es:CONTR 2026 0000433091"
+   ],
+   "titulo": "0000935/2026 acuerdo marco con varias empresas por el que se fijan las condiciones para la contratación de material sanitario fungible de sondas de uso genérico con destino a los centros sanitarios del servicio andaluz de salud y presentación electrónica de ofertas",
+   "comprador": "Servicio Andaluz de Salud",
+   "lugar": null,
+   "modalidad": "PUB",
+   "fechaPublicacion": "2026-12-23",
+   "fechaCierre": "2027-02-01T15:00",
+   "montoEstimado": 30580169.18,
+   "moneda": "EUR",
+   "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1042934",
+   "renglonesTotal": 143,
+   "renglones": [
+    {
+     "numero": "Lote 63",
+     "descripcion": "sonda rectal p/ contraste radiológico-número de vías:[3-3];longitud:[0-75];diámetro:[45-45];capacidad del balón:100;",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2027-02-01"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-24",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-24",
+   "actualizado": "2026-12-24"
+  },
+  {
+   "id": "es-placsp-21200177",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21200177",
+    "exp:es:CONTR 2026 0000425723"
+   ],
+   "titulo": "0001059/2026 acuerdo marco con varias empresas para el suministro de material genérico de infusiónextracción intravascular y percutánea (su.pc.sani.01.05) con destino a los centros asociados a la central provincial de compras de huelva, mediante procedimiento abierto y presentación electrónica de ofertas",
+   "comprador": "Servicio Andaluz de Salud",
+   "lugar": null,
+   "modalidad": "PUB",
+   "fechaPublicacion": "2026-12-23",
+   "fechaCierre": "2027-01-22T15:00",
+   "montoEstimado": 4564109.41,
+   "moneda": "EUR",
+   "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1042658",
+   "renglonesTotal": 67,
+   "renglones": [
+    {
+     "numero": "Lote 40",
+     "descripcion": "jeringa insulina 1.0ml. escala 100 unidades - gc",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2027-01-22"
+    },
+    {
+     "numero": "Lote 41",
+     "descripcion": "jeringa insulina 0.5ml. escala 50 unidades con aguja de seguridad-longitud de la aguja:[5-10);diámetro de la aguja:[30-30];",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2027-01-22"
+    },
+    {
+     "numero": "Lote 42",
+     "descripcion": "jeringa insulina 0.3ml. escala 30 unidades con aguja de seguridad-longitud de la aguja:[5-10);diámetro de la aguja:[31-31];",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2027-01-22"
+    },
+    {
+     "numero": "Lote 43",
+     "descripcion": "aguja hipodermica para pluma insulina c/protección-longitud:[5-7);diámetro :[30-30];",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2027-01-22"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-24",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-24",
+   "actualizado": "2026-12-24"
+  },
+  {
+   "id": "es-placsp-18224710",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:18224710",
+    "exp:es:AM 2024/006 HUM lote 4 Siemens"
+   ],
+   "titulo": "Suministro respetuoso con el medio ambiente de equipos de ecografía para varias Comunidades Autónomas y Centros del INGESA, AMATI",
+   "comprador": "Hospital Universitario de Móstoles",
+   "lugar": null,
+   "modalidad": "RES",
+   "fechaPublicacion": "2025-10-20",
+   "fechaCierre": null,
+   "montoEstimado": 29000,
+   "moneda": "EUR",
+   "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-respetuoso-medio-ambiente-equipos-ecografia-varias-comunidades-39",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Suministro respetuoso con el medio ambiente de equipos de ecografía para varias Comunidades Autónomas y Centros del INGESA, AMATI",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33100000",
+     "valorTotalEstimado": 29000,
+     "cierre": null
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "Siemens Healthcare, S. L."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: Siemens Healthcare, S. L.",
+   "historial": [
+    {
+     "fecha": "2026-12-24",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-24",
+   "actualizado": "2026-12-24"
+  },
+  {
+   "id": "es-placsp-14676616",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:14676616",
+    "exp:es:P.A. 2024-0-14"
+   ],
+   "titulo": "Suministro suturas manuales",
+   "comprador": "Hospital Universitario La Paz",
+   "lugar": null,
+   "modalidad": "RES",
+   "fechaPublicacion": "2024-04-04",
+   "fechaCierre": "2024-05-06T18:00",
+   "montoEstimado": 768938.57,
+   "moneda": "EUR",
+   "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/pa-2024-0-14-suministro-suturas-manuales",
+   "renglonesTotal": 53,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "sutura sintetica absorbible trenzado recubierto n.2/0, aguja triangular 1/2 circulo 23 mm, hebra 75 cm. minimo",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 10",
+     "descripcion": "sutura poliester trenzado recubierto n.2/0, doble aguja cilindrica 1/2 circulo 26 mm, c/parche teflon 3x7 mm, hebras de 2 colores 10x75 cm",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 11",
+     "descripcion": "sutura poliester trenzado recubierto n.2/0, doble aguja c/punta trocar 1/2 circulo cilindrica 17 mm.c/ parche teflon 3x7 mm, hebra de 2 colores 8x75 cm.aprox.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 12",
+     "descripcion": "sutura sintetica absorbible trenzado recubierto n.1, aguja triangular 1/2 circulo 36 mm, hebra 90 cm.aprox.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 13",
+     "descripcion": "sutura sintetica absorbible trenzado recubierto n.2/0, aguja cilindrica 1/2 circulo 26 mm, hebra 70-75 cm.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 14",
+     "descripcion": "sutura sintetica absorbible trenzado recubierto n.3/0, aguja cilindrica 1/2 circulo 22 mm, hebra 75 cm, minimo.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 15",
+     "descripcion": "sutura polipropileno monofilamento n.4/0, doble aguja cilindrica 1/2 circulo 16 mm, hebra 90 cm.aprox.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 16",
+     "descripcion": "sutura sintetica absorbible trenzado recubierto n.2, aguja triangular 1/2 circulo 48mm., hebra 90cm.aprox.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 17",
+     "descripcion": "sutura sintetica absorbible trenzado recubierto n.3/0, aguja cilindrica 1/2 circulo 26 mm, hebra 70 cm.aprox.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 18",
+     "descripcion": "sutura sintetica absorbible trenzado recubierto n.0, aguja cilindrica 1/2 circulo 30 mm, hebra 75 cm.aprox.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 19",
+     "descripcion": "sutura sintetica absorbible trenzado recubierto n.2/0, hebra 10 x 45 cm.aprox.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 2",
+     "descripcion": "sutura poliamida no absorbible monofilamento negro n.10/0 doble aguja espatulada 3/8 circulo 6 mm, 150 micras diametro, hebra 30 cm aprox.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 20",
+     "descripcion": "sutura polipropileno monofilamento n.5/0, doble aguja antirrflejo/negra cilíndrica 3/8 circulo 13 mm, hebra 60 cm. aprox. .",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 21",
+     "descripcion": "sutura polipropileno monofilamento n.5/0, doble aguja cilindrica 1/2 circulo 16 mm, hebra 90 cm.aprox.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 22",
+     "descripcion": "sutura polipropileno monofilamento n.4/0, aguja triangular 3/8 circulo 15 mm, hebra 45 cm.aprox.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 23",
+     "descripcion": "sutura polipropileno monofilamento n.6/0, doble aguja antirrflejo/negra punta trocar compuesta 1/2-3/8 ciruculo 13mm, hebra 75 cm. aprox.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 24",
+     "descripcion": "sutura sintetica absorbible trenzado recubierto n.3/0, aguja triangular 3/8 circulo 19 mm, hebra 45 cm. minimo.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 25",
+     "descripcion": "sutura sintetica absorbible monofilamento n.5/0, polidioxanona doble aguja cilindrica 1/2 circulo 13 mm., hebra 70 cm.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 26",
+     "descripcion": "sutura sintetica absorbible monofilamento n.7/0, doble aguja punta trocar 3/8 circulo 8+8 mm.hebra 60 cm. aprox.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 27",
+     "descripcion": "sutura sintetica absorbible trenzado recubierto n.5/0, doble aguja espatulada 1/4 circulo 8 mm, hebra 45 cm aprox.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 28",
+     "descripcion": "sutura sintetica absorbible 90-120 dias monofilamento n.3/0. aguja cilindrica punta aplanada antirreflejo/negra 1/2 circulo 22 mm, hebra 70 cm.aprox.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 29",
+     "descripcion": "sutura poliamida monofilamento n.9/0, aguja cilindrica 3/8 circulo 5 mm (+/-0,5mm) hebra 13 cm. aprox.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 3",
+     "descripcion": "sutura sintetica absorbible trenzado recubierto n.2/0, aguja triangular 1/2 circulo 36 mm, hebra 70 cm.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 30",
+     "descripcion": "sutura sintetica absorbible 90-120 dias monifilamento n.4/0, aguja triangular 3/8 circulo 16 mm,hebra 45 cm. aprox.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 31",
+     "descripcion": "sutura sintetica absorbible 90-120 dias monofilamento n.3/0. aguja triangular 3/8 circulo 19 mm, hebra 45 cm. aprox.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 32",
+     "descripcion": "sutura sintetica absorbible 90-120 dias monofilamento n.6/0. aguja cilindrica antirreflejo/negra 1/2 circulo 13,5mm. aprox. hebra 70 cm.aprox.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 33",
+     "descripcion": "sutura sintetica absorbible monofilamento n.4/0, doble aguja cilindrica 16 mm, hebra 70 cm. aprox.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 34",
+     "descripcion": "sutura polipropileno monofilamento n.6/0,doble aguja cilindrica negra 3/8 circulo 13 mm, hebra 60 cm. minimo",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 35",
+     "descripcion": "sutura sintetica absorbible trenzada rapida 2/0 aguja triangular 3/8 circulo 24 mm. aprox, hebra 70 cm.aprox.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 36",
+     "descripcion": "sutura sintetica absorbible trenzada rapida n.0, aguja cilindrica punta triangular 1/2 circulo 39,9 mm.aprox.,hebra 90 cm.aprox.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 37",
+     "descripcion": "sutura polipropileno monofilamento n.3/0, doble aguja cilíndrica 1/2 circulo 26 mm., con parche ptfe de 3x7 mm., hebra 90 cm.aprox.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 38",
+     "descripcion": "sutura sintetica no absorbible monofilamento 6/0, aguja 3/8 circulo cilindrica, 9,3 mm. aprox. hebra 60 cm. aprox.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 39",
+     "descripcion": "sutura p/cirugia laparoscopica n. 2/0. de polidioxanona s/aguja,de lazo con aplicador",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 4",
+     "descripcion": "sutura polipropileno 5/0. 2 agujas de 13mm, cilindrica, 1/2 circulo, 75 cm.aprox.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 40",
+     "descripcion": "sutura sintetica absorbible rapido monofilamento n .3/0, aguja triangular punta precision 3/8 circulo 24 mm., hebra de 75 cm.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 41",
+     "descripcion": "sutura sintetica no absorbible trenzada n.5 (polietileno-poliester), aguja triangular 1/2 circulo 36,6 mm aprox. hebra 96,5 cm aprox.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 42",
+     "descripcion": "sutura barbada filbloc de pdo con bloqueo final, usp 2/0, aguja cilindrica 1/2 circulo 26 mm.,20 cm. longitud hilo",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 43",
+     "descripcion": "sutura poli 4 hidroxibutirato absorbible monofilamento n.1 aguja cilindrica 1/2 circulo hr48 hebra 150 cm loop.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 44",
+     "descripcion": "sutura barbada reabsorbible n.0 aguja triangular 1/2 circulo 36mm hebra 45cm con lengueta de fijación.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 45",
+     "descripcion": "sutura barbada reabsorbible n.3/0 aguja cilindrica 1/2 circulo 26mm. hebra 22,5 cm",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 46",
+     "descripcion": "sutura barbada no absorbible n.2/0 aguja cilindrica 1/2 circulo 26mm. hebra 15 cm.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 47",
+     "descripcion": "sutura poli 4 hidroxibutirato absorbible monofilamento n.2/0 aguja cilindrica 1/2 circulo 26mm hebra 150 cm lazo.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 48",
+     "descripcion": "sutura poli 4 hidroxibutirato absorbible monofilamento n.0 aguja cilindrica 1/2 circulo 30mm hebra 150 cm lazo.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 49",
+     "descripcion": "sutura poli 4 hidroxibutirato absorbible monofilamento n.1 aguja cilindrica anzuelo 30mm hebra 150 cm lazo.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 5",
+     "descripcion": "sutura sintética no absorbible monofilamento negro n.9/0 (nylon-poliamida), doble aguja espatulada 3/8 circulo 6 mm, 150 micras diametro, hebra 30 cm aprox.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 50",
+     "descripcion": "sutura barbada reabsorbible n.0 aguja cilindrica 1/2 circulo 40mm hebra 45cm con lengueta de fijacion.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 51",
+     "descripcion": "sutura barbada reabsorbible nº 1 aguja cilindrica 1/2 circulo 40mm,hebra 45cm con lengueta fijacion.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 52",
+     "descripcion": "sutura barbada reabsorbible n.1 aguja triangular 1/2 circulo 36mm hebra 45cm con lengueta de fijacion.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 53",
+     "descripcion": "sutura sintetica polipropieno monofilamento nº 7/0 2 agujas 3/8 circulo,9,3mm aleacion renio-tugsteno , hilo 60 cm.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 6",
+     "descripcion": "sutura sintética absorbible trenzado recubierto n.7/0, doble aguja espatulada 3/8 circulo 6,6 mm., long.aprox. 220 micras diámetro, 45 cm. long.hebra aprox.(violeta).",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 7",
+     "descripcion": "sutura polipropileno monofilamento n.3/0, doble aguja cilindrica 1/2, circulo 36mm., hilo 90cm.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 8",
+     "descripcion": "sutura polipropileno monofilamento n.4/0, doble aguja antirreflejo/negra cilindrica 1/2 circulo 26 mm,aprox. hebra 90 cm. aprox.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    },
+    {
+     "numero": "Lote 9",
+     "descripcion": "sutura polipropileno monofilamento n.3/0, doble aguja cilindrica 1/2 circulo 26 mm. hebra 90 cm",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2024-05-06"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "LABORATORIO ARAGO,S.L.",
+    "MEDTRONIC IBERICA, S.A.",
+    "B.BRAUN SURGICAL, S.A.",
+    "GARRIC MEDICA, S.L.",
+    "CAHNOS S.L.",
+    "JOHNSON Y JOHNSON, S.A.",
+    "JOHNSON Y JOHNSON, S.A",
+    "ARTHREX ESPAÑA, S.L.",
+    "ASSUT EUROPE IBERICA, S. L.",
+    "CORZA MEDICAL, S.L.",
+    "PROHOSA (PROTESIS HOSPIT.S.A.)"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: LABORATORIO ARAGO,S.L., MEDTRONIC IBERICA, S.A., B.BRAUN SURGICAL, S.A., GARRIC MEDICA, S.L., CAHNOS S.L., JOHNSON Y JOHNSON, S.A.",
+   "historial": [
+    {
+     "fecha": "2026-12-24",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-24",
+   "actualizado": "2026-12-24"
+  },
+  {
+   "id": "es-placsp-21200104",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21200104",
+    "exp:es:AM 2024/006 (AMATI) (12-2026)"
+   ],
+   "titulo": "Contrato basado en el Acuerdo Marco para la contratación del suministro, respetuoso con el medio ambiente, de equipos de ecografía para varias Comunidades Autónomas y centros del INGESA.",
+   "comprador": "Hospital General Universitario Gregorio Marañón",
+   "lugar": null,
+   "modalidad": "ADJ",
+   "fechaPublicacion": "2026-12-23",
+   "fechaCierre": null,
+   "montoEstimado": 79200,
+   "moneda": "EUR",
+   "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/contrato-basado-acuerdo-marco-contratacion-suministro-respetuoso-medio-ambiente-12",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 5",
+     "descripcion": "Lote 5, Tipo 4A, oferta Variante 2, Ecógrafo modelo HERA R20",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": null
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "ARS ELECTROMEDICINA SLU"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: ARS ELECTROMEDICINA SLU",
+   "historial": [
+    {
+     "fecha": "2026-12-24",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-24",
+   "actualizado": "2026-12-24"
+  },
+  {
+   "id": "es-placsp-21200070",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21200070",
+    "exp:es:CD/AP62/1101494356/26/CD"
+   ],
+   "titulo": "Subministrament d’un ecògraf ginecològic per l’ASSIR Cerdanyola-Ripollet",
+   "comprador": "ICS - GAPiC Àmbit Metropolitana Nord",
+   "lugar": null,
+   "modalidad": "ADJ",
+   "fechaPublicacion": "2026-12-23",
+   "fechaCierre": null,
+   "montoEstimado": 55855,
+   "moneda": "EUR",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/9a4ba091-5822-409f-bfe3-2a6bcde3a48d/300978884",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Subministrament d’un ecògraf ginecològic per l’ASSIR Cerdanyola-Ripollet",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33112200",
+     "valorTotalEstimado": 55855,
+     "cierre": null
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "GE HEALTHCARE ESPAÑA,SAU"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: GE HEALTHCARE ESPAÑA,SAU",
+   "historial": [
+    {
+     "fecha": "2026-12-24",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-24",
+   "actualizado": "2026-12-24"
+  },
+  {
+   "id": "es-placsp-21200059",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21200059",
+    "exp:es:CONTR 2026 0000416806"
+   ],
+   "titulo": "gr- am 1055/2023.suministro de tracto sucesivo y precios unitarios, de material específico de hemodinámica,radiología vascular periférica y neurorradiología con disponibilidad de uso de equipos (subgrupo 01.20 del catalogo sas). abbott",
+   "comprador": "Servicio Andaluz de Salud",
+   "lugar": null,
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-12-15",
+   "fechaCierre": null,
+   "montoEstimado": 409037.65,
+   "moneda": "EUR",
+   "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1042907",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "gr- am 1055/2023.suministro de tracto sucesivo y precios unitarios, de material específico de hemodinámica,radiología vascular periférica y neurorradiología con disponibilidad de uso de equipos (subgrupo 01.20 del catalogo sas). abbott",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33141000",
+     "valorTotalEstimado": 409037.65,
+     "cierre": null
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "ABBOTT MEDICAL ESPAÑA SA"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: ABBOTT MEDICAL ESPAÑA SA",
+   "historial": [
+    {
+     "fecha": "2026-12-24",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-24",
+   "actualizado": "2026-12-24"
+  },
+  {
+   "id": "es-placsp-21200058",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21200058",
+    "exp:es:CONTR 2026 0000416836"
+   ],
+   "titulo": "gr-am 1055/2023 cbam 8 granada - suministro de tracto sucesivo y precios unitarios, de material específico de hemodinámica, radiología vascular periférica y neurorradiología con disponibilidad de uso de equipos (subgrupo 01.20) .boston scientific iberica s.a.",
+   "comprador": "Servicio Andaluz de Salud",
+   "lugar": null,
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-12-15",
+   "fechaCierre": null,
+   "montoEstimado": 527767,
+   "moneda": "EUR",
+   "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1043034",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "gr-am 1055/2023 cbam 8 granada - suministro de tracto sucesivo y precios unitarios, de material específico de hemodinámica, radiología vascular periférica y neurorradiología con disponibilidad de uso de equipos (subgrupo 01.20) .boston scientific iberica s.a.",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33141000",
+     "valorTotalEstimado": 527767,
+     "cierre": null
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "BOSTON SCIENTIFIC IBERICA SA"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: BOSTON SCIENTIFIC IBERICA SA",
+   "historial": [
+    {
+     "fecha": "2026-12-24",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-24",
+   "actualizado": "2026-12-24"
+  },
+  {
+   "id": "es-placsp-21200057",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21200057",
+    "exp:es:CONTR 2026 0000416903"
+   ],
+   "titulo": "gr- am1055/2023 cbam 8 granada .suministro de tracto sucesivo y precios unitarios, de material específico de hemodinámica, radiología vascular periférica y neurorradiología con disponibilidad de uso de equipos (subgrupo 01.20). grifols movaco s.a.",
+   "comprador": "Servicio Andaluz de Salud",
+   "lugar": null,
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-12-15",
+   "fechaCierre": null,
+   "montoEstimado": 487414.55,
+   "moneda": "EUR",
+   "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1043115",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "gr- am1055/2023 cbam 8 granada .suministro de tracto sucesivo y precios unitarios, de material específico de hemodinámica, radiología vascular periférica y neurorradiología con disponibilidad de uso de equipos (subgrupo 01.20). grifols movaco s.a.",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33141000",
+     "valorTotalEstimado": 487414.55,
+     "cierre": null
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "GRIFOLS MOVACO, S.A."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: GRIFOLS MOVACO, S.A.",
+   "historial": [
+    {
+     "fecha": "2026-12-24",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-24",
+   "actualizado": "2026-12-24"
+  },
+  {
+   "id": "es-placsp-21200054",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21200054",
+    "exp:es:CONTR 2026 0000416898"
+   ],
+   "titulo": "gr-0001055/2023cbam 8 granada - amc 4004/2023 - nº siglo 1055/2023 suministro de tracto sucesivo y precios unitarios, de material específico de hemodinámica, radiología vascular periférica y neurorradiología con disponibilidad de uso de equipos - medtronic",
+   "comprador": "Servicio Andaluz de Salud",
+   "lugar": null,
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-12-15",
+   "fechaCierre": null,
+   "montoEstimado": 709976.74,
+   "moneda": "EUR",
+   "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1043078",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "gr-0001055/2023cbam 8 granada - amc 4004/2023 - nº siglo 1055/2023 suministro de tracto sucesivo y precios unitarios, de material específico de hemodinámica, radiología vascular periférica y neurorradiología con disponibilidad de uso de equipos - medtronic",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33141000",
+     "valorTotalEstimado": 709976.74,
+     "cierre": null
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "MEDTRONIC IBERICA SA"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: MEDTRONIC IBERICA SA",
+   "historial": [
+    {
+     "fecha": "2026-12-24",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-24",
+   "actualizado": "2026-12-24"
+  },
+  {
+   "id": "es-placsp-21200052",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21200052",
+    "exp:es:CONTR 2026 0000418366"
+   ],
+   "titulo": "gr-0001055/2023cbam 8 granada - amc 4004/2023 - nº siglo 1055/2023 suministro de tracto sucesivo y precios unitarios, de material específico de hemodinámica, radiología vascular periférica y neurorradiología con disponibilidad de uso de equipos (subgrupo 01.20) mercé",
+   "comprador": "Servicio Andaluz de Salud",
+   "lugar": null,
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-12-15",
+   "fechaCierre": null,
+   "montoEstimado": 239788,
+   "moneda": "EUR",
+   "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1043077",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "gr-0001055/2023cbam 8 granada - amc 4004/2023 - nº siglo 1055/2023 suministro de tracto sucesivo y precios unitarios, de material específico de hemodinámica, radiología vascular periférica y neurorradiología con disponibilidad de uso de equipos (subgrupo 01.20) mercé",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33141000",
+     "valorTotalEstimado": 239788,
+     "cierre": null
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "MERCE V. ELECTROMEDICINA SL"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: MERCE V. ELECTROMEDICINA SL",
+   "historial": [
+    {
+     "fecha": "2026-12-24",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-24",
+   "actualizado": "2026-12-24"
+  },
+  {
+   "id": "es-placsp-21200051",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21200051",
+    "exp:es:CONTR 2026 0000419156"
+   ],
+   "titulo": "gr- 0001055/2023cbam 8 granada - amc 4004/2023 - nº siglo 1055/2023 suministro de tracto sucesivo y precios unitarios, de material específico de hemodinámica, radiología vascular periférica y neurorradiología con disponibilidad de uso de equipos (subgrupo 01.20) terumo",
+   "comprador": "Servicio Andaluz de Salud",
+   "lugar": null,
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-12-09",
+   "fechaCierre": null,
+   "montoEstimado": 248177.42,
+   "moneda": "EUR",
+   "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1042850",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "gr- 0001055/2023cbam 8 granada - amc 4004/2023 - nº siglo 1055/2023 suministro de tracto sucesivo y precios unitarios, de material específico de hemodinámica, radiología vascular periférica y neurorradiología con disponibilidad de uso de equipos (subgrupo 01.20) terumo",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33141000",
+     "valorTotalEstimado": 248177.42,
+     "cierre": null
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "TERUMO EUROPE ESPAÑA, SL"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: TERUMO EUROPE ESPAÑA, SL",
+   "historial": [
+    {
+     "fecha": "2026-12-24",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-24",
+   "actualizado": "2026-12-24"
+  },
+  {
+   "id": "es-placsp-21200025",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21200025",
+    "exp:es:CONTR 2026 419172"
+   ],
+   "titulo": "gr- 0001055/2023cbam 8 granada - amc 4004/2023 - nº siglo 1055/2023 suministro de tracto sucesivo y precios unitarios, de material específico de hemodinámica, radiología vascular periférica y neurorradiología con disponibilidad de uso de equipos. world medical",
+   "comprador": "Servicio Andaluz de Salud",
+   "lugar": null,
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-12-15",
+   "fechaCierre": null,
+   "montoEstimado": 256854.96,
+   "moneda": "EUR",
+   "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1043234",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "gr- 0001055/2023cbam 8 granada - amc 4004/2023 - nº siglo 1055/2023 suministro de tracto sucesivo y precios unitarios, de material específico de hemodinámica, radiología vascular periférica y neurorradiología con disponibilidad de uso de equipos. world medical",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33141000",
+     "valorTotalEstimado": 256854.96,
+     "cierre": null
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "WORLD MEDICA SL"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: WORLD MEDICA SL",
+   "historial": [
+    {
+     "fecha": "2026-12-24",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-24",
+   "actualizado": "2026-12-24"
+  },
+  {
+   "id": "es-placsp-19968851",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:19968851",
+    "exp:es:PA SUM 8-2026 HUIC"
+   ],
+   "titulo": "Suministro, instalación y puesta en funcionamiento de una Torre de Cirugía Laparoscópica con resolución 4K 2D/3D compatible con imagen de fluorescencia por infrarrojo de espectro cercano (NIR), para los servicios de Ginecología y Urología del Hospital Universitario Infanta Cristina",
+   "comprador": "Hospital Universitario Infanta Cristina",
+   "lugar": null,
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-07-01",
+   "fechaCierre": "2026-07-18T23:59",
+   "montoEstimado": 126000,
+   "moneda": "EUR",
+   "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-instalacion-puesta-funcionamiento-torre-cirugia-laparoscopica-adjudicar",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Suministro, instalación y puesta en funcionamiento de una Torre de Cirugía Laparoscópica con resolución 4K 2D/3D compatible con imagen de fluorescencia por infrarrojo de espectro cercano (NIR), para los servicios de Ginecología y Urología del Hospital Universitario Infanta Cristina",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33100000",
+     "valorTotalEstimado": 126000,
+     "cierre": "2026-07-18"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "PRIM, S.A."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: PRIM, S.A.",
+   "historial": [
+    {
+     "fecha": "2026-12-24",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-24",
+   "actualizado": "2026-12-24"
+  },
+  {
    "id": "es-ted-3c6a0333-1f21-4613-a6e1-aa5dbcc74ed2",
    "pais": "es",
    "fuentes": [
@@ -1292,57 +4406,6 @@
    "actualizado": "2026-12-23"
   },
   {
-   "id": "es-ted-201f56c0-2797-49ff-ba92-83dfd5a48132",
-   "pais": "es",
-   "fuentes": [
-    "TED"
-   ],
-   "claves": [
-    "ted:896389-2026",
-    "tedproc:201f56c0-2797-49ff-ba92-83dfd5a48132",
-    "exp:es:2026/01742"
-   ],
-   "titulo": "Suministro equipamiento alta tecnología para el edificio Protonterapia_Euskadi",
-   "comprador": "OSAKIDETZA - Servicio Vasco de Salud - Organización Central",
-   "lugar": "Vitoria-Gasteiz",
-   "modalidad": "cn-standard",
-   "fechaPublicacion": "2026-12-23",
-   "fechaCierre": "2027-01-21",
-   "montoEstimado": null,
-   "moneda": "EUR",
-   "url": "https://ted.europa.eu/es/notice/-/detail/896389-2026",
-   "renglonesTotal": 2,
-   "renglones": [
-    {
-     "numero": "Lote 2",
-     "descripcion": "2 - Resonancia Magnética para el edificio Protonterapia Euskadi",
-     "especialidad": "imagenes",
-     "rubro": "imagenes",
-     "cpv": "33100000",
-     "valorTotalEstimado": null,
-     "cierre": "2027-01-21"
-    }
-   ],
-   "anexos": [
-    {
-     "titulo": "Aviso TED 896389-2026 (PDF)",
-     "tipo": "aviso",
-     "url": "https://ted.europa.eu/es/notice/896389-2026/pdf"
-    }
-   ],
-   "ganadores": [],
-   "etapa": "nueva",
-   "historial": [
-    {
-     "fecha": "2026-12-23",
-     "etapa": "nueva",
-     "detalle": "Detectado"
-    }
-   ],
-   "detectado": "2026-12-23",
-   "actualizado": "2026-12-23"
-  },
-  {
    "id": "es-ted-52c1b64a-fd82-4794-8943-3ae4627daf62",
    "pais": "es",
    "fuentes": [
@@ -1715,143 +4778,6 @@
      "fecha": "2026-12-23",
      "etapa": "adjudicacion",
      "detalle": "Detectado"
-    }
-   ],
-   "detectado": "2026-12-23",
-   "actualizado": "2026-12-23"
-  },
-  {
-   "id": "es-ted-fce6f10e-882e-419f-b837-cb62e9fe79ca",
-   "pais": "es",
-   "fuentes": [
-    "TED"
-   ],
-   "claves": [
-    "ted:894836-2026",
-    "tedproc:fce6f10e-882e-419f-b837-cb62e9fe79ca",
-    "exp:es:2026/01147"
-   ],
-   "titulo": "Suministro de equipamiento médico para varios servicios del Hospital Universitario Araba Txagorritxu",
-   "comprador": "OSAKIDETZA - Servicio Vasco de Salud - Organización Central",
-   "lugar": "Vitoria-Gasteiz",
-   "modalidad": "can-standard",
-   "fechaPublicacion": "2026-12-23",
-   "fechaCierre": null,
-   "montoEstimado": null,
-   "moneda": "EUR",
-   "url": "https://ted.europa.eu/es/notice/-/detail/894836-2026",
-   "renglonesTotal": 11,
-   "renglones": [
-    {
-     "numero": "Lote 1",
-     "descripcion": "1 - Ecógrafos alta gama uso general ambulatorio Radiología",
-     "especialidad": "imagenes",
-     "rubro": "imagenes",
-     "cpv": "33100000",
-     "valorTotalEstimado": null,
-     "cierre": null
-    },
-    {
-     "numero": "Lote 2",
-     "descripcion": "2 - Ecógrafos alta gama traslados Radiología Pediatría y Urgencias",
-     "especialidad": "imagenes",
-     "rubro": "imagenes",
-     "cpv": "33100000",
-     "valorTotalEstimado": null,
-     "cierre": null
-    },
-    {
-     "numero": "Lote 3",
-     "descripcion": "3 - Ecógrafos alta gama MSK Radiología",
-     "especialidad": "imagenes",
-     "rubro": "imagenes",
-     "cpv": "33100000",
-     "valorTotalEstimado": null,
-     "cierre": null
-    },
-    {
-     "numero": "Lote 4",
-     "descripcion": "4 - Ecógrafos portátiles Radiología",
-     "especialidad": "imagenes",
-     "rubro": "imagenes",
-     "cpv": "33100000",
-     "valorTotalEstimado": null,
-     "cierre": null
-    },
-    {
-     "numero": "Lote 5",
-     "descripcion": "5 - Estaciones de trabajo TAC/Resonancia y Mamografía",
-     "especialidad": "imagenes",
-     "rubro": "imagenes",
-     "cpv": "33100000",
-     "valorTotalEstimado": null,
-     "cierre": null
-    },
-    {
-     "numero": "Lote 7",
-     "descripcion": "7 - Ecógrafos inalámbricos Rehabilitación",
-     "especialidad": "imagenes",
-     "rubro": "imagenes",
-     "cpv": "33100000",
-     "valorTotalEstimado": null,
-     "cierre": null
-    },
-    {
-     "numero": "Lote 9",
-     "descripcion": "9 - Ecógrafos Diálisis",
-     "especialidad": "imagenes",
-     "rubro": "imagenes",
-     "cpv": "33100000",
-     "valorTotalEstimado": null,
-     "cierre": null
-    },
-    {
-     "numero": "Lote 10",
-     "descripcion": "10 - Ecógrafos portátiles Diálisis",
-     "especialidad": "imagenes",
-     "rubro": "imagenes",
-     "cpv": "33100000",
-     "valorTotalEstimado": null,
-     "cierre": null
-    },
-    {
-     "numero": "Lote 11",
-     "descripcion": "11 - Ecógrafos inalámbricos Diálisis",
-     "especialidad": "imagenes",
-     "rubro": "imagenes",
-     "cpv": "33100000",
-     "valorTotalEstimado": null,
-     "cierre": null
-    }
-   ],
-   "anexos": [
-    {
-     "titulo": "Aviso TED 894836-2026 (PDF)",
-     "tipo": "aviso",
-     "url": "https://ted.europa.eu/es/notice/894836-2026/pdf"
-    }
-   ],
-   "ganadores": [
-    "MARTIMEDIC SUMINISTROS MEDICO QUIRURGICOS SL",
-    "FUJIFILM SONOSITE IBÉRICA, S.L.",
-    "AGFA HEALTHCARE SPAIN, S.A.U.",
-    "ESTABLECIMIENTOS SUMISAN, S.A.",
-    "MATCLINIC S L",
-    "GENERAL ELECTRIC HEALTHCARE ESPAÑA, S.A.",
-    "CANON MEDICAL SYSTEMS, S.A."
-   ],
-   "etapa": "adjudicacion",
-   "detalleCambio": "Adjudicación publicada en TED 894836-2026: MARTIMEDIC SUMINISTROS MEDICO QUIRURGICOS SL, MARTIMEDIC SUMINISTROS MEDICO QUIRURGICOS SL, MARTIMEDIC SUMINISTROS MEDICO QUIRURGICOS SL, MARTIMEDIC SUMINISTROS MEDICO QUIRURGICOS SL, MARTIMEDIC SUMINISTROS MEDICO QUIRURGICOS SL, MARTIMEDIC SUMINISTROS MEDICO QUIRURGICOS SL",
-   "historial": [
-    {
-     "fecha": "2026-12-23",
-     "etapa": "adjudicacion",
-     "detalle": "Detectado"
-    },
-    {
-     "fecha": "2026-12-23",
-     "etapa": "adjudicacion",
-     "detalle": "Adjudicación publicada en TED 894836-2026: MARTIMEDIC SUMINISTROS MEDICO QUIRURGICOS SL, MARTIMEDIC SUMINISTROS MEDICO QUIRURGICOS SL, MARTIMEDIC SUMINISTROS MEDICO QUIRURGICOS SL, MARTIMEDIC SUMINISTROS MEDICO QUIRURGICOS SL, MARTIMEDIC SUMINISTROS MEDICO QUIRURGICOS SL, MARTIMEDIC SUMINISTROS MEDICO QUIRURGICOS SL"
     }
    ],
    "detectado": "2026-12-23",
@@ -3596,952 +6522,6 @@
     }
    ],
    "detectado": "2026-12-23",
-   "actualizado": "2026-12-23"
-  },
-  {
-   "id": "es-ted-9e4216cd-d920-4733-9491-8f5d5f28eb0e",
-   "pais": "es",
-   "fuentes": [
-    "TED",
-    "PLACSP"
-   ],
-   "claves": [
-    "ted:881580-2026",
-    "tedproc:9e4216cd-d920-4733-9491-8f5d5f28eb0e",
-    "exp:es:2021/02389",
-    "placsp:9682559"
-   ],
-   "titulo": "Suministro de material de neurorradiología para las Organizacione de Servicios de Osakidetza",
-   "comprador": "OSAKIDETZA - Servicio Vasco de Salud -Director General",
-   "lugar": "Vitoria-Gasteiz",
-   "modalidad": "RES",
-   "fechaPublicacion": "2026-12-18",
-   "fechaCierre": "2022-05-11T12:15",
-   "montoEstimado": 12059982,
-   "moneda": "EUR",
-   "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/exposakisap2021002389/es_doc/index.html",
-   "renglonesTotal": 119,
-   "renglones": [
-    {
-     "numero": "Lote 18",
-     "descripcion": "18 - DISP DE TROMBECTOMÍA MECÁNICA, ESTRUCTURA SUPERPUESTA, C/ MARCAS RAD DE TANTALIO Y PT P/ SU VISUALI..IAM Y 1050 MM DE LONGITUD), COMP C/ MICROCAT",
-     "especialidad": "hemodinamia",
-     "cpv": "33141240",
-     "valorTotalEstimado": null,
-     "cierre": null,
-     "rubro": "cardiovascular"
-    },
-    {
-     "numero": "Lote 22",
-     "descripcion": "23 - DISP DE TROMBECTOMÍA MECÁNICA AUTEXP C/ ALTA FUERZA RAD POR SU DISEÑO Y CONFIGURACIÓN ESPECIFICA: A..ISPOSITIVO. COMP C/ MICROCATÉTER DE 0,021\",",
-     "especialidad": "hemodinamia",
-     "cpv": "33141240",
-     "valorTotalEstimado": null,
-     "cierre": null,
-     "rubro": "cardiovascular"
-    },
-    {
-     "numero": "Lote 23",
-     "descripcion": "24 - DISP DE TROMBECTOMÍA MECÁNICA AUTEXP C/ ALTA FUERZA RAD POR SU DISEÑO Y CONFIGURACIÓN ESPECIFICA: C..DE DBL ALAMBRE. RADIOPACO. COMP C/ MICROCATÉ",
-     "especialidad": "hemodinamia",
-     "cpv": "33141240",
-     "valorTotalEstimado": null,
-     "cierre": null,
-     "rubro": "cardiovascular"
-    },
-    {
-     "numero": "Lote 41",
-     "descripcion": "44 - CATB MALL DE DBL LUMEN DE 85 Y 95 CM DE LONGITUD. BAL ATRAUMÁTICO DE 10X10, 0,6 ML. CATB 8F C/ LUZ .. CATÉTERES DE ASPIRACIÓN. C/ CAT C/ PNT BERE",
-     "especialidad": "balon",
-     "rubro": "cardiovascular",
-     "cpv": "33141210",
-     "valorTotalEstimado": null,
-     "cierre": null
-    },
-    {
-     "numero": "Lote 42",
-     "descripcion": "45 - CATB MALL DE DBL LUMEN DE 80 Y 95 CM DE LONGITUD. BAL ATRAUMÁTICO DE 10X10, 0,6 ML. CATB 8F C/ LUZ ..E STENT CAROTÍDEO DE 7X40 EN EL TRATAM DEL I",
-     "especialidad": "balon",
-     "rubro": "cardiovascular",
-     "cpv": "33141210",
-     "valorTotalEstimado": null,
-     "cierre": null
-    },
-    {
-     "numero": "Lote 43",
-     "descripcion": "46 - CATB DIST P/ LA OCLUSIÓN Y ASPIRACIÓN PROX EN EL TRATAM DEL ICTUS CEREBRAL. C/ MARCADORES RADIOPACOS EN EL BAL DIST Y PROXIMAL. MALLADO. CONFIGUR",
-     "especialidad": "balon",
-     "rubro": "cardiovascular",
-     "cpv": "33141210",
-     "valorTotalEstimado": null,
-     "cierre": null
-    },
-    {
-     "numero": "Lote 44",
-     "descripcion": "47 - MICROCATÉTER EXTRALARGO (150 CM DE LONGITUD). C/ DIAM ENTRE 0,017\" Y 0,027\". PNT DIST REDONDEADA, R.. P/ PERMITIR UNA ADECUADA NAVEGACIÓN DE LOS",
-     "especialidad": "hemodinamia",
-     "cpv": "33141200",
-     "valorTotalEstimado": null,
-     "cierre": null,
-     "rubro": "cardiovascular"
-    },
-    {
-     "numero": "Lote 45",
-     "descripcion": "49 - STENT AUTEXP DE CELDAS CERRADAS DE 16 FILAMENTOS TRENZADOS DE NITINOL, C/ MARCADORES RADIOPACOS DE .. LONGT ENTRE 12 Y 75 MM. COMP C/ MICROCATÉTE",
-     "especialidad": "stent",
-     "cpv": "33184100",
-     "valorTotalEstimado": null,
-     "cierre": null,
-     "rubro": "cardiovascular"
-    },
-    {
-     "numero": "Lote 46",
-     "descripcion": "50 - STENT AUTEXP DE CELDAS CERRADAS DE 16 FILAMENTOS TRENZADOS DE NITINOL, C/ MARCADORES RADIOPACOS DE ..2 Y 3 MM. LONGT ENTRE 12 Y 35 MM. COMP C/ MI",
-     "especialidad": "stent",
-     "cpv": "33184100",
-     "valorTotalEstimado": null,
-     "cierre": null,
-     "rubro": "cardiovascular"
-    },
-    {
-     "numero": "Lote 47",
-     "descripcion": "51 - STENT AUTEXP DE CELDAS CERRADAS C/ TRENZADO MNFILR DE NITIN Y PLATINO, C/ EXTREMOS ACAMPANADOS Y MA..OXIMALES Y DISTALES. COMP C/ MICROCATÉTER DE",
-     "especialidad": "stent",
-     "cpv": "33184100",
-     "valorTotalEstimado": null,
-     "cierre": null,
-     "rubro": "cardiovascular"
-    },
-    {
-     "numero": "Lote 48",
-     "descripcion": "52 - 52 - STENT AUTEXP DE CELDAS CERRADAS C/ TRENZADO MNFILR DE NITINOL, C/ MARCADORES PROXIMALES Y DISTALES ..ALES ENTRETEJIDOS. *",
-     "especialidad": "stent",
-     "cpv": "33184100",
-     "valorTotalEstimado": null,
-     "cierre": null,
-     "rubro": "cardiovascular"
-    },
-    {
-     "numero": "Lote 49",
-     "descripcion": "53 - STENT AUTEXP DE CELDAS CERRADAS C/ TRENZADO MNFILR DE NITINOL, C/ MARCADORES PROXIMALES Y DISTALES ..ALES ENTRETEJIDOS. COMP C/ MICROCATÉTER DE 0",
-     "especialidad": "stent",
-     "cpv": "33184100",
-     "valorTotalEstimado": null,
-     "cierre": null,
-     "rubro": "cardiovascular"
-    },
-    {
-     "numero": "Lote 50",
-     "descripcion": "54 - STENT AUTEXP DE CELDAS CERRADAS DE NITIN CORTADO A LÁSER, DE 3 A 6 MM DE DIAM Y VARIAS LONGITUDES, .. REENVAINABLE EN SU TOTALIDAD Y ELECTROLARGA",
-     "especialidad": "stent",
-     "cpv": "33184100",
-     "valorTotalEstimado": null,
-     "cierre": null,
-     "rubro": "cardiovascular"
-    },
-    {
-     "numero": "Lote 51",
-     "descripcion": "55 - STENT AUTEXP DE NITIN CORTADO A LÁSER DE CELDAS HIBRIDAS SEMIABIERTAS UNIDAS POR CUATRO CONECTORES..RES Y LONGITUDES, PRECAR EN GUÍA PORTADORA P/",
-     "especialidad": "stent",
-     "cpv": "33184100",
-     "valorTotalEstimado": null,
-     "cierre": null,
-     "rubro": "cardiovascular"
-    },
-    {
-     "numero": "Lote 52",
-     "descripcion": "56 - STENT AUTEXP DE NITIN CORTADO A LÁSER DE CELDAS CERRADAS, RECUB DE POLÍMERO Y MARCAS RAD DE PT EN S.. 4 MM DE CALI Y LONGT DE 16 A 39 MM. PRECAR",
-     "especialidad": "stent",
-     "cpv": "33184100",
-     "valorTotalEstimado": null,
-     "cierre": null,
-     "rubro": "cardiovascular"
-    },
-    {
-     "numero": "Lote 53",
-     "descripcion": "57 - STENT AUTEXP DE NITIN CORTADO A LÁSER DE CELDAS CERRADAS, REPOS P/ TRATAM DE ANEURISMAS DE CUELLO A..Y DIVERSAS LONGT COMP C/ MICROCATÉTER DE LUZ",
-     "especialidad": "stent",
-     "cpv": "33184100",
-     "valorTotalEstimado": null,
-     "cierre": null,
-     "rubro": "cardiovascular"
-    },
-    {
-     "numero": "Lote 54",
-     "descripcion": "58 - STENT DE NITIN CORTADO A LÁSER, CELDA ABIERTA, C/ ANLL DIST Y PROX CERRADO, COMP C/ MICROCÁTERER DE.. C/ RECUB ANTI TROMBOGÉNICO. DISPONIBLE EN D",
-     "especialidad": "stent",
-     "cpv": "33184100",
-     "valorTotalEstimado": null,
-     "cierre": null,
-     "rubro": "cardiovascular"
-    },
-    {
-     "numero": "Lote 55",
-     "descripcion": "59 - STENT DIVERSOR DE FL AUTEXP DE CELDAS CERRADAS DE 48 FILAMENTOS TRENZADOS DE NITIN Y ALMA DE PT C/ CALIBRES ENTRE 2,5 Y 3,5 MM Y DIVERSAS LONGT C",
-     "especialidad": "stent",
-     "cpv": "33184100",
-     "valorTotalEstimado": null,
-     "cierre": null,
-     "rubro": "cardiovascular"
-    },
-    {
-     "numero": "Lote 56",
-     "descripcion": "60 - STENT DIVERSOR DE FL AUTEXP DE CELDAS CERRADAS DE 48 FILAMENTOS TRENZADOS DE NITIN Y PT C/ CALIBRES..5 Y 6 MM Y DIVERSAS LONGT COMP C/ MICROCATÉT",
-     "especialidad": "stent",
-     "cpv": "33184100",
-     "valorTotalEstimado": null,
-     "cierre": null,
-     "rubro": "cardiovascular"
-    },
-    {
-     "numero": "Lote 57",
-     "descripcion": "61 - STENT DIVERSOR DE FL AUTEXP DE CELDAS CERRADAS DE FILAMENTOS TRENZADOS DE CR CO Y PT C/ RECUB DE FO..IBRES Y LONGT COMPATIBLES C/ MICROCATÉTERES",
-     "especialidad": "stent",
-     "cpv": "33184100",
-     "valorTotalEstimado": null,
-     "cierre": null,
-     "rubro": "cardiovascular"
-    },
-    {
-     "numero": "Lote 58",
-     "descripcion": "62 - STENT DIVERSOR DE FL AUTEXP DE CELDAS CERRADAS DE FILAMENTOS TRENZADOS DE CR CO Y VISIBLE EN TODA S..S CALIBRES Y LONGT COMP C/ MICROCATÉTER DE L",
-     "especialidad": "stent",
-     "cpv": "33184100",
-     "valorTotalEstimado": null,
-     "cierre": null,
-     "rubro": "cardiovascular"
-    },
-    {
-     "numero": "Lote 59",
-     "descripcion": "63 - STENT DIVERSOR DE FL AUTEXP DE CELDAS CERRADAS DE DBL CAPA INTEGRADA DE FILAMENTOS TRENZADOS DE NÍQ..COMPATIBLES C/ MICROCATÉTERES DE LUZ INT DE",
-     "especialidad": "stent",
-     "cpv": "33184100",
-     "valorTotalEstimado": null,
-     "cierre": null,
-     "rubro": "cardiovascular"
-    },
-    {
-     "numero": "Lote 60",
-     "descripcion": "64 - STENT DIVERSOR DE FL AUTEXP DE CELDAS CERRADAS DE DBL CAPA INTEGRADA DE FILAMENTOS TRENZADOS DE NÍQ... COMPATIBLES C/ MICROCATÉTERES DE LUZ INT D",
-     "especialidad": "stent",
-     "cpv": "33184100",
-     "valorTotalEstimado": null,
-     "cierre": null,
-     "rubro": "cardiovascular"
-    },
-    {
-     "numero": "Lote 61",
-     "descripcion": "66 - 66 - STENT DIVERSOR DE FL AUTEXP DE CELDAS CERRADAS DE FILAMENTOS TRENZADOS DE NITIN Y ALMA DE PT*",
-     "especialidad": "stent",
-     "cpv": "33184100",
-     "valorTotalEstimado": null,
-     "cierre": null,
-     "rubro": "cardiovascular"
-    },
-    {
-     "numero": "Lote 62",
-     "descripcion": "67 - STENT DIVERSOR DE FL DE CELDAS CERRADAS DE BJ DENS DE TRENZADO DE FILAMENTOS DE NITIN C/ TRATAM TÉR..OS ACAMPANADOS CERRADOS C/ MARCADORES, DE DI",
-     "especialidad": "stent",
-     "cpv": "33184100",
-     "valorTotalEstimado": null,
-     "cierre": null,
-     "rubro": "cardiovascular"
-    },
-    {
-     "numero": "Lote 63",
-     "descripcion": "68 - STENT DIVERSOR DE FL AUTEXP DE CELDAS CERRADAS DE 64 FILAMENTOS TRENZADOS DE NITIN Y ALMA DE PT C/ ... COMP C/ MICROCATÉTER DE LUZ INT DE 0.021#.",
-     "especialidad": "stent",
-     "cpv": "33184100",
-     "valorTotalEstimado": null,
-     "cierre": null,
-     "rubro": "cardiovascular"
-    },
-    {
-     "numero": "Lote 64",
-     "descripcion": "69 - STENT DIVERSOR DE FL AUTEXP DE CELDAS CERRADAS DE 48 FILAMENTOS TRENZADOS DE NITIN Y ALMA DE PT C/ ..ARCADORES DE PLATINO. COMP C/ MICROCATÉTER D",
-     "especialidad": "stent",
-     "cpv": "33184100",
-     "valorTotalEstimado": null,
-     "cierre": null,
-     "rubro": "cardiovascular"
-    },
-    {
-     "numero": "Lote 65",
-     "descripcion": "71 - STENT DIVERSOR DE FL EXPAN POR BALÓN, DE AC INOX 316L Y RECUB DE MEMBR DE POLÍMERO MICROPOROSO BIOC..UMINAL HIDRÓFOBA Y ABLUMINAL HIDRÓFILA. MARC",
-     "especialidad": "stent",
-     "cpv": "33184100",
-     "valorTotalEstimado": null,
-     "cierre": null,
-     "rubro": "cardiovascular"
-    },
-    {
-     "numero": "Lote 67",
-     "descripcion": "73 - STENT AUTEXP DE NITIN DE CELDAS SEMIABIERTAS CORTADO A LÁSER, CONECT TRIPLE Y 4 MARCADORES RADIOPAC..AL. PRECAR EN ST PORTADOR HIDROFÍLICO SOBRE",
-     "especialidad": "stent",
-     "cpv": "33184100",
-     "valorTotalEstimado": null,
-     "cierre": null,
-     "rubro": "cardiovascular"
-    },
-    {
-     "numero": "Lote 70",
-     "descripcion": "77 - DISP DE NITIN AUTEXP TIPO STENT C/ 4 O 6 PÉTALOS DISTALES EN FORMA DE CORONA Y UN BORDE EN LA BASE ..S Y DE LIBERACIÓN ELECTROLÍTICA COMP C/ MICR",
-     "especialidad": "stent",
-     "cpv": "33184100",
-     "valorTotalEstimado": null,
-     "cierre": null,
-     "rubro": "cardiovascular"
-    },
-    {
-     "numero": "Lote 75",
-     "descripcion": "82 - LIQ EMBÓLICO COHESIVO Y N/ ADH DE MED VISCOS 66,5%, C/ POLVOS DE TANTALIO P/ VISUALIZACIÓN BJ FLUOROSCOPIA. VIAL DE 1,5 ML INDICADO P/ LA EMBOLIZ",
-     "especialidad": "imagenes",
-     "rubro": "imagenes",
-     "cpv": "33184100",
-     "valorTotalEstimado": null,
-     "cierre": null
-    },
-    {
-     "numero": "Lote 77",
-     "descripcion": "84 - LIQ EMBÓLICO COHESIVO Y N/ ADH DE ALTA VISCOS 8% C/ POLVOS DE TANTALIO P/ VISUALIZACIÓN BJ FLUOROSCOPIA. VIAL DE 1,5 ML. INDICADO P/ LA EMBOLIZAC",
-     "especialidad": "imagenes",
-     "rubro": "imagenes",
-     "cpv": "33184100",
-     "valorTotalEstimado": null,
-     "cierre": null
-    },
-    {
-     "numero": "Lote 88",
-     "descripcion": "96 - 96 - PRÓTESIS ENDVASC AUTEXP DE NITINOL, C/ MLL EXT DE PET DE 20 MICRAS, P/ UTILIZAR SOBRE GUÍA DE 0,014*",
-     "especialidad": "hemodinamia",
-     "cpv": "33184100",
-     "valorTotalEstimado": null,
-     "cierre": null,
-     "rubro": "cardiovascular"
-    },
-    {
-     "numero": "Lote 89",
-     "descripcion": "97 - ST DE PROT DE EMBOLISMO DIST P/ ANGIOPLASTIA Y STENT CAROTÍDEO, MEDIANTE FIL VASC INTEGRADO EN LA P..CUB HIDROFÍLICO. DIAM DEL FIL 5 Y 7,2 MM., P",
-     "especialidad": "stent",
-     "cpv": "33141200",
-     "valorTotalEstimado": null,
-     "cierre": null,
-     "rubro": "cardiovascular"
-    },
-    {
-     "numero": "Lote 90",
-     "descripcion": "98 - ST DE PROT DE EMBOLISMO DIST P/ ANGIOPLASTIA Y STENT CAROTÍDEO, MEDIANTE FIL VASC INTEGRADO EN LA P..CULAR TEMP DE 0,014\". GUÍA EN AC INOX Y FIL",
-     "especialidad": "stent",
-     "cpv": "33141200",
-     "valorTotalEstimado": null,
-     "cierre": null,
-     "rubro": "cardiovascular"
-    },
-    {
-     "numero": "Lote 91",
-     "descripcion": "99 - ST DE PROT DE EMBOLISMO DIST P/ ANGIOPLASTIA Y STENT CAROTÍDEO, MEDIANTE FIL VASC DE NITIN IND DE L..DE 6 FR, COMP C/ GUÍAS DE 0,014 Y 0,018\". DI",
-     "especialidad": "stent",
-     "cpv": "33141200",
-     "valorTotalEstimado": null,
-     "cierre": null,
-     "rubro": "cardiovascular"
-    },
-    {
-     "numero": "Lote 92",
-     "descripcion": "100 - ST DE PROT DE EMBOLISMO DIST P/ ANGIOPLASTIA Y STENT CAROTÍDEO, MEDIANTE FIL VASC IND DE LA MICROGU.. PLATINOIRIDIO. GUÍA DE 0,014\". COMP C/ INT",
-     "especialidad": "stent",
-     "cpv": "33141200",
-     "valorTotalEstimado": null,
-     "cierre": null,
-     "rubro": "cardiovascular"
-    },
-    {
-     "numero": "Lote 93",
-     "descripcion": "101 - ST DE PROT DE EMBOLISMO DIST P/ ANGIOPLASTIA Y STENT CAROTÍDEO, MEDIANTE FIL VASC IND DE LA MICROGU..ARCADORES DE PT EN EXTREMOS DEL FILTRO. DIA",
-     "especialidad": "stent",
-     "cpv": "33141200",
-     "valorTotalEstimado": null,
-     "cierre": null,
-     "rubro": "cardiovascular"
-    },
-    {
-     "numero": "Lote 94",
-     "descripcion": "103 - CAT C/ BAL DE OCLUSIÓN TEMP FL DEPENDIENTE. BAL C/ MEDIDAS DE 6 MM DE DIAM MÁXIMO POR 720 MM DE LONGITUD. CAT C/ UNA LONGT TOT DE 160 CM. SET C/",
-     "especialidad": "balon",
-     "rubro": "cardiovascular",
-     "cpv": "33141210",
-     "valorTotalEstimado": null,
-     "cierre": null
-    },
-    {
-     "numero": "Lote 95",
-     "descripcion": "104 - CAT C/ BAL DE OCLUSIÓN TEMP FL DEPENDIENTE. BAL C/ MEDIDAS DE 5 MM DE DIAM MÁXIMO POR 1030 MM DE LONGITUD. CAT C/ UNA LONGT TOT DE 160 CM. SET C",
-     "especialidad": "balon",
-     "rubro": "cardiovascular",
-     "cpv": "33141210",
-     "valorTotalEstimado": null,
-     "cierre": null
-    },
-    {
-     "numero": "Lote 96",
-     "descripcion": "105 - CAT C/ BAL DE OCLUSIÓN TEMP DE DBL LUZ. BAL C/ MEDIDAS DE 6 MM DE DIAM MÁXIMO POR 720 MM DE LONGITUD. CAT C/ UNA LONGT TOT DE 160 CM. COMP C/ GU",
-     "especialidad": "balon",
-     "rubro": "cardiovascular",
-     "cpv": "33141210",
-     "valorTotalEstimado": null,
-     "cierre": null
-    },
-    {
-     "numero": "Lote 97",
-     "descripcion": "106 - CAT C/ BAL DE OCLUSIÓN TEMPORAL. BAL C/ MEDIDAS DE 810 MM DE DIAM MÁXIMO POR 80 MM DE LONGITUD. CAT C/ UNA LONGT TOT DE 160 CM. COMP C/ GUIA DE",
-     "especialidad": "hemodinamia",
-     "cpv": "33141210",
-     "valorTotalEstimado": null,
-     "cierre": null,
-     "rubro": "cardiovascular"
-    },
-    {
-     "numero": "Lote 98",
-     "descripcion": "107 - CAT C/ BAL COAX DE OCLUSIÓN TEMP DE DBL LUZ. BAL COMPL C/ MEDIDAS DE 4 MM DE DIAM NOMINAL POR 1020 MM DE LONGITUD. CAT C/ UNA LONGT ÚTIL DE 150",
-     "especialidad": "balon",
-     "rubro": "cardiovascular",
-     "cpv": "33141210",
-     "valorTotalEstimado": null,
-     "cierre": null
-    },
-    {
-     "numero": "Lote 99",
-     "descripcion": "108 - CAT C/ BAL COAX DE OCLUSIÓN TEMP DE DBL LUZ. BAL EXTRACOMPLIANTE C/ MEDIDAS DE 4MM DE DIAM NOMINAL POR 11MM DE LONGITUD. CAT C/ UNA LONGT ÚTIL D",
-     "especialidad": "balon",
-     "rubro": "cardiovascular",
-     "cpv": "33141210",
-     "valorTotalEstimado": null,
-     "cierre": null
-    },
-    {
-     "numero": "Lote 100",
-     "descripcion": "109 - CAT C/ MICROBALÓN COMPL COAX DE OCLUSIÓN TEMP DE DBL LUZ. BAL C/ MEDIDAS DE 2,2 MM DE DIAM NOMINAL POR 9 MM DE LONGITUD. CAT C/ UNA LONGT ÚTIL D",
-     "especialidad": "balon",
-     "rubro": "cardiovascular",
-     "cpv": "33141210",
-     "valorTotalEstimado": null,
-     "cierre": null
-    },
-    {
-     "numero": "Lote 101",
-     "descripcion": "110 - CAT COAX C/ BAL DE OCLUSIÓN TEMPORAL, DE UN SOLO LUMEN. BAL COMPL C/ MEDIDAS DE 35 MM DE DIAM MÁXIMO POR 1030 MM DE LONGITUD. CAT C/ LONGT ÚTIL",
-     "especialidad": "balon",
-     "rubro": "cardiovascular",
-     "cpv": "33141210",
-     "valorTotalEstimado": null,
-     "cierre": null
-    },
-    {
-     "numero": "Lote 102",
-     "descripcion": "111 - CAT COAX C/ BAL DE OCLUSIÓN TEMP , DE UN SOLO LUMEN. BAL EXTRACOMPLIANTE C/ MEDIDAS DE 37 MM DE DIAM MÁXIMO POR 515 MM DE LONGITUD. CAT C/ LONGT",
-     "especialidad": "balon",
-     "rubro": "cardiovascular",
-     "cpv": "33141210",
-     "valorTotalEstimado": null,
-     "cierre": null
-    },
-    {
-     "numero": "Lote 103",
-     "descripcion": "112 - CAT C/ BAL DE OCLUSIÓN TEMP SOBRE GUIA DE UN SOLO LUMEN. BAL SUPERCOMPLIANTE C/ MEDIDAS DE 37 MM DE DIAM MÁXIMO POR 720 MM DE LONGITUD. CAT C/ U",
-     "especialidad": "balon",
-     "rubro": "cardiovascular",
-     "cpv": "33141210",
-     "valorTotalEstimado": null,
-     "cierre": null
-    },
-    {
-     "numero": "Lote 104",
-     "descripcion": "113 - CAT C/ BAL DE OCLUSIÓN TEMP SOBRE GUIA DE UN SOLO LUMEN. BAL COMPL C/ MEDIDAS DE 35 MM DE DIAM MÁXIMO POR 1030 MM DE LONGITUD. CAT C/ UNA LONGT",
-     "especialidad": "balon",
-     "rubro": "cardiovascular",
-     "cpv": "33141210",
-     "valorTotalEstimado": null,
-     "cierre": null
-    },
-    {
-     "numero": "Lote 105",
-     "descripcion": "114 - DISP P/ REMODELING EN EL TRATAM DE ANEURISMAS CEREBRALES, MALL DE NITIN ALTAMENTE RADIOPACO, C/ POS..CEDIMIENTO. DISP C/ DIAM DE 34,5 MM POR LON",
-     "especialidad": "balon",
-     "rubro": "cardiovascular",
-     "cpv": "33141210",
-     "valorTotalEstimado": null,
-     "cierre": null
-    },
-    {
-     "numero": "Lote 106",
-     "descripcion": "115 - RED COMPUESTA POR 30 HILOS DE NITIN + 12 HILOS DE PT RADIOPACOS C/ MARCADORES PROXIMALES Y DISTALES..E TODO EL PROCEDIMIENTO. DIAM DE VASO RECOM",
-     "especialidad": "balon",
-     "rubro": "cardiovascular",
-     "cpv": "33141210",
-     "valorTotalEstimado": null,
-     "cierre": null
-    },
-    {
-     "numero": "Lote 107",
-     "descripcion": "116 - CAT C/ BAL COAX SEMICOMPLIANTE P/ ANGIOPLASTIA INTRACRAN DE DBL LUMEN, C/ RECUB HIDROFÍLICO. BAL C/ DIAM DE 1,54,0 MM Y LONGT DE 920 MM. COMP C/",
-     "especialidad": "balon",
-     "rubro": "cardiovascular",
-     "cpv": "33141210",
-     "valorTotalEstimado": null,
-     "cierre": null
-    },
-    {
-     "numero": "Lote 108",
-     "descripcion": "117 - CAT C/ BAL COAX SEMICOMPLIANTE P/ ANGIOPLASTIA INTRACRANEAL. BAL C/ DIAM DE 1,54,0 MM Y LONGT DE 8 MM. LUZ INT DE 0,0165\". CAT C/ UNA LONGT ÚTIL",
-     "especialidad": "balon",
-     "rubro": "cardiovascular",
-     "cpv": "33141210",
-     "valorTotalEstimado": null,
-     "cierre": null
-    },
-    {
-     "numero": "Lote 109",
-     "descripcion": "118 - CAT C/ BAL SEMICOMPLIANTE, MONORAIL, P/ ANGIOPLASTIA INTRACRANEAL. DOS MARCADORES EN EL EJE DEL CAT..AL C/ DIAM DE 1,254,0 MM Y LONGT DE 1040 MM",
-     "especialidad": "balon",
-     "rubro": "cardiovascular",
-     "cpv": "33141210",
-     "valorTotalEstimado": null,
-     "cierre": null
-    },
-    {
-     "numero": "Lote 110",
-     "descripcion": "119 - CAT C/ BAL SEMICOMPLIANTE P/ ANGIOPLASTIA INTRACRANEAL, C/ RECUB HIDROFÍLICO Y LIBERACIÓN DE PACLI..EL. BAL C/ DIAM DE 1,56 MM Y LONGT DE 1030 M",
-     "especialidad": "balon",
-     "rubro": "cardiovascular",
-     "cpv": "33141210",
-     "valorTotalEstimado": null,
-     "cierre": null
-    },
-    {
-     "numero": "Lote 674828",
-     "descripcion": "Disp de trombectomía mecánica, estructura superpuesta, c/ marcas rad de tantalio y pt p/ su visuali..iam y 1050 mm de longitud), comp c/ microcatéter",
-     "especialidad": "hemodinamia",
-     "rubro": "cardiovascular",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2022-05-11"
-    },
-    {
-     "numero": "Lote 674831",
-     "descripcion": "Disp de trombectomía mecánica, c/ esferas de recuperación situadas en un st de implantación de guía..tales. comp c/ microcatéter de 0,017\". medidas en",
-     "especialidad": "hemodinamia",
-     "rubro": "cardiovascular",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2022-05-11"
-    },
-    {
-     "numero": "Lote 674833",
-     "descripcion": "Disp de trombectomía mecánica autexp c/ alta fuerza rad por su diseño y configuración especifica: a..ispositivo. comp c/ microcatéter de 0,021\", p/ tr",
-     "especialidad": "hemodinamia",
-     "rubro": "cardiovascular",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2022-05-11"
-    },
-    {
-     "numero": "Lote 674834",
-     "descripcion": "Disp de trombectomía mecánica autexp c/ alta fuerza rad por su diseño y configuración especifica: c..de dbl alambre. radiopaco. comp c/ microcatéter d",
-     "especialidad": "hemodinamia",
-     "rubro": "cardiovascular",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2022-05-11"
-    },
-    {
-     "numero": "Lote 674836",
-     "descripcion": "Disp de trombectomía mecánica de nitinol, c/ alta fuerza rad por su diseño y cofiguración especific..ales y distales radiopacos comp c/ microcatéter d",
-     "especialidad": "hemodinamia",
-     "rubro": "cardiovascular",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2022-05-11"
-    },
-    {
-     "numero": "Lote 674856",
-     "descripcion": "Stent autexp de celdas cerradas de 16 filamentos trenzados de nitinol, c/ marcadores radiopacos de .. longt entre 12 y 75 mm. comp c/ microcatéter de",
-     "especialidad": "stent",
-     "rubro": "cardiovascular",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2022-05-11"
-    },
-    {
-     "numero": "Lote 674858",
-     "descripcion": "Microcatéter extralargo (150 cm de longitud). c/ diam entre 0,017\" y 0,027\". pnt dist redondeada, r.. p/ permitir una adecuada navegación de los siste",
-     "especialidad": "hemodinamia",
-     "rubro": "cardiovascular",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2022-05-11"
-    },
-    {
-     "numero": "Lote 674859",
-     "descripcion": "Microcatéter extralargo (160 cm de longitud). c/ diam int de 0,025\". pnt dist de cat biselada y atr.. p/ permitir una adecuada navegación de los siste",
-     "especialidad": "hemodinamia",
-     "rubro": "cardiovascular",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2022-05-11"
-    },
-    {
-     "numero": "Lote 674860",
-     "descripcion": "Stent autexp de nitin cortado a láser de celdas hibridas semiabiertas unidas por cuatro conectores..res y longitudes, precar en guía portadora p/ tran",
-     "especialidad": "stent",
-     "rubro": "cardiovascular",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2022-05-11"
-    },
-    {
-     "numero": "Lote 674861",
-     "descripcion": "Stent autexp de celdas cerradas de 16 filamentos trenzados de nitinol, c/ marcadores radiopacos de ..2 y 3 mm. longt entre 12 y 35 mm. comp c/ microca",
-     "especialidad": "stent",
-     "rubro": "cardiovascular",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2022-05-11"
-    },
-    {
-     "numero": "Lote 674862",
-     "descripcion": "Stent autexp de celdas cerradas c/ trenzado mnfilr de nitin y platino, c/ extremos acampanados y ma..oximales y distales. comp c/ microcatéter de 0,01",
-     "especialidad": "stent",
-     "rubro": "cardiovascular",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2022-05-11"
-    },
-    {
-     "numero": "Lote 674863",
-     "descripcion": "52 - stent autexp de celdas cerradas c/ trenzado mnfilr de nitinol, c/ marcadores proximales y distales ..ales entretejidos. *",
-     "especialidad": "stent",
-     "rubro": "cardiovascular",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2022-05-11"
-    },
-    {
-     "numero": "Lote 674864",
-     "descripcion": "Stent autexp de celdas cerradas c/ trenzado mnfilr de nitinol, c/ marcadores proximales y distales ..ales entretejidos. comp c/ microcatéter de 0,017\"",
-     "especialidad": "stent",
-     "rubro": "cardiovascular",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2022-05-11"
-    },
-    {
-     "numero": "Lote 674865",
-     "descripcion": "Stent autexp de celdas cerradas de nitin cortado a láser, de 3 a 6 mm de diam y varias longitudes, .. reenvainable en su totalidad y electrolargable.",
-     "especialidad": "stent",
-     "rubro": "cardiovascular",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2022-05-11"
-    },
-    {
-     "numero": "Lote 674866",
-     "descripcion": "Stent autexp de nitin cortado a láser de celdas cerradas, recub de polímero y marcas rad de pt en s.. 4 mm de cali y longt de 16 a 39 mm. precar p/ tr",
-     "especialidad": "stent",
-     "rubro": "cardiovascular",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2022-05-11"
-    },
-    {
-     "numero": "Lote 674867",
-     "descripcion": "Stent autexp de nitin cortado a láser de celdas cerradas, repos p/ tratam de aneurismas de cuello a..y diversas longt comp c/ microcatéter de luz int",
-     "especialidad": "stent",
-     "rubro": "cardiovascular",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2022-05-11"
-    },
-    {
-     "numero": "Lote 674868",
-     "descripcion": "Stent diversor de fl autexp de celdas cerradas de filamentos trenzados de cr co y pt c/ recub de fo..ibres y longt compatibles c/ microcatéteres de lu",
-     "especialidad": "stent",
-     "rubro": "cardiovascular",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2022-05-11"
-    },
-    {
-     "numero": "Lote 674869",
-     "descripcion": "Stent de nitin cortado a láser, celda abierta, c/ anll dist y prox cerrado, comp c/ microcáterer de.. c/ recub anti trombogénico. disponible en diam d",
-     "especialidad": "stent",
-     "rubro": "cardiovascular",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2022-05-11"
-    },
-    {
-     "numero": "Lote 674870",
-     "descripcion": "Stent diversor de fl autexp de celdas cerradas de 48 filamentos trenzados de nitin y alma de pt c/ calibres entre 2,5 y 3,5 mm y diversas longt comp c",
-     "especialidad": "stent",
-     "rubro": "cardiovascular",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2022-05-11"
-    },
-    {
-     "numero": "Lote 674871",
-     "descripcion": "Stent diversor de fl autexp de celdas cerradas de 48 filamentos trenzados de nitin y pt c/ calibres..5 y 6 mm y diversas longt comp c/ microcatéter de",
-     "especialidad": "stent",
-     "rubro": "cardiovascular",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2022-05-11"
-    },
-    {
-     "numero": "Lote 674872",
-     "descripcion": "Stent diversor de fl autexp de celdas cerradas de filamentos trenzados de cr co y visible en toda s..s calibres y longt comp c/ microcatéter de luz in",
-     "especialidad": "stent",
-     "rubro": "cardiovascular",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2022-05-11"
-    },
-    {
-     "numero": "Lote 674873",
-     "descripcion": "Stent diversor de fl autexp de celdas cerradas de dbl capa integrada de filamentos trenzados de níq..compatibles c/ microcatéteres de luz int de 0,027",
-     "especialidad": "stent",
-     "rubro": "cardiovascular",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2022-05-11"
-    },
-    {
-     "numero": "Lote 674874",
-     "descripcion": "Stent diversor de fl autexp de celdas cerradas de dbl capa integrada de filamentos trenzados de níq... compatibles c/ microcatéteres de luz int de 0,0",
-     "especialidad": "stent",
-     "rubro": "cardiovascular",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2022-05-11"
-    },
-    {
-     "numero": "Lote 674875",
-     "descripcion": "65 - stent diversor de fl autexp de celdas cerradas de dbl capa integrada de filamentos trenzados de níq*",
-     "especialidad": "stent",
-     "rubro": "cardiovascular",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2022-05-11"
-    },
-    {
-     "numero": "Lote 674876",
-     "descripcion": "Stent diversor de fl autexp de celdas cerradas de 48 filamentos trenzados de nitin y alma de pt c/ ..arcadores de platino. comp c/ microcatéter de luz",
-     "especialidad": "stent",
-     "rubro": "cardiovascular",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2022-05-11"
-    },
-    {
-     "numero": "Lote 674877",
-     "descripcion": "66 - stent diversor de fl autexp de celdas cerradas de filamentos trenzados de nitin y alma de pt*",
-     "especialidad": "stent",
-     "rubro": "cardiovascular",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2022-05-11"
-    },
-    {
-     "numero": "Lote 674878",
-     "descripcion": "Stent diversor de fl de celdas cerradas de bj dens de trenzado de filamentos de nitin c/ tratam tér..os acampanados cerrados c/ marcadores, de diverso",
-     "especialidad": "stent",
-     "rubro": "cardiovascular",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2022-05-11"
-    },
-    {
-     "numero": "Lote 674879",
-     "descripcion": "Stent diversor de fl autexp de celdas cerradas de 64 filamentos trenzados de nitin y alma de pt c/ ... comp c/ microcatéter de luz int de 0.021#. recu",
-     "especialidad": "stent",
-     "rubro": "cardiovascular",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2022-05-11"
-    },
-    {
-     "numero": "Lote 674880",
-     "descripcion": "Stent diversor de fl autexp de celdas cerradas de filamentos trenzados de nitin y pt tunsteno, c/ a..ersos calibres y longt comp c/ microcatéteres de",
-     "especialidad": "stent",
-     "rubro": "cardiovascular",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2022-05-11"
-    },
-    {
-     "numero": "Lote 674882",
-     "descripcion": "Stent diversor de fl expan por balón, de ac inox 316l y recub de membr de polímero microporoso bioc..uminal hidrófoba y abluminal hidrófila. marcas ra",
-     "especialidad": "stent",
-     "rubro": "cardiovascular",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2022-05-11"
-    },
-    {
-     "numero": "Lote 674884",
-     "descripcion": "Stent autexp de nitin de celdas semiabiertas cortado a láser, conect triple y 4 marcadores radiopac..al. precar en st portador hidrofílico sobre guía",
-     "especialidad": "stent",
-     "rubro": "cardiovascular",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2022-05-11"
-    },
-    {
-     "numero": "Lote 674886",
-     "descripcion": "Disp de nitin autexp tipo stent p/ anc y contención de mat de embolización intrasacular de aneurism..s y de liberación electrolítica comp c/ microcaté",
-     "especialidad": "stent",
-     "rubro": "cardiovascular",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2022-05-11"
-    },
-    {
-     "numero": "Lote 674888",
-     "descripcion": "Disp de nitin autexp tipo stent c/ 4 o 6 pétalos distales en forma de corona y un borde en la base ..s y de liberación electrolítica comp c/ microcaté",
-     "especialidad": "stent",
-     "rubro": "cardiovascular",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2022-05-11"
-    },
-    {
-     "numero": "Lote 674891",
-     "descripcion": "Liq embólico cohesivo y n/ adh de alta viscos 8% c/ polvos de tantalio p/ visualización bj fluoroscopia. vial de 1,5 ml. indicado p/ la embolización d",
-     "especialidad": "imagenes",
-     "rubro": "imagenes",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2022-05-11"
-    },
-    {
-     "numero": "Lote 674893",
-     "descripcion": "Liq embólico cohesivo y n/ adh de med viscos 66,5%, c/ polvos de tantalio p/ visualización bj fluoroscopia. vial de 1,5 ml indicado p/ la embolización",
-     "especialidad": "imagenes",
-     "rubro": "imagenes",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2022-05-11"
-    },
-    {
-     "numero": "Lote 674906",
-     "descripcion": "96 - prótesis endvasc autexp de nitinol, c/ mll ext de pet de 20 micras, p/ utilizar sobre guía de 0,014*",
-     "especialidad": "hemodinamia",
-     "rubro": "cardiovascular",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2022-05-11"
-    },
-    {
-     "numero": "Lote 674908",
-     "descripcion": "St de prot de embolismo dist p/ angioplastia y stent carotídeo, mediante fil vasc integrado en la p..cub hidrofílico. diam del fil 5 y 7,2 mm., p/ tra",
-     "especialidad": "stent",
-     "rubro": "cardiovascular",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2022-05-11"
-    },
-    {
-     "numero": "Lote 674909",
-     "descripcion": "St de prot de embolismo dist p/ angioplastia y stent carotídeo, mediante fil vasc integrado en la p..cular temp de 0,014\". guía en ac inox y fil de ni",
-     "especialidad": "stent",
-     "rubro": "cardiovascular",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2022-05-11"
-    },
-    {
-     "numero": "Lote 674910",
-     "descripcion": "St de prot de embolismo dist p/ angioplastia y stent carotídeo, mediante fil vasc de nitin ind de l..de 6 fr, comp c/ guías de 0,014 y 0,018\". diam de",
-     "especialidad": "stent",
-     "rubro": "cardiovascular",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2022-05-11"
-    },
-    {
-     "numero": "Lote 674911",
-     "descripcion": "St de prot de embolismo dist p/ angioplastia y stent carotídeo, mediante fil vasc ind de la microgu.. platinoiridio. guía de 0,014\". comp c/ introd de",
-     "especialidad": "stent",
-     "rubro": "cardiovascular",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2022-05-11"
-    },
-    {
-     "numero": "Lote 674912",
-     "descripcion": "St de prot de embolismo dist p/ angioplastia y stent carotídeo, mediante fil vasc ind de la microgu..arcadores de pt en extremos del filtro. diam del",
-     "especialidad": "stent",
-     "rubro": "cardiovascular",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2022-05-11"
-    },
-    {
-     "numero": "Lote 674917",
-     "descripcion": "Cat c/ bal de oclusión temporal. bal c/ medidas de 810 mm de diam máximo por 80 mm de longitud. cat c/ una longt tot de 160 cm. comp c/ guia de 0,014\"",
-     "especialidad": "hemodinamia",
-     "rubro": "cardiovascular",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2022-05-11"
-    }
-   ],
-   "anexos": [
-    {
-     "titulo": "Aviso TED 881580-2026 (PDF)",
-     "tipo": "aviso",
-     "url": "https://ted.europa.eu/es/notice/881580-2026/pdf"
-    }
-   ],
-   "ganadores": [
-    "LOGSA ENDOMEDICAL, S.L.",
-    "STRYBKER IBERIA SL",
-    "ANGIONAUTIX, S.L.",
-    "IZASA HOSPITAL, S.L.",
-    "WORLD MEDICA S.L.",
-    "BALT SPAIN MEDICAL, S.L.",
-    "CARDIVA 2, S.L.",
-    "DGM VASCULAR, S.L.",
-    "SUMINISTROS MEDICO QUIRURGICOS, S.A.",
-    "MERCE V ELECTROMEDICINA S L",
-    "JOHNSON & JOHNSON S A",
-    "LOGSA",
-    "ABBOTT MEDICAL ESPAÑA, S.A.",
-    "MEDTRONIC IBÉRICA, S.A.",
-    "BOSTON SCIENTIFIC IBERICA S A",
-    "CARDINAL HEALTH SPAIN 511 S L",
-    "TERUMO"
-   ],
-   "etapa": "adjudicacion",
-   "detalleCambio": "Adjudicación publicada en TED 881580-2026",
-   "historial": [
-    {
-     "fecha": "2026-12-18",
-     "etapa": "adjudicacion",
-     "detalle": "Detectado"
-    },
-    {
-     "fecha": "2026-12-22",
-     "etapa": "adjudicacion",
-     "detalle": "Adjudicación publicada en TED 881580-2026"
-    },
-    {
-     "fecha": "2026-12-23",
-     "etapa": "adjudicacion",
-     "detalle": "Adjudicación publicada en PLACSP: LOGSA ENDOMEDICAL, S.L., STRYBKER IBERIA SL, ANGIONAUTIX, S.L., IZASA HOSPITAL, S.L., WORLD MEDICA S.L., BALT SPAIN MEDICAL, S.L."
-    }
-   ],
-   "detectado": "2026-12-18",
    "actualizado": "2026-12-23"
   },
   {
@@ -11991,50 +13971,6 @@
     {
      "fecha": "2026-12-23",
      "etapa": "adjudicacion",
-     "detalle": "Detectado"
-    }
-   ],
-   "detectado": "2026-12-23",
-   "actualizado": "2026-12-23"
-  },
-  {
-   "id": "es-placsp-21030621",
-   "pais": "es",
-   "fuentes": [
-    "PLACSP"
-   ],
-   "claves": [
-    "placsp:21030621",
-    "exp:es:P.A.S. 101/2026."
-   ],
-   "titulo": "Suministro, instalación y puesta en funcionamiento de Equipos de Anestesia de Gama Alta con destino a los quirófanos de Cirugía Cardiaca del Hospital Universitario La Paz",
-   "comprador": "Hospital Universitario La Paz",
-   "lugar": null,
-   "modalidad": "EV",
-   "fechaPublicacion": "2026-11-30",
-   "fechaCierre": "2026-12-15T17:58",
-   "montoEstimado": 90000,
-   "moneda": "EUR",
-   "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/pas-1012026-suministro-instalacion-puesta-funcionamiento-equipos-anestesia-gama",
-   "renglonesTotal": 1,
-   "renglones": [
-    {
-     "numero": "Lote 1",
-     "descripcion": "Suministro, instalación y puesta en funcionamiento de Equipos de Anestesia de Gama Alta con destino a los quirófanos de Cirugía Cardiaca del Hospital Universitario La Paz",
-     "especialidad": "valvula_quirurgica",
-     "rubro": "cardiovascular",
-     "cpv": "33172000",
-     "valorTotalEstimado": 90000,
-     "cierre": "2026-12-15"
-    }
-   ],
-   "anexos": [],
-   "ganadores": [],
-   "etapa": "nueva",
-   "historial": [
-    {
-     "fecha": "2026-12-23",
-     "etapa": "nueva",
      "detalle": "Detectado"
     }
    ],
@@ -26286,7 +28222,7 @@
    "titulo": "Suministro, instalación y puesta en funcionamiento de mesas quirúrgicas para todo tipo de intervenciones quirúrgicas para el Hospital Universitario del Tajo.",
    "comprador": "Hospital Universitario del Tajo",
    "lugar": null,
-   "modalidad": "ADJ",
+   "modalidad": "RES",
    "fechaPublicacion": "2026-11-06",
    "fechaCierre": "2026-11-23T23:59",
    "montoEstimado": 196000,
@@ -26638,7 +28574,7 @@
    "modalidad": "RES",
    "fechaPublicacion": "2026-12-16",
    "fechaCierre": null,
-   "montoEstimado": 27925.27,
+   "montoEstimado": 91235,
    "moneda": "EUR",
    "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/contrato-basado-acuerdo-marco-suministro-respetuoso-medio-ambiente-ecografo-2",
    "renglonesTotal": 1,
@@ -27034,86 +28970,6 @@
      "cpv": null,
      "valorTotalEstimado": null,
      "cierre": "2025-09-11"
-    }
-   ],
-   "anexos": [],
-   "ganadores": [],
-   "etapa": "nueva",
-   "historial": [
-    {
-     "fecha": "2026-12-23",
-     "etapa": "nueva",
-     "detalle": "Detectado"
-    }
-   ],
-   "detectado": "2026-12-23",
-   "actualizado": "2026-12-23"
-  },
-  {
-   "id": "es-placsp-20289640",
-   "pais": "es",
-   "fuentes": [
-    "PLACSP"
-   ],
-   "claves": [
-    "placsp:20289640",
-    "exp:es:CONTR 2026 0000249975"
-   ],
-   "titulo": "0000527/2026 suministro, instalación y puesta en servicio de equipamientos médicospara los centros adscritos a la central provincial de compras de cádiz perteneciente al servicio andaluz de salud, mediante procedimiento abierto y con presentación electrónica de ofertas sujeto a regulación armonizada.",
-   "comprador": "Servicio Andaluz de Salud",
-   "lugar": null,
-   "modalidad": "EV",
-   "fechaPublicacion": "2026-08-20",
-   "fechaCierre": "2026-09-10T14:00",
-   "montoEstimado": 2245400.98,
-   "moneda": "EUR",
-   "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=982588",
-   "renglonesTotal": 34,
-   "renglones": [
-    {
-     "numero": "Lote 11",
-     "descripcion": "torre de laparoscopia-p/ginecologia. resolución 4k. compatible icg",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2026-09-10"
-    },
-    {
-     "numero": "Lote 29",
-     "descripcion": "Maniquí-simulador-Para control de calidad de tomografía computerizada.",
-     "especialidad": "imagenes",
-     "rubro": "imagenes",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2026-09-10"
-    },
-    {
-     "numero": "Lote 32",
-     "descripcion": "ortopantomógrafo-ortopanto 3d",
-     "especialidad": "imagenes",
-     "rubro": "imagenes",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2026-09-10"
-    },
-    {
-     "numero": "Lote 5",
-     "descripcion": "ECOGRAFO-Ecógrafo para aplicaciones digestivas",
-     "especialidad": "imagenes",
-     "rubro": "imagenes",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2026-09-10"
-    },
-    {
-     "numero": "Lote 9",
-     "descripcion": "equipo de anestesia-compatible con resonancia mágnetica",
-     "especialidad": "imagenes",
-     "rubro": "imagenes",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2026-09-10"
     }
    ],
    "anexos": [],
