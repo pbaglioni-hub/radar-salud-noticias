@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23",
+ "actualizado": "2026-12-24",
  "adjudicaciones": [
   {
    "id": "br-pncp-24672727000183-1-000041-2026-diabetes-domenech-lucena-e-cia-ltda",
@@ -324,6 +324,433 @@
     "en": {
      "objeto": "AQUISIÇÃO DE PEÇAS PARA ULTRASSONOGRAFIA GE",
      "detalle": "Item 2: 1 x R$ 705,78 = R$ 705,78 (Peça Equipamento Médico tipo 1: módulo eletrônico, compatível: compatível c/ ap…); Item 4: 1 x R$ 6.529,64 = R$ 6.529,64 (Peça Equipamento Médico tipo 1: módulo eletrônico, compatível: compatível c/ ap…); Item 5: 1 x R$ 22.536,92 = R$ 22.536,92 (Peça Equipamento Médico tipo 1: placa circuito impresso, compatível: compatível…)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-10727655000110-1-000264-2026-diabetes-vanguard-fornecimento-e-distribuicao-ino",
+   "fecha": "2026-12-23",
+   "ambito": "Montes Claros - MG",
+   "organismo": "INST.FED.DE EDUC.,CIÊNC.E TEC.DO NORTE DE MG",
+   "procedimiento": "Dispensa (PNCP 10727655000110-1-000264/2026)",
+   "objeto": "Aquisição de [materiais de consumo para a utilização no consultório odontológico e no atendimento médico e de enfermagem do IFNMG - Campus Almenara",
+   "rubro": "diabetes",
+   "proveedor": "VANGUARD FORNECIMENTO E DISTRIBUICAO INOVA SIMPLES (I.S.)",
+   "monto": 414,
+   "moneda": "BRL",
+   "detalle": "Item 31: 3 x R$ 138,00 = R$ 414,00 (Monitor Portátil operação: digital, tipo amostra: sangue capilar, tipo de análi…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Monitor Portátil operação: digital, tipo amostra: sangue capilar, tipo de análise: quantitativo de glicose, faixa de op…",
+     "precio": 138,
+     "cantidad": 3,
+     "trad": {
+      "en": {
+       "item": "Monitor Portátil operação: digital, tipo amostra: sangue capilar, tipo de análise: quantitativo de glicose, faixa de op…"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/10727655000110/2026/264"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Aquisição de [materiais de consumo para a utilização no consultório odontológico e no atendimento médico e de enfermagem do IFNMG - Campus Almenara",
+     "detalle": "Item 31: 3 x R$ 138,00 = R$ 414,00 (Monitor Portátil operação: digital, tipo amostra: sangue capilar, tipo de análi…)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-10727655000110-1-000264-2026-diabetes-hawa-med-produtos-medicos-hospitalares-l",
+   "fecha": "2026-12-23",
+   "ambito": "Montes Claros - MG",
+   "organismo": "INST.FED.DE EDUC.,CIÊNC.E TEC.DO NORTE DE MG",
+   "procedimiento": "Dispensa (PNCP 10727655000110-1-000264/2026)",
+   "objeto": "Aquisição de [materiais de consumo para a utilização no consultório odontológico e no atendimento médico e de enfermagem do IFNMG - Campus Almenara",
+   "rubro": "diabetes",
+   "proveedor": "HAWA MED PRODUTOS MEDICOS-HOSPITALARES LTDA",
+   "monto": 256.37,
+   "moneda": "BRL",
+   "detalle": "Item 46: 5 x R$ 51,27 = R$ 256,37 (Lanceta material lâmina: aço inoxidável,ponta afiada,trifacetada, uso: descartá…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Lanceta material lâmina: aço inoxidável,ponta afiada,trifacetada, uso: descartável, características adicionais: estéril…",
+     "precio": 51.273,
+     "cantidad": 5,
+     "trad": {
+      "en": {
+       "item": "Lanceta material lâmina: aço inoxidável,ponta afiada,trifacetada, uso: descartável, características adicionais: estéril…"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/10727655000110/2026/264"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Aquisição de [materiais de consumo para a utilização no consultório odontológico e no atendimento médico e de enfermagem do IFNMG - Campus Almenara",
+     "detalle": "Item 46: 5 x R$ 51,27 = R$ 256,37 (Lanceta material lâmina: aço inoxidável,ponta afiada,trifacetada, uso: descartá…)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-87242707000192-1-000702-2026-diabetes-wel-distribuidora-de-medicamentos-e-prod",
+   "fecha": "2026-12-23",
+   "ambito": "Bom Retiro do Sul - RS",
+   "organismo": "P.M. De Bom Retiro Do Sul",
+   "procedimiento": "Dispensa (PNCP 87242707000192-1-000702/2026)",
+   "objeto": "MATERIAL, BEM OU SERVIÇO DE DISTRIBUIÇÃO GRATUITA",
+   "rubro": "diabetes",
+   "proveedor": "WEL DISTRIBUIDORA DE MEDICAMENTOS E PRODUTOS PARA SAÚDE LTDA",
+   "monto": 6800,
+   "moneda": "BRL",
+   "detalle": "Item 1: 20000 x R$ 0,34 = R$ 6.800,00 (TIRAS-TESTE PARA DETERMINAÇÃO DE GLICEMIA)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "TIRAS-TESTE PARA DETERMINAÇÃO DE GLICEMIA",
+     "precio": 0.34,
+     "cantidad": 20000,
+     "trad": {
+      "en": {
+       "item": "TIRAS-TESTE PARA DETERMINAÇÃO DE GLICEMIA"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/87242707000192/2026/702"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "MATERIAL, BEM OU SERVIÇO DE DISTRIBUIÇÃO GRATUITA",
+     "detalle": "Item 1: 20000 x R$ 0,34 = R$ 6.800,00 (TIRAS-TESTE PARA DETERMINAÇÃO DE GLICEMIA)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-60448040000122-1-000804-2026-diabetes-life-technologies-brasil-comercio-e-indu",
+   "fecha": "2026-12-23",
+   "ambito": "São Paulo - SP",
+   "organismo": "ESP-HOSPITAL DAS CLINICAS DE SAO PAULO",
+   "procedimiento": "Dispensa (PNCP 60448040000122-1-000804/2026)",
+   "objeto": "KIT PARA QUANTIFICACAO DE DNA EM FLUOROMETRO",
+   "rubro": "diabetes",
+   "proveedor": "LIFE TECHNOLOGIES BRASIL COMERCIO E INDUSTRIA DE PRODUTOS PARA BIOTECNOLOGIA LTD",
+   "monto": 2277.33,
+   "moneda": "BRL",
+   "detalle": "Item 14: 3 x R$ 759,11 = R$ 2.277,33 (Suplemento Para Meio De Cultura tipo: insulina transferrina humana (site), aspe…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Suplemento Para Meio De Cultura tipo: insulina transferrina humana (site), aspecto físico: líquido, concentração: 100x,…",
+     "precio": 759.11,
+     "cantidad": 3,
+     "trad": {
+      "en": {
+       "item": "Suplemento Para Meio De Cultura tipo: insulina transferrina humana (site), aspecto físico: líquido, concentração: 100x,…"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/60448040000122/2026/804"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "KIT PARA QUANTIFICACAO DE DNA EM FLUOROMETRO",
+     "detalle": "Item 14: 3 x R$ 759,11 = R$ 2.277,33 (Suplemento Para Meio De Cultura tipo: insulina transferrina humana (site), aspe…)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-43465459000173-1-001729-2026-diabetes-gemeli-medical-ltda-",
+   "fecha": "2026-12-23",
+   "ambito": "Amparo - SP",
+   "organismo": "SECRETARIA DE SAÚDE",
+   "procedimiento": "Dispensa (PNCP 43465459000173-1-001729/2026)",
+   "objeto": "Medicamentos Solicitado em mandados judiciais\nSolicitação de ATA 1175  Pregão 123/26\nsolicitação devido ao cancelamento da ordem e compra 5549 pelo fornecedor.",
+   "rubro": "diabetes",
+   "proveedor": "GEMELI MEDICAL LTDA.",
+   "monto": 700,
+   "moneda": "BRL",
+   "detalle": "Item 2: 2 x R$ 350,00 = R$ 700,00 (FREESTYLE LIBRE 2PLUS - SENSOR DE MONITORAMENTO CONTÍNUO DA GLICOSE)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "FREESTYLE LIBRE 2PLUS - SENSOR DE MONITORAMENTO CONTÍNUO DA GLICOSE",
+     "precio": 350,
+     "cantidad": 2,
+     "trad": {
+      "en": {
+       "item": "FREESTYLE LIBRE 2PLUS - SENSOR DE MONITORAMENTO CONTÍNUO DA GLICOSE"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/43465459000173/2026/1729"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Medicamentos Solicitado em mandados judiciais\nSolicitação de ATA 1175  Pregão 123/26\nsolicitação devido ao cancelamento da ordem e compra 5549 pelo fornecedor.",
+     "detalle": "Item 2: 2 x R$ 350,00 = R$ 700,00 (FREESTYLE LIBRE 2PLUS - SENSOR DE MONITORAMENTO CONTÍNUO DA GLICOSE)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-49576416000141-1-000401-2026-diabetes-avaremed-distribuidora-de-medicamentos-l",
+   "fecha": "2026-12-23",
+   "ambito": "Penápolis - SP",
+   "organismo": "Prefeitura Municipal de Penápolis",
+   "procedimiento": "Dispensa (PNCP 49576416000141-1-000401/2026)",
+   "objeto": "Aquisição de Liraglutida 6 mg / mL cx 1 ou 3 canetas 3 mL destinada ao cumprimento de mandados judiciais",
+   "rubro": "diabetes",
+   "proveedor": "AVAREMED DISTRIBUIDORA DE MEDICAMENTOS LTDA",
+   "monto": 22589.1,
+   "moneda": "BRL",
+   "detalle": "Item 1: 90 x R$ 250,99 = R$ 22.589,10 (Liraglutida 6 mg / mL cx 1 ou 3 canetas 3 mL - Validade mínima de 1 ano)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Liraglutida 6 mg / mL cx 1 ou 3 canetas 3 mL - Validade mínima de 1 ano",
+     "precio": 250.9899,
+     "cantidad": 90,
+     "trad": {
+      "en": {
+       "item": "Liraglutida 6 mg / mL cx 1 ou 3 canetas 3 mL - Validade mínima de 1 ano"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/49576416000141/2026/401"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Aquisição de Liraglutida 6 mg / mL cx 1 ou 3 canetas 3 mL destinada ao cumprimento de mandados judiciais",
+     "detalle": "Item 1: 90 x R$ 250,99 = R$ 22.589,10 (Liraglutida 6 mg / mL cx 1 ou 3 canetas 3 mL - Validade mínima de 1 ano)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-00394429000100-1-003431-2026-imagenes-alison-junio-lucena-cordeiro-44356330862",
+   "fecha": "2026-12-23",
+   "ambito": "São Paulo - SP",
+   "organismo": "GRUPAMENTO DE APOIO DE SÃO PAULO",
+   "procedimiento": "Inexigibilidade (PNCP 00394429000100-1-003431/2026)",
+   "objeto": "Manutenção Aparelhos Médicos - Hospitalares",
+   "rubro": "imagenes",
+   "proveedor": "ALISON JUNIO LUCENA CORDEIRO 44356330862",
+   "monto": 11000,
+   "moneda": "BRL",
+   "detalle": "Item 1: 1 x R$ 11.000,00 = R$ 11.000,00 (Oportunidade 093_GAP-SP/007_BASP/2026 - Republicação\r\n\r\nFORNECIMENTO E INSTALAÇ…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Oportunidade 093_GAP-SP/007_BASP/2026 - Republicação\r\n\r\nFORNECIMENTO E INSTALAÇÃO DE CONJUNTO MECÂNICO PARA APARELHO DE…",
+     "precio": 11000,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "Oportunidade 093_GAP-SP/007_BASP/2026 - Republicação\r\n\r\nFORNECIMENTO E INSTALAÇÃO DE CONJUNTO MECÂNICO PARA APARELHO DE…"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/00394429000100/2026/3431"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Manutenção Aparelhos Médicos - Hospitalares",
+     "detalle": "Item 1: 1 x R$ 11.000,00 = R$ 11.000,00 (Oportunidade 093_GAP-SP/007_BASP/2026 - Republicação\r\n\r\nFORNECIMENTO E INSTALAÇ…)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-52359692000162-1-000191-2026-diabetes-auto-suture-do-brasil-ltda-",
+   "fecha": "2026-12-23",
+   "ambito": "Bom Jesus dos Perdões - SP",
+   "organismo": "SECRETARIA DE SAÚDE",
+   "procedimiento": "Inexigibilidade (PNCP 52359692000162-1-000191/2026)",
+   "objeto": "AQUISIÇÃO DE INSUMOS E DISPOSITIVOS MÉDICOS NECESSÁRIOS À CONTINUIDADE DO TRATAMENTO DA PACIENTE, INCLUINDO O TRANSMISSOR GUARDIAN 4 - MMT-7840W8, O GUARDIANSENSOR4-MMT-7040C8, O CONJUNTO DE INFUSÃO…",
+   "rubro": "diabetes",
+   "proveedor": "AUTO SUTURE DO BRASIL LTDA.",
+   "monto": 63655,
+   "moneda": "BRL",
+   "detalle": "Item 1: 1 x R$ 63.655,00 = R$ 63.655,00 (INSUMOS DIABETES - ORDEM JUDICIAL NATHALIA F. S.)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "INSUMOS DIABETES - ORDEM JUDICIAL NATHALIA F. S.",
+     "precio": 63655,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "INSUMOS DIABETES - ORDEM JUDICIAL NATHALIA F. S."
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/52359692000162/2026/191"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "AQUISIÇÃO DE INSUMOS E DISPOSITIVOS MÉDICOS NECESSÁRIOS À CONTINUIDADE DO TRATAMENTO DA PACIENTE, INCLUINDO O TRANSMISSOR GUARDIAN 4 - MMT-7840W8, O GUARDIANSENSOR4-MMT-7040C8, O CONJUNTO DE INFUSÃO…",
+     "detalle": "Item 1: 1 x R$ 63.655,00 = R$ 63.655,00 (INSUMOS DIABETES - ORDEM JUDICIAL NATHALIA F. S.)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-22855142000173-1-000099-2026-diabetes-distribuidora-brasil-coml-de-produtos-me",
+   "fecha": "2026-12-23",
+   "ambito": "Machadinho D'Oeste - RO",
+   "organismo": "MUNICÍPIO DE MACHADINHO D` OESTE/RO",
+   "procedimiento": "Inexigibilidade (PNCP 22855142000173-1-000099/2026)",
+   "objeto": "[LICITANET] -  FORMAÇÃO DE REGISTRO DE PREÇOS PARA EVENTUAL E FUTURA AQUISIÇÃO DE MEDICAMENTOS DA FARMÁCIA BÁSICA E HOSPITALAR.",
+   "rubro": "diabetes",
+   "proveedor": "DISTRIBUIDORA BRASIL COML DE PRODUTOS MEDICOS HOSPITALARES LTDA",
+   "monto": 10500,
+   "moneda": "BRL",
+   "detalle": "Item 8341040: 130000 x R$ 0,03 = R$ 3.900,00 (GLIBENCLAMIDA GLIBENCLAMIDA, DOSAGEM:5 MG GLIBENCLAMIDA, 5 MG. - COMPRIMIDO); Item 8341042: 30000 x R$ 0,22 = R$ 6.600,00 (GLICLAZIDA GLICLAZIDA, CONCENTRAÇÃO:60 MG, FORMA FARMACÊUTICA:LIBERAÇÃO PROLONG…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "GLIBENCLAMIDA GLIBENCLAMIDA, DOSAGEM:5 MG GLIBENCLAMIDA, 5 MG. - COMPRIMIDO",
+     "precio": 0.03,
+     "cantidad": 130000,
+     "trad": {
+      "en": {
+       "item": "GLIBENCLAMIDA GLIBENCLAMIDA, DOSAGEM:5 MG GLIBENCLAMIDA, 5 MG. - COMPRIMIDO"
+      }
+     }
+    },
+    {
+     "item": "GLICLAZIDA GLICLAZIDA, CONCENTRAÇÃO:60 MG, FORMA FARMACÊUTICA:LIBERAÇÃO PROLONGADA GLICLAZIDA, 60 MG, LIBERAÇO PROLONGA…",
+     "precio": 0.22,
+     "cantidad": 30000,
+     "trad": {
+      "en": {
+       "item": "GLICLAZIDA GLICLAZIDA, CONCENTRAÇÃO:60 MG, FORMA FARMACÊUTICA:LIBERAÇÃO PROLONGADA GLICLAZIDA, 60 MG, LIBERAÇO PROLONGA…"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/22855142000173/2026/99"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "[LICITANET] -  FORMAÇÃO DE REGISTRO DE PREÇOS PARA EVENTUAL E FUTURA AQUISIÇÃO DE MEDICAMENTOS DA FARMÁCIA BÁSICA E HOSPITALAR.",
+     "detalle": "Item 8341040: 130000 x R$ 0,03 = R$ 3.900,00 (GLIBENCLAMIDA GLIBENCLAMIDA, DOSAGEM:5 MG GLIBENCLAMIDA, 5 MG. - COMPRIMIDO); Item 8341042: 30000 x R$ 0,22 = R$ 6.600,00 (GLICLAZIDA GLICLAZIDA, CONCENTRAÇÃO:60 MG, FORMA FARMACÊUTICA:LIBERAÇÃO PROLONG…)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-22855142000173-1-000099-2026-diabetes-jgm-produtos-para-saude-ltda",
+   "fecha": "2026-12-23",
+   "ambito": "Machadinho D'Oeste - RO",
+   "organismo": "MUNICÍPIO DE MACHADINHO D` OESTE/RO",
+   "procedimiento": "Inexigibilidade (PNCP 22855142000173-1-000099/2026)",
+   "objeto": "[LICITANET] -  FORMAÇÃO DE REGISTRO DE PREÇOS PARA EVENTUAL E FUTURA AQUISIÇÃO DE MEDICAMENTOS DA FARMÁCIA BÁSICA E HOSPITALAR.",
+   "rubro": "diabetes",
+   "proveedor": "JGM PRODUTOS PARA SAUDE LTDA",
+   "monto": 11000,
+   "moneda": "BRL",
+   "detalle": "Item 8341041: 100000 x R$ 0,11 = R$ 11.000,00 (GLICLAZIDA GLICLAZIDA, CONCENTRAÇÃO:30 MG, FORMA FARMACÊUTICA:LIBERAÇÃO PROLONG…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "GLICLAZIDA GLICLAZIDA, CONCENTRAÇÃO:30 MG, FORMA FARMACÊUTICA:LIBERAÇÃO PROLONGADA GLICLAZIDA, 30 MG, LIBERAÇO CONTROLA…",
+     "precio": 0.11,
+     "cantidad": 100000,
+     "trad": {
+      "en": {
+       "item": "GLICLAZIDA GLICLAZIDA, CONCENTRAÇÃO:30 MG, FORMA FARMACÊUTICA:LIBERAÇÃO PROLONGADA GLICLAZIDA, 30 MG, LIBERAÇO CONTROLA…"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/22855142000173/2026/99"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "[LICITANET] -  FORMAÇÃO DE REGISTRO DE PREÇOS PARA EVENTUAL E FUTURA AQUISIÇÃO DE MEDICAMENTOS DA FARMÁCIA BÁSICA E HOSPITALAR.",
+     "detalle": "Item 8341041: 100000 x R$ 0,11 = R$ 11.000,00 (GLICLAZIDA GLICLAZIDA, CONCENTRAÇÃO:30 MG, FORMA FARMACÊUTICA:LIBERAÇÃO PROLONG…)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-22855142000173-1-000099-2026-diabetes-nossa-farma-comercio-de-medicamentos-e-e",
+   "fecha": "2026-12-23",
+   "ambito": "Machadinho D'Oeste - RO",
+   "organismo": "MUNICÍPIO DE MACHADINHO D` OESTE/RO",
+   "procedimiento": "Inexigibilidade (PNCP 22855142000173-1-000099/2026)",
+   "objeto": "[LICITANET] -  FORMAÇÃO DE REGISTRO DE PREÇOS PARA EVENTUAL E FUTURA AQUISIÇÃO DE MEDICAMENTOS DA FARMÁCIA BÁSICA E HOSPITALAR.",
+   "rubro": "diabetes",
+   "proveedor": "NOSSA FARMA COMERCIO DE MEDICAMENTOS E EQUIPAMENTOS HOSPITALARES LTDA",
+   "monto": 28700,
+   "moneda": "BRL",
+   "detalle": "Item 8341077: 80000 x R$ 0,10 = R$ 8.000,00 (METFORMINA CLORIDRATO METFORMINA CLORIDRATO, DOSAGEM:500 MG METFORMINA CLORIDRA…); Item 8341078: 230000 x R$ 0,09 = R$ 20.700,00 (METFORMINA CLORIDRATO METFORMINA CLORIDRATO, DOSAGEM:850 MG METFORMINA CLORIDRA…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "METFORMINA CLORIDRATO METFORMINA CLORIDRATO, DOSAGEM:500 MG METFORMINA CLORIDRATO, 500 MG. - COMPRIMIDO",
+     "precio": 0.1,
+     "cantidad": 80000,
+     "trad": {
+      "en": {
+       "item": "METFORMINA CLORIDRATO METFORMINA CLORIDRATO, DOSAGEM:500 MG METFORMINA CLORIDRATO, 500 MG. - COMPRIMIDO"
+      }
+     }
+    },
+    {
+     "item": "METFORMINA CLORIDRATO METFORMINA CLORIDRATO, DOSAGEM:850 MG METFORMINA CLORIDRATO, 850 MG. - COMPRIMIDO",
+     "precio": 0.09,
+     "cantidad": 230000,
+     "trad": {
+      "en": {
+       "item": "METFORMINA CLORIDRATO METFORMINA CLORIDRATO, DOSAGEM:850 MG METFORMINA CLORIDRATO, 850 MG. - COMPRIMIDO"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/22855142000173/2026/99"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "[LICITANET] -  FORMAÇÃO DE REGISTRO DE PREÇOS PARA EVENTUAL E FUTURA AQUISIÇÃO DE MEDICAMENTOS DA FARMÁCIA BÁSICA E HOSPITALAR.",
+     "detalle": "Item 8341077: 80000 x R$ 0,10 = R$ 8.000,00 (METFORMINA CLORIDRATO METFORMINA CLORIDRATO, DOSAGEM:500 MG METFORMINA CLORIDRA…); Item 8341078: 230000 x R$ 0,09 = R$ 20.700,00 (METFORMINA CLORIDRATO METFORMINA CLORIDRATO, DOSAGEM:850 MG METFORMINA CLORIDRA…)"
     }
    }
   },
@@ -704,6 +1131,214 @@
     "en": {
      "objeto": "AQUISIÇÃO EMERGENCIAL DE MEDICAMENTO(S) PARA ATENDER A DETERMINAÇÃO JUDICIAL DE DISPENSAÇÃO AO(A) USUÁRIO(A) LUIZA LOPES DA SILVA FREITAS",
      "detalle": "Item 1: 360 x R$ 9,90 = R$ 3.564,00 (EMPAGLIFLOZINA, associada com LINAGLIPTINA, 25MG + 5MG, comprimido.)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-08142655000106-1-000128-2026-cirugia-papelaria-santa-dulce-ltda",
+   "fecha": "2026-12-22",
+   "ambito": "Januário Cicco - RN",
+   "organismo": "MUNICÍPIO DE BOA SAÚDE",
+   "procedimiento": "Pregão - Eletrônico (PNCP 08142655000106-1-000128/2026)",
+   "objeto": "AQUISIÇÃO DE MATERIAIS DE EXPEDIENTE PARA ATENDER ÀS NECESSIDADES DA PREFEITURA MUNICIPAL DE BOA SAUDE/RN.",
+   "rubro": "cirugia",
+   "proveedor": "PAPELARIA SANTA DULCE LTDA",
+   "monto": 4660,
+   "moneda": "BRL",
+   "detalle": "Item 65: 30 x R$ 44,50 = R$ 1.335,00 (GRAMPEADOR PRODUZIDO EM ESTRUTURA METÁLICA COM REVESTIMENTO EM PLÁSTICO. RECOLH…); Item 66: 50 x R$ 9,17 = R$ 458,50 (GRAMPEADOR PRODUZIDO EM ESTRUTURA METÁLICA COM REVESTIMENTO EM PLÁSTICO. RECOLH…); Item 67: 50 x R$ 24,00 = R$ 1.200,00 (GRAMPEADOR PRODUZIDO EM ESTRUTURA METÁLICA COM \r\nREVESTIMENTO EM PLÁSTICO. RECO…); Item 68: 50 x R$ 33,33 = R$ 1.666,50 (GRAMPEADOR TAPECEIRO EM MATERIAL TERMOPLÁSTICO OU METÁLICA; UTILIZA GRAMPOS 106…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "GRAMPEADOR PRODUZIDO EM ESTRUTURA METÁLICA COM REVESTIMENTO EM PLÁSTICO. RECOLHIMENTO DO CARRO POR BRAÇO METÁLICO. PERF…",
+     "precio": 44.5,
+     "cantidad": 30,
+     "trad": {
+      "en": {
+       "item": "GRAMPEADOR PRODUZIDO EM ESTRUTURA METÁLICA COM REVESTIMENTO EM PLÁSTICO. RECOLHIMENTO DO CARRO POR BRAÇO METÁLICO. PERF…"
+      }
+     }
+    },
+    {
+     "item": "GRAMPEADOR PRODUZIDO EM ESTRUTURA METÁLICA COM REVESTIMENTO EM PLÁSTICO. RECOLHIMENTO DO CARRO POR BRAÇO METÁLICO. PERF…",
+     "precio": 9.17,
+     "cantidad": 50,
+     "trad": {
+      "en": {
+       "item": "GRAMPEADOR PRODUZIDO EM ESTRUTURA METÁLICA COM REVESTIMENTO EM PLÁSTICO. RECOLHIMENTO DO CARRO POR BRAÇO METÁLICO. PERF…"
+      }
+     }
+    },
+    {
+     "item": "GRAMPEADOR PRODUZIDO EM ESTRUTURA METÁLICA COM \r\nREVESTIMENTO EM PLÁSTICO. RECOLHIMENTO DO CARRO POR \r\nBRAÇO METÁLICO.…",
+     "precio": 24,
+     "cantidad": 50,
+     "trad": {
+      "en": {
+       "item": "GRAMPEADOR PRODUZIDO EM ESTRUTURA METÁLICA COM \r\nREVESTIMENTO EM PLÁSTICO. RECOLHIMENTO DO CARRO POR \r\nBRAÇO METÁLICO.…"
+      }
+     }
+    },
+    {
+     "item": "GRAMPEADOR TAPECEIRO EM MATERIAL TERMOPLÁSTICO OU METÁLICA; UTILIZA GRAMPOS 106/4, 106/6 E 106/8 OU 6 À 10 MM.",
+     "precio": 33.33,
+     "cantidad": 50,
+     "trad": {
+      "en": {
+       "item": "GRAMPEADOR TAPECEIRO EM MATERIAL TERMOPLÁSTICO OU METÁLICA; UTILIZA GRAMPOS 106/4, 106/6 E 106/8 OU 6 À 10 MM."
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/08142655000106/2026/128"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "AQUISIÇÃO DE MATERIAIS DE EXPEDIENTE PARA ATENDER ÀS NECESSIDADES DA PREFEITURA MUNICIPAL DE BOA SAUDE/RN.",
+     "detalle": "Item 65: 30 x R$ 44,50 = R$ 1.335,00 (GRAMPEADOR PRODUZIDO EM ESTRUTURA METÁLICA COM REVESTIMENTO EM PLÁSTICO. RECOLH…); Item 66: 50 x R$ 9,17 = R$ 458,50 (GRAMPEADOR PRODUZIDO EM ESTRUTURA METÁLICA COM REVESTIMENTO EM PLÁSTICO. RECOLH…); Item 67: 50 x R$ 24,00 = R$ 1.200,00 (GRAMPEADOR PRODUZIDO EM ESTRUTURA METÁLICA COM \r\nREVESTIMENTO EM PLÁSTICO. RECO…); Item 68: 50 x R$ 33,33 = R$ 1.666,50 (GRAMPEADOR TAPECEIRO EM MATERIAL TERMOPLÁSTICO OU METÁLICA; UTILIZA GRAMPOS 106…)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-46151718000180-1-000849-2026-imagenes-cli-nica-me-dica-lagrotta-leite-ltda",
+   "fecha": "2026-12-22",
+   "ambito": "Birigui - SP",
+   "organismo": "PREFEITURA MUNICIPAL DE BIRIGUI - SP",
+   "procedimiento": "Inexigibilidade (PNCP 46151718000180-1-000849/2026)",
+   "objeto": "CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS MÉDICOS, SENDO CONSULTAS, EXAMES E PROCEDIMENTOS DE ESPECIALIDADES A SEREM REALIZADAS NO AMBULATÓRIO DE SAÚDE MENTAL, AMBULATÓRIO DE SAÚ…",
+   "rubro": "imagenes",
+   "proveedor": "CLÍNICA MÉDICA LAGROTTA & LEITE LTDA",
+   "monto": 46500,
+   "moneda": "BRL",
+   "detalle": "Item 1: 160 x R$ 162,50 = R$ 26.000,00 (ULTRASSONOGRAFIA MORFOLÓGICA FETAL); Item 2: 410 x R$ 50,00 = R$ 20.500,00 (ULTRASSONOGRAFIA)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "ULTRASSONOGRAFIA MORFOLÓGICA FETAL",
+     "precio": 162.5,
+     "cantidad": 160,
+     "trad": {
+      "en": {
+       "item": "ULTRASSONOGRAFIA MORFOLÓGICA FETAL"
+      }
+     }
+    },
+    {
+     "item": "ULTRASSONOGRAFIA",
+     "precio": 50,
+     "cantidad": 410,
+     "trad": {
+      "en": {
+       "item": "ULTRASSONOGRAFIA"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/46151718000180/2026/849"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS MÉDICOS, SENDO CONSULTAS, EXAMES E PROCEDIMENTOS DE ESPECIALIDADES A SEREM REALIZADAS NO AMBULATÓRIO DE SAÚDE MENTAL, AMBULATÓRIO DE SAÚ…",
+     "detalle": "Item 1: 160 x R$ 162,50 = R$ 26.000,00 (ULTRASSONOGRAFIA MORFOLÓGICA FETAL); Item 2: 410 x R$ 50,00 = R$ 20.500,00 (ULTRASSONOGRAFIA)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-46151718000180-1-000849-2026-imagenes-reali-servic-os-me-dicos-ltda",
+   "fecha": "2026-12-22",
+   "ambito": "Birigui - SP",
+   "organismo": "PREFEITURA MUNICIPAL DE BIRIGUI - SP",
+   "procedimiento": "Inexigibilidade (PNCP 46151718000180-1-000849/2026)",
+   "objeto": "CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS MÉDICOS, SENDO CONSULTAS, EXAMES E PROCEDIMENTOS DE ESPECIALIDADES A SEREM REALIZADAS NO AMBULATÓRIO DE SAÚDE MENTAL, AMBULATÓRIO DE SAÚ…",
+   "rubro": "imagenes",
+   "proveedor": "REALI SERVIÇOS MÉDICOS LTDA",
+   "monto": 61250,
+   "moneda": "BRL",
+   "detalle": "Item 4: 160 x R$ 162,50 = R$ 26.000,00 (ULTRASSONOGRAFIA MORFOLÓGICA FETAL); Item 5: 705 x R$ 50,00 = R$ 35.250,00 (ULTRASSONOGRAFIA)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "ULTRASSONOGRAFIA MORFOLÓGICA FETAL",
+     "precio": 162.5,
+     "cantidad": 160,
+     "trad": {
+      "en": {
+       "item": "ULTRASSONOGRAFIA MORFOLÓGICA FETAL"
+      }
+     }
+    },
+    {
+     "item": "ULTRASSONOGRAFIA",
+     "precio": 50,
+     "cantidad": 705,
+     "trad": {
+      "en": {
+       "item": "ULTRASSONOGRAFIA"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/46151718000180/2026/849"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS MÉDICOS, SENDO CONSULTAS, EXAMES E PROCEDIMENTOS DE ESPECIALIDADES A SEREM REALIZADAS NO AMBULATÓRIO DE SAÚDE MENTAL, AMBULATÓRIO DE SAÚ…",
+     "detalle": "Item 4: 160 x R$ 162,50 = R$ 26.000,00 (ULTRASSONOGRAFIA MORFOLÓGICA FETAL); Item 5: 705 x R$ 50,00 = R$ 35.250,00 (ULTRASSONOGRAFIA)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-46151718000180-1-000849-2026-imagenes-e-rnica-m-d-servic-os-me-dicos-ltda",
+   "fecha": "2026-12-22",
+   "ambito": "Birigui - SP",
+   "organismo": "PREFEITURA MUNICIPAL DE BIRIGUI - SP",
+   "procedimiento": "Inexigibilidade (PNCP 46151718000180-1-000849/2026)",
+   "objeto": "CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS MÉDICOS, SENDO CONSULTAS, EXAMES E PROCEDIMENTOS DE ESPECIALIDADES A SEREM REALIZADAS NO AMBULATÓRIO DE SAÚDE MENTAL, AMBULATÓRIO DE SAÚ…",
+   "rubro": "imagenes",
+   "proveedor": "ÉRNICA M. D. SERVIÇOS MÉDICOS LTDA",
+   "monto": 61250,
+   "moneda": "BRL",
+   "detalle": "Item 6: 160 x R$ 162,50 = R$ 26.000,00 (ULTRASSONOGRAFIA MORFOLÓGICA FETAL); Item 7: 705 x R$ 50,00 = R$ 35.250,00 (ULTRASSONOGRAFIA)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "ULTRASSONOGRAFIA MORFOLÓGICA FETAL",
+     "precio": 162.5,
+     "cantidad": 160,
+     "trad": {
+      "en": {
+       "item": "ULTRASSONOGRAFIA MORFOLÓGICA FETAL"
+      }
+     }
+    },
+    {
+     "item": "ULTRASSONOGRAFIA",
+     "precio": 50,
+     "cantidad": 705,
+     "trad": {
+      "en": {
+       "item": "ULTRASSONOGRAFIA"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/46151718000180/2026/849"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS MÉDICOS, SENDO CONSULTAS, EXAMES E PROCEDIMENTOS DE ESPECIALIDADES A SEREM REALIZADAS NO AMBULATÓRIO DE SAÚDE MENTAL, AMBULATÓRIO DE SAÚ…",
+     "detalle": "Item 6: 160 x R$ 162,50 = R$ 26.000,00 (ULTRASSONOGRAFIA MORFOLÓGICA FETAL); Item 7: 705 x R$ 50,00 = R$ 35.250,00 (ULTRASSONOGRAFIA)"
     }
    }
   },
@@ -2373,6 +3008,80 @@
    }
   },
   {
+   "id": "br-pncp-18279059000126-1-000225-2026-imagenes-aba-extintores-ltda",
+   "fecha": "2026-12-18",
+   "ambito": "Várzea da Palma - MG",
+   "organismo": "Unidade Única",
+   "procedimiento": "Dispensa (PNCP 18279059000126-1-000225/2026)",
+   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA O FORNECIMENTO E A SUBSTITUIÇÃO DE EXTINTORES DE INCÊNDIO, INCLUINDO A RETIRADA DOS EQUIPAMENTOS ATUALMENTE INSTALADOS, CONFORME AS ESPECIFICAÇÕES TÉCNICAS,…",
+   "rubro": "imagenes",
+   "proveedor": "ABA EXTINTORES LTDA",
+   "monto": 359.8,
+   "moneda": "BRL",
+   "detalle": "Item 4: 2 x R$ 179,90 = R$ 359,80 (EXTINTORES DIOXIDO DE CARBONOCO₂-6 KG LOCAIS: LAVANDERIA AREA LIMPA E SALA DE R…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "EXTINTORES DIOXIDO DE CARBONOCO₂-6 KG LOCAIS: LAVANDERIA AREA LIMPA E SALA DE RADIOLOGIA DA UNIDADE DE PRONTO ATENDIMEN…",
+     "precio": 179.9,
+     "cantidad": 2,
+     "trad": {
+      "en": {
+       "item": "EXTINTORES DIOXIDO DE CARBONOCO₂-6 KG LOCAIS: LAVANDERIA AREA LIMPA E SALA DE RADIOLOGIA DA UNIDADE DE PRONTO ATENDIMEN…"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/18279059000126/2026/225"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA O FORNECIMENTO E A SUBSTITUIÇÃO DE EXTINTORES DE INCÊNDIO, INCLUINDO A RETIRADA DOS EQUIPAMENTOS ATUALMENTE INSTALADOS, CONFORME AS ESPECIFICAÇÕES TÉCNICAS,…",
+     "detalle": "Item 4: 2 x R$ 179,90 = R$ 359,80 (EXTINTORES DIOXIDO DE CARBONOCO₂-6 KG LOCAIS: LAVANDERIA AREA LIMPA E SALA DE R…)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-76017474000108-1-000231-2026-imagenes-sigmamedica-assistencia-tecnica-hospital",
+   "fecha": "2026-12-18",
+   "ambito": "Guaratuba - PR",
+   "organismo": "Municipio de Guaratuba",
+   "procedimiento": "Dispensa (PNCP 76017474000108-1-000231/2026)",
+   "objeto": "Locação de aparelho de Raios X, para atender a demanda de alta temporada no Pronto Atendimento de Guaratuba",
+   "rubro": "imagenes",
+   "proveedor": "SIGMAMEDICA ASSISTENCIA TECNICA HOSPITALAR LTDA",
+   "monto": 11940,
+   "moneda": "BRL",
+   "detalle": "Item 1: 3 x R$ 3.980,00 = R$ 11.940,00 (Locação de Aparelho de Raio X Móvel Equipamento de raios-X móvel, analógico, mo…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Locação de Aparelho de Raio X Móvel Equipamento de raios-X móvel, analógico, montado sobre rodas.Potência do Gerador: A…",
+     "precio": 3980,
+     "cantidad": 3,
+     "trad": {
+      "en": {
+       "item": "Locação de Aparelho de Raio X Móvel Equipamento de raios-X móvel, analógico, montado sobre rodas.Potência do Gerador: A…"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/76017474000108/2026/231"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Locação de aparelho de Raios X, para atender a demanda de alta temporada no Pronto Atendimento de Guaratuba",
+     "detalle": "Item 1: 3 x R$ 3.980,00 = R$ 11.940,00 (Locação de Aparelho de Raio X Móvel Equipamento de raios-X móvel, analógico, mo…)"
+    }
+   }
+  },
+  {
    "id": "br-pncp-76206606000140-1-000628-2026-cirugia-g-girardi-comercio-de-produtos-farmaceut",
    "fecha": "2026-12-17",
    "ambito": "Foz do Iguaçu - PR",
@@ -3818,6 +4527,43 @@
    }
   },
   {
+   "id": "br-pncp-17935396000161-1-000218-2026-diabetes-cofarminas-comercio-de-produtos-farmaceu",
+   "fecha": "2026-12-16",
+   "ambito": "Camanducaia - MG",
+   "organismo": "Prefeitura Municipal de Camanducaia-MG",
+   "procedimiento": "Dispensa (PNCP 17935396000161-1-000218/2026)",
+   "objeto": "ENVENTUAL E FUTURA AQUISIÇÃO DE MATERIAIS DE ENFERMAGEM",
+   "rubro": "diabetes",
+   "proveedor": "COFARMINAS COMERCIO DE PRODUTOS FARMACEUTICOS LTDA",
+   "monto": 27445.5,
+   "moneda": "BRL",
+   "detalle": "Item 13: 1070 x R$ 25,65 = R$ 27.445,50 (TIRA REAGENTE DE GLICEMIA.)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "TIRA REAGENTE DE GLICEMIA.",
+     "precio": 25.65,
+     "cantidad": 1070,
+     "trad": {
+      "en": {
+       "item": "TIRA REAGENTE DE GLICEMIA."
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/17935396000161/2026/218"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "ENVENTUAL E FUTURA AQUISIÇÃO DE MATERIAIS DE ENFERMAGEM",
+     "detalle": "Item 13: 1070 x R$ 25,65 = R$ 27.445,50 (TIRA REAGENTE DE GLICEMIA.)"
+    }
+   }
+  },
+  {
    "id": "br-pncp-46854998000192-1-000803-2026-medicsolution-produtos-medico-hospitalar",
    "fecha": "2026-12-15",
    "ambito": "São Paulo - SP",
@@ -4566,6 +5312,53 @@
     "en": {
      "objeto": "ATENDIMENTO  MEDICO NA ESPECIALIDADE DE CARDIOLOGISTA INTERVENCIONISTA   DESTINADO AO CUMPRIMENTO DE DETERMINACAO JUDICIAL - PROCESSO NOVO",
      "detalle": "Item 1: 1 x R$ 800,00 = R$ 800,00 (ATENDIMENTO MEDICO - PARA AVALIACAO - NA ESPECIALIDADE DE DE CARDIOLOGIA INTERV…)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-45317955000105-1-000188-2026-imagenes-eizo-servicos-de-diagnosticos-ltda",
+   "fecha": "2026-12-14",
+   "ambito": "Itirapuã - SP",
+   "organismo": "Prefeitura Municipal de Itirapuã",
+   "procedimiento": "Dispensa (PNCP 45317955000105-1-000188/2026)",
+   "objeto": "CONTRATAÇÃO DE SERVIÇOS ESPECIALIZADOS PARA REALIZAÇÃO DE EXAMES DE DIAGNÓSTICO POR IMAGEM RELACIONADOS À SAÚDE DA MULHER",
+   "rubro": "imagenes",
+   "proveedor": "EIZO SERVICOS DE DIAGNOSTICOS LTDA",
+   "monto": 9085,
+   "moneda": "BRL",
+   "detalle": "Item 1: 2 x R$ 120,00 = R$ 240,00 (ULTRASSONOGRAFIA DE MAMA); Item 2: 61 x R$ 145,00 = R$ 8.845,00 (MAMOGRAFIA BILATERAL)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "ULTRASSONOGRAFIA DE MAMA",
+     "precio": 120,
+     "cantidad": 2,
+     "trad": {
+      "en": {
+       "item": "ULTRASSONOGRAFIA DE MAMA"
+      }
+     }
+    },
+    {
+     "item": "MAMOGRAFIA BILATERAL",
+     "precio": 145,
+     "cantidad": 61,
+     "trad": {
+      "en": {
+       "item": "MAMOGRAFIA BILATERAL"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/45317955000105/2026/188"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "CONTRATAÇÃO DE SERVIÇOS ESPECIALIZADOS PARA REALIZAÇÃO DE EXAMES DE DIAGNÓSTICO POR IMAGEM RELACIONADOS À SAÚDE DA MULHER",
+     "detalle": "Item 1: 2 x R$ 120,00 = R$ 240,00 (ULTRASSONOGRAFIA DE MAMA); Item 2: 61 x R$ 145,00 = R$ 8.845,00 (MAMOGRAFIA BILATERAL)"
     }
    }
   },
@@ -6378,6 +7171,53 @@
    }
   },
   {
+   "id": "br-pncp-12998458000160-1-001863-2026-diabetes-gemeli-medical-ltda",
+   "fecha": "2026-12-01",
+   "ambito": "São José dos Campos - SP",
+   "organismo": "SECRETARIA DE SAUDE",
+   "procedimiento": "Dispensa (PNCP 12998458000160-1-001863/2026)",
+   "objeto": "RC 8655 2026 SD4561 2026  EQUIPAMENTO PARA LEITURA DE USO EM CONJUNTO COM SENSOR DE MONITORAMENTO CONTINUO PARA MEDICAO DE GLICOSE INTERSTICIAL CONECTIVIDADE ATRAVES DE PORTA USB, COMUNICACAO RFID PA…",
+   "rubro": "diabetes",
+   "proveedor": "GEMELI MEDICAL LTDA",
+   "monto": 2512.8,
+   "moneda": "BRL",
+   "detalle": "Item 1: 1 x R$ 364,80 = R$ 364,80 (EQUIPAMENTO PARA LEITURA DE USO EM CONJUNTO COM SENSOR DE MONITORAMENTO CONTINU…); Item 2: 6 x R$ 358,00 = R$ 2.148,00 (SENSOR DE MONITORAMENTO CONTINUO A SER UTILIZADO COM O APLICATIVO COMPATIVEL PA…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "EQUIPAMENTO PARA LEITURA DE USO EM CONJUNTO COM SENSOR DE MONITORAMENTO CONTINUO PARA MEDICAO DE GLICOSE INTERSTICIAL C…",
+     "precio": 364.8,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "EQUIPAMENTO PARA LEITURA DE USO EM CONJUNTO COM SENSOR DE MONITORAMENTO CONTINUO PARA MEDICAO DE GLICOSE INTERSTICIAL C…"
+      }
+     }
+    },
+    {
+     "item": "SENSOR DE MONITORAMENTO CONTINUO A SER UTILIZADO COM O APLICATIVO COMPATIVEL PARA MEDICAO DOS NIVEIS DE GLICOSE DO LIQU…",
+     "precio": 358,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "SENSOR DE MONITORAMENTO CONTINUO A SER UTILIZADO COM O APLICATIVO COMPATIVEL PARA MEDICAO DOS NIVEIS DE GLICOSE DO LIQU…"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/12998458000160/2026/1863"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "RC 8655 2026 SD4561 2026  EQUIPAMENTO PARA LEITURA DE USO EM CONJUNTO COM SENSOR DE MONITORAMENTO CONTINUO PARA MEDICAO DE GLICOSE INTERSTICIAL CONECTIVIDADE ATRAVES DE PORTA USB, COMUNICACAO RFID PA…",
+     "detalle": "Item 1: 1 x R$ 364,80 = R$ 364,80 (EQUIPAMENTO PARA LEITURA DE USO EM CONJUNTO COM SENSOR DE MONITORAMENTO CONTINU…); Item 2: 6 x R$ 358,00 = R$ 2.148,00 (SENSOR DE MONITORAMENTO CONTINUO A SER UTILIZADO COM O APLICATIVO COMPATIVEL PA…)"
+    }
+   }
+  },
+  {
    "id": "br-pncp-44763928000101-1-000532-2026-diabetes-drogal-farmaceutica-ltda",
    "fecha": "2026-11-30",
    "ambito": "Mococa - SP",
@@ -6489,6 +7329,80 @@
    }
   },
   {
+   "id": "br-pncp-12998458000160-1-001857-2026-diabetes-futura-comercio-de-produtos-medicos-e-ho",
+   "fecha": "2026-11-26",
+   "ambito": "São José dos Campos - SP",
+   "organismo": "SECRETARIA DE SAUDE",
+   "procedimiento": "Dispensa (PNCP 12998458000160-1-001857/2026)",
+   "objeto": "RC 8705 2026 SD4580 2026  EMPAGLIFLOZINA 10MG  COMPRIMIDO",
+   "rubro": "diabetes",
+   "proveedor": "FUTURA COMERCIO DE PRODUTOS MEDICOS E HOSPITALARES LTDA",
+   "monto": 971.36,
+   "moneda": "BRL",
+   "detalle": "Item 1: 150 x R$ 6,48 = R$ 971,36 (EMPAGLIFLOZINA 10 MG  COMPRIMIDO)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "EMPAGLIFLOZINA 10 MG  COMPRIMIDO",
+     "precio": 6.4757,
+     "cantidad": 150,
+     "trad": {
+      "en": {
+       "item": "EMPAGLIFLOZINA 10 MG  COMPRIMIDO"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/12998458000160/2026/1857"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "RC 8705 2026 SD4580 2026  EMPAGLIFLOZINA 10MG  COMPRIMIDO",
+     "detalle": "Item 1: 150 x R$ 6,48 = R$ 971,36 (EMPAGLIFLOZINA 10 MG  COMPRIMIDO)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-12998458000160-1-001862-2026-diabetes-futura-comercio-de-produtos-medicos-e-ho",
+   "fecha": "2026-11-26",
+   "ambito": "São José dos Campos - SP",
+   "organismo": "SECRETARIA DE SAUDE",
+   "procedimiento": "Dispensa (PNCP 12998458000160-1-001862/2026)",
+   "objeto": "RC 7291 2026 SD3851 2026  EMPAGLIFLOZINA 25MG  COMPRIMIDO",
+   "rubro": "diabetes",
+   "proveedor": "FUTURA COMERCIO DE PRODUTOS MEDICOS E HOSPITALARES LTDA",
+   "monto": 1942.71,
+   "moneda": "BRL",
+   "detalle": "Item 1: 300 x R$ 6,48 = R$ 1.942,71 (EMPAGLIFLOZINA 25 MG  COMPRIMIDO)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "EMPAGLIFLOZINA 25 MG  COMPRIMIDO",
+     "precio": 6.4757,
+     "cantidad": 300,
+     "trad": {
+      "en": {
+       "item": "EMPAGLIFLOZINA 25 MG  COMPRIMIDO"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/12998458000160/2026/1862"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "RC 7291 2026 SD3851 2026  EMPAGLIFLOZINA 25MG  COMPRIMIDO",
+     "detalle": "Item 1: 300 x R$ 6,48 = R$ 1.942,71 (EMPAGLIFLOZINA 25 MG  COMPRIMIDO)"
+    }
+   }
+  },
+  {
    "id": "br-pncp-46578498000175-1-000479-2026-diabetes-oeste-sul-cirurgica-ltda",
    "fecha": "2026-11-25",
    "ambito": "Itanhaém - SP",
@@ -6596,6 +7510,80 @@
     "en": {
      "objeto": "SECRETARIA DE SAÚDE - ABERTURA DE PROCESSO LICITATÓRIO COM REGISTRO DE PREÇOS PARA POSSÍVEL\r\nAQUISIÇÃO DE MATERIAL MÉDICO-HOSPITALAR A FIM DE ATENDER A UPA- UNIDADE DE PRONTO ATENDIMENTO,\r\nSAMU, REDE…",
      "detalle": "Item 13: 8000 x R$ 0,24 = R$ 1.919,20 (LÂMINA DE BISTURI Nº 23 EM AÇO CARBONO ESTÉRIL; C/ PERFEITO ACABAMENTO S/ SINAI…)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-12998458000160-1-001854-2026-diabetes-drogaria-sao-lucas-de-sjcampos-ltda",
+   "fecha": "2026-11-25",
+   "ambito": "São José dos Campos - SP",
+   "organismo": "SECRETARIA DE SAUDE",
+   "procedimiento": "Dispensa (PNCP 12998458000160-1-001854/2026)",
+   "objeto": "RC 7304 2026 SD3857 2026  GLICAZIDA 60MG  COMPRIMIDO DE LIBERACAO PROLOGADA",
+   "rubro": "diabetes",
+   "proveedor": "DROGARIA SAO LUCAS DE SJCAMPOS LTDA",
+   "monto": 1395,
+   "moneda": "BRL",
+   "detalle": "Item 1: 450 x R$ 3,10 = R$ 1.395,00 (GLICLAZIDA 60MG  COMPRIMIDO DE LIBERACAO PROLONGADA)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "GLICLAZIDA 60MG  COMPRIMIDO DE LIBERACAO PROLONGADA",
+     "precio": 3.1,
+     "cantidad": 450,
+     "trad": {
+      "en": {
+       "item": "GLICLAZIDA 60MG  COMPRIMIDO DE LIBERACAO PROLONGADA"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/12998458000160/2026/1854"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "RC 7304 2026 SD3857 2026  GLICAZIDA 60MG  COMPRIMIDO DE LIBERACAO PROLOGADA",
+     "detalle": "Item 1: 450 x R$ 3,10 = R$ 1.395,00 (GLICLAZIDA 60MG  COMPRIMIDO DE LIBERACAO PROLONGADA)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-12998458000160-1-001861-2026-diabetes-c-b-s-medico-cientifica-ltda-",
+   "fecha": "2026-11-23",
+   "ambito": "São José dos Campos - SP",
+   "organismo": "SECRETARIA DE SAUDE",
+   "procedimiento": "Dispensa (PNCP 12998458000160-1-001861/2026)",
+   "objeto": "RC 7896 2026 SD4166 2026  AGULHA DESCARTAVEL PARA CANETA DE INSULINA DIMENSAO COMPRIMENTO 8 MM X CALIBRE 0,25 MM, CONFECCIONADA EM ACO INOXIDAVEL, SILICONIZADA, NIVELADA, POLIDA, CILINDRICA, RETA, OC…",
+   "rubro": "diabetes",
+   "proveedor": "C.B.S. MEDICO CIENTIFICA LTDA.",
+   "monto": 448,
+   "moneda": "BRL",
+   "detalle": "Item 1: 700 x R$ 0,64 = R$ 448,00 (AGULHA DESCARTAVEL PARA CANETA DE INSULINA DIMENSAO COMPRIMENTO 8 MM X CALIBRE…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "AGULHA DESCARTAVEL PARA CANETA DE INSULINA DIMENSAO COMPRIMENTO 8 MM X CALIBRE 0,25 MM,  CONFECCIONADA EM ACO INOXIDAVE…",
+     "precio": 0.64,
+     "cantidad": 700,
+     "trad": {
+      "en": {
+       "item": "AGULHA DESCARTAVEL PARA CANETA DE INSULINA DIMENSAO COMPRIMENTO 8 MM X CALIBRE 0,25 MM,  CONFECCIONADA EM ACO INOXIDAVE…"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/12998458000160/2026/1861"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "RC 7896 2026 SD4166 2026  AGULHA DESCARTAVEL PARA CANETA DE INSULINA DIMENSAO COMPRIMENTO 8 MM X CALIBRE 0,25 MM, CONFECCIONADA EM ACO INOXIDAVEL, SILICONIZADA, NIVELADA, POLIDA, CILINDRICA, RETA, OC…",
+     "detalle": "Item 1: 700 x R$ 0,64 = R$ 448,00 (AGULHA DESCARTAVEL PARA CANETA DE INSULINA DIMENSAO COMPRIMENTO 8 MM X CALIBRE…)"
     }
    }
   },
@@ -7006,6 +7994,43 @@
     "en": {
      "objeto": "SECRETARIA DE SAÚDE - ABERTURA DE PROCESSO LICITATÓRIO COM REGISTRO DE PREÇOS PARA POSSÍVEL AQUISIÇÃO DE MATERIAL MÉDICO HOSPITALAR A FIM DE ATENDER À UNIDADES DE SAÚDE PELO PERÍODO DE 12 MESES",
      "detalle": "Item 22: 750000 x R$ 0,11 = R$ 82.500,00 (LANCETA DESCARTÁVEL P/ COLETA DE SANGUE CAPILAR; CORPO E GATILHO COMPOSTOS POR…)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-46947396000180-1-000036-2026-cirugia-felix-medica-hospitalar-ltda",
+   "fecha": "2026-11-17",
+   "ambito": "Indiaporã - SP",
+   "organismo": "PREFEITURA MUNICIPAL DE INDIAPORÃ - SP",
+   "procedimiento": "Pregão - Eletrônico (PNCP 46947396000180-1-000036/2026)",
+   "objeto": "Contratação de empresa especializada para o fornecimento de equipamentos, aparelhos, mobiliários, materiais permanentes, utensílios e acessórios diversos, compreendendo compressor de ar odontológico…",
+   "rubro": "cirugia",
+   "proveedor": "FELIX MEDICA HOSPITALAR LTDA",
+   "monto": 15000,
+   "moneda": "BRL",
+   "detalle": "Item 11: 1 x R$ 15.000,00 = R$ 15.000,00 (FOCO CIRÚRGICO PORTÁTIL)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "FOCO CIRÚRGICO PORTÁTIL",
+     "precio": 15000,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "FOCO CIRÚRGICO PORTÁTIL"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/46947396000180/2026/36"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Contratação de empresa especializada para o fornecimento de equipamentos, aparelhos, mobiliários, materiais permanentes, utensílios e acessórios diversos, compreendendo compressor de ar odontológico…",
+     "detalle": "Item 11: 1 x R$ 15.000,00 = R$ 15.000,00 (FOCO CIRÚRGICO PORTÁTIL)"
     }
    }
   },
@@ -8285,6 +9310,2843 @@
    }
   },
   {
+   "id": "br-pncp-08876104000176-1-000036-2026-imagenes-med-mais-servicos-de-saude-e-odontologia",
+   "fecha": "2026-07-29",
+   "ambito": "Passagem - PB",
+   "organismo": "Prefeitura Municipal de Passagem",
+   "procedimiento": "Pregão - Eletrônico (PNCP 08876104000176-1-000036/2026)",
+   "objeto": "[Portal de Compras Públicas] - Contratação de empresa prestadora de serviços de saúde, visando realização de exames laboratoriais (no município) e de imagem para atender as necessidades do município…",
+   "rubro": "imagenes",
+   "proveedor": "MED & MAIS SERVICOS DE SAUDE E ODONTOLOGIA LTDA",
+   "monto": 148997.66,
+   "moneda": "BRL",
+   "detalle": "Item 1: 12 x R$ 142,50 = R$ 1.710,00 (LOTE 1 - Densitometria - DENSITOMETRIA OSSEA); Item 2: 8 x R$ 142,50 = R$ 1.140,00 (LOTE 1 - Densitometria - DENSITOMETRIA OSSEA JOVEM); Item 12: 6 x R$ 150,00 = R$ 900,00 (LOTE 3 - SETOR MAMOGRAFIA - MAMOGRAFIA - MARCACAO PRE-CIRURGICA); Item 13: 6 x R$ 150,00 = R$ 900,00 (LOTE 3 - SETOR MAMOGRAFIA - MAMOGRAFIA DIGITAL BILATERAL); Item 14: 15 x R$ 150,00 = R$ 2.250,00 (LOTE 3 - SETOR MAMOGRAFIA - MAMOGRAFIA DIGITAL UNILATERAL); Item 16: 6 x R$ 58,97 = R$ 353,82 (LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX CLISTER OPACO COM DUPLO CONTRASTE); Item 17: 6 x R$ 58,97 = R$ 353,82 (LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX DACRIOCISTOGRAFIA); Item 18: 6 x R$ 58,97 = R$ 353,82 (LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX ESOFAGO-ESTOMAGO-DUODENO (SERIOGRAFI…); Item 19: 6 x R$ 58,97 = R$ 353,82 (LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX ESOFAGOGRAMA); Item 20: 6 x R$ 58,97 = R$ 353,82 (LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX FISTULOGRAFIA); Item 21: 6 x R$ 58,97 = R$ 353,82 (LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX HISTEROSALPINGOGRAFIA); Item 22: 6 x R$ 58,97 = R$ 353,82 (LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX PARA ESTUDO DO DELGADO C/DUPLO CONTR…); Item 23: 6 x R$ 58,97 = R$ 353,82 (LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX SIALOGRAFIA); Item 24: 6 x R$ 58,97 = R$ 353,82 (LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX TRANSITO INTESTINAL); Item 25: 6 x R$ 58,97 = R$ 353,82 (LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX URETROCISTOGRAFIA); Item 26: 6 x R$ 58,97 = R$ 353,82 (LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX UROGRAFIA EXCRETORA); Item 27: 6 x R$ 58,97 = R$ 353,82 (LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX UROGRAFIA EXCRETORA MINUTADA 1-2-3); Item 28: 6 x R$ 58,97 = R$ 353,82 (LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX UROGRAFIA VENOSA -NEFROTOMOGRAFIAS); Item 29: 8 x R$ 49,88 = R$ 399,04 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ABDOME (AP DEC+AP ORT)); Item 30: 6 x R$ 49,88 = R$ 299,28 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ABDOME (AP DEC+AP ORT+PA TORAX)); Item 31: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ABDOME (AP ORTOSTATICO)); Item 32: 6 x R$ 49,88 = R$ 299,28 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ABDOME (AP+LATERAL/LOCALIZADA)); Item 33: 6 x R$ 49,88 = R$ 299,28 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ABDOME (PA PRONO)); Item 34: 10 x R$ 49,88 = R$ 498,80 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ABDOME (PERFIL DEC DORSAL)); Item 35: 10 x R$ 49,88 = R$ 498,80 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ABDOME AGUDO ( 3 INCIDENCIAS)); Item 36: 10 x R$ 49,88 = R$ 498,80 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ABDOME SIMPLES (AP)); Item 37: 3 x R$ 49,88 = R$ 149,64 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ANTEBRACO); Item 38: 6 x R$ 49,88 = R$ 299,28 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ANTEPE DIREITA ( AP+OBLIQUA)); Item 39: 6 x R$ 49,88 = R$ 299,28 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ANTEPE ESQUERDA ( AP+OBLIQUA)); Item 40: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARCOS COSTAIS ANT UNI (PA+OBLIQUA)); Item 41: 6 x R$ 49,88 = R$ 299,28 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARCOS COSTAIS POST UNI (PA+OBLIQUA)); Item 42: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARCOS ZIGOMATICOS OU MALAR OU APOFISES EST…); Item 43: 3 x R$ 49,88 = R$ 149,64 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACAO ACROMIOCLAVICULAR); Item 44: 6 x R$ 49,88 = R$ 299,28 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACAO COXOFEMORAL DIREITA); Item 45: 6 x R$ 49,88 = R$ 299,28 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACAO COXOFEMORAL ESQUERDA); Item 46: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACAO ESCAPULOUMERAL DIREITA); Item 47: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACAO ESCAPULOUMERAL ESQUERDA); Item 48: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACAO ESTERNOCLAVICULAR); Item 49: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACAO TEMPORO-MANDIBULAR (ATM) BILAT…); Item 50: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACAO TEMPORO-MANDIBULAR (ATM) DIREI…); Item 51: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACAO TEMPORO-MANDIBULAR (ATM) ESQUE…); Item 52: 3 x R$ 49,88 = R$ 149,64 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACAO TIBIOTARSICA DIREITA); Item 53: 3 x R$ 49,88 = R$ 149,64 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACAO TIBIOTARSICA ESQUERDA); Item 54: 3 x R$ 49,88 = R$ 149,64 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACOES SACROILIACAS); Item 55: 3 x R$ 49,88 = R$ 149,64 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX BACIA (AP)); Item 56: 3 x R$ 49,88 = R$ 149,64 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX BACIA (AP+OBLIQUAS)); Item 57: 3 x R$ 49,88 = R$ 149,64 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX BACIA (AP+RA)); Item 58: 3 x R$ 49,88 = R$ 149,64 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX BACIA (INLET+OUTLET)); Item 59: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX BRACO DIREITO (AP+PERFIL)); Item 60: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX BRACO ESQUERDO (AP+PERFIL)); Item 61: 5 x R$ 49,88 = R$ 249,40 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX CALCANEO); Item 62: 7 x R$ 49,88 = R$ 349,16 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX CAVUM); Item 63: 5 x R$ 49,88 = R$ 249,40 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX CLAVICULA); Item 64: 7 x R$ 49,88 = R$ 349,16 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA CERVICAL (AP+PERFIL)); Item 65: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA CERVICAL (AP+PERFIL+AP TRANSORAL)); Item 66: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA CERVICAL (AP+PERFIL+AP TRANSORAL+OB…); Item 67: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA CERVICAL (AP+PERFIL+TO+FLEXAO)); Item 68: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA CERVICAL (AP+PERFIL+TO+OBLIQUAS)); Item 69: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA CERVICAL FUNCIONAL/DINAMICA); Item 70: 7 x R$ 49,88 = R$ 349,16 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA CERVICAL TRAUMA. (AP+P NADADOR)); Item 71: 7 x R$ 49,88 = R$ 349,16 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA CERVICAL TRAUMA. (AP+P+NADADOR+OBLI…); Item 72: 6 x R$ 49,88 = R$ 299,28 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA CERVICAL TRAUMA. (AP+P+OBLIQUAS)); Item 73: 6 x R$ 49,88 = R$ 299,28 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA CERVICAL TRAUMA. (AP+PERFIL)); Item 74: 7 x R$ 49,88 = R$ 349,16 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA DORSAL (AP+PERFIL)); Item 75: 5 x R$ 49,88 = R$ 249,40 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA DORSAL (AP+PERFIL+OBLIQUAS)); Item 76: 19 x R$ 49,88 = R$ 947,72 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA DORSO-LOMBAR); Item 77: 6 x R$ 49,88 = R$ 299,28 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA DORSO-LOMBAR DINAMICA); Item 78: 6 x R$ 49,88 = R$ 299,28 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA DORSO-LOMBAR P/ESCOLIOSE (AP INCLIN…); Item 79: 6 x R$ 49,88 = R$ 299,28 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA LOMBAR ( P HIRPERFLEXAO-HIPEREXTENS…); Item 80: 6 x R$ 49,88 = R$ 299,28 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA LOMBO-SACRA (AP+PERFIL)); Item 81: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA LOMBO-SACRA (AP+PERFIL+OBLIQUAS+L5/…); Item 82: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA LOMBO-SACRA FUNCIONAL/DINAMICA); Item 83: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA PARA ESCOLIOSE DINAMICA); Item 84: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA SACRO-COCCIGEA (AP+PERFIL)); Item 85: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA TOTAL); Item 86: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX CORACAO E VASOS DA BASE); Item 87: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COSTELAS (POR HEMITORAX)); Item 88: 3 x R$ 49,88 = R$ 149,64 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COTOVELO DIREITO (AP+PERFIL)); Item 89: 3 x R$ 49,88 = R$ 149,64 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COTOVELO DIREITO (AP+PERFIL+OBLIQUAS)); Item 90: 3 x R$ 49,88 = R$ 149,64 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COTOVELO DIREITO (FLEXAO AGUDA-2 INCIDENCI…); Item 91: 3 x R$ 49,88 = R$ 149,64 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COTOVELO DIREITO (METODO DSE COYLE-2 INCID…); Item 92: 3 x R$ 49,88 = R$ 149,64 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COTOVELO DIREITO (PROJECOES P/ CABECA DO R…); Item 93: 3 x R$ 49,88 = R$ 149,64 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COTOVELO ESQUERDO (AP+PERFIL)); Item 94: 3 x R$ 49,88 = R$ 149,64 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COTOVELO ESQUERDO (AP+PERFIL+OBLIQUAS)); Item 95: 3 x R$ 49,88 = R$ 149,64 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COTOVELO ESQUERDO (FLEXAO AGUDA-2 INCIDENC…); Item 96: 3 x R$ 49,88 = R$ 149,64 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COTOVELO ESQUERDO (METODO DE COYLE-2 INCID…); Item 97: 3 x R$ 49,88 = R$ 149,64 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COTOVELO ESQUERDO (PROJECOES P/ CABECA DO…); Item 98: 5 x R$ 49,88 = R$ 249,40 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COXA); Item 99: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX CRANIO - 2 INCIDENCIAS); Item 100: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX CRANIO - 3 INCIDENCIAS); Item 101: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX CRANIO - 4 INCIDENCIAS); Item 102: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DA MAO DIREITA (AP+OBLIQUAS)); Item 103: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DA MAO DIREITA (AP+PERFIL)); Item 104: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DA MAO DIREITA (AP+PERFIL+OBLIQUAS)); Item 105: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DA MAO ESQUERDA (AP+OBLIQUA)); Item 106: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DA MAO ESQUERDA (AP+PERFIL)); Item 107: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DA MAO ESQUERDA (AP+PERFIL+OBLIQUA)); Item 108: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DE PE DIREITO (AP+OBLIQUA)); Item 109: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DE PE DIREITO (AP+PERFI+OBLIQUA)); Item 110: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DE PE DIREITO (AP+PERFIL)); Item 111: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DE PE DIREITO (AXIAL OU SESAMOIDE)); Item 112: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DE PE ESQUERDO (AP+OBLIQUA)); Item 113: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DE PE ESQUERDO (AP+PERFIL)); Item 114: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DE PE ESQUERDO (AP+PERFIL+OBLIQUA)); Item 115: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DE PE ESQUERDO (AXIAL OU SESAMOIDE)); Item 116: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DO PE DIREITO (AP+OBLIQUA)); Item 117: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ESCANOMETRIA DOS MEMBROS INFERIORES); Item 118: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ESCAPULA); Item 119: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ESTERNO (PERFIL+OAD)); Item 120: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX JOELHO DIREITO (AP/LATERAL/OBLIQUA)); Item 121: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX JOELHO DIREITO (AP+PERFIL)); Item 122: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX JOELHO DIREITO (AP+PERFIL+AXIAL)); Item 123: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX JOELHO DIREITO (AP+PERFIL+AXIAL+OBLIQUA IN…); Item 124: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX JOELHO ESQUERDO (AP/LATERAL/OBLIQUA)); Item 125: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX JOELHO ESQUERDO (AP+PERFIL)); Item 126: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX JOELHO ESQUERDO (AP+PERFIL+AXIAL)); Item 127: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX JOELHO ESQUERDO (AP+PERFIL+AXIAL+OBLIQUA I…); Item 128: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX MANDIBULA (PA+OBLIQUA)); Item 129: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX MANDIBULA (PA+OBLIQUA+TOWNE+TOWNE INVERT)); Item 130: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAO DIREITA (PA+OBLIQUA)); Item 131: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAO DIREITA (PA+PERFIL)); Item 132: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAO DIREITA (PA+PERFIL+OBLIQUA)); Item 133: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAO DIREITA (PERFIL EM LEQUE)); Item 134: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAO DIREITA (PERFILEM FLEXAO E EXTENSAO)); Item 135: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAO E PUNHO (IDADE OSSEA)); Item 136: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAO ESQUERDA ( PA+ OBLIQUA)); Item 137: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAO ESQUERDA ( PA+PERFIL)); Item 138: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAO ESQUERDA ( PA+PERFIL+OBLIQUA)); Item 139: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAO ESQUERDA ( PERFIL EMFLEXAO E EXTENSAO)); Item 140: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAO ESQUERDA (PERFIL EM LEQUE)); Item 141: 5 x R$ 49,88 = R$ 249,40 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX MASTOIDE BILATERAL); Item 142: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX MASTOIDE DIREITO); Item 143: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX MASTOIDE ESQUERDO); Item 144: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAXILAR (PA E OBLIQUA)); Item 145: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX MEDIASTINO (PA E PERFIL)); Item 146: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX OMBRO DIREITO); Item 147: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX OMBRO DIREITO (AP RI+AP RE+AXIAL)); Item 148: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX OMBRO DIREITO (AP RI+AP RE+AXIAL+AP ARTICU…); Item 149: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX OMBRO ESQUERDO); Item 150: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX OMBRO ESQUERDO (AP RI+AP RE+AXIAL)); Item 151: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX OMBRO ESQUERDO (AP RI+AP RE+AXIAL+AP ARTIC…); Item 152: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX OMBRO/ OMOPLATA DIREITO ( 3 INCIDENCIAS)); Item 153: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX OMBRO/ OMOPLATA ESQUERDO ( 3 INCIDENCIAS)); Item 154: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ORBITAS (PA+OBLIQUAS+HIRTZ)); Item 155: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ORBITAS (PA+OBLIQUAS+WATERS MODIFICADA)); Item 156: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX OSSOS DA FACE (PERFIL+WALTERS)); Item 157: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX OSSOS DA FACE (PERFIL+WATERS+HIRTZ)); Item 158: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX OSSOS DA FACE TRAUM. (PERFIL+WALTERS INV.)); Item 159: 3 x R$ 49,88 = R$ 149,64 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX OSSOS NASAIS (PA+PERFIL D=E+WARTS+AXIAL)); Item 160: 3 x R$ 49,88 = R$ 149,64 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX OSSOS NASAIS (PERFIL D=E+AXIAL)); Item 161: 3 x R$ 49,88 = R$ 149,64 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX OSSOS NASAIS (PERFIL D=E+WALTERSL)); Item 162: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX OSSOS PROPRIOS DO NARIZ); Item 163: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PANORAMICA DE MMI); Item 164: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PATELA DIREITA); Item 165: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PATELA DIREITA (AP+PERFIL+AXIAL PATELA)); Item 166: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PATELA ESQUERDA); Item 167: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PATELA ESQUERDA (AP+PERFIL+AXIAL PATELA)); Item 168: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE DIREITO (AP+OBLIQUA)); Item 169: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE DIREITO (AP+PERFIL COM CARGA)); Item 170: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE DIREITO (AP+PERFIL COM CARGA+OBLIQUA)); Item 171: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE DIREITO (AP+PERFIL)); Item 172: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE DIREITO (AP+PERFIL+OBLIQUA)); Item 173: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE DIREITO (PERFIL COM CARGA+OBLIQUAS)); Item 174: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE ESQUERDO (AP+OBLIQUA)); Item 175: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE ESQUERDO (AP+PERFIL COM CARGA)); Item 176: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE ESQUERDO (AP+PERFIL COM CARGA+OBLIQUA)); Item 177: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE ESQUERDO (AP+PERFIL)); Item 178: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE ESQUERDO (AP+PERFIL+OBLIQUA)); Item 179: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE ESQUERDO (PERFIL COM CARGA+OBLIQUA)); Item 180: 5 x R$ 49,88 = R$ 249,40 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PERNA); Item 181: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO DIREITO ( CANAL DO CARPO+PONTE DO CA…); Item 182: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO DIREITO (INC.PARA ESCAFOIDE)); Item 183: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO DIREITO (PA+OBLIQUA)); Item 184: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO DIREITO (PA+PERFIL)); Item 185: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO DIREITO (PA+PERFIL+OBLIQUA)); Item 186: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO E ANTEBRACO DISTAL DIREITO (PA+PERFI…); Item 187: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO E ANTEBRACO DISTAL ESQUERDO (PA E PE…); Item 188: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO ESQUERDO (CANAL DO CARPO+PONTE DO CA…); Item 189: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO ESQUERDO (INC. PARA ESCAFOIDE)); Item 190: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO ESQUERDO (PA FLEXAO RADIAL+PA FLEXAO…); Item 191: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO ESQUERDO (PA+OBLIQUA)); Item 192: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO ESQUERDO (PA+PERFIL)); Item 193: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO ESQUERDO (PA+PERFIL+OBLIQUA)); Item 194: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX QUADRIL BILATERAL (AP+RA)); Item 195: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX QUADRIL DIREITO (AP+RA)); Item 196: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX QUADRILESQUERDO (AP+RA)); Item 197: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX REGIAO ORBITARIA ( LOCALIZACAO DE CORPO ES…); Item 198: 5 x R$ 49,88 = R$ 249,40 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX SEIOS DA FACE ( CALDWELL+WATERS)); Item 199: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX SEIOS DA FACE (FN+MN)); Item 200: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX SEIOS DA FACE (LATERAL+CALDWELL+WATERS+HIR…); Item 201: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX SEIOS DA FACE (PERFIL+CALDWELL+WATERS)); Item 202: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX SEIOS DA FACE (WATERS)); Item 203: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX SELA TURCICA (2 INCIDENCIAS)); Item 204: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX SELA TURCICA (P+PERFIL+BRETTON)); Item 205: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORAX - 3 INCIDENCIAS); Item 206: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORAX - 4 INCIDENCIAS); Item 207: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORAX - 5 INCIDENCIAS); Item 208: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORAX (AP DECUBITO LATERAL)); Item 209: 12 x R$ 49,88 = R$ 598,56 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORAX (PA PADRAO OIT)); Item 210: 6 x R$ 49,88 = R$ 299,28 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORAX (PA)); Item 211: 3 x R$ 49,88 = R$ 149,64 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORAX (PA+PERFIL)); Item 212: 2 x R$ 49,88 = R$ 99,76 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORAX (PA+PERFIL+AP LORDOTICA)); Item 213: 2 x R$ 49,88 = R$ 99,76 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORNOZELO DIREITO (AP SOB ESTRESSE EM INV…); Item 214: 2 x R$ 49,88 = R$ 99,76 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORNOZELO DIREITO (AP+AP DA ART+PERFIL+OBL…); Item 215: 2 x R$ 49,88 = R$ 99,76 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORNOZELO DIREITO (AP+AP DA ARTICULACAO+PE…); Item 216: 2 x R$ 49,88 = R$ 99,76 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORNOZELO DIREITO (AP+PERFIL)); Item 217: 2 x R$ 49,88 = R$ 99,76 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORNOZELO DIREITO (AP+PERFIL+OBLIQUA)); Item 218: 2 x R$ 49,88 = R$ 99,76 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORNOZELO ESQUERDO (AP SOB ESTRESSE EM INV…); Item 219: 2 x R$ 49,88 = R$ 99,76 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORNOZELO ESQUERDO (AP+AP DA ART+PERFIL+OB…); Item 220: 2 x R$ 49,88 = R$ 99,76 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORNOZELO ESQUERDO (AP+AP DA ARTICULACAO+P…); Item 221: 2 x R$ 49,88 = R$ 99,76 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORNOZELO ESQUERDO (AP+PERFIL)); Item 222: 2 x R$ 49,88 = R$ 99,76 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORNOZELO DIREITO (AP+PERFIL).); Item 223: 2 x R$ 49,88 = R$ 99,76 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORNOZELO ESQUERDO (AP+PERFIL+OBLIQUA)); Item 224: 2 x R$ 49,88 = R$ 99,76 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX UMERO DIREITO (AP+PERFIL MEDIO E DISTAL)); Item 225: 2 x R$ 49,98 = R$ 99,96 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX UMERO DIREITO (AP+PERFIL)); Item 226: 2 x R$ 49,97 = R$ 99,94 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX UMERO ESQUERDO (AP+PERFIL MEDIO E DISTAL)); Item 227: 2 x R$ 49,97 = R$ 99,94 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX UMERO ESQUERDO (AP+PERFIL)); Item 228: 5 x R$ 700,00 = R$ 3.500,00 (LOTE 7 - TOMOGRAFIAS - TC ABDOME INFERIOR); Item 229: 5 x R$ 700,00 = R$ 3.500,00 (LOTE 7 - TOMOGRAFIAS - TC ABDOME SUPERIOR); Item 230: 7 x R$ 700,00 = R$ 4.900,00 (LOTE 7 - TOMOGRAFIAS - TC ABDOME TOTAL); Item 231: 3 x R$ 700,00 = R$ 2.100,00 (LOTE 7 - TOMOGRAFIAS - TC ABDOME TOTAL SEM CONTRASTE); Item 233: 1 x R$ 700,00 = R$ 700,00 (LOTE 7 - TOMOGRAFIAS - TC ADRENAIS); Item 234: 2 x R$ 700,00 = R$ 1.400,00 (LOTE 7 - TOMOGRAFIAS - TC APARELHO URINARIO); Item 235: 5 x R$ 700,00 = R$ 3.500,00 (LOTE 7 - TOMOGRAFIAS - TC APLICACAO CONTRASTE); Item 237: 3 x R$ 700,00 = R$ 2.100,00 (LOTE 7 - TOMOGRAFIAS - TC ARTICULACAO (ESTERNOCLAVICULAR OU OMBRO OU COTOVELO O…); Item 238: 1 x R$ 700,00 = R$ 700,00 (LOTE 7 - TOMOGRAFIAS - TC ARTICULACAO TEMPORO-MANDIBULAR (ATM)); Item 239: 3 x R$ 700,00 = R$ 2.100,00 (LOTE 7 - TOMOGRAFIAS - TC BACIA); Item 240: 2 x R$ 700,00 = R$ 1.400,00 (LOTE 7 - TOMOGRAFIAS - TC CAVUM); Item 241: 3 x R$ 700,00 = R$ 2.100,00 (LOTE 7 - TOMOGRAFIAS - TC COLUNA CERVICAL); Item 242: 2 x R$ 700,00 = R$ 1.400,00 (LOTE 7 - TOMOGRAFIAS - TC COLUNA LOMBAR); Item 243: 2 x R$ 700,00 = R$ 1.400,00 (LOTE 7 - TOMOGRAFIAS - TC COLUNA TORACICA); Item 244: 2 x R$ 700,00 = R$ 1.400,00 (LOTE 7 - TOMOGRAFIAS - TC COXA); Item 245: 10 x R$ 700,00 = R$ 7.000,00 (LOTE 7 - TOMOGRAFIAS - TC CRANIO); Item 246: 2 x R$ 700,00 = R$ 1.400,00 (LOTE 7 - TOMOGRAFIAS - TC FACE); Item 247: 2 x R$ 700,00 = R$ 1.400,00 (LOTE 7 - TOMOGRAFIAS - TC HIPOFISE (SELA TURCICA)); Item 248: 2 x R$ 700,00 = R$ 1.400,00 (LOTE 7 - TOMOGRAFIAS - TC MAO); Item 249: 3 x R$ 700,00 = R$ 2.100,00 (LOTE 7 - TOMOGRAFIAS - TC ORBITAS); Item 250: 3 x R$ 700,00 = R$ 2.100,00 (LOTE 7 - TOMOGRAFIAS - TC OSSOS TEMPORAIS (MASTOIDES)); Item 251: 4 x R$ 700,00 = R$ 2.800,00 (LOTE 7 - TOMOGRAFIAS - TC PESCOCO (PARTES MOLES, LARINGE, TIREOIDE, FARINGE E G…); Item 252: 4 x R$ 700,00 = R$ 2.800,00 (LOTE 7 - TOMOGRAFIAS - TC QUADRIL); Item 253: 5 x R$ 700,00 = R$ 3.500,00 (LOTE 7 - TOMOGRAFIAS - TC SEGMENTO APENDICULAR (BRACO OU ANTEBRACO OU MAO OU CO…); Item 254: 4 x R$ 700,00 = R$ 2.800,00 (LOTE 7 - TOMOGRAFIAS - TC SEIOS DA FACE); Item 255: 10 x R$ 700,00 = R$ 7.000,00 (LOTE 7 - TOMOGRAFIAS - TC TORAX); Item 256: 8 x R$ 90,00 = R$ 720,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US ABDOME COM PESQUISA DE RGE); Item 257: 25 x R$ 60,00 = R$ 1.500,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US ABDOME INFERIOR); Item 258: 25 x R$ 60,00 = R$ 1.500,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US ABDOME SUPERIOR); Item 259: 20 x R$ 89,99 = R$ 1.799,80 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US ABDOME TOTAL); Item 260: 15 x R$ 90,00 = R$ 1.350,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US ABDOMEN SUPERIOR COM PESQUISA DE REFLUXO); Item 261: 20 x R$ 60,00 = R$ 1.200,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US APARELHO URINARIO); Item 262: 10 x R$ 64,99 = R$ 649,90 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US ARTICULACOES); Item 263: 8 x R$ 60,00 = R$ 480,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US AXILA); Item 264: 8 x R$ 70,00 = R$ 560,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US BOLSA ESCROTAL); Item 265: 6 x R$ 80,00 = R$ 480,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US BOLSA ESCROTAL COM DOPPLER); Item 266: 8 x R$ 70,00 = R$ 560,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US CERVICAL); Item 267: 6 x R$ 80,00 = R$ 480,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US CERVICAL COM DOPPLER); Item 268: 6 x R$ 150,00 = R$ 900,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US DOPPLER DE CAROTIDAS); Item 269: 4 x R$ 300,00 = R$ 1.200,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US DOPPLER DE CAROTIDAS E VERTEBRAL); Item 270: 4 x R$ 70,00 = R$ 280,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US HEMITORAX); Item 271: 30 x R$ 55,00 = R$ 1.650,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US MAMAS); Item 272: 8 x R$ 63,00 = R$ 504,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US MAMAS COMPLEMENTAR); Item 273: 4 x R$ 67,50 = R$ 270,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US MAO); Item 274: 4 x R$ 55,00 = R$ 220,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US OBSTETRICA 1ø TRIMESTRE); Item 275: 6 x R$ 140,00 = R$ 840,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US OBSTETRICO 3D/4D); Item 276: 30 x R$ 4,99 = R$ 149,70 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US OBSTETRICO ACIMA DE 14 SEMANAS); Item 277: 4 x R$ 75,00 = R$ 300,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US OBSTETRICO COM DOPPLER); Item 278: 10 x R$ 74,99 = R$ 749,90 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US OBSTETRICO COM TRANSLUCENCIA NUCAL); Item 279: 30 x R$ 125,00 = R$ 3.750,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US OBSTETRICO MORFOLOGICO); Item 280: 8 x R$ 135,00 = R$ 1.080,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US OBSTETRICO PERFIL BIOFISICO FETAL); Item 281: 8 x R$ 60,00 = R$ 480,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US ORGAOS E ESTRUTURAS SUPERFICIAIS); Item 282: 8 x R$ 90,00 = R$ 720,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US PARA CONTROLE DE OVULACAO); Item 283: 8 x R$ 55,00 = R$ 440,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US PAREDE ABDOMINAL); Item 284: 6 x R$ 55,00 = R$ 330,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US PAREDE TORACICA); Item 285: 3 x R$ 55,00 = R$ 165,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US PENIS); Item 286: 6 x R$ 55,00 = R$ 330,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US PROSTATA VIA ABDOMINAL); Item 287: 8 x R$ 55,00 = R$ 440,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US RINS); Item 288: 6 x R$ 60,00 = R$ 360,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US SUPERFICIAL); Item 289: 10 x R$ 54,99 = R$ 549,90 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US TIREOIDE); Item 290: 6 x R$ 70,00 = R$ 420,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US TIREOIDE COM DOPPLER); Item 291: 6 x R$ 69,99 = R$ 419,94 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US TRANSFONTANELA); Item 292: 14 x R$ 54,99 = R$ 769,86 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US TRANSVAGINAL); Item 293: 8 x R$ 75,00 = R$ 600,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US TRANSVAGINAL COM DOPPLER)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "LOTE 1 - Densitometria - DENSITOMETRIA OSSEA",
+     "precio": 142.5,
+     "cantidad": 12,
+     "trad": {
+      "en": {
+       "item": "LOTE 1 - Densitometria - DENSITOMETRIA OSSEA"
+      }
+     }
+    },
+    {
+     "item": "LOTE 1 - Densitometria - DENSITOMETRIA OSSEA JOVEM",
+     "precio": 142.5,
+     "cantidad": 8,
+     "trad": {
+      "en": {
+       "item": "LOTE 1 - Densitometria - DENSITOMETRIA OSSEA JOVEM"
+      }
+     }
+    },
+    {
+     "item": "LOTE 3 - SETOR MAMOGRAFIA - MAMOGRAFIA - MARCACAO PRE-CIRURGICA",
+     "precio": 150,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "LOTE 3 - SETOR MAMOGRAFIA - MAMOGRAFIA - MARCACAO PRE-CIRURGICA"
+      }
+     }
+    },
+    {
+     "item": "LOTE 3 - SETOR MAMOGRAFIA - MAMOGRAFIA DIGITAL BILATERAL",
+     "precio": 150,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "LOTE 3 - SETOR MAMOGRAFIA - MAMOGRAFIA DIGITAL BILATERAL"
+      }
+     }
+    },
+    {
+     "item": "LOTE 3 - SETOR MAMOGRAFIA - MAMOGRAFIA DIGITAL UNILATERAL",
+     "precio": 150,
+     "cantidad": 15,
+     "trad": {
+      "en": {
+       "item": "LOTE 3 - SETOR MAMOGRAFIA - MAMOGRAFIA DIGITAL UNILATERAL"
+      }
+     }
+    },
+    {
+     "item": "LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX CLISTER OPACO COM DUPLO CONTRASTE",
+     "precio": 58.97,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX CLISTER OPACO COM DUPLO CONTRASTE"
+      }
+     }
+    },
+    {
+     "item": "LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX DACRIOCISTOGRAFIA",
+     "precio": 58.97,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX DACRIOCISTOGRAFIA"
+      }
+     }
+    },
+    {
+     "item": "LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX ESOFAGO-ESTOMAGO-DUODENO (SERIOGRAFIA)",
+     "precio": 58.97,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX ESOFAGO-ESTOMAGO-DUODENO (SERIOGRAFIA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX ESOFAGOGRAMA",
+     "precio": 58.97,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX ESOFAGOGRAMA"
+      }
+     }
+    },
+    {
+     "item": "LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX FISTULOGRAFIA",
+     "precio": 58.97,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX FISTULOGRAFIA"
+      }
+     }
+    },
+    {
+     "item": "LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX HISTEROSALPINGOGRAFIA",
+     "precio": 58.97,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX HISTEROSALPINGOGRAFIA"
+      }
+     }
+    },
+    {
+     "item": "LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX PARA ESTUDO DO DELGADO C/DUPLO CONTRASTE",
+     "precio": 58.97,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX PARA ESTUDO DO DELGADO C/DUPLO CONTRASTE"
+      }
+     }
+    },
+    {
+     "item": "LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX SIALOGRAFIA",
+     "precio": 58.97,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX SIALOGRAFIA"
+      }
+     }
+    },
+    {
+     "item": "LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX TRANSITO INTESTINAL",
+     "precio": 58.97,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX TRANSITO INTESTINAL"
+      }
+     }
+    },
+    {
+     "item": "LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX URETROCISTOGRAFIA",
+     "precio": 58.97,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX URETROCISTOGRAFIA"
+      }
+     }
+    },
+    {
+     "item": "LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX UROGRAFIA EXCRETORA",
+     "precio": 58.97,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX UROGRAFIA EXCRETORA"
+      }
+     }
+    },
+    {
+     "item": "LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX UROGRAFIA EXCRETORA MINUTADA 1-2-3",
+     "precio": 58.97,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX UROGRAFIA EXCRETORA MINUTADA 1-2-3"
+      }
+     }
+    },
+    {
+     "item": "LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX UROGRAFIA VENOSA -NEFROTOMOGRAFIAS",
+     "precio": 58.97,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX UROGRAFIA VENOSA -NEFROTOMOGRAFIAS"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ABDOME (AP DEC+AP ORT)",
+     "precio": 49.88,
+     "cantidad": 8,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ABDOME (AP DEC+AP ORT)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ABDOME (AP DEC+AP ORT+PA TORAX)",
+     "precio": 49.88,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ABDOME (AP DEC+AP ORT+PA TORAX)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ABDOME (AP ORTOSTATICO)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ABDOME (AP ORTOSTATICO)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ABDOME (AP+LATERAL/LOCALIZADA)",
+     "precio": 49.88,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ABDOME (AP+LATERAL/LOCALIZADA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ABDOME (PA PRONO)",
+     "precio": 49.88,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ABDOME (PA PRONO)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ABDOME (PERFIL DEC DORSAL)",
+     "precio": 49.88,
+     "cantidad": 10,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ABDOME (PERFIL DEC DORSAL)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ABDOME AGUDO ( 3 INCIDENCIAS)",
+     "precio": 49.88,
+     "cantidad": 10,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ABDOME AGUDO ( 3 INCIDENCIAS)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ABDOME SIMPLES (AP)",
+     "precio": 49.88,
+     "cantidad": 10,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ABDOME SIMPLES (AP)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ANTEBRACO",
+     "precio": 49.88,
+     "cantidad": 3,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ANTEBRACO"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ANTEPE DIREITA ( AP+OBLIQUA)",
+     "precio": 49.88,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ANTEPE DIREITA ( AP+OBLIQUA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ANTEPE ESQUERDA ( AP+OBLIQUA)",
+     "precio": 49.88,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ANTEPE ESQUERDA ( AP+OBLIQUA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARCOS COSTAIS ANT UNI (PA+OBLIQUA)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARCOS COSTAIS ANT UNI (PA+OBLIQUA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARCOS COSTAIS POST UNI (PA+OBLIQUA)",
+     "precio": 49.88,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARCOS COSTAIS POST UNI (PA+OBLIQUA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARCOS ZIGOMATICOS OU MALAR OU APOFISES ESTILOIDES",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARCOS ZIGOMATICOS OU MALAR OU APOFISES ESTILOIDES"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACAO ACROMIOCLAVICULAR",
+     "precio": 49.88,
+     "cantidad": 3,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACAO ACROMIOCLAVICULAR"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACAO COXOFEMORAL DIREITA",
+     "precio": 49.88,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACAO COXOFEMORAL DIREITA"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACAO COXOFEMORAL ESQUERDA",
+     "precio": 49.88,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACAO COXOFEMORAL ESQUERDA"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACAO ESCAPULOUMERAL DIREITA",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACAO ESCAPULOUMERAL DIREITA"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACAO ESCAPULOUMERAL ESQUERDA",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACAO ESCAPULOUMERAL ESQUERDA"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACAO ESTERNOCLAVICULAR",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACAO ESTERNOCLAVICULAR"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACAO TEMPORO-MANDIBULAR (ATM) BILATERAL",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACAO TEMPORO-MANDIBULAR (ATM) BILATERAL"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACAO TEMPORO-MANDIBULAR (ATM) DIREITA",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACAO TEMPORO-MANDIBULAR (ATM) DIREITA"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACAO TEMPORO-MANDIBULAR (ATM) ESQUERDA",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACAO TEMPORO-MANDIBULAR (ATM) ESQUERDA"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACAO TIBIOTARSICA DIREITA",
+     "precio": 49.88,
+     "cantidad": 3,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACAO TIBIOTARSICA DIREITA"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACAO TIBIOTARSICA ESQUERDA",
+     "precio": 49.88,
+     "cantidad": 3,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACAO TIBIOTARSICA ESQUERDA"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACOES SACROILIACAS",
+     "precio": 49.88,
+     "cantidad": 3,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACOES SACROILIACAS"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX BACIA (AP)",
+     "precio": 49.88,
+     "cantidad": 3,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX BACIA (AP)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX BACIA (AP+OBLIQUAS)",
+     "precio": 49.88,
+     "cantidad": 3,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX BACIA (AP+OBLIQUAS)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX BACIA (AP+RA)",
+     "precio": 49.88,
+     "cantidad": 3,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX BACIA (AP+RA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX BACIA (INLET+OUTLET)",
+     "precio": 49.88,
+     "cantidad": 3,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX BACIA (INLET+OUTLET)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX BRACO DIREITO (AP+PERFIL)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX BRACO DIREITO (AP+PERFIL)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX BRACO ESQUERDO (AP+PERFIL)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX BRACO ESQUERDO (AP+PERFIL)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX CALCANEO",
+     "precio": 49.88,
+     "cantidad": 5,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX CALCANEO"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX CAVUM",
+     "precio": 49.88,
+     "cantidad": 7,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX CAVUM"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX CLAVICULA",
+     "precio": 49.88,
+     "cantidad": 5,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX CLAVICULA"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA CERVICAL (AP+PERFIL)",
+     "precio": 49.88,
+     "cantidad": 7,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA CERVICAL (AP+PERFIL)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA CERVICAL (AP+PERFIL+AP TRANSORAL)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA CERVICAL (AP+PERFIL+AP TRANSORAL)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA CERVICAL (AP+PERFIL+AP TRANSORAL+OBLIQUAS)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA CERVICAL (AP+PERFIL+AP TRANSORAL+OBLIQUAS)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA CERVICAL (AP+PERFIL+TO+FLEXAO)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA CERVICAL (AP+PERFIL+TO+FLEXAO)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA CERVICAL (AP+PERFIL+TO+OBLIQUAS)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA CERVICAL (AP+PERFIL+TO+OBLIQUAS)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA CERVICAL FUNCIONAL/DINAMICA",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA CERVICAL FUNCIONAL/DINAMICA"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA CERVICAL TRAUMA. (AP+P NADADOR)",
+     "precio": 49.88,
+     "cantidad": 7,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA CERVICAL TRAUMA. (AP+P NADADOR)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA CERVICAL TRAUMA. (AP+P+NADADOR+OBLIQUAS)",
+     "precio": 49.88,
+     "cantidad": 7,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA CERVICAL TRAUMA. (AP+P+NADADOR+OBLIQUAS)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA CERVICAL TRAUMA. (AP+P+OBLIQUAS)",
+     "precio": 49.88,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA CERVICAL TRAUMA. (AP+P+OBLIQUAS)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA CERVICAL TRAUMA. (AP+PERFIL)",
+     "precio": 49.88,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA CERVICAL TRAUMA. (AP+PERFIL)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA DORSAL (AP+PERFIL)",
+     "precio": 49.88,
+     "cantidad": 7,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA DORSAL (AP+PERFIL)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA DORSAL (AP+PERFIL+OBLIQUAS)",
+     "precio": 49.88,
+     "cantidad": 5,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA DORSAL (AP+PERFIL+OBLIQUAS)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA DORSO-LOMBAR",
+     "precio": 49.88,
+     "cantidad": 19,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA DORSO-LOMBAR"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA DORSO-LOMBAR DINAMICA",
+     "precio": 49.88,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA DORSO-LOMBAR DINAMICA"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA DORSO-LOMBAR P/ESCOLIOSE (AP INCLINADO D-E)",
+     "precio": 49.88,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA DORSO-LOMBAR P/ESCOLIOSE (AP INCLINADO D-E)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA LOMBAR ( P HIRPERFLEXAO-HIPEREXTENSAO)",
+     "precio": 49.88,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA LOMBAR ( P HIRPERFLEXAO-HIPEREXTENSAO)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA LOMBO-SACRA (AP+PERFIL)",
+     "precio": 49.88,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA LOMBO-SACRA (AP+PERFIL)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA LOMBO-SACRA (AP+PERFIL+OBLIQUAS+L5/S1)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA LOMBO-SACRA (AP+PERFIL+OBLIQUAS+L5/S1)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA LOMBO-SACRA FUNCIONAL/DINAMICA",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA LOMBO-SACRA FUNCIONAL/DINAMICA"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA PARA ESCOLIOSE DINAMICA",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA PARA ESCOLIOSE DINAMICA"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA SACRO-COCCIGEA (AP+PERFIL)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA SACRO-COCCIGEA (AP+PERFIL)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA TOTAL",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA TOTAL"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX CORACAO E VASOS DA BASE",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX CORACAO E VASOS DA BASE"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COSTELAS (POR HEMITORAX)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COSTELAS (POR HEMITORAX)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COTOVELO DIREITO (AP+PERFIL)",
+     "precio": 49.88,
+     "cantidad": 3,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COTOVELO DIREITO (AP+PERFIL)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COTOVELO DIREITO (AP+PERFIL+OBLIQUAS)",
+     "precio": 49.88,
+     "cantidad": 3,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COTOVELO DIREITO (AP+PERFIL+OBLIQUAS)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COTOVELO DIREITO (FLEXAO AGUDA-2 INCIDENCIAS)",
+     "precio": 49.88,
+     "cantidad": 3,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COTOVELO DIREITO (FLEXAO AGUDA-2 INCIDENCIAS)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COTOVELO DIREITO (METODO DSE COYLE-2 INCIDENCIAS)",
+     "precio": 49.88,
+     "cantidad": 3,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COTOVELO DIREITO (METODO DSE COYLE-2 INCIDENCIAS)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COTOVELO DIREITO (PROJECOES P/ CABECA DO RADIO)",
+     "precio": 49.88,
+     "cantidad": 3,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COTOVELO DIREITO (PROJECOES P/ CABECA DO RADIO)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COTOVELO ESQUERDO (AP+PERFIL)",
+     "precio": 49.88,
+     "cantidad": 3,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COTOVELO ESQUERDO (AP+PERFIL)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COTOVELO ESQUERDO (AP+PERFIL+OBLIQUAS)",
+     "precio": 49.88,
+     "cantidad": 3,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COTOVELO ESQUERDO (AP+PERFIL+OBLIQUAS)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COTOVELO ESQUERDO (FLEXAO AGUDA-2 INCIDENCIAS)",
+     "precio": 49.88,
+     "cantidad": 3,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COTOVELO ESQUERDO (FLEXAO AGUDA-2 INCIDENCIAS)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COTOVELO ESQUERDO (METODO DE COYLE-2 INCIDENCIAS)",
+     "precio": 49.88,
+     "cantidad": 3,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COTOVELO ESQUERDO (METODO DE COYLE-2 INCIDENCIAS)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COTOVELO ESQUERDO (PROJECOES P/ CABECA DO RADIO)",
+     "precio": 49.88,
+     "cantidad": 3,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COTOVELO ESQUERDO (PROJECOES P/ CABECA DO RADIO)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COXA",
+     "precio": 49.88,
+     "cantidad": 5,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX COXA"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX CRANIO - 2 INCIDENCIAS",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX CRANIO - 2 INCIDENCIAS"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX CRANIO - 3 INCIDENCIAS",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX CRANIO - 3 INCIDENCIAS"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX CRANIO - 4 INCIDENCIAS",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX CRANIO - 4 INCIDENCIAS"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DA MAO DIREITA (AP+OBLIQUAS)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DA MAO DIREITA (AP+OBLIQUAS)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DA MAO DIREITA (AP+PERFIL)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DA MAO DIREITA (AP+PERFIL)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DA MAO DIREITA (AP+PERFIL+OBLIQUAS)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DA MAO DIREITA (AP+PERFIL+OBLIQUAS)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DA MAO ESQUERDA (AP+OBLIQUA)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DA MAO ESQUERDA (AP+OBLIQUA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DA MAO ESQUERDA (AP+PERFIL)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DA MAO ESQUERDA (AP+PERFIL)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DA MAO ESQUERDA (AP+PERFIL+OBLIQUA)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DA MAO ESQUERDA (AP+PERFIL+OBLIQUA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DE PE DIREITO (AP+OBLIQUA)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DE PE DIREITO (AP+OBLIQUA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DE PE DIREITO (AP+PERFI+OBLIQUA)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DE PE DIREITO (AP+PERFI+OBLIQUA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DE PE DIREITO (AP+PERFIL)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DE PE DIREITO (AP+PERFIL)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DE PE DIREITO (AXIAL OU SESAMOIDE)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DE PE DIREITO (AXIAL OU SESAMOIDE)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DE PE ESQUERDO (AP+OBLIQUA)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DE PE ESQUERDO (AP+OBLIQUA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DE PE ESQUERDO (AP+PERFIL)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DE PE ESQUERDO (AP+PERFIL)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DE PE ESQUERDO (AP+PERFIL+OBLIQUA)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DE PE ESQUERDO (AP+PERFIL+OBLIQUA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DE PE ESQUERDO (AXIAL OU SESAMOIDE)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DE PE ESQUERDO (AXIAL OU SESAMOIDE)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DO PE DIREITO (AP+OBLIQUA)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DO PE DIREITO (AP+OBLIQUA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ESCANOMETRIA DOS MEMBROS INFERIORES",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ESCANOMETRIA DOS MEMBROS INFERIORES"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ESCAPULA",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ESCAPULA"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ESTERNO (PERFIL+OAD)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ESTERNO (PERFIL+OAD)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX JOELHO DIREITO (AP/LATERAL/OBLIQUA)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX JOELHO DIREITO (AP/LATERAL/OBLIQUA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX JOELHO DIREITO (AP+PERFIL)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX JOELHO DIREITO (AP+PERFIL)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX JOELHO DIREITO (AP+PERFIL+AXIAL)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX JOELHO DIREITO (AP+PERFIL+AXIAL)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX JOELHO DIREITO (AP+PERFIL+AXIAL+OBLIQUA INT. E EXT)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX JOELHO DIREITO (AP+PERFIL+AXIAL+OBLIQUA INT. E EXT)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX JOELHO ESQUERDO (AP/LATERAL/OBLIQUA)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX JOELHO ESQUERDO (AP/LATERAL/OBLIQUA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX JOELHO ESQUERDO (AP+PERFIL)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX JOELHO ESQUERDO (AP+PERFIL)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX JOELHO ESQUERDO (AP+PERFIL+AXIAL)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX JOELHO ESQUERDO (AP+PERFIL+AXIAL)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX JOELHO ESQUERDO (AP+PERFIL+AXIAL+OBLIQUA INT E EXT)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX JOELHO ESQUERDO (AP+PERFIL+AXIAL+OBLIQUA INT E EXT)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX MANDIBULA (PA+OBLIQUA)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX MANDIBULA (PA+OBLIQUA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX MANDIBULA (PA+OBLIQUA+TOWNE+TOWNE INVERT)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX MANDIBULA (PA+OBLIQUA+TOWNE+TOWNE INVERT)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAO DIREITA (PA+OBLIQUA)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAO DIREITA (PA+OBLIQUA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAO DIREITA (PA+PERFIL)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAO DIREITA (PA+PERFIL)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAO DIREITA (PA+PERFIL+OBLIQUA)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAO DIREITA (PA+PERFIL+OBLIQUA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAO DIREITA (PERFIL EM LEQUE)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAO DIREITA (PERFIL EM LEQUE)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAO DIREITA (PERFILEM FLEXAO E EXTENSAO)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAO DIREITA (PERFILEM FLEXAO E EXTENSAO)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAO E PUNHO (IDADE OSSEA)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAO E PUNHO (IDADE OSSEA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAO ESQUERDA ( PA+ OBLIQUA)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAO ESQUERDA ( PA+ OBLIQUA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAO ESQUERDA ( PA+PERFIL)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAO ESQUERDA ( PA+PERFIL)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAO ESQUERDA ( PA+PERFIL+OBLIQUA)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAO ESQUERDA ( PA+PERFIL+OBLIQUA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAO ESQUERDA ( PERFIL EMFLEXAO E EXTENSAO)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAO ESQUERDA ( PERFIL EMFLEXAO E EXTENSAO)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAO ESQUERDA (PERFIL EM LEQUE)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAO ESQUERDA (PERFIL EM LEQUE)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX MASTOIDE BILATERAL",
+     "precio": 49.88,
+     "cantidad": 5,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX MASTOIDE BILATERAL"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX MASTOIDE DIREITO",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX MASTOIDE DIREITO"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX MASTOIDE ESQUERDO",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX MASTOIDE ESQUERDO"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAXILAR (PA E OBLIQUA)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAXILAR (PA E OBLIQUA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX MEDIASTINO (PA E PERFIL)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX MEDIASTINO (PA E PERFIL)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX OMBRO DIREITO",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX OMBRO DIREITO"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX OMBRO DIREITO (AP RI+AP RE+AXIAL)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX OMBRO DIREITO (AP RI+AP RE+AXIAL)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX OMBRO DIREITO (AP RI+AP RE+AXIAL+AP ARTICULACAO)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX OMBRO DIREITO (AP RI+AP RE+AXIAL+AP ARTICULACAO)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX OMBRO ESQUERDO",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX OMBRO ESQUERDO"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX OMBRO ESQUERDO (AP RI+AP RE+AXIAL)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX OMBRO ESQUERDO (AP RI+AP RE+AXIAL)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX OMBRO ESQUERDO (AP RI+AP RE+AXIAL+AP ARTICULACAO)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX OMBRO ESQUERDO (AP RI+AP RE+AXIAL+AP ARTICULACAO)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX OMBRO/ OMOPLATA DIREITO ( 3 INCIDENCIAS)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX OMBRO/ OMOPLATA DIREITO ( 3 INCIDENCIAS)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX OMBRO/ OMOPLATA ESQUERDO ( 3 INCIDENCIAS)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX OMBRO/ OMOPLATA ESQUERDO ( 3 INCIDENCIAS)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ORBITAS (PA+OBLIQUAS+HIRTZ)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ORBITAS (PA+OBLIQUAS+HIRTZ)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ORBITAS (PA+OBLIQUAS+WATERS MODIFICADA)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX ORBITAS (PA+OBLIQUAS+WATERS MODIFICADA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX OSSOS DA FACE (PERFIL+WALTERS)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX OSSOS DA FACE (PERFIL+WALTERS)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX OSSOS DA FACE (PERFIL+WATERS+HIRTZ)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX OSSOS DA FACE (PERFIL+WATERS+HIRTZ)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX OSSOS DA FACE TRAUM. (PERFIL+WALTERS INV.)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX OSSOS DA FACE TRAUM. (PERFIL+WALTERS INV.)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX OSSOS NASAIS (PA+PERFIL D=E+WARTS+AXIAL)",
+     "precio": 49.88,
+     "cantidad": 3,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX OSSOS NASAIS (PA+PERFIL D=E+WARTS+AXIAL)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX OSSOS NASAIS (PERFIL D=E+AXIAL)",
+     "precio": 49.88,
+     "cantidad": 3,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX OSSOS NASAIS (PERFIL D=E+AXIAL)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX OSSOS NASAIS (PERFIL D=E+WALTERSL)",
+     "precio": 49.88,
+     "cantidad": 3,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX OSSOS NASAIS (PERFIL D=E+WALTERSL)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX OSSOS PROPRIOS DO NARIZ",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX OSSOS PROPRIOS DO NARIZ"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PANORAMICA DE MMI",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PANORAMICA DE MMI"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PATELA DIREITA",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PATELA DIREITA"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PATELA DIREITA (AP+PERFIL+AXIAL PATELA)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PATELA DIREITA (AP+PERFIL+AXIAL PATELA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PATELA ESQUERDA",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PATELA ESQUERDA"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PATELA ESQUERDA (AP+PERFIL+AXIAL PATELA)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PATELA ESQUERDA (AP+PERFIL+AXIAL PATELA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE DIREITO (AP+OBLIQUA)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE DIREITO (AP+OBLIQUA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE DIREITO (AP+PERFIL COM CARGA)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE DIREITO (AP+PERFIL COM CARGA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE DIREITO (AP+PERFIL COM CARGA+OBLIQUA)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE DIREITO (AP+PERFIL COM CARGA+OBLIQUA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE DIREITO (AP+PERFIL)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE DIREITO (AP+PERFIL)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE DIREITO (AP+PERFIL+OBLIQUA)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE DIREITO (AP+PERFIL+OBLIQUA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE DIREITO (PERFIL COM CARGA+OBLIQUAS)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE DIREITO (PERFIL COM CARGA+OBLIQUAS)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE ESQUERDO (AP+OBLIQUA)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE ESQUERDO (AP+OBLIQUA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE ESQUERDO (AP+PERFIL COM CARGA)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE ESQUERDO (AP+PERFIL COM CARGA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE ESQUERDO (AP+PERFIL COM CARGA+OBLIQUA)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE ESQUERDO (AP+PERFIL COM CARGA+OBLIQUA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE ESQUERDO (AP+PERFIL)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE ESQUERDO (AP+PERFIL)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE ESQUERDO (AP+PERFIL+OBLIQUA)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE ESQUERDO (AP+PERFIL+OBLIQUA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE ESQUERDO (PERFIL COM CARGA+OBLIQUA)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE ESQUERDO (PERFIL COM CARGA+OBLIQUA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PERNA",
+     "precio": 49.88,
+     "cantidad": 5,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PERNA"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO DIREITO ( CANAL DO CARPO+PONTE DO CARPO)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO DIREITO ( CANAL DO CARPO+PONTE DO CARPO)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO DIREITO (INC.PARA ESCAFOIDE)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO DIREITO (INC.PARA ESCAFOIDE)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO DIREITO (PA+OBLIQUA)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO DIREITO (PA+OBLIQUA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO DIREITO (PA+PERFIL)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO DIREITO (PA+PERFIL)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO DIREITO (PA+PERFIL+OBLIQUA)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO DIREITO (PA+PERFIL+OBLIQUA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO E ANTEBRACO DISTAL DIREITO (PA+PERFIL)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO E ANTEBRACO DISTAL DIREITO (PA+PERFIL)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO E ANTEBRACO DISTAL ESQUERDO (PA E PERFIL)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO E ANTEBRACO DISTAL ESQUERDO (PA E PERFIL)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO ESQUERDO (CANAL DO CARPO+PONTE DO CARPO)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO ESQUERDO (CANAL DO CARPO+PONTE DO CARPO)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO ESQUERDO (INC. PARA ESCAFOIDE)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO ESQUERDO (INC. PARA ESCAFOIDE)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO ESQUERDO (PA FLEXAO RADIAL+PA FLEXAO ULNAR)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO ESQUERDO (PA FLEXAO RADIAL+PA FLEXAO ULNAR)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO ESQUERDO (PA+OBLIQUA)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO ESQUERDO (PA+OBLIQUA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO ESQUERDO (PA+PERFIL)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO ESQUERDO (PA+PERFIL)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO ESQUERDO (PA+PERFIL+OBLIQUA)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO ESQUERDO (PA+PERFIL+OBLIQUA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX QUADRIL BILATERAL (AP+RA)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX QUADRIL BILATERAL (AP+RA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX QUADRIL DIREITO (AP+RA)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX QUADRIL DIREITO (AP+RA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX QUADRILESQUERDO (AP+RA)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX QUADRILESQUERDO (AP+RA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX REGIAO ORBITARIA ( LOCALIZACAO DE CORPO ESTRANHO)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX REGIAO ORBITARIA ( LOCALIZACAO DE CORPO ESTRANHO)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX SEIOS DA FACE ( CALDWELL+WATERS)",
+     "precio": 49.88,
+     "cantidad": 5,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX SEIOS DA FACE ( CALDWELL+WATERS)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX SEIOS DA FACE (FN+MN)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX SEIOS DA FACE (FN+MN)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX SEIOS DA FACE (LATERAL+CALDWELL+WATERS+HIRTZ)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX SEIOS DA FACE (LATERAL+CALDWELL+WATERS+HIRTZ)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX SEIOS DA FACE (PERFIL+CALDWELL+WATERS)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX SEIOS DA FACE (PERFIL+CALDWELL+WATERS)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX SEIOS DA FACE (WATERS)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX SEIOS DA FACE (WATERS)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX SELA TURCICA (2 INCIDENCIAS)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX SELA TURCICA (2 INCIDENCIAS)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX SELA TURCICA (P+PERFIL+BRETTON)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX SELA TURCICA (P+PERFIL+BRETTON)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORAX - 3 INCIDENCIAS",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORAX - 3 INCIDENCIAS"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORAX - 4 INCIDENCIAS",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORAX - 4 INCIDENCIAS"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORAX - 5 INCIDENCIAS",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORAX - 5 INCIDENCIAS"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORAX (AP DECUBITO LATERAL)",
+     "precio": 49.88,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORAX (AP DECUBITO LATERAL)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORAX (PA PADRAO OIT)",
+     "precio": 49.88,
+     "cantidad": 12,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORAX (PA PADRAO OIT)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORAX (PA)",
+     "precio": 49.88,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORAX (PA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORAX (PA+PERFIL)",
+     "precio": 49.88,
+     "cantidad": 3,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORAX (PA+PERFIL)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORAX (PA+PERFIL+AP LORDOTICA)",
+     "precio": 49.88,
+     "cantidad": 2,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORAX (PA+PERFIL+AP LORDOTICA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORNOZELO DIREITO (AP SOB ESTRESSE EM INV E EV)",
+     "precio": 49.88,
+     "cantidad": 2,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORNOZELO DIREITO (AP SOB ESTRESSE EM INV E EV)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORNOZELO DIREITO (AP+AP DA ART+PERFIL+OBLIQUA)",
+     "precio": 49.88,
+     "cantidad": 2,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORNOZELO DIREITO (AP+AP DA ART+PERFIL+OBLIQUA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORNOZELO DIREITO (AP+AP DA ARTICULACAO+PERFIL)",
+     "precio": 49.88,
+     "cantidad": 2,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORNOZELO DIREITO (AP+AP DA ARTICULACAO+PERFIL)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORNOZELO DIREITO (AP+PERFIL)",
+     "precio": 49.88,
+     "cantidad": 2,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORNOZELO DIREITO (AP+PERFIL)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORNOZELO DIREITO (AP+PERFIL+OBLIQUA)",
+     "precio": 49.88,
+     "cantidad": 2,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORNOZELO DIREITO (AP+PERFIL+OBLIQUA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORNOZELO ESQUERDO (AP SOB ESTRESSE EM INVE EV)",
+     "precio": 49.88,
+     "cantidad": 2,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORNOZELO ESQUERDO (AP SOB ESTRESSE EM INVE EV)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORNOZELO ESQUERDO (AP+AP DA ART+PERFIL+OBLIQUA)",
+     "precio": 49.88,
+     "cantidad": 2,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORNOZELO ESQUERDO (AP+AP DA ART+PERFIL+OBLIQUA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORNOZELO ESQUERDO (AP+AP DA ARTICULACAO+PERFIL)",
+     "precio": 49.88,
+     "cantidad": 2,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORNOZELO ESQUERDO (AP+AP DA ARTICULACAO+PERFIL)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORNOZELO ESQUERDO (AP+PERFIL)",
+     "precio": 49.88,
+     "cantidad": 2,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORNOZELO ESQUERDO (AP+PERFIL)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORNOZELO DIREITO (AP+PERFIL).",
+     "precio": 49.88,
+     "cantidad": 2,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORNOZELO DIREITO (AP+PERFIL)."
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORNOZELO ESQUERDO (AP+PERFIL+OBLIQUA)",
+     "precio": 49.88,
+     "cantidad": 2,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORNOZELO ESQUERDO (AP+PERFIL+OBLIQUA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX UMERO DIREITO (AP+PERFIL MEDIO E DISTAL)",
+     "precio": 49.88,
+     "cantidad": 2,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX UMERO DIREITO (AP+PERFIL MEDIO E DISTAL)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX UMERO DIREITO (AP+PERFIL)",
+     "precio": 49.98,
+     "cantidad": 2,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX UMERO DIREITO (AP+PERFIL)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX UMERO ESQUERDO (AP+PERFIL MEDIO E DISTAL)",
+     "precio": 49.97,
+     "cantidad": 2,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX UMERO ESQUERDO (AP+PERFIL MEDIO E DISTAL)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX UMERO ESQUERDO (AP+PERFIL)",
+     "precio": 49.97,
+     "cantidad": 2,
+     "trad": {
+      "en": {
+       "item": "LOTE 6 - SETOR RADIOLOGIA GERAL - RX UMERO ESQUERDO (AP+PERFIL)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 7 - TOMOGRAFIAS - TC ABDOME INFERIOR",
+     "precio": 700,
+     "cantidad": 5,
+     "trad": {
+      "en": {
+       "item": "LOTE 7 - TOMOGRAFIAS - TC ABDOME INFERIOR"
+      }
+     }
+    },
+    {
+     "item": "LOTE 7 - TOMOGRAFIAS - TC ABDOME SUPERIOR",
+     "precio": 700,
+     "cantidad": 5,
+     "trad": {
+      "en": {
+       "item": "LOTE 7 - TOMOGRAFIAS - TC ABDOME SUPERIOR"
+      }
+     }
+    },
+    {
+     "item": "LOTE 7 - TOMOGRAFIAS - TC ABDOME TOTAL",
+     "precio": 700,
+     "cantidad": 7,
+     "trad": {
+      "en": {
+       "item": "LOTE 7 - TOMOGRAFIAS - TC ABDOME TOTAL"
+      }
+     }
+    },
+    {
+     "item": "LOTE 7 - TOMOGRAFIAS - TC ABDOME TOTAL SEM CONTRASTE",
+     "precio": 700,
+     "cantidad": 3,
+     "trad": {
+      "en": {
+       "item": "LOTE 7 - TOMOGRAFIAS - TC ABDOME TOTAL SEM CONTRASTE"
+      }
+     }
+    },
+    {
+     "item": "LOTE 7 - TOMOGRAFIAS - TC ADRENAIS",
+     "precio": 700,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "LOTE 7 - TOMOGRAFIAS - TC ADRENAIS"
+      }
+     }
+    },
+    {
+     "item": "LOTE 7 - TOMOGRAFIAS - TC APARELHO URINARIO",
+     "precio": 700,
+     "cantidad": 2,
+     "trad": {
+      "en": {
+       "item": "LOTE 7 - TOMOGRAFIAS - TC APARELHO URINARIO"
+      }
+     }
+    },
+    {
+     "item": "LOTE 7 - TOMOGRAFIAS - TC APLICACAO CONTRASTE",
+     "precio": 700,
+     "cantidad": 5,
+     "trad": {
+      "en": {
+       "item": "LOTE 7 - TOMOGRAFIAS - TC APLICACAO CONTRASTE"
+      }
+     }
+    },
+    {
+     "item": "LOTE 7 - TOMOGRAFIAS - TC ARTICULACAO (ESTERNOCLAVICULAR OU OMBRO OU COTOVELO OU PUNH",
+     "precio": 700,
+     "cantidad": 3,
+     "trad": {
+      "en": {
+       "item": "LOTE 7 - TOMOGRAFIAS - TC ARTICULACAO (ESTERNOCLAVICULAR OU OMBRO OU COTOVELO OU PUNH"
+      }
+     }
+    },
+    {
+     "item": "LOTE 7 - TOMOGRAFIAS - TC ARTICULACAO TEMPORO-MANDIBULAR (ATM)",
+     "precio": 700,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "LOTE 7 - TOMOGRAFIAS - TC ARTICULACAO TEMPORO-MANDIBULAR (ATM)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 7 - TOMOGRAFIAS - TC BACIA",
+     "precio": 700,
+     "cantidad": 3,
+     "trad": {
+      "en": {
+       "item": "LOTE 7 - TOMOGRAFIAS - TC BACIA"
+      }
+     }
+    },
+    {
+     "item": "LOTE 7 - TOMOGRAFIAS - TC CAVUM",
+     "precio": 700,
+     "cantidad": 2,
+     "trad": {
+      "en": {
+       "item": "LOTE 7 - TOMOGRAFIAS - TC CAVUM"
+      }
+     }
+    },
+    {
+     "item": "LOTE 7 - TOMOGRAFIAS - TC COLUNA CERVICAL",
+     "precio": 700,
+     "cantidad": 3,
+     "trad": {
+      "en": {
+       "item": "LOTE 7 - TOMOGRAFIAS - TC COLUNA CERVICAL"
+      }
+     }
+    },
+    {
+     "item": "LOTE 7 - TOMOGRAFIAS - TC COLUNA LOMBAR",
+     "precio": 700,
+     "cantidad": 2,
+     "trad": {
+      "en": {
+       "item": "LOTE 7 - TOMOGRAFIAS - TC COLUNA LOMBAR"
+      }
+     }
+    },
+    {
+     "item": "LOTE 7 - TOMOGRAFIAS - TC COLUNA TORACICA",
+     "precio": 700,
+     "cantidad": 2,
+     "trad": {
+      "en": {
+       "item": "LOTE 7 - TOMOGRAFIAS - TC COLUNA TORACICA"
+      }
+     }
+    },
+    {
+     "item": "LOTE 7 - TOMOGRAFIAS - TC COXA",
+     "precio": 700,
+     "cantidad": 2,
+     "trad": {
+      "en": {
+       "item": "LOTE 7 - TOMOGRAFIAS - TC COXA"
+      }
+     }
+    },
+    {
+     "item": "LOTE 7 - TOMOGRAFIAS - TC CRANIO",
+     "precio": 700,
+     "cantidad": 10,
+     "trad": {
+      "en": {
+       "item": "LOTE 7 - TOMOGRAFIAS - TC CRANIO"
+      }
+     }
+    },
+    {
+     "item": "LOTE 7 - TOMOGRAFIAS - TC FACE",
+     "precio": 700,
+     "cantidad": 2,
+     "trad": {
+      "en": {
+       "item": "LOTE 7 - TOMOGRAFIAS - TC FACE"
+      }
+     }
+    },
+    {
+     "item": "LOTE 7 - TOMOGRAFIAS - TC HIPOFISE (SELA TURCICA)",
+     "precio": 700,
+     "cantidad": 2,
+     "trad": {
+      "en": {
+       "item": "LOTE 7 - TOMOGRAFIAS - TC HIPOFISE (SELA TURCICA)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 7 - TOMOGRAFIAS - TC MAO",
+     "precio": 700,
+     "cantidad": 2,
+     "trad": {
+      "en": {
+       "item": "LOTE 7 - TOMOGRAFIAS - TC MAO"
+      }
+     }
+    },
+    {
+     "item": "LOTE 7 - TOMOGRAFIAS - TC ORBITAS",
+     "precio": 700,
+     "cantidad": 3,
+     "trad": {
+      "en": {
+       "item": "LOTE 7 - TOMOGRAFIAS - TC ORBITAS"
+      }
+     }
+    },
+    {
+     "item": "LOTE 7 - TOMOGRAFIAS - TC OSSOS TEMPORAIS (MASTOIDES)",
+     "precio": 700,
+     "cantidad": 3,
+     "trad": {
+      "en": {
+       "item": "LOTE 7 - TOMOGRAFIAS - TC OSSOS TEMPORAIS (MASTOIDES)"
+      }
+     }
+    },
+    {
+     "item": "LOTE 7 - TOMOGRAFIAS - TC PESCOCO (PARTES MOLES, LARINGE, TIREOIDE, FARINGE E GLANDUL",
+     "precio": 700,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 7 - TOMOGRAFIAS - TC PESCOCO (PARTES MOLES, LARINGE, TIREOIDE, FARINGE E GLANDUL"
+      }
+     }
+    },
+    {
+     "item": "LOTE 7 - TOMOGRAFIAS - TC QUADRIL",
+     "precio": 700,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 7 - TOMOGRAFIAS - TC QUADRIL"
+      }
+     }
+    },
+    {
+     "item": "LOTE 7 - TOMOGRAFIAS - TC SEGMENTO APENDICULAR (BRACO OU ANTEBRACO OU MAO OU COXA OU",
+     "precio": 700,
+     "cantidad": 5,
+     "trad": {
+      "en": {
+       "item": "LOTE 7 - TOMOGRAFIAS - TC SEGMENTO APENDICULAR (BRACO OU ANTEBRACO OU MAO OU COXA OU"
+      }
+     }
+    },
+    {
+     "item": "LOTE 7 - TOMOGRAFIAS - TC SEIOS DA FACE",
+     "precio": 700,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 7 - TOMOGRAFIAS - TC SEIOS DA FACE"
+      }
+     }
+    },
+    {
+     "item": "LOTE 7 - TOMOGRAFIAS - TC TORAX",
+     "precio": 700,
+     "cantidad": 10,
+     "trad": {
+      "en": {
+       "item": "LOTE 7 - TOMOGRAFIAS - TC TORAX"
+      }
+     }
+    },
+    {
+     "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US ABDOME COM PESQUISA DE RGE",
+     "precio": 90,
+     "cantidad": 8,
+     "trad": {
+      "en": {
+       "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US ABDOME COM PESQUISA DE RGE"
+      }
+     }
+    },
+    {
+     "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US ABDOME INFERIOR",
+     "precio": 60,
+     "cantidad": 25,
+     "trad": {
+      "en": {
+       "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US ABDOME INFERIOR"
+      }
+     }
+    },
+    {
+     "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US ABDOME SUPERIOR",
+     "precio": 60,
+     "cantidad": 25,
+     "trad": {
+      "en": {
+       "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US ABDOME SUPERIOR"
+      }
+     }
+    },
+    {
+     "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US ABDOME TOTAL",
+     "precio": 89.99,
+     "cantidad": 20,
+     "trad": {
+      "en": {
+       "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US ABDOME TOTAL"
+      }
+     }
+    },
+    {
+     "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US ABDOMEN SUPERIOR COM PESQUISA DE REFLUXO",
+     "precio": 90,
+     "cantidad": 15,
+     "trad": {
+      "en": {
+       "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US ABDOMEN SUPERIOR COM PESQUISA DE REFLUXO"
+      }
+     }
+    },
+    {
+     "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US APARELHO URINARIO",
+     "precio": 60,
+     "cantidad": 20,
+     "trad": {
+      "en": {
+       "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US APARELHO URINARIO"
+      }
+     }
+    },
+    {
+     "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US ARTICULACOES",
+     "precio": 64.99,
+     "cantidad": 10,
+     "trad": {
+      "en": {
+       "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US ARTICULACOES"
+      }
+     }
+    },
+    {
+     "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US AXILA",
+     "precio": 60,
+     "cantidad": 8,
+     "trad": {
+      "en": {
+       "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US AXILA"
+      }
+     }
+    },
+    {
+     "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US BOLSA ESCROTAL",
+     "precio": 70,
+     "cantidad": 8,
+     "trad": {
+      "en": {
+       "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US BOLSA ESCROTAL"
+      }
+     }
+    },
+    {
+     "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US BOLSA ESCROTAL COM DOPPLER",
+     "precio": 80,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US BOLSA ESCROTAL COM DOPPLER"
+      }
+     }
+    },
+    {
+     "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US CERVICAL",
+     "precio": 70,
+     "cantidad": 8,
+     "trad": {
+      "en": {
+       "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US CERVICAL"
+      }
+     }
+    },
+    {
+     "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US CERVICAL COM DOPPLER",
+     "precio": 80,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US CERVICAL COM DOPPLER"
+      }
+     }
+    },
+    {
+     "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US DOPPLER DE CAROTIDAS",
+     "precio": 150,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US DOPPLER DE CAROTIDAS"
+      }
+     }
+    },
+    {
+     "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US DOPPLER DE CAROTIDAS E VERTEBRAL",
+     "precio": 300,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US DOPPLER DE CAROTIDAS E VERTEBRAL"
+      }
+     }
+    },
+    {
+     "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US HEMITORAX",
+     "precio": 70,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US HEMITORAX"
+      }
+     }
+    },
+    {
+     "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US MAMAS",
+     "precio": 55,
+     "cantidad": 30,
+     "trad": {
+      "en": {
+       "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US MAMAS"
+      }
+     }
+    },
+    {
+     "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US MAMAS COMPLEMENTAR",
+     "precio": 63,
+     "cantidad": 8,
+     "trad": {
+      "en": {
+       "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US MAMAS COMPLEMENTAR"
+      }
+     }
+    },
+    {
+     "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US MAO",
+     "precio": 67.5,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US MAO"
+      }
+     }
+    },
+    {
+     "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US OBSTETRICA 1ø TRIMESTRE",
+     "precio": 55,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US OBSTETRICA 1ø TRIMESTRE"
+      }
+     }
+    },
+    {
+     "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US OBSTETRICO 3D/4D",
+     "precio": 140,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US OBSTETRICO 3D/4D"
+      }
+     }
+    },
+    {
+     "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US OBSTETRICO ACIMA DE 14 SEMANAS",
+     "precio": 4.99,
+     "cantidad": 30,
+     "trad": {
+      "en": {
+       "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US OBSTETRICO ACIMA DE 14 SEMANAS"
+      }
+     }
+    },
+    {
+     "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US OBSTETRICO COM DOPPLER",
+     "precio": 75,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US OBSTETRICO COM DOPPLER"
+      }
+     }
+    },
+    {
+     "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US OBSTETRICO COM TRANSLUCENCIA NUCAL",
+     "precio": 74.99,
+     "cantidad": 10,
+     "trad": {
+      "en": {
+       "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US OBSTETRICO COM TRANSLUCENCIA NUCAL"
+      }
+     }
+    },
+    {
+     "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US OBSTETRICO MORFOLOGICO",
+     "precio": 125,
+     "cantidad": 30,
+     "trad": {
+      "en": {
+       "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US OBSTETRICO MORFOLOGICO"
+      }
+     }
+    },
+    {
+     "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US OBSTETRICO PERFIL BIOFISICO FETAL",
+     "precio": 135,
+     "cantidad": 8,
+     "trad": {
+      "en": {
+       "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US OBSTETRICO PERFIL BIOFISICO FETAL"
+      }
+     }
+    },
+    {
+     "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US ORGAOS E ESTRUTURAS SUPERFICIAIS",
+     "precio": 60,
+     "cantidad": 8,
+     "trad": {
+      "en": {
+       "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US ORGAOS E ESTRUTURAS SUPERFICIAIS"
+      }
+     }
+    },
+    {
+     "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US PARA CONTROLE DE OVULACAO",
+     "precio": 90,
+     "cantidad": 8,
+     "trad": {
+      "en": {
+       "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US PARA CONTROLE DE OVULACAO"
+      }
+     }
+    },
+    {
+     "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US PAREDE ABDOMINAL",
+     "precio": 55,
+     "cantidad": 8,
+     "trad": {
+      "en": {
+       "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US PAREDE ABDOMINAL"
+      }
+     }
+    },
+    {
+     "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US PAREDE TORACICA",
+     "precio": 55,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US PAREDE TORACICA"
+      }
+     }
+    },
+    {
+     "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US PENIS",
+     "precio": 55,
+     "cantidad": 3,
+     "trad": {
+      "en": {
+       "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US PENIS"
+      }
+     }
+    },
+    {
+     "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US PROSTATA VIA ABDOMINAL",
+     "precio": 55,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US PROSTATA VIA ABDOMINAL"
+      }
+     }
+    },
+    {
+     "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US RINS",
+     "precio": 55,
+     "cantidad": 8,
+     "trad": {
+      "en": {
+       "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US RINS"
+      }
+     }
+    },
+    {
+     "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US SUPERFICIAL",
+     "precio": 60,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US SUPERFICIAL"
+      }
+     }
+    },
+    {
+     "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US TIREOIDE",
+     "precio": 54.99,
+     "cantidad": 10,
+     "trad": {
+      "en": {
+       "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US TIREOIDE"
+      }
+     }
+    },
+    {
+     "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US TIREOIDE COM DOPPLER",
+     "precio": 70,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US TIREOIDE COM DOPPLER"
+      }
+     }
+    },
+    {
+     "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US TRANSFONTANELA",
+     "precio": 69.99,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US TRANSFONTANELA"
+      }
+     }
+    },
+    {
+     "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US TRANSVAGINAL",
+     "precio": 54.99,
+     "cantidad": 14,
+     "trad": {
+      "en": {
+       "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US TRANSVAGINAL"
+      }
+     }
+    },
+    {
+     "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US TRANSVAGINAL COM DOPPLER",
+     "precio": 75,
+     "cantidad": 8,
+     "trad": {
+      "en": {
+       "item": "LOTE 8 - SETOR ULTRASSONOGRAFIA - US TRANSVAGINAL COM DOPPLER"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/08876104000176/2026/36"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "[Portal de Compras Públicas] - Contratação de empresa prestadora de serviços de saúde, visando realização de exames laboratoriais (no município) e de imagem para atender as necessidades do município…",
+     "detalle": "Item 1: 12 x R$ 142,50 = R$ 1.710,00 (LOTE 1 - Densitometria - DENSITOMETRIA OSSEA); Item 2: 8 x R$ 142,50 = R$ 1.140,00 (LOTE 1 - Densitometria - DENSITOMETRIA OSSEA JOVEM); Item 12: 6 x R$ 150,00 = R$ 900,00 (LOTE 3 - SETOR MAMOGRAFIA - MAMOGRAFIA - MARCACAO PRE-CIRURGICA); Item 13: 6 x R$ 150,00 = R$ 900,00 (LOTE 3 - SETOR MAMOGRAFIA - MAMOGRAFIA DIGITAL BILATERAL); Item 14: 15 x R$ 150,00 = R$ 2.250,00 (LOTE 3 - SETOR MAMOGRAFIA - MAMOGRAFIA DIGITAL UNILATERAL); Item 16: 6 x R$ 58,97 = R$ 353,82 (LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX CLISTER OPACO COM DUPLO CONTRASTE); Item 17: 6 x R$ 58,97 = R$ 353,82 (LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX DACRIOCISTOGRAFIA); Item 18: 6 x R$ 58,97 = R$ 353,82 (LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX ESOFAGO-ESTOMAGO-DUODENO (SERIOGRAFI…); Item 19: 6 x R$ 58,97 = R$ 353,82 (LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX ESOFAGOGRAMA); Item 20: 6 x R$ 58,97 = R$ 353,82 (LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX FISTULOGRAFIA); Item 21: 6 x R$ 58,97 = R$ 353,82 (LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX HISTEROSALPINGOGRAFIA); Item 22: 6 x R$ 58,97 = R$ 353,82 (LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX PARA ESTUDO DO DELGADO C/DUPLO CONTR…); Item 23: 6 x R$ 58,97 = R$ 353,82 (LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX SIALOGRAFIA); Item 24: 6 x R$ 58,97 = R$ 353,82 (LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX TRANSITO INTESTINAL); Item 25: 6 x R$ 58,97 = R$ 353,82 (LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX URETROCISTOGRAFIA); Item 26: 6 x R$ 58,97 = R$ 353,82 (LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX UROGRAFIA EXCRETORA); Item 27: 6 x R$ 58,97 = R$ 353,82 (LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX UROGRAFIA EXCRETORA MINUTADA 1-2-3); Item 28: 6 x R$ 58,97 = R$ 353,82 (LOTE 5 - SETOR RADIOLOGIA CONSTRATADA - RX UROGRAFIA VENOSA -NEFROTOMOGRAFIAS); Item 29: 8 x R$ 49,88 = R$ 399,04 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ABDOME (AP DEC+AP ORT)); Item 30: 6 x R$ 49,88 = R$ 299,28 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ABDOME (AP DEC+AP ORT+PA TORAX)); Item 31: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ABDOME (AP ORTOSTATICO)); Item 32: 6 x R$ 49,88 = R$ 299,28 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ABDOME (AP+LATERAL/LOCALIZADA)); Item 33: 6 x R$ 49,88 = R$ 299,28 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ABDOME (PA PRONO)); Item 34: 10 x R$ 49,88 = R$ 498,80 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ABDOME (PERFIL DEC DORSAL)); Item 35: 10 x R$ 49,88 = R$ 498,80 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ABDOME AGUDO ( 3 INCIDENCIAS)); Item 36: 10 x R$ 49,88 = R$ 498,80 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ABDOME SIMPLES (AP)); Item 37: 3 x R$ 49,88 = R$ 149,64 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ANTEBRACO); Item 38: 6 x R$ 49,88 = R$ 299,28 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ANTEPE DIREITA ( AP+OBLIQUA)); Item 39: 6 x R$ 49,88 = R$ 299,28 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ANTEPE ESQUERDA ( AP+OBLIQUA)); Item 40: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARCOS COSTAIS ANT UNI (PA+OBLIQUA)); Item 41: 6 x R$ 49,88 = R$ 299,28 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARCOS COSTAIS POST UNI (PA+OBLIQUA)); Item 42: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARCOS ZIGOMATICOS OU MALAR OU APOFISES EST…); Item 43: 3 x R$ 49,88 = R$ 149,64 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACAO ACROMIOCLAVICULAR); Item 44: 6 x R$ 49,88 = R$ 299,28 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACAO COXOFEMORAL DIREITA); Item 45: 6 x R$ 49,88 = R$ 299,28 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACAO COXOFEMORAL ESQUERDA); Item 46: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACAO ESCAPULOUMERAL DIREITA); Item 47: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACAO ESCAPULOUMERAL ESQUERDA); Item 48: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACAO ESTERNOCLAVICULAR); Item 49: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACAO TEMPORO-MANDIBULAR (ATM) BILAT…); Item 50: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACAO TEMPORO-MANDIBULAR (ATM) DIREI…); Item 51: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACAO TEMPORO-MANDIBULAR (ATM) ESQUE…); Item 52: 3 x R$ 49,88 = R$ 149,64 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACAO TIBIOTARSICA DIREITA); Item 53: 3 x R$ 49,88 = R$ 149,64 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACAO TIBIOTARSICA ESQUERDA); Item 54: 3 x R$ 49,88 = R$ 149,64 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ARTICULACOES SACROILIACAS); Item 55: 3 x R$ 49,88 = R$ 149,64 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX BACIA (AP)); Item 56: 3 x R$ 49,88 = R$ 149,64 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX BACIA (AP+OBLIQUAS)); Item 57: 3 x R$ 49,88 = R$ 149,64 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX BACIA (AP+RA)); Item 58: 3 x R$ 49,88 = R$ 149,64 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX BACIA (INLET+OUTLET)); Item 59: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX BRACO DIREITO (AP+PERFIL)); Item 60: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX BRACO ESQUERDO (AP+PERFIL)); Item 61: 5 x R$ 49,88 = R$ 249,40 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX CALCANEO); Item 62: 7 x R$ 49,88 = R$ 349,16 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX CAVUM); Item 63: 5 x R$ 49,88 = R$ 249,40 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX CLAVICULA); Item 64: 7 x R$ 49,88 = R$ 349,16 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA CERVICAL (AP+PERFIL)); Item 65: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA CERVICAL (AP+PERFIL+AP TRANSORAL)); Item 66: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA CERVICAL (AP+PERFIL+AP TRANSORAL+OB…); Item 67: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA CERVICAL (AP+PERFIL+TO+FLEXAO)); Item 68: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA CERVICAL (AP+PERFIL+TO+OBLIQUAS)); Item 69: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA CERVICAL FUNCIONAL/DINAMICA); Item 70: 7 x R$ 49,88 = R$ 349,16 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA CERVICAL TRAUMA. (AP+P NADADOR)); Item 71: 7 x R$ 49,88 = R$ 349,16 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA CERVICAL TRAUMA. (AP+P+NADADOR+OBLI…); Item 72: 6 x R$ 49,88 = R$ 299,28 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA CERVICAL TRAUMA. (AP+P+OBLIQUAS)); Item 73: 6 x R$ 49,88 = R$ 299,28 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA CERVICAL TRAUMA. (AP+PERFIL)); Item 74: 7 x R$ 49,88 = R$ 349,16 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA DORSAL (AP+PERFIL)); Item 75: 5 x R$ 49,88 = R$ 249,40 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA DORSAL (AP+PERFIL+OBLIQUAS)); Item 76: 19 x R$ 49,88 = R$ 947,72 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA DORSO-LOMBAR); Item 77: 6 x R$ 49,88 = R$ 299,28 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA DORSO-LOMBAR DINAMICA); Item 78: 6 x R$ 49,88 = R$ 299,28 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA DORSO-LOMBAR P/ESCOLIOSE (AP INCLIN…); Item 79: 6 x R$ 49,88 = R$ 299,28 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA LOMBAR ( P HIRPERFLEXAO-HIPEREXTENS…); Item 80: 6 x R$ 49,88 = R$ 299,28 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA LOMBO-SACRA (AP+PERFIL)); Item 81: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA LOMBO-SACRA (AP+PERFIL+OBLIQUAS+L5/…); Item 82: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA LOMBO-SACRA FUNCIONAL/DINAMICA); Item 83: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA PARA ESCOLIOSE DINAMICA); Item 84: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA SACRO-COCCIGEA (AP+PERFIL)); Item 85: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COLUNA TOTAL); Item 86: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX CORACAO E VASOS DA BASE); Item 87: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COSTELAS (POR HEMITORAX)); Item 88: 3 x R$ 49,88 = R$ 149,64 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COTOVELO DIREITO (AP+PERFIL)); Item 89: 3 x R$ 49,88 = R$ 149,64 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COTOVELO DIREITO (AP+PERFIL+OBLIQUAS)); Item 90: 3 x R$ 49,88 = R$ 149,64 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COTOVELO DIREITO (FLEXAO AGUDA-2 INCIDENCI…); Item 91: 3 x R$ 49,88 = R$ 149,64 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COTOVELO DIREITO (METODO DSE COYLE-2 INCID…); Item 92: 3 x R$ 49,88 = R$ 149,64 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COTOVELO DIREITO (PROJECOES P/ CABECA DO R…); Item 93: 3 x R$ 49,88 = R$ 149,64 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COTOVELO ESQUERDO (AP+PERFIL)); Item 94: 3 x R$ 49,88 = R$ 149,64 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COTOVELO ESQUERDO (AP+PERFIL+OBLIQUAS)); Item 95: 3 x R$ 49,88 = R$ 149,64 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COTOVELO ESQUERDO (FLEXAO AGUDA-2 INCIDENC…); Item 96: 3 x R$ 49,88 = R$ 149,64 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COTOVELO ESQUERDO (METODO DE COYLE-2 INCID…); Item 97: 3 x R$ 49,88 = R$ 149,64 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COTOVELO ESQUERDO (PROJECOES P/ CABECA DO…); Item 98: 5 x R$ 49,88 = R$ 249,40 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX COXA); Item 99: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX CRANIO - 2 INCIDENCIAS); Item 100: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX CRANIO - 3 INCIDENCIAS); Item 101: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX CRANIO - 4 INCIDENCIAS); Item 102: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DA MAO DIREITA (AP+OBLIQUAS)); Item 103: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DA MAO DIREITA (AP+PERFIL)); Item 104: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DA MAO DIREITA (AP+PERFIL+OBLIQUAS)); Item 105: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DA MAO ESQUERDA (AP+OBLIQUA)); Item 106: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DA MAO ESQUERDA (AP+PERFIL)); Item 107: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DA MAO ESQUERDA (AP+PERFIL+OBLIQUA)); Item 108: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DE PE DIREITO (AP+OBLIQUA)); Item 109: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DE PE DIREITO (AP+PERFI+OBLIQUA)); Item 110: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DE PE DIREITO (AP+PERFIL)); Item 111: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DE PE DIREITO (AXIAL OU SESAMOIDE)); Item 112: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DE PE ESQUERDO (AP+OBLIQUA)); Item 113: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DE PE ESQUERDO (AP+PERFIL)); Item 114: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DE PE ESQUERDO (AP+PERFIL+OBLIQUA)); Item 115: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DE PE ESQUERDO (AXIAL OU SESAMOIDE)); Item 116: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX DEDO(S) DO PE DIREITO (AP+OBLIQUA)); Item 117: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ESCANOMETRIA DOS MEMBROS INFERIORES); Item 118: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ESCAPULA); Item 119: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ESTERNO (PERFIL+OAD)); Item 120: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX JOELHO DIREITO (AP/LATERAL/OBLIQUA)); Item 121: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX JOELHO DIREITO (AP+PERFIL)); Item 122: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX JOELHO DIREITO (AP+PERFIL+AXIAL)); Item 123: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX JOELHO DIREITO (AP+PERFIL+AXIAL+OBLIQUA IN…); Item 124: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX JOELHO ESQUERDO (AP/LATERAL/OBLIQUA)); Item 125: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX JOELHO ESQUERDO (AP+PERFIL)); Item 126: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX JOELHO ESQUERDO (AP+PERFIL+AXIAL)); Item 127: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX JOELHO ESQUERDO (AP+PERFIL+AXIAL+OBLIQUA I…); Item 128: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX MANDIBULA (PA+OBLIQUA)); Item 129: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX MANDIBULA (PA+OBLIQUA+TOWNE+TOWNE INVERT)); Item 130: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAO DIREITA (PA+OBLIQUA)); Item 131: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAO DIREITA (PA+PERFIL)); Item 132: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAO DIREITA (PA+PERFIL+OBLIQUA)); Item 133: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAO DIREITA (PERFIL EM LEQUE)); Item 134: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAO DIREITA (PERFILEM FLEXAO E EXTENSAO)); Item 135: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAO E PUNHO (IDADE OSSEA)); Item 136: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAO ESQUERDA ( PA+ OBLIQUA)); Item 137: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAO ESQUERDA ( PA+PERFIL)); Item 138: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAO ESQUERDA ( PA+PERFIL+OBLIQUA)); Item 139: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAO ESQUERDA ( PERFIL EMFLEXAO E EXTENSAO)); Item 140: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAO ESQUERDA (PERFIL EM LEQUE)); Item 141: 5 x R$ 49,88 = R$ 249,40 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX MASTOIDE BILATERAL); Item 142: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX MASTOIDE DIREITO); Item 143: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX MASTOIDE ESQUERDO); Item 144: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX MAXILAR (PA E OBLIQUA)); Item 145: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX MEDIASTINO (PA E PERFIL)); Item 146: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX OMBRO DIREITO); Item 147: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX OMBRO DIREITO (AP RI+AP RE+AXIAL)); Item 148: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX OMBRO DIREITO (AP RI+AP RE+AXIAL+AP ARTICU…); Item 149: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX OMBRO ESQUERDO); Item 150: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX OMBRO ESQUERDO (AP RI+AP RE+AXIAL)); Item 151: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX OMBRO ESQUERDO (AP RI+AP RE+AXIAL+AP ARTIC…); Item 152: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX OMBRO/ OMOPLATA DIREITO ( 3 INCIDENCIAS)); Item 153: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX OMBRO/ OMOPLATA ESQUERDO ( 3 INCIDENCIAS)); Item 154: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ORBITAS (PA+OBLIQUAS+HIRTZ)); Item 155: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX ORBITAS (PA+OBLIQUAS+WATERS MODIFICADA)); Item 156: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX OSSOS DA FACE (PERFIL+WALTERS)); Item 157: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX OSSOS DA FACE (PERFIL+WATERS+HIRTZ)); Item 158: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX OSSOS DA FACE TRAUM. (PERFIL+WALTERS INV.)); Item 159: 3 x R$ 49,88 = R$ 149,64 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX OSSOS NASAIS (PA+PERFIL D=E+WARTS+AXIAL)); Item 160: 3 x R$ 49,88 = R$ 149,64 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX OSSOS NASAIS (PERFIL D=E+AXIAL)); Item 161: 3 x R$ 49,88 = R$ 149,64 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX OSSOS NASAIS (PERFIL D=E+WALTERSL)); Item 162: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX OSSOS PROPRIOS DO NARIZ); Item 163: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PANORAMICA DE MMI); Item 164: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PATELA DIREITA); Item 165: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PATELA DIREITA (AP+PERFIL+AXIAL PATELA)); Item 166: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PATELA ESQUERDA); Item 167: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PATELA ESQUERDA (AP+PERFIL+AXIAL PATELA)); Item 168: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE DIREITO (AP+OBLIQUA)); Item 169: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE DIREITO (AP+PERFIL COM CARGA)); Item 170: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE DIREITO (AP+PERFIL COM CARGA+OBLIQUA)); Item 171: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE DIREITO (AP+PERFIL)); Item 172: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE DIREITO (AP+PERFIL+OBLIQUA)); Item 173: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE DIREITO (PERFIL COM CARGA+OBLIQUAS)); Item 174: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE ESQUERDO (AP+OBLIQUA)); Item 175: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE ESQUERDO (AP+PERFIL COM CARGA)); Item 176: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE ESQUERDO (AP+PERFIL COM CARGA+OBLIQUA)); Item 177: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE ESQUERDO (AP+PERFIL)); Item 178: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE ESQUERDO (AP+PERFIL+OBLIQUA)); Item 179: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PE ESQUERDO (PERFIL COM CARGA+OBLIQUA)); Item 180: 5 x R$ 49,88 = R$ 249,40 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PERNA); Item 181: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO DIREITO ( CANAL DO CARPO+PONTE DO CA…); Item 182: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO DIREITO (INC.PARA ESCAFOIDE)); Item 183: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO DIREITO (PA+OBLIQUA)); Item 184: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO DIREITO (PA+PERFIL)); Item 185: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO DIREITO (PA+PERFIL+OBLIQUA)); Item 186: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO E ANTEBRACO DISTAL DIREITO (PA+PERFI…); Item 187: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO E ANTEBRACO DISTAL ESQUERDO (PA E PE…); Item 188: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO ESQUERDO (CANAL DO CARPO+PONTE DO CA…); Item 189: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO ESQUERDO (INC. PARA ESCAFOIDE)); Item 190: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO ESQUERDO (PA FLEXAO RADIAL+PA FLEXAO…); Item 191: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO ESQUERDO (PA+OBLIQUA)); Item 192: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO ESQUERDO (PA+PERFIL)); Item 193: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX PUNHO ESQUERDO (PA+PERFIL+OBLIQUA)); Item 194: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX QUADRIL BILATERAL (AP+RA)); Item 195: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX QUADRIL DIREITO (AP+RA)); Item 196: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX QUADRILESQUERDO (AP+RA)); Item 197: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX REGIAO ORBITARIA ( LOCALIZACAO DE CORPO ES…); Item 198: 5 x R$ 49,88 = R$ 249,40 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX SEIOS DA FACE ( CALDWELL+WATERS)); Item 199: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX SEIOS DA FACE (FN+MN)); Item 200: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX SEIOS DA FACE (LATERAL+CALDWELL+WATERS+HIR…); Item 201: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX SEIOS DA FACE (PERFIL+CALDWELL+WATERS)); Item 202: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX SEIOS DA FACE (WATERS)); Item 203: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX SELA TURCICA (2 INCIDENCIAS)); Item 204: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX SELA TURCICA (P+PERFIL+BRETTON)); Item 205: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORAX - 3 INCIDENCIAS); Item 206: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORAX - 4 INCIDENCIAS); Item 207: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORAX - 5 INCIDENCIAS); Item 208: 4 x R$ 49,88 = R$ 199,52 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORAX (AP DECUBITO LATERAL)); Item 209: 12 x R$ 49,88 = R$ 598,56 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORAX (PA PADRAO OIT)); Item 210: 6 x R$ 49,88 = R$ 299,28 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORAX (PA)); Item 211: 3 x R$ 49,88 = R$ 149,64 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORAX (PA+PERFIL)); Item 212: 2 x R$ 49,88 = R$ 99,76 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORAX (PA+PERFIL+AP LORDOTICA)); Item 213: 2 x R$ 49,88 = R$ 99,76 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORNOZELO DIREITO (AP SOB ESTRESSE EM INV…); Item 214: 2 x R$ 49,88 = R$ 99,76 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORNOZELO DIREITO (AP+AP DA ART+PERFIL+OBL…); Item 215: 2 x R$ 49,88 = R$ 99,76 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORNOZELO DIREITO (AP+AP DA ARTICULACAO+PE…); Item 216: 2 x R$ 49,88 = R$ 99,76 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORNOZELO DIREITO (AP+PERFIL)); Item 217: 2 x R$ 49,88 = R$ 99,76 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORNOZELO DIREITO (AP+PERFIL+OBLIQUA)); Item 218: 2 x R$ 49,88 = R$ 99,76 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORNOZELO ESQUERDO (AP SOB ESTRESSE EM INV…); Item 219: 2 x R$ 49,88 = R$ 99,76 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORNOZELO ESQUERDO (AP+AP DA ART+PERFIL+OB…); Item 220: 2 x R$ 49,88 = R$ 99,76 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORNOZELO ESQUERDO (AP+AP DA ARTICULACAO+P…); Item 221: 2 x R$ 49,88 = R$ 99,76 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORNOZELO ESQUERDO (AP+PERFIL)); Item 222: 2 x R$ 49,88 = R$ 99,76 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORNOZELO DIREITO (AP+PERFIL).); Item 223: 2 x R$ 49,88 = R$ 99,76 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX TORNOZELO ESQUERDO (AP+PERFIL+OBLIQUA)); Item 224: 2 x R$ 49,88 = R$ 99,76 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX UMERO DIREITO (AP+PERFIL MEDIO E DISTAL)); Item 225: 2 x R$ 49,98 = R$ 99,96 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX UMERO DIREITO (AP+PERFIL)); Item 226: 2 x R$ 49,97 = R$ 99,94 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX UMERO ESQUERDO (AP+PERFIL MEDIO E DISTAL)); Item 227: 2 x R$ 49,97 = R$ 99,94 (LOTE 6 - SETOR RADIOLOGIA GERAL - RX UMERO ESQUERDO (AP+PERFIL)); Item 228: 5 x R$ 700,00 = R$ 3.500,00 (LOTE 7 - TOMOGRAFIAS - TC ABDOME INFERIOR); Item 229: 5 x R$ 700,00 = R$ 3.500,00 (LOTE 7 - TOMOGRAFIAS - TC ABDOME SUPERIOR); Item 230: 7 x R$ 700,00 = R$ 4.900,00 (LOTE 7 - TOMOGRAFIAS - TC ABDOME TOTAL); Item 231: 3 x R$ 700,00 = R$ 2.100,00 (LOTE 7 - TOMOGRAFIAS - TC ABDOME TOTAL SEM CONTRASTE); Item 233: 1 x R$ 700,00 = R$ 700,00 (LOTE 7 - TOMOGRAFIAS - TC ADRENAIS); Item 234: 2 x R$ 700,00 = R$ 1.400,00 (LOTE 7 - TOMOGRAFIAS - TC APARELHO URINARIO); Item 235: 5 x R$ 700,00 = R$ 3.500,00 (LOTE 7 - TOMOGRAFIAS - TC APLICACAO CONTRASTE); Item 237: 3 x R$ 700,00 = R$ 2.100,00 (LOTE 7 - TOMOGRAFIAS - TC ARTICULACAO (ESTERNOCLAVICULAR OU OMBRO OU COTOVELO O…); Item 238: 1 x R$ 700,00 = R$ 700,00 (LOTE 7 - TOMOGRAFIAS - TC ARTICULACAO TEMPORO-MANDIBULAR (ATM)); Item 239: 3 x R$ 700,00 = R$ 2.100,00 (LOTE 7 - TOMOGRAFIAS - TC BACIA); Item 240: 2 x R$ 700,00 = R$ 1.400,00 (LOTE 7 - TOMOGRAFIAS - TC CAVUM); Item 241: 3 x R$ 700,00 = R$ 2.100,00 (LOTE 7 - TOMOGRAFIAS - TC COLUNA CERVICAL); Item 242: 2 x R$ 700,00 = R$ 1.400,00 (LOTE 7 - TOMOGRAFIAS - TC COLUNA LOMBAR); Item 243: 2 x R$ 700,00 = R$ 1.400,00 (LOTE 7 - TOMOGRAFIAS - TC COLUNA TORACICA); Item 244: 2 x R$ 700,00 = R$ 1.400,00 (LOTE 7 - TOMOGRAFIAS - TC COXA); Item 245: 10 x R$ 700,00 = R$ 7.000,00 (LOTE 7 - TOMOGRAFIAS - TC CRANIO); Item 246: 2 x R$ 700,00 = R$ 1.400,00 (LOTE 7 - TOMOGRAFIAS - TC FACE); Item 247: 2 x R$ 700,00 = R$ 1.400,00 (LOTE 7 - TOMOGRAFIAS - TC HIPOFISE (SELA TURCICA)); Item 248: 2 x R$ 700,00 = R$ 1.400,00 (LOTE 7 - TOMOGRAFIAS - TC MAO); Item 249: 3 x R$ 700,00 = R$ 2.100,00 (LOTE 7 - TOMOGRAFIAS - TC ORBITAS); Item 250: 3 x R$ 700,00 = R$ 2.100,00 (LOTE 7 - TOMOGRAFIAS - TC OSSOS TEMPORAIS (MASTOIDES)); Item 251: 4 x R$ 700,00 = R$ 2.800,00 (LOTE 7 - TOMOGRAFIAS - TC PESCOCO (PARTES MOLES, LARINGE, TIREOIDE, FARINGE E G…); Item 252: 4 x R$ 700,00 = R$ 2.800,00 (LOTE 7 - TOMOGRAFIAS - TC QUADRIL); Item 253: 5 x R$ 700,00 = R$ 3.500,00 (LOTE 7 - TOMOGRAFIAS - TC SEGMENTO APENDICULAR (BRACO OU ANTEBRACO OU MAO OU CO…); Item 254: 4 x R$ 700,00 = R$ 2.800,00 (LOTE 7 - TOMOGRAFIAS - TC SEIOS DA FACE); Item 255: 10 x R$ 700,00 = R$ 7.000,00 (LOTE 7 - TOMOGRAFIAS - TC TORAX); Item 256: 8 x R$ 90,00 = R$ 720,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US ABDOME COM PESQUISA DE RGE); Item 257: 25 x R$ 60,00 = R$ 1.500,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US ABDOME INFERIOR); Item 258: 25 x R$ 60,00 = R$ 1.500,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US ABDOME SUPERIOR); Item 259: 20 x R$ 89,99 = R$ 1.799,80 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US ABDOME TOTAL); Item 260: 15 x R$ 90,00 = R$ 1.350,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US ABDOMEN SUPERIOR COM PESQUISA DE REFLUXO); Item 261: 20 x R$ 60,00 = R$ 1.200,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US APARELHO URINARIO); Item 262: 10 x R$ 64,99 = R$ 649,90 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US ARTICULACOES); Item 263: 8 x R$ 60,00 = R$ 480,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US AXILA); Item 264: 8 x R$ 70,00 = R$ 560,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US BOLSA ESCROTAL); Item 265: 6 x R$ 80,00 = R$ 480,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US BOLSA ESCROTAL COM DOPPLER); Item 266: 8 x R$ 70,00 = R$ 560,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US CERVICAL); Item 267: 6 x R$ 80,00 = R$ 480,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US CERVICAL COM DOPPLER); Item 268: 6 x R$ 150,00 = R$ 900,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US DOPPLER DE CAROTIDAS); Item 269: 4 x R$ 300,00 = R$ 1.200,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US DOPPLER DE CAROTIDAS E VERTEBRAL); Item 270: 4 x R$ 70,00 = R$ 280,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US HEMITORAX); Item 271: 30 x R$ 55,00 = R$ 1.650,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US MAMAS); Item 272: 8 x R$ 63,00 = R$ 504,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US MAMAS COMPLEMENTAR); Item 273: 4 x R$ 67,50 = R$ 270,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US MAO); Item 274: 4 x R$ 55,00 = R$ 220,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US OBSTETRICA 1ø TRIMESTRE); Item 275: 6 x R$ 140,00 = R$ 840,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US OBSTETRICO 3D/4D); Item 276: 30 x R$ 4,99 = R$ 149,70 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US OBSTETRICO ACIMA DE 14 SEMANAS); Item 277: 4 x R$ 75,00 = R$ 300,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US OBSTETRICO COM DOPPLER); Item 278: 10 x R$ 74,99 = R$ 749,90 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US OBSTETRICO COM TRANSLUCENCIA NUCAL); Item 279: 30 x R$ 125,00 = R$ 3.750,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US OBSTETRICO MORFOLOGICO); Item 280: 8 x R$ 135,00 = R$ 1.080,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US OBSTETRICO PERFIL BIOFISICO FETAL); Item 281: 8 x R$ 60,00 = R$ 480,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US ORGAOS E ESTRUTURAS SUPERFICIAIS); Item 282: 8 x R$ 90,00 = R$ 720,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US PARA CONTROLE DE OVULACAO); Item 283: 8 x R$ 55,00 = R$ 440,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US PAREDE ABDOMINAL); Item 284: 6 x R$ 55,00 = R$ 330,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US PAREDE TORACICA); Item 285: 3 x R$ 55,00 = R$ 165,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US PENIS); Item 286: 6 x R$ 55,00 = R$ 330,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US PROSTATA VIA ABDOMINAL); Item 287: 8 x R$ 55,00 = R$ 440,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US RINS); Item 288: 6 x R$ 60,00 = R$ 360,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US SUPERFICIAL); Item 289: 10 x R$ 54,99 = R$ 549,90 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US TIREOIDE); Item 290: 6 x R$ 70,00 = R$ 420,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US TIREOIDE COM DOPPLER); Item 291: 6 x R$ 69,99 = R$ 419,94 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US TRANSFONTANELA); Item 292: 14 x R$ 54,99 = R$ 769,86 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US TRANSVAGINAL); Item 293: 8 x R$ 75,00 = R$ 600,00 (LOTE 8 - SETOR ULTRASSONOGRAFIA - US TRANSVAGINAL COM DOPPLER)"
+    }
+   }
+  },
+  {
    "id": "br-goias-ata92-2026-oncoprod-zanubrutinibe",
    "fecha": "2026-07-17",
    "ambito": "estadual (Goias)",
@@ -8916,6 +12778,83 @@
    }
   },
   {
+   "id": "br-pncp-08876104000176-1-000038-2026-diabetes-euromed-comercio-de-medicamentos-ltda",
+   "fecha": "2026-05-18",
+   "ambito": "Passagem - PB",
+   "organismo": "Prefeitura Municipal de Passagem",
+   "procedimiento": "Pregão - Eletrônico (PNCP 08876104000176-1-000038/2026)",
+   "objeto": "[Portal de Compras Públicas] - Aquisição de diversos medicamentos, compreendendo: farmácia básica, hiperdia, psicotrópicos e antibióticos para atender este município, até o final do exercício de 2026…",
+   "rubro": "diabetes",
+   "proveedor": "EUROMED COMERCIO DE MEDICAMENTOS LTDA",
+   "monto": 25870,
+   "moneda": "BRL",
+   "detalle": "Item 187: 34000 x R$ 0,18 = R$ 6.120,00 (Lote 1 - Cloridrato de metformina 500 mg comp); Item 188: 29000 x R$ 0,23 = R$ 6.670,00 (Lote 1 - Cloridrato de metformina 850 mg comp); Item 196: 24000 x R$ 0,07 = R$ 1.680,00 (Lote 1 - Glibenclamida 5 mg comp); Item 197: 16000 x R$ 0,35 = R$ 5.600,00 (Lote 1 - Glimepirida 2 mg comp); Item 210: 10000 x R$ 0,58 = R$ 5.800,00 (Lote 1 - Glimepirida 4 mg comp)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Lote 1 - Cloridrato de metformina 500 mg comp",
+     "precio": 0.18,
+     "cantidad": 34000,
+     "trad": {
+      "en": {
+       "item": "Lote 1 - Cloridrato de metformina 500 mg comp"
+      }
+     }
+    },
+    {
+     "item": "Lote 1 - Cloridrato de metformina 850 mg comp",
+     "precio": 0.23,
+     "cantidad": 29000,
+     "trad": {
+      "en": {
+       "item": "Lote 1 - Cloridrato de metformina 850 mg comp"
+      }
+     }
+    },
+    {
+     "item": "Lote 1 - Glibenclamida 5 mg comp",
+     "precio": 0.07,
+     "cantidad": 24000,
+     "trad": {
+      "en": {
+       "item": "Lote 1 - Glibenclamida 5 mg comp"
+      }
+     }
+    },
+    {
+     "item": "Lote 1 - Glimepirida 2 mg comp",
+     "precio": 0.35,
+     "cantidad": 16000,
+     "trad": {
+      "en": {
+       "item": "Lote 1 - Glimepirida 2 mg comp"
+      }
+     }
+    },
+    {
+     "item": "Lote 1 - Glimepirida 4 mg comp",
+     "precio": 0.58,
+     "cantidad": 10000,
+     "trad": {
+      "en": {
+       "item": "Lote 1 - Glimepirida 4 mg comp"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/08876104000176/2026/38"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "[Portal de Compras Públicas] - Aquisição de diversos medicamentos, compreendendo: farmácia básica, hiperdia, psicotrópicos e antibióticos para atender este município, até o final do exercício de 2026…",
+     "detalle": "Item 187: 34000 x R$ 0,18 = R$ 6.120,00 (Lote 1 - Cloridrato de metformina 500 mg comp); Item 188: 29000 x R$ 0,23 = R$ 6.670,00 (Lote 1 - Cloridrato de metformina 850 mg comp); Item 196: 24000 x R$ 0,07 = R$ 1.680,00 (Lote 1 - Glibenclamida 5 mg comp); Item 197: 16000 x R$ 0,35 = R$ 5.600,00 (Lote 1 - Glimepirida 2 mg comp); Item 210: 10000 x R$ 0,58 = R$ 5.800,00 (Lote 1 - Glimepirida 4 mg comp)"
+    }
+   }
+  },
+  {
    "id": "br-ebserh-ufmg-ata00281-2026-stjude-tavi",
    "fecha": "2026-04-27",
    "ambito": "federal/EBSERH (Belo Horizonte, MG)",
@@ -9075,6 +13014,43 @@
    }
   },
   {
+   "id": "br-pncp-44428506000171-1-000830-2026-cirugia-osvaldo-francisco-de-paula-servicos",
+   "fecha": "2026-03-27",
+   "ambito": "Andradina - SP",
+   "organismo": "SECRETARIA MUNICIPAL DE SAÚDE",
+   "procedimiento": "Dispensa (PNCP 44428506000171-1-000830/2026)",
+   "objeto": "PLACAS; FPD-4720 E BPZ-3720",
+   "rubro": "cirugia",
+   "proveedor": "OSVALDO FRANCISCO DE PAULA SERVICOS",
+   "monto": 1160,
+   "moneda": "BRL",
+   "detalle": "Item 2: 1 x R$ 1.160,00 = R$ 1.160,00 (SERVIÇO DE DESMONTAR - E MONTAR CARDAN PARA TROCAR SUPORTE DO ROLAMENTO (BPZ-37…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "SERVIÇO DE DESMONTAR - E MONTAR CARDAN PARA TROCAR SUPORTE DO ROLAMENTO (BPZ-3720)",
+     "precio": 1160,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "SERVIÇO DE DESMONTAR - E MONTAR CARDAN PARA TROCAR SUPORTE DO ROLAMENTO (BPZ-3720)"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/44428506000171/2026/830"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "PLACAS; FPD-4720 E BPZ-3720",
+     "detalle": "Item 2: 1 x R$ 1.160,00 = R$ 1.160,00 (SERVIÇO DE DESMONTAR - E MONTAR CARDAN PARA TROCAR SUPORTE DO ROLAMENTO (BPZ-37…)"
+    }
+   }
+  },
+  {
    "id": "br-pncp-44428506000171-1-000709-2026-diabetes-dimaster-comercio-de-produtos-hospitalar",
    "fecha": "2026-03-18",
    "ambito": "Andradina - SP",
@@ -9145,6 +13121,80 @@
     "en": {
      "objeto": "MANDADO JUDICIAL",
      "detalle": "Item 8: 120 x R$ 4,05 = R$ 486,00 (SITAGLIPTINA 50 MG + METFORMINA 1000 MG - XR)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-44428506000171-1-000792-2026-cirugia-matheus-de-mattos-santos-42735261824",
+   "fecha": "2026-03-17",
+   "ambito": "Andradina - SP",
+   "organismo": "SECRETARIA MUNICIPAL DE SAÚDE",
+   "procedimiento": "Dispensa (PNCP 44428506000171-1-000792/2026)",
+   "objeto": "PLACA; DSV-6E64.",
+   "rubro": "cirugia",
+   "proveedor": "MATHEUS DE MATTOS SANTOS 42735261824",
+   "monto": 85,
+   "moneda": "BRL",
+   "detalle": "Item 2: 1 x R$ 85,00 = R$ 85,00 (MÃO DE OBRA - TROCAR ELETROVENTILADOR DO AR CONDICIONADO, REMOVER PAINEL DE INS…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "MÃO DE OBRA - TROCAR ELETROVENTILADOR DO AR CONDICIONADO, REMOVER PAINEL DE INSTRUMENTOS E REPARAR CHICOTE DO AR",
+     "precio": 85,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "MÃO DE OBRA - TROCAR ELETROVENTILADOR DO AR CONDICIONADO, REMOVER PAINEL DE INSTRUMENTOS E REPARAR CHICOTE DO AR"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/44428506000171/2026/792"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "PLACA; DSV-6E64.",
+     "detalle": "Item 2: 1 x R$ 85,00 = R$ 85,00 (MÃO DE OBRA - TROCAR ELETROVENTILADOR DO AR CONDICIONADO, REMOVER PAINEL DE INS…)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-44428506000171-1-000793-2026-cirugia-matheus-de-mattos-santos-42735261824",
+   "fecha": "2026-03-17",
+   "ambito": "Andradina - SP",
+   "organismo": "SECRETARIA MUNICIPAL DE SAÚDE",
+   "procedimiento": "Dispensa (PNCP 44428506000171-1-000793/2026)",
+   "objeto": "PLACA; DSV-6E64.",
+   "rubro": "cirugia",
+   "proveedor": "MATHEUS DE MATTOS SANTOS 42735261824",
+   "monto": 280,
+   "moneda": "BRL",
+   "detalle": "Item 3: 1 x R$ 280,00 = R$ 280,00 (MÃO DE OBRA - TROCAR BOMBA D'ÁGUA)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "MÃO DE OBRA - TROCAR BOMBA D'ÁGUA",
+     "precio": 280,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "MÃO DE OBRA - TROCAR BOMBA D'ÁGUA"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/44428506000171/2026/793"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "PLACA; DSV-6E64.",
+     "detalle": "Item 3: 1 x R$ 280,00 = R$ 280,00 (MÃO DE OBRA - TROCAR BOMBA D'ÁGUA)"
     }
    }
   },
