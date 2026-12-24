@@ -1,6 +1,47 @@
 {
- "actualizado": "2026-12-23",
+ "actualizado": "2026-12-24",
  "noticias": [
+  {
+   "id": "ar-caba-l1408-p00020-mamografo-arco-c-rx-rodante-dic2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "imagenes",
+   "etapa": "nueva",
+   "fecha": "2026-12-23",
+   "ambito": "Ciudad Autónoma de Buenos Aires",
+   "organismo": "Ministerio de Salud GCABA (Dirección General de Administración y Contabilidad de los Servicios de Salud)",
+   "titulo": "Imágenes: CABA licita mamógrafos, arcos en C y equipos de rayos X rodantes para los hospitales Fernández, Durand y Pirovano",
+   "resumen": "El Ministerio de Salud porteño tramita la Solicitud de Oferta Internacional AR-L1408-P00020 (Préstamo BID 5943/OC-AR, Agenda Digital del Sistema de Salud Porteño) en tres lotes: Lote 1 mamógrafo digital (reemplaza el Fujifilm Amulet Innovality del Hospital Fernández; también para Durand y Pirovano), Lote 2 arco en C para quirófano y Lote 3 equipo de rayos X rodante para nueve hospitales. En diciembre circularon la Circular Aclaratoria con Consulta N°1 (PLIEG-2026-54515972) y la N°2 (PLIEG-2026-55273827), con especificaciones técnicas y visitas a los hospitales. La fecha y hora de apertura de ofertas no figura en las circulares relevadas; se actualizará cuando se confirme.",
+   "accion": "Proveedores de equipos de diagnóstico por imágenes: seguir el pliego y las circulares aclaratorias de AR-L1408-P00020 en buenosaires.gob.ar para conocer la fecha de apertura.",
+   "fuente": {
+    "nombre": "Gobierno de la Ciudad de Buenos Aires (Circulares Aclaratorias AR-L1408-P00020)",
+    "url": "https://buenosaires.gob.ar/sites/default/files/2026-12/PLIEG-2026-55273827-GCABA-DGACSA.pdf"
+   },
+   "licitaciones": [
+    {
+     "numero": "AR-L1408-P00020",
+     "objeto": "Lote 1: mamógrafo digital (Hospitales Fernández, Durand, Pirovano); Lote 2: arco en C para quirófano; Lote 3: equipo de rayos X rodante (nueve hospitales) — Préstamo BID 5943/OC-AR",
+     "rubro": "imagenes",
+     "lugar": "Ministerio de Salud GCABA",
+     "trad": {
+      "en": {
+       "objeto": "Lot 1: digital mammography unit (Fernández, Durand, Pirovano hospitals); Lot 2: operating-room C-arm; Lot 3: mobile X-ray unit (nine hospitals) — IDB Loan 5943/OC-AR"
+      }
+     }
+    }
+   ],
+   "claves": [
+    "AR-L1408-P00020"
+   ],
+   "renglones_total": 3,
+   "trad": {
+    "en": {
+     "titulo": "Imaging: Buenos Aires City tenders mammography units, C-arms and mobile X-ray equipment for the Fernández, Durand and Pirovano hospitals",
+     "resumen": "The city's health ministry is running international tender AR-L1408-P00020 (IDB Loan 5943/OC-AR, Buenos Aires Health System Digital Agenda) in three lots: Lot 1 digital mammography unit (replacing the Fujifilm Amulet Innovality at Hospital Fernández; also for Durand and Pirovano), Lot 2 operating-room C-arm, and Lot 3 mobile X-ray unit for nine hospitals. December saw Clarification Circular with Query No.1 (PLIEG-2026-54515972) and No.2 (PLIEG-2026-55273827), with technical specs and hospital site visits. The bid opening date/time does not appear in the circulars reviewed; it will be updated once confirmed.",
+     "accion": "Diagnostic-imaging equipment suppliers: follow the bidding documents and clarification circulars for AR-L1408-P00020 at buenosaires.gob.ar for the opening date."
+    }
+   }
+  },
   {
    "id": "ar-comprar-38-17-1465-lpr26-imagenes",
    "nivel": "amarillo",
