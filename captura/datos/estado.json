@@ -1,10 +1,13 @@
 {
  "ultimaCorrida": {
-  "fecha": "2026-12-24T09:24:03.667Z",
+  "fecha": "2026-12-24T09:26:51.181Z",
   "dias": 2,
-  "segundos": 158,
+  "segundos": 323,
   "cambios": 21,
-  "errores": []
+  "errores": [
+   "España: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+   "España autonomías: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+  ]
  },
  "placsp": {
   "hasta": "2026-12-23T20:31:26.443+01:00",
