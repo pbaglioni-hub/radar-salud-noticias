@@ -327,6 +327,7 @@ for (const [pais, [fNot, fAdj]] of Object.entries(ARCH)) {
   }
   if (nuevas || actualizadas || borradas) {
     not.noticias.sort((a, b) => (b.fecha || '').localeCompare(a.fecha || ''));
+    not.actualizado = hoy;
     escribir(path.join(RAIZ, fNot), not);
   }
   if (adjNuevas || antesA !== adj.adjudicaciones.length) {
