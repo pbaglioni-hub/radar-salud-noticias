@@ -5869,6 +5869,52 @@
     }
    },
    "accion": "Proveedores de equipos de resonancia magnética: seguir nuevas compras directas a fabricantes bajo la reforma a la Ley de Adquisiciones del IMSS."
+  },
+  {
+   "id": "mx-imss-umae-oncologia-pet-ct-subrogado-2027",
+   "nivel": "verde",
+   "tipo": "licitacion",
+   "rubro": "imagenes",
+   "etapa": "nueva",
+   "fecha": "2026-12-25",
+   "ambito": "México",
+   "organismo": "IMSS - UMAE Hospital de Oncología, Centro Médico Nacional Siglo XXI",
+   "titulo": "IMSS licita el servicio subrogado de estudios PET/CT para el Hospital de Oncología del Siglo XXI",
+   "resumen": "El IMSS publicó en ComprasMX la licitación LA-50-GYR-050GYR051-N-13-2027 para contratar el servicio subrogado de estudios de tomografía por emisión de positrones (PET/CT) para pacientes de la UMAE Hospital de Oncología, Centro Médico Nacional Siglo XXI, durante el ejercicio 2027 (744 servicios estimados).",
+   "accion": "Presentación y apertura de proposiciones: 29 de diciembre de 2026, 11:00 h (Compras MX). Fallo previsto el 31 de diciembre de 2026, 14:00 h.",
+   "licitaciones": [
+    {
+     "numero": "LA-50-GYR-050GYR051-N-13-2027",
+     "objeto": "Servicio subrogado de estudios PET/CT para pacientes de la UMAE Hospital de Oncología, CMN Siglo XXI (ejercicio 2027, 744 servicios estimados)",
+     "rubro": "imagenes",
+     "apertura": "2026-12-29",
+     "hora": "11:00",
+     "lugar": "UMAE Hospital de Oncología, CMN Siglo XXI, Av. Cuauhtémoc 330, Col. Doctores, CDMX (Plataforma Compras MX)",
+     "trad": {
+      "en": {
+       "objeto": "Outsourced PET/CT imaging service for patients of the UMAE Oncology Hospital, Siglo XXI National Medical Center (fiscal year 2027, ~744 services)"
+      }
+     }
+    }
+   ],
+   "renglones_total": 1,
+   "claves": [
+    "comprasmx:LA-50-GYR-050GYR051-N-13-2027",
+    "PET/CT",
+    "oncologia"
+   ],
+   "anexos": [],
+   "fuente": {
+    "nombre": "Diario Oficial de la Federación (SIDOF) - resumen de convocatoria IMSS",
+    "url": "https://sidof.segob.gob.mx/notas/docFuente/5807710"
+   },
+   "trad": {
+    "en": {
+     "titulo": "IMSS tenders outsourced PET/CT imaging service for the Siglo XXI Oncology Hospital",
+     "resumen": "IMSS published tender LA-50-GYR-050GYR051-N-13-2027 on ComprasMX to outsource PET/CT imaging studies for patients of the UMAE Oncology Hospital, Siglo XXI National Medical Center, for fiscal year 2027 (approximately 744 services).",
+     "accion": "Bid submission and opening: December 29, 2026, 11:00 (Compras MX). Award expected December 31, 2026, 14:00."
+    }
+   }
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24",
+ "actualizado": "2026-12-25",
  "noticias": [
   {
    "id": "br-pncp-00394452000103-1-026619-2026-cirugia",
@@ -55258,6 +55258,33 @@
      "titulo": "Campos Novos hospital foundation tenders an electric surgical table for general and orthopedic procedures",
      "resumen": "Fundação Hospitalar Dr. José Athanazio, in Campos Novos (Santa Catarina), opened Pregão Eletrônico PE 11 (Processo 18/2026, Lei 14.133/2021) for an electric surgical table for general and orthopedic surgical procedures, with an estimated value of R$ 311,999.50. The tender was published 2026-07-24 and closed for bids 2026-08-05; the award result is not yet published on the aggregator tracking this process.",
      "accion": "Surgical equipment suppliers: monitor PNCP record 83156455000128/2026/34 for the award outcome."
+    }
+   }
+  },
+  {
+   "id": "br-duquedecaxias-pregao67-cirurgia-cardiaca-falla-dic2026",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "cardiovascular",
+   "fecha": "2026-12-21",
+   "ambito": "Duque de Caxias (Rio de Janeiro)",
+   "organismo": "Prefeitura de Duque de Caxias - Secretaria Municipal de Saúde / Hospital Municipal do Coração São José",
+   "titulo": "Duque de Caxias solo consigue proveedor para 2 de 75 ítems de cirugía cardíaca en una licitación de R$ 12,7 millones",
+   "resumen": "El Pregão Eletrônico n.º 67/2026 (registro de precios, Comprasnet compra 98583305000672026) de la Secretaría Municipal de Salud de Duque de Caxias (RJ) buscaba proveedores para 75 ítems de materiales de cirugía cardíaca del Hospital Municipal do Coração São José (válvulas cardíacas mecánicas, sets de circulación extracorpórea, cánulas arteriales y venosas, injertos vasculares, estabilizadores cardíacos e insumos de intervención coronaria), por un valor estimado de R$ 12.716.355,24. De los 57 lotes, 46 fracasaron, 10 quedaron desiertos y solo 1 fue adjudicado: el lote 4 (válvulas aórtica y mitral biológicas) a Braile Biomédica, por R$ 420.000 para hasta 120 unidades. La empresa Extracor, única oferente en 23 ítems por R$ 3.386.862,60, no pudo presentar la documentación en el plazo otorgado (2 horas el 26/10/2026) y se le negó una prórroga.",
+   "accion": "Seguir si la Prefeitura de Duque de Caxias relanza la compra para los 73 ítems sin proveedor y verificar el stock del Hospital Municipal do Coração São José.",
+   "fuente": {
+    "nombre": "Diário do Rio - Boletim Oficial de Duque de Caxias n.º 7.817 (14/12/2026)",
+    "url": "https://diariodorio.com/politica/2026/12/21/prefeitura-de-caxias-so-consegue-fornecedor-para-2-de-75-itens-de-cirurgia-cardiaca-em-licitacao-de-rs-127-milhoes.html"
+   },
+   "claves": [
+    "pregao-67-2026-caxias",
+    "comprasnet-98583305000672026"
+   ],
+   "trad": {
+    "en": {
+     "titulo": "Duque de Caxias gets a supplier for only 2 of 75 cardiac surgery items in a R$12.7 million tender",
+     "resumen": "Electronic Tender No. 67/2026 (price registry, Comprasnet purchase 98583305000672026) from the Duque de Caxias (RJ) municipal health department sought suppliers for 75 cardiac surgery items for the Hospital Municipal do Coração São José (mechanical heart valves, extracorporeal circulation sets, arterial/venous cannulas, vascular grafts, cardiac stabilizers, coronary intervention devices), estimated at R$12,716,355.24. Of 57 lots, 46 failed, 10 were deserted, and only 1 was awarded: lot 4 (biological aortic and mitral valves) to Braile Biomédica for R$420,000 covering up to 120 units. Extracor, the sole bidder on 23 items worth R$3,386,862.60, could not submit documentation within the window given (2 hours on 10/26/2026) and was denied an extension.",
+     "accion": "Watch whether Duque de Caxias re-opens the purchase for the 73 items left without a supplier, and check the Hospital Municipal do Coração São José's stock levels."
     }
    }
   }
