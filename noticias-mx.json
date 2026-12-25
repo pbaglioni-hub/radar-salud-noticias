@@ -1,49 +1,6 @@
 {
- "actualizado": "2026-12-24",
+ "actualizado": "2026-12-25",
  "noticias": [
-  {
-   "id": "mx-imss-puebla-smi-digitalizacion-imagen-dic2026",
-   "nivel": "amarillo",
-   "tipo": "licitacion",
-   "rubro": "imagenes",
-   "etapa": "nueva",
-   "fecha": "2026-12-17",
-   "ambito": "Puebla",
-   "organismo": "IMSS",
-   "titulo": "Imágenes: IMSS Puebla licita el Servicio Médico Integral de Digitalización, Almacenamiento y Distribución de Imagen para 2027",
-   "resumen": "El Órgano de Operación Administrativa Desconcentrada Estatal Puebla del IMSS publicó en el DOF (17/12/2026) la licitación internacional bajo tratados LA-50-GYR-050GYR006-T-24-2027, \"Servicio Médico Integral para la Digitalización, Post Procesamiento, Almacenamiento y Distribución de la Imagen (SMI PARA DIG)\", por 325.083 estudios para el ejercicio 2027. Junta de aclaraciones: 24/12/2026. Apertura de proposiciones: 6/1/2027 a las 11:00.",
-   "accion": "Proveedores de servicios de digitalización y PACS: presentar propuesta antes del 6/1/2027, 11:00 hs, en ComprasMX.",
-   "fuente": {
-    "nombre": "Diario Oficial de la Federación (resumen de convocatoria IMSS, vía SIDOF)",
-    "url": "https://sidof.segob.gob.mx/notas/docFuente/5808073"
-   },
-   "licitaciones": [
-    {
-     "numero": "LA-50-GYR-050GYR006-T-24-2027",
-     "objeto": "Servicio Médico Integral para la Digitalización, Post Procesamiento, Almacenamiento y Distribución de la Imagen (SMI PARA DIG), 325.083 estudios",
-     "rubro": "imagenes",
-     "apertura": "2027-01-06",
-     "hora": "11:00",
-     "lugar": "ComprasMX",
-     "trad": {
-      "en": {
-       "objeto": "Comprehensive Medical Service for Digitization, Post-Processing, Storage and Distribution of Images (SMI PARA DIG), 325,083 studies"
-      }
-     }
-    }
-   ],
-   "claves": [
-    "LA-50-GYR-050GYR006-T-24-2027"
-   ],
-   "renglones_total": 1,
-   "trad": {
-    "en": {
-     "titulo": "Imaging: IMSS Puebla tenders the Comprehensive Image Digitization, Storage and Distribution Service for 2027",
-     "resumen": "IMSS's Puebla regional office published in the DOF (12/17/2026) international treaty-covered tender LA-50-GYR-050GYR006-T-24-2027, \"Comprehensive Medical Service for Digitization, Post-Processing, Storage and Distribution of Images (SMI PARA DIG)\", covering 325,083 studies for fiscal year 2027. Clarification meeting: 12/24/2026. Bid opening: 1/6/2027 at 11:00.",
-     "accion": "Imaging digitization/PACS service providers: submit bids before 1/6/2027, 11:00, on ComprasMX."
-    }
-   }
-  },
   {
    "id": "mx-comprasmx-la-07-110-007000999-t-91-2027-diabetes",
    "nivel": "amarillo",
@@ -767,6 +724,49 @@
      "titulo": "Diagnostic imaging: IMSS-Bienestar – LICITACION PUBLICA PARA EL SMS DE IMAGEN ESPECIALIZADA COLIMA",
      "resumen": "Tender LA-56-AYO-056AYO932-N-1-2027 on ComprasMX: \"LICITACION PUBLICA PARA EL SMS DE IMAGEN ESPECIALIZADA COLIMA\". 19 of its 49 items are imaging. Bid submission and opening: 28/12/2026 14:30 (local time). Detected automatically.",
      "accion": "Review the items and terms on ComprasMX and submit your bid before 28/12/2026 14:30."
+    }
+   }
+  },
+  {
+   "id": "mx-imss-puebla-smi-digitalizacion-imagen-dic2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "imagenes",
+   "etapa": "nueva",
+   "fecha": "2026-12-17",
+   "ambito": "Puebla",
+   "organismo": "IMSS",
+   "titulo": "Imágenes: IMSS Puebla licita el Servicio Médico Integral de Digitalización, Almacenamiento y Distribución de Imagen para 2027",
+   "resumen": "El Órgano de Operación Administrativa Desconcentrada Estatal Puebla del IMSS publicó en el DOF (17/12/2026) la licitación internacional bajo tratados LA-50-GYR-050GYR006-T-24-2027, \"Servicio Médico Integral para la Digitalización, Post Procesamiento, Almacenamiento y Distribución de la Imagen (SMI PARA DIG)\", por 325.083 estudios para el ejercicio 2027. Junta de aclaraciones: 24/12/2026. Apertura de proposiciones: 6/1/2027 a las 11:00.",
+   "accion": "Proveedores de servicios de digitalización y PACS: presentar propuesta antes del 6/1/2027, 11:00 hs, en ComprasMX.",
+   "fuente": {
+    "nombre": "Diario Oficial de la Federación (resumen de convocatoria IMSS, vía SIDOF)",
+    "url": "https://sidof.segob.gob.mx/notas/docFuente/5808073"
+   },
+   "licitaciones": [
+    {
+     "numero": "LA-50-GYR-050GYR006-T-24-2027",
+     "objeto": "Servicio Médico Integral para la Digitalización, Post Procesamiento, Almacenamiento y Distribución de la Imagen (SMI PARA DIG), 325.083 estudios",
+     "rubro": "imagenes",
+     "apertura": "2027-01-06",
+     "hora": "11:00",
+     "lugar": "ComprasMX",
+     "trad": {
+      "en": {
+       "objeto": "Comprehensive Medical Service for Digitization, Post-Processing, Storage and Distribution of Images (SMI PARA DIG), 325,083 studies"
+      }
+     }
+    }
+   ],
+   "claves": [
+    "LA-50-GYR-050GYR006-T-24-2027"
+   ],
+   "renglones_total": 1,
+   "trad": {
+    "en": {
+     "titulo": "Imaging: IMSS Puebla tenders the Comprehensive Image Digitization, Storage and Distribution Service for 2027",
+     "resumen": "IMSS's Puebla regional office published in the DOF (12/17/2026) international treaty-covered tender LA-50-GYR-050GYR006-T-24-2027, \"Comprehensive Medical Service for Digitization, Post-Processing, Storage and Distribution of Images (SMI PARA DIG)\", covering 325,083 studies for fiscal year 2027. Clarification meeting: 12/24/2026. Bid opening: 1/6/2027 at 11:00.",
+     "accion": "Imaging digitization/PACS service providers: submit bids before 1/6/2027, 11:00, on ComprasMX."
     }
    }
   },
@@ -4172,15 +4172,15 @@
    "ambito": "México",
    "organismo": "IMSS",
    "titulo": "Hemodinamia: IMSS – SERVICIO MEDICO INTEGRAL DE HEMODINAMIA DEL OOAD SLP, EJERCICIO 2027",
-   "resumen": "Licitación pública LA-50-GYR-050GYR023-N-18-2027 en ComprasMX: \"SERVICIO MEDICO INTEGRAL DE HEMODINAMIA DEL OOAD SLP, EJERCICIO 2027\". Presentación y apertura de propuestas: 29/12/2026 a las 16:30 (hora local). Detectada automáticamente.",
-   "accion": "Revisar las partidas y las bases en ComprasMX y presentar la propuesta antes del 29/12/2026 a las 16:30.",
+   "resumen": "Licitación pública LA-50-GYR-050GYR023-N-18-2027 en ComprasMX: \"SERVICIO MEDICO INTEGRAL DE HEMODINAMIA DEL OOAD SLP, EJERCICIO 2027\". Presentación y apertura de propuestas: 31/12/2026 a las 11:30 (hora local). Detectada automáticamente.",
+   "accion": "Revisar las partidas y las bases en ComprasMX y presentar la propuesta antes del 31/12/2026 a las 11:30.",
    "licitaciones": [
     {
      "numero": "LA-50-GYR-050GYR023-N-18-2027",
      "objeto": "SERVICIO MÉDICO INTEGRAL PARA HEMODINAMIA, PARA EL OOAD ESTATAL SAN LUIS POTOSÍ, PARA EL EJERCICIO 2027",
      "rubro": "cardiovascular",
-     "apertura": "2026-12-29",
-     "hora": "16:30",
+     "apertura": "2026-12-31",
+     "hora": "11:30",
      "lugar": "ComprasMX",
      "trad": {
       "en": {
@@ -4202,8 +4202,8 @@
    "trad": {
     "en": {
      "titulo": "Cath lab supplies: IMSS – SERVICIO MEDICO INTEGRAL DE HEMODINAMIA DEL OOAD SLP, EJERCICIO 2027",
-     "resumen": "Tender LA-50-GYR-050GYR023-N-18-2027 on ComprasMX: \"SERVICIO MEDICO INTEGRAL DE HEMODINAMIA DEL OOAD SLP, EJERCICIO 2027\". Bid submission and opening: 29/12/2026 16:30 (local time). Detected automatically.",
-     "accion": "Review the items and terms on ComprasMX and submit your bid before 29/12/2026 16:30."
+     "resumen": "Tender LA-50-GYR-050GYR023-N-18-2027 on ComprasMX: \"SERVICIO MEDICO INTEGRAL DE HEMODINAMIA DEL OOAD SLP, EJERCICIO 2027\". Bid submission and opening: 31/12/2026 11:30 (local time). Detected automatically.",
+     "accion": "Review the items and terms on ComprasMX and submit your bid before 31/12/2026 11:30."
     }
    }
   },

@@ -1,6 +1,98 @@
 {
- "actualizado": "2026-12-24",
+ "actualizado": "2026-12-25",
  "procesos": [
+  {
+   "id": "mx-comprasmx-la-50-gyr-050gyr013-n-40-2027",
+   "pais": "mx",
+   "fuentes": [
+    "ComprasMX"
+   ],
+   "claves": [
+    "comprasmx:LA-50-GYR-050GYR013-N-40-2027"
+   ],
+   "titulo": "SERVICIO MÉDICO INTEGRAL PARA HEMODINAMIA Y RADIOLOGIA INTERVENCIONISTA 2027",
+   "comprador": "IMSS",
+   "lugar": "México",
+   "modalidad": "LICITACIÓN PÚBLICA",
+   "situacion": "VIGENTE PAP",
+   "fechaPublicacion": "2026-12-17",
+   "fechaCierre": "2026-12-31T08:30",
+   "moneda": "MXN",
+   "url": "https://postor.com.mx/licitacion/la-50-gyr-050gyr013-n-40-2027",
+   "renglonesTotal": 8,
+   "renglones": [
+    {
+     "numero": "Partida 5",
+     "descripcion": "PROCEDIMIENTO PARA CIERRE DE PCA CON OCLUSOR ADULTO O PEDIÁTRICO.",
+     "especialidad": "oclusor",
+     "rubro": "cardiovascular",
+     "cierre": "2026-12-31"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-25",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-25"
+  },
+  {
+   "id": "mx-comprasmx-la-50-gyr-050gyr023-n-18-2027",
+   "pais": "mx",
+   "fuentes": [
+    "ComprasMX"
+   ],
+   "claves": [
+    "comprasmx:LA-50-GYR-050GYR023-N-18-2027"
+   ],
+   "titulo": "SERVICIO MEDICO INTEGRAL DE HEMODINAMIA DEL OOAD SLP, EJERCICIO 2027",
+   "comprador": "IMSS",
+   "lugar": "México",
+   "modalidad": "LICITACIÓN PÚBLICA",
+   "situacion": "VIGENTE PAP",
+   "fechaPublicacion": "2026-11-26",
+   "fechaCierre": "2026-12-31T11:30",
+   "moneda": "MXN",
+   "url": "https://postor.com.mx/licitacion/la-50-gyr-050gyr023-n-18-2027",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Partida 1",
+     "descripcion": "SERVICIO MÉDICO INTEGRAL PARA HEMODINAMIA, PARA EL OOAD ESTATAL SAN LUIS POTOSÍ, PARA EL EJERCICIO 2027",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cierre": "2026-12-31"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-25",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-25"
+  },
   {
    "id": "mx-comprasmx-la-50-gyr-050gyr058-n-286-2026",
    "pais": "mx",
@@ -14,7 +106,7 @@
    "comprador": "IMSS",
    "lugar": "México",
    "modalidad": "LICITACIÓN PÚBLICA",
-   "situacion": "EN ACLARACIONES",
+   "situacion": "VIGENTE PAP",
    "fechaPublicacion": "2026-12-15",
    "fechaCierre": "2026-12-30T12:30",
    "moneda": "MXN",
@@ -1422,47 +1514,6 @@
    "actualizado": "2026-12-23"
   },
   {
-   "id": "mx-comprasmx-la-50-gyr-050gyr013-n-40-2027",
-   "pais": "mx",
-   "fuentes": [
-    "ComprasMX"
-   ],
-   "claves": [
-    "comprasmx:LA-50-GYR-050GYR013-N-40-2027"
-   ],
-   "titulo": "SERVICIO MÉDICO INTEGRAL PARA HEMODINAMIA Y RADIOLOGIA INTERVENCIONISTA 2027",
-   "comprador": "IMSS",
-   "lugar": "México",
-   "modalidad": "LICITACIÓN PÚBLICA",
-   "situacion": "EN ACLARACIONES",
-   "fechaPublicacion": "2026-12-17",
-   "fechaCierre": "2026-12-29T09:00",
-   "moneda": "MXN",
-   "url": "https://postor.com.mx/licitacion/la-50-gyr-050gyr013-n-40-2027",
-   "renglonesTotal": 8,
-   "renglones": [
-    {
-     "numero": "Partida 5",
-     "descripcion": "PROCEDIMIENTO PARA CIERRE DE PCA CON OCLUSOR ADULTO O PEDIÁTRICO.",
-     "especialidad": "oclusor",
-     "rubro": "cardiovascular",
-     "cierre": "2026-12-29"
-    }
-   ],
-   "anexos": [],
-   "ganadores": [],
-   "etapa": "nueva",
-   "historial": [
-    {
-     "fecha": "2026-12-23",
-     "etapa": "nueva",
-     "detalle": "Detectado"
-    }
-   ],
-   "detectado": "2026-12-23",
-   "actualizado": "2026-12-23"
-  },
-  {
    "id": "mx-comprasmx-la-56-ayo-056ayo954-n-257-2026",
    "pais": "mx",
    "fuentes": [
@@ -1862,47 +1913,6 @@
      "especialidad": "hemodinamia",
      "rubro": "cardiovascular",
      "cierre": "2026-12-28"
-    }
-   ],
-   "anexos": [],
-   "ganadores": [],
-   "etapa": "nueva",
-   "historial": [
-    {
-     "fecha": "2026-12-23",
-     "etapa": "nueva",
-     "detalle": "Detectado"
-    }
-   ],
-   "detectado": "2026-12-23",
-   "actualizado": "2026-12-23"
-  },
-  {
-   "id": "mx-comprasmx-la-50-gyr-050gyr023-n-18-2027",
-   "pais": "mx",
-   "fuentes": [
-    "ComprasMX"
-   ],
-   "claves": [
-    "comprasmx:LA-50-GYR-050GYR023-N-18-2027"
-   ],
-   "titulo": "SERVICIO MEDICO INTEGRAL DE HEMODINAMIA DEL OOAD SLP, EJERCICIO 2027",
-   "comprador": "IMSS",
-   "lugar": "México",
-   "modalidad": "LICITACIÓN PÚBLICA",
-   "situacion": "EN ACLARACIONES",
-   "fechaPublicacion": "2026-11-26",
-   "fechaCierre": "2026-12-29T16:30",
-   "moneda": "MXN",
-   "url": "https://postor.com.mx/licitacion/la-50-gyr-050gyr023-n-18-2027",
-   "renglonesTotal": 1,
-   "renglones": [
-    {
-     "numero": "Partida 1",
-     "descripcion": "SERVICIO MÉDICO INTEGRAL PARA HEMODINAMIA, PARA EL OOAD ESTATAL SAN LUIS POTOSÍ, PARA EL EJERCICIO 2027",
-     "especialidad": "hemodinamia",
-     "rubro": "cardiovascular",
-     "cierre": "2026-12-29"
     }
    ],
    "anexos": [],
