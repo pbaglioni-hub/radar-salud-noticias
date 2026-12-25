@@ -2,6 +2,1909 @@
  "actualizado": "2026-12-25",
  "procesos": [
   {
+   "id": "br-pncp-27080605001249-1-000001-2027",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:27080605001249-1-000001/2027",
+    "proc:27080605001249:2026-PBWXC",
+    "pncp:27080605001249-1-000002/2027"
+   ],
+   "titulo": "2026-PBWXC - Processo proveniente do EDITAL DE CREDENCIAMENTO SRSV/NRA - TRS Nº 002/2025, Edocs 2025-G5V6P, para solicitação de empenho e celebração do contrato com a Empresa INSTITUTO CAPIXABA DE GESTÃO E SAÚDE-ICGES (NEFRUS HD), inscrita no CNPJ:46.018.707/0002-07, para para prestação de Serviços de Terapia Renal Substitutiva",
+   "comprador": "EES-NUCLEO REG. DE ESPECIALIDADES DE VITÓRIA",
+   "organismo": "SECRETARIA DE ESTADO DA SAUDE",
+   "lugar": "Cariacica - ES",
+   "modalidad": "Inexigibilidade",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-18",
+   "fechaApertura": null,
+   "fechaCierre": null,
+   "montoEstimado": 10187108.34,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/27080605001249/2027/1",
+   "renglonesTotal": 14,
+   "renglones": [
+    {
+     "numero": "Item 8",
+     "descripcion": "Radiologia geral Radiologia geral",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cantidad": 216,
+     "unidad": "UNIDADE",
+     "valorUnitarioEstimado": 9.5,
+     "valorTotalEstimado": 2052,
+     "estado": "Homologado",
+     "adjudicado": {
+      "proveedor": "INSTITUTO CAPIXABA DE GESTAO E SAUDE",
+      "valorUnitario": 9.5,
+      "valorTotal": 2052,
+      "fecha": "2025-09-30"
+     }
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "TERMO DE REFERENCIA - NEFRUS.pdf",
+     "tipo": "Termo de Referência",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/27080605001249/compras/2027/1/arquivos/1",
+     "fecha": "2026-12-18"
+    },
+    {
+     "titulo": "ETP - NEFRUS.pdf",
+     "tipo": "Estudo Técnico Preliminar",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/27080605001249/compras/2027/1/arquivos/2",
+     "fecha": "2026-12-18"
+    },
+    {
+     "titulo": "EDITAL - NEFRUS.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/27080605001249/compras/2027/1/arquivos/3",
+     "fecha": "2026-12-18"
+    },
+    {
+     "titulo": "TERMO DE ABERTURA - NEFRUS.pdf",
+     "tipo": "Ato que autoriza a Contratação Direta",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/27080605001249/compras/2027/1/arquivos/4",
+     "fecha": "2026-12-18"
+    },
+    {
+     "titulo": "TEFMO DE ABERTURA NEFRUS.pdf",
+     "tipo": "Ato que autoriza a Contratação Direta",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/27080605001249/compras/2027/2/arquivos/1",
+     "fecha": "2026-12-23"
+    },
+    {
+     "titulo": "ETP NEFRUS.pdf",
+     "tipo": "Estudo Técnico Preliminar",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/27080605001249/compras/2027/2/arquivos/2",
+     "fecha": "2026-12-23"
+    },
+    {
+     "titulo": "EDITAL NEFRUS.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/27080605001249/compras/2027/2/arquivos/3",
+     "fecha": "2026-12-23"
+    },
+    {
+     "titulo": "TR NEFRUS.pdf",
+     "tipo": "Termo de Referência",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/27080605001249/compras/2027/2/arquivos/4",
+     "fecha": "2026-12-23"
+    }
+   ],
+   "ganadores": [
+    "INSTITUTO CAPIXABA DE GESTAO E SAUDE"
+   ],
+   "etapa": "adjudicacion",
+   "actualizacionFuente": "2026-12-18T15:02:34",
+   "historial": [
+    {
+     "fecha": "2026-12-22",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-24",
+     "etapa": "adjudicacion",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "fecha": "2026-12-24",
+     "etapa": "adjudicacion",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "fecha": "2026-12-24",
+     "etapa": "adjudicacion",
+     "detalle": "Modificación publicada en PNCP"
+    },
+    {
+     "fecha": "2026-12-24",
+     "etapa": "adjudicacion",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "fecha": "2026-12-25",
+     "etapa": "adjudicacion",
+     "detalle": "Modificación publicada en PNCP"
+    },
+    {
+     "fecha": "2026-12-25",
+     "etapa": "adjudicacion",
+     "detalle": "Datos actualizados"
+    }
+   ],
+   "detectado": "2026-12-22",
+   "actualizado": "2026-12-25"
+  },
+  {
+   "id": "br-pncp-92465210000173-1-000229-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:92465210000173-1-000229/2026",
+    "proc:92465210000173:187",
+    "pncp:92465210000173-1-000236/2026"
+   ],
+   "titulo": "[Portal de Compras Públicas] - Aquisição de medicamentos (diabéticos, hipertensos, saúde mental, farmácia, pacientes autorizados), materiais para UBS, odontológicos e fraldas. O processo licitatório é exclusivo às empresas beneficiárias da LC Nº 123/2006.",
+   "comprador": "Departamento de Compras",
+   "organismo": "MUNICIPIO DE DOUTOR MAURICIO CARDOSO",
+   "lugar": "Doutor Maurício Cardoso - RS",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-24",
+   "fechaApertura": "2026-12-28T08:00",
+   "fechaCierre": "2027-01-14T08:00",
+   "montoEstimado": 0,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/92465210000173/2026/236",
+   "renglonesTotal": 287,
+   "renglones": [
+    {
+     "numero": "Item 18",
+     "descripcion": "FIO DE SUTURA ½ CIRCULAR, 4-0 - AGULHA TRIANGULAR, COR PRETA. NYLON.CX COM 24 UNIDADES CT 3/8 TRG 1,95",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 5,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 33",
+     "descripcion": "FIO DE SUTURA MONONYLON 5.0 - FIO PRETO, 45 CM, AGULHA 3/8 DE CIRCULO, 25 MM, TIPO TRIANGULAR - CAIXA COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 2,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 212",
+     "descripcion": "EMPAGLIFLOZINA 25 MG - CX 30 CP",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 8,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 283",
+     "descripcion": "GLICLAZIDA 30 MG - LIBERACAO CONTROLADA CX COM 30 COMP.",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 166,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 284",
+     "descripcion": "METFORMINA, CLORIDRATO 500MG  - CAIXA C/ 500 COMPRIMIDOS",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 60,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 285",
+     "descripcion": "METFORMINA, CLORIDRATO 850 MG - Caixa com 400 Comp",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 75,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 286",
+     "descripcion": "SERINGA PARA INSULINA 1ML - 0,38X13/27,5G 1/2 CAIXA COM 150 UNIDADES",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 10,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 287",
+     "descripcion": "TIRAS PARA VERIFICACAO DE GLICOSE SANGUiNEA - CAIXA COM 50 TIRAS. A EMPRESA VENCEDORA DEVERA FORNECER AO MUNICIPIO 50APARELHOS EM COMODATO.",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 250,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "30331_Edital.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/229/arquivos/1",
+     "fecha": "2026-12-24"
+    },
+    {
+     "titulo": "30331_Itens.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/229/arquivos/2",
+     "fecha": "2026-12-24"
+    },
+    {
+     "titulo": "30331_Estudo tecnico Preliminar.pdf",
+     "tipo": "Estudo Técnico Preliminar",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/229/arquivos/3",
+     "fecha": "2026-12-24"
+    },
+    {
+     "titulo": "30331_Termo de Referencia.pdf",
+     "tipo": "Termo de Referência",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/229/arquivos/4",
+     "fecha": "2026-12-24"
+    },
+    {
+     "titulo": "30331_MINUTA CONT PREGAO ELETRONICO 053-2026 - MEDICAMENTOS diabeticos hipertensos saude mental farmacia e autorizados.pdf",
+     "tipo": "Minuta do Contrato",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/229/arquivos/5",
+     "fecha": "2026-12-24"
+    },
+    {
+     "titulo": "30331_Calendario de Pagamento 2027.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/229/arquivos/6",
+     "fecha": "2026-12-24"
+    },
+    {
+     "titulo": "Edital.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/236/arquivos/1",
+     "fecha": "2026-12-24"
+    },
+    {
+     "titulo": "Itens.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/236/arquivos/2",
+     "fecha": "2026-12-24"
+    },
+    {
+     "titulo": "Estudo_t_cnico_Preliminar.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/236/arquivos/3",
+     "fecha": "2026-12-24"
+    },
+    {
+     "titulo": "Termo_de_Refer_ncia.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/236/arquivos/4",
+     "fecha": "2026-12-24"
+    },
+    {
+     "titulo": "MINUTA_CONT._PREG_O_ELETR_NICO_053-2026_-_MEDICAMENTOS_diabeticos_hipertensos_saude_mental_farma.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/236/arquivos/5",
+     "fecha": "2026-12-24"
+    },
+    {
+     "titulo": "Calendario_de_Pagamento_2027.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/236/arquivos/6",
+     "fecha": "2026-12-24"
+    },
+    {
+     "titulo": "Edital.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/236/arquivos/7",
+     "fecha": "2026-12-24"
+    },
+    {
+     "titulo": "Itens.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/236/arquivos/8",
+     "fecha": "2026-12-24"
+    },
+    {
+     "titulo": "Termo_de_Refer_ncia.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/236/arquivos/9",
+     "fecha": "2026-12-24"
+    },
+    {
+     "titulo": "MINUTA_CONT._PREG_O_ELETR_NICO_053-2026_-_MEDICAMENTOS_diabeticos_hipertensos_saude_mental_farma.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/236/arquivos/10",
+     "fecha": "2026-12-24"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-24T08:17:11",
+   "historial": [
+    {
+     "fecha": "2026-12-24",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-24",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "fecha": "2026-12-24",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "fecha": "2026-12-25",
+     "etapa": "nueva",
+     "detalle": "Modificación publicada en PNCP"
+    }
+   ],
+   "detectado": "2026-12-24",
+   "actualizado": "2026-12-25"
+  },
+  {
+   "id": "br-pncp-08096570000139-1-000143-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:08096570000139-1-000143/2026",
+    "proc:08096570000139:2026.09.18.0018"
+   ],
+   "titulo": "[Portal de Compras Públicas] - PREGÃO ELETRÔNICO PARA REGISTRO DE PREÇOS PARA POSSÍVEL AQUISIÇÃO DE MATERIAL DE CONSUMO HOSPITALAR PARA O HOSPITAL DO SERIDÓ",
+   "comprador": "Prefeitura Municipal de Caicó",
+   "organismo": "MUNICIPIO DE CAICO",
+   "lugar": "Caicó - RN",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-24",
+   "fechaApertura": "2026-12-28T08:00",
+   "fechaCierre": "2027-01-08T08:00",
+   "montoEstimado": 7192927.8,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/08096570000139/2026/143",
+   "renglonesTotal": 283,
+   "renglones": [
+    {
+     "numero": "Item 74",
+     "descripcion": "FIO DE SUTURA AGULHADO, CORTANTE REVERSA/INVERTIDA, MONOFILAMENTAR, NYLON/POLIAMIDA PRETO, EMBALAGEM INDIVIDUAL, CERCA DE 45 CM, AGULHA 3/8 CÖRCULO, CERCA DE 30 MM, ESTRIL, 0/1-0, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 57.25,
+     "valorTotalEstimado": 8587.5,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 75",
+     "descripcion": "FIO DE SUTURA AGULHADO, CORTANTE REVERSA/INVERTIDA, MULTIFILAMENTAR, POLISTER C/ ALGODÇO AZUL, EMBALAGEM INDIVIDUAL, CERCA DE 70 CM, AGULHA 3/8 CÖRCULO, CERCA DE 30 MM, ESTRIL, 2-0, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 74.83,
+     "valorTotalEstimado": 11224.5,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 76",
+     "descripcion": "FIO DE SUTURA, µCIDO POLIGLICàLICO (PGA), 3-0, 70 CM, AGULHA 1/2 CÖRCULO CILÖNDRICA, 2,5 CM, ESTRIL, EMBALAGEM COM 36 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 391.88,
+     "valorTotalEstimado": 58782,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 77",
+     "descripcion": "FIO DE SUTURA, µCIDO POLIGLICàLICO (PGA), 0, VIOLETA, 70 CM, AGULHA 1/2 CÖRCULO CILÖNDRICA, 4,0 CM, ESTRIL, EMBALAGEM COM 36 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 417.32,
+     "valorTotalEstimado": 62598,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 78",
+     "descripcion": "FIO DE SUTURA, µCIDO POLIGLICàLICO (PGA), 1-0, VIOLETA, 75 CM, C/AGULHA, 1/2 CIRC CILÖNDRICA, 3,5 CM, EMBALAGEM COM 36 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 390,
+     "valorTotalEstimado": 58500,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 79",
+     "descripcion": "FIO DE SUTURA, µCIDO POLIGLICàLICO (PGA), 2-0, VIOLETA, 70 CM, COM AGULHA, TIPO AGULHA: 1/2 CÖRCULO CILÖNDRICA, 4,0 CM, ESTRIL, EMBALAGEM COM 36 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 391.9,
+     "valorTotalEstimado": 58785,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 80",
+     "descripcion": "FIO DE SUTURA, µCIDO POLIGLICàLICO (PGA), 4-0, 70 CM, COM AGULHA, 1/2 CÖRCULO CILÖNDRICA, 2,5 CM, ESTRIL, EMBALAGEM COM 36 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 399.87,
+     "valorTotalEstimado": 59980.5,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 81",
+     "descripcion": "FIO DE SUTURA, µCIDO POLIGLICàLICO (PGA), N`PAR` 1, 70 CM, COM AGULHA, 1/2 CÖRCULO CILÖNDRICA, 4,0 CM, ESTRIL, EMBALAGEM COM 36 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 180,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 408.28,
+     "valorTotalEstimado": 73490.4,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 82",
+     "descripcion": "FIO DE SUTURA, µCIDO POLIGLICàLICO (PGA), N`PAR` 1, 70 CM, COM AGULHA, 1/2 CÖRCULO CILÖNDRICA, 4,0 CM, ESTRIL, EMBALAGEM COM 36 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 60,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 408.28,
+     "valorTotalEstimado": 24496.8,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 83",
+     "descripcion": "FIO DE SUTURA, ALGODÇO TORCIDO, 0, AZUL/PRETO, 45 CM, C/AGULHA, 3/8 CÖRCULO CILÖNDRICA, 3,0 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 76.98,
+     "valorTotalEstimado": 11547,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 84",
+     "descripcion": "FIO DE SUTURA, ALGODÇO TORCIDO, 2-0, AZUL/PRETO, 45 CM, C/AGULHA, 1/2 CÖRCULO CILÖNDRICA, 4,0 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 300,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 77.73,
+     "valorTotalEstimado": 23319,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 85",
+     "descripcion": "FIO DE SUTURA, ALGODÇO TORCIDO, 2-0, AZUL/PRETO, 45 CM, C/AGULHA, 3/8 CÖRCULO CILÖNDRICA, 3,0 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 84.08,
+     "valorTotalEstimado": 12612,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 86",
+     "descripcion": "FIO DE SUTURA, ALGODÇO, 0, PRETO, 45 CM, ENVELOPE C/ 15 UNIDADES, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 79.33,
+     "valorTotalEstimado": 11899.5,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 87",
+     "descripcion": "FIO DE SUTURA, ALGODÇO, 2-0, PRETA, SEM AGULHA, 15 X 45 CM, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 78.76,
+     "valorTotalEstimado": 11814,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 88",
+     "descripcion": "FIO DE SUTURA, CATGUT CROMADO 1-0, 70 CM, COM AGULHA, 3/8 CÖRCULO CILÖNDRICA, 3 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 112.24,
+     "valorTotalEstimado": 16836,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 89",
+     "descripcion": "FIO DE SUTURA, CATGUT CROMADO 1-0, MÖNIMO 70 CM, COM AGULHA 1/2 CÖRCULO CILÖNDRICA, 4 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 600,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 115.16,
+     "valorTotalEstimado": 69096,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 90",
+     "descripcion": "FIO DE SUTURA, CATGUT CROMADO 1-0, MÖNIMO 70 CM, COM AGULHA 1/2 CÖRCULO CILÖNDRICA, 4 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 200,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 115.16,
+     "valorTotalEstimado": 23032,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 91",
+     "descripcion": "FIO DE SUTURA, CATGUT CROMADO 2-0, MÖNIMO 70 CM, COM AGULHA 1/2 CÖRCULO CILÖNDRICA, 4 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 300,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 115.22,
+     "valorTotalEstimado": 34566,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 92",
+     "descripcion": "FIO DE SUTURA, CATGUT CROMADO 3-0, 70 CM, COM AGULHA 1/2 CÖRCULO CILÖNDRICA, 4 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 113.25,
+     "valorTotalEstimado": 16987.5,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 93",
+     "descripcion": "FIO DE SUTURA, CATGUT CROMADO 4-0, 70 CM, COM AGULHA 1/2 CÖRCULO CILÖNDRICA, 2 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 110.77,
+     "valorTotalEstimado": 16615.5,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 94",
+     "descripcion": "FIO DE SUTURA, CATGUT CROMADO C/AGULHA, 0, COMPR. MÖNIMO 70 CM, 1/2 CÖRCULO CILÖNDRICA, 4,0 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 110.13,
+     "valorTotalEstimado": 16519.5,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 95",
+     "descripcion": "FIO DE SUTURA, CATGUT CROMADO C/AGULHA, 2-0, COMPR. MÖNIMO 70 CM, 3/8 CÖRCULO CORTANTE, 3,0 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 111.07,
+     "valorTotalEstimado": 16660.5,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 96",
+     "descripcion": "FIO DE SUTURA, CATGUT CROMADO C/AGULHA, 3-0, COMPR. MÖNIMO 70 CM, 1/2 CÖRCULO CILÖNDRICA, 2.0 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 108.83,
+     "valorTotalEstimado": 16324.5,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 97",
+     "descripcion": "FIO DE SUTURA, CATGUT CROMADO C/AGULHA, 3-0, COMPR. MÖNIMO 70 CM, 3/8 CÖRCULO CILÖNDRICA, 3,0 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 112.65,
+     "valorTotalEstimado": 16897.5,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 98",
+     "descripcion": "FIO DE SUTURA, CATGUT CROMADO COM AGULHA, 3-0, COMPR. MÖNIMO 75 CM, 1/2 CÖRCULO CILÖNDRICA, 4,0 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 110.74,
+     "valorTotalEstimado": 16611,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 99",
+     "descripcion": "FIO DE SUTURA, CATGUT CROMADO COM AGULHA, 4-0, COMPR. MÖNIMO 70 CM, 1/2 CÖRCULO CILÖNDRICA, 3,0 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 125.37,
+     "valorTotalEstimado": 18805.5,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 100",
+     "descripcion": "FIO DE SUTURA, CATGUT CROMADO, 2-0, CERCA DE 75 CM, 1/2 CÖRCULO CILÖNDRICA ROBUSTA, CERCA 4,0 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 500,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 119.08,
+     "valorTotalEstimado": 59540,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 101",
+     "descripcion": "FIO DE SUTURA, CATGUT SIMPLES C/ AGULHA, 1-0, COMPR. MÖNIMO 70 CM, 1/2 CÖRCULO CILÖNDRICA, 4,0 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 118.09,
+     "valorTotalEstimado": 17713.5,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 102",
+     "descripcion": "FIO DE SUTURA, CATGUT SIMPLES C/ AGULHA, 2-0, COMPR. MÖNIMO 70 CM, 1/2 CÖRCULO CILÖNDRICA, 4,0 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 250,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 123.55,
+     "valorTotalEstimado": 30887.5,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 103",
+     "descripcion": "FIO DE SUTURA, CATGUT SIMPLES C/ AGULHA, 3-0, COMPR. MÖNIMO 70 CM, 1/2 CÖRCULO CILÖNDRICA, 4,0 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 125.85,
+     "valorTotalEstimado": 18877.5,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 104",
+     "descripcion": "FIO DE SUTURA, CATGUT SIMPLES C/ AGULHA, 3-0, COMPR. MÖNIMO 70 CM, 1/2 CÖRCULO CILÖNDRICA, 3,0 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 127.6,
+     "valorTotalEstimado": 19140,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 105",
+     "descripcion": "FIO DE SUTURA, CATGUT SIMPLES C/ AGULHA, 4-0, COMPR. MÖNIMO 70 CM, 1/2 CÖRCULO CILÖNDRICA, 4,0 CM, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 120.54,
+     "valorTotalEstimado": 18081,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 106",
+     "descripcion": "FIO DE SUTURA, CATGUT SIMPLES C/ AGULHA, 0, COMPR. MÖNIMO 70 CM, 1/2 CÖRCULO CILÖNDRICA, 4,0 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 123.6,
+     "valorTotalEstimado": 18540,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 107",
+     "descripcion": "FIO DE SUTURA, CATGUT SIMPLES C/ AGULHA, 2-0, COMPR. MÖNIMO 70 CM, 1/2 CÖRCULO CILÖNDRICA, 3,0 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 600,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 125.11,
+     "valorTotalEstimado": 75066,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 108",
+     "descripcion": "FIO DE SUTURA, CATGUT SIMPLES C/ AGULHA, 3-0, COMPR. MÖNIMO 70 CM, 3/8 CÖRCULO CILÖNDRICA, 3,0 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 600,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 119.45,
+     "valorTotalEstimado": 71670,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 109",
+     "descripcion": "FIO DE SUTURA, CATGUT SIMPLES C/ AGULHA, 3-0, COMPR. MÖNIMO 70 CM, 3/8 CÖRCULO CILÖNDRICA, 3,0 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 200,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 119.45,
+     "valorTotalEstimado": 23890,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 110",
+     "descripcion": "FIO DE SUTURA, CATGUT SIMPLES C/ AGULHA, 4-0, COMPR. MÖNIMO 70 CM, 1/2 CÖRCULO CILÖNDRICA, 2,0 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 600,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 123.99,
+     "valorTotalEstimado": 74394,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 111",
+     "descripcion": "FIO DE SUTURA, CATGUT SIMPLES C/ AGULHA, 4-0, COMPR. MÖNIMO 70 CM, 1/2 CÖRCULO CILÖNDRICA, 2,0 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 200,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 123.99,
+     "valorTotalEstimado": 24798,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 112",
+     "descripcion": "FIO DE SUTURA, CATGUT SIMPLES S/ AGULHA, 2-0, 150 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 600,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 123.87,
+     "valorTotalEstimado": 74322,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 113",
+     "descripcion": "FIO DE SUTURA, CATGUT SIMPLES S/ AGULHA, 2-0, 150 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 200,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 123.87,
+     "valorTotalEstimado": 24774,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 114",
+     "descripcion": "FIO DE SUTURA, MATERIAL POLIGLACTINA, TIPO FIO 4-0, COR VIOLETA, COMPRIMENTO 70, CARACTERÖSTICAS ADICIONAIS COM AGULHA, TIPO AGULHA 1/2 CÖRCULO CILÖNDRICA, COMPRIMENTO AGULHA 2, ESTERILIDADE ESTRIL, EMBALAGEM COM 36 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 600,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 408.54,
+     "valorTotalEstimado": 245124,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 115",
+     "descripcion": "FIO DE SUTURA, MATERIAL POLIGLACTINA, TIPO FIO 4-0, COR VIOLETA, COMPRIMENTO 70, CARACTERÖSTICAS ADICIONAIS COM AGULHA, TIPO AGULHA 1/2 CÖRCULO CILÖNDRICA, COMPRIMENTO AGULHA 2, ESTERILIDADE ESTRIL, EMBALAGEM COM 36 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 200,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 408.54,
+     "valorTotalEstimado": 81708,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 116",
+     "descripcion": "FIO DE SUTURA, NYLON MONOFILAMENTO 1-0, PRETO, 45 CM, COM AGULHA 3/8 CÖRCULO CILÖNDRICA, 4 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 300,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 58.46,
+     "valorTotalEstimado": 17538,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 117",
+     "descripcion": "FIO DE SUTURA, NYLON MONOFILAMENTO 2-0, PRETO, 45 CM, COM AGULHA 3/8 CÖRCULO CORTANTE, 4 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 800,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 59.48,
+     "valorTotalEstimado": 47584,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 118",
+     "descripcion": "FIO DE SUTURA, NYLON MONOFILAMENTO 3-0, PRETO, 45 CM, COM AGULHA 3/8 CÖRCULO CILÖNDRICA, 3 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 800,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 57.47,
+     "valorTotalEstimado": 45976,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 119",
+     "descripcion": "FIO DE SUTURA, NYLON MONOFILAMENTO 4-0, PRETO, 45 CM, COM AGULHA 3/8 CÖRCULO CILÖNDRICA, 4 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 300,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 58.2,
+     "valorTotalEstimado": 17460,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 120",
+     "descripcion": "FIO DE SUTURA, NYLON MONOFILAMENTO, 0, PRETA, CERCA DE 45 CM, COM AGULHA, 3/8 CÖRCULO CORTANTE, CERCA 4,0 CM, DESCARTµVEL, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 60.1,
+     "valorTotalEstimado": 9015,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 121",
+     "descripcion": "FIO DE SUTURA, NYLON MONOFILAMENTO, 0, PRETO, 45 CM, COM AGULHA, 3/8 CÖRCULO CORTANTE, 3,0 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 56.64,
+     "valorTotalEstimado": 8496,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 122",
+     "descripcion": "FIO DE SUTURA, NYLON MONOFILAMENTO, 2-0, 45 CM, COM AGULHA, 3/8 CÖRCULO CORTANTE, 3,0 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 58.59,
+     "valorTotalEstimado": 8788.5,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 123",
+     "descripcion": "FIO DE SUTURA, NYLON MONOFILAMENTO, 3-0, INCOLOR, COM AGULHA, 3/8 CÖRCULO CORTANTE, 3,0 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 58.02,
+     "valorTotalEstimado": 8703,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 124",
+     "descripcion": "FIO DE SUTURA, NYLON MONOFILAMENTO, 3-0, PRETO, 45 CM, COM AGULHA, 3/8 CÖRCULO CORTANTE, 4,0 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 58.69,
+     "valorTotalEstimado": 8803.5,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 125",
+     "descripcion": "FIO DE SUTURA, NYLON MONOFILAMENTO, 4-0, PRETA, 45 CM, COM AGULHA, 3/8 CÖRCULO CORTANTE, 3,0 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 60.27,
+     "valorTotalEstimado": 9040.5,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 126",
+     "descripcion": "FIO DE SUTURA, NYLON MONOFILAMENTO, 5-0, PRETO, 45 CM, C/AGULHA, 3/8 CÖRCULO CORTANTE, 2,0 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 59.56,
+     "valorTotalEstimado": 8934,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 127",
+     "descripcion": "FIO DE SUTURA, NYLON MONOFILAMENTO, 6-0, PRETO, 45 CM, COM AGULHA, 3/8 CÖRCULO CORTANTE, 2,0 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 59.31,
+     "valorTotalEstimado": 8896.5,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 128",
+     "descripcion": "FIO DE SUTURA, POLISTER E ALGODÇO, 0, AZUL, 45 CM, COM AGULHA, 1/2 CÖRCULO CORTANTE, 3,5 CM, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 77.54,
+     "valorTotalEstimado": 11631,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 129",
+     "descripcion": "FIO DE SUTURA, POLISTER E ALGODÇO, 0, AZUL, SEM AGULHA, 15 X 45 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 81.76,
+     "valorTotalEstimado": 12264,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 130",
+     "descripcion": "FIO DE SUTURA, POLISTER E ALGODÇO, 3-0, AZUL, 70 CM, 3/8 CÖRCULO CILÖNDRICA, 3,0 CM, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 77.05,
+     "valorTotalEstimado": 11557.5,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 131",
+     "descripcion": "FIO DE SUTURA, POLISTER E ALGODÇO, FIO: 0, 70 CM, AGULHA 1/2 CÖRCULO CILÖNDRICA, 4,0 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 79.57,
+     "valorTotalEstimado": 11935.5,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 132",
+     "descripcion": "FIO DE SUTURA, POLISTER E ALGODÇO, 0, AZUL, 70 CM, COM AGULHA, 3/8 CÖRCULO CILÖNDRICA, 3,0 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 78.96,
+     "valorTotalEstimado": 11844,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 133",
+     "descripcion": "FIO DE SUTURA, POLIGLACTINA C/ COBERTURA DE TRICLOSAN, 2-0, VIOLETA TRAN€ADA, 70 CM, COM AGULHA, 1/2 CÖRCULO CILÖNDRICA, 4 CM, ESTRIL, EMBALAGEM COM 36 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 392.76,
+     "valorTotalEstimado": 58914,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 134",
+     "descripcion": "FIO DE SUTURA, POLIGLACTINA C/ COBERTURA DE TRICLOSAN, 2-0, VIOLETA TRAN€ADA, 70 CM, COM AGULHA, 1/2 CÖRCULO CILÖNDRICA, 4,0 CM, ESTRIL, EMBALAGEM COM 36 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 390.07,
+     "valorTotalEstimado": 58510.5,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 135",
+     "descripcion": "FIO DE SUTURA, POLIGLACTINA C/ COBERTURA DE TRICLOSAN, N`PAR` 1, VIOLETA TRAN€ADA, 90 CM, COM AGULHA, 1/2 CÖRCULO CILÖNDRICA, 4,0 CM, ESTRIL, EMBALAGEM COM 36 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 407.37,
+     "valorTotalEstimado": 61105.5,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 136",
+     "descripcion": "FIO DE SUTURA, POLIGLACTINA, 0, VIOLETA, 70 CM, COM AGULHA, 1/2 CÖRCULO CILÖNDRICA, 4,0 CM, ESTRIL, EMBALAGEM COM 36 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 396.4,
+     "valorTotalEstimado": 59460,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 137",
+     "descripcion": "FIO DE SUTURA, POLIGLACTINA, 4-0, VIOLETA, 70 CM, COM AGULHA, 1/2 CÖRCULO CILÖNDRICA, 1,50 CM, ESTRIL, EMBALAGEM COM 36 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 414.76,
+     "valorTotalEstimado": 62214,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 138",
+     "descripcion": "FIO DE SUTURA, POLIPROPILENO MONOFILAMENTO, 0, AZUL, 75 CM, COM AGULHA, 1/2 CÖRCULO CILÖNDRICA, 4,0 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 79.13,
+     "valorTotalEstimado": 11869.5,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 139",
+     "descripcion": "FIO DE SUTURA, POLIPROPILENO MONOFILAMENTO, 3-0, AZUL, 75 CM, C/AGULHA, 3/8 CÖRCULO CILÖNDRICA, 3,0 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 78.91,
+     "valorTotalEstimado": 11836.5,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 140",
+     "descripcion": "FIO DE SUTURA, POLIPROPILENO MONOFILAMENTO, 4-0, AZUL, 75 CM, C/AGULHA, 1/2 CÖRCULO CILÖNDRICA, 2,5 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 78.11,
+     "valorTotalEstimado": 11716.5,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 141",
+     "descripcion": "FIO DE SUTURA, POLIPROPILENO MONOFILAMENTO, N`PAR` 1, AZUL, 75 CM, COM AGULHA, 1/2 CÖRCULO CILÖNDRICA, 4,0 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 78.53,
+     "valorTotalEstimado": 11779.5,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 142",
+     "descripcion": "FIO DE SUTURA, POLIPROPILENO, 3-0, AZUL, 75 CM, COM AGULHA, 1/2 CÖRCULO CILÖNDRICA, 2,5 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 79.31,
+     "valorTotalEstimado": 11896.5,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 143",
+     "descripcion": "FIO DE SUTURA, POLIPROPILENO, N`PAR` 2, COM AGULHA, 3 X 50CM, 3/8 CÖRCULO CORTANTE, 7,5 CM, ESTRIL, EMBALAGEM COM 24 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 80.17,
+     "valorTotalEstimado": 12025.5,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 156",
+     "descripcion": "GEL CONDUTOR PARA ULTRASSONOGRAFIA 1 KG",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cantidad": 150,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 10.48,
+     "valorTotalEstimado": 1572,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 157",
+     "descripcion": "GEL CONDUTOR PARA ULTRASSONOGRAFIA 5 KG",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cantidad": 150,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 43.55,
+     "valorTotalEstimado": 6532.5,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 160",
+     "descripcion": "L¶MINA BISTURI N`PAR` 12, A€O CARBONO, DESCARTµVEL, ESTRIL",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Pacote",
+     "valorUnitarioEstimado": 40.48,
+     "valorTotalEstimado": 6072,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 161",
+     "descripcion": "L¶MINA BISTURI, A€O CARBONO, N`PAR` 15, DESCARTµVEL, ESTRIL, EMBALADA INDIVIDUALMENTE",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 39,
+     "valorTotalEstimado": 5850,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 162",
+     "descripcion": "L¶MINA BISTURI, A€O CARBONO, N`PAR` 21, DESCARTµVEL, ESTRIL, EMBALADA INDIVIDUALMENTE",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 38.6,
+     "valorTotalEstimado": 5790,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 163",
+     "descripcion": "L¶MINA BISTURI, A€O CARBONO, N`PAR` 22, DESCARTµVEL, ESTRIL, EMBALADA INDIVIDUALMENTE",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 40.49,
+     "valorTotalEstimado": 6073.5,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 164",
+     "descripcion": "L¶MINA BISTURI, A€O CARBONO, N`PAR` 23, DESCARTµVEL, ESTRIL, EMBALADA INDIVIDUALMENTE",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 40.98,
+     "valorTotalEstimado": 6147,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 165",
+     "descripcion": "L¶MINA BISTURI, A€O CARBONO, N`PAR` 24, DESCARTµVEL, ESTRIL, EMBALADA INDIVIDUALMENTE",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 40.49,
+     "valorTotalEstimado": 6073.5,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 166",
+     "descripcion": "L¶MINA BISTURI, A€O INOXIDµVEL, N`PAR` 11, DESCARTµVEL, ESTRIL",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 38.86,
+     "valorTotalEstimado": 5829,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 167",
+     "descripcion": "L¶MINA BISTURI, A€O INOXIDµVEL, N`PAR` 20, DESCARTµVEL, ESTRIL, EMBALADA INDIVIDUALMENTE",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 38.44,
+     "valorTotalEstimado": 5766,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 168",
+     "descripcion": "L¶MINA BISTURI, A€O INOXIDµVEL, N`PAR` 23, DESCARTµVEL, ESTRIL, EMBALADA INDIVIDUALMENTE",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 150,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 38,
+     "valorTotalEstimado": 5700,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 169",
+     "descripcion": "LANCETA, 28GX0,36MM, A€O INOXIDµVEL, ULTRA FINA, DESCARTµVEL, ESTRIL, COM SISTEMA PROTETOR",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 150,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 30.29,
+     "valorTotalEstimado": 4543.5,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 170",
+     "descripcion": "LANCETA, DESCARTµVEL, ULTRA FINA, ESTRIL, EMBALAGEM INDIVIDUAL, A€O INOXIDµVEL, PONTA AFIADA, TRIFACETADA",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 150,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 5.26,
+     "valorTotalEstimado": 789,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 201",
+     "descripcion": "REAGENTE PARA DIAGNàSTICO CLÖNICO, QUANTITATIVO DE GLICOSE, CAPILAR, VENOSO, ARTERIAL OU NEONATAL, TIRA, EMBALAGEM COM 50 UNIDADES (ON CALL PLUS)",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 3000,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 30.98,
+     "valorTotalEstimado": 92940,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 202",
+     "descripcion": "REAGENTE PARA DIAGNàSTICO CLÖNICO, QUANTITATIVO DE GLICOSE, CAPILAR, VENOSO, ARTERIAL OU NEONATAL, TIRA, EMBALAGEM COM 50 UNIDADES (ON CALL PLUS)",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 1000,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 30.98,
+     "valorTotalEstimado": 30980,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Edital_P.E_n__061-2026.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08096570000139/compras/2026/143/arquivos/1",
+     "fecha": "2026-12-24"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-24T10:44:35",
+   "historial": [
+    {
+     "fecha": "2026-12-25",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-25",
+   "actualizado": "2026-12-25"
+  },
+  {
+   "id": "br-pncp-07598642000183-1-000037-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:07598642000183-1-000037/2026",
+    "proc:07598642000183:RIFVY7B08YF6DB"
+   ],
+   "titulo": "AQUISIÇÃO DE EQUIPAMENTOS E MATERIAIS PERMANENTES HOSPITALARES, PARA ATENDER ÀS NECESSIDADES DO HOSPITAL MUNICIPAL ALEXANDRE TUBARÃO, CONFORME A PROPOSTA Nº 11893974000125004, CUSTEADA COM RECURSOS DA EMENDA PARLAMENTAR Nº 41380003, JUNTO A SECRETARIA DE SAÚDE DO MUNICIPIO DE SENADOR SÁ",
+   "comprador": "SECRETARIA DE SAUDE",
+   "organismo": "MUNICIPIO DE SENADOR SA",
+   "lugar": "Senador Sá - CE",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-24",
+   "fechaApertura": "2026-10-27T09:00",
+   "fechaCierre": "2027-01-12T09:00",
+   "montoEstimado": 171532.44,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/07598642000183/2026/37",
+   "renglonesTotal": 30,
+   "renglones": [
+    {
+     "numero": "Item 16",
+     "descripcion": "BISTURI ELÉTRICO COM POTÊNCIA DE ATÉ 150 W",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 1,
+     "unidad": "UNIDADE",
+     "valorUnitarioEstimado": 15590.85,
+     "valorTotalEstimado": 15590.85,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "EDITAL PREGAO ELETRONICO",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/07598642000183/compras/2026/37/arquivos/1",
+     "fecha": "2026-12-24"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-24T11:22:57",
+   "historial": [
+    {
+     "fecha": "2026-12-25",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-25",
+   "actualizado": "2026-12-25"
+  },
+  {
+   "id": "br-pncp-14745480000124-1-000030-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:14745480000124-1-000030/2026",
+    "proc:14745480000124:018/2026"
+   ],
+   "titulo": "[LICITANET] - FUTURAS CONTRATAÇÕES DE EMPRESAS PARA FORNECIMENTO PARCELADO DE CESTAS BÁSICAS DE PÁSCOA PARA DISTRIBUIÇÃO NO PERÍODO PASCAL",
+   "comprador": "FUNDO MUNICIPAL DE ASSISTÊNCIA SOCIAL DE ITABAIANA/SE",
+   "organismo": "FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL DE ITABAIANA - FMASI",
+   "lugar": "Itabaiana - SE",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-24",
+   "fechaApertura": "2026-12-24T11:25",
+   "fechaCierre": "2027-01-11T09:00",
+   "montoEstimado": 1000740,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/14745480000124/2026/30",
+   "renglonesTotal": 2,
+   "renglones": [
+    {
+     "numero": "Item 8346117",
+     "descripcion": "CESTA BÁSICA PÁSCOA.  Cestas Básicas compostas por gêneros alimentícios com um bom teor nutricional e peixes os quais serão entregues às famílias em situação de vulnerabilidade social, durante o período Pascal da Semana Santa.",
+     "especialidad": "mitral",
+     "rubro": "cardiovascular",
+     "cantidad": 4500,
+     "unidad": "KIT",
+     "valorUnitarioEstimado": 166.79,
+     "valorTotalEstimado": 750555,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 8346118",
+     "descripcion": "CESTA BÁSICA PÁSCOA.  Cestas Básicas compostas por gêneros alimentícios com um bom teor nutricional e peixes os quais serão entregues às famílias em situação de vulnerabilidade social, durante o período Pascal da Semana Santa.",
+     "especialidad": "mitral",
+     "rubro": "cardiovascular",
+     "cantidad": 1500,
+     "unidad": "KIT",
+     "valorUnitarioEstimado": 166.79,
+     "valorTotalEstimado": 250185,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "0_edital_p_1798120844.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/14745480000124/compras/2026/30/arquivos/1",
+     "fecha": "2026-12-24"
+    },
+    {
+     "titulo": "212178_editais_1798121974.zip",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/14745480000124/compras/2026/30/arquivos/2",
+     "fecha": "2026-12-24"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-24T11:25:26",
+   "historial": [
+    {
+     "fecha": "2026-12-25",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-25",
+   "actualizado": "2026-12-25"
+  },
+  {
+   "id": "br-pncp-08881567000126-1-000030-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:08881567000126-1-000030/2026",
+    "proc:08881567000126:00115/2026"
+   ],
+   "titulo": "[Portal de Compras Públicas] - Aquisição parcelada de medicamentos (Farmácia Básica) destinados à população do município de Quixaba/PB, nos termos da Lei nº 14.133, de 01 de abril de 2021",
+   "comprador": "Prefeitura Municipal de Quixabá",
+   "organismo": "MUNICIPIO DE QUIXABA",
+   "lugar": "Quixaba - PB",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-24",
+   "fechaApertura": "2026-12-24T23:59",
+   "fechaCierre": "2027-01-07T07:59",
+   "montoEstimado": 447314.4,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/08881567000126/2026/30",
+   "renglonesTotal": 195,
+   "renglones": [
+    {
+     "numero": "Item 65",
+     "descripcion": "Lote 2 - Medicamentos diversos – Farmácia Básica (F a S) - Glibenclamida 5mg, Comprimido",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 6000,
+     "unidad": "Comprimido",
+     "valorUnitarioEstimado": 0.19,
+     "valorTotalEstimado": 1140,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 81",
+     "descripcion": "Lote 2 - Medicamentos diversos – Farmácia Básica (F a S) - Metformina, Cloridrato de, 500 mg, Comprimido",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 9000,
+     "unidad": "Comprimido",
+     "valorUnitarioEstimado": 0.36,
+     "valorTotalEstimado": 3240,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 82",
+     "descripcion": "Lote 2 - Medicamentos diversos – Farmácia Básica (F a S) - Metformina, Comprimido 850 mg",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 12000,
+     "unidad": "Comprimido",
+     "valorUnitarioEstimado": 0.4,
+     "valorTotalEstimado": 4800,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "EDITAL_PE_0017_2026_MED_FARM_BASICA_alteracoes_em_verde.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08881567000126/compras/2026/30/arquivos/1",
+     "fecha": "2026-12-24"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-24T14:31:45",
+   "historial": [
+    {
+     "fecha": "2026-12-25",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-25",
+   "actualizado": "2026-12-25"
+  },
+  {
+   "id": "br-pncp-44568277000190-1-000378-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:44568277000190-1-000378/2026",
+    "proc:44568277000190:38"
+   ],
+   "titulo": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE MATERIAIS CIRÚRGICOS, DE ENFERMAGEM E HOSPITALARES PARA AS UNIDADES DE SAÚDE DA PREFEITURA MUNICIPAL DE HERCULÂNDIA/SP, PELO PRAZO DE 12 (DOZE) MESES",
+   "comprador": "PREFEITURA MUNICIPAL DE HERCULÂNDIA",
+   "organismo": "MUNICIPIO DE HERCULANDIA",
+   "lugar": "Herculândia - SP",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-24",
+   "fechaApertura": "2026-12-23T16:00",
+   "fechaCierre": "2027-01-14T08:59",
+   "montoEstimado": 4991073.84,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/44568277000190/2026/378",
+   "renglonesTotal": 192,
+   "renglones": [
+    {
+     "numero": "Item 7",
+     "descripcion": "AGULHA PARA CANETA DE INSULINA: DESCARTAVEL E ESTERIL EM AÇO INOXIDAVEL P/USO EM CANETAS DE INSULINA,COM DIMENSÃO DE 5MMX0,25MM PODENDO SER UTILIZADA EM TODAS AS CANETAS DISPONIVEIS NO MERCADO(PADRÃO UNIVERSAL)",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 2250,
+     "unidad": "CAIXA",
+     "valorUnitarioEstimado": 43.86,
+     "valorTotalEstimado": 98685,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 8",
+     "descripcion": "AGULHA PARA CANETA DE INSULINA: DESCARTAVEL E ESTERIL EM AÇO INOXIDAVEL P/USO EM CANETAS DE INSULINA,COM DIMENSÃO DE 5MMX0,25MM PODENDO SER UTILIZADA EM TODAS AS CANETAS DISPONIVEIS NO MERCADO(PADRÃO UNIVERSAL)",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 750,
+     "unidad": "CAIXA",
+     "valorUnitarioEstimado": 43.86,
+     "valorTotalEstimado": 32895,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 88",
+     "descripcion": "LAMINA PARA BISTURI N.23- ESTÉRIL,AÇO CARBONO,DESCARTAVEL. CAIXAS COM 100 UNIDADES. REGISTRO ANVISA",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 60,
+     "unidad": "CAIXA",
+     "valorUnitarioEstimado": 41.65,
+     "valorTotalEstimado": 2499,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 89",
+     "descripcion": "LÂMINA PARA BISTURI: Nº 21 – ESTÉRIL, AÇO CARBONO, DESCARTÁVEL. REGISTRO NA ANVISA. CAIXA COM 100 UNIDADES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 60,
+     "unidad": "CAIXA",
+     "valorUnitarioEstimado": 41.2,
+     "valorTotalEstimado": 2472,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 90",
+     "descripcion": "LÂMINA PARA BISTURI: Nº 27 – ESTÉRIL, AÇO CARBONO, DESCARTÁVEL, CAIXA COM 100. REGISTRO NA ANVISA.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 30,
+     "unidad": "UNIDADE",
+     "valorUnitarioEstimado": 43.86,
+     "valorTotalEstimado": 1315.8,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 92",
+     "descripcion": "LANCETA 28G: ESPESSURA ULTRAFINA: 28G COM PONTA TRIANGULAR PARA PUNÇÃO INDOLOR; FORMATO UNIVERSAL PARA A MAIORIA DOS LANCETADORES EXISTENTES;",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 1000,
+     "unidad": "CAIXA",
+     "valorUnitarioEstimado": 11.56,
+     "valorTotalEstimado": 11560,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 146",
+     "descripcion": "PORTA AGULHA MATHIEU PARA SUTURA 17CM",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 5,
+     "unidad": "UNIDADE",
+     "valorUnitarioEstimado": 103.97,
+     "valorTotalEstimado": 519.85,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 185",
+     "descripcion": "TIRAS REAGENTES, CAIXA COM 50 UNIDADES, PARA DETERMINAÇÃO DE GLICEMIA, PARA USO EM GLICOSIMETROS DIGITAIS, COM CESSÃO EM COMODATO, DE GLICOSIMETROS COMPATÍVEIS SENDO NO MÍNIMO 320 APARELHOS E NO MÁXIMO 400 APARELHOS, CONFORME A NECESSIDADE DA DEMANDA.",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 15000,
+     "unidad": "CAIXA",
+     "valorUnitarioEstimado": 81.16,
+     "valorTotalEstimado": 1217400,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 186",
+     "descripcion": "TIRAS REAGENTES, CAIXA COM 50 UNIDADES, PARA DETERMINAÇÃO DE GLICEMIA, PARA USO EM GLICOSIMETROS DIGITAIS, COM CESSÃO EM COMODATO, DE GLICOSIMETROS COMPATÍVEIS SENDO NO MÍNIMO 320 APARELHOS E NO MÁXIMO 400 APARELHOS, CONFORME A NECESSIDADE DA DEMANDA.",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 5000,
+     "unidad": "CAIXA",
+     "valorUnitarioEstimado": 81.16,
+     "valorTotalEstimado": 405800,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Edital_Pregao_Eletronico__038-26_-_material_de_enf.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/44568277000190/compras/2026/378/arquivos/1",
+     "fecha": "2026-12-24"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-24T16:51:00",
+   "historial": [
+    {
+     "fecha": "2026-12-25",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-25",
+   "actualizado": "2026-12-25"
+  },
+  {
+   "id": "br-pncp-08993925000192-1-000051-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:08993925000192-1-000051/2026",
+    "proc:08993925000192:261221PE00034"
+   ],
+   "titulo": "[Portal de Compras Públicas] - Registro de preços para eventual e futura aquisição, de forma parcelada, de materiais médico-hospitalares, insumos, soluções parenterais e equipamentos de pequeno porte, destinados a atender às necessidades da Secretaria Municipal de Saúde de Barra de Santa Rosa/PB, conforme especificações e quantitativos estabelecidos",
+   "comprador": "Prefeitura Municipal de Barra de Santa Rosa",
+   "organismo": "MUNICIPIO DE BARRA DE SANTA ROSA",
+   "lugar": "Barra de Santa Rosa - PB",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-24",
+   "fechaApertura": "2026-12-24T23:00",
+   "fechaCierre": "2027-01-07T14:00",
+   "montoEstimado": 1253097.95,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/08993925000192/2026/51",
+   "renglonesTotal": 155,
+   "renglones": [
+    {
+     "numero": "Item 17",
+     "descripcion": "APARELHO PARA EXAME DE GLICEMIA (GLICOSIMETRO) MARCA ONCAL PLUS",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 200,
+     "unidad": "Kit",
+     "valorUnitarioEstimado": 46.46,
+     "valorTotalEstimado": 9292,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 63",
+     "descripcion": "FITA PARA EXAME DE GLICEMIA ON CAL PLUS CX C/50 UNIDADESD",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 5000,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 24.28,
+     "valorTotalEstimado": 121400,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 67",
+     "descripcion": "GEL PARA ULTRASONOGRAFIA 5 LITROS",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cantidad": 30,
+     "unidad": "GL",
+     "valorUnitarioEstimado": 39.95,
+     "valorTotalEstimado": 1198.5,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 76",
+     "descripcion": "LAMINA DE BISTURI N 11",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 15,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 25.61,
+     "valorTotalEstimado": 384.15,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 77",
+     "descripcion": "LAMINA DE BISTURI N 15",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 30,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 24.94,
+     "valorTotalEstimado": 748.2,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 78",
+     "descripcion": "LAMINA DE BISTURI N21",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 30,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 27.48,
+     "valorTotalEstimado": 824.4,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 79",
+     "descripcion": "LAMINA DE BISTURI N23",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 50,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 25.55,
+     "valorTotalEstimado": 1277.5,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 80",
+     "descripcion": "LAMINA DE BISTURI N24",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 20,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 27.42,
+     "valorTotalEstimado": 548.4,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 82",
+     "descripcion": "LANCETA DE SEGURANCA RETRATIL, CALIBRE 28 G, CAIXA C/100 UND.",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 2000,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 6.21,
+     "valorTotalEstimado": 12420,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 98",
+     "descripcion": "FIO DE SUTURA NAO ABSORViVEL - MONONYLON \"0\" C/AGULHA 3/8 30 MM CX C/24 UND.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 24,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 35.4,
+     "valorTotalEstimado": 849.6,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 99",
+     "descripcion": "FIO DE SUTURA NAO ABSORViVEL - MONONYLON \"2-0\" C/AGULHA 3/8 30 MM CX C/24 UND.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 60,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 31.42,
+     "valorTotalEstimado": 1885.2,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 100",
+     "descripcion": "FIO DE SUTURA NAO ABSORViVEL - MONONYLON \"3-0\" C/AGULHA 3/8 20 MM CX C/24 UND.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 60,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 31.05,
+     "valorTotalEstimado": 1863,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 101",
+     "descripcion": "FIO DE SUTURA NAO ABSORViVEL - MONONYLON \"4-0\" C/AGULHA 3/8 20 MM CX C/24 UND.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 60,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 31.75,
+     "valorTotalEstimado": 1905,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "EDITAL_-_MATERIAL_MEDICO-HOSPITALAR.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08993925000192/compras/2026/51/arquivos/1",
+     "fecha": "2026-12-24"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-24T17:31:32",
+   "historial": [
+    {
+     "fecha": "2026-12-25",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-25",
+   "actualizado": "2026-12-25"
+  },
+  {
    "id": "br-pncp-46137410000180-1-000039-2027",
    "pais": "br",
    "fuentes": [
@@ -343,134 +2246,6 @@
      "fecha": "2026-12-24",
      "etapa": "adjudicacion",
      "detalle": "Pasa a adjudicacion"
-    }
-   ],
-   "detectado": "2026-12-22",
-   "actualizado": "2026-12-24"
-  },
-  {
-   "id": "br-pncp-27080605001249-1-000001-2027",
-   "pais": "br",
-   "fuentes": [
-    "PNCP"
-   ],
-   "claves": [
-    "pncp:27080605001249-1-000001/2027",
-    "proc:27080605001249:2026-PBWXC",
-    "pncp:27080605001249-1-000002/2027"
-   ],
-   "titulo": "2026-PBWXC - Processo proveniente do EDITAL DE CREDENCIAMENTO SRSV/NRA - TRS Nº 002/2025, Edocs 2025-G5V6P, para solicitação de empenho e celebração do contrato com a Empresa INSTITUTO CAPIXABA DE GESTÃO E SAÚDE-ICGES (NEFRUS HD), inscrita no CNPJ:46.018.707/0002-07, para para prestação de Serviços de Terapia Renal Substitutiva",
-   "comprador": "EES-NUCLEO REG. DE ESPECIALIDADES DE VITÓRIA",
-   "organismo": "SECRETARIA DE ESTADO DA SAUDE",
-   "lugar": "Cariacica - ES",
-   "modalidad": "Inexigibilidade",
-   "situacion": "Divulgada no PNCP",
-   "fechaPublicacion": "2026-12-18",
-   "fechaApertura": null,
-   "fechaCierre": null,
-   "montoEstimado": 10187108.34,
-   "moneda": "BRL",
-   "url": "https://pncp.gov.br/app/editais/27080605001249/2027/1",
-   "renglonesTotal": 14,
-   "renglones": [
-    {
-     "numero": "Item 8",
-     "descripcion": "Radiologia geral Radiologia geral",
-     "especialidad": "imagenes",
-     "rubro": "imagenes",
-     "cantidad": 216,
-     "unidad": "UNIDADE",
-     "valorUnitarioEstimado": 9.5,
-     "valorTotalEstimado": 2052,
-     "estado": "Homologado",
-     "adjudicado": {
-      "proveedor": "INSTITUTO CAPIXABA DE GESTAO E SAUDE",
-      "valorUnitario": 9.5,
-      "valorTotal": 2052,
-      "fecha": "2025-09-30"
-     }
-    }
-   ],
-   "anexos": [
-    {
-     "titulo": "TERMO DE REFERENCIA - NEFRUS.pdf",
-     "tipo": "Termo de Referência",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/27080605001249/compras/2027/1/arquivos/1",
-     "fecha": "2026-12-18"
-    },
-    {
-     "titulo": "ETP - NEFRUS.pdf",
-     "tipo": "Estudo Técnico Preliminar",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/27080605001249/compras/2027/1/arquivos/2",
-     "fecha": "2026-12-18"
-    },
-    {
-     "titulo": "EDITAL - NEFRUS.pdf",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/27080605001249/compras/2027/1/arquivos/3",
-     "fecha": "2026-12-18"
-    },
-    {
-     "titulo": "TERMO DE ABERTURA - NEFRUS.pdf",
-     "tipo": "Ato que autoriza a Contratação Direta",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/27080605001249/compras/2027/1/arquivos/4",
-     "fecha": "2026-12-18"
-    },
-    {
-     "titulo": "TEFMO DE ABERTURA NEFRUS.pdf",
-     "tipo": "Ato que autoriza a Contratação Direta",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/27080605001249/compras/2027/2/arquivos/1",
-     "fecha": "2026-12-23"
-    },
-    {
-     "titulo": "ETP NEFRUS.pdf",
-     "tipo": "Estudo Técnico Preliminar",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/27080605001249/compras/2027/2/arquivos/2",
-     "fecha": "2026-12-23"
-    },
-    {
-     "titulo": "EDITAL NEFRUS.pdf",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/27080605001249/compras/2027/2/arquivos/3",
-     "fecha": "2026-12-23"
-    },
-    {
-     "titulo": "TR NEFRUS.pdf",
-     "tipo": "Termo de Referência",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/27080605001249/compras/2027/2/arquivos/4",
-     "fecha": "2026-12-23"
-    }
-   ],
-   "ganadores": [
-    "INSTITUTO CAPIXABA DE GESTAO E SAUDE"
-   ],
-   "etapa": "adjudicacion",
-   "actualizacionFuente": "2026-12-18T15:02:34",
-   "historial": [
-    {
-     "fecha": "2026-12-22",
-     "etapa": "adjudicacion",
-     "detalle": "Detectado"
-    },
-    {
-     "fecha": "2026-12-24",
-     "etapa": "adjudicacion",
-     "detalle": "Datos actualizados"
-    },
-    {
-     "fecha": "2026-12-24",
-     "etapa": "adjudicacion",
-     "detalle": "Datos actualizados"
-    },
-    {
-     "fecha": "2026-12-24",
-     "etapa": "adjudicacion",
-     "detalle": "Modificación publicada en PNCP"
-    },
-    {
-     "fecha": "2026-12-24",
-     "etapa": "adjudicacion",
-     "detalle": "Datos actualizados"
     }
    ],
    "detectado": "2026-12-22",
@@ -9940,7 +11715,7 @@
    "organismo": "COMANDO DO EXERCITO",
    "lugar": "Natal - RN",
    "modalidad": "Pregão - Eletrônico",
-   "situacion": "Divulgada no PNCP",
+   "situacion": "Suspensa",
    "fechaPublicacion": "2026-12-24",
    "fechaApertura": "2026-12-24T09:30",
    "fechaCierre": "2027-01-14T09:30",
@@ -10707,241 +12482,6 @@
      "fecha": "2026-12-24",
      "etapa": "nueva",
      "detalle": "Detectado"
-    }
-   ],
-   "detectado": "2026-12-24",
-   "actualizado": "2026-12-24"
-  },
-  {
-   "id": "br-pncp-92465210000173-1-000229-2026",
-   "pais": "br",
-   "fuentes": [
-    "PNCP"
-   ],
-   "claves": [
-    "pncp:92465210000173-1-000229/2026",
-    "proc:92465210000173:187",
-    "pncp:92465210000173-1-000236/2026"
-   ],
-   "titulo": "Aquisição de medicamentos (diabéticos, hipertensos, saúde mental, farmácia, pacientes autorizados), materiais para UBS, odontológicos e fraldas. O processo licitatório é exclusivo às empresas beneficiárias da LC Nº 123/2006.",
-   "comprador": "MUNICIPIO DE DOUTOR MAURICIO CARDOSO/RS",
-   "organismo": "MUNICIPIO DE DOUTOR MAURICIO CARDOSO",
-   "lugar": "Doutor Maurício Cardoso - RS",
-   "modalidad": "Pregão - Eletrônico",
-   "situacion": "Divulgada no PNCP",
-   "fechaPublicacion": "2026-12-24",
-   "fechaApertura": "2026-12-28T08:00",
-   "fechaCierre": "2027-01-14T08:00",
-   "montoEstimado": 0,
-   "moneda": "BRL",
-   "url": "https://pncp.gov.br/app/editais/92465210000173/2026/229",
-   "renglonesTotal": 287,
-   "renglones": [
-    {
-     "numero": "Item 18",
-     "descripcion": "FIO DE SUTURA ½ CIRCULAR, 4-0. <p>AGULHA TRIANGULAR, COR PRETA. NYLON.CX COM 24 UNIDADES CT 3/8 TRG 1,95</p>",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cantidad": 5,
-     "unidad": "UN",
-     "valorUnitarioEstimado": 0,
-     "valorTotalEstimado": 0,
-     "estado": "Em andamento"
-    },
-    {
-     "numero": "Item 33",
-     "descripcion": "FIO DE SUTURA MONONYLON 5.0. <p>FIO PRETO, 45 CM, AGULHA 3/8 DE CIRCULO, 25 MM, TIPO TRIANGULAR - CAIXA COM 24 UNIDADES</p>",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cantidad": 2,
-     "unidad": "CX",
-     "valorUnitarioEstimado": 0,
-     "valorTotalEstimado": 0,
-     "estado": "Em andamento"
-    },
-    {
-     "numero": "Item 212",
-     "descripcion": "EMPAGLIFLOZINA 25 MG. <p>CX 30 CP</p>",
-     "especialidad": "diabetes",
-     "rubro": "diabetes",
-     "cantidad": 8,
-     "unidad": "CX",
-     "valorUnitarioEstimado": 0,
-     "valorTotalEstimado": 0,
-     "estado": "Em andamento"
-    },
-    {
-     "numero": "Item 283",
-     "descripcion": "GLICLAZIDA 30 MG. <p>LIBERA&Ccedil;&Atilde;O CONTROLADA CX COM 30 COMP.</p>",
-     "especialidad": "diabetes",
-     "rubro": "diabetes",
-     "cantidad": 166,
-     "unidad": "CX",
-     "valorUnitarioEstimado": 0,
-     "valorTotalEstimado": 0,
-     "estado": "Em andamento"
-    },
-    {
-     "numero": "Item 284",
-     "descripcion": "METFORMINA, CLORIDRATO 500MG . <p>CAIXA C/ 500 COMPRIMIDOS</p>",
-     "especialidad": "diabetes",
-     "rubro": "diabetes",
-     "cantidad": 60,
-     "unidad": "CX",
-     "valorUnitarioEstimado": 0,
-     "valorTotalEstimado": 0,
-     "estado": "Em andamento"
-    },
-    {
-     "numero": "Item 285",
-     "descripcion": "METFORMINA, CLORIDRATO 850 MG. <p>Caixa com 400 Comp</p>",
-     "especialidad": "diabetes",
-     "rubro": "diabetes",
-     "cantidad": 75,
-     "unidad": "CX",
-     "valorUnitarioEstimado": 0,
-     "valorTotalEstimado": 0,
-     "estado": "Em andamento"
-    },
-    {
-     "numero": "Item 286",
-     "descripcion": "SERINGA PARA INSULINA 1ML. <p>0,38X13/27,5G 1/2 CAIXA COM 150 UNIDADES</p>",
-     "especialidad": "diabetes",
-     "rubro": "diabetes",
-     "cantidad": 10,
-     "unidad": "CX",
-     "valorUnitarioEstimado": 0,
-     "valorTotalEstimado": 0,
-     "estado": "Em andamento"
-    },
-    {
-     "numero": "Item 287",
-     "descripcion": "TIRAS PARA VERIFICAÇÃO DE GLICOSE SANGUÍNEA. <p>CAIXA COM 50 TIRAS. A EMPRESA VENCEDORA DEVER&Aacute; FORNECER AO MUNICIPIO 50&nbsp;APARELHOS EM COMODATO.</p>",
-     "especialidad": "diabetes",
-     "rubro": "diabetes",
-     "cantidad": 250,
-     "unidad": "CX",
-     "valorUnitarioEstimado": 0,
-     "valorTotalEstimado": 0,
-     "estado": "Em andamento"
-    }
-   ],
-   "anexos": [
-    {
-     "titulo": "30331_Edital.pdf",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/229/arquivos/1",
-     "fecha": "2026-12-24"
-    },
-    {
-     "titulo": "30331_Itens.pdf",
-     "tipo": "Outros Documentos",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/229/arquivos/2",
-     "fecha": "2026-12-24"
-    },
-    {
-     "titulo": "30331_Estudo tecnico Preliminar.pdf",
-     "tipo": "Estudo Técnico Preliminar",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/229/arquivos/3",
-     "fecha": "2026-12-24"
-    },
-    {
-     "titulo": "30331_Termo de Referencia.pdf",
-     "tipo": "Termo de Referência",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/229/arquivos/4",
-     "fecha": "2026-12-24"
-    },
-    {
-     "titulo": "30331_MINUTA CONT PREGAO ELETRONICO 053-2026 - MEDICAMENTOS diabeticos hipertensos saude mental farmacia e autorizados.pdf",
-     "tipo": "Minuta do Contrato",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/229/arquivos/5",
-     "fecha": "2026-12-24"
-    },
-    {
-     "titulo": "30331_Calendario de Pagamento 2027.pdf",
-     "tipo": "Outros Documentos",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/229/arquivos/6",
-     "fecha": "2026-12-24"
-    },
-    {
-     "titulo": "Edital.pdf",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/236/arquivos/1",
-     "fecha": "2026-12-24"
-    },
-    {
-     "titulo": "Itens.pdf",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/236/arquivos/2",
-     "fecha": "2026-12-24"
-    },
-    {
-     "titulo": "Estudo_t_cnico_Preliminar.pdf",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/236/arquivos/3",
-     "fecha": "2026-12-24"
-    },
-    {
-     "titulo": "Termo_de_Refer_ncia.pdf",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/236/arquivos/4",
-     "fecha": "2026-12-24"
-    },
-    {
-     "titulo": "MINUTA_CONT._PREG_O_ELETR_NICO_053-2026_-_MEDICAMENTOS_diabeticos_hipertensos_saude_mental_farma.pdf",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/236/arquivos/5",
-     "fecha": "2026-12-24"
-    },
-    {
-     "titulo": "Calendario_de_Pagamento_2027.pdf",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/236/arquivos/6",
-     "fecha": "2026-12-24"
-    },
-    {
-     "titulo": "Edital.pdf",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/236/arquivos/7",
-     "fecha": "2026-12-24"
-    },
-    {
-     "titulo": "Itens.pdf",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/236/arquivos/8",
-     "fecha": "2026-12-24"
-    },
-    {
-     "titulo": "Termo_de_Refer_ncia.pdf",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/236/arquivos/9",
-     "fecha": "2026-12-24"
-    },
-    {
-     "titulo": "MINUTA_CONT._PREG_O_ELETR_NICO_053-2026_-_MEDICAMENTOS_diabeticos_hipertensos_saude_mental_farma.pdf",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92465210000173/compras/2026/236/arquivos/10",
-     "fecha": "2026-12-24"
-    }
-   ],
-   "ganadores": [],
-   "etapa": "nueva",
-   "actualizacionFuente": "2026-12-24T08:17:11",
-   "historial": [
-    {
-     "fecha": "2026-12-24",
-     "etapa": "nueva",
-     "detalle": "Detectado"
-    },
-    {
-     "fecha": "2026-12-24",
-     "etapa": "nueva",
-     "detalle": "Datos actualizados"
-    },
-    {
-     "fecha": "2026-12-24",
-     "etapa": "nueva",
-     "detalle": "Datos actualizados"
     }
    ],
    "detectado": "2026-12-24",
