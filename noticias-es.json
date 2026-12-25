@@ -1820,7 +1820,7 @@
    ],
    "fuente": {
     "nombre": "TED (Diario Oficial de la UE) – 901114-2026",
-    "url": "https://ted.europa.eu/es/notice/-/detail/901114-2026"
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3a2SEIrsjaM36J9Lctlsuw%3D%3D"
    },
    "automatica": true,
    "trad": {
@@ -2659,7 +2659,7 @@
    ],
    "fuente": {
     "nombre": "TED (Diario Oficial de la UE) – 902616-2026",
-    "url": "https://ted.europa.eu/es/notice/-/detail/902616-2026"
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Xpb3c9Dkixb%2B3JAijKO%2Bkg%3D%3D"
    },
    "automatica": true,
    "trad": {
@@ -3231,6 +3231,52 @@
      "titulo": "Diabetes: Asturias keeps its diabetes lancing supplies purchase open until 2027",
      "resumen": "The Asturias Health Service has an open dynamic purchasing system for disposable nursing supplies (file 2025000517) with 14 lots. Lot 14 covers diabetes lancing supplies, with a budget of EUR 76,828. It was published in 2025, but suppliers can join until September 29, 2027; its record was updated on December 16, 2026.",
      "accion": "Lancet and lancing supply vendors: apply for admission to the dynamic system on Spain's public procurement platform in order to bid in each purchase."
+    }
+   }
+  },
+  {
+   "id": "es-placsp-21205138-imagenes",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "imagenes",
+   "etapa": "nueva",
+   "fecha": "2026-12-16",
+   "ambito": "España",
+   "organismo": "Consorci Hospital Clínic de Barcelona (HCB)",
+   "titulo": "Diagnóstico por imágenes: Consorci Hospital Clínic de Barcelona (HCB) licita 1 renglón de diagnóstico por imágenes por 4.371.568 €",
+   "resumen": "Consorci Hospital Clínic de Barcelona (HCB) publicó \"Suministro de implantes endovasculares y accesos venosos de angioradiología para el Hospital Clínic de Barcelona (HCB)\" (1 renglón). Productos: diagnóstico por imágenes. Valor estimado de los renglones de diagnóstico por imágenes: 4.371.568 €. Cierre de ofertas: 22/1/2027 14:00. Detectado automáticamente en PLACSP.",
+   "accion": "Proveedores de diagnóstico por imágenes: revisar los renglones y los anexos y ofertar antes del 22/1/2027.",
+   "licitaciones": [
+    {
+     "numero": "Lote 1 (PLACSP 21205138)",
+     "objeto": "Suministro de implantes endovasculares y accesos venosos de angioradiología para el Hospital Clínic de Barcelona (HCB)",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "Suministro de implantes endovasculares y accesos venosos de angioradiología para el Hospital Clínic de Barcelona (HCB)"
+      }
+     },
+     "apertura": "2027-01-22",
+     "lugar": "PLACSP · cierre de ofertas",
+     "monto": "4.371.568 €"
+    }
+   ],
+   "renglones_total": 1,
+   "claves": [
+    "placsp:21205138",
+    "exp:es:2026-194"
+   ],
+   "anexos": [],
+   "fuente": {
+    "nombre": "Plataforma de Contratación del Sector Público – expediente 2026-194",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/cfd6ba21-2393-4f4b-b6b4-d8c60d952c7f/300981393"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Diagnostic imaging: Consorci Hospital Clínic de Barcelona (HCB) tenders 1 imaging item worth 4.371.568 €",
+     "resumen": "Consorci Hospital Clínic de Barcelona (HCB) published \"Suministro de implantes endovasculares y accesos venosos de angioradiología para el Hospital Clínic de Barcelona (HCB)\" (1 item). Products: diagnostic imaging. Estimated value of the imaging items: 4.371.568 €. Bid deadline: 22/1/2027 14:00. Detected automatically on PLACSP.",
+     "accion": "Suppliers of diagnostic imaging: review the items and attachments and bid before 22/1/2027."
     }
    }
   },

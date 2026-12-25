@@ -2,6 +2,346 @@
  "actualizado": "2026-12-25",
  "procesos": [
   {
+   "id": "es-placsp-20147329",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:20147329",
+    "exp:es:2026/01477"
+   ],
+   "titulo": "Suministro de equipos de cobertura quirúrgica desechable, material auxiliar y elementos fungibles asociados para la Osi Bilbao Basurto, y puesta a disposición de un modelo de gestión logística automat",
+   "comprador": "OSAKIDETZA - Servicio Vasco de Salud -Director Gerente",
+   "lugar": null,
+   "modalidad": "EV",
+   "fechaPublicacion": "2026-07-27",
+   "fechaCierre": "2026-11-11T12:00",
+   "montoEstimado": 3089676.61,
+   "moneda": "EUR",
+   "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/exposakisap2026001477/es_doc/index.html",
+   "renglonesTotal": 14,
+   "renglones": [
+    {
+     "numero": "Lote 674389",
+     "descripcion": "Equipos de cobertura quirúrgica desechable para procedimientos de cirugía general y especializada",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-11-11"
+    },
+    {
+     "numero": "Lote 674394",
+     "descripcion": "Cobertores de mesa quirúrgica y sábanas desechables de reposicionamiento quirúrgico",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-11-11"
+    },
+    {
+     "numero": "Lote 676136",
+     "descripcion": "Equipos de cobertura quirúrgica desechable para procedimientos de cirugía general y especializada",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-11-11"
+    },
+    {
+     "numero": "Lote 676141",
+     "descripcion": "Cobertores de mesa quirúrgica y sábanas desechables de reposicionamiento quirúrgico",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-11-11"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-25",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-25"
+  },
+  {
+   "id": "es-placsp-21048357",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21048357",
+    "exp:es:CSDM-2027-4"
+   ],
+   "titulo": "Subministrament i manteniment d’un ecògraf pel servei de Pediatria del Consorci Sanitari del Maresme",
+   "comprador": "Consorci Sanitari del Maresme",
+   "lugar": null,
+   "modalidad": "EV",
+   "fechaPublicacion": "2026-12-02",
+   "fechaCierre": "2026-12-18T14:00",
+   "montoEstimado": 62400,
+   "moneda": "EUR",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/e0d2056f-c6d9-4eef-abcf-4f3b0ac93cd2/300982279",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Subministrament i manteniment d’un ecògraf pel servei de Pediatria del Consorci Sanitari del Maresme",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33112200",
+     "valorTotalEstimado": 62400,
+     "cierre": "2026-12-18"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-25",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-25"
+  },
+  {
+   "id": "es-placsp-21205138",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21205138",
+    "exp:es:2026-194"
+   ],
+   "titulo": "Suministro de implantes endovasculares y accesos venosos de angioradiología para el Hospital Clínic de Barcelona (HCB)",
+   "comprador": "Consorci Hospital Clínic de Barcelona (HCB)",
+   "lugar": null,
+   "modalidad": "PUB",
+   "fechaPublicacion": "2026-12-16",
+   "fechaCierre": "2027-01-22T14:00",
+   "montoEstimado": 4371567.69,
+   "moneda": "EUR",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/cfd6ba21-2393-4f4b-b6b4-d8c60d952c7f/300981393",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Suministro de implantes endovasculares y accesos venosos de angioradiología para el Hospital Clínic de Barcelona (HCB)",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33184200",
+     "valorTotalEstimado": 4371567.69,
+     "cierre": "2027-01-22"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-25",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-25",
+   "actualizado": "2026-12-25"
+  },
+  {
+   "id": "es-placsp-20278998",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:20278998",
+    "exp:es:SCS-2026-720"
+   ],
+   "titulo": "Subministrament de dos carros per a torre de laparoscòpia 4K i d'un carro per a torre d'endoscòpia, destinat al bloc quirúrgic de l'Hospital Universitari Doctor Josep Trueta.",
+   "comprador": "Servei Català de la Salut (CatSalut)",
+   "lugar": null,
+   "modalidad": "ADJ",
+   "fechaPublicacion": "2026-08-10",
+   "fechaCierre": "2026-09-14T10:00",
+   "montoEstimado": 16452,
+   "moneda": "EUR",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/ad1990db-99e5-4f88-9f69-84b2158c4459/300982033",
+   "renglonesTotal": 2,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Carros per a torre de laparoscòpia 4K_HUDJT",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-09-14"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "Empresa A78936606",
+    "Empresa A08214157"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: Empresa A78936606, Empresa A08214157",
+   "historial": [
+    {
+     "fecha": "2026-12-25",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-25",
+   "actualizado": "2026-12-25"
+  },
+  {
+   "id": "es-placsp-21205071",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21205071",
+    "exp:es:2026-160"
+   ],
+   "titulo": "Subministrament, instal·lació, posada en funcionament i serveis de manteniment post-garantia d’un ecògraf per reumatologia i transductors associats, amb destí a l'Hospital Clínic de Barcelona. Contractació basada de l’Acord marc d’homologació d’empreses (Exp. 2023-125).",
+   "comprador": "Consorci Hospital Clínic de Barcelona (HCB)",
+   "lugar": null,
+   "modalidad": "ADJ",
+   "fechaPublicacion": "2026-11-03",
+   "fechaCierre": "2026-11-16T14:00",
+   "montoEstimado": 38528.29,
+   "moneda": "EUR",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/10e63546-b5fc-4724-bc02-a43ee149ccaf/300982283",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Subministrament, instal·lació, posada en funcionament i serveis de manteniment post-garantia d’un ecògraf per reumatologia i transductors associats, amb destí a l'Hospital Clínic de Barcelona. Contractació basada de l’Acord marc d’homologació d’empreses (Exp. 2023-125).",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33100000",
+     "valorTotalEstimado": 38528.29,
+     "cierre": "2026-11-16"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "FUJIFILM SONOSITE IBERICA, SLU"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: FUJIFILM SONOSITE IBERICA, SLU",
+   "historial": [
+    {
+     "fecha": "2026-12-25",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-25",
+   "actualizado": "2026-12-25"
+  },
+  {
+   "id": "es-placsp-19767896",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:19767896",
+    "exp:es:0599/25"
+   ],
+   "titulo": "Contratación del suministro de ecógrafos para varios servicios del Hospital Universitari Sant Joan de Reus, así como sus respectivos servicios de mantenimiento. El expediente está dividido en cuatro lotes.",
+   "comprador": "Salut Sant Joan de Reus - Baix Camp",
+   "lugar": null,
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-05-27",
+   "fechaCierre": "2026-07-31T14:00",
+   "montoEstimado": 330900,
+   "moneda": "EUR",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/7817fd6b-01db-4cd3-9ed2-d8cdb5056093/300953043",
+   "renglonesTotal": 4,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Ecografo portatil con carro",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-07-31"
+    },
+    {
+     "numero": "Lote 2",
+     "descripcion": "Ecografo general",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-07-31"
+    },
+    {
+     "numero": "Lote 3",
+     "descripcion": "Ecografo general",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-07-31"
+    },
+    {
+     "numero": "Lote 4",
+     "descripcion": "Ecografo para ginecología",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-07-31"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "FUJIFILM SONOSITE IBERICA, SLU",
+    "ESAOTE IBERIA",
+    "GENERAL ELECTRIC HEALTHCARE ESPAÑA SAU"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: FUJIFILM SONOSITE IBERICA, SLU, ESAOTE IBERIA, GENERAL ELECTRIC HEALTHCARE ESPAÑA SAU",
+   "historial": [
+    {
+     "fecha": "2026-12-25",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-25",
+   "actualizado": "2026-12-25"
+  },
+  {
    "id": "es-ted-3629e365-5223-4a25-bc0e-28b437d9daf5",
    "pais": "es",
    "fuentes": [
@@ -657,12 +997,12 @@
    "titulo": "Contratación del suministro, instalación y puesta en funcionamiento de sistema de actualización tecnológica de resonancia magnética funcional de Siemens del Hospital Universitario de Badajoz y bobinas para resonancia magnética de Siemens con destino a diferentes Centros Sanitarios del Servicio Extremeño de Salud",
    "comprador": "Dirección General de Planificación Económica",
    "lugar": "Mérida",
-   "modalidad": "can-standard",
+   "modalidad": "RES",
    "fechaPublicacion": "2026-12-18",
    "fechaCierre": "2027-01-11T23:59",
    "montoEstimado": 575763.5,
    "moneda": "EUR",
-   "url": "https://ted.europa.eu/es/notice/-/detail/902616-2026",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Xpb3c9Dkixb%2B3JAijKO%2Bkg%3D%3D",
    "renglonesTotal": 1,
    "renglones": [
     {
@@ -727,12 +1067,12 @@
    "titulo": "Contratación del suministro con instalación y puesta en funcionamiento de la actualización tecnológica de tres salas de hemodinámica Philips Azurion mediante Smartiq y Uniguide 3d Live Guidance (Hospital Universitario de Badajoz y Hospital de Mérida), y del TAC espectral Philips del Hospital Universitario de Badajoz mediante Spectral Precise Image",
    "comprador": "Dirección General de Planificación Económica",
    "lugar": "Mérida",
-   "modalidad": "can-standard",
+   "modalidad": "RES",
    "fechaPublicacion": "2026-12-21",
    "fechaCierre": "2027-01-11T23:59",
    "montoEstimado": 380000,
    "moneda": "EUR",
-   "url": "https://ted.europa.eu/es/notice/-/detail/901114-2026",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3a2SEIrsjaM36J9Lctlsuw%3D%3D",
    "renglonesTotal": 1,
    "renglones": [
     {
@@ -11444,59 +11784,6 @@
      "fecha": "2026-12-23",
      "etapa": "adjudicacion",
      "detalle": "Adjudicación publicada en PLACSP: SIEMENS HEALTHCARE SL, BECKMAN COULTER SLU, WERFEN ESPAÑA SA, SYSMEX ESPAÑA SL, SEBIA HISPANIA SA, AKRALAB SL"
-    }
-   ],
-   "detectado": "2026-12-23",
-   "actualizado": "2026-12-23"
-  },
-  {
-   "id": "es-placsp-20147329",
-   "pais": "es",
-   "fuentes": [
-    "PLACSP"
-   ],
-   "claves": [
-    "placsp:20147329",
-    "exp:es:2026/01477"
-   ],
-   "titulo": "Suministro de equipos de cobertura quirúrgica desechable, material auxiliar y elementos fungibles asociados para la Osi Bilbao Basurto, y puesta a disposición de un modelo de gestión logística automat",
-   "comprador": "OSAKIDETZA - Servicio Vasco de Salud -Director Gerente",
-   "lugar": null,
-   "modalidad": "EV",
-   "fechaPublicacion": "2026-07-27",
-   "fechaCierre": "2026-11-11T12:00",
-   "montoEstimado": 3089676.61,
-   "moneda": "EUR",
-   "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/exposakisap2026001477/es_doc/index.html",
-   "renglonesTotal": 14,
-   "renglones": [
-    {
-     "numero": "Lote 674389",
-     "descripcion": "Equipos de cobertura quirúrgica desechable para procedimientos de cirugía general y especializada",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2026-11-11"
-    },
-    {
-     "numero": "Lote 674394",
-     "descripcion": "Cobertores de mesa quirúrgica y sábanas desechables de reposicionamiento quirúrgico",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2026-11-11"
-    }
-   ],
-   "anexos": [],
-   "ganadores": [],
-   "etapa": "nueva",
-   "historial": [
-    {
-     "fecha": "2026-12-23",
-     "etapa": "nueva",
-     "detalle": "Detectado"
     }
    ],
    "detectado": "2026-12-23",
@@ -25721,50 +26008,6 @@
     {
      "fecha": "2026-12-23",
      "etapa": "adjudicacion",
-     "detalle": "Detectado"
-    }
-   ],
-   "detectado": "2026-12-23",
-   "actualizado": "2026-12-23"
-  },
-  {
-   "id": "es-placsp-21048357",
-   "pais": "es",
-   "fuentes": [
-    "PLACSP"
-   ],
-   "claves": [
-    "placsp:21048357",
-    "exp:es:CSDM-2027-4"
-   ],
-   "titulo": "Subministrament i manteniment d’un ecògraf pel servei de Pediatria del Consorci Sanitari del Maresme",
-   "comprador": "Consorci Sanitari del Maresme",
-   "lugar": null,
-   "modalidad": "PUB",
-   "fechaPublicacion": "2026-12-02",
-   "fechaCierre": "2026-12-17T14:00",
-   "montoEstimado": 62400,
-   "moneda": "EUR",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/e0d2056f-c6d9-4eef-abcf-4f3b0ac93cd2/300957549",
-   "renglonesTotal": 1,
-   "renglones": [
-    {
-     "numero": "Lote 1",
-     "descripcion": "Subministrament i manteniment d’un ecògraf pel servei de Pediatria del Consorci Sanitari del Maresme",
-     "especialidad": "imagenes",
-     "rubro": "imagenes",
-     "cpv": "33112200",
-     "valorTotalEstimado": 62400,
-     "cierre": "2026-12-17"
-    }
-   ],
-   "anexos": [],
-   "ganadores": [],
-   "etapa": "nueva",
-   "historial": [
-    {
-     "fecha": "2026-12-23",
-     "etapa": "nueva",
      "detalle": "Detectado"
     }
    ],
