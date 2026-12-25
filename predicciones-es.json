@@ -1836,6 +1836,78 @@
    "fuente": "Radar · adjudicaciones"
   },
   {
+   "id": "pred-auto-es-ingesa-am2026-015-tc-lote01",
+   "pais": "es",
+   "comprador": "Instituto Nacional de Gestión Sanitaria (INGESA) - Ministerio de Sanidad",
+   "lugar": "España (nacional)",
+   "productoId": "imagenes",
+   "producto": "TC con cobertura de detector de 38 mm",
+   "producto_en": "TC con cobertura de detector de 38 mm",
+   "rubro": "imagenes",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-17",
+   "hasta": "2028-02-14",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-12-16",
+    "proveedor": "Varios adjudicatarios por lote (ver detalle)",
+    "monto": 367240,
+    "moneda": "EUR",
+    "vence": null,
+    "objeto": "TC con cobertura de detector de 38 mm",
+    "ref": "Acuerdo Marco AM 2026/015 (expedientes 2025/015_C,_F,_G,_P,_S) - Suministro y mantenimiento de equipos de tomografía computarizada (TC), Lote 01"
+   },
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "proveedor": "Varios adjudicatarios por lote (ver detalle)",
+     "monto": 367240
+    }
+   ],
+   "url": "https://www.boe.es/boe/dias/2026/12/16/pdfs/BOE-B-2026-41205.pdf",
+   "adjudicacionId": "es-ingesa-am2026-015-tc-lote01",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-es-ingesa-am2026-015-tc-lote03",
+   "pais": "es",
+   "comprador": "Instituto Nacional de Gestión Sanitaria (INGESA) - Ministerio de Sanidad",
+   "lugar": "España (nacional)",
+   "productoId": "imagenes",
+   "producto": "TC con cobertura de 76 mm, espectral y función cardíaca avanzada",
+   "producto_en": "TC con cobertura de 76 mm, espectral y función cardíaca avanzada",
+   "rubro": "imagenes",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-17",
+   "hasta": "2028-02-14",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-12-16",
+    "proveedor": "Varios adjudicatarios por lote (ver detalle)",
+    "monto": 1065780,
+    "moneda": "EUR",
+    "vence": null,
+    "objeto": "TC con cobertura de 76 mm, espectral y función cardíaca avanzada",
+    "ref": "Acuerdo Marco AM 2026/015 (expedientes 2025/015_C,_F,_G,_P,_S) - Suministro y mantenimiento de equipos de tomografía computarizada (TC), Lote 03"
+   },
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "proveedor": "Varios adjudicatarios por lote (ver detalle)",
+     "monto": 1065780
+    }
+   ],
+   "url": "https://www.boe.es/boe/dias/2026/12/16/pdfs/BOE-B-2026-41205.pdf",
+   "adjudicacionId": "es-ingesa-am2026-015-tc-lote03",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
    "id": "pred-auto-es-hgugm-biotronik-cateter-balon-paclitaxel-mar2026",
    "pais": "es",
    "comprador": "Hospital General Universitario Gregorio Marañón (Servicio Madrileño de Salud) – Servicio de Cardiología",
