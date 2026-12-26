@@ -1,6 +1,3179 @@
 {
- "actualizado": "2026-12-25",
+ "actualizado": "2026-12-26",
  "noticias": [
+  {
+   "id": "cl-isp-832-26-desfibriladores-sin-registro-dic2026",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-12-15",
+   "ambito": "Chile",
+   "organismo": "ISP",
+   "titulo": "ISP alerta por desfibriladores externos automáticos sin registro sanitario",
+   "resumen": "El Instituto de Salud Pública publicó la alerta 832-26 (N° 124) por la comercialización de desfibriladores externos automáticos portátiles sin registro sanitario. El caso sigue en seguimiento.",
+   "accion": "Hospitales, empresas y distribuidores: verificar el registro sanitario de cada desfibrilador antes de comprarlo o venderlo.",
+   "fuente": {
+    "nombre": "Instituto de Salud Pública de Chile (ISP)",
+    "url": "https://www.ispch.gob.cl/alerta/desfibriladores-externos-automaticos-portatiles/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "ISP warns about automated external defibrillators without registration",
+     "resumen": "The Public Health Institute published alert 832-26 (No. 124) over the sale of portable automated external defibrillators without sanitary registration. The case is still being followed up.",
+     "accion": "Hospitals, companies and distributors: check each defibrillator's sanitary registration before buying or selling it."
+    }
+   }
+  },
+  {
+   "id": "cl-isp-736-26-pasta-stomahesive-convatec-dic2026",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "dispositivos",
+   "fecha": "2026-12-15",
+   "ambito": "Chile",
+   "organismo": "ISP",
+   "titulo": "Retiro del mercado de la pasta Stomahesive ESENTA, de Convatec",
+   "resumen": "El ISP publicó la alerta 736-26 (N° 121) por el retiro del mercado de la Pasta Stomahesive ESENTA, fabricada por Convatec en República Dominicana.",
+   "accion": "Hospitales y distribuidores de ostomía: revisar la nota de seguridad del fabricante y separar el stock alcanzado.",
+   "fuente": {
+    "nombre": "Instituto de Salud Pública de Chile (ISP)",
+    "url": "https://www.ispch.gob.cl/alerta/pasta-stomahesive-esenta/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Recall of Convatec's Stomahesive ESENTA paste",
+     "resumen": "ISP published alert 736-26 (No. 121) on the market recall of Stomahesive ESENTA paste, made by Convatec in the Dominican Republic.",
+     "accion": "Hospitals and ostomy distributors: review the manufacturer's safety notice and quarantine affected stock."
+    }
+   }
+  },
+  {
+   "id": "cl-isp-830-831-833-834-sin-registro-dic2026",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "dispositivos",
+   "fecha": "2026-12-15",
+   "ambito": "Chile",
+   "organismo": "ISP",
+   "titulo": "ISP: agujas, guantes, autotest de VIH y preservativos vendidos sin registro",
+   "resumen": "El 15/12/2026 el ISP publicó cuatro alertas por productos sin registro sanitario: agujas hipodérmicas estériles (830-26), autotest de VIH (831-26), guantes de examinación de látex (833-26) y preservativos Trustex (834-26).",
+   "accion": "Compradores y distribuidores: exigir el registro sanitario de estos insumos y no aceptar partidas sin él.",
+   "fuente": {
+    "nombre": "Instituto de Salud Pública de Chile (ISP)",
+    "url": "https://www.ispch.gob.cl/categorias-alertas/dispositivos-medicos/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "ISP: needles, gloves, HIV self-tests and condoms sold without registration",
+     "resumen": "On 15 December 2026 ISP published four alerts on products without sanitary registration: sterile hypodermic needles (830-26), HIV self-tests (831-26), latex examination gloves (833-26) and Trustex condoms (834-26).",
+     "accion": "Buyers and distributors: require sanitary registration for these supplies and reject shipments without it."
+    }
+   }
+  },
+  {
+   "id": "cl-isp-772-26-arrow-picc-retiro-nov2026",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-11-27",
+   "ambito": "Chile",
+   "organismo": "ISP",
+   "titulo": "Retiro del mercado de guías y catéteres PICC y JACC de Arrow",
+   "resumen": "El ISP publicó la alerta 772-26 (N° 118) por el retiro del mercado de guías marcadoras Arrow, catéteres y kits PICC y JACC Arrowg+ard Blue Advance y catéteres PICC de una, dos y tres luces, de Arrow International (Estados Unidos).",
+   "accion": "Hospitales y distribuidores: comparar el stock con la nota de seguridad del fabricante y separar lo alcanzado.",
+   "fuente": {
+    "nombre": "Instituto de Salud Pública de Chile (ISP)",
+    "url": "https://www.ispch.gob.cl/alerta/guias-marcadoras-arrow-cateteres-y-kits-picc-arrowgard-blue-advance-cateteres-jacc-arrowgard-blue-advance-y-cateteres-picc-de-una-dos-y-tres-luces/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Recall of Arrow guidewires and PICC and JACC catheters",
+     "resumen": "ISP published alert 772-26 (No. 118) on the recall of Arrow marker guidewires, Arrowg+ard Blue Advance PICC and JACC catheters and kits, and single-, double- and triple-lumen PICC catheters, by Arrow International (United States).",
+     "accion": "Hospitals and distributors: compare stock with the manufacturer's safety notice and quarantine affected units."
+    }
+   }
+  },
+  {
+   "id": "cl-isp-773-26-vercise-programador-nov2026",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "dispositivos",
+   "fecha": "2026-11-27",
+   "ambito": "Chile",
+   "organismo": "ISP",
+   "titulo": "Advertencia de seguridad: programador de estimulación cerebral Vercise",
+   "resumen": "El ISP publicó la alerta 773-26 (N° 119), una advertencia de seguridad sobre el programador clínico de los sistemas de estimulación cerebral profunda Vercise, de Boston Scientific Neuromodulation.",
+   "accion": "Centros de neurología y neurocirugía: leer la nota de seguridad del fabricante antes de seguir usando el programador.",
+   "fuente": {
+    "nombre": "Instituto de Salud Pública de Chile (ISP)",
+    "url": "https://www.ispch.gob.cl/alerta/programador-clinico-de-los-sistemas-de-estimulacion-cerebral-profunda-vercise/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Safety warning: Vercise brain stimulation programmer",
+     "resumen": "ISP published alert 773-26 (No. 119), a safety warning on the clinical programmer for Boston Scientific Neuromodulation's Vercise deep brain stimulation systems.",
+     "accion": "Neurology and neurosurgery centers: read the manufacturer's safety notice before continuing to use the programmer."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-5055-52-lr26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-09",
+   "ambito": "Región del Maule",
+   "organismo": "Hospital Regional de Talca",
+   "titulo": "Cardiovascular: Hospital Regional de Talca licita válvulas aórticas percutáneas (TAVI) autoexpansibles supraanulares, con ecógrafo en comodato",
+   "resumen": "Licitación 5055-52-LR26 de Mercado Público, publicada el 9 de diciembre de 2026. Objeto: válvulas aórticas percutáneas (TAVI) autoexpansibles supraanulares, con ecógrafo en comodato. La convocatoria no informa monto. Cierre de ofertas: 8 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 5055-52-LR26 y ofertar antes del 8 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/5055-52-LR26/implante-valvular-aortico"
+   },
+   "licitaciones": [
+    {
+     "numero": "5055-52-LR26",
+     "objeto": "Válvulas aórticas percutáneas (TAVI) autoexpansibles supraanulares, con ecógrafo en comodato",
+     "apertura": "2027-01-08",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Self-expanding supra-annular percutaneous aortic valves (TAVI), with an ultrasound machine on loan"
+      }
+     }
+    }
+   ],
+   "claves": [
+    "mp:5055-52-LR26"
+   ],
+   "renglones_total": 1,
+   "trad": {
+    "en": {
+     "titulo": "Cardiovascular: Hospital Regional de Talca tenders self-expanding supra-annular percutaneous aortic valves (TAVI), with an ultrasound machine on loan",
+     "resumen": "Mercado Público tender 5055-52-LR26, published on December 9, 2026. Scope: self-expanding supra-annular percutaneous aortic valves (TAVI), with an ultrasound machine on loan. The notice does not state an amount. Bids close on January 8, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 5055-52-LR26 and bid before January 8, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1057544-420-lp26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-14",
+   "ambito": "Región del Biobío",
+   "organismo": "Hospital Las Higueras (Talcahuano)",
+   "titulo": "Cardiovascular: Hospital Las Higueras (Talcahuano) licita 650 stents coronarios, con y sin droga",
+   "resumen": "Licitación 1057544-420-LP26 de Mercado Público, publicada el 14 de diciembre de 2026. Objeto: 650 stents coronarios, con y sin droga. Monto estimado: CLP 270.000.000. Cierre de ofertas: 4 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1057544-420-LP26 y ofertar antes del 4 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1057544-420-LP26/compra-de-stents-coronarios-con-y-sin-droga-para-procedimientos-de-cardiologia-intervencionista"
+   },
+   "licitaciones": [
+    {
+     "numero": "1057544-420-LP26",
+     "objeto": "650 stents coronarios, con y sin droga. Renglones: Stent coronario c/droga sirolimus y polímero bioabsorbible (320 u.); Stent coronario cr-co c/recubrim.carburo silicio strut 0,0024 s/droga (330 u.)",
+     "apertura": "2027-01-04",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "650 coronary stents, drug-eluting and bare metal"
+      }
+     },
+     "monto": "CLP 270.000.000"
+    }
+   ],
+   "claves": [
+    "mp:1057544-420-LP26"
+   ],
+   "renglones_total": 2,
+   "trad": {
+    "en": {
+     "titulo": "Cardiovascular: Hospital Las Higueras (Talcahuano) tenders 650 coronary stents, drug-eluting and bare metal",
+     "resumen": "Mercado Público tender 1057544-420-LP26, published on December 14, 2026. Scope: 650 coronary stents, drug-eluting and bare metal. Estimated amount: CLP 270.000.000. Bids close on January 4, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1057544-420-LP26 and bid before January 4, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1057544-425-lp26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-16",
+   "ambito": "Región del Biobío",
+   "organismo": "Hospital Las Higueras (Talcahuano)",
+   "titulo": "Cardiovascular: Hospital Las Higueras (Talcahuano) licita marcapasos con resincronización y generadores de desfibriladores cardíacos implantables",
+   "resumen": "Licitación 1057544-425-LP26 de Mercado Público, publicada el 16 de diciembre de 2026. Objeto: marcapasos con resincronización y generadores de desfibriladores cardíacos implantables. Monto estimado: CLP 170.000.000. Cierre de ofertas: 5 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1057544-425-LP26 y ofertar antes del 5 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1057544-425-LP26/compra-de-marcapasos-con-resincronizacion-y-generadores-de-desfibriladores-cardiacos"
+   },
+   "licitaciones": [
+    {
+     "numero": "1057544-425-LP26",
+     "objeto": "Marcapasos con resincronización y generadores de desfibriladores cardíacos implantables. Renglones: Marcapaso ddd con resincronizacion cardica (10 u.); Marcapaso vvi c/resincronizacion cardiaca (7 u.); Generador desfibrilador unicameral cardiaco (4 u.); Generador desfibrilador bicameral cardiaco (11 u.); Generador marcapaso resincronizador cardiaco (5 u.); Generador marcapaso resincronizador cardiaco (5 u.)",
+     "apertura": "2027-01-05",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Resynchronization pacemakers and implantable defibrillator generators"
+      }
+     },
+     "monto": "CLP 170.000.000"
+    }
+   ],
+   "claves": [
+    "mp:1057544-425-LP26"
+   ],
+   "renglones_total": 6,
+   "trad": {
+    "en": {
+     "titulo": "Cardiovascular: Hospital Las Higueras (Talcahuano) tenders resynchronization pacemakers and implantable defibrillator generators",
+     "resumen": "Mercado Público tender 1057544-425-LP26, published on December 16, 2026. Scope: resynchronization pacemakers and implantable defibrillator generators. Estimated amount: CLP 170.000.000. Bids close on January 5, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1057544-425-LP26 and bid before January 5, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-2080-378-lp26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-14",
+   "ambito": "Región de O’Higgins",
+   "organismo": "Hospital Dr. Franco Ravera Zunino (Rancagua)",
+   "titulo": "Cardiovascular: Hospital Dr. Franco Ravera Zunino (Rancagua) licita 240 marcapasos (unicamerales y bicamerales), electrodos e introductores",
+   "resumen": "Licitación 2080-378-LP26 de Mercado Público, publicada el 14 de diciembre de 2026. Objeto: 240 marcapasos (unicamerales y bicamerales), electrodos e introductores. La convocatoria no informa monto. Cierre de ofertas: 4 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 2080-378-LP26 y ofertar antes del 4 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/2080-378-LP26/sum-estimulacion-y-monitorizacion-para-el-hdfrz"
+   },
+   "licitaciones": [
+    {
+     "numero": "2080-378-LP26",
+     "objeto": "240 marcapasos (unicamerales y bicamerales), electrodos e introductores. Renglones: Marcapaso unicameral, vida útil de mayor a 4 años con terapias para promover la activación (120 u.); Marcapaso bicameral, vida útil de mayor a 4 años con terapias para promover la activación (120 u.); Electrodo ventricular activo bipolar 58-60 centímetros aprox. para marcapaso, 100% de (180 u.); Electrodo auricular activo 52 -53 centímetros aprox. para marcapaso 100% de silicona. que (96 u.); Introductor 7 fr. para marcapaso compatible con electrodo auricular y ventricular 8 con (324 u.)",
+     "apertura": "2027-01-04",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "240 pacemakers (single and dual chamber), leads and introducers"
+      }
+     }
+    }
+   ],
+   "claves": [
+    "mp:2080-378-LP26"
+   ],
+   "renglones_total": 5,
+   "trad": {
+    "en": {
+     "titulo": "Cardiovascular: Hospital Dr. Franco Ravera Zunino (Rancagua) tenders 240 pacemakers (single and dual chamber), leads and introducers",
+     "resumen": "Mercado Público tender 2080-378-LP26, published on December 14, 2026. Scope: 240 pacemakers (single and dual chamber), leads and introducers. The notice does not state an amount. Bids close on January 4, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 2080-378-LP26 and bid before January 4, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-619133-161-lp26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-18",
+   "ambito": "Región de Valparaíso",
+   "organismo": "Hospital San Camilo (San Felipe)",
+   "titulo": "Cardiovascular: Hospital San Camilo (San Felipe) licita el implante de marcapasos unicamerales y bicamerales y el cambio de generadores",
+   "resumen": "Licitación 619133-161-LP26 de Mercado Público, publicada el 18 de diciembre de 2026. Objeto: el implante de marcapasos unicamerales y bicamerales y el cambio de generadores. La convocatoria no informa monto. Cierre de ofertas: 7 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 619133-161-LP26 y ofertar antes del 7 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/619133-161-LP26/convenio-implante-de-marcapaso-unicameral-y-bicameral-cambio-de-generador-de-marcapaso-vvi-o-ddd-para-el-hospital-san-camilo-de-san-felipe"
+   },
+   "licitaciones": [
+    {
+     "numero": "619133-161-LP26",
+     "objeto": "El implante de marcapasos unicamerales y bicamerales y el cambio de generadores. Renglones: Implante de marcapasos VVI o unicameral; Implante de marcapasos DDD o Bicameral; Cambio de generador de Marcapasos VVI o DDD; Cambio de electrodos",
+     "apertura": "2027-01-07",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Single and dual chamber pacemaker implants and generator replacement"
+      }
+     }
+    }
+   ],
+   "claves": [
+    "mp:619133-161-LP26"
+   ],
+   "renglones_total": 4,
+   "trad": {
+    "en": {
+     "titulo": "Cardiovascular: Hospital San Camilo (San Felipe) tenders single and dual chamber pacemaker implants and generator replacement",
+     "resumen": "Mercado Público tender 619133-161-LP26, published on December 18, 2026. Scope: single and dual chamber pacemaker implants and generator replacement. The notice does not state an amount. Bids close on January 7, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 619133-161-LP26 and bid before January 7, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1057544-424-lp26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-15",
+   "ambito": "Región del Biobío",
+   "organismo": "Hospital Las Higueras (Talcahuano)",
+   "titulo": "Cardiovascular: Hospital Las Higueras (Talcahuano) licita insumos para cirugía cardíaca y circulación extracorpórea",
+   "resumen": "Licitación 1057544-424-LP26 de Mercado Público, publicada el 15 de diciembre de 2026. Objeto: insumos para cirugía cardíaca y circulación extracorpórea. Monto estimado: CLP 310.000.000. Cierre de ofertas: 4 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1057544-424-LP26 y ofertar antes del 4 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1057544-424-LP26/compra-por-suministro-de-insumos-clinicos-y-dispositivos-medicos-para-cirugia-cardiaca-y-circulacion-extracorporea"
+   },
+   "licitaciones": [
+    {
+     "numero": "1057544-424-LP26",
+     "objeto": "Insumos para cirugía cardíaca y circulación extracorpórea. Renglones: Canula arterial aortica 19-20 fr /30 - 35 cm (350 u.); Canula arterial coronaria ostial de alto flujo dlp, 10 fr, 3.3 mm, 45º (36 u.); Cono de bomba centrifuga p/maquina c.e.c (120 u.); Electrodo temp.acero multifi.recub.60cm2/0,aguja1/2circu.redondo,25mm (1.464 u.); Cateter drenaje toraxico s/trocar n.°28 (1.250 u.); Canula arterial aortica 22 fr /30 - 35 cm (150 u.); y 6 más",
+     "apertura": "2027-01-04",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Supplies for cardiac surgery and extracorporeal circulation"
+      }
+     },
+     "monto": "CLP 310.000.000"
+    }
+   ],
+   "claves": [
+    "mp:1057544-424-LP26"
+   ],
+   "renglones_total": 12,
+   "trad": {
+    "en": {
+     "titulo": "Cardiovascular: Hospital Las Higueras (Talcahuano) tenders supplies for cardiac surgery and extracorporeal circulation",
+     "resumen": "Mercado Público tender 1057544-424-LP26, published on December 15, 2026. Scope: supplies for cardiac surgery and extracorporeal circulation. Estimated amount: CLP 310.000.000. Bids close on January 4, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1057544-424-LP26 and bid before January 4, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1057544-438-lr26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-24",
+   "ambito": "Región del Biobío",
+   "organismo": "Hospital Las Higueras (Talcahuano)",
+   "titulo": "Cardiovascular: Hospital Las Higueras (Talcahuano) licita insumos para terapia ECMO (cánulas y circuitos)",
+   "resumen": "Licitación 1057544-438-LR26 de Mercado Público, publicada el 24 de diciembre de 2026. Objeto: insumos para terapia ECMO (cánulas y circuitos). Monto estimado: CLP 590.000.000. Cierre de ofertas: 25 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1057544-438-LR26 y ofertar antes del 25 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1057544-438-LR26/compra-por-suministro-de-insumos-clinicos-para-terapia-ecmo-respiratoriohanta"
+   },
+   "licitaciones": [
+    {
+     "numero": "1057544-438-LR26",
+     "objeto": "Insumos para terapia ECMO (cánulas y circuitos). Renglones: Cánula arterial para ECMO 21 Fr. largo desde 15 cm, reforzada, de poliuretano biocompatible, (10 u.); Cánula venosa para ECMO, largo 55 cm, reforzada, de poliuretano biocompatible, punta con pares (24 u.); Cánula venosa para ECMO, largo 55 cm, reforzada, de poliuretano biocompatible, punta pares (30 u.); Cánula venosa para ECMO, largo 55 cm, reforzada, de poliuretano biocompatible, punta pares (3 u.); Cánula arterial para ECMO 17 Fr. largo desde 15 cm, reforzada, de poliuretano biocompatible, (24 u.); Cánula arterial para ECMO 19 Fr. largo desde 15 cm, reforzada, de poliuretano biocompatible, (27 u.); y 5 más",
+     "apertura": "2027-01-25",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "ECMO therapy supplies (cannulas and circuits)"
+      }
+     },
+     "monto": "CLP 590.000.000"
+    }
+   ],
+   "claves": [
+    "mp:1057544-438-LR26"
+   ],
+   "renglones_total": 11,
+   "trad": {
+    "en": {
+     "titulo": "Cardiovascular: Hospital Las Higueras (Talcahuano) tenders ECMO therapy supplies (cannulas and circuits)",
+     "resumen": "Mercado Público tender 1057544-438-LR26, published on December 24, 2026. Scope: ECMO therapy supplies (cannulas and circuits). Estimated amount: CLP 590.000.000. Bids close on January 25, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1057544-438-LR26 and bid before January 25, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-2258-240-lr26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-11-23",
+   "ambito": "Región de Antofagasta",
+   "organismo": "Hospital Regional de Antofagasta",
+   "titulo": "Cardiovascular: Hospital Regional de Antofagasta licita oxigenadores de perfusión y estabilizadores cardíacos para cardiocirugía",
+   "resumen": "Licitación 2258-240-LR26 de Mercado Público, publicada el 23 de noviembre de 2026. Objeto: oxigenadores de perfusión y estabilizadores cardíacos para cardiocirugía. La convocatoria no informa monto. Cierre de ofertas: 29 de diciembre de 2026.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 2258-240-LR26 y ofertar antes del 29 de diciembre de 2026.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/2258-240-LR26/oxigenadores-y-estabilizadores-cardiacos"
+   },
+   "licitaciones": [
+    {
+     "numero": "2258-240-LR26",
+     "objeto": "Oxigenadores de perfusión y estabilizadores cardíacos para cardiocirugía. Renglones: Oxigenador (affinit 541 t) (c/filtro burbuja y lineas inc.) (504 u.); Estabilizador cardiaco cirugia minima invasiva tipo octupus; Estabilizador cardiaco sin cec (252 u.)",
+     "apertura": "2026-12-29",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Perfusion oxygenators and heart stabilizers for cardiac surgery"
+      }
+     }
+    }
+   ],
+   "claves": [
+    "mp:2258-240-LR26"
+   ],
+   "renglones_total": 3,
+   "trad": {
+    "en": {
+     "titulo": "Cardiovascular: Hospital Regional de Antofagasta tenders perfusion oxygenators and heart stabilizers for cardiac surgery",
+     "resumen": "Mercado Público tender 2258-240-LR26, published on November 23, 2026. Scope: perfusion oxygenators and heart stabilizers for cardiac surgery. The notice does not state an amount. Bids close on December 29, 2026.",
+     "accion": "Review the terms and annexes on Mercado Público under code 2258-240-LR26 and bid before December 29, 2026."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-3191-140-lp26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-11-30",
+   "ambito": "Región de Valparaíso",
+   "organismo": "Hospital Naval Almirante Nef (Armada de Chile, Viña del Mar)",
+   "titulo": "Cardiovascular: Hospital Naval Almirante Nef (Armada de Chile, Viña del Mar) licita endoprótesis para aneurismas de aorta torácica y abdominal",
+   "resumen": "Licitación 3191-140-LP26 de Mercado Público, publicada el 30 de noviembre de 2026. Objeto: endoprótesis para aneurismas de aorta torácica y abdominal. Monto estimado: CLP 349.750.000. Cierre de ofertas: 30 de diciembre de 2026.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 3191-140-LP26 y ofertar antes del 30 de diciembre de 2026.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/3191-140-LP26/suminis-tratamiento-aneurismas-aorticos-toracicos"
+   },
+   "licitaciones": [
+    {
+     "numero": "3191-140-LP26",
+     "objeto": "Endoprótesis para aneurismas de aorta torácica y abdominal. Renglones: Endoprotesis aorta torácica, según especificaciones en bases técnicas (5 u.); Endoprotesis aorta abdominal - trimodular, según especificaciones en bases técnicas (12 u.); Extensión ilíaca, según especificaciones en bases técnicas (5 u.); Rama iliaca con bifurcación hipogástrica, según especificaciones en bases técnicas (2 u.); Stent de diseccion, según especificaciones en bases técnicas (2 u.); Cuff toracico, según especificaciones en bases técnicas (2 u.); y 3 más",
+     "apertura": "2026-12-30",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Endografts for thoracic and abdominal aortic aneurysms"
+      }
+     },
+     "monto": "CLP 349.750.000"
+    }
+   ],
+   "claves": [
+    "mp:3191-140-LP26"
+   ],
+   "renglones_total": 9,
+   "trad": {
+    "en": {
+     "titulo": "Cardiovascular: Hospital Naval Almirante Nef (Armada de Chile, Viña del Mar) tenders endografts for thoracic and abdominal aortic aneurysms",
+     "resumen": "Mercado Público tender 3191-140-LP26, published on November 30, 2026. Scope: endografts for thoracic and abdominal aortic aneurysms. Estimated amount: CLP 349.750.000. Bids close on December 30, 2026.",
+     "accion": "Review the terms and annexes on Mercado Público under code 3191-140-LP26 and bid before December 30, 2026."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-3191-142-le26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-17",
+   "ambito": "Región de Valparaíso",
+   "organismo": "Hospital Naval Almirante Nef (Armada de Chile, Viña del Mar)",
+   "titulo": "Cardiovascular: Hospital Naval Almirante Nef (Armada de Chile, Viña del Mar) licita stents coronarios liberadores de novolimus para hemodinamia",
+   "resumen": "Licitación 3191-142-LE26 de Mercado Público, publicada el 17 de diciembre de 2026. Objeto: stents coronarios liberadores de novolimus para hemodinamia. Monto estimado: CLP 60.000.000. Cierre de ofertas: 29 de diciembre de 2026.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 3191-142-LE26 y ofertar antes del 29 de diciembre de 2026.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/3191-142-LE26/le-ins2-adquisicion-de-insumos-clinicos-para-hemodinamia"
+   },
+   "licitaciones": [
+    {
+     "numero": "3191-142-LE26",
+     "objeto": "Stents coronarios liberadores de novolimus para hemodinamia. Renglones: Stent liberador de droga novolimus c/polimero de metacrilato, bioabsorbible de perfil (40 u.)",
+     "apertura": "2026-12-29",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Novolimus-eluting coronary stents for the cath lab"
+      }
+     },
+     "monto": "CLP 60.000.000"
+    }
+   ],
+   "claves": [
+    "mp:3191-142-LE26"
+   ],
+   "renglones_total": 1,
+   "trad": {
+    "en": {
+     "titulo": "Cardiovascular: Hospital Naval Almirante Nef (Armada de Chile, Viña del Mar) tenders novolimus-eluting coronary stents for the cath lab",
+     "resumen": "Mercado Público tender 3191-142-LE26, published on December 17, 2026. Scope: novolimus-eluting coronary stents for the cath lab. Estimated amount: CLP 60.000.000. Bids close on December 29, 2026.",
+     "accion": "Review the terms and annexes on Mercado Público under code 3191-142-LE26 and bid before December 29, 2026."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1057417-200-lp26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-09",
+   "ambito": "Región del Biobío",
+   "organismo": "Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles)",
+   "titulo": "Cardiovascular: Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles) licita balones, guías de angioplastia y aterectomía orbital coronaria por 36 meses",
+   "resumen": "Licitación 1057417-200-LP26 de Mercado Público, publicada el 9 de diciembre de 2026. Objeto: balones, guías de angioplastia y aterectomía orbital coronaria por 36 meses. Monto estimado: CLP 227.112.690. Cierre de ofertas: 29 de diciembre de 2026.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1057417-200-LP26 y ofertar antes del 29 de diciembre de 2026.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1057417-200-LP26/convenio-suministro-insumos-cirugias-hemodinamia-en-consignacion-ccb"
+   },
+   "licitaciones": [
+    {
+     "numero": "1057417-200-LP26",
+     "objeto": "Balones, guías de angioplastia y aterectomía orbital coronaria por 36 meses. Renglones: Balón Aórtico (Ver Especificaciones técnicas en formulario N°6) (105 u.); Guía de angioplastia coronaria de 0,014 (ver especificaciones técnicas en formulario N°6) (144 u.); Catéter de dilatación y perfusión coronaria (Ver Especificaciones técnicas en formulario N°6) (18 u.); Balón coronario de doble función (ver Especificaciones técnicas en formulario N° 6) (150 u.); Kit de aterectomia orbital coronario (Ver Especificaciones técnicas en formulario N° 6) (24 u.)",
+     "apertura": "2026-12-29",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Balloons, angioplasty guidewires and coronary orbital atherectomy for 36 months"
+      }
+     },
+     "monto": "CLP 227.112.690"
+    }
+   ],
+   "claves": [
+    "mp:1057417-200-LP26"
+   ],
+   "renglones_total": 5,
+   "trad": {
+    "en": {
+     "titulo": "Cardiovascular: Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles) tenders balloons, angioplasty guidewires and coronary orbital atherectomy for 36 months",
+     "resumen": "Mercado Público tender 1057417-200-LP26, published on December 9, 2026. Scope: balloons, angioplasty guidewires and coronary orbital atherectomy for 36 months. Estimated amount: CLP 227.112.690. Bids close on December 29, 2026.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1057417-200-LP26 and bid before December 29, 2026."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1057417-86-lr26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-02",
+   "ambito": "Región del Biobío",
+   "organismo": "Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles)",
+   "titulo": "Cardiovascular: Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles) licita introductores, guías e insumos de hemodinamia y electrofisiología con software QFR en comodato",
+   "resumen": "Licitación 1057417-86-LR26 de Mercado Público, publicada el 2 de diciembre de 2026. Objeto: introductores, guías e insumos de hemodinamia y electrofisiología con software QFR en comodato. La convocatoria no informa monto. Cierre de ofertas: 5 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1057417-86-LR26 y ofertar antes del 5 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1057417-86-LR26/convenio-suministro-insumos-introductores-y-guia-hemodinamia-con-software-qfr-en-comodato"
+   },
+   "licitaciones": [
+    {
+     "numero": "1057417-86-LR26",
+     "objeto": "Introductores, guías e insumos de hemodinamia y electrofisiología con software QFR en comodato. Renglones: PAQUETE DE ROPA PARA ELECTROFISIOLOGIA ESTERIL. Revisar especificaciones en punto 3 de las (5.805 u.); PAQUETES IMPLANTE MARCAPASO ESTERIL. Revisar especificaciones en punto 3 de las bases técnicas (387 u.); Pulsera para compresion radial. libre de látex (885 u.); Guia angiografica diagnostica curva j 0.035 x 260 cm de largo, con recubrimiento ptfe. libre (585 u.); Set para angioplastia con valvula doble click, incluido torque, alargue de 30 cm, y (819 u.); Insufladores para angioplastia coronaria, de desinflado rapido, de 0 a 30 atmosferas. libre de (2.940 u.); y 6 más",
+     "apertura": "2027-01-05",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Introducers, guidewires and cath lab and electrophysiology supplies with QFR software on loan"
+      }
+     }
+    }
+   ],
+   "claves": [
+    "mp:1057417-86-LR26"
+   ],
+   "renglones_total": 12,
+   "trad": {
+    "en": {
+     "titulo": "Cardiovascular: Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles) tenders introducers, guidewires and cath lab and electrophysiology supplies with QFR software on loan",
+     "resumen": "Mercado Público tender 1057417-86-LR26, published on December 2, 2026. Scope: introducers, guidewires and cath lab and electrophysiology supplies with QFR software on loan. The notice does not state an amount. Bids close on January 5, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1057417-86-LR26 and bid before January 5, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1057417-98-lr26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-09",
+   "ambito": "Región del Biobío",
+   "organismo": "Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles)",
+   "titulo": "Cardiovascular: Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles) licita guías, introductores y otros insumos de hemodinamia en consignación por 36 meses",
+   "resumen": "Licitación 1057417-98-LR26 de Mercado Público, publicada el 9 de diciembre de 2026. Objeto: guías, introductores y otros insumos de hemodinamia en consignación por 36 meses. La convocatoria no informa monto. Cierre de ofertas: 11 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1057417-98-LR26 y ofertar antes del 11 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1057417-98-LR26/convenio-suministro-insumos-varios-hemodinamia-en-consignacion"
+   },
+   "licitaciones": [
+    {
+     "numero": "1057417-98-LR26",
+     "objeto": "Guías, introductores y otros insumos de hemodinamia en consignación por 36 meses. Renglones: Guía rígida , considerar formularios N°5, N°6 y N°7 (108 u.); Introductor con punta curva, considerar formularios N°5 N°6 y N°7 (144 u.); Introductor con punta recta, considerar formularios N°5, N°6 y N°7 (72 u.); Guía 0.014\" con recubrimiento hidrofílico, considerar formulario N°5, N°6 y N°7 (540 u.); Guía angiográfica, considerar formulario N°5, N°6 y N°7 (180 u.); Kit Pericardiocentesis, considerar formularios N°5, N°6 y N°7 (72 u.); y 3 más",
+     "apertura": "2027-01-11",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Guidewires, introducers and other cath lab supplies on consignment for 36 months"
+      }
+     }
+    }
+   ],
+   "claves": [
+    "mp:1057417-98-LR26"
+   ],
+   "renglones_total": 9,
+   "trad": {
+    "en": {
+     "titulo": "Cardiovascular: Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles) tenders guidewires, introducers and other cath lab supplies on consignment for 36 months",
+     "resumen": "Mercado Público tender 1057417-98-LR26, published on December 9, 2026. Scope: guidewires, introducers and other cath lab supplies on consignment for 36 months. The notice does not state an amount. Bids close on January 11, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1057417-98-LR26 and bid before January 11, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-948806-166-lp26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-21",
+   "ambito": "Región Metropolitana",
+   "organismo": "Hospital de Carabineros (DIPRECA)",
+   "titulo": "Cardiovascular: Hospital de Carabineros (DIPRECA) licita catéteres de angiografía: balón de corte coronario, valvuloplastia, aspiración y diagnóstico, con equipo en comodato",
+   "resumen": "Licitación 948806-166-LP26 de Mercado Público, publicada el 21 de diciembre de 2026. Objeto: catéteres de angiografía: balón de corte coronario, valvuloplastia, aspiración y diagnóstico, con equipo en comodato. Monto estimado: CLP 181.000.000. Cierre de ofertas: 11 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 948806-166-LP26 y ofertar antes del 11 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/948806-166-LP26/adquisicion-de-cateteres-para-unidad-de-angiografia-con-equipo-en-comodato"
+   },
+   "licitaciones": [
+    {
+     "numero": "948806-166-LP26",
+     "objeto": "Catéteres de angiografía: balón de corte coronario, valvuloplastia, aspiración y diagnóstico, con equipo en comodato. Renglones: Catéter aspiración cubierta hidrofílica, compatible guía 0,014\", shaft 145 hd xam019 (40 u.); Catéter balón coaxial p/valvuloplastía de bajo perfil, dif med hd xap037 (6 u.); Catéter balón corte coronario hd xar014 (150 u.); Catéter balón valvuloplast c/puente central p/estabilizac dif med hd xap036 (8 u.); Catéter diagnóstico cuadripolar 6 fr. hd xab004 (30 u.)",
+     "apertura": "2027-01-11",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Angiography catheters: coronary cutting balloon, valvuloplasty, aspiration and diagnostic, with equipment on loan"
+      }
+     },
+     "monto": "CLP 181.000.000"
+    }
+   ],
+   "claves": [
+    "mp:948806-166-LP26"
+   ],
+   "renglones_total": 5,
+   "trad": {
+    "en": {
+     "titulo": "Cardiovascular: Hospital de Carabineros (DIPRECA) tenders angiography catheters: coronary cutting balloon, valvuloplasty, aspiration and diagnostic, with equipment on loan",
+     "resumen": "Mercado Público tender 948806-166-LP26, published on December 21, 2026. Scope: angiography catheters: coronary cutting balloon, valvuloplasty, aspiration and diagnostic, with equipment on loan. Estimated amount: CLP 181.000.000. Bids close on January 11, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 948806-166-LP26 and bid before January 11, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1641-482-le26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-21",
+   "ambito": "Región Metropolitana",
+   "organismo": "Hospital San Juan de Dios (Santiago)",
+   "titulo": "Cardiovascular: Hospital San Juan de Dios (Santiago) licita vainas y guías para angioplastia con balón de arteria pulmonar",
+   "resumen": "Licitación 1641-482-LE26 de Mercado Público, publicada el 21 de diciembre de 2026. Objeto: vainas y guías para angioplastia con balón de arteria pulmonar. La convocatoria no informa monto. Cierre de ofertas: 4 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1641-482-LE26 y ofertar antes del 4 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1641-482-LE26/sfr--vaina-balonplastia-pulmonar"
+   },
+   "licitaciones": [
+    {
+     "numero": "1641-482-LE26",
+     "objeto": "Vainas y guías para angioplastia con balón de arteria pulmonar. Renglones: Vaina larga introductora para balonplastia pulmonar (100 u.); Guia balonplastia pulmonar (200 u.)",
+     "apertura": "2027-01-04",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Sheaths and guidewires for balloon pulmonary angioplasty"
+      }
+     }
+    }
+   ],
+   "claves": [
+    "mp:1641-482-LE26"
+   ],
+   "renglones_total": 2,
+   "trad": {
+    "en": {
+     "titulo": "Cardiovascular: Hospital San Juan de Dios (Santiago) tenders sheaths and guidewires for balloon pulmonary angioplasty",
+     "resumen": "Mercado Público tender 1641-482-LE26, published on December 21, 2026. Scope: sheaths and guidewires for balloon pulmonary angioplasty. The notice does not state an amount. Bids close on January 4, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1641-482-LE26 and bid before January 4, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-2111-384-lr26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-07",
+   "ambito": "Región Metropolitana",
+   "organismo": "Hospital de Urgencia Asistencia Pública (Posta Central)",
+   "titulo": "Cardiovascular: Hospital de Urgencia Asistencia Pública (Posta Central) licita 70 endoprótesis cubiertas expandibles con balón",
+   "resumen": "Licitación 2111-384-LR26 de Mercado Público, publicada el 7 de diciembre de 2026. Objeto: 70 endoprótesis cubiertas expandibles con balón. La convocatoria no informa monto. Cierre de ofertas: 6 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 2111-384-LR26 y ofertar antes del 6 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/2111-384-LR26/suministro-de-endop-balon-expandible-cubierta-ii"
+   },
+   "licitaciones": [
+    {
+     "numero": "2111-384-LR26",
+     "objeto": "70 endoprótesis cubiertas expandibles con balón. Renglones: Endoprótesis balón expandible cubierta (70 u.)",
+     "apertura": "2027-01-06",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "70 balloon-expandable covered endografts"
+      }
+     }
+    }
+   ],
+   "claves": [
+    "mp:2111-384-LR26"
+   ],
+   "renglones_total": 1,
+   "trad": {
+    "en": {
+     "titulo": "Cardiovascular: Hospital de Urgencia Asistencia Pública (Posta Central) tenders 70 balloon-expandable covered endografts",
+     "resumen": "Mercado Público tender 2111-384-LR26, published on December 7, 2026. Scope: 70 balloon-expandable covered endografts. The notice does not state an amount. Bids close on January 6, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 2111-384-LR26 and bid before January 6, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-3378-85-lr26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-03",
+   "ambito": "Región Metropolitana",
+   "organismo": "División Logística del Ejército de Chile",
+   "titulo": "Cardiovascular: División Logística del Ejército de Chile licita endoprótesis de uso periférico para hemodinamia por 24 meses",
+   "resumen": "Licitación 3378-85-LR26 de Mercado Público, publicada el 3 de diciembre de 2026. Objeto: endoprótesis de uso periférico para hemodinamia por 24 meses. La convocatoria no informa monto. Cierre de ofertas: 4 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 3378-85-LR26 y ofertar antes del 4 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/3378-85-LR26/suministro-de-materiales-e-insumos-de-omplantes-de-endoprotesis-de-uso-periferico-para-el-servicio-de-hemodinamia"
+   },
+   "licitaciones": [
+    {
+     "numero": "3378-85-LR26",
+     "objeto": "Endoprótesis de uso periférico para hemodinamia por 24 meses",
+     "apertura": "2027-01-04",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Peripheral endografts for the cath lab for 24 months"
+      }
+     }
+    }
+   ],
+   "claves": [
+    "mp:3378-85-LR26"
+   ],
+   "renglones_total": 1,
+   "trad": {
+    "en": {
+     "titulo": "Cardiovascular: División Logística del Ejército de Chile tenders peripheral endografts for the cath lab for 24 months",
+     "resumen": "Mercado Público tender 3378-85-LR26, published on December 3, 2026. Scope: peripheral endografts for the cath lab for 24 months. The notice does not state an amount. Bids close on January 4, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 3378-85-LR26 and bid before January 4, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1057547-499-lr26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-11-30",
+   "ambito": "Región de Los Ríos",
+   "organismo": "Hospital Base de Valdivia",
+   "titulo": "Cardiovascular: Hospital Base de Valdivia licita stents autoexpandibles ilíacos, venosos y periféricos para cirugía vascular",
+   "resumen": "Licitación 1057547-499-LR26 de Mercado Público, publicada el 30 de noviembre de 2026. Objeto: stents autoexpandibles ilíacos, venosos y periféricos para cirugía vascular. Monto estimado: CLP 350.000.000. Cierre de ofertas: 30 de diciembre de 2026.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1057547-499-LR26 y ofertar antes del 30 de diciembre de 2026.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1057547-499-LR26/conv-sumi-de-stent-autoexpandibles-para-iq-de-cirugias-vascular-periferico"
+   },
+   "licitaciones": [
+    {
+     "numero": "1057547-499-LR26",
+     "objeto": "Stents autoexpandibles ilíacos, venosos y periféricos para cirugía vascular. Renglones: Stent autoexpandible 5.0 mm a 8.0 mm aproximado; Stent autoexpandible iliaco 9.0 mm a 14.0 mm aproximado; Stent autoexplandible venoso 10 – 24 mm aproximado",
+     "apertura": "2026-12-30",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Iliac, venous and peripheral self-expanding stents for vascular surgery"
+      }
+     },
+     "monto": "CLP 350.000.000"
+    }
+   ],
+   "claves": [
+    "mp:1057547-499-LR26"
+   ],
+   "renglones_total": 3,
+   "trad": {
+    "en": {
+     "titulo": "Cardiovascular: Hospital Base de Valdivia tenders iliac, venous and peripheral self-expanding stents for vascular surgery",
+     "resumen": "Mercado Público tender 1057547-499-LR26, published on November 30, 2026. Scope: iliac, venous and peripheral self-expanding stents for vascular surgery. Estimated amount: CLP 350.000.000. Bids close on December 30, 2026.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1057547-499-LR26 and bid before December 30, 2026."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1549-123-lr26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-18",
+   "ambito": "Región Metropolitana",
+   "organismo": "Hospital San José (Santiago)",
+   "titulo": "Cardiovascular: Hospital San José (Santiago) licita dispositivos de cierre vascular, coils, ramas ilíacas e insumos TCAR",
+   "resumen": "Licitación 1549-123-LR26 de Mercado Público, publicada el 18 de diciembre de 2026. Objeto: dispositivos de cierre vascular, coils, ramas ilíacas e insumos TCAR. Monto estimado: CLP 535.000.000. Cierre de ofertas: 22 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1549-123-LR26 y ofertar antes del 22 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1549-123-LR26/adquisicion-de-insumos-varios-vascular-para-hsj"
+   },
+   "licitaciones": [
+    {
+     "numero": "1549-123-LR26",
+     "objeto": "Dispositivos de cierre vascular, coils, ramas ilíacas e insumos TCAR. Renglones: Disp. cierre vascular, polimero-colágeno, 6f (860 u.); Disp. cierre vascular, polimero-colágeno, 8f (204 u.); Coil de liberación controlada 0.035-0.018 (72 u.); Dispositivo ramificado iliaco (8 u.); Set de rama iliaca (10 u.); Insuflador de presión vascular periférico (516 u.); y 2 más",
+     "apertura": "2027-01-22",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Vascular closure devices, coils, iliac branches and TCAR supplies"
+      }
+     },
+     "monto": "CLP 535.000.000"
+    }
+   ],
+   "claves": [
+    "mp:1549-123-LR26"
+   ],
+   "renglones_total": 8,
+   "trad": {
+    "en": {
+     "titulo": "Cardiovascular: Hospital San José (Santiago) tenders vascular closure devices, coils, iliac branches and TCAR supplies",
+     "resumen": "Mercado Público tender 1549-123-LR26, published on December 18, 2026. Scope: vascular closure devices, coils, iliac branches and TCAR supplies. Estimated amount: CLP 535.000.000. Bids close on January 22, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1549-123-LR26 and bid before January 22, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1057539-195-lp26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-22",
+   "ambito": "Región de Los Lagos",
+   "organismo": "Hospital de Puerto Montt",
+   "titulo": "Cardiovascular: Hospital de Puerto Montt licita 36 stents carotídeos en consignación",
+   "resumen": "Licitación 1057539-195-LP26 de Mercado Público, publicada el 22 de diciembre de 2026. Objeto: 36 stents carotídeos en consignación. La convocatoria no informa monto. Cierre de ofertas: 11 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1057539-195-LP26 y ofertar antes del 11 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1057539-195-LP26/conv-sumin-stent-carotideo-consignacion-hpm"
+   },
+   "licitaciones": [
+    {
+     "numero": "1057539-195-LP26",
+     "objeto": "36 stents carotídeos en consignación. Renglones: Stent carotideo 1 (24 u.); Stent carotideo 3 (12 u.)",
+     "apertura": "2027-01-11",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "36 carotid stents on consignment"
+      }
+     }
+    }
+   ],
+   "claves": [
+    "mp:1057539-195-LP26"
+   ],
+   "renglones_total": 2,
+   "trad": {
+    "en": {
+     "titulo": "Cardiovascular: Hospital de Puerto Montt tenders 36 carotid stents on consignment",
+     "resumen": "Mercado Público tender 1057539-195-LP26, published on December 22, 2026. Scope: 36 carotid stents on consignment. The notice does not state an amount. Bids close on January 11, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1057539-195-LP26 and bid before January 11, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1057539-189-lp26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-18",
+   "ambito": "Región de Los Lagos",
+   "organismo": "Hospital de Puerto Montt",
+   "titulo": "Cardiovascular: Hospital de Puerto Montt licita 96 stents retriever para trombectomía (convenio 2)",
+   "resumen": "Licitación 1057539-189-LP26 de Mercado Público, publicada el 18 de diciembre de 2026. Objeto: 96 stents retriever para trombectomía (convenio 2). La convocatoria no informa monto. Cierre de ofertas: 7 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1057539-189-LP26 y ofertar antes del 7 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1057539-189-LP26/conv-sumin-stent-retriever-2-consignacion-hpm"
+   },
+   "licitaciones": [
+    {
+     "numero": "1057539-189-LP26",
+     "objeto": "96 stents retriever para trombectomía (convenio 2). Renglones: Stent retriever 2 (96 u.)",
+     "apertura": "2027-01-07",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "96 stent retrievers for thrombectomy (agreement 2)"
+      }
+     }
+    }
+   ],
+   "claves": [
+    "mp:1057539-189-LP26"
+   ],
+   "renglones_total": 1,
+   "trad": {
+    "en": {
+     "titulo": "Cardiovascular: Hospital de Puerto Montt tenders 96 stent retrievers for thrombectomy (agreement 2)",
+     "resumen": "Mercado Público tender 1057539-189-LP26, published on December 18, 2026. Scope: 96 stent retrievers for thrombectomy (agreement 2). The notice does not state an amount. Bids close on January 7, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1057539-189-LP26 and bid before January 7, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1057539-192-lp26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-21",
+   "ambito": "Región de Los Lagos",
+   "organismo": "Hospital de Puerto Montt",
+   "titulo": "Cardiovascular: Hospital de Puerto Montt licita 96 stents retriever para trombectomía (convenio 3)",
+   "resumen": "Licitación 1057539-192-LP26 de Mercado Público, publicada el 21 de diciembre de 2026. Objeto: 96 stents retriever para trombectomía (convenio 3). La convocatoria no informa monto. Cierre de ofertas: 11 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1057539-192-LP26 y ofertar antes del 11 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1057539-192-LP26/conv-sumin-stent-retriever-3-consignacion-hpm"
+   },
+   "licitaciones": [
+    {
+     "numero": "1057539-192-LP26",
+     "objeto": "96 stents retriever para trombectomía (convenio 3). Renglones: Stent retriever 3 (96 u.)",
+     "apertura": "2027-01-11",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "96 stent retrievers for thrombectomy (agreement 3)"
+      }
+     }
+    }
+   ],
+   "claves": [
+    "mp:1057539-192-LP26"
+   ],
+   "renglones_total": 1,
+   "trad": {
+    "en": {
+     "titulo": "Cardiovascular: Hospital de Puerto Montt tenders 96 stent retrievers for thrombectomy (agreement 3)",
+     "resumen": "Mercado Público tender 1057539-192-LP26, published on December 21, 2026. Scope: 96 stent retrievers for thrombectomy (agreement 3). The notice does not state an amount. Bids close on January 11, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1057539-192-LP26 and bid before January 11, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1057539-194-lp26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-22",
+   "ambito": "Región de Los Lagos",
+   "organismo": "Hospital de Puerto Montt",
+   "titulo": "Cardiovascular: Hospital de Puerto Montt licita 96 stents retriever para trombectomía (convenio 1)",
+   "resumen": "Licitación 1057539-194-LP26 de Mercado Público, publicada el 22 de diciembre de 2026. Objeto: 96 stents retriever para trombectomía (convenio 1). La convocatoria no informa monto. Cierre de ofertas: 11 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1057539-194-LP26 y ofertar antes del 11 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1057539-194-LP26/conv-sumin-stent-retriever-1-consignacion-hpm"
+   },
+   "licitaciones": [
+    {
+     "numero": "1057539-194-LP26",
+     "objeto": "96 stents retriever para trombectomía (convenio 1). Renglones: Stent retriever 1 (96 u.)",
+     "apertura": "2027-01-11",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "96 stent retrievers for thrombectomy (agreement 1)"
+      }
+     }
+    }
+   ],
+   "claves": [
+    "mp:1057539-194-LP26"
+   ],
+   "renglones_total": 1,
+   "trad": {
+    "en": {
+     "titulo": "Cardiovascular: Hospital de Puerto Montt tenders 96 stent retrievers for thrombectomy (agreement 1)",
+     "resumen": "Mercado Público tender 1057539-194-LP26, published on December 22, 2026. Scope: 96 stent retrievers for thrombectomy (agreement 1). The notice does not state an amount. Bids close on January 11, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1057539-194-LP26 and bid before January 11, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1057539-196-lr26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-23",
+   "ambito": "Región de Los Lagos",
+   "organismo": "Hospital de Puerto Montt",
+   "titulo": "Cardiovascular: Hospital de Puerto Montt licita 720 coils embolizantes para neurointervención en hemodinamia",
+   "resumen": "Licitación 1057539-196-LR26 de Mercado Público, publicada el 23 de diciembre de 2026. Objeto: 720 coils embolizantes para neurointervención en hemodinamia. La convocatoria no informa monto. Cierre de ofertas: 22 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1057539-196-LR26 y ofertar antes del 22 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1057539-196-LR26/conv-sum-coils-neurointerv-consign-hemodinamia"
+   },
+   "licitaciones": [
+    {
+     "numero": "1057539-196-LR26",
+     "objeto": "720 coils embolizantes para neurointervención en hemodinamia. Renglones: Coil embolizante 1 (240 u.); Coil embolizante 2 (240 u.); Coil embolizante 4 (240 u.)",
+     "apertura": "2027-01-22",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "720 embolization coils for neurointervention in the cath lab"
+      }
+     }
+    }
+   ],
+   "claves": [
+    "mp:1057539-196-LR26"
+   ],
+   "renglones_total": 3,
+   "trad": {
+    "en": {
+     "titulo": "Cardiovascular: Hospital de Puerto Montt tenders 720 embolization coils for neurointervention in the cath lab",
+     "resumen": "Mercado Público tender 1057539-196-LR26, published on December 23, 2026. Scope: 720 embolization coils for neurointervention in the cath lab. The notice does not state an amount. Bids close on January 22, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1057539-196-LR26 and bid before January 22, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-948806-161-lp26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-11",
+   "ambito": "Región Metropolitana",
+   "organismo": "Hospital de Carabineros (DIPRECA)",
+   "titulo": "Cardiovascular: Hospital de Carabineros (DIPRECA) licita catéteres y balones neurovasculares en consignación",
+   "resumen": "Licitación 948806-161-LP26 de Mercado Público, publicada el 11 de diciembre de 2026. Objeto: catéteres y balones neurovasculares en consignación. Monto estimado: CLP 180.000.000. Cierre de ofertas: 31 de diciembre de 2026.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 948806-161-LP26 y ofertar antes del 31 de diciembre de 2026.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/948806-161-LP26/adquisicion-de-cateteres-y-balones-neurovasculares-en-modalidad-de-consignacion"
+   },
+   "licitaciones": [
+    {
+     "numero": "948806-161-LP26",
+     "objeto": "Catéteres y balones neurovasculares en consignación. Renglones: Balón extracomplaciente doble lumen tipo eclipse 2l para uso intracraneal (5 u.); Balón hipercomplaciente tipo seclipse para oclución transitoria y angioplastía + guia (3 u.); Balón supercomplaciente tipo s copernic + guia compatible, diferentes medidas y largos, (3 u.); Cateter acceso distal para uso neurovascular tipo sofia 5f, mallado con refuerzo de coil, (3 u.); Cateter aspiracion para uso neurovascular tipo sofia plus 6fr, mallado con refuerzo de coil, (5 u.); Cateter balón complaciente (tipo scepter c) y autocomplaciente (tipo specter xc) para uso (3 u.); y 12 más",
+     "apertura": "2026-12-31",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Neurovascular catheters and balloons on consignment"
+      }
+     },
+     "monto": "CLP 180.000.000"
+    }
+   ],
+   "claves": [
+    "mp:948806-161-LP26"
+   ],
+   "renglones_total": 18,
+   "trad": {
+    "en": {
+     "titulo": "Cardiovascular: Hospital de Carabineros (DIPRECA) tenders neurovascular catheters and balloons on consignment",
+     "resumen": "Mercado Público tender 948806-161-LP26, published on December 11, 2026. Scope: neurovascular catheters and balloons on consignment. Estimated amount: CLP 180.000.000. Bids close on December 31, 2026.",
+     "accion": "Review the terms and annexes on Mercado Público under code 948806-161-LP26 and bid before December 31, 2026."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-539119-111-le26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-24",
+   "ambito": "Región Metropolitana",
+   "organismo": "Carabineros de Chile",
+   "titulo": "Cardiovascular: Carabineros de Chile licita desfibriladores externos automáticos (DEA) portátiles",
+   "resumen": "Licitación 539119-111-LE26 de Mercado Público, publicada el 24 de diciembre de 2026. Objeto: desfibriladores externos automáticos (DEA) portátiles. Monto estimado: CLP 38.234.700. Cierre de ofertas: 6 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 539119-111-LE26 y ofertar antes del 6 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/539119-111-LE26/adquisicion-dedesfibriladoresexternos-automaticos-dea-portatiles-modo-adulto-y-pediatrico-integrado-para-diferentes-comisiones-administrativas-de-la-direccion-de-bienestar-de-carabineros"
+   },
+   "licitaciones": [
+    {
+     "numero": "539119-111-LE26",
+     "objeto": "Desfibriladores externos automáticos (DEA) portátiles",
+     "apertura": "2027-01-06",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Portable automated external defibrillators (AED)"
+      }
+     },
+     "monto": "CLP 38.234.700"
+    }
+   ],
+   "claves": [
+    "mp:539119-111-LE26"
+   ],
+   "renglones_total": 1,
+   "trad": {
+    "en": {
+     "titulo": "Cardiovascular: Carabineros de Chile tenders portable automated external defibrillators (AED)",
+     "resumen": "Mercado Público tender 539119-111-LE26, published on December 24, 2026. Scope: portable automated external defibrillators (AED). Estimated amount: CLP 38.234.700. Bids close on January 6, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 539119-111-LE26 and bid before January 6, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-407-182-i226",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-18",
+   "ambito": "Región del Biobío",
+   "organismo": "Hospital Guillermo Grant Benavente (Concepción)",
+   "titulo": "Cardiovascular: Hospital Guillermo Grant Benavente (Concepción) licita el mantenimiento con repuestos del angiógrafo y el polígrafo de hemodinamia",
+   "resumen": "Licitación 407-182-I226 de Mercado Público, publicada el 18 de diciembre de 2026. Objeto: el mantenimiento con repuestos del angiógrafo y el polígrafo de hemodinamia. La convocatoria no informa monto. Cierre de ofertas: 18 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 407-182-I226 y ofertar antes del 18 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/407-182-I226/servicio-de-mantenimiento-preventivo-y-reparativo-full-repuestos-para-angiografo-y-poligrafo-de-hemodinamia"
+   },
+   "licitaciones": [
+    {
+     "numero": "407-182-I226",
+     "objeto": "El mantenimiento con repuestos del angiógrafo y el polígrafo de hemodinamia. Renglones: Servicio de mantenimiento preventivo y reparativo full repuestos angiografo eett y anexos (12 u.); Servicio de mantenimiento preventivo equipo periferico poligrafo de angiografo según eett y (3 u.)",
+     "apertura": "2027-01-18",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Maintenance with spare parts for the cath lab angiography system and polygraph"
+      }
+     }
+    }
+   ],
+   "claves": [
+    "mp:407-182-I226"
+   ],
+   "renglones_total": 2,
+   "trad": {
+    "en": {
+     "titulo": "Cardiovascular: Hospital Guillermo Grant Benavente (Concepción) tenders maintenance with spare parts for the cath lab angiography system and polygraph",
+     "resumen": "Mercado Público tender 407-182-I226, published on December 18, 2026. Scope: maintenance with spare parts for the cath lab angiography system and polygraph. The notice does not state an amount. Bids close on January 18, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 407-182-I226 and bid before January 18, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1057472-132-lr26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-24",
+   "ambito": "Región Metropolitana",
+   "organismo": "Hospital El Carmen (Maipú)",
+   "titulo": "Cardiovascular: Hospital El Carmen (Maipú) licita el arriendo de equipos de rayos X para prestaciones hemodinámicas",
+   "resumen": "Licitación 1057472-132-LR26 de Mercado Público, publicada el 24 de diciembre de 2026. Objeto: el arriendo de equipos de rayos X para prestaciones hemodinámicas. La convocatoria no informa monto. Cierre de ofertas: 26 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1057472-132-LR26 y ofertar antes del 26 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1057472-132-LR26/arriendo-equipos-rx-prestaciones-hemodinamicas"
+   },
+   "licitaciones": [
+    {
+     "numero": "1057472-132-LR26",
+     "objeto": "El arriendo de equipos de rayos X para prestaciones hemodinámicas",
+     "apertura": "2027-01-26",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Rental of X-ray equipment for cath lab procedures"
+      }
+     }
+    }
+   ],
+   "claves": [
+    "mp:1057472-132-LR26"
+   ],
+   "renglones_total": 1,
+   "trad": {
+    "en": {
+     "titulo": "Cardiovascular: Hospital El Carmen (Maipú) tenders rental of X-ray equipment for cath lab procedures",
+     "resumen": "Mercado Público tender 1057472-132-LR26, published on December 24, 2026. Scope: rental of X-ray equipment for cath lab procedures. The notice does not state an amount. Bids close on January 26, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1057472-132-LR26 and bid before January 26, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-3178-33-lp26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "imagenes",
+   "etapa": "nueva",
+   "fecha": "2026-12-15",
+   "ambito": "Región del Biobío",
+   "organismo": "Hospital Naval Almirante Adriazola (Talcahuano)",
+   "titulo": "Diagnóstico por imágenes: Hospital Naval Almirante Adriazola (Talcahuano) licita medios de contraste (iodixanol)",
+   "resumen": "Licitación 3178-33-LP26 de Mercado Público, publicada el 15 de diciembre de 2026. Objeto: medios de contraste (iodixanol). La convocatoria no informa monto. Cierre de ofertas: 29 de diciembre de 2026.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 3178-33-LP26 y ofertar antes del 29 de diciembre de 2026.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/3178-33-LP26/suministro-de-medios-de-contraste"
+   },
+   "licitaciones": [
+    {
+     "numero": "3178-33-LP26",
+     "objeto": "Medios de contraste (iodixanol)",
+     "apertura": "2026-12-29",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "Contrast media (iodixanol)"
+      }
+     }
+    }
+   ],
+   "claves": [
+    "mp:3178-33-LP26"
+   ],
+   "renglones_total": 1,
+   "trad": {
+    "en": {
+     "titulo": "Diagnostic imaging: Hospital Naval Almirante Adriazola (Talcahuano) tenders contrast media (iodixanol)",
+     "resumen": "Mercado Público tender 3178-33-LP26, published on December 15, 2026. Scope: contrast media (iodixanol). The notice does not state an amount. Bids close on December 29, 2026.",
+     "accion": "Review the terms and annexes on Mercado Público under code 3178-33-LP26 and bid before December 29, 2026."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1058102-13-lp26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "imagenes",
+   "etapa": "nueva",
+   "fecha": "2026-12-09",
+   "ambito": "Región de Ñuble",
+   "organismo": "Hospital Clínico Herminda Martín (Chillán)",
+   "titulo": "Diagnóstico por imágenes: Hospital Clínico Herminda Martín (Chillán) licita medios de contraste yodados y de gadolinio",
+   "resumen": "Licitación 1058102-13-LP26 de Mercado Público, publicada el 9 de diciembre de 2026. Objeto: medios de contraste yodados y de gadolinio. La convocatoria no informa monto. Cierre de ofertas: 29 de diciembre de 2026.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1058102-13-LP26 y ofertar antes del 29 de diciembre de 2026.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1058102-13-LP26/convenio-de-suministro-medios-de-contraste-basado-en-gadolinio-y-yodado-fpa"
+   },
+   "licitaciones": [
+    {
+     "numero": "1058102-13-LP26",
+     "objeto": "Medios de contraste yodados y de gadolinio",
+     "apertura": "2026-12-29",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "Iodinated and gadolinium contrast media"
+      }
+     }
+    }
+   ],
+   "claves": [
+    "mp:1058102-13-LP26"
+   ],
+   "renglones_total": 1,
+   "trad": {
+    "en": {
+     "titulo": "Diagnostic imaging: Hospital Clínico Herminda Martín (Chillán) tenders iodinated and gadolinium contrast media",
+     "resumen": "Mercado Público tender 1058102-13-LP26, published on December 9, 2026. Scope: iodinated and gadolinium contrast media. The notice does not state an amount. Bids close on December 29, 2026.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1058102-13-LP26 and bid before December 29, 2026."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1079650-104-le26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "imagenes",
+   "etapa": "nueva",
+   "fecha": "2026-12-22",
+   "ambito": "Región del Biobío",
+   "organismo": "Servicio de Salud Concepción (Hospital Grant Benavente)",
+   "titulo": "Diagnóstico por imágenes: Servicio de Salud Concepción (Hospital Grant Benavente) licita un ecógrafo vascular y de proctología",
+   "resumen": "Licitación 1079650-104-LE26 de Mercado Público, publicada el 22 de diciembre de 2026. Objeto: un ecógrafo vascular y de proctología. La convocatoria no informa monto. Cierre de ofertas: 4 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1079650-104-LE26 y ofertar antes del 4 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1079650-104-LE26/adquisicion-ecografo-vascular-proctologia-hggb"
+   },
+   "licitaciones": [
+    {
+     "numero": "1079650-104-LE26",
+     "objeto": "Un ecógrafo vascular y de proctología",
+     "apertura": "2027-01-04",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "A vascular and proctology ultrasound machine"
+      }
+     }
+    }
+   ],
+   "claves": [
+    "mp:1079650-104-LE26"
+   ],
+   "renglones_total": 1,
+   "trad": {
+    "en": {
+     "titulo": "Diagnostic imaging: Servicio de Salud Concepción (Hospital Grant Benavente) tenders a vascular and proctology ultrasound machine",
+     "resumen": "Mercado Público tender 1079650-104-LE26, published on December 22, 2026. Scope: a vascular and proctology ultrasound machine. The notice does not state an amount. Bids close on January 4, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1079650-104-LE26 and bid before January 4, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-2448-164-lp26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "imagenes",
+   "etapa": "nueva",
+   "fecha": "2026-12-16",
+   "ambito": "Región de Coquimbo",
+   "organismo": "Municipalidad de Coquimbo",
+   "titulo": "Diagnóstico por imágenes: Municipalidad de Coquimbo licita un equipo de rayos X osteopulmonar de piso",
+   "resumen": "Licitación 2448-164-LP26 de Mercado Público, publicada el 16 de diciembre de 2026. Objeto: un equipo de rayos X osteopulmonar de piso. Monto estimado: CLP 230.000.000. Cierre de ofertas: 5 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 2448-164-LP26 y ofertar antes del 5 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/2448-164-LP26/equipo-rayos-osteopulmonar-de-piso"
+   },
+   "licitaciones": [
+    {
+     "numero": "2448-164-LP26",
+     "objeto": "Un equipo de rayos X osteopulmonar de piso",
+     "apertura": "2027-01-05",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "A floor-mounted osteopulmonary X-ray system"
+      }
+     },
+     "monto": "CLP 230.000.000"
+    }
+   ],
+   "claves": [
+    "mp:2448-164-LP26"
+   ],
+   "renglones_total": 1,
+   "trad": {
+    "en": {
+     "titulo": "Diagnostic imaging: Municipalidad de Coquimbo tenders a floor-mounted osteopulmonary X-ray system",
+     "resumen": "Mercado Público tender 2448-164-LP26, published on December 16, 2026. Scope: a floor-mounted osteopulmonary X-ray system. Estimated amount: CLP 230.000.000. Bids close on January 5, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 2448-164-LP26 and bid before January 5, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1782-19-lr26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "imagenes",
+   "etapa": "nueva",
+   "fecha": "2026-12-15",
+   "ambito": "Región de Antofagasta",
+   "organismo": "Gobierno Regional de Antofagasta",
+   "titulo": "Diagnóstico por imágenes: Gobierno Regional de Antofagasta licita dos equipos de rayos X portátiles para los hospitales de Taltal y Mejillones",
+   "resumen": "Licitación 1782-19-LR26 de Mercado Público, publicada el 15 de diciembre de 2026. Objeto: dos equipos de rayos X portátiles para los hospitales de Taltal y Mejillones. Monto estimado: CLP 465.634.148. Cierre de ofertas: 15 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1782-19-LR26 y ofertar antes del 15 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1782-19-LR26/equipos-imagenologicos-hospital-taltal-mejillones"
+   },
+   "licitaciones": [
+    {
+     "numero": "1782-19-LR26",
+     "objeto": "Dos equipos de rayos X portátiles para los hospitales de Taltal y Mejillones",
+     "apertura": "2027-01-15",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "Two portable X-ray systems for the Taltal and Mejillones hospitals"
+      }
+     },
+     "monto": "CLP 465.634.148"
+    }
+   ],
+   "claves": [
+    "mp:1782-19-LR26"
+   ],
+   "renglones_total": 1,
+   "trad": {
+    "en": {
+     "titulo": "Diagnostic imaging: Gobierno Regional de Antofagasta tenders two portable X-ray systems for the Taltal and Mejillones hospitals",
+     "resumen": "Mercado Público tender 1782-19-LR26, published on December 15, 2026. Scope: two portable X-ray systems for the Taltal and Mejillones hospitals. Estimated amount: CLP 465.634.148. Bids close on January 15, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1782-19-LR26 and bid before January 15, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1782-30-lr26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "imagenes",
+   "etapa": "nueva",
+   "fecha": "2026-12-18",
+   "ambito": "Región de Antofagasta",
+   "organismo": "Gobierno Regional de Antofagasta",
+   "titulo": "Diagnóstico por imágenes: Gobierno Regional de Antofagasta licita ecógrafos para pabellón, Unidad Mujer y Ginecología del hospital de Calama (HCCC)",
+   "resumen": "Licitación 1782-30-LR26 de Mercado Público, publicada el 18 de diciembre de 2026. Objeto: ecógrafos para pabellón, Unidad Mujer y Ginecología del hospital de Calama (HCCC). Monto estimado: CLP 597.477.953. Cierre de ofertas: 19 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1782-30-LR26 y ofertar antes del 19 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1782-30-LR26/reposicion-ecografos-area-de-atencion-cerrada-hccc"
+   },
+   "licitaciones": [
+    {
+     "numero": "1782-30-LR26",
+     "objeto": "Ecógrafos para pabellón, Unidad Mujer y Ginecología del hospital de Calama (HCCC). Renglones: 02 Ecógrafos Fijo - U. Pabellón (2 u.); 01 Ecógrafo Fijo - Unidad Mujer 02 Ecógrafos Fijo - Unidad Ginecología (3 u.)",
+     "apertura": "2027-01-19",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "Ultrasound machines for the operating rooms, women’s unit and gynecology of the Calama hospital (HCCC)"
+      }
+     },
+     "monto": "CLP 597.477.953"
+    }
+   ],
+   "claves": [
+    "mp:1782-30-LR26"
+   ],
+   "renglones_total": 2,
+   "trad": {
+    "en": {
+     "titulo": "Diagnostic imaging: Gobierno Regional de Antofagasta tenders ultrasound machines for the operating rooms, women’s unit and gynecology of the Calama hospital (HCCC)",
+     "resumen": "Mercado Público tender 1782-30-LR26, published on December 18, 2026. Scope: ultrasound machines for the operating rooms, women’s unit and gynecology of the Calama hospital (HCCC). Estimated amount: CLP 597.477.953. Bids close on January 19, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1782-30-LR26 and bid before January 19, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1782-31-lr26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "imagenes",
+   "etapa": "nueva",
+   "fecha": "2026-12-21",
+   "ambito": "Región de Antofagasta",
+   "organismo": "Gobierno Regional de Antofagasta",
+   "titulo": "Diagnóstico por imágenes: Gobierno Regional de Antofagasta licita cinco ecógrafos para imagenología y urgencia del hospital de Calama (HCCC)",
+   "resumen": "Licitación 1782-31-LR26 de Mercado Público, publicada el 21 de diciembre de 2026. Objeto: cinco ecógrafos para imagenología y urgencia del hospital de Calama (HCCC). Monto estimado: CLP 485.443.618. Cierre de ofertas: 21 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1782-31-LR26 y ofertar antes del 21 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1782-31-LR26/reposicion-ecografos-unidades-de-apoyo-hccc"
+   },
+   "licitaciones": [
+    {
+     "numero": "1782-31-LR26",
+     "objeto": "Cinco ecógrafos para imagenología y urgencia del hospital de Calama (HCCC). Renglones: 01 Ecógrafo Fijo – Unidad Imagenología Tipo A. 01 Ecógrafo Fijo – Unidad Imagenología Tipo B (2 u.); 02 Ecógrafo portátil – Unidad Emergencia (2 u.); 01 Ecógrafo fijo – Unidad Emergencia Ginecología",
+     "apertura": "2027-01-21",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "Five ultrasound machines for imaging and emergency at the Calama hospital (HCCC)"
+      }
+     },
+     "monto": "CLP 485.443.618"
+    }
+   ],
+   "claves": [
+    "mp:1782-31-LR26"
+   ],
+   "renglones_total": 3,
+   "trad": {
+    "en": {
+     "titulo": "Diagnostic imaging: Gobierno Regional de Antofagasta tenders five ultrasound machines for imaging and emergency at the Calama hospital (HCCC)",
+     "resumen": "Mercado Público tender 1782-31-LR26, published on December 21, 2026. Scope: five ultrasound machines for imaging and emergency at the Calama hospital (HCCC). Estimated amount: CLP 485.443.618. Bids close on January 21, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1782-31-LR26 and bid before January 21, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1180922-32-lr26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "imagenes",
+   "etapa": "nueva",
+   "fecha": "2026-12-18",
+   "ambito": "Región de Los Ríos",
+   "organismo": "Servicio de Salud Los Ríos",
+   "titulo": "Diagnóstico por imágenes: Servicio de Salud Los Ríos licita dos equipos de rayos X osteopulmonares para el Hospital de La Unión y el SAR Barrios Bajos",
+   "resumen": "Licitación 1180922-32-LR26 de Mercado Público, publicada el 18 de diciembre de 2026. Objeto: dos equipos de rayos X osteopulmonares para el Hospital de La Unión y el SAR Barrios Bajos. Monto estimado: CLP 465.102.952. Cierre de ofertas: 22 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1180922-32-LR26 y ofertar antes del 22 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1180922-32-LR26/reposicion-equipos-de-rayos-x-osteopulmonar-para-hospital-de-la-union-y-sar-barrios-bajos"
+   },
+   "licitaciones": [
+    {
+     "numero": "1180922-32-LR26",
+     "objeto": "Dos equipos de rayos X osteopulmonares para el Hospital de La Unión y el SAR Barrios Bajos. Renglones: Equipo de Rayos X Osteopulmonar tipo piso – Hospital de La Unión; Equipo de Rayos X Osteopulmonar tipo piso – SAR Barrios Bajos",
+     "apertura": "2027-01-22",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "Two osteopulmonary X-ray systems for La Unión Hospital and SAR Barrios Bajos"
+      }
+     },
+     "monto": "CLP 465.102.952"
+    }
+   ],
+   "claves": [
+    "mp:1180922-32-LR26"
+   ],
+   "renglones_total": 2,
+   "trad": {
+    "en": {
+     "titulo": "Diagnostic imaging: Servicio de Salud Los Ríos tenders two osteopulmonary X-ray systems for La Unión Hospital and SAR Barrios Bajos",
+     "resumen": "Mercado Público tender 1180922-32-LR26, published on December 18, 2026. Scope: two osteopulmonary X-ray systems for La Unión Hospital and SAR Barrios Bajos. Estimated amount: CLP 465.102.952. Bids close on January 22, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1180922-32-LR26 and bid before January 22, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1380-256-lr26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "imagenes",
+   "etapa": "nueva",
+   "fecha": "2026-12-23",
+   "ambito": "Región de La Araucanía",
+   "organismo": "Hospital Dr. Hernán Henríquez Aravena (Temuco)",
+   "titulo": "Diagnóstico por imágenes: Hospital Dr. Hernán Henríquez Aravena (Temuco) licita el arriendo de ecógrafos para el pabellón de cirugía cardíaca",
+   "resumen": "Licitación 1380-256-LR26 de Mercado Público, publicada el 23 de diciembre de 2026. Objeto: el arriendo de ecógrafos para el pabellón de cirugía cardíaca. Monto estimado: CLP 495.000.000. Cierre de ofertas: 25 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1380-256-LR26 y ofertar antes del 25 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1380-256-LR26/ppta-392-26-contratacion-servicio-de-arriendo-de-equipos-ecografos-para-el-hospital"
+   },
+   "licitaciones": [
+    {
+     "numero": "1380-256-LR26",
+     "objeto": "El arriendo de ecógrafos para el pabellón de cirugía cardíaca. Renglones: Ecogafo tipo 1; Ecografo tipo 2",
+     "apertura": "2027-01-25",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "Rental of ultrasound machines for the cardiac surgery operating room"
+      }
+     },
+     "monto": "CLP 495.000.000"
+    }
+   ],
+   "claves": [
+    "mp:1380-256-LR26"
+   ],
+   "renglones_total": 2,
+   "trad": {
+    "en": {
+     "titulo": "Diagnostic imaging: Hospital Dr. Hernán Henríquez Aravena (Temuco) tenders rental of ultrasound machines for the cardiac surgery operating room",
+     "resumen": "Mercado Público tender 1380-256-LR26, published on December 23, 2026. Scope: rental of ultrasound machines for the cardiac surgery operating room. Estimated amount: CLP 495.000.000. Bids close on January 25, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1380-256-LR26 and bid before January 25, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1663-162-lr26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "imagenes",
+   "etapa": "nueva",
+   "fecha": "2026-12-03",
+   "ambito": "Región de Los Lagos",
+   "organismo": "Servicio de Salud Chiloé",
+   "titulo": "Diagnóstico por imágenes: Servicio de Salud Chiloé licita ecografías y tomografías computarizadas",
+   "resumen": "Licitación 1663-162-LR26 de Mercado Público, publicada el 3 de diciembre de 2026. Objeto: ecografías y tomografías computarizadas. La convocatoria no informa monto. Cierre de ofertas: 4 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1663-162-LR26 y ofertar antes del 4 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1663-162-LR26/convenio-ecografias-t-tc"
+   },
+   "licitaciones": [
+    {
+     "numero": "1663-162-LR26",
+     "objeto": "Ecografías y tomografías computarizadas",
+     "apertura": "2027-01-04",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "Ultrasound and CT exams"
+      }
+     }
+    }
+   ],
+   "claves": [
+    "mp:1663-162-LR26"
+   ],
+   "renglones_total": 1,
+   "trad": {
+    "en": {
+     "titulo": "Diagnostic imaging: Servicio de Salud Chiloé tenders ultrasound and CT exams",
+     "resumen": "Mercado Público tender 1663-162-LR26, published on December 3, 2026. Scope: ultrasound and CT exams. The notice does not state an amount. Bids close on January 4, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1663-162-LR26 and bid before January 4, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1667-39-lr26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "imagenes",
+   "etapa": "nueva",
+   "fecha": "2026-12-24",
+   "ambito": "Región del Biobío",
+   "organismo": "Hospital Guillermo Grant Benavente (Concepción)",
+   "titulo": "Diagnóstico por imágenes: Hospital Guillermo Grant Benavente (Concepción) licita 12.000 tomografías computarizadas con informe fuera de horario",
+   "resumen": "Licitación 1667-39-LR26 de Mercado Público, publicada el 24 de diciembre de 2026. Objeto: 12.000 tomografías computarizadas con informe fuera de horario. La convocatoria no informa monto. Cierre de ofertas: 25 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1667-39-LR26 y ofertar antes del 25 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1667-39-LR26/servicio-de-realizacion-de-tomografias-axial-computarizada-tac-y-su-respectivo-informe-fuera-del-horario-institucional-o-funcionario"
+   },
+   "licitaciones": [
+    {
+     "numero": "1667-39-LR26",
+     "objeto": "12.000 tomografías computarizadas con informe fuera de horario",
+     "apertura": "2027-01-25",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "12,000 out-of-hours CT scans with report"
+      }
+     }
+    }
+   ],
+   "claves": [
+    "mp:1667-39-LR26"
+   ],
+   "renglones_total": 1,
+   "trad": {
+    "en": {
+     "titulo": "Diagnostic imaging: Hospital Guillermo Grant Benavente (Concepción) tenders 12,000 out-of-hours CT scans with report",
+     "resumen": "Mercado Público tender 1667-39-LR26, published on December 24, 2026. Scope: 12,000 out-of-hours CT scans with report. The notice does not state an amount. Bids close on January 25, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1667-39-LR26 and bid before January 25, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1057510-78-lr26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "imagenes",
+   "etapa": "nueva",
+   "fecha": "2026-12-02",
+   "ambito": "Región de Ñuble",
+   "organismo": "Hospital de San Carlos",
+   "titulo": "Diagnóstico por imágenes: Hospital de San Carlos licita informes de imágenes por telemedicina",
+   "resumen": "Licitación 1057510-78-LR26 de Mercado Público, publicada el 2 de diciembre de 2026. Objeto: informes de imágenes por telemedicina. La convocatoria no informa monto. Cierre de ofertas: 4 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1057510-78-LR26 y ofertar antes del 4 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1057510-78-LR26/licitacion-publica-convenio-informes-imagenologicos-para-el-hospital-de-san-carlos-dr-benicio-arzola-medina-"
+   },
+   "licitaciones": [
+    {
+     "numero": "1057510-78-LR26",
+     "objeto": "Informes de imágenes por telemedicina",
+     "apertura": "2027-01-04",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "Remote imaging reports"
+      }
+     }
+    }
+   ],
+   "claves": [
+    "mp:1057510-78-LR26"
+   ],
+   "renglones_total": 1,
+   "trad": {
+    "en": {
+     "titulo": "Diagnostic imaging: Hospital de San Carlos tenders remote imaging reports",
+     "resumen": "Mercado Público tender 1057510-78-LR26, published on December 2, 2026. Scope: remote imaging reports. The notice does not state an amount. Bids close on January 4, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1057510-78-LR26 and bid before January 4, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1979-257-lp26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "imagenes",
+   "etapa": "nueva",
+   "fecha": "2026-12-22",
+   "ambito": "Región de La Araucanía",
+   "organismo": "Hospital de Nueva Imperial",
+   "titulo": "Diagnóstico por imágenes: Hospital de Nueva Imperial licita informes de mamografías por 18 meses",
+   "resumen": "Licitación 1979-257-LP26 de Mercado Público, publicada el 22 de diciembre de 2026. Objeto: informes de mamografías por 18 meses. La convocatoria no informa monto. Cierre de ofertas: 18 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1979-257-LP26 y ofertar antes del 18 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1979-257-LP26/25026-informes-mamografias-para-pacientes-nodo-costero-h-nva-imperial"
+   },
+   "licitaciones": [
+    {
+     "numero": "1979-257-LP26",
+     "objeto": "Informes de mamografías por 18 meses",
+     "apertura": "2027-01-18",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "Mammography reports for 18 months"
+      }
+     }
+    }
+   ],
+   "claves": [
+    "mp:1979-257-LP26"
+   ],
+   "renglones_total": 1,
+   "trad": {
+    "en": {
+     "titulo": "Diagnostic imaging: Hospital de Nueva Imperial tenders mammography reports for 18 months",
+     "resumen": "Mercado Público tender 1979-257-LP26, published on December 22, 2026. Scope: mammography reports for 18 months. The notice does not state an amount. Bids close on January 18, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1979-257-LP26 and bid before January 18, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-5053-129-lp26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "imagenes",
+   "etapa": "nueva",
+   "fecha": "2026-12-15",
+   "ambito": "Región del Maule",
+   "organismo": "Hospital Regional de Talca",
+   "titulo": "Diagnóstico por imágenes: Hospital Regional de Talca licita el mantenimiento del tomógrafo",
+   "resumen": "Licitación 5053-129-LP26 de Mercado Público, publicada el 15 de diciembre de 2026. Objeto: el mantenimiento del tomógrafo. Monto estimado: CLP 315.700.000. Cierre de ofertas: 4 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 5053-129-LP26 y ofertar antes del 4 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/5053-129-LP26/servicio-mantencion-preventiva-tomografo-computarizado"
+   },
+   "licitaciones": [
+    {
+     "numero": "5053-129-LP26",
+     "objeto": "El mantenimiento del tomógrafo",
+     "apertura": "2027-01-04",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "CT scanner maintenance"
+      }
+     },
+     "monto": "CLP 315.700.000"
+    }
+   ],
+   "claves": [
+    "mp:5053-129-LP26"
+   ],
+   "renglones_total": 1,
+   "trad": {
+    "en": {
+     "titulo": "Diagnostic imaging: Hospital Regional de Talca tenders CT scanner maintenance",
+     "resumen": "Mercado Público tender 5053-129-LP26, published on December 15, 2026. Scope: CT scanner maintenance. Estimated amount: CLP 315.700.000. Bids close on January 4, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 5053-129-LP26 and bid before January 4, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1057489-390-lp26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "imagenes",
+   "etapa": "nueva",
+   "fecha": "2026-12-14",
+   "ambito": "Región Metropolitana",
+   "organismo": "Hospital del Salvador (Santiago)",
+   "titulo": "Diagnóstico por imágenes: Hospital del Salvador (Santiago) licita el mantenimiento del tomógrafo Toshiba Aquilion Prime",
+   "resumen": "Licitación 1057489-390-LP26 de Mercado Público, publicada el 14 de diciembre de 2026. Objeto: el mantenimiento del tomógrafo Toshiba Aquilion Prime. Monto estimado: CLP 115.000.000. Cierre de ofertas: 4 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1057489-390-LP26 y ofertar antes del 4 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1057489-390-LP26/servicio-de-mantenimiento-para-tomografo-axial-computarizado-tac-marca-toshiba-modelo-aquilion-prime-perteneciente-al-servicio-de-imagenologia-del-hospital-del-salvador"
+   },
+   "licitaciones": [
+    {
+     "numero": "1057489-390-LP26",
+     "objeto": "El mantenimiento del tomógrafo Toshiba Aquilion Prime",
+     "apertura": "2027-01-04",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "Maintenance of the Toshiba Aquilion Prime CT scanner"
+      }
+     },
+     "monto": "CLP 115.000.000"
+    }
+   ],
+   "claves": [
+    "mp:1057489-390-LP26"
+   ],
+   "renglones_total": 1,
+   "trad": {
+    "en": {
+     "titulo": "Diagnostic imaging: Hospital del Salvador (Santiago) tenders maintenance of the Toshiba Aquilion Prime CT scanner",
+     "resumen": "Mercado Público tender 1057489-390-LP26, published on December 14, 2026. Scope: maintenance of the Toshiba Aquilion Prime CT scanner. Estimated amount: CLP 115.000.000. Bids close on January 4, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1057489-390-LP26 and bid before January 4, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-407-180-lp26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "imagenes",
+   "etapa": "nueva",
+   "fecha": "2026-12-17",
+   "ambito": "Región del Biobío",
+   "organismo": "Hospital Guillermo Grant Benavente (Concepción)",
+   "titulo": "Diagnóstico por imágenes: Hospital Guillermo Grant Benavente (Concepción) licita el mantenimiento con repuestos del mamógrafo",
+   "resumen": "Licitación 407-180-LP26 de Mercado Público, publicada el 17 de diciembre de 2026. Objeto: el mantenimiento con repuestos del mamógrafo. La convocatoria no informa monto. Cierre de ofertas: 6 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 407-180-LP26 y ofertar antes del 6 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/407-180-LP26/servicio-de-mantenimiento-preventivo-y-reparativo-full-repuestos-para-mamografo-de-imagenologia"
+   },
+   "licitaciones": [
+    {
+     "numero": "407-180-LP26",
+     "objeto": "El mantenimiento con repuestos del mamógrafo",
+     "apertura": "2027-01-06",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "Mammography system maintenance with spare parts"
+      }
+     }
+    }
+   ],
+   "claves": [
+    "mp:407-180-LP26"
+   ],
+   "renglones_total": 1,
+   "trad": {
+    "en": {
+     "titulo": "Diagnostic imaging: Hospital Guillermo Grant Benavente (Concepción) tenders mammography system maintenance with spare parts",
+     "resumen": "Mercado Público tender 407-180-LP26, published on December 17, 2026. Scope: mammography system maintenance with spare parts. The notice does not state an amount. Bids close on January 6, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 407-180-LP26 and bid before January 6, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1210489-21-lp26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "imagenes",
+   "etapa": "nueva",
+   "fecha": "2026-12-22",
+   "ambito": "Región del Maule",
+   "organismo": "Hospital de Parral",
+   "titulo": "Diagnóstico por imágenes: Hospital de Parral licita el mantenimiento de equipos de rayos X Shimadzu por 24 meses",
+   "resumen": "Licitación 1210489-21-LP26 de Mercado Público, publicada el 22 de diciembre de 2026. Objeto: el mantenimiento de equipos de rayos X Shimadzu por 24 meses. Monto estimado: CLP 86.000.000. Cierre de ofertas: 12 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1210489-21-LP26 y ofertar antes del 12 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1210489-21-LP26/mantenimiento-preventivo-equipos-marca-shimadzu"
+   },
+   "licitaciones": [
+    {
+     "numero": "1210489-21-LP26",
+     "objeto": "El mantenimiento de equipos de rayos X Shimadzu por 24 meses",
+     "apertura": "2027-01-12",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "Maintenance of Shimadzu X-ray systems for 24 months"
+      }
+     },
+     "monto": "CLP 86.000.000"
+    }
+   ],
+   "claves": [
+    "mp:1210489-21-LP26"
+   ],
+   "renglones_total": 1,
+   "trad": {
+    "en": {
+     "titulo": "Diagnostic imaging: Hospital de Parral tenders maintenance of Shimadzu X-ray systems for 24 months",
+     "resumen": "Mercado Público tender 1210489-21-LP26, published on December 22, 2026. Scope: maintenance of Shimadzu X-ray systems for 24 months. Estimated amount: CLP 86.000.000. Bids close on January 12, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1210489-21-LP26 and bid before January 12, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-2080-342-lp26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cirugia",
+   "etapa": "nueva",
+   "fecha": "2026-12-14",
+   "ambito": "Región de O’Higgins",
+   "organismo": "Hospital Dr. Franco Ravera Zunino (Rancagua)",
+   "titulo": "Cirugía general: Hospital Dr. Franco Ravera Zunino (Rancagua) licita suturas sintéticas absorbibles y no absorbibles (29 renglones)",
+   "resumen": "Licitación 2080-342-LP26 de Mercado Público, publicada el 14 de diciembre de 2026. Objeto: suturas sintéticas absorbibles y no absorbibles (29 renglones). La convocatoria no informa monto. Cierre de ofertas: 4 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 2080-342-LP26 y ofertar antes del 4 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/2080-342-LP26/com-suturas-sinteticas-no-absorbible-y-absorbible"
+   },
+   "licitaciones": [
+    {
+     "numero": "2080-342-LP26",
+     "objeto": "Suturas sintéticas absorbibles y no absorbibles (29 renglones). Renglones: Polidioxanona 1-0 aguja 1/2c 65mm doble hebra . sutura manual sintética absorbible de (1.440 u.); Polidiaxona 4/0 1/2 c 20mm. sutura manual sintética absorbible de polidioxanona (tipo (1.800 u.); Polidioxanona 5/0 1/2 c 20mm. sutura manual sintética absorbible de polidioxanona (tipo (648 u.); Polidioxanona 1 1/2c 48mm.sutura manual sintetica absorbible de polidioxanona, antibacterial, (360 u.); Polidioxanona 7-0 aguja doble 3/8 c 9,3 mm. sutura manual sintética absorbible de (216 u.); Sutura de fibra poliester 2 3/8. sutura sintetica no absorbible de polietileno tereftalato (108 u.); y 23 más",
+     "apertura": "2027-01-04",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Absorbable and non-absorbable synthetic sutures (29 lines)"
+      }
+     }
+    }
+   ],
+   "claves": [
+    "mp:2080-342-LP26"
+   ],
+   "renglones_total": 29,
+   "trad": {
+    "en": {
+     "titulo": "General surgery: Hospital Dr. Franco Ravera Zunino (Rancagua) tenders absorbable and non-absorbable synthetic sutures (29 lines)",
+     "resumen": "Mercado Público tender 2080-342-LP26, published on December 14, 2026. Scope: absorbable and non-absorbable synthetic sutures (29 lines). The notice does not state an amount. Bids close on January 4, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 2080-342-LP26 and bid before January 4, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-2080-386-lp26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cirugia",
+   "etapa": "nueva",
+   "fecha": "2026-12-14",
+   "ambito": "Región de O’Higgins",
+   "organismo": "Hospital Dr. Franco Ravera Zunino (Rancagua)",
+   "titulo": "Cirugía general: Hospital Dr. Franco Ravera Zunino (Rancagua) licita grapadoras, recargas y disparadores para laparoscopía",
+   "resumen": "Licitación 2080-386-LP26 de Mercado Público, publicada el 14 de diciembre de 2026. Objeto: grapadoras, recargas y disparadores para laparoscopía. La convocatoria no informa monto. Cierre de ofertas: 4 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 2080-386-LP26 y ofertar antes del 4 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/2080-386-LP26/su-engrapadoras-recargas-y-disparadores-hdfrz"
+   },
+   "licitaciones": [
+    {
+     "numero": "2080-386-LP26",
+     "objeto": "Grapadoras, recargas y disparadores para laparoscopía. Renglones: Grapadora circular 25mm tecnologia grapa b, altura de grapa ajustable, altura grapa abierta (23 u.); Grapadora motorizada 60mm de mandíbula, longitud de vástago 44 cms, diametro 12mm, rotacion (47 u.); Grapadora motorizada 60mm de mandíbula, longitud de vástago 34 cms, diametro 12mm, rotacion (175 u.); Recarga 60mm longitud, 6 filas de grapas, altura de grapa abierta 2,6mm, rango tejido 1.0 a (105 u.); Recarga 60mm longitud, 6 filas de grapas, altura de grapa abierta 3,6mm, rango tejido 1.5 a (420 u.); Recarga 60mm longitud, 6 filas de grapas, altura de grapa abierta 2,6mm, rango tejido 1.0 a (30 u.); y 2 más",
+     "apertura": "2027-01-04",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Staplers, reloads and handles for laparoscopy"
+      }
+     }
+    }
+   ],
+   "claves": [
+    "mp:2080-386-LP26"
+   ],
+   "renglones_total": 8,
+   "trad": {
+    "en": {
+     "titulo": "General surgery: Hospital Dr. Franco Ravera Zunino (Rancagua) tenders staplers, reloads and handles for laparoscopy",
+     "resumen": "Mercado Público tender 2080-386-LP26, published on December 14, 2026. Scope: staplers, reloads and handles for laparoscopy. The notice does not state an amount. Bids close on January 4, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 2080-386-LP26 and bid before January 4, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1057539-182-lr26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cirugia",
+   "etapa": "nueva",
+   "fecha": "2026-12-11",
+   "ambito": "Región de Los Lagos",
+   "organismo": "Hospital de Puerto Montt",
+   "titulo": "Cirugía general: Hospital de Puerto Montt licita grapadoras y suturas mecánicas con equipos en comodato",
+   "resumen": "Licitación 1057539-182-LR26 de Mercado Público, publicada el 11 de diciembre de 2026. Objeto: grapadoras y suturas mecánicas con equipos en comodato. Monto estimado: CLP 673.529.423. Cierre de ofertas: 11 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1057539-182-LR26 y ofertar antes del 11 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1057539-182-LR26/suturas-mecanicas-con-equipos-en-comodato"
+   },
+   "licitaciones": [
+    {
+     "numero": "1057539-182-LR26",
+     "objeto": "Grapadoras y suturas mecánicas con equipos en comodato",
+     "apertura": "2027-01-11",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Staplers and mechanical sutures with equipment on loan"
+      }
+     },
+     "monto": "CLP 673.529.423"
+    }
+   ],
+   "claves": [
+    "mp:1057539-182-LR26"
+   ],
+   "renglones_total": 1,
+   "trad": {
+    "en": {
+     "titulo": "General surgery: Hospital de Puerto Montt tenders staplers and mechanical sutures with equipment on loan",
+     "resumen": "Mercado Público tender 1057539-182-LR26, published on December 11, 2026. Scope: staplers and mechanical sutures with equipment on loan. Estimated amount: CLP 673.529.423. Bids close on January 11, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1057539-182-LR26 and bid before January 11, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-875646-89-lr26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cirugia",
+   "etapa": "nueva",
+   "fecha": "2026-12-17",
+   "ambito": "Región de Valparaíso",
+   "organismo": "Hospital Dr. Eduardo Pereira (Valparaíso)",
+   "titulo": "Cirugía general: Hospital Dr. Eduardo Pereira (Valparaíso) licita grapadoras endoscópicas motorizadas y cargas para cirugía de tórax",
+   "resumen": "Licitación 875646-89-LR26 de Mercado Público, publicada el 17 de diciembre de 2026. Objeto: grapadoras endoscópicas motorizadas y cargas para cirugía de tórax. Monto estimado: CLP 690.000.000. Cierre de ofertas: 18 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 875646-89-LR26 y ofertar antes del 18 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/875646-89-LR26/sutura-mecanica-para-equipo-de-torax-ii"
+   },
+   "licitaciones": [
+    {
+     "numero": "875646-89-LR26",
+     "objeto": "Grapadoras endoscópicas motorizadas y cargas para cirugía de tórax. Renglones: Endocortadora lineal articulada motorizada, que permita articulación >110°, no incluye carga, (144 u.); Cargas de grapas para endograpadora lineal 45 mm con 6 filas de grapas de altura abierta de (864 u.); Cargas de grapas para endograpadora lineal 45 mm con 6 filas de grapas de altura abierta de (432 u.); Cargas de grapas para endograpadora lineal 45 mm con 6 filas de grapas de altura abierta de (864 u.)",
+     "apertura": "2027-01-18",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Powered endoscopic staplers and reloads for thoracic surgery"
+      }
+     },
+     "monto": "CLP 690.000.000"
+    }
+   ],
+   "claves": [
+    "mp:875646-89-LR26"
+   ],
+   "renglones_total": 4,
+   "trad": {
+    "en": {
+     "titulo": "General surgery: Hospital Dr. Eduardo Pereira (Valparaíso) tenders powered endoscopic staplers and reloads for thoracic surgery",
+     "resumen": "Mercado Público tender 875646-89-LR26, published on December 17, 2026. Scope: powered endoscopic staplers and reloads for thoracic surgery. Estimated amount: CLP 690.000.000. Bids close on January 18, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 875646-89-LR26 and bid before January 18, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-875646-90-lr26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cirugia",
+   "etapa": "nueva",
+   "fecha": "2026-12-22",
+   "ambito": "Región de Valparaíso",
+   "organismo": "Hospital Dr. Eduardo Pereira (Valparaíso)",
+   "titulo": "Cirugía general: Hospital Dr. Eduardo Pereira (Valparaíso) licita endograpadoras y recargas (sutura mecánica II) con equipos compatibles",
+   "resumen": "Licitación 875646-90-LR26 de Mercado Público, publicada el 22 de diciembre de 2026. Objeto: endograpadoras y recargas (sutura mecánica II) con equipos compatibles. Monto estimado: CLP 690.000.000. Cierre de ofertas: 21 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 875646-90-LR26 y ofertar antes del 21 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/875646-90-LR26/sutura-mecanica-ii-con-equipos-compatibles"
+   },
+   "licitaciones": [
+    {
+     "numero": "875646-90-LR26",
+     "objeto": "Endograpadoras y recargas (sutura mecánica II) con equipos compatibles. Renglones: Endograpadora automática inteligente o protector estéril de poder para esta, que sea (240 u.); Endograpadora universal de un solo uso con vástago de 12 MM compatible con diferentes tamaños (240 u.); Recarga lineal cortante de 60 mm de longitud para tejido Intestinal/vascular punta curva (144 u.); Recarga lineal cortante de 60 mm de longitud para tejido Intestinal/vascular articulada (432 u.); Recarga lineal cortante de 45 mm de longitud para tejido Intestinal/vascular punta curva (144 u.); Recarga lineal cortante de 45 mm de longitud para tejido Intestinal/vascular articulada (288 u.); y 4 más",
+     "apertura": "2027-01-21",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Endostaplers and reloads (mechanical suture II) with compatible equipment"
+      }
+     },
+     "monto": "CLP 690.000.000"
+    }
+   ],
+   "claves": [
+    "mp:875646-90-LR26"
+   ],
+   "renglones_total": 10,
+   "trad": {
+    "en": {
+     "titulo": "General surgery: Hospital Dr. Eduardo Pereira (Valparaíso) tenders endostaplers and reloads (mechanical suture II) with compatible equipment",
+     "resumen": "Mercado Público tender 875646-90-LR26, published on December 22, 2026. Scope: endostaplers and reloads (mechanical suture II) with compatible equipment. Estimated amount: CLP 690.000.000. Bids close on January 21, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 875646-90-LR26 and bid before January 21, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-875646-91-lr26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cirugia",
+   "etapa": "nueva",
+   "fecha": "2026-12-22",
+   "ambito": "Región de Valparaíso",
+   "organismo": "Hospital Dr. Eduardo Pereira (Valparaíso)",
+   "titulo": "Cirugía general: Hospital Dr. Eduardo Pereira (Valparaíso) licita grapadoras y recargas para cirugía digestiva baja",
+   "resumen": "Licitación 875646-91-LR26 de Mercado Público, publicada el 22 de diciembre de 2026. Objeto: grapadoras y recargas para cirugía digestiva baja. Monto estimado: CLP 690.000.000. Cierre de ofertas: 22 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 875646-91-LR26 y ofertar antes del 22 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/875646-91-LR26/sutura-mecanica-para-equipo-digestivo-bajo-con-eq"
+   },
+   "licitaciones": [
+    {
+     "numero": "875646-91-LR26",
+     "objeto": "Grapadoras y recargas para cirugía digestiva baja. Renglones: Endograpadora lineal cortante de 80 mm de longitud, precargada y recargable, con tres líneas (540 u.); Endograpadora lineal cortante de 60 mm de longitud, precargada y recargable, con tres líneas (72 u.); Endograpadora lineal cortante avanzada de 60 mm de longitud, color azul, precargado y (36 u.); Recarga lineal cortante con tres filas de grapas solapadas de titanio de 80 mm de longitud (648 u.); Recarga lineal cortante con tres filas de grapas solapadas de titanio de 60 mm de longitud (108 u.); Recarga lineal cortante con dos filas de grapas solapadas de titanio de 60 mm color azul, con (108 u.); y 5 más",
+     "apertura": "2027-01-22",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Staplers and reloads for lower digestive surgery"
+      }
+     },
+     "monto": "CLP 690.000.000"
+    }
+   ],
+   "claves": [
+    "mp:875646-91-LR26"
+   ],
+   "renglones_total": 11,
+   "trad": {
+    "en": {
+     "titulo": "General surgery: Hospital Dr. Eduardo Pereira (Valparaíso) tenders staplers and reloads for lower digestive surgery",
+     "resumen": "Mercado Público tender 875646-91-LR26, published on December 22, 2026. Scope: staplers and reloads for lower digestive surgery. Estimated amount: CLP 690.000.000. Bids close on January 22, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 875646-91-LR26 and bid before January 22, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-800-21-lr26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cirugia",
+   "etapa": "nueva",
+   "fecha": "2026-12-16",
+   "ambito": "Región Metropolitana",
+   "organismo": "Universidad de Chile",
+   "titulo": "Cirugía general: Universidad de Chile licita 16.200 sets para laparoscopía con filtro",
+   "resumen": "Licitación 800-21-LR26 de Mercado Público, publicada el 16 de diciembre de 2026. Objeto: 16.200 sets para laparoscopía con filtro. Monto estimado: CLP 398.054.072. Cierre de ofertas: 18 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 800-21-LR26 y ofertar antes del 18 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/800-21-LR26/suministro-de-sets-para-laparoscopia-con-filtro"
+   },
+   "licitaciones": [
+    {
+     "numero": "800-21-LR26",
+     "objeto": "16.200 sets para laparoscopía con filtro",
+     "apertura": "2027-01-18",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "16,200 laparoscopy sets with filter"
+      }
+     },
+     "monto": "CLP 398.054.072"
+    }
+   ],
+   "claves": [
+    "mp:800-21-LR26"
+   ],
+   "renglones_total": 1,
+   "trad": {
+    "en": {
+     "titulo": "General surgery: Universidad de Chile tenders 16,200 laparoscopy sets with filter",
+     "resumen": "Mercado Público tender 800-21-LR26, published on December 16, 2026. Scope: 16,200 laparoscopy sets with filter. Estimated amount: CLP 398.054.072. Bids close on January 18, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 800-21-LR26 and bid before January 18, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1057472-171-le26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cirugia",
+   "etapa": "nueva",
+   "fecha": "2026-12-22",
+   "ambito": "Región Metropolitana",
+   "organismo": "Hospital El Carmen (Maipú)",
+   "titulo": "Cirugía general: Hospital El Carmen (Maipú) licita tijeras laparoscópicas, puntas hook y placas de electrobisturí",
+   "resumen": "Licitación 1057472-171-LE26 de Mercado Público, publicada el 22 de diciembre de 2026. Objeto: tijeras laparoscópicas, puntas hook y placas de electrobisturí. La convocatoria no informa monto. Cierre de ofertas: 5 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1057472-171-LE26 y ofertar antes del 5 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1057472-171-LE26/suministro-de-insumos-de-cirugia"
+   },
+   "licitaciones": [
+    {
+     "numero": "1057472-171-LE26",
+     "objeto": "Tijeras laparoscópicas, puntas hook y placas de electrobisturí. Renglones: PLACA ELECTROBISTURI NEONATAL (E7512) Electrodo retorno bipolar con cable, para pacientes (3 u.); PLACA ELECTROBISTURI PEDIATRICA(E7810-25) Electrodo retorno bipolar con cable para pacientes (10 u.); TIJERA LAPAROSCÓPICA DESECHABLE 5MM PUNTA CURVA Pinza de acero quirúrgico inoxidable 5 mm de (45 u.); PUNTA HOOK 33 A 36CM DESECHABLE ESTERIL Lápiz electrobisturí laparoscópico hook en L, estéril, (150 u.)",
+     "apertura": "2027-01-05",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Laparoscopic scissors, hook tips and electrosurgical plates"
+      }
+     }
+    }
+   ],
+   "claves": [
+    "mp:1057472-171-LE26"
+   ],
+   "renglones_total": 4,
+   "trad": {
+    "en": {
+     "titulo": "General surgery: Hospital El Carmen (Maipú) tenders laparoscopic scissors, hook tips and electrosurgical plates",
+     "resumen": "Mercado Público tender 1057472-171-LE26, published on December 22, 2026. Scope: laparoscopic scissors, hook tips and electrosurgical plates. The notice does not state an amount. Bids close on January 5, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1057472-171-LE26 and bid before January 5, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1549-124-lp26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cirugia",
+   "etapa": "nueva",
+   "fecha": "2026-12-23",
+   "ambito": "Región Metropolitana",
+   "organismo": "Hospital San José (Santiago)",
+   "titulo": "Cirugía general: Hospital San José (Santiago) licita 12 tipos de cajas de instrumental quirúrgico",
+   "resumen": "Licitación 1549-124-LP26 de Mercado Público, publicada el 23 de diciembre de 2026. Objeto: 12 tipos de cajas de instrumental quirúrgico. Monto estimado: CLP 170.000.000. Cierre de ofertas: 22 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1549-124-LP26 y ofertar antes del 22 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1549-124-LP26/suministro-de-cajas-de-instrumental-quirurgico"
+   },
+   "licitaciones": [
+    {
+     "numero": "1549-124-LP26",
+     "objeto": "12 tipos de cajas de instrumental quirúrgico. Renglones: Óptica Resectoscopio; Caja Osteosíntesis; Caja Vascular; Caja Tórax; Caja Endocrino; Caja Vesícula; y 6 más",
+     "apertura": "2027-01-22",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "12 types of surgical instrument sets"
+      }
+     },
+     "monto": "CLP 170.000.000"
+    }
+   ],
+   "claves": [
+    "mp:1549-124-LP26"
+   ],
+   "renglones_total": 12,
+   "trad": {
+    "en": {
+     "titulo": "General surgery: Hospital San José (Santiago) tenders 12 types of surgical instrument sets",
+     "resumen": "Mercado Público tender 1549-124-LP26, published on December 23, 2026. Scope: 12 types of surgical instrument sets. Estimated amount: CLP 170.000.000. Bids close on January 22, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1549-124-LP26 and bid before January 22, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1293138-20-lp26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cirugia",
+   "etapa": "nueva",
+   "fecha": "2026-12-14",
+   "ambito": "Región Metropolitana",
+   "organismo": "Servicio de Salud Metropolitano Occidente (nuevo Hospital de Melipilla)",
+   "titulo": "Cirugía general: Servicio de Salud Metropolitano Occidente (nuevo Hospital de Melipilla) licita instrumental quirúrgico de oftalmología",
+   "resumen": "Licitación 1293138-20-LP26 de Mercado Público, publicada el 14 de diciembre de 2026. Objeto: instrumental quirúrgico de oftalmología. La convocatoria no informa monto. Cierre de ofertas: 4 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1293138-20-LP26 y ofertar antes del 4 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1293138-20-LP26/instrumental-quirurgico-de-oftalmologia"
+   },
+   "licitaciones": [
+    {
+     "numero": "1293138-20-LP26",
+     "objeto": "Instrumental quirúrgico de oftalmología. Renglones: CAJA FACOERESIS. Perforado, incluye caja. Placa identificación con 2 líneas o 2 placas con al (12 u.); CAJA PTERIGION. Perforado, incluye tapa, 2 líneas o 2 placas con al menos 13 caracteres cada (3 u.); CAJA TRABECULECTOMÍA. Perforado, incluye tapa, 2 líneas o 2 placas con al menos 13 caracteres (3 u.); CAJA VITRECTOMÍA. Perforado, incluye tapa, 2 líneas o 2 placas con al menos 13 caracteres cada (3 u.); CAJA BÁSICA OFTALMOLOGIA. perforado, incluye tapa, 2 líneas o 2 placas con al menos 13 (3 u.); INSTRUMENTAL INDIVIDUAL OFTALMOLOGÍA. Debe ser de acero quirúrgico inoxidable, Titanio o; y 1 más",
+     "apertura": "2027-01-04",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Ophthalmic surgical instruments"
+      }
+     }
+    }
+   ],
+   "claves": [
+    "mp:1293138-20-LP26"
+   ],
+   "renglones_total": 7,
+   "trad": {
+    "en": {
+     "titulo": "General surgery: Servicio de Salud Metropolitano Occidente (nuevo Hospital de Melipilla) tenders ophthalmic surgical instruments",
+     "resumen": "Mercado Público tender 1293138-20-LP26, published on December 14, 2026. Scope: ophthalmic surgical instruments. The notice does not state an amount. Bids close on January 4, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1293138-20-LP26 and bid before January 4, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1075337-55-lr26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cirugia",
+   "etapa": "nueva",
+   "fecha": "2026-12-01",
+   "ambito": "Región de La Araucanía",
+   "organismo": "Hospital de Angol",
+   "titulo": "Cirugía general: Hospital de Angol licita insumos de anestesia y pabellón quirúrgico (37 renglones)",
+   "resumen": "Licitación 1075337-55-LR26 de Mercado Público, publicada el 1 de diciembre de 2026. Objeto: insumos de anestesia y pabellón quirúrgico (37 renglones). La convocatoria no informa monto. Cierre de ofertas: 4 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1075337-55-LR26 y ofertar antes del 4 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1075337-55-LR26/sum-ins-clinicos-para-anestesia-y-pabellon-quir"
+   },
+   "licitaciones": [
+    {
+     "numero": "1075337-55-LR26",
+     "objeto": "Insumos de anestesia y pabellón quirúrgico (37 renglones). Renglones: Cal sodada fc 4.5 kg; Filtro humidificador para traqueostomía tipo gibeck, con puerto de oxígeno; Sensor de flujo compatible con equipos nihon kohden; Sensor spo2 adhesivo desech. neonatal compatible con dragger conexion. nellcor; Aguja de neuroestimulación para bloqueos nervios periféricos por ecografía 21 g x 4 100 mm; Aguja de neuroestimulación para bloqueos nervios periféricos por ecografía 20gx4 / 0.90x100 mm; y 31 más",
+     "apertura": "2027-01-04",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Anesthesia and operating room supplies (37 lines)"
+      }
+     }
+    }
+   ],
+   "claves": [
+    "mp:1075337-55-LR26"
+   ],
+   "renglones_total": 37,
+   "trad": {
+    "en": {
+     "titulo": "General surgery: Hospital de Angol tenders anesthesia and operating room supplies (37 lines)",
+     "resumen": "Mercado Público tender 1075337-55-LR26, published on December 1, 2026. Scope: anesthesia and operating room supplies (37 lines). The notice does not state an amount. Bids close on January 4, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1075337-55-LR26 and bid before January 4, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1057544-439-le26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cirugia",
+   "etapa": "nueva",
+   "fecha": "2026-12-24",
+   "ambito": "Región del Biobío",
+   "organismo": "Hospital Las Higueras (Talcahuano)",
+   "titulo": "Cirugía general: Hospital Las Higueras (Talcahuano) licita insumos quirúrgicos, incluidos anclajes de sutura",
+   "resumen": "Licitación 1057544-439-LE26 de Mercado Público, publicada el 24 de diciembre de 2026. Objeto: insumos quirúrgicos, incluidos anclajes de sutura. Monto estimado: CLP 65.000.000. Cierre de ofertas: 4 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1057544-439-LE26 y ofertar antes del 4 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1057544-439-LE26/compra-por-suministro-de-insumos-clinicos-quirurgicos-para-uso-hospitalario"
+   },
+   "licitaciones": [
+    {
+     "numero": "1057544-439-LE26",
+     "objeto": "Insumos quirúrgicos, incluidos anclajes de sutura. Renglones: Aguja p/ bloqueo nervioso periferico de 0.7 x 100 mm 20 g x 4\" 30º (1.800 u.); Sistema sujetador de dedos l con velcro para muñeca tipo cinturon (32 u.); Sistema sujetador de dedos xl con velcro para muñeca tipo cinturon (4 u.); Sistema sujetador de dedos m con velcro para muñeca tipo cinturon (4 u.); Sistema de anclaje de sutura transvaginal (archorsure) o equivalente tecnico (15 u.); Pinzas bipolares adson rectas de 100 a 110 mm con punta de 0.3 mm con cable (desechable) (240 u.); y 2 más",
+     "apertura": "2027-01-04",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Surgical supplies, including suture anchors"
+      }
+     },
+     "monto": "CLP 65.000.000"
+    }
+   ],
+   "claves": [
+    "mp:1057544-439-LE26"
+   ],
+   "renglones_total": 8,
+   "trad": {
+    "en": {
+     "titulo": "General surgery: Hospital Las Higueras (Talcahuano) tenders surgical supplies, including suture anchors",
+     "resumen": "Mercado Público tender 1057544-439-LE26, published on December 24, 2026. Scope: surgical supplies, including suture anchors. Estimated amount: CLP 65.000.000. Bids close on January 4, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1057544-439-LE26 and bid before January 4, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-3191-146-le26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cirugia",
+   "etapa": "nueva",
+   "fecha": "2026-12-18",
+   "ambito": "Región de Valparaíso",
+   "organismo": "Hospital Naval Almirante Nef (Armada de Chile, Viña del Mar)",
+   "titulo": "Cirugía general: Hospital Naval Almirante Nef (Armada de Chile, Viña del Mar) licita insumos para cirugías generales y cardiovasculares (33 renglones)",
+   "resumen": "Licitación 3191-146-LE26 de Mercado Público, publicada el 18 de diciembre de 2026. Objeto: insumos para cirugías generales y cardiovasculares (33 renglones). La convocatoria no informa monto. Cierre de ofertas: 30 de diciembre de 2026.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 3191-146-LE26 y ofertar antes del 30 de diciembre de 2026.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/3191-146-LE26/le-ins2-adquisicion-de-insumos-clinicos-para-cirugias-generales-y-cardiovasculares"
+   },
+   "licitaciones": [
+    {
+     "numero": "3191-146-LE26",
+     "objeto": "Insumos para cirugías generales y cardiovasculares (33 renglones). Renglones: Aguja hipodermica desechable de 30g x 1/2 \" esteril. empaque individual que indique fecha (150 u.); Aguja desech.25 x 5/8 aguja hipodermica desechable 25 g x 5/8\" (16 mm) empaque individual (1.500 u.); Mariposa n° 25 de 18-20 mm largo mariposa con aguja puncion 25g x 3/4\" con alas y sistema (50 u.); Trocar para puncion lumbar 20 g x 3 1/2\" trocar espinal metalico de 20g x3 1/2\"de largo. punta (100 u.); Canula recta rf 15x20gx10 canula recta radio frecuencia y discografia 15x20gx10, esteril, (5 u.); Cateter.midline doblelumen 5 fr x 20 cm, dilatador 7cm,guia nitinol 0.46mmx45cm sobre (30 u.); y 27 más",
+     "apertura": "2026-12-30",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Supplies for general and cardiovascular surgery (33 lines)"
+      }
+     }
+    }
+   ],
+   "claves": [
+    "mp:3191-146-LE26"
+   ],
+   "renglones_total": 33,
+   "trad": {
+    "en": {
+     "titulo": "General surgery: Hospital Naval Almirante Nef (Armada de Chile, Viña del Mar) tenders supplies for general and cardiovascular surgery (33 lines)",
+     "resumen": "Mercado Público tender 3191-146-LE26, published on December 18, 2026. Scope: supplies for general and cardiovascular surgery (33 lines). The notice does not state an amount. Bids close on December 30, 2026.",
+     "accion": "Review the terms and annexes on Mercado Público under code 3191-146-LE26 and bid before December 30, 2026."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-2080-369-lp26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cirugia",
+   "etapa": "nueva",
+   "fecha": "2026-12-14",
+   "ambito": "Región de O’Higgins",
+   "organismo": "Hospital Dr. Franco Ravera Zunino (Rancagua)",
+   "titulo": "Cirugía general: Hospital Dr. Franco Ravera Zunino (Rancagua) licita catéteres, sets de nefrostomía y accesorios para urología",
+   "resumen": "Licitación 2080-369-LP26 de Mercado Público, publicada el 14 de diciembre de 2026. Objeto: catéteres, sets de nefrostomía y accesorios para urología. La convocatoria no informa monto. Cierre de ofertas: 4 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 2080-369-LP26 y ofertar antes del 4 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/2080-369-LP26/sum-pinzas-de-agarre-y-otros-para-urologia-hdfrz"
+   },
+   "licitaciones": [
+    {
+     "numero": "2080-369-LP26",
+     "objeto": "Catéteres, sets de nefrostomía y accesorios para urología. Renglones: Catéter ureteral doble lumen 6 fr x 65 cm aprox. punta curva , con conector luer lock. unidad (24 u.); Set de nefrostomia. incluye: aguja punción renal, set de dilatación, guia, foley de 10 a 12 fr (288 u.); Junta para puerto entrada compatible con ureterorenoscopio storz del hdfrz. unidad 70 (70 u.); Junta de labio de silicona 5,5 mm compatible con nefroscopio storz del hdfrz. unidad 110 (110 u.); Disco obturacion compatible con nefroscopio storz del hdfrz. unidad 100 (100 u.); Guia de biopsia endocavitaria, compatible con transductor e8 cs del hfrz unidad 240 (240 u.); y 5 más",
+     "apertura": "2027-01-04",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Catheters, nephrostomy sets and accessories for urology"
+      }
+     }
+    }
+   ],
+   "claves": [
+    "mp:2080-369-LP26"
+   ],
+   "renglones_total": 11,
+   "trad": {
+    "en": {
+     "titulo": "General surgery: Hospital Dr. Franco Ravera Zunino (Rancagua) tenders catheters, nephrostomy sets and accessories for urology",
+     "resumen": "Mercado Público tender 2080-369-LP26, published on December 14, 2026. Scope: catheters, nephrostomy sets and accessories for urology. The notice does not state an amount. Bids close on January 4, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 2080-369-LP26 and bid before January 4, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1210489-20-le26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cirugia",
+   "etapa": "nueva",
+   "fecha": "2026-12-24",
+   "ambito": "Región del Maule",
+   "organismo": "Hospital de Parral",
+   "titulo": "Cirugía general: Hospital de Parral licita el mantenimiento de torres de laparoscopía Karl Storz y Stryker",
+   "resumen": "Licitación 1210489-20-LE26 de Mercado Público, publicada el 24 de diciembre de 2026. Objeto: el mantenimiento de torres de laparoscopía Karl Storz y Stryker. Monto estimado: CLP 54.200.000. Cierre de ofertas: 6 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1210489-20-LE26 y ofertar antes del 6 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1210489-20-LE26/mantencion-preventiva-y-eventualmente-correctiva-torres-laparoscopia-puertas-pabellones-quirurgicos-y-bomba-de-torniquete-hospital-parral"
+   },
+   "licitaciones": [
+    {
+     "numero": "1210489-20-LE26",
+     "objeto": "El mantenimiento de torres de laparoscopía Karl Storz y Stryker. Renglones: Torre de laparoscopía e instrumental marca karl storz; Torre de laparoscopía e instrumental marca stryker; Puertas pabellones quirúrgicos; Bomba de torniquete de doble canal",
+     "apertura": "2027-01-06",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Maintenance of Karl Storz and Stryker laparoscopy towers"
+      }
+     },
+     "monto": "CLP 54.200.000"
+    }
+   ],
+   "claves": [
+    "mp:1210489-20-LE26"
+   ],
+   "renglones_total": 4,
+   "trad": {
+    "en": {
+     "titulo": "General surgery: Hospital de Parral tenders maintenance of Karl Storz and Stryker laparoscopy towers",
+     "resumen": "Mercado Público tender 1210489-20-LE26, published on December 24, 2026. Scope: maintenance of Karl Storz and Stryker laparoscopy towers. Estimated amount: CLP 54.200.000. Bids close on January 6, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1210489-20-LE26 and bid before January 6, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1380-245-lr26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "traumatologia",
+   "etapa": "nueva",
+   "fecha": "2026-12-09",
+   "ambito": "Región de La Araucanía",
+   "organismo": "Hospital Dr. Hernán Henríquez Aravena (Temuco)",
+   "titulo": "Traumatología: Hospital Dr. Hernán Henríquez Aravena (Temuco) licita prótesis de cadera totales y de revisión",
+   "resumen": "Licitación 1380-245-LR26 de Mercado Público, publicada el 9 de diciembre de 2026. Objeto: prótesis de cadera totales y de revisión. Monto estimado: CLP 571.600.000. Cierre de ofertas: 11 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1380-245-LR26 y ofertar antes del 11 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1380-245-LR26/ppta-373-del-2026-adquisicion-de-protesis-de-cadera"
+   },
+   "licitaciones": [
+    {
+     "numero": "1380-245-LR26",
+     "objeto": "Prótesis de cadera totales y de revisión. Renglones: Protesis total de caderas no cementada, cabeza ceramica, segun especificaciones tecnicas anexo (36 u.); Protesis total de caderas no cementada cabeza cromo cobalto, segun especificaciones tecnicas (18 u.); Protesis de cadera de revision cabeza ceramica, segun especificaciones tecnicas anexo n°1b (6 u.); Protesis de cadera de revision cabeza cromo cobalto, segun especificaciones tecnicas anexo n°1b (6 u.); Protesis total de caderas no cementada doble movilidad, cabeza ceramica, segun (36 u.); Protesis total de caderas no cementada doble movilidad, cabeza cromo cobalto, segun (12 u.); y 2 más",
+     "apertura": "2027-01-11",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "traumatologia",
+     "trad": {
+      "en": {
+       "objeto": "Total and revision hip prostheses"
+      }
+     },
+     "monto": "CLP 571.600.000"
+    }
+   ],
+   "claves": [
+    "mp:1380-245-LR26"
+   ],
+   "renglones_total": 8,
+   "trad": {
+    "en": {
+     "titulo": "Orthopedics: Hospital Dr. Hernán Henríquez Aravena (Temuco) tenders total and revision hip prostheses",
+     "resumen": "Mercado Público tender 1380-245-LR26, published on December 9, 2026. Scope: total and revision hip prostheses. Estimated amount: CLP 571.600.000. Bids close on January 11, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1380-245-LR26 and bid before January 11, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1002772-145-lr26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "traumatologia",
+   "etapa": "nueva",
+   "fecha": "2026-12-04",
+   "ambito": "Región Metropolitana",
+   "organismo": "Hospital Dr. Félix Bulnes (Santiago)",
+   "titulo": "Traumatología: Hospital Dr. Félix Bulnes (Santiago) licita implantes de osteosíntesis de rodilla en consignación",
+   "resumen": "Licitación 1002772-145-LR26 de Mercado Público, publicada el 4 de diciembre de 2026. Objeto: implantes de osteosíntesis de rodilla en consignación. La convocatoria no informa monto. Cierre de ofertas: 4 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1002772-145-LR26 y ofertar antes del 4 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1002772-145-LR26/insumos-de-osteosintesis-de-rodilla-en-consignacio"
+   },
+   "licitaciones": [
+    {
+     "numero": "1002772-145-LR26",
+     "objeto": "Implantes de osteosíntesis de rodilla en consignación. Renglones: Tibia proximal (ver especificaciones técnicas) (160 u.); Tibia proximal con extension (ver especificaciones técnicas) (30 u.); Tornillos canulados (ver especificaciones técnicas) (60 u.); Femur distal (ver especificaciones técnicas) (80 u.); Femur distal peri implante (ver especificaciones técnicas) (40 u.); Fx rotula (ver especificaciones técnicas) (40 u.); y 1 más",
+     "apertura": "2027-01-04",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "traumatologia",
+     "trad": {
+      "en": {
+       "objeto": "Knee osteosynthesis implants on consignment"
+      }
+     }
+    }
+   ],
+   "claves": [
+    "mp:1002772-145-LR26"
+   ],
+   "renglones_total": 7,
+   "trad": {
+    "en": {
+     "titulo": "Orthopedics: Hospital Dr. Félix Bulnes (Santiago) tenders knee osteosynthesis implants on consignment",
+     "resumen": "Mercado Público tender 1002772-145-LR26, published on December 4, 2026. Scope: knee osteosynthesis implants on consignment. The notice does not state an amount. Bids close on January 4, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1002772-145-LR26 and bid before January 4, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1057417-172-lp26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "traumatologia",
+   "etapa": "nueva",
+   "fecha": "2026-12-11",
+   "ambito": "Región del Biobío",
+   "organismo": "Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles)",
+   "titulo": "Traumatología: Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles) licita implantes de osteosíntesis de extremidades superiores",
+   "resumen": "Licitación 1057417-172-LP26 de Mercado Público, publicada el 11 de diciembre de 2026. Objeto: implantes de osteosíntesis de extremidades superiores. La convocatoria no informa monto. Cierre de ofertas: 31 de diciembre de 2026.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1057417-172-LP26 y ofertar antes del 31 de diciembre de 2026.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1057417-172-LP26/convenio-suministro-osteosintesis-de-extremidades-superiores"
+   },
+   "licitaciones": [
+    {
+     "numero": "1057417-172-LP26",
+     "objeto": "Implantes de osteosíntesis de extremidades superiores. Renglones: Set disyunción acromioclavicular. Revisar y completar formularios N°5, N°6 y N°7 (90 u.); Set inestabilidad anterior con bankart óseo. Revisar y completar formularios N°5, N°6 y N°7 (33 u.); Set de reparación de bícep distal. Revisar y completar formularios N°5, N°6 y N°7 (15 u.); Sistema de placas de compresión 2.7 con bloqueo. Revisar y completar formularios N°5, N°6 y N°7 (100 u.); Fijación de fractura de húmero proximal. Revisar y completar formularios N°5, N°6 y N°7 (18 u.); Sistema de placas de compresión 3.5 con bloqueo. Revisar y completar formularios N°5, N°6 y N°7 (40 u.); y 2 más",
+     "apertura": "2026-12-31",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "traumatologia",
+     "trad": {
+      "en": {
+       "objeto": "Upper limb osteosynthesis implants"
+      }
+     }
+    }
+   ],
+   "claves": [
+    "mp:1057417-172-LP26"
+   ],
+   "renglones_total": 8,
+   "trad": {
+    "en": {
+     "titulo": "Orthopedics: Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles) tenders upper limb osteosynthesis implants",
+     "resumen": "Mercado Público tender 1057417-172-LP26, published on December 11, 2026. Scope: upper limb osteosynthesis implants. The notice does not state an amount. Bids close on December 31, 2026.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1057417-172-LP26 and bid before December 31, 2026."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1057547-519-lp26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "traumatologia",
+   "etapa": "nueva",
+   "fecha": "2026-12-14",
+   "ambito": "Región de Los Ríos",
+   "organismo": "Hospital Base de Valdivia",
+   "titulo": "Traumatología: Hospital Base de Valdivia licita fijación externa para traumatología de urgencia (30 renglones)",
+   "resumen": "Licitación 1057547-519-LP26 de Mercado Público, publicada el 14 de diciembre de 2026. Objeto: fijación externa para traumatología de urgencia (30 renglones). Monto estimado: CLP 334.000.000. Cierre de ofertas: 4 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1057547-519-LP26 y ofertar antes del 4 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1057547-519-LP26/convenio-y-suministro-de-insumos-fijacion-externa"
+   },
+   "licitaciones": [
+    {
+     "numero": "1057547-519-LP26",
+     "objeto": "Fijación externa para traumatología de urgencia (30 renglones). Renglones: Tornillo Schanz de 5mm de diámetro x 125mm de largo; Tornillo Schanz de 5mm de diámetro x 150mm de largo; Tornillo Schanz de 5mm de diámetro x 175mm de largo; Tornillo Schanz de 5mm de diámetro x 200mm de largo; Rótula Barra-Barra 11mm; Rótula simple. Schanz -Barra; y 24 más",
+     "apertura": "2027-01-04",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "traumatologia",
+     "trad": {
+      "en": {
+       "objeto": "External fixation for emergency orthopedics (30 lines)"
+      }
+     },
+     "monto": "CLP 334.000.000"
+    }
+   ],
+   "claves": [
+    "mp:1057547-519-LP26"
+   ],
+   "renglones_total": 30,
+   "trad": {
+    "en": {
+     "titulo": "Orthopedics: Hospital Base de Valdivia tenders external fixation for emergency orthopedics (30 lines)",
+     "resumen": "Mercado Público tender 1057547-519-LP26, published on December 14, 2026. Scope: external fixation for emergency orthopedics (30 lines). Estimated amount: CLP 334.000.000. Bids close on January 4, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1057547-519-LP26 and bid before January 4, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1063538-260-lp26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "traumatologia",
+   "etapa": "nueva",
+   "fecha": "2026-12-17",
+   "ambito": "Región de Los Lagos",
+   "organismo": "Hospital Base San José de Osorno",
+   "titulo": "Traumatología: Hospital Base San José de Osorno licita insumos de artroscopía (138 renglones)",
+   "resumen": "Licitación 1063538-260-LP26 de Mercado Público, publicada el 17 de diciembre de 2026. Objeto: insumos de artroscopía (138 renglones). Monto estimado: CLP 360.000.000. Cierre de ofertas: 6 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1063538-260-LP26 y ofertar antes del 6 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1063538-260-LP26/convenio-de-suministro-insumos-de-artroscopia-hospital-base-san-jose-osorno"
+   },
+   "licitaciones": [
+    {
+     "numero": "1063538-260-LP26",
+     "objeto": "Insumos de artroscopía (138 renglones). Renglones: Ancla 2,2 X 4,0mm: Ancla Micro De Titanio 2,2 Mm X 4 Mm Totalmente Roscada Y Autoperforante (15 u.); Aguja Viuda Con Loop De Nitinol De Medio Circulo, 26,5 Mm (5 u.); Sistema Pasador De Sutura Tipo Suturelasso Descartable De 25º Curvatura Derecha (20 u.); Clavo De Fijación Ósea Reabsorbible 1.5mm (10 u.); Clavo De Fijación Ósea Reabsorbible 2.4mm (10 u.); Tornillo Interferencial De Peek X 28mm Largo (20 u.); y 132 más",
+     "apertura": "2027-01-06",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "traumatologia",
+     "trad": {
+      "en": {
+       "objeto": "Arthroscopy supplies (138 lines)"
+      }
+     },
+     "monto": "CLP 360.000.000"
+    }
+   ],
+   "claves": [
+    "mp:1063538-260-LP26"
+   ],
+   "renglones_total": 138,
+   "trad": {
+    "en": {
+     "titulo": "Orthopedics: Hospital Base San José de Osorno tenders arthroscopy supplies (138 lines)",
+     "resumen": "Mercado Público tender 1063538-260-LP26, published on December 17, 2026. Scope: arthroscopy supplies (138 lines). Estimated amount: CLP 360.000.000. Bids close on January 6, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1063538-260-LP26 and bid before January 6, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1950-89-lp26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "traumatologia",
+   "etapa": "nueva",
+   "fecha": "2026-12-18",
+   "ambito": "Región de La Araucanía",
+   "organismo": "Hospital de Pitrufquén",
+   "titulo": "Traumatología: Hospital de Pitrufquén licita osteosíntesis para fracturas de clavícula",
+   "resumen": "Licitación 1950-89-LP26 de Mercado Público, publicada el 18 de diciembre de 2026. Objeto: osteosíntesis para fracturas de clavícula. La convocatoria no informa monto. Cierre de ofertas: 7 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1950-89-LP26 y ofertar antes del 7 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1950-89-LP26/103-26-sum-osteosintesis-lesiones-de-clavicula-h"
+   },
+   "licitaciones": [
+    {
+     "numero": "1950-89-LP26",
+     "objeto": "Osteosíntesis para fracturas de clavícula",
+     "apertura": "2027-01-07",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "traumatologia",
+     "trad": {
+      "en": {
+       "objeto": "Osteosynthesis for clavicle fractures"
+      }
+     }
+    }
+   ],
+   "claves": [
+    "mp:1950-89-LP26"
+   ],
+   "renglones_total": 1,
+   "trad": {
+    "en": {
+     "titulo": "Orthopedics: Hospital de Pitrufquén tenders osteosynthesis for clavicle fractures",
+     "resumen": "Mercado Público tender 1950-89-LP26, published on December 18, 2026. Scope: osteosynthesis for clavicle fractures. The notice does not state an amount. Bids close on January 7, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1950-89-LP26 and bid before January 7, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1950-90-lp26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "traumatologia",
+   "etapa": "nueva",
+   "fecha": "2026-12-18",
+   "ambito": "Región de La Araucanía",
+   "organismo": "Hospital de Pitrufquén",
+   "titulo": "Traumatología: Hospital de Pitrufquén licita osteosíntesis de mano, radio, olécranon y húmero",
+   "resumen": "Licitación 1950-90-LP26 de Mercado Público, publicada el 18 de diciembre de 2026. Objeto: osteosíntesis de mano, radio, olécranon y húmero. La convocatoria no informa monto. Cierre de ofertas: 7 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1950-90-LP26 y ofertar antes del 7 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1950-90-LP26/104-26-sum-osteosintesis-ext-superior-hp"
+   },
+   "licitaciones": [
+    {
+     "numero": "1950-90-LP26",
+     "objeto": "Osteosíntesis de mano, radio, olécranon y húmero. Renglones: Item i: sistema de osteosintesis para fracturas de mano, segun especificaciones tecnicas; Item ii: sistema de osteosintesis para fracturas de radio y ulna distal, segun; Item iii: sistema de osteosintesis para fracturas de olecranon, segun especificaciones tecnicas; Item iv: sistema de osteosintesis para fracturas de humero, segun especificaciones tecnicas",
+     "apertura": "2027-01-07",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "traumatologia",
+     "trad": {
+      "en": {
+       "objeto": "Osteosynthesis for hand, radius, olecranon and humerus"
+      }
+     }
+    }
+   ],
+   "claves": [
+    "mp:1950-90-LP26"
+   ],
+   "renglones_total": 4,
+   "trad": {
+    "en": {
+     "titulo": "Orthopedics: Hospital de Pitrufquén tenders osteosynthesis for hand, radius, olecranon and humerus",
+     "resumen": "Mercado Público tender 1950-90-LP26, published on December 18, 2026. Scope: osteosynthesis for hand, radius, olecranon and humerus. The notice does not state an amount. Bids close on January 7, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1950-90-LP26 and bid before January 7, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1950-91-lp26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "traumatologia",
+   "etapa": "nueva",
+   "fecha": "2026-12-18",
+   "ambito": "Región de La Araucanía",
+   "organismo": "Hospital de Pitrufquén",
+   "titulo": "Traumatología: Hospital de Pitrufquén licita fijación externa, biotenodesis y artrodesis de tobillo (osteosíntesis)",
+   "resumen": "Licitación 1950-91-LP26 de Mercado Público, publicada el 18 de diciembre de 2026. Objeto: fijación externa, biotenodesis y artrodesis de tobillo (osteosíntesis). La convocatoria no informa monto. Cierre de ofertas: 7 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1950-91-LP26 y ofertar antes del 7 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1950-91-LP26/105-26-sum-osteosintesis-pat-degenerativas-articulares-hp"
+   },
+   "licitaciones": [
+    {
+     "numero": "1950-91-LP26",
+     "objeto": "Fijación externa, biotenodesis y artrodesis de tobillo (osteosíntesis). Renglones: ITEM I: KIT BIOTENODESIS PEEK, segun especificaciones tecnicas; Item ii: sistema de fijacion externa para pequeños fragmentos como barra y rotula requeridas; Item iii: sistema de fijacion externa para medianos fragmentos como barra y rotula requeridas; Item iv: sistema de fijacion externa para grandes fragmentos como barra y rotula requeridas; Item v: sistema de artrodesis de tobillo para fracturas complejas osteoporoticas y/o artrosis",
+     "apertura": "2027-01-07",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "traumatologia",
+     "trad": {
+      "en": {
+       "objeto": "External fixation, biotenodesis and ankle arthrodesis (osteosynthesis)"
+      }
+     }
+    }
+   ],
+   "claves": [
+    "mp:1950-91-LP26"
+   ],
+   "renglones_total": 5,
+   "trad": {
+    "en": {
+     "titulo": "Orthopedics: Hospital de Pitrufquén tenders external fixation, biotenodesis and ankle arthrodesis (osteosynthesis)",
+     "resumen": "Mercado Público tender 1950-91-LP26, published on December 18, 2026. Scope: external fixation, biotenodesis and ankle arthrodesis (osteosynthesis). The notice does not state an amount. Bids close on January 7, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1950-91-LP26 and bid before January 7, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1952-110-lp26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "traumatologia",
+   "etapa": "nueva",
+   "fecha": "2026-12-07",
+   "ambito": "Región de La Araucanía",
+   "organismo": "Hospital de Villarrica",
+   "titulo": "Traumatología: Hospital de Villarrica licita enclavijado endomedular elástico, fijación de mano y tornillos canulados (osteosíntesis)",
+   "resumen": "Licitación 1952-110-LP26 de Mercado Público, publicada el 7 de diciembre de 2026. Objeto: enclavijado endomedular elástico, fijación de mano y tornillos canulados (osteosíntesis). La convocatoria no informa monto. Cierre de ofertas: 30 de diciembre de 2026.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1952-110-LP26 y ofertar antes del 30 de diciembre de 2026.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1952-110-LP26/cs-sist-enclavijado-endomedular-y-fractura-de-man"
+   },
+   "licitaciones": [
+    {
+     "numero": "1952-110-LP26",
+     "objeto": "Enclavijado endomedular elástico, fijación de mano y tornillos canulados (osteosíntesis). Renglones: Sistema de enclavijado endomedular elástico (48 u.); Fracturas de mano (48 u.); Tornillos canulados endomedulares (120 u.)",
+     "apertura": "2026-12-30",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "traumatologia",
+     "trad": {
+      "en": {
+       "objeto": "Elastic intramedullary nailing, hand fixation and cannulated screws (osteosynthesis)"
+      }
+     }
+    }
+   ],
+   "claves": [
+    "mp:1952-110-LP26"
+   ],
+   "renglones_total": 3,
+   "trad": {
+    "en": {
+     "titulo": "Orthopedics: Hospital de Villarrica tenders elastic intramedullary nailing, hand fixation and cannulated screws (osteosynthesis)",
+     "resumen": "Mercado Público tender 1952-110-LP26, published on December 7, 2026. Scope: elastic intramedullary nailing, hand fixation and cannulated screws (osteosynthesis). The notice does not state an amount. Bids close on December 30, 2026.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1952-110-LP26 and bid before December 30, 2026."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1057503-183-lr26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "diabetes",
+   "etapa": "nueva",
+   "fecha": "2026-12-23",
+   "ambito": "Región Metropolitana",
+   "organismo": "Hospital Padre Alberto Hurtado (San Ramón)",
+   "titulo": "Diabetes: Hospital Padre Alberto Hurtado (San Ramón) licita 4 millones de cintas de glucosa y 2.590 sensores de monitoreo continuo, con equipos en comodato",
+   "resumen": "Licitación 1057503-183-LR26 de Mercado Público, publicada el 23 de diciembre de 2026. Objeto: 4 millones de cintas de glucosa y 2.590 sensores de monitoreo continuo, con equipos en comodato. Monto estimado: CLP 600.000.000. Cierre de ofertas: 25 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1057503-183-LR26 y ofertar antes del 25 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1057503-183-LR26/adquisicion-de-cintas-y-sensores-para-determinacion-de-glucosa-insumos-asociados-y-equipos-en-comodato-por-sistema-de-suministro-para-el-hospital-padre-alberto-hurtado"
+   },
+   "licitaciones": [
+    {
+     "numero": "1057503-183-LR26",
+     "objeto": "4 millones de cintas de glucosa y 2.590 sensores de monitoreo continuo, con equipos en comodato. Renglones: Cinta prueba para determinación glucosa capilar. pacientes ambulatorios en foil individual, (3.150.000 u.); Sensor de control continuo de glicemia. según numeral 3 de las bases técnicas (2.590 u.); Cinta reactiva para determinación de glucosa. (debe informar la glicemia obtenida en cordón (900.000 u.)",
+     "apertura": "2027-01-25",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "diabetes",
+     "trad": {
+      "en": {
+       "objeto": "4 million glucose strips and 2,590 continuous monitoring sensors, with equipment on loan"
+      }
+     },
+     "monto": "CLP 600.000.000"
+    }
+   ],
+   "claves": [
+    "mp:1057503-183-LR26"
+   ],
+   "renglones_total": 3,
+   "trad": {
+    "en": {
+     "titulo": "Diabetes: Hospital Padre Alberto Hurtado (San Ramón) tenders 4 million glucose strips and 2,590 continuous monitoring sensors, with equipment on loan",
+     "resumen": "Mercado Público tender 1057503-183-LR26, published on December 23, 2026. Scope: 4 million glucose strips and 2,590 continuous monitoring sensors, with equipment on loan. Estimated amount: CLP 600.000.000. Bids close on January 25, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1057503-183-LR26 and bid before January 25, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1559-37-lp26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "diabetes",
+   "etapa": "nueva",
+   "fecha": "2026-12-18",
+   "ambito": "Región Metropolitana",
+   "organismo": "Hospital Dr. Félix Bulnes (Santiago)",
+   "titulo": "Diabetes: Hospital Dr. Félix Bulnes (Santiago) licita insulina NPH y aspartato, glucagón y otros medicamentos de endocrinología",
+   "resumen": "Licitación 1559-37-LP26 de Mercado Público, publicada el 18 de diciembre de 2026. Objeto: insulina NPH y aspartato, glucagón y otros medicamentos de endocrinología. Monto estimado: CLP 211.000.000. Cierre de ofertas: 7 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1559-37-LP26 y ofertar antes del 7 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1559-37-LP26/suministros-para-sistema-endocrino-y-metabolismo"
+   },
+   "licitaciones": [
+    {
+     "numero": "1559-37-LP26",
+     "objeto": "Insulina NPH y aspartato, glucagón y otros medicamentos de endocrinología. Renglones: Cinacalcet 60 mg cm rec (52.848 u.); Calcio carbonato 500 mg cm-cp (1.147.512 u.); Glucosa 75 gr sol oral fc 250 ml (720 u.); Calcitriol 0,25 mcg cm-cp (105.600 u.); Glucagon 1 mg/ml jer prell 1 ml (240 u.); Insulina lenta (nph) 100 ui/ml sol iny cartucho 3 ml (8.112 u.); y 1 más",
+     "apertura": "2027-01-07",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "diabetes",
+     "trad": {
+      "en": {
+       "objeto": "NPH and aspart insulin, glucagon and other endocrinology drugs"
+      }
+     },
+     "monto": "CLP 211.000.000"
+    }
+   ],
+   "claves": [
+    "mp:1559-37-LP26"
+   ],
+   "renglones_total": 7,
+   "trad": {
+    "en": {
+     "titulo": "Diabetes: Hospital Dr. Félix Bulnes (Santiago) tenders NPH and aspart insulin, glucagon and other endocrinology drugs",
+     "resumen": "Mercado Público tender 1559-37-LP26, published on December 18, 2026. Scope: NPH and aspart insulin, glucagon and other endocrinology drugs. Estimated amount: CLP 211.000.000. Bids close on January 7, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1559-37-LP26 and bid before January 7, 2027."
+    }
+   }
+  },
+  {
+   "id": "cl-mp-1288-40-lr26",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "diabetes",
+   "etapa": "nueva",
+   "fecha": "2026-12-10",
+   "ambito": "Región Metropolitana",
+   "organismo": "Servicio de Salud Metropolitano Occidente",
+   "titulo": "Diabetes: Servicio de Salud Metropolitano Occidente licita vildagliptina (900.000 comprimidos), insulina cristalina y otros medicamentos",
+   "resumen": "Licitación 1288-40-LR26 de Mercado Público, publicada el 10 de diciembre de 2026. Objeto: vildagliptina (900.000 comprimidos), insulina cristalina y otros medicamentos. La convocatoria no informa monto. Cierre de ofertas: 11 de enero de 2027.",
+   "accion": "Revisar bases y anexos en Mercado Público con el código 1288-40-LR26 y ofertar antes del 11 de enero de 2027.",
+   "fuente": {
+    "nombre": "TodoLicitaciones (datos de Mercado Público)",
+    "url": "https://www.todolicitaciones.cl/licitacion/1288-40-LR26/suministro-medicamentos-ppmm"
+   },
+   "licitaciones": [
+    {
+     "numero": "1288-40-LR26",
+     "objeto": "Vildagliptina (900.000 comprimidos), insulina cristalina y otros medicamentos. Renglones: Etinilestradiol 0,03 + levonorgestrel 0,15 mg (blíster de 28 grageas o comprimidos) (cada (30.000 u.); Estradiol 0,5 mg (gel tópico 35 g) (2.000 u.); Vildagliptina 50 mg (comprimido ranurado y fraccionable envasado en blister) (900.000 u.); Insulina cristalina humana 100 ui/ml (frasco ampolla 10 ml) (100 u.); Test rapido determ de embarazo en orina (lápiz, casette o midstream) (4.000 u.); Levonorgestrel 2x75mg (implante subcutáneo) (200 u.); y 3 más",
+     "apertura": "2027-01-11",
+     "lugar": "Mercado Público · cierre de ofertas",
+     "rubro": "diabetes",
+     "trad": {
+      "en": {
+       "objeto": "Vildagliptin (900,000 tablets), regular insulin and other drugs"
+      }
+     }
+    }
+   ],
+   "claves": [
+    "mp:1288-40-LR26"
+   ],
+   "renglones_total": 9,
+   "trad": {
+    "en": {
+     "titulo": "Diabetes: Servicio de Salud Metropolitano Occidente tenders vildagliptin (900,000 tablets), regular insulin and other drugs",
+     "resumen": "Mercado Público tender 1288-40-LR26, published on December 10, 2026. Scope: vildagliptin (900,000 tablets), regular insulin and other drugs. The notice does not state an amount. Bids close on January 11, 2027.",
+     "accion": "Review the terms and annexes on Mercado Público under code 1288-40-LR26 and bid before January 11, 2027."
+    }
+   }
+  },
   {
    "id": "cl-hdelsalvador-stent-protesis-vasculares-dic2026",
    "nivel": "amarillo",

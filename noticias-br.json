@@ -1,6 +1,98 @@
 {
- "actualizado": "2026-12-25",
+ "actualizado": "2026-12-26",
  "noticias": [
+  {
+   "id": "br-anvisa-re-4980-dexametasona-glicose-dez2026",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "medicamentos",
+   "fecha": "2026-12-23",
+   "ambito": "Brasil",
+   "organismo": "ANVISA",
+   "titulo": "ANVISA retira lotes de dexametasona, Softol y glucosa 50 %, y frena a una farmacia magistral",
+   "resumen": "La RE 4980/2026 ordena retirar el lote 5198859 de dexametasona (Teuto), por partículas; el lote 123924 de Softol (Arese); y el lote GQX de glucosa 50 % (Samtec), por un sedimento negro. También prohíbe vender las fórmulas magistrales de Bentivenha.",
+   "accion": "Hospitales y distribuidores: separar esos lotes, suspender su uso y pedir la devolución al fabricante.",
+   "fuente": {
+    "nombre": "ANVISA",
+    "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-determina-recolhimento-de-tres-medicamentos-e-veda-comercializacao-de-formulas-manipuladas"
+   },
+   "trad": {
+    "en": {
+     "titulo": "ANVISA recalls dexamethasone, Softol and 50% glucose lots and halts a compounding pharmacy",
+     "resumen": "RE 4980/2026 orders the recall of dexamethasone lot 5198859 (Teuto) over particulate matter, Softol lot 123924 (Arese), and 50% glucose lot GQX (Samtec) over a black sediment. It also bans the sale of Bentivenha's compounded formulas.",
+     "accion": "Hospitals and distributors: quarantine these lots, stop using them and request return to the manufacturer."
+    }
+   }
+  },
+  {
+   "id": "br-anvisa-beta-pro-inject-procell-dez2026",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "dispositivos",
+   "fecha": "2026-12-22",
+   "ambito": "Brasil",
+   "organismo": "ANVISA",
+   "titulo": "ANVISA retira el dispositivo médico Beta-Pro Inject, de Procell",
+   "resumen": "ANVISA ordenó retirar y suspender los lotes de Beta-Pro Inject fabricados desde el 13/11/2026 por Procell, por fallas en las buenas prácticas de fabricación. La medida salió en el Diário Oficial del 22/12/2026.",
+   "accion": "Clínicas y distribuidores: revisar la fecha de fabricación y no usar ni vender unidades posteriores al 13/11/2026.",
+   "fuente": {
+    "nombre": "Terra",
+    "url": "https://www.terra.com.br/vida-e-estilo/saude/anvisa-determina-apreensao-de-incensos-e-recolhimento-de-dispositivo-medico-veja-produtos-afetados,e27005c98110f1b841968106b85e9b71oqw5n25i.html"
+   },
+   "trad": {
+    "en": {
+     "titulo": "ANVISA recalls Procell's Beta-Pro Inject medical device",
+     "resumen": "ANVISA ordered the recall and suspension of Beta-Pro Inject lots made by Procell since 13 November 2026, over failures in good manufacturing practice. The measure was published in the Official Gazette on 22 December 2026.",
+     "accion": "Clinics and distributors: check the manufacturing date and do not use or sell units made after 13 November 2026."
+    }
+   }
+  },
+  {
+   "id": "br-orcamento-saude-2027-dez2026",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "otros",
+   "fecha": "2026-12-22",
+   "ambito": "Brasil",
+   "organismo": "Ministério da Saúde",
+   "titulo": "Brasil: el presupuesto de salud de 2027 será de R$ 299.600 millones",
+   "resumen": "El Congreso aprobó R$ 299.600 millones para el Ministerio de Salud en 2027, R$ 29.000 millones más que en 2026. Farmácia Popular tendrá R$ 8.000 millones. Falta la sanción presidencial.",
+   "accion": "Proveedores del SUS: usar el dato para proyectar ventas de 2027 y seguir la sanción del presupuesto.",
+   "fuente": {
+    "nombre": "Ministério da Saúde",
+    "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/saude-tera-o-maior-orcamento-da-historia-em-2027-r-299-6-bilhoes"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Brazil: the 2027 health budget will be R$ 299.6 billion",
+     "resumen": "Congress approved R$ 299.6 billion for the Ministry of Health in 2027, R$ 29 billion more than in 2026. Farmácia Popular will receive R$ 8 billion. Presidential sanction is pending.",
+     "accion": "SUS suppliers: use the figure for 2027 sales forecasts and follow the budget's sanction."
+    }
+   }
+  },
+  {
+   "id": "br-anvisa-consist-implantes-dentales-dez2026",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "dispositivos",
+   "fecha": "2026-12-15",
+   "ambito": "Brasil",
+   "organismo": "ANVISA",
+   "titulo": "ANVISA retira los componentes para implantes dentales Consist",
+   "resumen": "ANVISA mandó retirar los componentes para implantes odontológicos marca Consist fabricados desde el 19/5/2026 y prohibió fabricarlos, distribuirlos y venderlos. Se habían detectado seis irregularidades críticas y otras 34 fallas.",
+   "accion": "Distribuidores y clínicas odontológicas: retirar del stock los componentes Consist alcanzados y buscar reemplazo compatible.",
+   "fuente": {
+    "nombre": "ND Mais",
+    "url": "https://ndmais.com.br/saude/anvisa-determina-recolhimento-de-componentes-usados-em-implantes-dentarios-apos-identificar-seis-irregularidades-criticas-e-outras-34-falhas/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "ANVISA recalls Consist dental implant components",
+     "resumen": "ANVISA ordered the recall of Consist dental implant components made since 19 May 2026 and banned their manufacture, distribution and sale. Six critical irregularities and 34 other failures had been found.",
+     "accion": "Distributors and dental clinics: remove affected Consist components from stock and find a compatible replacement."
+    }
+   }
+  },
   {
    "id": "br-pncp-00394452000103-1-026619-2026-cirugia",
    "nivel": "amarillo",

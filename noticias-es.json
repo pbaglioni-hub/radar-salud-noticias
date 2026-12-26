@@ -2,6 +2,479 @@
  "actualizado": "2026-12-26",
  "noticias": [
   {
+   "id": "es-aemps-xenpozyme-desabastecimiento-dic2026",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "medicamentos",
+   "fecha": "2026-12-22",
+   "ambito": "España",
+   "organismo": "AEMPS",
+   "titulo": "España: faltará Xenpozyme desde enero de 2027",
+   "resumen": "La AEMPS informó un problema de suministro de Xenpozyme (Sanofi), polvo para perfusión, previsto entre enero de 2027 y mediados de 2030.",
+   "accion": "Farmacias hospitalarias: identificar a los pacientes en tratamiento y seguir las indicaciones de la nota de la AEMPS.",
+   "fuente": {
+    "nombre": "AEMPS",
+    "url": "https://www.aemps.gob.es/informa/la-aemps-informa-del-problema-de-suministro-del-medicamento-xenpozyme-polvo-para-concentrado-para-solucion-para-perfusion/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Spain: Xenpozyme shortage from January 2027",
+     "resumen": "AEMPS reported a supply problem with Xenpozyme (Sanofi), powder for infusion, expected between January 2027 and mid-2030.",
+     "accion": "Hospital pharmacies: identify patients on treatment and follow the instructions in the AEMPS notice."
+    }
+   }
+  },
+  {
+   "id": "es-aemps-multidrog-saliva-retirada-dic2026",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "dispositivos",
+   "fecha": "2026-12-21",
+   "ambito": "España",
+   "organismo": "AEMPS",
+   "titulo": "España retira lotes de los test Multidrog de drogas en saliva",
+   "resumen": "La AEMPS informó el cese de comercialización y la retirada de determinados lotes de las pruebas rápidas Multidrog, de uso profesional, para detectar drogas en saliva. Las fabrica Anhui Formaster y las importa Prim S.A.",
+   "accion": "Centros y distribuidores: revisar los lotes en la nota de la AEMPS, dejar de usarlos y devolverlos al proveedor.",
+   "fuente": {
+    "nombre": "AEMPS",
+    "url": "https://www.aemps.gob.es/informa/la-aemps-informa-del-cese-de-comercializacion-y-retirada-del-mercado-de-determinados-lotes-de-pruebas-rapidas-de-uso-profesional-multidrog-para-la-deteccion-de-drogas-en-saliva/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Spain recalls lots of Multidrog saliva drug tests",
+     "resumen": "AEMPS reported the end of sale and recall of certain lots of Multidrog professional rapid tests for detecting drugs in saliva. They are made by Anhui Formaster and imported by Prim S.A.",
+     "accion": "Centers and distributors: check the lots in the AEMPS notice, stop using them and return them to the supplier."
+    }
+   }
+  },
+  {
+   "id": "es-ics-instrumental-un-solo-uso-ene2027",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cirugia",
+   "fecha": "2026-12-03",
+   "ambito": "España (Cataluña)",
+   "organismo": "Institut Català de la Salut",
+   "titulo": "Cataluña: instrumental de un solo uso por 220.006 €",
+   "resumen": "Institut Català de la Salut licita: Instrumental y accesorios de un solo uso. Expediente ICSCC00-2027-53. Presupuesto base: 220.006,48 €. Las ofertas se reciben hasta el 8/1/2027 a las 13:00.",
+   "accion": "Proveedores del rubro: revisar los pliegos en la plataforma de contratación y ofertar antes del 8/1/2027 a las 13:00.",
+   "fuente": {
+    "nombre": "Infoconcurso",
+    "url": "https://www.infoconcurso.com/2026/2427586-1101486342-instrumental-i-accessoris-d-un-sol-us"
+   },
+   "licitaciones": [
+    {
+     "numero": "ICSCC00-2027-53",
+     "objeto": "Instrumental y accesorios de un solo uso",
+     "apertura": "2027-01-08",
+     "hora": "13:00",
+     "monto": "220.006,48 €",
+     "lugar": "· cierre de ofertas",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Single-use instruments and accessories"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "Catalonia: single-use instruments worth €220,006",
+     "resumen": "Institut Català de la Salut is tendering: Single-use instruments and accessories. File ICSCC00-2027-53. Base budget: 220.006,48 €. Bids are accepted until 2027-01-08 at 13:00.",
+     "accion": "Suppliers: review the tender documents on the procurement platform and bid before 2027-01-08 at 13:00."
+    }
+   }
+  },
+  {
+   "id": "es-osakidetza-pinzas-bipolares-neurocirugia-ene2027",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cirugia",
+   "fecha": "2026-12-02",
+   "ambito": "España (País Vasco)",
+   "organismo": "Osakidetza",
+   "titulo": "País Vasco: pinzas bipolares para neurocirugía por 841.072 €",
+   "resumen": "Osakidetza licita: Pinzas bipolares para neurocirugía. Expediente 2026/02321. Presupuesto base: 841.072,05 €. Las ofertas se reciben hasta el 11/1/2027 a las 14:30.",
+   "accion": "Proveedores del rubro: revisar los pliegos en la plataforma de contratación y ofertar antes del 11/1/2027 a las 14:30.",
+   "fuente": {
+    "nombre": "Infoconcurso",
+    "url": "https://www.infoconcurso.com/2026/vizcaya/2426651-suministro-de-pinzas-bipolares-para-el-servicio-de-neurocirugia"
+   },
+   "licitaciones": [
+    {
+     "numero": "2026/02321",
+     "objeto": "Pinzas bipolares para neurocirugía",
+     "apertura": "2027-01-11",
+     "hora": "14:30",
+     "monto": "841.072,05 €",
+     "lugar": "· cierre de ofertas",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Bipolar forceps for neurosurgery"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "Basque Country: bipolar forceps for neurosurgery worth €841,072",
+     "resumen": "Osakidetza is tendering: Bipolar forceps for neurosurgery. File 2026/02321. Base budget: 841.072,05 €. Bids are accepted until 2027-01-11 at 14:30.",
+     "accion": "Suppliers: review the tender documents on the procurement platform and bid before 2027-01-11 at 14:30."
+    }
+   }
+  },
+  {
+   "id": "es-vic-equipamiento-dos-quirofanos-ene2027",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cirugia",
+   "fecha": "2026-11-30",
+   "ambito": "España (Cataluña)",
+   "organismo": "Consorci Hospitalari de Vic",
+   "titulo": "El hospital de Vic equipa dos quirófanos nuevos por 479.188 €",
+   "resumen": "Consorci Hospitalari de Vic licita: Equipamiento de los dos nuevos quirófanos del Hospital Universitari de Vic. Expediente C6103-02-2026-043. Presupuesto base: 479.188,41 €. Las ofertas se reciben hasta el 5/1/2027 a las 13:00.",
+   "accion": "Proveedores del rubro: revisar los pliegos en la plataforma de contratación y ofertar antes del 5/1/2027 a las 13:00.",
+   "fuente": {
+    "nombre": "Infoconcurso",
+    "url": "https://www.infoconcurso.com/2026/2425192-c6103-02-2026-043-subministrament-de-l-equipament-dels-dos-nous-quirofans-de-l-area-quirurgica-de-l-hospital-universitari-de-vic"
+   },
+   "licitaciones": [
+    {
+     "numero": "C6103-02-2026-043",
+     "objeto": "Equipamiento de los dos nuevos quirófanos del Hospital Universitari de Vic",
+     "apertura": "2027-01-05",
+     "hora": "13:00",
+     "monto": "479.188,41 €",
+     "lugar": "· cierre de ofertas",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Equipment for the two new operating rooms at Hospital Universitari de Vic"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "Vic hospital equips two new operating rooms for €479,188",
+     "resumen": "Consorci Hospitalari de Vic is tendering: Equipment for the two new operating rooms at Hospital Universitari de Vic. File C6103-02-2026-043. Base budget: 479.188,41 €. Bids are accepted until 2027-01-05 at 13:00.",
+     "accion": "Suppliers: review the tender documents on the procurement platform and bid before 2027-01-05 at 13:00."
+    }
+   }
+  },
+  {
+   "id": "es-fremap-ortoprotesis-ene2027",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "traumatologia",
+   "fecha": "2026-11-29",
+   "ambito": "España",
+   "organismo": "FREMAP",
+   "titulo": "FREMAP compra sistemas de suspensión y ortesis por 480.530 €",
+   "resumen": "FREMAP licita: Sistemas de suspensión para miembro inferior y superior y ortesis de miembro inferior. Expediente LICT/99/139/2026/0135. Presupuesto base: 480.529,65 €. Las ofertas se reciben hasta el 14/1/2027 a las 14:00.",
+   "accion": "Proveedores del rubro: revisar los pliegos en la plataforma de contratación y ofertar antes del 14/1/2027 a las 14:00.",
+   "fuente": {
+    "nombre": "Infoconcurso",
+    "url": "https://www.infoconcurso.com/2026/2424440-contratacion-del-suministro-de-sistemas-de-suspension-miembro-inferior-y-superior-y-de-ortesis-para-miembro-inferior-para-las-unidades-de"
+   },
+   "licitaciones": [
+    {
+     "numero": "LICT/99/139/2026/0135",
+     "objeto": "Sistemas de suspensión para miembro inferior y superior y ortesis de miembro inferior",
+     "apertura": "2027-01-14",
+     "hora": "14:00",
+     "monto": "480.529,65 €",
+     "lugar": "· cierre de ofertas",
+     "rubro": "traumatologia",
+     "trad": {
+      "en": {
+       "objeto": "Suspension systems for lower and upper limbs and lower-limb orthoses"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "FREMAP buys suspension systems and orthoses worth €480,530",
+     "resumen": "FREMAP is tendering: Suspension systems for lower and upper limbs and lower-limb orthoses. File LICT/99/139/2026/0135. Base budget: 480.529,65 €. Bids are accepted until 2027-01-14 at 14:00.",
+     "accion": "Suppliers: review the tender documents on the procurement platform and bid before 2027-01-14 at 14:00."
+    }
+   }
+  },
+  {
+   "id": "es-osakidetza-araba-implantes-endoscopia-digestiva-ene2027",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cirugia",
+   "fecha": "2026-11-27",
+   "ambito": "España (País Vasco)",
+   "organismo": "Osakidetza – OSI Araba",
+   "titulo": "Álava: implantes de endoscopia digestiva por 563.590 €",
+   "resumen": "Osakidetza – OSI Araba licita: Implantes de endoscopia digestiva. Expediente 2026/02298. Presupuesto base: 563.590 €. Las ofertas se reciben hasta el 12/1/2027 a las 12:00.",
+   "accion": "Proveedores del rubro: revisar los pliegos en la plataforma de contratación y ofertar antes del 12/1/2027 a las 12:00.",
+   "fuente": {
+    "nombre": "Infoconcurso",
+    "url": "https://www.infoconcurso.com/2026/alava/2423750-suministro-de-implantes-de-endoscopia-digestiva-con-destino-a-la-osi-araba"
+   },
+   "licitaciones": [
+    {
+     "numero": "2026/02298",
+     "objeto": "Implantes de endoscopia digestiva",
+     "apertura": "2027-01-12",
+     "hora": "12:00",
+     "monto": "563.590 €",
+     "lugar": "· cierre de ofertas",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Digestive endoscopy implants"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "Álava: digestive endoscopy implants worth €563,590",
+     "resumen": "Osakidetza – OSI Araba is tendering: Digestive endoscopy implants. File 2026/02298. Base budget: 563.590 €. Bids are accepted until 2027-01-12 at 12:00.",
+     "accion": "Suppliers: review the tender documents on the procurement platform and bid before 2027-01-12 at 12:00."
+    }
+   }
+  },
+  {
+   "id": "es-ibsalut-dispositivos-puncion-ene2027",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "dispositivos",
+   "fecha": "2026-11-27",
+   "ambito": "España (Baleares)",
+   "organismo": "Servei de Salut de les Illes Balears",
+   "titulo": "Baleares: dispositivos automáticos de punción por 159.409 €",
+   "resumen": "Servei de Salut de les Illes Balears licita: Dispositivos automáticos de punción y accesorios. Expediente SSCC AM 368/26. Presupuesto base: 159.409,10 €. Las ofertas se reciben hasta el 4/1/2027 a las 17:00.",
+   "accion": "Proveedores del rubro: revisar los pliegos en la plataforma de contratación y ofertar antes del 4/1/2027 a las 17:00.",
+   "fuente": {
+    "nombre": "Infoconcurso",
+    "url": "https://www.infoconcurso.com/2026/2423744-dispositivos-automaticos-de-puncion-y-accesorios-para-los-centros-dependientes-del-servei-de-salut-de-les-illes-balears"
+   },
+   "licitaciones": [
+    {
+     "numero": "SSCC AM 368/26",
+     "objeto": "Dispositivos automáticos de punción y accesorios",
+     "apertura": "2027-01-04",
+     "hora": "17:00",
+     "monto": "159.409,10 €",
+     "lugar": "· cierre de ofertas",
+     "rubro": "dispositivos",
+     "trad": {
+      "en": {
+       "objeto": "Automatic puncture devices and accessories"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "Balearic Islands: automatic puncture devices worth €159,409",
+     "resumen": "Servei de Salut de les Illes Balears is tendering: Automatic puncture devices and accessories. File SSCC AM 368/26. Base budget: 159.409,10 €. Bids are accepted until 2027-01-04 at 17:00.",
+     "accion": "Suppliers: review the tender documents on the procurement platform and bid before 2027-01-04 at 17:00."
+    }
+   }
+  },
+  {
+   "id": "es-sas-granada-plataformas-hemodinamicas-gasto-cardiaco-dic2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-11-26",
+   "ambito": "España (Andalucía)",
+   "organismo": "Servicio Andaluz de Salud",
+   "titulo": "Granada: plataformas para medir el gasto cardíaco por 1,89 M€; cierra el 28/12",
+   "resumen": "Servicio Andaluz de Salud licita: Arrendamiento de plataformas hemodinámicas avanzadas para medir el gasto cardíaco y su fungible, para anestesia, reanimación y UCI de Granada. Expediente CONTR 2026 0000276509. Presupuesto base: 1.887.540 €. Las ofertas se reciben hasta el 28/12/2026 a las 15:00.",
+   "accion": "Proveedores del rubro: revisar los pliegos en la plataforma de contratación y ofertar antes del 28/12/2026 a las 15:00.",
+   "fuente": {
+    "nombre": "Infoconcurso",
+    "url": "https://www.infoconcurso.com/2026/granada/2423032-0000583-2026-suministro-en-regimen-arrendamiento-sin-opcion-de-compra-de-plataformas-hemodinamicas-avanzadas-para-la-medicion-del-gasto-cardiaco-con"
+   },
+   "licitaciones": [
+    {
+     "numero": "CONTR 2026 0000276509",
+     "objeto": "Arrendamiento de plataformas hemodinámicas avanzadas para medir el gasto cardíaco y su fungible, para anestesia, reanimación y UCI de Granada",
+     "apertura": "2026-12-28",
+     "hora": "15:00",
+     "monto": "1.887.540 €",
+     "lugar": "· cierre de ofertas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Lease of advanced hemodynamic platforms for cardiac output monitoring plus consumables, for anesthesia, recovery and ICU in Granada"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "Granada: cardiac output monitoring platforms for €1.89M; closes 28 December",
+     "resumen": "Servicio Andaluz de Salud is tendering: Lease of advanced hemodynamic platforms for cardiac output monitoring plus consumables, for anesthesia, recovery and ICU in Granada. File CONTR 2026 0000276509. Base budget: 1.887.540 €. Bids are accepted until 2026-12-28 at 15:00.",
+     "accion": "Suppliers: review the tender documents on the procurement platform and bid before 2026-12-28 at 15:00."
+    }
+   }
+  },
+  {
+   "id": "es-sermas-neuroestimulacion-dolor-cronico-ene2027",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "dispositivos",
+   "fecha": "2026-11-26",
+   "ambito": "España (Madrid)",
+   "organismo": "Servicio Madrileño de Salud",
+   "titulo": "Madrid licita neuroestimuladores y bombas de infusión para dolor crónico por 5,4 M€",
+   "resumen": "Servicio Madrileño de Salud licita: Sistemas implantables de estimulación e infusión para dolor crónico y material de implantación. Expediente AM PA SUM 09/2026. Presupuesto base: 5.433.238,86 €. Las ofertas se reciben hasta el 11/1/2027.",
+   "accion": "Proveedores del rubro: revisar los pliegos en la plataforma de contratación y ofertar antes del 11/1/2027.",
+   "fuente": {
+    "nombre": "Infoconcurso",
+    "url": "https://www.infoconcurso.com/2026/2423002-la-adquisicion-de-sistemas-implantables-de-estimulacion-e-infusion-para-tratamiento-del-dolor-cronico-asi-como-el-material-especifico-para-su"
+   },
+   "licitaciones": [
+    {
+     "numero": "AM PA SUM 09/2026",
+     "objeto": "Sistemas implantables de estimulación e infusión para dolor crónico y material de implantación",
+     "apertura": "2027-01-11",
+     "monto": "5.433.238,86 €",
+     "lugar": "· cierre de ofertas",
+     "rubro": "dispositivos",
+     "trad": {
+      "en": {
+       "objeto": "Implantable stimulation and infusion systems for chronic pain and implantation material"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "Madrid tenders neurostimulators and infusion pumps for chronic pain worth €5.4M",
+     "resumen": "Servicio Madrileño de Salud is tendering: Implantable stimulation and infusion systems for chronic pain and implantation material. File AM PA SUM 09/2026. Base budget: 5.433.238,86 €. Bids are accepted until 2027-01-11.",
+     "accion": "Suppliers: review the tender documents on the procurement platform and bid before 2027-01-11."
+    }
+   }
+  },
+  {
+   "id": "es-miguel-servet-cirugia-cornetes-ene2027",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cirugia",
+   "fecha": "2026-11-26",
+   "ambito": "España (Aragón)",
+   "organismo": "Servicio Aragonés de Salud – Hospital Miguel Servet",
+   "titulo": "Zaragoza: dispositivos para cirugía de cornetes por 206.180 €",
+   "resumen": "Servicio Aragonés de Salud – Hospital Miguel Servet licita: Dispositivos para cirugía de cornetes (otorrinolaringología). Expediente SAS_Z2_2027_PA_28. Presupuesto base: 206.180 €. Las ofertas se reciben hasta el 4/1/2027 a las 14:00.",
+   "accion": "Proveedores del rubro: revisar los pliegos en la plataforma de contratación y ofertar antes del 4/1/2027 a las 14:00.",
+   "fuente": {
+    "nombre": "Infoconcurso",
+    "url": "https://www.infoconcurso.com/2026/zaragoza/2422426-suministro-de-dispositivos-para-la-cirugia-de-cornetes-para-el-servicio-de-otorrinolaringologia-del-hospital-universitario-miguel-servet-de-zaragoza"
+   },
+   "licitaciones": [
+    {
+     "numero": "SAS_Z2_2027_PA_28",
+     "objeto": "Dispositivos para cirugía de cornetes (otorrinolaringología)",
+     "apertura": "2027-01-04",
+     "hora": "14:00",
+     "monto": "206.180 €",
+     "lugar": "· cierre de ofertas",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Devices for turbinate surgery (ENT)"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "Zaragoza: turbinate surgery devices worth €206,180",
+     "resumen": "Servicio Aragonés de Salud – Hospital Miguel Servet is tendering: Devices for turbinate surgery (ENT). File SAS_Z2_2027_PA_28. Base budget: 206.180 €. Bids are accepted until 2027-01-04 at 14:00.",
+     "accion": "Suppliers: review the tender documents on the procurement platform and bid before 2027-01-04 at 14:00."
+    }
+   }
+  },
+  {
+   "id": "es-mutua-universal-osteosintesis-protesis-ene2027",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "traumatologia",
+   "fecha": "2026-11-25",
+   "ambito": "España (Cataluña)",
+   "organismo": "Mutua Universal",
+   "titulo": "Mutua Universal compra osteosíntesis y prótesis para Barcelona",
+   "resumen": "Mutua Universal licita: Implantes quirúrgicos: material de osteosíntesis y prótesis, para Barcelona. Expediente 037-2026-0364. Presupuesto base: 105.000 €. Las ofertas se reciben hasta el 12/1/2027 a las 14:00.",
+   "accion": "Proveedores del rubro: revisar los pliegos en la plataforma de contratación y ofertar antes del 12/1/2027 a las 14:00.",
+   "fuente": {
+    "nombre": "Infoconcurso",
+    "url": "https://www.infoconcurso.com/2026/2422251-contratacion-del-suministro-de-implantes-quirurgicos-material-de-osteosintesis-protesis-quirurgicas-para-el-area-de-control-hospitalario-de-mutua"
+   },
+   "licitaciones": [
+    {
+     "numero": "037-2026-0364",
+     "objeto": "Implantes quirúrgicos: material de osteosíntesis y prótesis, para Barcelona",
+     "apertura": "2027-01-12",
+     "hora": "14:00",
+     "monto": "105.000 €",
+     "lugar": "· cierre de ofertas",
+     "rubro": "traumatologia",
+     "trad": {
+      "en": {
+       "objeto": "Surgical implants: osteosynthesis material and prostheses, for Barcelona"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "Mutua Universal buys osteosynthesis material and prostheses for Barcelona",
+     "resumen": "Mutua Universal is tendering: Surgical implants: osteosynthesis material and prostheses, for Barcelona. File 037-2026-0364. Base budget: 105.000 €. Bids are accepted until 2027-01-12 at 14:00.",
+     "accion": "Suppliers: review the tender documents on the procurement platform and bid before 2027-01-12 at 14:00."
+    }
+   }
+  },
+  {
+   "id": "es-getafe-vitrectomia-ene2027",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cirugia",
+   "fecha": "2026-11-25",
+   "ambito": "España (Madrid)",
+   "organismo": "Hospital Universitario de Getafe",
+   "titulo": "Getafe: material para vitrectomía por 76.296 €",
+   "resumen": "Hospital Universitario de Getafe licita: Material fungible para vitrectomía sencilla y combinada. Expediente A/SUM-034878/2026. Presupuesto base: 76.296 €. Las ofertas se reciben hasta el 7/1/2027.",
+   "accion": "Proveedores del rubro: revisar los pliegos en la plataforma de contratación y ofertar antes del 7/1/2027.",
+   "fuente": {
+    "nombre": "Infoconcurso",
+    "url": "https://www.infoconcurso.com/2026/2421673-suministro-de-material-fungible-para-vitrectomia-sencilla-y-combinada-para-el-hospital-universitario-de-getafe"
+   },
+   "licitaciones": [
+    {
+     "numero": "A/SUM-034878/2026",
+     "objeto": "Material fungible para vitrectomía sencilla y combinada",
+     "apertura": "2027-01-07",
+     "monto": "76.296 €",
+     "lugar": "· cierre de ofertas",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Consumables for simple and combined vitrectomy"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "Getafe: vitrectomy consumables worth €76,296",
+     "resumen": "Hospital Universitario de Getafe is tendering: Consumables for simple and combined vitrectomy. File A/SUM-034878/2026. Base budget: 76.296 €. Bids are accepted until 2027-01-07.",
+     "accion": "Suppliers: review the tender documents on the procurement platform and bid before 2027-01-07."
+    }
+   }
+  },
+  {
    "id": "es-ted-201f56c0-2797-49ff-ba92-83dfd5a48132-imagenes",
    "nivel": "amarillo",
    "tipo": "licitacion",
@@ -4084,35 +4557,36 @@
    "nivel": "amarillo",
    "tipo": "licitacion",
    "rubro": "cardiovascular",
-   "fecha": "2026-12-10",
+   "fecha": "2026-12-16",
    "ambito": "España (Cataluña)",
    "organismo": "Institut Català de la Salut (ICS) - Gerència de compres",
    "titulo": "El ICS licita el suministro agregado de implantes cardíacos para sus centros",
-   "resumen": "El Institut Català de la Salut publicó en TED el expediente 1101488226 para el suministro agregado de implantes cardíacos destinado a sus centros dependientes, con fecha límite de ofertas el 15 de enero de 2027.",
-   "accion": "Proveedores de implantes cardíacos: presentar oferta antes del 15/1/2027.",
+   "resumen": "El Institut Català de la Salut publicó en TED el expediente 1101488226 para el suministro agregado de implantes cardíacos destinado a sus centros dependientes, con plazo ampliado: las ofertas se reciben hasta el 22 de enero de 2027 a las 14:00 (antes, 15 de enero; aviso TED 874691-2026).",
+   "accion": "Proveedores de implantes cardíacos: presentar oferta antes del 22/1/2027.",
    "fuente": {
-    "nombre": "TED (Diario Oficial de la UE) – aviso 860442-2026",
-    "url": "https://ted.europa.eu/es/notice/-/detail/860442-2026"
+    "nombre": "TED (Diario Oficial de la UE) – aviso 874691-2026 (ampliación de plazo)",
+    "url": "https://ted.europa.eu/es/notice/-/detail/874691-2026"
    },
    "licitaciones": [
     {
      "numero": "TED 860442-2026 – Expediente 1101488226",
      "objeto": "Suministro agregado de implantes cardíacos",
-     "apertura": "2027-01-15",
+     "apertura": "2027-01-22",
      "lugar": "· cierre de ofertas",
      "rubro": "cardiovascular",
      "trad": {
       "en": {
        "objeto": "Aggregated supply of cardiac implants"
       }
-     }
+     },
+     "hora": "14:00"
     }
    ],
    "trad": {
     "en": {
      "titulo": "ICS tenders aggregated supply of cardiac implants for its centers",
-     "resumen": "Institut Català de la Salut published tender file 1101488226 on TED for the aggregated supply of cardiac implants for its network of centers, with a bid deadline of 15 January 2027.",
-     "accion": "Cardiac implant suppliers: submit a bid before 15/1/2027."
+     "resumen": "Institut Català de la Salut published tender file 1101488226 on TED for the aggregated supply of cardiac implants for its network of centers, with an extended deadline: bids are accepted until 22 January 2027 at 14:00 (previously 15 January; TED notice 874691-2026).",
+     "accion": "Cardiac implant suppliers: submit a bid before 22 January 2027."
     }
    }
   },
@@ -4144,22 +4618,22 @@
    "nivel": "amarillo",
    "tipo": "licitacion",
    "rubro": "cardiovascular",
-   "fecha": "2026-12-10",
+   "fecha": "2026-12-21",
    "ambito": "España (Cataluña)",
    "organismo": "Consorci Hospital Clínic de Barcelona (HCB)",
    "titulo": "El Hospital Clínic de Barcelona licita material fungible de hemodinámica y catéteres",
-   "resumen": "El Consorci Hospital Clínic de Barcelona publicó en TED el expediente 2026-145 para el suministro de material fungible de hemodinámica y catéteres. Un primer aviso (TED 842430-2026, 3/12/2026) fijaba como fecha límite de ofertas el 11/1/2027; una rectificación posterior (TED 860205-2026, 10/12/2026) amplió el plazo al 18/1/2027, fecha vigente.",
-   "accion": "Proveedores de material fungible de hemodinámica (catéteres, guías, introductores) presentar oferta antes del 18/1/2027.",
+   "resumen": "El Consorci Hospital Clínic de Barcelona publicó en TED el expediente 2026-145 para el suministro de material fungible de hemodinámica y catéteres. Un primer aviso (TED 842430-2026, 3/12/2026) fijaba como fecha límite de ofertas el 11/1/2027; una rectificación posterior (TED 860205-2026, 10/12/2026) lo llevó al 18/1/2027 y el aviso TED 887872-2026 (21/12/2026) lo extendió al 25/1/2027, fecha vigente. Presupuesto base: 3.129.253,75 €.",
+   "accion": "Proveedores de material fungible de hemodinámica (catéteres, guías, introductores) presentar oferta antes del 25/1/2027.",
    "comentario": "Es una licitación recurrente de insumos fungibles de hemodinamia de un centro de referencia cardiovascular español; la ampliación del plazo de ofertas suele anticipar un pliego técnico más exigente o una revisión de lotes antes de la adjudicación.",
    "fuente": {
-    "nombre": "TED (Diario Oficial de la UE) – aviso 860205-2026 (rectificación de 842430-2026)",
-    "url": "https://ted.europa.eu/es/notice/-/detail/860205-2026"
+    "nombre": "TED (Diario Oficial de la UE) – aviso 887872-2026 (rectificación)",
+    "url": "https://ted.europa.eu/es/notice/-/detail/887872-2026"
    },
    "licitaciones": [
     {
      "numero": "TED 860205-2026 – Expediente 2026-145",
      "objeto": "Material fungible de hemodinámica y catéteres",
-     "apertura": "2027-01-18",
+     "apertura": "2027-01-25",
      "lugar": "· cierre de ofertas",
      "rubro": "cardiovascular",
      "trad": {
@@ -4172,8 +4646,8 @@
    "trad": {
     "en": {
      "titulo": "Hospital Clínic de Barcelona tenders hemodynamics consumables and catheters",
-     "resumen": "Consorci Hospital Clínic de Barcelona published tender file 2026-145 on TED for the supply of hemodynamics consumables and catheters. An initial notice (TED 842430-2026, 12/3/2026) set a bid deadline of 1/11/2027; a later rectification (TED 860205-2026, 12/10/2026) extended the deadline to 1/18/2027, which is the deadline now in force.",
-     "accion": "Suppliers of hemodynamics consumables (catheters, guidewires, introducers): submit a bid before 1/18/2027.",
+     "resumen": "Consorci Hospital Clínic de Barcelona published tender file 2026-145 on TED for the supply of hemodynamics consumables and catheters. An initial notice (TED 842430-2026, 12/3/2026) set a bid deadline of 1/11/2027; a later rectification (TED 860205-2026, 12/10/2026) moved it to 1/18/2027, and notice TED 887872-2026 (12/21/2026) extended it to 1/25/2027, the deadline now in force. Base budget: €3,129,253.75.",
+     "accion": "Suppliers of hemodynamics consumables (catheters, guidewires, introducers): submit a bid before 1/25/2027.",
      "comentario": "A recurring tender for hemodynamics consumables at a leading Spanish cardiovascular referral center; the deadline extension often precedes a more demanding technical specification or a lot revision before award."
     }
    }
@@ -6532,59 +7006,62 @@
    "nivel": "amarillo",
    "tipo": "licitacion",
    "rubro": "imagenes",
-   "fecha": "2026-11-27",
+   "fecha": "2026-12-14",
    "ambito": "España (Ceuta y Melilla)",
    "organismo": "Instituto Nacional de Gestión Sanitaria (INGESA)",
-   "titulo": "INGESA licita cinco equipos de resonancia magnética para sus hospitales",
-   "resumen": "El Instituto Nacional de Gestión Sanitaria (INGESA) publicó en TED una licitación dividida en cinco lotes de equipos de resonancia magnética (1.5T y 3T, incluyendo un equipo de bajo campo), con fecha límite de ofertas el 30 de diciembre de 2026.",
-   "accion": "Fabricantes y distribuidores de equipos de RM: presentar oferta antes del 30/12/2026.",
+   "titulo": "INGESA licita cinco equipos de resonancia magnética para sus hospitales; plazo ampliado al 20/1/2027",
+   "resumen": "El Instituto Nacional de Gestión Sanitaria (INGESA) publicó en TED una licitación dividida en cinco lotes de equipos de resonancia magnética (1.5T y 3T, incluyendo un equipo de bajo campo), por 95.310.845,80 €. El aviso TED 865374-2026 (14/12/2026) amplió el plazo de ofertas del 30/12/2026 al 20/1/2027 a las 23:59.",
+   "accion": "Fabricantes y distribuidores de equipos de RM: presentar oferta antes del 20/1/2027.",
    "fuente": {
-    "nombre": "TED (Diario Oficial de la UE) – aviso 825403-2026",
-    "url": "https://ted.europa.eu/es/notice/-/detail/825403-2026"
+    "nombre": "TED (Diario Oficial de la UE) – aviso 865374-2026 (prórroga de 825403-2026)",
+    "url": "https://ted.europa.eu/es/notice/-/detail/865374-2026"
    },
    "licitaciones": [
     {
      "numero": "TED 825403-2026 – Equipo RM 1.5T Tipo 1",
      "objeto": "Equipo de resonancia magnética 1.5 Tesla, Tipo 1",
-     "apertura": "2026-12-30",
+     "apertura": "2027-01-20",
      "lugar": "· cierre de ofertas",
      "rubro": "imagenes",
      "trad": {
       "en": {
        "objeto": "1.5 Tesla MRI system, Type 1"
       }
-     }
+     },
+     "hora": "23:59"
     },
     {
      "numero": "TED 825403-2026 – Equipo RM 3T Tipo 3",
      "objeto": "Equipo de resonancia magnética 3 Tesla, Tipo 3",
-     "apertura": "2026-12-30",
+     "apertura": "2027-01-20",
      "lugar": "· cierre de ofertas",
      "rubro": "imagenes",
      "trad": {
       "en": {
        "objeto": "3 Tesla MRI system, Type 3"
       }
-     }
+     },
+     "hora": "23:59"
     },
     {
      "numero": "TED 825403-2026 – Equipo de bajo campo Tipo 5",
      "objeto": "Equipo de resonancia magnética de bajo campo, Tipo 5",
-     "apertura": "2026-12-30",
+     "apertura": "2027-01-20",
      "lugar": "· cierre de ofertas",
      "rubro": "imagenes",
      "trad": {
       "en": {
        "objeto": "Low-field MRI system, Type 5"
       }
-     }
+     },
+     "hora": "23:59"
     }
    ],
    "trad": {
     "en": {
-     "titulo": "INGESA tenders five MRI systems for its hospitals",
-     "resumen": "Instituto Nacional de Gestión Sanitaria (INGESA) published on TED a tender split into five lots of MRI systems (1.5T and 3T, including a low-field unit), with a bid deadline of 30 December 2026.",
-     "accion": "MRI manufacturers and distributors: submit a bid before 30/12/2026."
+     "titulo": "INGESA tenders five MRI systems for its hospitals; deadline extended to 20 January 2027",
+     "resumen": "Instituto Nacional de Gestión Sanitaria (INGESA) published on TED a tender split into five lots of MRI systems (1.5T and 3T, including a low-field unit), worth €95,310,845.80. TED notice 865374-2026 (14 December 2026) extended the bid deadline from 30 December 2026 to 20 January 2027 at 23:59.",
+     "accion": "MRI manufacturers and distributors: submit a bid before 20 January 2027."
     }
    }
   },

@@ -1,6 +1,102 @@
 {
- "actualizado": "2026-12-16",
+ "actualizado": "2026-12-26",
  "adjudicaciones": [
+  {
+   "id": "mx-imss-zacatecas-hemodinamia-n22-dic2026",
+   "fecha": "2026-12-16",
+   "ambito": "Federal (Zacatecas)",
+   "organismo": "IMSS (OOAD Zacatecas)",
+   "procedimiento": "Adjudicación directa AA-50-GYR-050GYR034-N-22-2027",
+   "objeto": "Servicio de hemodinamia y radiología intervencionista, enero a abril de 2027",
+   "rubro": "cardiovascular",
+   "proveedor": "Suministros Médicos de México S.A. de C.V.",
+   "monto": 6465517.24,
+   "moneda": "MXN",
+   "detalle": "Monto antes de IVA. Contrato C-2026-00117225, del 1/1/2027 al 30/4/2027. Adjudicado por eventualidad (art. 54, fr. V).",
+   "vence": "2027-04-30",
+   "fuente": {
+    "nombre": "Postor (datos de ComprasMX)",
+    "url": "https://postor.com.mx/adjudicacion/aa-50-gyr-050gyr034-n-22-2027"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Cath lab and interventional radiology service, January to April 2027",
+     "detalle": "Amount before VAT. Contract C-2026-00117225, from 1 January to 30 April 2027. Awarded on contingency grounds (art. 54, V)."
+    }
+   }
+  },
+  {
+   "id": "mx-ssa-tomografos-siemens-t10-dic2026",
+   "fecha": "2026-12-09",
+   "ambito": "Federal",
+   "organismo": "Secretaría de Salud (SISCOSAM)",
+   "procedimiento": "Adjudicación directa AA-12-600-012600002-T-10-2026",
+   "objeto": "Compra consolidada de tomógrafos",
+   "rubro": "imagenes",
+   "proveedor": "Siemens Healthcare Diagnostics S. de R.L. de C.V.",
+   "monto": 177609411.0,
+   "moneda": "MXN",
+   "detalle": "Monto antes de IVA: tres contratos de $59.203.137 cada uno, vigentes del 11/12/2026 al 31/12/2028.",
+   "vence": "2028-12-31",
+   "fuente": {
+    "nombre": "Postor (datos de ComprasMX)",
+    "url": "https://postor.com.mx/adjudicacion/aa-12-600-012600002-t-10-2026"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Consolidated purchase of CT scanners",
+     "detalle": "Amount before VAT: three contracts of MXN 59,203,137 each, in force from 11 December 2026 to 31 December 2028."
+    }
+   }
+  },
+  {
+   "id": "mx-imss-veracruz-osteosintesis-t108-dic2026",
+   "fecha": "2026-12-23",
+   "ambito": "Federal (Veracruz)",
+   "organismo": "IMSS (OOAD Veracruz)",
+   "procedimiento": "Adjudicación directa AA-50-GYR-050GYR039-T-108-2026",
+   "objeto": "Osteosíntesis y endoprótesis con instrumental, mantenimiento y capacitación",
+   "rubro": "traumatologia",
+   "proveedor": "Tecnología y Diseño Industrial S.A.P.I. de C.V.",
+   "monto": 13356206.9,
+   "moneda": "MXN",
+   "detalle": "Monto antes de IVA. Contrato C-2026-00118070, del 28/12/2026 al 31/12/2026.",
+   "vence": "2026-12-31",
+   "fuente": {
+    "nombre": "Postor (datos de ComprasMX)",
+    "url": "https://postor.com.mx/adjudicacion/aa-50-gyr-050gyr039-t-108-2026"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Osteosynthesis and endoprostheses with instruments, maintenance and training",
+     "detalle": "Amount before VAT. Contract C-2026-00118070, from 28 to 31 December 2026."
+    }
+   }
+  },
+  {
+   "id": "mx-imss-aguascalientes-osteosintesis-t120-dic2026",
+   "fecha": "2026-12-14",
+   "ambito": "Federal (Aguascalientes)",
+   "organismo": "IMSS (OOAD Aguascalientes)",
+   "procedimiento": "Adjudicación directa AA-50-GYR-050GYR032-T-120-2026",
+   "objeto": "Material de osteosíntesis y endoprótesis con instrumental",
+   "rubro": "traumatologia",
+   "proveedor": "BIODIST S.A. de C.V.",
+   "monto": 2952851.13,
+   "moneda": "MXN",
+   "detalle": "Monto antes de IVA. Contrato C-2026-00118103, del 15/12/2026 al 31/12/2026.",
+   "vence": "2026-12-31",
+   "fuente": {
+    "nombre": "Postor (datos de ComprasMX)",
+    "url": "https://postor.com.mx/adjudicacion/aa-50-gyr-050gyr032-t-120-2026"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Osteosynthesis material and endoprostheses with instruments",
+     "detalle": "Amount before VAT. Contract C-2026-00118103, from 15 to 31 December 2026."
+    }
+   }
+  },
   {
    "id": "mx-imss-philips-angiografos-nov2026",
    "fecha": "2026-11-10",

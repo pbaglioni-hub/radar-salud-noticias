@@ -1,6 +1,213 @@
 {
- "actualizado": "2026-12-25",
+ "actualizado": "2026-12-26",
  "noticias": [
+  {
+   "id": "ar-anmat-consulta-publica-bpf-pics-dic2026",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "medicamentos",
+   "fecha": "2026-12-23",
+   "ambito": "Nación",
+   "organismo": "ANMAT",
+   "titulo": "ANMAT abre a consulta pública la actualización de las buenas prácticas de fabricación",
+   "resumen": "ANMAT sometió a consulta pública, del 23/12/2026 al 22/1/2027, el proyecto que actualiza la norma de Buenas Prácticas de Fabricación según las guías PIC/S.",
+   "accion": "Laboratorios e importadores: enviar comentarios antes del 22/1/2027 y comparar el proyecto con su sistema de calidad.",
+   "fuente": {
+    "nombre": "ANMAT (argentina.gob.ar)",
+    "url": "https://www.argentina.gob.ar/noticias/nuevo-proyecto-de-consulta-para-la-opinion-publica-32"
+   },
+   "trad": {
+    "en": {
+     "titulo": "ANMAT opens public consultation on updated good manufacturing practice rules",
+     "resumen": "From 23 December 2026 to 22 January 2027, ANMAT is holding a public consultation on a draft updating the Good Manufacturing Practice rules in line with PIC/S guides.",
+     "accion": "Laboratories and importers: send comments before 22 January 2027 and compare the draft with your quality system."
+    }
+   }
+  },
+  {
+   "id": "ar-decreto-1497-2026-anmat-evaluacion-tecnologias",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "otros",
+   "fecha": "2026-12-21",
+   "ambito": "Nación",
+   "organismo": "Poder Ejecutivo Nacional / ANMAT",
+   "titulo": "Cambia la ANMAT: suma la evaluación de tecnologías sanitarias y absorbe a la CONETEC",
+   "resumen": "El Decreto 1497/2026 (Boletín Oficial del 21/12/2026) reorganiza la ANMAT, que pasa a llamarse Agencia Nacional de Medicamentos y Análisis de Tecnología Sanitaria. Absorbe a la CONETEC y al CATPROS, evaluará tecnologías sanitarias, emitirá recomendaciones de cobertura no vinculantes y podrá intervenir en juicios por prestaciones fuera del PMO. Las funciones del INAL pasan al Ministerio de Salud y al SENASA.",
+   "accion": "Empresas de dispositivos y medicamentos: prever que la evidencia clínica y económica pesará más en la cobertura, y seguir la reglamentación de los nuevos trámites.",
+   "fuente": {
+    "nombre": "Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/noticias/el-gobierno-nacional-transforma-la-anmat-para-fortalecer-las-capacidades-de-evaluacion-y-0"
+   },
+   "trad": {
+    "en": {
+     "titulo": "ANMAT is restructured: it adds health technology assessment and absorbs CONETEC",
+     "resumen": "Decree 1497/2026 (Official Gazette, 21 December 2026) reorganizes ANMAT, now named National Agency for Medicines and Health Technology Analysis. It absorbs CONETEC and CATPROS, will assess health technologies, issue non-binding coverage recommendations and may take part in lawsuits over benefits outside the mandatory plan (PMO). INAL's functions move to the Ministry of Health and SENASA.",
+     "accion": "Device and drug companies: expect clinical and economic evidence to weigh more in coverage, and follow the rules for the new procedures."
+    }
+   }
+  },
+  {
+   "id": "ar-anmat-veinfar-suspension-fentanilo-ranitidina-dic2026",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "medicamentos",
+   "fecha": "2026-12-21",
+   "ambito": "Nación",
+   "organismo": "ANMAT",
+   "titulo": "ANMAT frena la producción y venta de Veinfar y retira lotes de fentanilo y ranitidina",
+   "resumen": "ANMAT reforzó las medidas sobre Laboratorio Veinfar I.C.S.A.: no puede producir, controlar ni comercializar hasta obtener la Carta de Cierre. Ordenó además retirar del mercado los lotes 16617 y 16618 de fentanilo y el lote 16595 de ranitidina 5 ml. La empresa tiene 10 días hábiles para responder.",
+   "accion": "Hospitales, droguerías y farmacias: separar y devolver los lotes 16617, 16618 y 16595, y buscar proveedor alternativo de los inyectables de Veinfar.",
+   "fuente": {
+    "nombre": "ANMAT (argentina.gob.ar)",
+    "url": "https://www.argentina.gob.ar/noticias/anmat-refuerza-las-medidas-sanitarias-adoptadas-respecto-del-laboratorio-veinfar"
+   },
+   "trad": {
+    "en": {
+     "titulo": "ANMAT halts Veinfar's production and sales and recalls fentanyl and ranitidine lots",
+     "resumen": "ANMAT tightened its measures on Laboratorio Veinfar I.C.S.A.: it may not manufacture, test or sell until it obtains a close-out letter. It also ordered the recall of fentanyl lots 16617 and 16618 and ranitidine 5 ml lot 16595. The company has 10 business days to respond.",
+     "accion": "Hospitals, wholesalers and pharmacies: quarantine and return lots 16617, 16618 and 16595, and find an alternative supplier for Veinfar injectables."
+    }
+   }
+  },
+  {
+   "id": "ar-anmat-duncan-carta-advertencia-dic2026",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "medicamentos",
+   "fecha": "2026-12-18",
+   "ambito": "Nación",
+   "organismo": "ANMAT",
+   "titulo": "ANMAT emitió una Carta de Advertencia a Laboratorios Duncan: no puede producir ni vender",
+   "resumen": "Tras una inspección realizada entre el 14 y el 17 de diciembre de 2026, ANMAT emitió una Carta de Advertencia a Laboratorios Duncan S.A. por incumplimientos de las buenas prácticas de fabricación. Mientras rija la medida, la firma no puede elaborar ni comercializar productos.",
+   "accion": "Compradores y droguerías: revisar contratos y stock de productos de Laboratorios Duncan y prever reemplazos.",
+   "fuente": {
+    "nombre": "ANMAT (argentina.gob.ar)",
+    "url": "https://www.argentina.gob.ar/noticias/anmat-emitio-una-carta-de-advertencia-laboratorios-duncan-sa-por-incumplimientos-las-buenas"
+   },
+   "trad": {
+    "en": {
+     "titulo": "ANMAT issues a warning letter to Laboratorios Duncan: it may not manufacture or sell",
+     "resumen": "After an inspection on 14–17 December 2026, ANMAT issued a warning letter to Laboratorios Duncan S.A. for breaches of good manufacturing practice. While the measure is in force, the company may not manufacture or sell products.",
+     "accion": "Buyers and wholesalers: review contracts and stock of Laboratorios Duncan products and plan replacements."
+    }
+   }
+  },
+  {
+   "id": "ar-anmat-7925-2026-aquilo-game-ready-dic2026",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "traumatologia",
+   "fecha": "2026-12-16",
+   "ambito": "Nación",
+   "organismo": "ANMAT",
+   "titulo": "ANMAT prohíbe los equipos Aquilo y dos unidades Game Ready de crioterapia y compresión",
+   "resumen": "La Disposición 7925/26 prohíbe el uso, la venta y la distribución de todos los productos médicos marca AQUILO y de las unidades Game Ready con números de serie LH19322-B014 y GC15352-B139, ofrecidas por Sport Medical Equipment S.A. (\"Mendomedica\"). El registro de Game Ready (PM 1701-57) pertenece a Gastrotex S.R.L.",
+   "accion": "Centros de rehabilitación, traumatología y deporte: verificar marca y número de serie, y no usar ni comprar las unidades alcanzadas.",
+   "fuente": {
+    "nombre": "ANMAT (argentina.gob.ar)",
+    "url": "https://www.argentina.gob.ar/noticias/anmat-prohibe-productos-medicos-de-las-marcas-aquilo-y-game-ready"
+   },
+   "trad": {
+    "en": {
+     "titulo": "ANMAT bans Aquilo devices and two Game Ready cryocompression units",
+     "resumen": "Disposition 7925/26 bans the use, sale and distribution of all AQUILO medical devices and of the Game Ready units with serial numbers LH19322-B014 and GC15352-B139, offered by Sport Medical Equipment S.A. (\"Mendomedica\"). The Game Ready registration (PM 1701-57) belongs to Gastrotex S.R.L.",
+     "accion": "Rehabilitation, orthopedic and sports centers: check brand and serial number, and do not use or buy the affected units."
+    }
+   }
+  },
+  {
+   "id": "ar-anmat-7873-2026-peptidos-retatrutida-tirzepatida-dic2026",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "diabetes",
+   "fecha": "2026-12-15",
+   "ambito": "Nación",
+   "organismo": "ANMAT",
+   "titulo": "ANMAT prohíbe péptidos, retatrutida y tirzepatida sin registro",
+   "resumen": "La Disposición 7873/26 prohíbe el uso, la comercialización y la distribución de productos identificados como péptidos, retatrutida y tirzepatida que no están registrados. ANMAT aclaró que la única tirzepatida registrada en el país es Mounjaro KwikPen.",
+   "accion": "Farmacias, droguerías y centros de diabetes y obesidad: comprar solo tirzepatida registrada y denunciar ofertas de productos sin registro.",
+   "fuente": {
+    "nombre": "ANMAT (argentina.gob.ar)",
+    "url": "https://www.argentina.gob.ar/noticias/anmat-prohibe-productos-identificados-como-peptidos-retatrutida-y-tirzepatida-que-no"
+   },
+   "trad": {
+    "en": {
+     "titulo": "ANMAT bans unregistered peptides, retatrutide and tirzepatide",
+     "resumen": "Disposition 7873/26 bans the use, sale and distribution of unregistered products identified as peptides, retatrutide and tirzepatide. ANMAT stated that the only tirzepatide registered in the country is Mounjaro KwikPen.",
+     "accion": "Pharmacies, wholesalers and diabetes and obesity centers: buy only registered tirzepatide and report offers of unregistered products."
+    }
+   }
+  },
+  {
+   "id": "ar-anmat-7788-2026-rivero-7921-martinazzo-dic2026",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "dispositivos",
+   "fecha": "2026-12-15",
+   "ambito": "Nación",
+   "organismo": "ANMAT",
+   "titulo": "ANMAT: baja de P.L. Rivero como fabricante y freno a un distribuidor de San Juan",
+   "resumen": "La Disposición 7788/2026 dio de baja la habilitación de P.L. Rivero y Cía. S.A. (Legajo 022, CABA y Junín) como empresa de productos médicos. La Disposición 7921/26 canceló preventivamente el certificado de tránsito interjurisdiccional de Pablo Gustavo Martinazzo Cabello (San Juan) y le prohibió vender productos médicos fuera de su provincia.",
+   "accion": "Hospitales y distribuidores que compran a estas firmas: confirmar su situación ante ANMAT antes de emitir nuevas órdenes.",
+   "fuente": {
+    "nombre": "ANMAT (argentina.gob.ar)",
+    "url": "https://www.argentina.gob.ar/noticias/anmat-dispuso-la-baja-de-habilitacion-de-la-firma-pl-rivero-y-cia-sa"
+   },
+   "trad": {
+    "en": {
+     "titulo": "ANMAT: P.L. Rivero deregistered as a manufacturer and a San Juan distributor halted",
+     "resumen": "Disposition 7788/2026 withdrew the authorization of P.L. Rivero y Cía. S.A. (File 022, Buenos Aires City and Junín) as a medical device company. Disposition 7921/26 preventively cancelled the interprovincial trade certificate of Pablo Gustavo Martinazzo Cabello (San Juan) and barred him from selling medical devices outside his province.",
+     "accion": "Hospitals and distributors buying from these firms: confirm their status with ANMAT before issuing new orders."
+    }
+   }
+  },
+  {
+   "id": "ar-anmat-7726-2026-baja-95-establecimientos-dic2026",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "dispositivos",
+   "fecha": "2026-12-11",
+   "ambito": "Nación",
+   "organismo": "ANMAT",
+   "titulo": "ANMAT da de baja a 95 distribuidores de productos médicos por certificados vencidos",
+   "resumen": "La Disposición 7726/2026 dio de baja las habilitaciones de 95 establecimientos que hacían tránsito interjurisdiccional de productos médicos o de diagnóstico in vitro, con certificados vencidos y sin renovación pedida, y canceló sus legajos. La habilitación dura cinco años y se renueva dentro de los 120 días corridos previos al vencimiento.",
+   "accion": "Distribuidores: controlar hoy la fecha de vencimiento propia y la de sus proveedores; presentar la renovación dentro de los 120 días previos.",
+   "fuente": {
+    "nombre": "ANMAT (argentina.gob.ar)",
+    "url": "https://www.argentina.gob.ar/noticias/anmat-dispuso-la-baja-de-habilitaciones-de-95-establecimientos-de-productos-medicos-por"
+   },
+   "trad": {
+    "en": {
+     "titulo": "ANMAT deregisters 95 medical device distributors over expired certificates",
+     "resumen": "Disposition 7726/2026 withdrew the authorizations of 95 establishments engaged in interprovincial trade in medical devices or in vitro diagnostics, whose certificates had expired with no renewal requested, and cancelled their files. Authorizations last five years and are renewed within the 120 calendar days before expiry.",
+     "accion": "Distributors: check your own and your suppliers' expiry dates today; file the renewal within the prior 120 days."
+    }
+   }
+  },
+  {
+   "id": "ar-anmat-7777-2026-galbro-accu-chek-guide-dic2026",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "diabetes",
+   "fecha": "2026-12-10",
+   "ambito": "Nación",
+   "organismo": "ANMAT",
+   "titulo": "ANMAT prohíbe a Droguería Galbro distribuir productos médicos; la causa, tiras Accu-Chek Guide",
+   "resumen": "La Disposición 7777/26 prohíbe a Droguería Galbro S.A. (Villa Lynch, Buenos Aires) el tránsito interjurisdiccional de productos médicos hasta que obtenga la habilitación. La inspección comprobó que vendió tiras reactivas Accu-Chek Guide a una droguería de Santa Fe y que no pudo justificar el destino de todas las unidades. Hay sumario a la firma y a su director técnico.",
+   "accion": "Farmacias y droguerías: pedir a cada proveedor la habilitación vigente para productos médicos (no alcanza la de medicamentos) y la trazabilidad de las tiras.",
+   "fuente": {
+    "nombre": "ANMAT (argentina.gob.ar)",
+    "url": "https://www.argentina.gob.ar/noticias/anmat-prohibe-drogueria-galbro-realizar-transito-interjurisdiccional-de-productos-medicos"
+   },
+   "trad": {
+    "en": {
+     "titulo": "ANMAT bars Droguería Galbro from distributing medical devices over Accu-Chek Guide strips",
+     "resumen": "Disposition 7777/26 bars Droguería Galbro S.A. (Villa Lynch, Buenos Aires) from interprovincial trade in medical devices until it is authorized. An inspection found it had sold Accu-Chek Guide test strips to a wholesaler in Santa Fe and could not account for all units. Proceedings were opened against the company and its technical director.",
+     "accion": "Pharmacies and wholesalers: ask each supplier for a valid medical device authorization (a medicines one is not enough) and strip traceability."
+    }
+   }
+  },
   {
    "id": "ar-caba-l1408-p00020-mamografo-arco-c-rx-rodante-dic2026",
    "nivel": "amarillo",

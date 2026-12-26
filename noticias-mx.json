@@ -1,6 +1,66 @@
 {
- "actualizado": "2026-12-25",
+ "actualizado": "2026-12-26",
  "noticias": [
+  {
+   "id": "mx-imss-bienestar-10-mil-mdp-equipo-medico-2027",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "imagenes",
+   "fecha": "2026-12-21",
+   "ambito": "Federal",
+   "organismo": "IMSS-Bienestar",
+   "titulo": "México invertirá 10.000 millones de pesos en equipo médico para IMSS-Bienestar en 2027",
+   "resumen": "La presidenta Claudia Sheinbaum lo anunció el 21/12/2026 al inaugurar el Hospital Regional Docente de Tepic. Nayarit recibirá 860 millones para rayos X, mastógrafos, arcos en C, ventiladores, incubadoras, monitores y mesas y lámparas quirúrgicas.",
+   "accion": "Fabricantes y distribuidores de imágenes, monitoreo y quirófano: preparar registros y ofertas para las compras de 2027.",
+   "fuente": {
+    "nombre": "La Razón",
+    "url": "https://www.razon.com.mx/mexico/2026/12/21/claudia-sheinbaum-anuncia-inversion-de-10-mmdp-para-equipar-imss-bienestar/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Mexico to invest 10 billion pesos in medical equipment for IMSS-Bienestar in 2027",
+     "resumen": "President Claudia Sheinbaum announced it on 21 December 2026 when opening the Regional Teaching Hospital in Tepic. Nayarit will receive 860 million for X-ray, mammography, C-arms, ventilators, incubators, monitors and operating tables and lights.",
+     "accion": "Imaging, monitoring and operating room manufacturers and distributors: prepare registrations and offers for 2027 purchases."
+    }
+   }
+  },
+  {
+   "id": "mx-imss-veracruz-hemodinamia-reposicion-t217-dic2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-12-18",
+   "ambito": "Federal (Veracruz)",
+   "organismo": "IMSS (OOAD Veracruz)",
+   "titulo": "IMSS Veracruz repone la licitación de hemodinamia: propuestas el 29/12",
+   "resumen": "El IMSS publicó el 18/12/2026 la licitación pública internacional LA-50-GYR-050GYR014-T-217-2026, que repone el procedimiento T-131-2026 por la inconformidad INC/156/2026. Propuestas el 29/12, fallo el 30/12 e inicio del contrato previsto para el 31/12. Es una sola partida: servicio médico integral de hemodinamia y radiología intervencionista, vigente desde el fallo hasta el 31 de diciembre.",
+   "accion": "Empresas de servicio integral de hemodinamia: presentar la propuesta electrónica en ComprasMX antes del 29/12/2026.",
+   "fuente": {
+    "nombre": "Postor (datos de ComprasMX)",
+    "url": "https://postor.com.mx/licitacion/la-50-gyr-050gyr014-t-217-2026"
+   },
+   "licitaciones": [
+    {
+     "numero": "LA-50-GYR-050GYR014-T-217-2026",
+     "objeto": "Servicio de hemodinamia (reposición de la T-131-2026)",
+     "apertura": "2026-12-29",
+     "lugar": "· apertura de propuestas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Cath lab services (rerun of T-131-2026)"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "IMSS Veracruz reruns its cath lab services tender: bids due 29 December",
+     "resumen": "On 18 December 2026 IMSS published international public tender LA-50-GYR-050GYR014-T-217-2026, which reruns procedure T-131-2026 following challenge INC/156/2026. Bids are due 29 December, the award is expected on 30 December and the contract is planned to start on 31 December. It is a single item: integrated cath lab and interventional radiology service, valid from the award until 31 December.",
+     "accion": "Integrated cath lab service companies: submit the electronic bid on ComprasMX before 29 December 2026."
+    }
+   }
+  },
   {
    "id": "mx-comprasmx-la-07-110-007000999-t-91-2027-diabetes",
    "nivel": "amarillo",
