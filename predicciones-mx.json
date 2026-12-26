@@ -2,6 +2,78 @@
  "actualizado": "2026-12-26",
  "predicciones": [
   {
+   "id": "pred-auto-mx-imss-veracruz-osteosintesis-t108-dic2026",
+   "pais": "mx",
+   "comprador": "IMSS (OOAD Veracruz)",
+   "lugar": "Federal (Veracruz)",
+   "productoId": "traumatologia",
+   "producto": "Osteosíntesis y endoprótesis con instrumental, mantenimiento y capacitación",
+   "producto_en": "Osteosynthesis and endoprostheses with instruments, maintenance and training",
+   "rubro": "traumatologia",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-26",
+   "hasta": "2027-01-30",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-12-23",
+    "proveedor": "Tecnología y Diseño Industrial S.A.P.I. de C.V.",
+    "monto": 13356206.9,
+    "moneda": "MXN",
+    "vence": "2026-12-31",
+    "objeto": "Osteosíntesis y endoprótesis con instrumental, mantenimiento y capacitación",
+    "ref": "Adjudicación directa AA-50-GYR-050GYR039-T-108-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "proveedor": "Tecnología y Diseño Industrial S.A.P.I. de C.V.",
+     "monto": 13356206.9
+    }
+   ],
+   "url": "https://postor.com.mx/adjudicacion/aa-50-gyr-050gyr039-t-108-2026",
+   "adjudicacionId": "mx-imss-veracruz-osteosintesis-t108-dic2026",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-mx-imss-aguascalientes-osteosintesis-t120-dic2026",
+   "pais": "mx",
+   "comprador": "IMSS (OOAD Aguascalientes)",
+   "lugar": "Federal (Aguascalientes)",
+   "productoId": "traumatologia",
+   "producto": "Material de osteosíntesis y endoprótesis con instrumental",
+   "producto_en": "Osteosynthesis material and endoprostheses with instruments",
+   "rubro": "traumatologia",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-26",
+   "hasta": "2027-01-30",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-12-14",
+    "proveedor": "BIODIST S.A. de C.V.",
+    "monto": 2952851.13,
+    "moneda": "MXN",
+    "vence": "2026-12-31",
+    "objeto": "Material de osteosíntesis y endoprótesis con instrumental",
+    "ref": "Adjudicación directa AA-50-GYR-050GYR032-T-120-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2026-12-14",
+     "proveedor": "BIODIST S.A. de C.V.",
+     "monto": 2952851.13
+    }
+   ],
+   "url": "https://postor.com.mx/adjudicacion/aa-50-gyr-050gyr032-t-120-2026",
+   "adjudicacionId": "mx-imss-aguascalientes-osteosintesis-t120-dic2026",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
    "id": "pred-auto-mx-isste-sjmedical-marcapasos-ia51gyn059-2026",
    "pais": "mx",
    "comprador": "ISSSTE (Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado)",
@@ -110,6 +182,42 @@
    "fuente": "Radar · adjudicaciones"
   },
   {
+   "id": "pred-auto-mx-imss-zacatecas-hemodinamia-n22-dic2026",
+   "pais": "mx",
+   "comprador": "IMSS (OOAD Zacatecas)",
+   "lugar": "Federal (Zacatecas)",
+   "productoId": "cardiovascular",
+   "producto": "Servicio de hemodinamia y radiología intervencionista, enero a abril de 2027",
+   "producto_en": "Cath lab and interventional radiology service, January to April 2027",
+   "rubro": "cardiovascular",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-31",
+   "hasta": "2027-05-30",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-12-16",
+    "proveedor": "Suministros Médicos de México S.A. de C.V.",
+    "monto": 6465517.24,
+    "moneda": "MXN",
+    "vence": "2027-04-30",
+    "objeto": "Servicio de hemodinamia y radiología intervencionista, enero a abril de 2027",
+    "ref": "Adjudicación directa AA-50-GYR-050GYR034-N-22-2027"
+   },
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "proveedor": "Suministros Médicos de México S.A. de C.V.",
+     "monto": 6465517.24
+    }
+   ],
+   "url": "https://postor.com.mx/adjudicacion/aa-50-gyr-050gyr034-n-22-2027",
+   "adjudicacionId": "mx-imss-zacatecas-hemodinamia-n22-dic2026",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
    "id": "pred-auto-mx-sedena-sismed2-soluglob-ikon-nov2026",
    "pais": "mx",
    "comprador": "SEDENA (Secretaría de la Defensa Nacional)",
@@ -143,6 +251,42 @@
    ],
    "url": "https://www.proceso.com.mx/nacional/2026/11/6/empresa-inhabilitada-y-multada-por-la-cofepris-gana-contrato-millonario-con-la-sedena-383218.html",
    "adjudicacionId": "mx-sedena-sismed2-soluglob-ikon-nov2026",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-mx-ssa-tomografos-siemens-t10-dic2026",
+   "pais": "mx",
+   "comprador": "Secretaría de Salud (SISCOSAM)",
+   "lugar": "México",
+   "productoId": "imagenes",
+   "producto": "Compra consolidada de tomógrafos",
+   "producto_en": "Consolidated purchase of CT scanners",
+   "rubro": "imagenes",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2028-09-02",
+   "hasta": "2029-01-30",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-12-09",
+    "proveedor": "Siemens Healthcare Diagnostics S. de R.L. de C.V.",
+    "monto": 177609411,
+    "moneda": "MXN",
+    "vence": "2028-12-31",
+    "objeto": "Compra consolidada de tomógrafos",
+    "ref": "Adjudicación directa AA-12-600-012600002-T-10-2026"
+   },
+   "historial": [
+    {
+     "fecha": "2026-12-09",
+     "proveedor": "Siemens Healthcare Diagnostics S. de R.L. de C.V.",
+     "monto": 177609411
+    }
+   ],
+   "url": "https://postor.com.mx/adjudicacion/aa-12-600-012600002-t-10-2026",
+   "adjudicacionId": "mx-ssa-tomografos-siemens-t10-dic2026",
    "fuente": "Radar · adjudicaciones"
   }
  ]

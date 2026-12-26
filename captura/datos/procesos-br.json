@@ -134,10 +134,20 @@
      "fecha": "2026-12-25",
      "etapa": "adjudicacion",
      "detalle": "Datos actualizados"
+    },
+    {
+     "fecha": "2026-12-26",
+     "etapa": "adjudicacion",
+     "detalle": "Modificación publicada en PNCP"
+    },
+    {
+     "fecha": "2026-12-26",
+     "etapa": "adjudicacion",
+     "detalle": "Datos actualizados"
     }
    ],
    "detectado": "2026-12-22",
-   "actualizado": "2026-12-25"
+   "actualizado": "2026-12-26"
   },
   {
    "id": "br-pncp-92465210000173-1-000229-2026",
@@ -150,8 +160,8 @@
     "proc:92465210000173:187",
     "pncp:92465210000173-1-000236/2026"
    ],
-   "titulo": "[Portal de Compras Públicas] - Aquisição de medicamentos (diabéticos, hipertensos, saúde mental, farmácia, pacientes autorizados), materiais para UBS, odontológicos e fraldas. O processo licitatório é exclusivo às empresas beneficiárias da LC Nº 123/2006.",
-   "comprador": "Departamento de Compras",
+   "titulo": "Aquisição de medicamentos (diabéticos, hipertensos, saúde mental, farmácia, pacientes autorizados), materiais para UBS, odontológicos e fraldas. O processo licitatório é exclusivo às empresas beneficiárias da LC Nº 123/2006.",
+   "comprador": "MUNICIPIO DE DOUTOR MAURICIO CARDOSO/RS",
    "organismo": "MUNICIPIO DE DOUTOR MAURICIO CARDOSO",
    "lugar": "Doutor Maurício Cardoso - RS",
    "modalidad": "Pregão - Eletrônico",
@@ -161,93 +171,93 @@
    "fechaCierre": "2027-01-14T08:00",
    "montoEstimado": 0,
    "moneda": "BRL",
-   "url": "https://pncp.gov.br/app/editais/92465210000173/2026/236",
+   "url": "https://pncp.gov.br/app/editais/92465210000173/2026/229",
    "renglonesTotal": 287,
    "renglones": [
     {
      "numero": "Item 18",
-     "descripcion": "FIO DE SUTURA ½ CIRCULAR, 4-0 - AGULHA TRIANGULAR, COR PRETA. NYLON.CX COM 24 UNIDADES CT 3/8 TRG 1,95",
+     "descripcion": "FIO DE SUTURA ½ CIRCULAR, 4-0. <p>AGULHA TRIANGULAR, COR PRETA. NYLON.CX COM 24 UNIDADES CT 3/8 TRG 1,95</p>",
      "especialidad": "cirugia",
      "rubro": "cirugia",
      "cantidad": 5,
-     "unidad": "Unidade",
+     "unidad": "UN",
      "valorUnitarioEstimado": 0,
      "valorTotalEstimado": 0,
      "estado": "Em andamento"
     },
     {
      "numero": "Item 33",
-     "descripcion": "FIO DE SUTURA MONONYLON 5.0 - FIO PRETO, 45 CM, AGULHA 3/8 DE CIRCULO, 25 MM, TIPO TRIANGULAR - CAIXA COM 24 UNIDADES",
+     "descripcion": "FIO DE SUTURA MONONYLON 5.0. <p>FIO PRETO, 45 CM, AGULHA 3/8 DE CIRCULO, 25 MM, TIPO TRIANGULAR - CAIXA COM 24 UNIDADES</p>",
      "especialidad": "cirugia",
      "rubro": "cirugia",
      "cantidad": 2,
-     "unidad": "Caixa",
+     "unidad": "CX",
      "valorUnitarioEstimado": 0,
      "valorTotalEstimado": 0,
      "estado": "Em andamento"
     },
     {
      "numero": "Item 212",
-     "descripcion": "EMPAGLIFLOZINA 25 MG - CX 30 CP",
+     "descripcion": "EMPAGLIFLOZINA 25 MG. <p>CX 30 CP</p>",
      "especialidad": "diabetes",
      "rubro": "diabetes",
      "cantidad": 8,
-     "unidad": "Caixa",
+     "unidad": "CX",
      "valorUnitarioEstimado": 0,
      "valorTotalEstimado": 0,
      "estado": "Em andamento"
     },
     {
      "numero": "Item 283",
-     "descripcion": "GLICLAZIDA 30 MG - LIBERACAO CONTROLADA CX COM 30 COMP.",
+     "descripcion": "GLICLAZIDA 30 MG. <p>LIBERA&Ccedil;&Atilde;O CONTROLADA CX COM 30 COMP.</p>",
      "especialidad": "diabetes",
      "rubro": "diabetes",
      "cantidad": 166,
-     "unidad": "Caixa",
+     "unidad": "CX",
      "valorUnitarioEstimado": 0,
      "valorTotalEstimado": 0,
      "estado": "Em andamento"
     },
     {
      "numero": "Item 284",
-     "descripcion": "METFORMINA, CLORIDRATO 500MG  - CAIXA C/ 500 COMPRIMIDOS",
+     "descripcion": "METFORMINA, CLORIDRATO 500MG . <p>CAIXA C/ 500 COMPRIMIDOS</p>",
      "especialidad": "diabetes",
      "rubro": "diabetes",
      "cantidad": 60,
-     "unidad": "Caixa",
+     "unidad": "CX",
      "valorUnitarioEstimado": 0,
      "valorTotalEstimado": 0,
      "estado": "Em andamento"
     },
     {
      "numero": "Item 285",
-     "descripcion": "METFORMINA, CLORIDRATO 850 MG - Caixa com 400 Comp",
+     "descripcion": "METFORMINA, CLORIDRATO 850 MG. <p>Caixa com 400 Comp</p>",
      "especialidad": "diabetes",
      "rubro": "diabetes",
      "cantidad": 75,
-     "unidad": "Caixa",
+     "unidad": "CX",
      "valorUnitarioEstimado": 0,
      "valorTotalEstimado": 0,
      "estado": "Em andamento"
     },
     {
      "numero": "Item 286",
-     "descripcion": "SERINGA PARA INSULINA 1ML - 0,38X13/27,5G 1/2 CAIXA COM 150 UNIDADES",
+     "descripcion": "SERINGA PARA INSULINA 1ML. <p>0,38X13/27,5G 1/2 CAIXA COM 150 UNIDADES</p>",
      "especialidad": "diabetes",
      "rubro": "diabetes",
      "cantidad": 10,
-     "unidad": "Caixa",
+     "unidad": "CX",
      "valorUnitarioEstimado": 0,
      "valorTotalEstimado": 0,
      "estado": "Em andamento"
     },
     {
      "numero": "Item 287",
-     "descripcion": "TIRAS PARA VERIFICACAO DE GLICOSE SANGUiNEA - CAIXA COM 50 TIRAS. A EMPRESA VENCEDORA DEVERA FORNECER AO MUNICIPIO 50APARELHOS EM COMODATO.",
+     "descripcion": "TIRAS PARA VERIFICAÇÃO DE GLICOSE SANGUÍNEA. <p>CAIXA COM 50 TIRAS. A EMPRESA VENCEDORA DEVER&Aacute; FORNECER AO MUNICIPIO 50&nbsp;APARELHOS EM COMODATO.</p>",
      "especialidad": "diabetes",
      "rubro": "diabetes",
      "cantidad": 250,
-     "unidad": "Caixa",
+     "unidad": "CX",
      "valorUnitarioEstimado": 0,
      "valorTotalEstimado": 0,
      "estado": "Em andamento"
@@ -374,10 +384,82 @@
      "fecha": "2026-12-25",
      "etapa": "nueva",
      "detalle": "Modificación publicada en PNCP"
+    },
+    {
+     "fecha": "2026-12-26",
+     "etapa": "nueva",
+     "detalle": "Modificación publicada en PNCP"
+    },
+    {
+     "fecha": "2026-12-26",
+     "etapa": "nueva",
+     "detalle": "Modificación publicada en PNCP"
+    },
+    {
+     "fecha": "2026-12-26",
+     "etapa": "nueva",
+     "detalle": "Modificación publicada en PNCP"
     }
    ],
    "detectado": "2026-12-24",
-   "actualizado": "2026-12-25"
+   "actualizado": "2026-12-26"
+  },
+  {
+   "id": "br-pncp-16298929000189-1-000043-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:16298929000189-1-000043/2026",
+    "proc:16298929000189:316/2026"
+   ],
+   "titulo": "[LICITANET] - aquisição de insumos hospitalares e correlatos  para suprir a demanda do Fundo Municipal de Saúde do Município de Adustina/BA.",
+   "comprador": "MUNICÍPIO DE ADUSTINA/BA",
+   "organismo": "MUNICIPIO DE ADUSTINA",
+   "lugar": "Adustina - BA",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-25",
+   "fechaApertura": "2026-12-25T23:45",
+   "fechaCierre": "2027-01-07T14:00",
+   "montoEstimado": 462027.97,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/16298929000189/2026/43",
+   "renglonesTotal": 27,
+   "renglones": [
+    {
+     "numero": "Item 8346206",
+     "descripcion": "FIO DE SUTURA CATGUT SIMPLES 0-0 03 CM. O PROPONENTE PODERÁ SOLICITAR CONFORME DEMANDA NOS TAMANHOS 0-0 OU 2-0 (CAIXA LACRADA EM UM ÚNICO TAMANHO)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 30,
+     "unidad": "Caixas",
+     "valorUnitarioEstimado": 205.84,
+     "valorTotalEstimado": 6175.2,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "212186_editais_1798251929.zip",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/16298929000189/compras/2026/43/arquivos/1",
+     "fecha": "2026-12-25"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-25T23:51:31",
+   "historial": [
+    {
+     "fecha": "2026-12-26",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-26",
+   "actualizado": "2026-12-26"
   },
   {
    "id": "br-pncp-08096570000139-1-000143-2026",

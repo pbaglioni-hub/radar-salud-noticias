@@ -2,94 +2,56 @@
  "actualizado": "2026-12-26",
  "noticias": [
   {
-   "id": "br-anvisa-re-4980-dexametasona-glicose-dez2026",
-   "nivel": "rojo",
-   "tipo": "prohibicion",
-   "rubro": "medicamentos",
-   "fecha": "2026-12-23",
-   "ambito": "Brasil",
-   "organismo": "ANVISA",
-   "titulo": "ANVISA retira lotes de dexametasona, Softol y glucosa 50 %, y frena a una farmacia magistral",
-   "resumen": "La RE 4980/2026 ordena retirar el lote 5198859 de dexametasona (Teuto), por partículas; el lote 123924 de Softol (Arese); y el lote GQX de glucosa 50 % (Samtec), por un sedimento negro. También prohíbe vender las fórmulas magistrales de Bentivenha.",
-   "accion": "Hospitales y distribuidores: separar esos lotes, suspender su uso y pedir la devolución al fabricante.",
-   "fuente": {
-    "nombre": "ANVISA",
-    "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-determina-recolhimento-de-tres-medicamentos-e-veda-comercializacao-de-formulas-manipuladas"
-   },
-   "trad": {
-    "en": {
-     "titulo": "ANVISA recalls dexamethasone, Softol and 50% glucose lots and halts a compounding pharmacy",
-     "resumen": "RE 4980/2026 orders the recall of dexamethasone lot 5198859 (Teuto) over particulate matter, Softol lot 123924 (Arese), and 50% glucose lot GQX (Samtec) over a black sediment. It also bans the sale of Bentivenha's compounded formulas.",
-     "accion": "Hospitals and distributors: quarantine these lots, stop using them and request return to the manufacturer."
-    }
-   }
-  },
-  {
-   "id": "br-anvisa-beta-pro-inject-procell-dez2026",
-   "nivel": "rojo",
-   "tipo": "prohibicion",
-   "rubro": "dispositivos",
-   "fecha": "2026-12-22",
-   "ambito": "Brasil",
-   "organismo": "ANVISA",
-   "titulo": "ANVISA retira el dispositivo médico Beta-Pro Inject, de Procell",
-   "resumen": "ANVISA ordenó retirar y suspender los lotes de Beta-Pro Inject fabricados desde el 13/11/2026 por Procell, por fallas en las buenas prácticas de fabricación. La medida salió en el Diário Oficial del 22/12/2026.",
-   "accion": "Clínicas y distribuidores: revisar la fecha de fabricación y no usar ni vender unidades posteriores al 13/11/2026.",
-   "fuente": {
-    "nombre": "Terra",
-    "url": "https://www.terra.com.br/vida-e-estilo/saude/anvisa-determina-apreensao-de-incensos-e-recolhimento-de-dispositivo-medico-veja-produtos-afetados,e27005c98110f1b841968106b85e9b71oqw5n25i.html"
-   },
-   "trad": {
-    "en": {
-     "titulo": "ANVISA recalls Procell's Beta-Pro Inject medical device",
-     "resumen": "ANVISA ordered the recall and suspension of Beta-Pro Inject lots made by Procell since 13 November 2026, over failures in good manufacturing practice. The measure was published in the Official Gazette on 22 December 2026.",
-     "accion": "Clinics and distributors: check the manufacturing date and do not use or sell units made after 13 November 2026."
-    }
-   }
-  },
-  {
-   "id": "br-orcamento-saude-2027-dez2026",
+   "id": "br-pncp-16298929000189-1-000043-2026-cirugia",
    "nivel": "amarillo",
-   "tipo": "otro",
-   "rubro": "otros",
-   "fecha": "2026-12-22",
-   "ambito": "Brasil",
-   "organismo": "Ministério da Saúde",
-   "titulo": "Brasil: el presupuesto de salud de 2027 será de R$ 299.600 millones",
-   "resumen": "El Congreso aprobó R$ 299.600 millones para el Ministerio de Salud en 2027, R$ 29.000 millones más que en 2026. Farmácia Popular tendrá R$ 8.000 millones. Falta la sanción presidencial.",
-   "accion": "Proveedores del SUS: usar el dato para proyectar ventas de 2027 y seguir la sanción del presupuesto.",
-   "fuente": {
-    "nombre": "Ministério da Saúde",
-    "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/saude-tera-o-maior-orcamento-da-historia-em-2027-r-299-6-bilhoes"
-   },
-   "trad": {
-    "en": {
-     "titulo": "Brazil: the 2027 health budget will be R$ 299.6 billion",
-     "resumen": "Congress approved R$ 299.6 billion for the Ministry of Health in 2027, R$ 29 billion more than in 2026. Farmácia Popular will receive R$ 8 billion. Presidential sanction is pending.",
-     "accion": "SUS suppliers: use the figure for 2027 sales forecasts and follow the budget's sanction."
+   "tipo": "licitacion",
+   "rubro": "cirugia",
+   "etapa": "nueva",
+   "fecha": "2026-12-25",
+   "ambito": "Adustina - BA",
+   "organismo": "MUNICÍPIO DE ADUSTINA/BA",
+   "titulo": "Cirugía general: MUNICÍPIO DE ADUSTINA/BA licita 1 renglón de cirugía general por R$ 6.175,20",
+   "resumen": "MUNICÍPIO DE ADUSTINA/BA publicó \"[LICITANET] - aquisição de insumos hospitalares e correlatos  para suprir a demanda do Fundo Municipal de Saúde do Município de Adustina/BA.\" (1 de 27 renglones son de cirugía general). Productos: cirugía general. Valor estimado de los renglones de cirugía general: R$ 6.175,20. Cierre de ofertas: 7/1/2027 14:00. Detectado automáticamente en PNCP.",
+   "accion": "Proveedores de cirugía general: revisar los renglones y los anexos y ofertar antes del 7/1/2027.",
+   "licitaciones": [
+    {
+     "numero": "Item 8346206 (PNCP 16298929000189-1-000043/2026)",
+     "objeto": "FIO DE SUTURA CATGUT SIMPLES 0-0 03 CM. O PROPONENTE PODERÁ SOLICITAR CONFORME DEMANDA NOS TAMANHOS 0-0 OU 2-0 (CAIXA LACRADA EM UM ÚNICO TAMANHO)",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "FIO DE SUTURA CATGUT SIMPLES 0-0 03 CM. O PROPONENTE PODERÁ SOLICITAR CONFORME DEMANDA NOS TAMANHOS 0-0 OU 2-0 (CAIXA LACRADA EM UM ÚNICO TAMANHO)"
+      }
+     },
+     "apertura": "2027-01-07",
+     "hora": "14:00",
+     "lugar": "PNCP · encerramento das propostas",
+     "monto": "R$ 6.175,20"
     }
-   }
-  },
-  {
-   "id": "br-anvisa-consist-implantes-dentales-dez2026",
-   "nivel": "rojo",
-   "tipo": "prohibicion",
-   "rubro": "dispositivos",
-   "fecha": "2026-12-15",
-   "ambito": "Brasil",
-   "organismo": "ANVISA",
-   "titulo": "ANVISA retira los componentes para implantes dentales Consist",
-   "resumen": "ANVISA mandó retirar los componentes para implantes odontológicos marca Consist fabricados desde el 19/5/2026 y prohibió fabricarlos, distribuirlos y venderlos. Se habían detectado seis irregularidades críticas y otras 34 fallas.",
-   "accion": "Distribuidores y clínicas odontológicas: retirar del stock los componentes Consist alcanzados y buscar reemplazo compatible.",
+   ],
+   "renglones_total": 27,
+   "claves": [
+    "pncp:16298929000189-1-000043/2026",
+    "proc:16298929000189:316/2026"
+   ],
+   "anexos": [
+    {
+     "titulo": "212186_editais_1798251929.zip",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/16298929000189/compras/2026/43/arquivos/1",
+     "fecha": "2026-12-25"
+    }
+   ],
    "fuente": {
-    "nombre": "ND Mais",
-    "url": "https://ndmais.com.br/saude/anvisa-determina-recolhimento-de-componentes-usados-em-implantes-dentarios-apos-identificar-seis-irregularidades-criticas-e-outras-34-falhas/"
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas) – 16298929000189-1-000043/2026",
+    "url": "https://pncp.gov.br/app/editais/16298929000189/2026/43"
    },
+   "automatica": true,
    "trad": {
     "en": {
-     "titulo": "ANVISA recalls Consist dental implant components",
-     "resumen": "ANVISA ordered the recall of Consist dental implant components made since 19 May 2026 and banned their manufacture, distribution and sale. Six critical irregularities and 34 other failures had been found.",
-     "accion": "Distributors and dental clinics: remove affected Consist components from stock and find a compatible replacement."
+     "titulo": "General surgery: MUNICÍPIO DE ADUSTINA/BA tenders 1 general surgery item worth R$ 6.175,20",
+     "resumen": "MUNICÍPIO DE ADUSTINA/BA published \"[LICITANET] - aquisição de insumos hospitalares e correlatos  para suprir a demanda do Fundo Municipal de Saúde do Município de Adustina/BA.\" (1 of 27 items are general surgery). Products: general surgery. Estimated value of the general surgery items: R$ 6.175,20. Bid deadline: 7/1/2027 14:00. Detected automatically on PNCP.",
+     "accion": "Suppliers of general surgery: review the items and attachments and bid before 7/1/2027."
     }
    }
   },
@@ -1107,18 +1069,18 @@
    "etapa": "nueva",
    "fecha": "2026-12-24",
    "ambito": "Doutor Maurício Cardoso - RS",
-   "organismo": "Departamento de Compras",
-   "titulo": "Cirugía general: Departamento de Compras licita 2 renglones de cirugía general",
-   "resumen": "Departamento de Compras publicó \"[Portal de Compras Públicas] - Aquisição de medicamentos (diabéticos, hipertensos, saúde mental, farmácia, pacientes autorizados), materiais para UBS, odontológicos e fraldas. O processo licitatório é exclusivo às empre…\" (2 de 287 renglones son de cirugía general). Productos: cirugía general. Cierre de ofertas: 14/1/2027 08:00. Detectado automáticamente en PNCP.",
+   "organismo": "MUNICIPIO DE DOUTOR MAURICIO CARDOSO/RS",
+   "titulo": "Cirugía general: MUNICIPIO DE DOUTOR MAURICIO CARDOSO/RS licita 2 renglones de cirugía general",
+   "resumen": "MUNICIPIO DE DOUTOR MAURICIO CARDOSO/RS publicó \"Aquisição de medicamentos (diabéticos, hipertensos, saúde mental, farmácia, pacientes autorizados), materiais para UBS, odontológicos e fraldas. O processo licitatório é exclusivo às empresas beneficiárias da LC Nº 123/…\" (2 de 287 renglones son de cirugía general). Productos: cirugía general. Cierre de ofertas: 14/1/2027 08:00. Detectado automáticamente en PNCP.",
    "accion": "Proveedores de cirugía general: revisar los renglones y los anexos y ofertar antes del 14/1/2027.",
    "licitaciones": [
     {
      "numero": "Item 18 (PNCP 92465210000173-1-000229/2026)",
-     "objeto": "FIO DE SUTURA ½ CIRCULAR, 4-0 - AGULHA TRIANGULAR, COR PRETA. NYLON.CX COM 24 UNIDADES CT 3/8 TRG 1,95",
+     "objeto": "FIO DE SUTURA ½ CIRCULAR, 4-0. <p>AGULHA TRIANGULAR, COR PRETA. NYLON.CX COM 24 UNIDADES CT 3/8 TRG 1,95</p>",
      "rubro": "cirugia",
      "trad": {
       "en": {
-       "objeto": "FIO DE SUTURA ½ CIRCULAR, 4-0 - AGULHA TRIANGULAR, COR PRETA. NYLON.CX COM 24 UNIDADES CT 3/8 TRG 1,95"
+       "objeto": "FIO DE SUTURA ½ CIRCULAR, 4-0. <p>AGULHA TRIANGULAR, COR PRETA. NYLON.CX COM 24 UNIDADES CT 3/8 TRG 1,95</p>"
       }
      },
      "apertura": "2027-01-14",
@@ -1127,11 +1089,11 @@
     },
     {
      "numero": "Item 33 (PNCP 92465210000173-1-000229/2026)",
-     "objeto": "FIO DE SUTURA MONONYLON 5.0 - FIO PRETO, 45 CM, AGULHA 3/8 DE CIRCULO, 25 MM, TIPO TRIANGULAR - CAIXA COM 24 UNIDADES",
+     "objeto": "FIO DE SUTURA MONONYLON 5.0. <p>FIO PRETO, 45 CM, AGULHA 3/8 DE CIRCULO, 25 MM, TIPO TRIANGULAR - CAIXA COM 24 UNIDADES</p>",
      "rubro": "cirugia",
      "trad": {
       "en": {
-       "objeto": "FIO DE SUTURA MONONYLON 5.0 - FIO PRETO, 45 CM, AGULHA 3/8 DE CIRCULO, 25 MM, TIPO TRIANGULAR - CAIXA COM 24 UNIDADES"
+       "objeto": "FIO DE SUTURA MONONYLON 5.0. <p>FIO PRETO, 45 CM, AGULHA 3/8 DE CIRCULO, 25 MM, TIPO TRIANGULAR - CAIXA COM 24 UNIDADES</p>"
       }
      },
      "apertura": "2027-01-14",
@@ -1209,13 +1171,13 @@
    ],
    "fuente": {
     "nombre": "PNCP (Portal Nacional de Contratações Públicas) – 92465210000173-1-000229/2026",
-    "url": "https://pncp.gov.br/app/editais/92465210000173/2026/236"
+    "url": "https://pncp.gov.br/app/editais/92465210000173/2026/229"
    },
    "automatica": true,
    "trad": {
     "en": {
-     "titulo": "General surgery: Departamento de Compras tenders 2 general surgery items",
-     "resumen": "Departamento de Compras published \"[Portal de Compras Públicas] - Aquisição de medicamentos (diabéticos, hipertensos, saúde mental, farmácia, pacientes autorizados), materiais para UBS, odontológicos e fraldas. O processo licitatório é exclusivo às empre…\" (2 of 287 items are general surgery). Products: general surgery. Bid deadline: 14/1/2027 08:00. Detected automatically on PNCP.",
+     "titulo": "General surgery: MUNICIPIO DE DOUTOR MAURICIO CARDOSO/RS tenders 2 general surgery items",
+     "resumen": "MUNICIPIO DE DOUTOR MAURICIO CARDOSO/RS published \"Aquisição de medicamentos (diabéticos, hipertensos, saúde mental, farmácia, pacientes autorizados), materiais para UBS, odontológicos e fraldas. O processo licitatório é exclusivo às empresas beneficiárias da LC Nº 123/…\" (2 of 287 items are general surgery). Products: general surgery. Bid deadline: 14/1/2027 08:00. Detected automatically on PNCP.",
      "accion": "Suppliers of general surgery: review the items and attachments and bid before 14/1/2027."
     }
    }
@@ -1228,18 +1190,18 @@
    "etapa": "nueva",
    "fecha": "2026-12-24",
    "ambito": "Doutor Maurício Cardoso - RS",
-   "organismo": "Departamento de Compras",
-   "titulo": "Diabetes: Departamento de Compras licita 6 renglones de diabetes",
-   "resumen": "Departamento de Compras publicó \"[Portal de Compras Públicas] - Aquisição de medicamentos (diabéticos, hipertensos, saúde mental, farmácia, pacientes autorizados), materiais para UBS, odontológicos e fraldas. O processo licitatório é exclusivo às empre…\" (6 de 287 renglones son de diabetes). Productos: diabetes. Cierre de ofertas: 14/1/2027 08:00. Detectado automáticamente en PNCP.",
+   "organismo": "MUNICIPIO DE DOUTOR MAURICIO CARDOSO/RS",
+   "titulo": "Diabetes: MUNICIPIO DE DOUTOR MAURICIO CARDOSO/RS licita 6 renglones de diabetes",
+   "resumen": "MUNICIPIO DE DOUTOR MAURICIO CARDOSO/RS publicó \"Aquisição de medicamentos (diabéticos, hipertensos, saúde mental, farmácia, pacientes autorizados), materiais para UBS, odontológicos e fraldas. O processo licitatório é exclusivo às empresas beneficiárias da LC Nº 123/…\" (6 de 287 renglones son de diabetes). Productos: diabetes. Cierre de ofertas: 14/1/2027 08:00. Detectado automáticamente en PNCP.",
    "accion": "Proveedores de diabetes: revisar los renglones y los anexos y ofertar antes del 14/1/2027.",
    "licitaciones": [
     {
      "numero": "Item 212 (PNCP 92465210000173-1-000229/2026)",
-     "objeto": "EMPAGLIFLOZINA 25 MG - CX 30 CP",
+     "objeto": "EMPAGLIFLOZINA 25 MG. <p>CX 30 CP</p>",
      "rubro": "diabetes",
      "trad": {
       "en": {
-       "objeto": "EMPAGLIFLOZINA 25 MG - CX 30 CP"
+       "objeto": "EMPAGLIFLOZINA 25 MG. <p>CX 30 CP</p>"
       }
      },
      "apertura": "2027-01-14",
@@ -1248,11 +1210,11 @@
     },
     {
      "numero": "Item 283 (PNCP 92465210000173-1-000229/2026)",
-     "objeto": "GLICLAZIDA 30 MG - LIBERACAO CONTROLADA CX COM 30 COMP.",
+     "objeto": "GLICLAZIDA 30 MG. <p>LIBERA&Ccedil;&Atilde;O CONTROLADA CX COM 30 COMP.</p>",
      "rubro": "diabetes",
      "trad": {
       "en": {
-       "objeto": "GLICLAZIDA 30 MG - LIBERACAO CONTROLADA CX COM 30 COMP."
+       "objeto": "GLICLAZIDA 30 MG. <p>LIBERA&Ccedil;&Atilde;O CONTROLADA CX COM 30 COMP.</p>"
       }
      },
      "apertura": "2027-01-14",
@@ -1261,11 +1223,11 @@
     },
     {
      "numero": "Item 284 (PNCP 92465210000173-1-000229/2026)",
-     "objeto": "METFORMINA, CLORIDRATO 500MG  - CAIXA C/ 500 COMPRIMIDOS",
+     "objeto": "METFORMINA, CLORIDRATO 500MG . <p>CAIXA C/ 500 COMPRIMIDOS</p>",
      "rubro": "diabetes",
      "trad": {
       "en": {
-       "objeto": "METFORMINA, CLORIDRATO 500MG  - CAIXA C/ 500 COMPRIMIDOS"
+       "objeto": "METFORMINA, CLORIDRATO 500MG . <p>CAIXA C/ 500 COMPRIMIDOS</p>"
       }
      },
      "apertura": "2027-01-14",
@@ -1274,11 +1236,11 @@
     },
     {
      "numero": "Item 285 (PNCP 92465210000173-1-000229/2026)",
-     "objeto": "METFORMINA, CLORIDRATO 850 MG - Caixa com 400 Comp",
+     "objeto": "METFORMINA, CLORIDRATO 850 MG. <p>Caixa com 400 Comp</p>",
      "rubro": "diabetes",
      "trad": {
       "en": {
-       "objeto": "METFORMINA, CLORIDRATO 850 MG - Caixa com 400 Comp"
+       "objeto": "METFORMINA, CLORIDRATO 850 MG. <p>Caixa com 400 Comp</p>"
       }
      },
      "apertura": "2027-01-14",
@@ -1287,11 +1249,11 @@
     },
     {
      "numero": "Item 286 (PNCP 92465210000173-1-000229/2026)",
-     "objeto": "SERINGA PARA INSULINA 1ML - 0,38X13/27,5G 1/2 CAIXA COM 150 UNIDADES",
+     "objeto": "SERINGA PARA INSULINA 1ML. <p>0,38X13/27,5G 1/2 CAIXA COM 150 UNIDADES</p>",
      "rubro": "diabetes",
      "trad": {
       "en": {
-       "objeto": "SERINGA PARA INSULINA 1ML - 0,38X13/27,5G 1/2 CAIXA COM 150 UNIDADES"
+       "objeto": "SERINGA PARA INSULINA 1ML. <p>0,38X13/27,5G 1/2 CAIXA COM 150 UNIDADES</p>"
       }
      },
      "apertura": "2027-01-14",
@@ -1300,11 +1262,11 @@
     },
     {
      "numero": "Item 287 (PNCP 92465210000173-1-000229/2026)",
-     "objeto": "TIRAS PARA VERIFICACAO DE GLICOSE SANGUiNEA - CAIXA COM 50 TIRAS. A EMPRESA VENCEDORA DEVERA FORNECER AO MUNICIPIO 50APARELHOS EM COMODATO.",
+     "objeto": "TIRAS PARA VERIFICAÇÃO DE GLICOSE SANGUÍNEA. <p>CAIXA COM 50 TIRAS. A EMPRESA VENCEDORA DEVER&Aacute; FORNECER AO MUNICIPIO 50&nbsp;APARELHOS EM COMODATO.</p>",
      "rubro": "diabetes",
      "trad": {
       "en": {
-       "objeto": "TIRAS PARA VERIFICACAO DE GLICOSE SANGUiNEA - CAIXA COM 50 TIRAS. A EMPRESA VENCEDORA DEVERA FORNECER AO MUNICIPIO 50APARELHOS EM COMODATO."
+       "objeto": "TIRAS PARA VERIFICAÇÃO DE GLICOSE SANGUÍNEA. <p>CAIXA COM 50 TIRAS. A EMPRESA VENCEDORA DEVER&Aacute; FORNECER AO MUNICIPIO 50&nbsp;APARELHOS EM COMODATO.</p>"
       }
      },
      "apertura": "2027-01-14",
@@ -1382,13 +1344,13 @@
    ],
    "fuente": {
     "nombre": "PNCP (Portal Nacional de Contratações Públicas) – 92465210000173-1-000229/2026",
-    "url": "https://pncp.gov.br/app/editais/92465210000173/2026/236"
+    "url": "https://pncp.gov.br/app/editais/92465210000173/2026/229"
    },
    "automatica": true,
    "trad": {
     "en": {
-     "titulo": "Diabetes: Departamento de Compras tenders 6 diabetes items",
-     "resumen": "Departamento de Compras published \"[Portal de Compras Públicas] - Aquisição de medicamentos (diabéticos, hipertensos, saúde mental, farmácia, pacientes autorizados), materiais para UBS, odontológicos e fraldas. O processo licitatório é exclusivo às empre…\" (6 of 287 items are diabetes). Products: diabetes. Bid deadline: 14/1/2027 08:00. Detected automatically on PNCP.",
+     "titulo": "Diabetes: MUNICIPIO DE DOUTOR MAURICIO CARDOSO/RS tenders 6 diabetes items",
+     "resumen": "MUNICIPIO DE DOUTOR MAURICIO CARDOSO/RS published \"Aquisição de medicamentos (diabéticos, hipertensos, saúde mental, farmácia, pacientes autorizados), materiais para UBS, odontológicos e fraldas. O processo licitatório é exclusivo às empresas beneficiárias da LC Nº 123/…\" (6 of 287 items are diabetes). Products: diabetes. Bid deadline: 14/1/2027 08:00. Detected automatically on PNCP.",
      "accion": "Suppliers of diabetes: review the items and attachments and bid before 14/1/2027."
     }
    }
@@ -3293,6 +3255,29 @@
      "titulo": "General surgery: Prefeitura Municipal de Barra de Santa Rosa tenders 9 general surgery items worth R$ 10.285,45",
      "resumen": "Prefeitura Municipal de Barra de Santa Rosa published \"[Portal de Compras Públicas] - Registro de preços para eventual e futura aquisição, de forma parcelada, de materiais médico-hospitalares, insumos, soluções parenterais e equipamentos de pequeno porte, destinados a atend…\" (9 of 155 items are general surgery). Products: general surgery. Estimated value of the general surgery items: R$ 10.285,45. Bid deadline: 7/1/2027 14:00. Detected automatically on PNCP.",
      "accion": "Suppliers of general surgery: review the items and attachments and bid before 7/1/2027."
+    }
+   }
+  },
+  {
+   "id": "br-anvisa-re-4980-dexametasona-glicose-dez2026",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "medicamentos",
+   "fecha": "2026-12-23",
+   "ambito": "Brasil",
+   "organismo": "ANVISA",
+   "titulo": "ANVISA retira lotes de dexametasona, Softol y glucosa 50 %, y frena a una farmacia magistral",
+   "resumen": "La RE 4980/2026 ordena retirar el lote 5198859 de dexametasona (Teuto), por partículas; el lote 123924 de Softol (Arese); y el lote GQX de glucosa 50 % (Samtec), por un sedimento negro. También prohíbe vender las fórmulas magistrales de Bentivenha.",
+   "accion": "Hospitales y distribuidores: separar esos lotes, suspender su uso y pedir la devolución al fabricante.",
+   "fuente": {
+    "nombre": "ANVISA",
+    "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-determina-recolhimento-de-tres-medicamentos-e-veda-comercializacao-de-formulas-manipuladas"
+   },
+   "trad": {
+    "en": {
+     "titulo": "ANVISA recalls dexamethasone, Softol and 50% glucose lots and halts a compounding pharmacy",
+     "resumen": "RE 4980/2026 orders the recall of dexamethasone lot 5198859 (Teuto) over particulate matter, Softol lot 123924 (Arese), and 50% glucose lot GQX (Samtec) over a black sediment. It also bans the sale of Bentivenha's compounded formulas.",
+     "accion": "Hospitals and distributors: quarantine these lots, stop using them and request return to the manufacturer."
     }
    }
   },
@@ -10738,6 +10723,52 @@
      "titulo": "Diabetes: MEC-UFRRJ-UNIV.FED.RURAL DO R.DE JANEIRO/RJ tenders 1 diabetes item worth R$ 279,80",
      "resumen": "MEC-UFRRJ-UNIV.FED.RURAL DO R.DE JANEIRO/RJ published \"Aquisição de materiais médicos e correlatos destinados à curso de Cuidador de Idoso, no âmbito do Projeto Mulheres Mil.\" (1 of 10 items are diabetes). Products: diabetes. Estimated value of the diabetes items: R$ 279,80. Bid deadline: 30/12/2026 08:00. Detected automatically on PNCP.",
      "accion": "Suppliers of diabetes: review the items and attachments and bid before 30/12/2026."
+    }
+   }
+  },
+  {
+   "id": "br-anvisa-beta-pro-inject-procell-dez2026",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "dispositivos",
+   "fecha": "2026-12-22",
+   "ambito": "Brasil",
+   "organismo": "ANVISA",
+   "titulo": "ANVISA retira el dispositivo médico Beta-Pro Inject, de Procell",
+   "resumen": "ANVISA ordenó retirar y suspender los lotes de Beta-Pro Inject fabricados desde el 13/11/2026 por Procell, por fallas en las buenas prácticas de fabricación. La medida salió en el Diário Oficial del 22/12/2026.",
+   "accion": "Clínicas y distribuidores: revisar la fecha de fabricación y no usar ni vender unidades posteriores al 13/11/2026.",
+   "fuente": {
+    "nombre": "Terra",
+    "url": "https://www.terra.com.br/vida-e-estilo/saude/anvisa-determina-apreensao-de-incensos-e-recolhimento-de-dispositivo-medico-veja-produtos-afetados,e27005c98110f1b841968106b85e9b71oqw5n25i.html"
+   },
+   "trad": {
+    "en": {
+     "titulo": "ANVISA recalls Procell's Beta-Pro Inject medical device",
+     "resumen": "ANVISA ordered the recall and suspension of Beta-Pro Inject lots made by Procell since 13 November 2026, over failures in good manufacturing practice. The measure was published in the Official Gazette on 22 December 2026.",
+     "accion": "Clinics and distributors: check the manufacturing date and do not use or sell units made after 13 November 2026."
+    }
+   }
+  },
+  {
+   "id": "br-orcamento-saude-2027-dez2026",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "otros",
+   "fecha": "2026-12-22",
+   "ambito": "Brasil",
+   "organismo": "Ministério da Saúde",
+   "titulo": "Brasil: el presupuesto de salud de 2027 será de R$ 299.600 millones",
+   "resumen": "El Congreso aprobó R$ 299.600 millones para el Ministerio de Salud en 2027, R$ 29.000 millones más que en 2026. Farmácia Popular tendrá R$ 8.000 millones. Falta la sanción presidencial.",
+   "accion": "Proveedores del SUS: usar el dato para proyectar ventas de 2027 y seguir la sanción del presupuesto.",
+   "fuente": {
+    "nombre": "Ministério da Saúde",
+    "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/saude-tera-o-maior-orcamento-da-historia-em-2027-r-299-6-bilhoes"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Brazil: the 2027 health budget will be R$ 299.6 billion",
+     "resumen": "Congress approved R$ 299.6 billion for the Ministry of Health in 2027, R$ 29 billion more than in 2026. Farmácia Popular will receive R$ 8 billion. Presidential sanction is pending.",
+     "accion": "SUS suppliers: use the figure for 2027 sales forecasts and follow the budget's sanction."
     }
    }
   },
@@ -54105,6 +54136,29 @@
      "titulo": "General surgery: HOSPITAL ESCOLA DA UNIV. FEDERAL DE PELOTAS tenders 7 general surgery items",
      "resumen": "HOSPITAL ESCOLA DA UNIV. FEDERAL DE PELOTAS published \"AQUISIÇÃO DE BISTURIS E LÂMINAS\" (7 of 9 items are general surgery). Products: general surgery. Detected automatically on PNCP.",
      "accion": "Review the items and attachments of the procedure."
+    }
+   }
+  },
+  {
+   "id": "br-anvisa-consist-implantes-dentales-dez2026",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "dispositivos",
+   "fecha": "2026-12-15",
+   "ambito": "Brasil",
+   "organismo": "ANVISA",
+   "titulo": "ANVISA retira los componentes para implantes dentales Consist",
+   "resumen": "ANVISA mandó retirar los componentes para implantes odontológicos marca Consist fabricados desde el 19/5/2026 y prohibió fabricarlos, distribuirlos y venderlos. Se habían detectado seis irregularidades críticas y otras 34 fallas.",
+   "accion": "Distribuidores y clínicas odontológicas: retirar del stock los componentes Consist alcanzados y buscar reemplazo compatible.",
+   "fuente": {
+    "nombre": "ND Mais",
+    "url": "https://ndmais.com.br/saude/anvisa-determina-recolhimento-de-componentes-usados-em-implantes-dentarios-apos-identificar-seis-irregularidades-criticas-e-outras-34-falhas/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "ANVISA recalls Consist dental implant components",
+     "resumen": "ANVISA ordered the recall of Consist dental implant components made since 19 May 2026 and banned their manufacture, distribution and sale. Six critical irregularities and 34 other failures had been found.",
+     "accion": "Distributors and dental clinics: remove affected Consist components from stock and find a compatible replacement."
     }
    }
   },
