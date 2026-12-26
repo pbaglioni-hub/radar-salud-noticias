@@ -1,6 +1,10 @@
 {
  "corridas": [
   {
+   "fecha": "2026-12-26T14:30:49.452Z",
+   "cambios": []
+  },
+  {
    "fecha": "2026-12-26T14:29:45.212Z",
    "cambios": []
   },
@@ -278,53 +282,6 @@
   {
    "fecha": "2026-12-25T07:46:28.588Z",
    "cambios": []
-  },
-  {
-   "fecha": "2026-12-25T07:43:41.340Z",
-   "cambios": [
-    {
-     "tipo": "actualizado",
-     "pais": "mx",
-     "id": "mx-comprasmx-la-50-gyr-050gyr013-n-40-2027",
-     "etapa": "nueva",
-     "detalle": "Datos actualizados"
-    },
-    {
-     "tipo": "actualizado",
-     "pais": "mx",
-     "id": "mx-comprasmx-la-50-gyr-050gyr023-n-18-2027",
-     "etapa": "nueva",
-     "detalle": "Datos actualizados"
-    },
-    {
-     "tipo": "actualizado",
-     "pais": "it",
-     "id": "it-ted-811c1975-1c74-41b8-8989-67f8da534b43",
-     "etapa": "adjudicacion",
-     "detalle": "Datos actualizados"
-    },
-    {
-     "tipo": "actualizado",
-     "pais": "it",
-     "id": "it-ted-811c1975-1c74-41b8-8989-67f8da534b43",
-     "etapa": "adjudicacion",
-     "detalle": "Datos actualizados"
-    },
-    {
-     "tipo": "actualizado",
-     "pais": "it",
-     "id": "it-ted-811c1975-1c74-41b8-8989-67f8da534b43",
-     "etapa": "adjudicacion",
-     "detalle": "Datos actualizados"
-    },
-    {
-     "tipo": "actualizado",
-     "pais": "it",
-     "id": "it-ted-811c1975-1c74-41b8-8989-67f8da534b43",
-     "etapa": "adjudicacion",
-     "detalle": "Datos actualizados"
-    }
-   ]
   }
  ]
 }

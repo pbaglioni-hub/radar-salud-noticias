@@ -1,11 +1,12 @@
 {
  "ultimaCorrida": {
-  "fecha": "2026-12-26T14:29:45.208Z",
+  "fecha": "2026-12-26T14:30:49.427Z",
   "dias": 2,
-  "segundos": 201,
+  "segundos": 263,
   "cambios": 2,
   "errores": [
-   "COMPR.AR: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+   "COMPR.AR: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+   "PNCP seguimiento: PNCP dejó de responder en el seguimiento (22 de 620 revisados)"
   ]
  },
  "placsp": {
@@ -21,6 +22,6 @@
   "completo": true
  },
  "pncp": {
-  "ok": "2026-12-26T10:46:25.243Z"
+  "ok": "2026-12-26T14:29:47.469Z"
  }
 }
