@@ -1,6 +1,10 @@
 {
  "corridas": [
   {
+   "fecha": "2026-12-26T14:29:45.212Z",
+   "cambios": []
+  },
+  {
    "fecha": "2026-12-26T14:29:41.419Z",
    "cambios": [
     {
@@ -318,63 +322,6 @@
      "pais": "it",
      "id": "it-ted-811c1975-1c74-41b8-8989-67f8da534b43",
      "etapa": "adjudicacion",
-     "detalle": "Datos actualizados"
-    }
-   ]
-  },
-  {
-   "fecha": "2026-12-24T16:17:17.005Z",
-   "cambios": [
-    {
-     "tipo": "actualizado",
-     "pais": "br",
-     "id": "br-pncp-92465210000173-1-000229-2026",
-     "etapa": "nueva",
-     "detalle": "Datos actualizados"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "br",
-     "id": "br-pncp-08881567000126-1-000018-2026",
-     "etapa": "adjudicacion"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "br",
-     "id": "br-pncp-08881567000126-1-000024-2026",
-     "etapa": "adjudicacion"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "br",
-     "id": "br-pncp-20905865000104-1-000162-2026",
-     "etapa": "nueva"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "br",
-     "id": "br-pncp-88227756000119-1-000236-2026",
-     "etapa": "adjudicacion"
-    },
-    {
-     "tipo": "actualizado",
-     "pais": "br",
-     "id": "br-pncp-27080605001249-1-000001-2027",
-     "etapa": "adjudicacion",
-     "detalle": "Modificación publicada en PNCP"
-    },
-    {
-     "tipo": "actualizado",
-     "pais": "br",
-     "id": "br-pncp-27080605001249-1-000001-2027",
-     "etapa": "adjudicacion",
-     "detalle": "Datos actualizados"
-    },
-    {
-     "tipo": "actualizado",
-     "pais": "br",
-     "id": "br-pncp-92465210000173-1-000229-2026",
-     "etapa": "nueva",
      "detalle": "Datos actualizados"
     }
    ]
