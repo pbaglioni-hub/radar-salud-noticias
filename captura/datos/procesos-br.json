@@ -1,6 +1,69 @@
 {
- "actualizado": "2026-12-26",
+ "actualizado": "2026-12-27",
  "procesos": [
+  {
+   "id": "br-pncp-45781184000102-1-000668-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:45781184000102-1-000668/2026",
+    "proc:45781184000102:30001230/2026"
+   ],
+   "titulo": "Tomografia Computadorizada Cone Beam da maxila e da mandíbula",
+   "comprador": "PREFEITURA MUNICIPAL DE NOVA ODESSA",
+   "organismo": "MUNICIPIO DE NOVA ODESSA",
+   "lugar": "Nova Odessa - SP",
+   "modalidad": "Dispensa",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-26",
+   "fechaApertura": null,
+   "fechaCierre": null,
+   "montoEstimado": 420,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/45781184000102/2026/668",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Item 1",
+     "descripcion": "Tomografia Computadorizada Cone Beam da maxila e da mandíbula",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cantidad": 1,
+     "unidad": "UNIDADE",
+     "valorUnitarioEstimado": 420,
+     "valorTotalEstimado": 420,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "DFD",
+     "tipo": "Documento de Formalização da Demanda - DFD",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/45781184000102/compras/2026/668/arquivos/1",
+     "fecha": "2026-12-26"
+    },
+    {
+     "titulo": "RS 20042026",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/45781184000102/compras/2026/668/arquivos/2",
+     "fecha": "2026-12-26"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-26T17:29:48",
+   "historial": [
+    {
+     "fecha": "2026-12-27",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-27",
+   "actualizado": "2026-12-27"
+  },
   {
    "id": "br-pncp-27080605001249-1-000001-2027",
    "pais": "br",
