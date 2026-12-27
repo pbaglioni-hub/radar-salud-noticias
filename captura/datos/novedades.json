@@ -1,6 +1,25 @@
 {
  "corridas": [
   {
+   "fecha": "2026-12-27T14:50:13.742Z",
+   "cambios": [
+    {
+     "tipo": "actualizado",
+     "pais": "it",
+     "id": "it-ted-811c1975-1c74-41b8-8989-67f8da534b43",
+     "etapa": "adjudicacion",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "tipo": "actualizado",
+     "pais": "it",
+     "id": "it-ted-811c1975-1c74-41b8-8989-67f8da534b43",
+     "etapa": "adjudicacion",
+     "detalle": "Datos actualizados"
+    }
+   ]
+  },
+  {
    "fecha": "2026-12-27T04:44:27.737Z",
    "cambios": [
     {
@@ -230,49 +249,6 @@
      "id": "br-pncp-27080605001249-1-000001-2027",
      "etapa": "adjudicacion",
      "detalle": "Datos actualizados"
-    }
-   ]
-  },
-  {
-   "fecha": "2026-12-25T15:13:58.553Z",
-   "cambios": [
-    {
-     "tipo": "nuevo",
-     "pais": "es",
-     "id": "es-placsp-21205138",
-     "etapa": "nueva"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "es",
-     "id": "es-placsp-20278998",
-     "etapa": "adjudicacion"
-    },
-    {
-     "tipo": "actualizado",
-     "pais": "es",
-     "id": "es-placsp-20147329",
-     "etapa": "nueva",
-     "detalle": "Datos actualizados"
-    },
-    {
-     "tipo": "actualizado",
-     "pais": "es",
-     "id": "es-placsp-21048357",
-     "etapa": "nueva",
-     "detalle": "Datos actualizados"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "es",
-     "id": "es-placsp-21205071",
-     "etapa": "adjudicacion"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "es",
-     "id": "es-placsp-19767896",
-     "etapa": "adjudicacion"
     }
    ]
   }

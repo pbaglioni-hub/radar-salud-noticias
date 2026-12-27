@@ -1,11 +1,11 @@
 {
  "ultimaCorrida": {
-  "fecha": "2026-12-27T04:44:27.718Z",
+  "fecha": "2026-12-27T14:50:13.730Z",
   "dias": 2,
-  "segundos": 205,
-  "cambios": 3,
+  "segundos": 203,
+  "cambios": 2,
   "errores": [
-   "PNCP seguimiento: PNCP dejó de responder en el seguimiento (12 de 621 revisados)"
+   "COMPR.AR: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
   ]
  },
  "placsp": {
