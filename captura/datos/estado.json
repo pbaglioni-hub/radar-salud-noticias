@@ -1,8 +1,8 @@
 {
  "ultimaCorrida": {
-  "fecha": "2026-12-27T14:50:13.730Z",
+  "fecha": "2026-12-27T14:50:17.236Z",
   "dias": 2,
-  "segundos": 203,
+  "segundos": 204,
   "cambios": 2,
   "errores": [
    "COMPR.AR: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
@@ -11,13 +11,13 @@
  "placsp": {
   "hasta": "2026-12-26T20:02:21.695+01:00",
   "atrasoDias": 0,
-  "archivos": 1,
+  "archivos": 0,
   "completo": true
  },
  "placspAutonomias": {
   "hasta": "2026-12-27T03:00:27.315+01:00",
   "atrasoDias": 0,
-  "archivos": 2,
+  "archivos": 0,
   "completo": true
  },
  "pncp": {
