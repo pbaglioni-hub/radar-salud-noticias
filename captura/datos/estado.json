@@ -1,10 +1,12 @@
 {
  "ultimaCorrida": {
-  "fecha": "2026-12-27T23:06:25.739Z",
-  "dias": 7,
-  "segundos": 69,
-  "cambios": 4,
-  "errores": []
+  "fecha": "2026-12-28T04:44:10.146Z",
+  "dias": 2,
+  "segundos": 202,
+  "cambios": 0,
+  "errores": [
+   "COMPR.AR: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+  ]
  },
  "placsp": {
   "hasta": "2026-12-26T20:02:21.695+01:00",
