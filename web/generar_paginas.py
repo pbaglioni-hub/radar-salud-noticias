@@ -59,14 +59,14 @@ def pagina(ruta, titulo, descripcion, h1, intro, cuerpo, migas, jsonld=None):
 <title>{e(titulo)}</title><meta name="description" content="{e(descripcion)}"><link rel="canonical" href="{e(url)}">
 <meta property="og:type" content="website"><meta property="og:url" content="{e(url)}"><meta property="og:title" content="{e(titulo)}">
 <meta property="og:description" content="{e(descripcion)}"><meta property="og:image" content="{BASE}/icono.png"><link rel="icon" type="image/png" href="/favicon.png">
-<style>{CSS}</style>{ld}</head><body>
+<style>{CSS}</style>{ld}</head><body><!--email_off-->
 <header><div class="ancho"><nav><a href="/">Radar Salud</a><span class="enl"><a href="/licitaciones/">Licitaciones por país</a><a href="/#planes">Planes</a></span></nav>
 <div class="migas">{m}</div><h1>{e(h1)}</h1><p>{intro}</p></div></header>
 <main><div class="ancho">{cuerpo}
 <div class="cta"><b>Recibí estas licitaciones y alertas filtradas por lo que vende tu empresa.</b><br>Radar Salud revisa cada día hábil los portales de compras y los reguladores de 6 países y te avisa antes de cada apertura. Plan Empresa para equipos de ventas de distribuidores de productos médicos.<br>
 <a class="boton" href="{APP}">Descargar Radar Salud</a> &nbsp; <a href="/#planes">Ver planes</a></div>
 </div></main><footer><div class="ancho">Radar Regulatorio de Salud · <a href="/">radarsalud.app</a> · <a href="mailto:soporte@radarsalud.app">soporte@radarsalud.app</a> · <a href="/privacidad/">Privacidad</a><br>
-Información y análisis a partir de fuentes oficiales; no constituye asesoramiento legal. Verificá siempre el aviso oficial antes de ofertar.</div></footer></body></html>
+Información y análisis a partir de fuentes oficiales; no constituye asesoramiento legal. Verificá siempre el aviso oficial antes de ofertar.</div></footer><!--/email_off--></body></html>
 """
     destino = SALIDA / ruta.strip('/') / 'index.html'
     destino.parent.mkdir(parents=True, exist_ok=True)
