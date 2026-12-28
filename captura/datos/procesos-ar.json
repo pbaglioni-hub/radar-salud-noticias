@@ -2,6 +2,1101 @@
  "actualizado": "2026-12-28",
  "procesos": [
   {
+   "id": "ar-pami-ex-2026-122294740-inssjp-uglxxxiv-inssjp-385-26",
+   "pais": "ar",
+   "fuentes": [
+    "PAMI"
+   ],
+   "claves": [
+    "pami:EX-2026-122294740--INSSJP-UGLXXXIV#INSSJP:385/26"
+   ],
+   "titulo": "Compulsa abreviada por la compra de:VALVULA AORTICA TRANSFEMORAL TRANSCATETER EXPANDIBLE POR BALON n° 26 - cantidad: 1",
+   "comprador": "PAMI – UGL XXXIV Concordia",
+   "destino": "UGL XXXIV Concordia",
+   "lugar": "UGL XXXIV Concordia",
+   "modalidad": "Compulsa Abreviada",
+   "fechaCierre": "2026-12-29T08:30",
+   "moneda": "ARS",
+   "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "385/26",
+     "descripcion": "Compulsa abreviada por la compra de:VALVULA AORTICA TRANSFEMORAL TRANSCATETER EXPANDIBLE POR BALON n° 26 - cantidad: 1",
+     "especialidad": "tavi",
+     "rubro": "cardiovascular",
+     "cierre": "2026-12-29"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-28",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-28",
+   "actualizado": "2026-12-28"
+  },
+  {
+   "id": "ar-pami-ex-2026-113764118-inssjp-uglxv-inssjp-1503-26",
+   "pais": "ar",
+   "fuentes": [
+    "PAMI"
+   ],
+   "claves": [
+    "pami:EX-2026-113764118--INSSJP-UGLXV#INSSJP:1503/26"
+   ],
+   "titulo": "SET DE PUNCION TRANSEPTAL TUBULADURA PARA CATETER DE IRRIGACION CATETER DE ABLACION IRRIGADO CON SENSOR PARA FUERZA DE CONTACTO CATETER MAPEO MULTIPOLAR DE ALTA DENSIDAD CON CONECTOR CATETER DECAPOLAR DEFLECTABLE",
+   "comprador": "PAMI – UGL XV Santa Fé",
+   "destino": "UGL XV Santa Fé",
+   "lugar": "UGL XV Santa Fé",
+   "modalidad": "Compulsa Abreviada",
+   "fechaCierre": "2026-12-29T11:30",
+   "moneda": "ARS",
+   "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "1503/26",
+     "descripcion": "SET DE PUNCION TRANSEPTAL TUBULADURA PARA CATETER DE IRRIGACION CATETER DE ABLACION IRRIGADO CON SENSOR PARA FUERZA DE CONTACTO CATETER MAPEO MULTIPOLAR DE ALTA DENSIDAD CON CONECTOR CATETER DECAPOLAR DEFLECTABLE",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cierre": "2026-12-29"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-28",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-28",
+   "actualizado": "2026-12-28"
+  },
+  {
+   "id": "ar-pami-ex-2026-123649801-inssjp-uglxv-inssjp-1506-26",
+   "pais": "ar",
+   "fuentes": [
+    "PAMI"
+   ],
+   "claves": [
+    "pami:EX-2026-123649801--INSSJP-UGLXV#INSSJP:1506/26"
+   ],
+   "titulo": "BALON PARA VALVULOPLASTIA AORTICA (SE SOLICITA BALON 20 X 40 MM )",
+   "comprador": "PAMI – UGL XV Santa Fé",
+   "destino": "UGL XV Santa Fé",
+   "lugar": "UGL XV Santa Fé",
+   "modalidad": "Compulsa Abreviada",
+   "fechaCierre": "2026-12-29T11:30",
+   "moneda": "ARS",
+   "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "1506/26",
+     "descripcion": "BALON PARA VALVULOPLASTIA AORTICA (SE SOLICITA BALON 20 X 40 MM )",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cierre": "2026-12-29"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-28",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-28",
+   "actualizado": "2026-12-28"
+  },
+  {
+   "id": "ar-pami-ex-2026-120667823-inssjp-uglxxv-438-26",
+   "pais": "ar",
+   "fuentes": [
+    "PAMI"
+   ],
+   "claves": [
+    "pami:EX-2026-120667823--INSSJP-UGLXXV:438/26"
+   ],
+   "titulo": "BALON DE DILATACION MULTIETAPA 30 MM",
+   "comprador": "PAMI – UGL XXV La Rioja",
+   "destino": "UGL XXV La Rioja",
+   "lugar": "UGL XXV La Rioja",
+   "modalidad": "Compulsa Abreviada",
+   "fechaCierre": "2026-12-29T09:00",
+   "moneda": "ARS",
+   "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "438/26",
+     "descripcion": "BALON DE DILATACION MULTIETAPA 30 MM",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cierre": "2026-12-29"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-28",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-28",
+   "actualizado": "2026-12-28"
+  },
+  {
+   "id": "ar-pami-ex-2026-119631134-inssjp-uglxi-inssjp-2040-26",
+   "pais": "ar",
+   "fuentes": [
+    "PAMI"
+   ],
+   "claves": [
+    "pami:EX-2026-119631134--INSSJP-UGLXI#INSSJP:2040/26"
+   ],
+   "titulo": "SENSORES FREESTYLE",
+   "comprador": "PAMI – UGL XI Mar del Plata",
+   "destino": "UGL XI Mar del Plata",
+   "lugar": "UGL XI Mar del Plata",
+   "modalidad": "Compulsa Abreviada",
+   "fechaCierre": "2026-12-30T11:00",
+   "moneda": "ARS",
+   "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "2040/26",
+     "descripcion": "SENSORES FREESTYLE",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cierre": "2026-12-30"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-28",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-28",
+   "actualizado": "2026-12-28"
+  },
+  {
+   "id": "ar-pami-ex-2026-121494729-inssjp-uglxii-inssjp-330-26",
+   "pais": "ar",
+   "fuentes": [
+    "PAMI"
+   ],
+   "claves": [
+    "pami:EX-2026-121494729--INSSJP-UGLXII#INSSJP:330/26"
+   ],
+   "titulo": "La presente tiene por objeto la provisión de insumos de GASTROENTEROLOGIA  CIRUGIA INTERVENCIONISTA  OFTALMOLOGIA - DIABETOLOGIA, para CUATRO afiliados de UGL XII Salta",
+   "comprador": "PAMI – UGL XII Salta",
+   "destino": "UGL XII Salta",
+   "lugar": "UGL XII Salta",
+   "modalidad": "Compulsa Abreviada",
+   "fechaCierre": "2026-12-30T11:00",
+   "moneda": "ARS",
+   "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "330/26",
+     "descripcion": "La presente tiene por objeto la provisión de insumos de GASTROENTEROLOGIA  CIRUGIA INTERVENCIONISTA  OFTALMOLOGIA - DIABETOLOGIA, para CUATRO afiliados de UGL XII Salta",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cierre": "2026-12-30"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-28",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-28",
+   "actualizado": "2026-12-28"
+  },
+  {
+   "id": "ar-pami-ex-2026-120663952-1846-26",
+   "pais": "ar",
+   "fuentes": [
+    "PAMI"
+   ],
+   "claves": [
+    "pami:EX-2026-120663952:1846/26"
+   ],
+   "titulo": "UNA (1) ENDOPROTESIS VASCULAR AUTOEXPANDIBLE FLEXIBLE CON REVESTIMIENTO INTERNO 60 X 100 8 FR",
+   "comprador": "PAMI – UGL XXVII Río Negro",
+   "destino": "UGL XXVII Río Negro",
+   "lugar": "UGL XXVII Río Negro",
+   "modalidad": "Compulsa Abreviada",
+   "fechaCierre": "2026-12-30T10:30",
+   "moneda": "ARS",
+   "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "1846/26",
+     "descripcion": "UNA (1) ENDOPROTESIS VASCULAR AUTOEXPANDIBLE FLEXIBLE CON REVESTIMIENTO INTERNO 60 X 100 8 FR",
+     "especialidad": "endoprotesis",
+     "rubro": "cardiovascular",
+     "cierre": "2026-12-30"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-28",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-28",
+   "actualizado": "2026-12-28"
+  },
+  {
+   "id": "ar-pami-ex-2026-123662081-inssjp-uglvi-inssjp-3891-26",
+   "pais": "ar",
+   "fuentes": [
+    "PAMI"
+   ],
+   "claves": [
+    "pami:EX-2026-123662081--INSSJP-UGLVI#INSSJP:3891/26"
+   ],
+   "titulo": "Sensores freestyle libre plus 2. cant.total: 7",
+   "comprador": "PAMI – UGL VI Capital Federal",
+   "destino": "UGL VI Capital Federal",
+   "lugar": "UGL VI Capital Federal",
+   "modalidad": "Compulsa Abreviada",
+   "fechaCierre": "2026-12-30T10:00",
+   "moneda": "ARS",
+   "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "3891/26",
+     "descripcion": "Sensores freestyle libre plus 2. cant.total: 7",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cierre": "2026-12-30"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-28",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-28",
+   "actualizado": "2026-12-28"
+  },
+  {
+   "id": "ar-pami-ex-2026-115251710-inssjp-ugli-inssjp-1334-26",
+   "pais": "ar",
+   "fuentes": [
+    "PAMI"
+   ],
+   "claves": [
+    "pami:EX-2026-115251710--INSSJP-UGLI#INSSJP:1334/26"
+   ],
+   "titulo": "ITEM 01: UN (1)VAINA DE ACCESO TRANSEPTAL RADIOLUCIDA, UNIDIRECCIONAL, CON EXTREMO RADIOPACO ITEM 02: UN (1) CATETER DE ABLACION POR CAMPO PULSADO CON 2 CONFIGURACIONES: BASKET Y ESTRELLA PARA APLICACIONES EN VENAS PULMONARES ITEM 03: UN (1)CONECTOR DE CAMPO PULSADO",
+   "comprador": "PAMI – UGL I Tucumán",
+   "destino": "UGL I Tucumán",
+   "lugar": "UGL I Tucumán",
+   "modalidad": "Compulsa Abreviada",
+   "fechaCierre": "2026-12-30T10:00",
+   "moneda": "ARS",
+   "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "1334/26",
+     "descripcion": "ITEM 01: UN (1)VAINA DE ACCESO TRANSEPTAL RADIOLUCIDA, UNIDIRECCIONAL, CON EXTREMO RADIOPACO ITEM 02: UN (1) CATETER DE ABLACION POR CAMPO PULSADO CON 2 CONFIGURACIONES: BASKET Y ESTRELLA PARA APLICACIONES EN VENAS PULMONARES ITEM 03: UN (1)CONECTOR DE CAMPO PULSADO",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cierre": "2026-12-30"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-28",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-28",
+   "actualizado": "2026-12-28"
+  },
+  {
+   "id": "ar-pami-ex-2026-123669831-inssjp-uglvi-inssjp-3896-26",
+   "pais": "ar",
+   "fuentes": [
+    "PAMI"
+   ],
+   "claves": [
+    "pami:EX-2026-123669831--INSSJP-UGLVI#INSSJP:3896/26"
+   ],
+   "titulo": "(1) Catéter de ablación navegable irrigado con fuerza de contacto tipo true forcé// (1) Catéter de mapeo de alta densidad tipo easy star// (1) Set de tubuladuras de irrigación// (1) Parches magnéticos// (1) Aguja para punción transeptal y Vaina deflectable tipo path builder",
+   "comprador": "PAMI – UGL VI Capital Federal",
+   "destino": "UGL VI Capital Federal",
+   "lugar": "UGL VI Capital Federal",
+   "modalidad": "Compulsa Abreviada",
+   "fechaCierre": "2026-12-30T10:00",
+   "moneda": "ARS",
+   "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "3896/26",
+     "descripcion": "(1) Catéter de ablación navegable irrigado con fuerza de contacto tipo true forcé// (1) Catéter de mapeo de alta densidad tipo easy star// (1) Set de tubuladuras de irrigación// (1) Parches magnéticos// (1) Aguja para punción transeptal y Vaina deflectable tipo path builder",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cierre": "2026-12-30"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-28",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-28",
+   "actualizado": "2026-12-28"
+  },
+  {
+   "id": "ar-pami-ex-2026-123678597-inssjp-uglvi-inssjp-3890-26",
+   "pais": "ar",
+   "fuentes": [
+    "PAMI"
+   ],
+   "claves": [
+    "pami:EX-2026-123678597--INSSJP-UGLVI#INSSJP:3890/26"
+   ],
+   "titulo": "CTO: SISTEMA PARA TRATAMIENTO DE OCLUSION TOTAL CRONICA COMPUESTO POR BALON DE ATRAPAMIENTO TIPO TRAPPER, EXTENSION DE CATETER GUIA TIPO GUIDEZILLA, MICROCATETER CORONARIO TIPO MAMBA, CUERDAS CON GRAMAJE TIPO HORNET",
+   "comprador": "PAMI – UGL VI Capital Federal",
+   "destino": "UGL VI Capital Federal",
+   "lugar": "UGL VI Capital Federal",
+   "modalidad": "Compulsa Abreviada",
+   "fechaCierre": "2026-12-30T10:00",
+   "moneda": "ARS",
+   "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "3890/26",
+     "descripcion": "CTO: SISTEMA PARA TRATAMIENTO DE OCLUSION TOTAL CRONICA COMPUESTO POR BALON DE ATRAPAMIENTO TIPO TRAPPER, EXTENSION DE CATETER GUIA TIPO GUIDEZILLA, MICROCATETER CORONARIO TIPO MAMBA, CUERDAS CON GRAMAJE TIPO HORNET",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cierre": "2026-12-30"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-28",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-28",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "fecha": "2026-12-28",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "fecha": "2026-12-28",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    }
+   ],
+   "detectado": "2026-12-28",
+   "actualizado": "2026-12-28"
+  },
+  {
+   "id": "ar-pami-ex-2026-120042391-inssjp-ugli-inssjp-1337-26",
+   "pais": "ar",
+   "fuentes": [
+    "PAMI"
+   ],
+   "claves": [
+    "pami:EX-2026-120042391--INSSJP-UGLI#INSSJP:1337/26"
+   ],
+   "titulo": "ITEM 01: DOS (2) KIT PARA OCLUSION TOTAL CRONICA PERIFERICO (BALóN DE ATRAPAMIENTO TIPO TRAPPER + EXTENSIóN DE CATéTER TIPO GUIDEZILLA + MICROCATETER TIPO MAMBA Y CUERDA 0.014 CON GRAMAJE)",
+   "comprador": "PAMI – UGL I Tucumán",
+   "destino": "UGL I Tucumán",
+   "lugar": "UGL I Tucumán",
+   "modalidad": "Compulsa Abreviada",
+   "fechaCierre": "2026-12-30T10:00",
+   "moneda": "ARS",
+   "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "1337/26",
+     "descripcion": "ITEM 01: DOS (2) KIT PARA OCLUSION TOTAL CRONICA PERIFERICO (BALóN DE ATRAPAMIENTO TIPO TRAPPER + EXTENSIóN DE CATéTER TIPO GUIDEZILLA + MICROCATETER TIPO MAMBA Y CUERDA 0.014 CON GRAMAJE)",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cierre": "2026-12-30"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-28",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-28",
+   "actualizado": "2026-12-28"
+  },
+  {
+   "id": "ar-pami-ex-2026-121621098-1834-26",
+   "pais": "ar",
+   "fuentes": [
+    "PAMI"
+   ],
+   "claves": [
+    "pami:EX-2026-121621098:1834/26"
+   ],
+   "titulo": " UN (1) MEDIDOR DE GLUCOSA FREESTYLE 2 PLUS  SEIS (6) SENSOR FREESTYLE LIBRE 2 PLUS",
+   "comprador": "PAMI – UGL XXVII Río Negro",
+   "destino": "UGL XXVII Río Negro",
+   "lugar": "UGL XXVII Río Negro",
+   "modalidad": "Compulsa Abreviada",
+   "fechaCierre": "2026-12-30T10:00",
+   "moneda": "ARS",
+   "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "1834/26",
+     "descripcion": " UN (1) MEDIDOR DE GLUCOSA FREESTYLE 2 PLUS  SEIS (6) SENSOR FREESTYLE LIBRE 2 PLUS",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cierre": "2026-12-30"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-28",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-28",
+   "actualizado": "2026-12-28"
+  },
+  {
+   "id": "ar-pami-ex-2026-120166756-inssjp-ugli-inssjp-1338-26",
+   "pais": "ar",
+   "fuentes": [
+    "PAMI"
+   ],
+   "claves": [
+    "pami:EX-2026-120166756--INSSJP-UGLI#INSSJP:1338/26"
+   ],
+   "titulo": "ITEM 01: 1 KIT PARA OCLUSION TOTAL CRONICA PERIFERICO (BALóN DE ATRAPAMIENTO TIPO TRAPPER + EXTENSIóN DE CATéTER TIPO GUIDEZILLA + MICROCATETER TIPO MAMBA Y CUERDA 0.014 CON GRAMAJE)",
+   "comprador": "PAMI – UGL I Tucumán",
+   "destino": "UGL I Tucumán",
+   "lugar": "UGL I Tucumán",
+   "modalidad": "Compulsa Abreviada",
+   "fechaCierre": "2026-12-30T10:00",
+   "moneda": "ARS",
+   "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "1338/26",
+     "descripcion": "ITEM 01: 1 KIT PARA OCLUSION TOTAL CRONICA PERIFERICO (BALóN DE ATRAPAMIENTO TIPO TRAPPER + EXTENSIóN DE CATéTER TIPO GUIDEZILLA + MICROCATETER TIPO MAMBA Y CUERDA 0.014 CON GRAMAJE)",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cierre": "2026-12-30"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-28",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-28",
+   "actualizado": "2026-12-28"
+  },
+  {
+   "id": "ar-pami-ex-2026-123693985-inssjp-uglvi-inssjp-3897-26",
+   "pais": "ar",
+   "fuentes": [
+    "PAMI"
+   ],
+   "claves": [
+    "pami:EX-2026-123693985--INSSJP-UGLVI#INSSJP:3897/26"
+   ],
+   "titulo": "(1) SISTEMA DE REPARACION VALVULAR MITRAL TRANSCATETER BORDE A BORDE CON CLIP (POR CATETERISMO)",
+   "comprador": "PAMI – UGL VI Capital Federal",
+   "destino": "UGL VI Capital Federal",
+   "lugar": "UGL VI Capital Federal",
+   "modalidad": "Compulsa Abreviada",
+   "fechaCierre": "2026-12-30T10:00",
+   "moneda": "ARS",
+   "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "3897/26",
+     "descripcion": "(1) SISTEMA DE REPARACION VALVULAR MITRAL TRANSCATETER BORDE A BORDE CON CLIP (POR CATETERISMO)",
+     "especialidad": "mitral",
+     "rubro": "cardiovascular",
+     "cierre": "2026-12-30"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-28",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-28",
+   "actualizado": "2026-12-28"
+  },
+  {
+   "id": "ar-pami-ex-2026-121273892-1835-26",
+   "pais": "ar",
+   "fuentes": [
+    "PAMI"
+   ],
+   "claves": [
+    "pami:ex-2026-121273892:1835/26"
+   ],
+   "titulo": " UN (1) MEDIDOR DE GLUCOSA FREESTYLE 2 PLUS  SEIS (6) SENSOR FREESTYLE LIBRE 2 PLUS",
+   "comprador": "PAMI – UGL XXVII Río Negro",
+   "destino": "UGL XXVII Río Negro",
+   "lugar": "UGL XXVII Río Negro",
+   "modalidad": "Compulsa Abreviada",
+   "fechaCierre": "2026-12-30T10:30",
+   "moneda": "ARS",
+   "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "1835/26",
+     "descripcion": " UN (1) MEDIDOR DE GLUCOSA FREESTYLE 2 PLUS  SEIS (6) SENSOR FREESTYLE LIBRE 2 PLUS",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cierre": "2026-12-30"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-28",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-28",
+   "actualizado": "2026-12-28"
+  },
+  {
+   "id": "ar-pami-ex-2026-121274790-1839-26",
+   "pais": "ar",
+   "fuentes": [
+    "PAMI"
+   ],
+   "claves": [
+    "pami:EX-2026-121274790:1839/26"
+   ],
+   "titulo": " UN (1) MEDIDOR DE GLUCOSA FREESTYLE 2 PLUS  SEIS (6) SENSOR FREESTYLE LIBRE 2 PLUS",
+   "comprador": "PAMI – UGL XXVII Río Negro",
+   "destino": "UGL XXVII Río Negro",
+   "lugar": "UGL XXVII Río Negro",
+   "modalidad": "Compulsa Abreviada",
+   "fechaCierre": "2026-12-30T11:00",
+   "moneda": "ARS",
+   "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "1839/26",
+     "descripcion": " UN (1) MEDIDOR DE GLUCOSA FREESTYLE 2 PLUS  SEIS (6) SENSOR FREESTYLE LIBRE 2 PLUS",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cierre": "2026-12-30"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-28",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-28",
+   "actualizado": "2026-12-28"
+  },
+  {
+   "id": "ar-pami-ex-2026-123718513-inssjp-uglvi-inssjp-3898-26",
+   "pais": "ar",
+   "fuentes": [
+    "PAMI"
+   ],
+   "claves": [
+    "pami:EX-2026-123718513--INSSJP-UGLVI#INSSJP:3898/26"
+   ],
+   "titulo": "(1) MATRIZ DERMICA ACELULAR DE ORIGEN PORCINO SIN ADITIVOS SUTURABLES DE 10 CM X 10 CM",
+   "comprador": "PAMI – UGL VI Capital Federal",
+   "destino": "UGL VI Capital Federal",
+   "lugar": "UGL VI Capital Federal",
+   "modalidad": "Compulsa Abreviada",
+   "fechaCierre": "2026-12-30T10:00",
+   "moneda": "ARS",
+   "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "3898/26",
+     "descripcion": "(1) MATRIZ DERMICA ACELULAR DE ORIGEN PORCINO SIN ADITIVOS SUTURABLES DE 10 CM X 10 CM",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cierre": "2026-12-30"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-28",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-28",
+   "actualizado": "2026-12-28"
+  },
+  {
+   "id": "ar-pami-ex-2026-120973558-inssjp-ugli-inssjp-1340-26",
+   "pais": "ar",
+   "fuentes": [
+    "PAMI"
+   ],
+   "claves": [
+    "pami:EX-2026-120973558--INSSJP-UGLI#INSSJP:1340/26"
+   ],
+   "titulo": "ITEM 01: UN (1) CATETER MAPEO MULTIPOLAR DE ALTA DENSIDAD CON CONECTOR ITEM 02: UN (1)CATETER DE ABLACION IRRIGADO CON SENSOR PARA FUERZA DE CONTACTO ITEM 03: UN (1) SET DE PARCHES PARA MAPEO 3D DE ALTA DENSIDAD + CONECTOR",
+   "comprador": "PAMI – UGL I Tucumán",
+   "destino": "UGL I Tucumán",
+   "lugar": "UGL I Tucumán",
+   "modalidad": "Compulsa Abreviada",
+   "fechaCierre": "2026-12-30T10:00",
+   "moneda": "ARS",
+   "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "1340/26",
+     "descripcion": "ITEM 01: UN (1) CATETER MAPEO MULTIPOLAR DE ALTA DENSIDAD CON CONECTOR ITEM 02: UN (1)CATETER DE ABLACION IRRIGADO CON SENSOR PARA FUERZA DE CONTACTO ITEM 03: UN (1) SET DE PARCHES PARA MAPEO 3D DE ALTA DENSIDAD + CONECTOR",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cierre": "2026-12-30"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-28",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-28",
+   "actualizado": "2026-12-28"
+  },
+  {
+   "id": "ar-pami-ex-2026-121067995-inssjp-ugli-inssjp-1341-26",
+   "pais": "ar",
+   "fuentes": [
+    "PAMI"
+   ],
+   "claves": [
+    "pami:EX-2026-121067995--INSSJP-UGLI#INSSJP:1341/26"
+   ],
+   "titulo": "ITEM 01: UN (1) CATETER DE ABLACION IRRIGADO CON SENSOR PARA FUERZA DE CONTACTO, ITEM 02: UN (1)CATETER DECAPOLAR DEFLECTABLE, ITEM 03: UN (1) CATETER CUADRIPOLAR IRRIGADO + CONECTOR.",
+   "comprador": "PAMI – UGL I Tucumán",
+   "destino": "UGL I Tucumán",
+   "lugar": "UGL I Tucumán",
+   "modalidad": "Compulsa Abreviada",
+   "fechaCierre": "2026-12-30T10:00",
+   "moneda": "ARS",
+   "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "1341/26",
+     "descripcion": "ITEM 01: UN (1) CATETER DE ABLACION IRRIGADO CON SENSOR PARA FUERZA DE CONTACTO, ITEM 02: UN (1)CATETER DECAPOLAR DEFLECTABLE, ITEM 03: UN (1) CATETER CUADRIPOLAR IRRIGADO + CONECTOR.",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cierre": "2026-12-30"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-28",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-28",
+   "actualizado": "2026-12-28"
+  },
+  {
+   "id": "ar-pami-ex-2025-12742596-1845-26",
+   "pais": "ar",
+   "fuentes": [
+    "PAMI"
+   ],
+   "claves": [
+    "pami:EX-2025-12742596:1845/26"
+   ],
+   "titulo": "SEIS (6) SENSOR FREESTYLE LIBRE 2 PLUS",
+   "comprador": "PAMI – UGL XXVII Río Negro",
+   "destino": "UGL XXVII Río Negro",
+   "lugar": "UGL XXVII Río Negro",
+   "modalidad": "Compulsa Abreviada",
+   "fechaCierre": "2026-12-30T12:30",
+   "moneda": "ARS",
+   "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "1845/26",
+     "descripcion": "SEIS (6) SENSOR FREESTYLE LIBRE 2 PLUS",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cierre": "2026-12-30"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-28",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-28",
+   "actualizado": "2026-12-28"
+  },
+  {
+   "id": "ar-pami-ex-2026-113246409-3133-26",
+   "pais": "ar",
+   "fuentes": [
+    "PAMI"
+   ],
+   "claves": [
+    "pami:EX-2026-113246409:3133/26"
+   ],
+   "titulo": "CIRUGIA GENERAL",
+   "comprador": "PAMI – UGL X Lanús",
+   "destino": "UGL X Lanús",
+   "lugar": "UGL X Lanús",
+   "modalidad": "Compulsa Abreviada",
+   "fechaCierre": "2026-12-30T08:00",
+   "moneda": "ARS",
+   "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "3133/26",
+     "descripcion": "CIRUGIA GENERAL",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cierre": "2026-12-30"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-28",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-28",
+   "actualizado": "2026-12-28"
+  },
+  {
+   "id": "ar-pami-ex-2026-123097161-inssjp-uglxvii-inssjp-928-26",
+   "pais": "ar",
+   "fuentes": [
+    "PAMI"
+   ],
+   "claves": [
+    "pami:EX-2026-123097161-INSSJP-UGLXVII#INSSJP:928/26"
+   ],
+   "titulo": "DIABETOLOGIA SETS INFUSION MMT 397 RESERVORIOS MMT 332 SENSORES MMT 7040",
+   "comprador": "PAMI – UGL XVII Chubut",
+   "destino": "UGL XVII Chubut",
+   "lugar": "UGL XVII Chubut",
+   "modalidad": "Compulsa Abreviada",
+   "fechaCierre": "2026-12-30T11:00",
+   "moneda": "ARS",
+   "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "928/26",
+     "descripcion": "DIABETOLOGIA SETS INFUSION MMT 397 RESERVORIOS MMT 332 SENSORES MMT 7040",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cierre": "2026-12-30"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-28",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-28",
+   "actualizado": "2026-12-28"
+  },
+  {
+   "id": "ar-pami-ex-2026-123690958-inssjp-ugli-inssjp-1350-26",
+   "pais": "ar",
+   "fuentes": [
+    "PAMI"
+   ],
+   "claves": [
+    "pami:EX-2026-123690958--INSSJP-UGLI#INSSJP:1350/26"
+   ],
+   "titulo": "ITEM 01: UN KIT PARA OCLUSION TOTAL CRONICA PERIFERICO (BALoN DE ATRAPAMIENTO TIPO TRAPPER + EXTENSIoN DE CATeTER TIPO GUIDEZILLA + MICROCATETER TIPO MAMBA Y CUERDA 0.014 CON GRAMAJE) .",
+   "comprador": "PAMI – UGL I Tucumán",
+   "destino": "UGL I Tucumán",
+   "lugar": "UGL I Tucumán",
+   "modalidad": "Compulsa Abreviada",
+   "fechaCierre": "2026-12-30T10:00",
+   "moneda": "ARS",
+   "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "1350/26",
+     "descripcion": "ITEM 01: UN KIT PARA OCLUSION TOTAL CRONICA PERIFERICO (BALoN DE ATRAPAMIENTO TIPO TRAPPER + EXTENSIoN DE CATeTER TIPO GUIDEZILLA + MICROCATETER TIPO MAMBA Y CUERDA 0.014 CON GRAMAJE) .",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cierre": "2026-12-30"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-28",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-28",
+   "actualizado": "2026-12-28"
+  },
+  {
+   "id": "ar-pami-ex-2026-121105401-inssjp-ugli-inssjp-1343-26",
+   "pais": "ar",
+   "fuentes": [
+    "PAMI"
+   ],
+   "claves": [
+    "pami:EX-2026-121105401--INSSJP-UGLI#INSSJP:1343/26"
+   ],
+   "titulo": "ITEM 01: UN (01) SET DE PUNCION TRANSEPTAL; ITEM 02: UN (01) SET DE PARCHES PARA MAPEO 3D DE ALTA DENSIDAD + CONECTOR; ITEM 03: UN (01) CATETER DE ABLACION IRRIGADO CON SENSOR PARA FUERZA DE CONTACTO.",
+   "comprador": "PAMI – UGL I Tucumán",
+   "destino": "UGL I Tucumán",
+   "lugar": "UGL I Tucumán",
+   "modalidad": "Compulsa Abreviada",
+   "fechaCierre": "2027-01-05T10:00",
+   "moneda": "ARS",
+   "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "1343/26",
+     "descripcion": "ITEM 01: UN (01) SET DE PUNCION TRANSEPTAL; ITEM 02: UN (01) SET DE PARCHES PARA MAPEO 3D DE ALTA DENSIDAD + CONECTOR; ITEM 03: UN (01) CATETER DE ABLACION IRRIGADO CON SENSOR PARA FUERZA DE CONTACTO.",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cierre": "2027-01-05"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-28",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-28",
+   "actualizado": "2026-12-28"
+  },
+  {
+   "id": "ar-pami-ex-2026-120724513-inssjp-uglix-inssjp-1582-26",
+   "pais": "ar",
+   "fuentes": [
+    "PAMI"
+   ],
+   "claves": [
+    "pami:EX-2026-120724513--INSSJP-UGLIX#INSSJP:1582/26"
+   ],
+   "titulo": "SENSOR FREESTYLE LIBRE / 2 PLUS. CANTIDAD: 6",
+   "comprador": "PAMI – UGL IX Rosario",
+   "destino": "UGL IX Rosario",
+   "lugar": "UGL IX Rosario",
+   "modalidad": "Compulsa Abreviada",
+   "fechaCierre": "2027-01-06T10:30",
+   "moneda": "ARS",
+   "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "1582/26",
+     "descripcion": "SENSOR FREESTYLE LIBRE / 2 PLUS. CANTIDAD: 6",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cierre": "2027-01-06"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-28",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-28",
+   "actualizado": "2026-12-28"
+  },
+  {
+   "id": "ar-pami-ex-2026-119417140-inssjp-uglix-inssjp-1587-26",
+   "pais": "ar",
+   "fuentes": [
+    "PAMI"
+   ],
+   "claves": [
+    "pami:EX-2026-119417140--INSSJP-UGLIX#INSSJP:1587/26"
+   ],
+   "titulo": "SENSOR FREESTYLE LIBRE / 2 PLUS. CANTIDAD: 6",
+   "comprador": "PAMI – UGL IX Rosario",
+   "destino": "UGL IX Rosario",
+   "lugar": "UGL IX Rosario",
+   "modalidad": "Compulsa Abreviada",
+   "fechaCierre": "2027-01-06T11:00",
+   "moneda": "ARS",
+   "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "1587/26",
+     "descripcion": "SENSOR FREESTYLE LIBRE / 2 PLUS. CANTIDAD: 6",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cierre": "2027-01-06"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-28",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-28",
+   "actualizado": "2026-12-28"
+  },
+  {
    "id": "ar-comprar-38-17-1465-lpr26",
    "pais": "ar",
    "fuentes": [
