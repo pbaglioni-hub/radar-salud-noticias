@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26",
+ "actualizado": "2026-12-28",
  "noticias": [
   {
    "id": "br-pncp-16298929000189-1-000043-2026-cirugia",
@@ -57193,6 +57193,29 @@
      "titulo": "Campos Novos hospital foundation tenders an electric surgical table for general and orthopedic procedures",
      "resumen": "Fundação Hospitalar Dr. José Athanazio, in Campos Novos (Santa Catarina), opened Pregão Eletrônico PE 11 (Processo 18/2026, Lei 14.133/2021) for an electric surgical table for general and orthopedic surgical procedures, with an estimated value of R$ 311,999.50. The tender was published 2026-07-24 and closed for bids 2026-08-05; the award result is not yet published on the aggregator tracking this process.",
      "accion": "Surgical equipment suppliers: monitor PNCP record 83156455000128/2026/34 for the award outcome."
+    }
+   }
+  },
+  {
+   "id": "br-anvisa-recolhimento-3-medicamentos-dic2026",
+   "nivel": "rojo",
+   "tipo": "otro",
+   "rubro": "medicamentos",
+   "fecha": "2026-12-23",
+   "ambito": "Nacional",
+   "organismo": "ANVISA",
+   "titulo": "ANVISA determina el recogimiento de tres medicamentos y veda la comercialización de las fórmulas manipuladas de un laboratorio",
+   "resumen": "ANVISA ordenó el recogimiento de tres medicamentos industrializados por fallas de calidad: fosfato dissódico de dexametasona 4,0 mg/mL inyectable (lote 5198859, Laboratório Teuto Brasileiro) por material particulado; \"Softol\" (lote 123924, Arese Pharma) por indicación terapéutica no prevista en el rótulo; y glicose 50% inyectable (lote GQX, Samtec Biotecnologia) por sedimento de color negro detectado por la Secretaria de Saúde da Bahia. Además, vetó la venta y publicidad de todas las fórmulas manipuladas de la farmacia Bentivenha & Cia (venta online sin receta previa).",
+   "accion": "Farmacias y hospitales: retirar de uso los lotes 5198859 (dexametasona Teuto), 123924 (Softol Arese Pharma) y GQX (glicose 50% Samtec) y no adquirir productos manipulados de Bentivenha & Cia.",
+   "fuente": {
+    "nombre": "ANVISA",
+    "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-determina-recolhimento-de-tres-medicamentos-e-veda-comercializacao-de-formulas-manipuladas"
+   },
+   "trad": {
+    "en": {
+     "titulo": "ANVISA orders recall of three medicines and bans sale of a compounding pharmacy's manipulated formulas",
+     "resumen": "Brazil's health regulator ANVISA ordered the recall of three manufactured medicines over quality failures: dexamethasone disodium phosphate 4.0 mg/mL injectable (batch 5198859, Laboratório Teuto Brasileiro) for particulate matter; \"Softol\" (batch 123924, Arese Pharma) for an unauthorized therapeutic claim on its label; and 50% glucose injectable (batch GQX, Samtec Biotecnologia) for black sediment found by Bahia's state health department. It also banned all compounded products sold online without a prescription by pharmacy Bentivenha & Cia.",
+     "accion": "Pharmacies and hospitals: withdraw batches 5198859 (Teuto dexamethasone), 123924 (Softol, Arese Pharma) and GQX (Samtec 50% glucose), and avoid Bentivenha & Cia compounded products."
     }
    }
   }
