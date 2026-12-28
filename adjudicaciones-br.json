@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25",
+ "actualizado": "2026-12-28",
  "adjudicaciones": [
   {
    "id": "br-pncp-24672727000183-1-000041-2026-diabetes-domenech-lucena-e-cia-ltda",
@@ -1380,6 +1380,43 @@
    }
   },
   {
+   "id": "br-pncp-46223699000150-1-004962-2026-diabetes-evandro-m-ramos-cia-ltda",
+   "fecha": "2026-12-22",
+   "ambito": "Piraju - SP",
+   "organismo": "PREF MUN DA ESTANCIA TURISTICA DE PIRAJU",
+   "procedimiento": "Dispensa (PNCP 46223699000150-1-004962/2026)",
+   "objeto": "MATERIAL MEDICO/ENFERMAGEM PARA DISPENSACAO NA FARMACIA MUNICIPAL",
+   "rubro": "diabetes",
+   "proveedor": "EVANDRO M. RAMOS  CIA. LTDA",
+   "monto": 8730,
+   "moneda": "BRL",
+   "detalle": "Item 1: 9000 x R$ 0,97 = R$ 8.730,00 (SERINGA PARA INSULINA 1ML COM AGULHA 8X0,3MM (PEDIDO FEITO POR DISPENSA DE LICI…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "SERINGA PARA INSULINA 1ML COM AGULHA 8X0,3MM (PEDIDO FEITO POR DISPENSA DE LICITACAO DEVIDO A NECESSIDADE EM CARATER DE…",
+     "precio": 0.97,
+     "cantidad": 9000,
+     "trad": {
+      "en": {
+       "item": "SERINGA PARA INSULINA 1ML COM AGULHA 8X0,3MM (PEDIDO FEITO POR DISPENSA DE LICITACAO DEVIDO A NECESSIDADE EM CARATER DE…"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/46223699000150/2026/4962"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "MATERIAL MEDICO/ENFERMAGEM PARA DISPENSACAO NA FARMACIA MUNICIPAL",
+     "detalle": "Item 1: 9000 x R$ 0,97 = R$ 8.730,00 (SERINGA PARA INSULINA 1ML COM AGULHA 8X0,3MM (PEDIDO FEITO POR DISPENSA DE LICI…)"
+    }
+   }
+  },
+  {
    "id": "br-pncp-14156774000110-1-000017-2026-cirugia-associac-ao-de-caridade-sao-vicente-de-p",
    "fecha": "2026-12-21",
    "ambito": "Santa Terezinha - SC",
@@ -2225,6 +2262,31 @@
     "en": {
      "objeto": "PRESTAÇÃO DE SERVIÇOS DE CONSULTAS MÉDICAS ESPECIALIZADAS E EXAMES OFTALMOLÓGICOS,  CONFORME TERMO DE REFERÊNCIA – ANEXO I DO EDITAL DE CHAMAMENTO PÚBLICO/CREDENCIAMENTO Nº 09/2026.",
      "detalle": "Item 4: 24 x R$ 125,00 = R$ 3.000,00 (CONSULTA EM CIRURGIA GERAL EM ATENÇÃO\nESPECIALIZADA)"
+    }
+   }
+  },
+  {
+   "id": "br-duquedecaxias-pregao67-2026-lote4-braile-biomedica",
+   "fecha": "2026-12-21",
+   "ambito": "Duque de Caxias - RJ",
+   "organismo": "Prefeitura de Duque de Caxias - Secretaria Municipal de Saúde",
+   "procedimiento": "Pregão Eletrônico n.º 67/2026 - Registro de Preços (Comprasnet compra 98583305000672026), Lote 4",
+   "objeto": "Válvulas cardíacas biológicas (aórtica e mitral) para o Hospital Municipal do Coração São José",
+   "rubro": "cardiovascular",
+   "proveedor": "Braile Biomédica",
+   "monto": 420000,
+   "moneda": "BRL",
+   "detalle": "Lote 4 do Pregão 67/2026: válvulas cardíacas biológicas aórtica e mitral, até 120 unidades, R$ 420.000,00. Dos 57 lotes do pregão, 46 fracassaram e 10 ficaram desertos; este foi o único lote adjudicado.",
+   "vence": null,
+   "precios": [],
+   "fuente": {
+    "nombre": "Diário do Rio - Boletim Oficial de Duque de Caxias n.º 7.817 (14/12/2026)",
+    "url": "https://diariodorio.com/politica/2026/12/21/prefeitura-de-caxias-so-consegue-fornecedor-para-2-de-75-itens-de-cirurgia-cardiaca-em-licitacao-de-rs-127-milhoes.html"
+   },
+   "trad": {
+    "en": {
+     "objeto": "Biological heart valves (aortic and mitral) for the Hospital Municipal do Coração São José",
+     "detalle": "Lot 4 of Tender 67/2026: biological aortic and mitral heart valves, up to 120 units, R$420,000. Of the tender's 57 lots, 46 failed and 10 were deserted; this was the only lot awarded."
     }
    }
   },
@@ -3119,6 +3181,53 @@
    }
   },
   {
+   "id": "br-pncp-46223699000150-1-004956-2026-imagenes-lumix-healthcare-ltda",
+   "fecha": "2026-12-18",
+   "ambito": "Piraju - SP",
+   "organismo": "PREF MUN DA ESTANCIA TURISTICA DE PIRAJU",
+   "procedimiento": "Dispensa (PNCP 46223699000150-1-004956/2026)",
+   "objeto": "AQUISICAO DE FILMES PARA MAMOGRAFIA",
+   "rubro": "imagenes",
+   "proveedor": "LUMIX HEALTHCARE LTDA",
+   "monto": 4032.3,
+   "moneda": "BRL",
+   "detalle": "Item 1: 3 x R$ 876,10 = R$ 2.628,30 (FILME PARA EXAMES DE MAMOGRAFIA PARA IMPRESSORA DRY LASER EQUIPAMENTO FUGIFILM…); Item 2: 3 x R$ 468,00 = R$ 1.404,00 (FILME FILME PARA IMPRESSORA PARA EXAMES DE MAMOGRAFIA 20X25 - CX COM 150 UNIDAD…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "FILME PARA EXAMES DE MAMOGRAFIA PARA IMPRESSORA DRY LASER EQUIPAMENTO FUGIFILM 26X 36 CX C/150 UNIDA FILME PARA EXAMES…",
+     "precio": 876.1,
+     "cantidad": 3,
+     "trad": {
+      "en": {
+       "item": "FILME PARA EXAMES DE MAMOGRAFIA PARA IMPRESSORA DRY LASER EQUIPAMENTO FUGIFILM 26X 36 CX C/150 UNIDA FILME PARA EXAMES…"
+      }
+     }
+    },
+    {
+     "item": "FILME FILME PARA IMPRESSORA PARA EXAMES DE MAMOGRAFIA 20X25 - CX COM 150 UNIDADES",
+     "precio": 468,
+     "cantidad": 3,
+     "trad": {
+      "en": {
+       "item": "FILME FILME PARA IMPRESSORA PARA EXAMES DE MAMOGRAFIA 20X25 - CX COM 150 UNIDADES"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/46223699000150/2026/4956"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "AQUISICAO DE FILMES PARA MAMOGRAFIA",
+     "detalle": "Item 1: 3 x R$ 876,10 = R$ 2.628,30 (FILME PARA EXAMES DE MAMOGRAFIA PARA IMPRESSORA DRY LASER EQUIPAMENTO FUGIFILM…); Item 2: 3 x R$ 468,00 = R$ 1.404,00 (FILME FILME PARA IMPRESSORA PARA EXAMES DE MAMOGRAFIA 20X25 - CX COM 150 UNIDAD…)"
+    }
+   }
+  },
+  {
    "id": "br-pncp-76206606000140-1-000628-2026-cirugia-g-girardi-comercio-de-produtos-farmaceut",
    "fecha": "2026-12-17",
    "ambito": "Foz do Iguaçu - PR",
@@ -3542,6 +3651,43 @@
     "en": {
      "objeto": "CONFORME ETP E TERMO DE REFERENCIA ANEXADAS. | COMPRAS AGRUPADAS DOS PEDIDOS: 15920\nPRESTAÇÃO DE SERVIÇOS DE EXAMES DE ANÁLISES CLÍNICAS AOS PACIENTES DO HMSADE DOM LUIZ FERNANDES.",
      "detalle": "Item 20: 200 x R$ 17,99 = R$ 3.598,00 (HEMOGLOBINA GLICADA)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-07750478000188-1-000776-2026-cirugia-ideal-computadores",
+   "fecha": "2026-12-17",
+   "ambito": "Sertãozinho - SP",
+   "organismo": "SERVIÇO AUTÔNOMO DE ÁGUA, ESGOTO E MEIO AMBIENTE DE SERTÃOZINHO - SAEMAS",
+   "procedimiento": "Dispensa (PNCP 07750478000188-1-000776/2026)",
+   "objeto": "Aquisição de 1 agenda 200 folhas e 2 grampeadores de metal para atenderem a demanda interna do administrativo do SAEMAS. DFD-261216JPA-1 - DEPARTAMENTO ADMINISTRATIVO",
+   "rubro": "cirugia",
+   "proveedor": "IDEAL COMPUTADORES",
+   "monto": 59.8,
+   "moneda": "BRL",
+   "detalle": "Item 1: 2 x R$ 29,90 = R$ 59,80 (GRAMPEADOR PARA 25 FOLHAS)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "GRAMPEADOR PARA 25 FOLHAS",
+     "precio": 29.9,
+     "cantidad": 2,
+     "trad": {
+      "en": {
+       "item": "GRAMPEADOR PARA 25 FOLHAS"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/07750478000188/2026/776"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Aquisição de 1 agenda 200 folhas e 2 grampeadores de metal para atenderem a demanda interna do administrativo do SAEMAS. DFD-261216JPA-1 - DEPARTAMENTO ADMINISTRATIVO",
+     "detalle": "Item 1: 2 x R$ 29,90 = R$ 59,80 (GRAMPEADOR PARA 25 FOLHAS)"
     }
    }
   },
@@ -14003,31 +14149,6 @@
     "en": {
      "objeto": "REGISTRO DE PREÇOS PARA FUTUIRA  EVENTUAL AQUISIÇÃO DE MEDICAMENTOS DA FARMÁCIA BÁSICA - REMUME A PEDIDO DO FUNDO MUNICIPAL DE SAÚDE.",
      "detalle": "Item 65: 50000 x R$ 0,09 = R$ 4.500,00 (GLICLAZIDA MR COMPRIMIDOS 30MG Comprimidos 30mg)"
-    }
-   }
-  },
-  {
-   "id": "br-duquedecaxias-pregao67-2026-lote4-braile-biomedica",
-   "fecha": "2026-12-21",
-   "ambito": "Duque de Caxias - RJ",
-   "organismo": "Prefeitura de Duque de Caxias - Secretaria Municipal de Saúde",
-   "procedimiento": "Pregão Eletrônico n.º 67/2026 - Registro de Preços (Comprasnet compra 98583305000672026), Lote 4",
-   "objeto": "Válvulas cardíacas biológicas (aórtica e mitral) para o Hospital Municipal do Coração São José",
-   "rubro": "cardiovascular",
-   "proveedor": "Braile Biomédica",
-   "monto": 420000,
-   "moneda": "BRL",
-   "detalle": "Lote 4 do Pregão 67/2026: válvulas cardíacas biológicas aórtica e mitral, até 120 unidades, R$ 420.000,00. Dos 57 lotes do pregão, 46 fracassaram e 10 ficaram desertos; este foi o único lote adjudicado.",
-   "vence": null,
-   "precios": [],
-   "fuente": {
-    "nombre": "Diário do Rio - Boletim Oficial de Duque de Caxias n.º 7.817 (14/12/2026)",
-    "url": "https://diariodorio.com/politica/2026/12/21/prefeitura-de-caxias-so-consegue-fornecedor-para-2-de-75-itens-de-cirurgia-cardiaca-em-licitacao-de-rs-127-milhoes.html"
-   },
-   "trad": {
-    "en": {
-     "objeto": "Biological heart valves (aortic and mitral) for the Hospital Municipal do Coração São José",
-     "detalle": "Lot 4 of Tender 67/2026: biological aortic and mitral heart valves, up to 120 units, R$420,000. Of the tender's 57 lots, 46 failed and 10 were deserted; this was the only lot awarded."
     }
    }
   }
