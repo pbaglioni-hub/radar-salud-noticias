@@ -1,6 +1,10 @@
 {
  "corridas": [
   {
+   "fecha": "2026-12-29T16:00:28.000Z",
+   "cambios": []
+  },
+  {
    "fecha": "2026-12-29T16:00:23.080Z",
    "cambios": [
     {
@@ -799,25 +803,6 @@
   {
    "fecha": "2026-12-27T14:50:17.239Z",
    "cambios": []
-  },
-  {
-   "fecha": "2026-12-27T14:50:13.742Z",
-   "cambios": [
-    {
-     "tipo": "actualizado",
-     "pais": "it",
-     "id": "it-ted-811c1975-1c74-41b8-8989-67f8da534b43",
-     "etapa": "adjudicacion",
-     "detalle": "Datos actualizados"
-    },
-    {
-     "tipo": "actualizado",
-     "pais": "it",
-     "id": "it-ted-811c1975-1c74-41b8-8989-67f8da534b43",
-     "etapa": "adjudicacion",
-     "detalle": "Datos actualizados"
-    }
-   ]
   }
  ]
 }
