@@ -1,63 +1,107 @@
 {
- "actualizado": "2026-12-28",
+ "actualizado": "2026-12-29",
  "noticias": [
   {
-   "id": "mx-imss-bienestar-10-mil-mdp-equipo-medico-2027",
-   "nivel": "amarillo",
-   "tipo": "otro",
-   "rubro": "imagenes",
-   "fecha": "2026-12-21",
-   "ambito": "Federal",
-   "organismo": "IMSS-Bienestar",
-   "titulo": "México invertirá 10.000 millones de pesos en equipo médico para IMSS-Bienestar en 2027",
-   "resumen": "La presidenta Claudia Sheinbaum lo anunció el 21/12/2026 al inaugurar el Hospital Regional Docente de Tepic. Nayarit recibirá 860 millones para rayos X, mastógrafos, arcos en C, ventiladores, incubadoras, monitores y mesas y lámparas quirúrgicas.",
-   "accion": "Fabricantes y distribuidores de imágenes, monitoreo y quirófano: preparar registros y ofertas para las compras de 2027.",
-   "fuente": {
-    "nombre": "La Razón",
-    "url": "https://www.razon.com.mx/mexico/2026/12/21/claudia-sheinbaum-anuncia-inversion-de-10-mmdp-para-equipar-imss-bienestar/"
-   },
-   "trad": {
-    "en": {
-     "titulo": "Mexico to invest 10 billion pesos in medical equipment for IMSS-Bienestar in 2027",
-     "resumen": "President Claudia Sheinbaum announced it on 21 December 2026 when opening the Regional Teaching Hospital in Tepic. Nayarit will receive 860 million for X-ray, mammography, C-arms, ventilators, incubators, monitors and operating tables and lights.",
-     "accion": "Imaging, monitoring and operating room manufacturers and distributors: prepare registrations and offers for 2027 purchases."
-    }
-   }
-  },
-  {
-   "id": "mx-imss-veracruz-hemodinamia-reposicion-t217-dic2026",
+   "id": "mx-comprasmx-ia-50-gyr-050gyr046-t-11-2027",
    "nivel": "amarillo",
    "tipo": "licitacion",
    "rubro": "cardiovascular",
-   "fecha": "2026-12-18",
-   "ambito": "Federal (Veracruz)",
-   "organismo": "IMSS (OOAD Veracruz)",
-   "titulo": "IMSS Veracruz repone la licitación de hemodinamia: propuestas el 29/12",
-   "resumen": "El IMSS publicó el 18/12/2026 la licitación pública internacional LA-50-GYR-050GYR014-T-217-2026, que repone el procedimiento T-131-2026 por la inconformidad INC/156/2026. Propuestas el 29/12, fallo el 30/12 e inicio del contrato previsto para el 31/12. Es una sola partida: servicio médico integral de hemodinamia y radiología intervencionista, vigente desde el fallo hasta el 31 de diciembre.",
-   "accion": "Empresas de servicio integral de hemodinamia: presentar la propuesta electrónica en ComprasMX antes del 29/12/2026.",
-   "fuente": {
-    "nombre": "Postor (datos de ComprasMX)",
-    "url": "https://postor.com.mx/licitacion/la-50-gyr-050gyr014-t-217-2026"
-   },
+   "etapa": "nueva",
+   "fecha": "2026-12-28",
+   "ambito": "México",
+   "organismo": "IMSS",
+   "titulo": "Hemodinamia: IMSS – SMI HEMODINAMIA Y RADIOLOGIA INTERVENCIONISTA ENE-ABR 2027",
+   "resumen": "Invitación a cuando menos tres personas IA-50-GYR-050GYR046-T-11-2027 en ComprasMX: \"SMI HEMODINAMIA Y RADIOLOGIA INTERVENCIONISTA ENE-ABR 2027\". 2 de sus 2 partidas son cardiovasculares. Presentación y apertura de propuestas: 4/1/2027 a las 10:15 (hora local). Detectada automáticamente.",
+   "accion": "Revisar las partidas y las bases en ComprasMX y presentar la propuesta antes del 4/1/2027 a las 10:15.",
    "licitaciones": [
     {
-     "numero": "LA-50-GYR-050GYR014-T-217-2026",
-     "objeto": "Servicio de hemodinamia (reposición de la T-131-2026)",
-     "apertura": "2026-12-29",
-     "lugar": "· apertura de propuestas",
+     "numero": "IA-50-GYR-050GYR046-T-11-2027 – Partida 1",
+     "objeto": "PROCEDIMIENTOS SMI HEMODINAMIA Y RADIOLOGIA INTERVENCIONISTA (447 a 1.121)",
      "rubro": "cardiovascular",
+     "apertura": "2027-01-04",
+     "hora": "10:15",
+     "lugar": "ComprasMX",
      "trad": {
       "en": {
-       "objeto": "Cath lab services (rerun of T-131-2026)"
+       "objeto": "PROCEDIMIENTOS SMI HEMODINAMIA Y RADIOLOGIA INTERVENCIONISTA (447 a 1.121)"
+      }
+     }
+    },
+    {
+     "numero": "IA-50-GYR-050GYR046-T-11-2027 – Partida 2",
+     "objeto": "COMPLEMENTOS SMI HEMODINAMIA Y RADIOLOGIA INTERVENCIONISTA (1.915 a 4.787)",
+     "rubro": "cardiovascular",
+     "apertura": "2027-01-04",
+     "hora": "10:15",
+     "lugar": "ComprasMX",
+     "trad": {
+      "en": {
+       "objeto": "COMPLEMENTOS SMI HEMODINAMIA Y RADIOLOGIA INTERVENCIONISTA (1.915 a 4.787)"
       }
      }
     }
    ],
+   "renglones_total": 2,
+   "claves": [
+    "comprasmx:IA-50-GYR-050GYR046-T-11-2027"
+   ],
+   "anexos": [],
+   "fuente": {
+    "nombre": "Postor Abierto (datos de ComprasMX) – IA-50-GYR-050GYR046-T-11-2027",
+    "url": "https://postor.com.mx/invitacion/ia-50-gyr-050gyr046-t-11-2027"
+   },
+   "automatica": true,
    "trad": {
     "en": {
-     "titulo": "IMSS Veracruz reruns its cath lab services tender: bids due 29 December",
-     "resumen": "On 18 December 2026 IMSS published international public tender LA-50-GYR-050GYR014-T-217-2026, which reruns procedure T-131-2026 following challenge INC/156/2026. Bids are due 29 December, the award is expected on 30 December and the contract is planned to start on 31 December. It is a single item: integrated cath lab and interventional radiology service, valid from the award until 31 December.",
-     "accion": "Integrated cath lab service companies: submit the electronic bid on ComprasMX before 29 December 2026."
+     "titulo": "Cath lab supplies: IMSS – SMI HEMODINAMIA Y RADIOLOGIA INTERVENCIONISTA ENE-ABR 2027",
+     "resumen": "Tender IA-50-GYR-050GYR046-T-11-2027 on ComprasMX: \"SMI HEMODINAMIA Y RADIOLOGIA INTERVENCIONISTA ENE-ABR 2027\". 2 of its 2 items are cardiovascular. Bid submission and opening: 4/1/2027 10:15 (local time). Detected automatically.",
+     "accion": "Review the items and terms on ComprasMX and submit your bid before 4/1/2027 10:15."
+    }
+   }
+  },
+  {
+   "id": "mx-imss-umae-oncologia-pet-ct-subrogado-2027",
+   "nivel": "verde",
+   "tipo": "licitacion",
+   "rubro": "imagenes",
+   "etapa": "nueva",
+   "fecha": "2026-12-25",
+   "ambito": "México",
+   "organismo": "IMSS - UMAE Hospital de Oncología, Centro Médico Nacional Siglo XXI",
+   "titulo": "IMSS licita el servicio subrogado de estudios PET/CT para el Hospital de Oncología del Siglo XXI",
+   "resumen": "El IMSS publicó en ComprasMX la licitación LA-50-GYR-050GYR051-N-13-2027 para contratar el servicio subrogado de estudios de tomografía por emisión de positrones (PET/CT) para pacientes de la UMAE Hospital de Oncología, Centro Médico Nacional Siglo XXI, durante el ejercicio 2027 (744 servicios estimados).",
+   "accion": "Presentación y apertura de proposiciones: 29 de diciembre de 2026, 11:00 h (Compras MX). Fallo previsto el 31 de diciembre de 2026, 14:00 h.",
+   "licitaciones": [
+    {
+     "numero": "LA-50-GYR-050GYR051-N-13-2027",
+     "objeto": "Servicio subrogado de estudios PET/CT para pacientes de la UMAE Hospital de Oncología, CMN Siglo XXI (ejercicio 2027, 744 servicios estimados)",
+     "rubro": "imagenes",
+     "apertura": "2026-12-29",
+     "hora": "11:00",
+     "lugar": "UMAE Hospital de Oncología, CMN Siglo XXI, Av. Cuauhtémoc 330, Col. Doctores, CDMX (Plataforma Compras MX)",
+     "trad": {
+      "en": {
+       "objeto": "Outsourced PET/CT imaging service for patients of the UMAE Oncology Hospital, Siglo XXI National Medical Center (fiscal year 2027, ~744 services)"
+      }
+     }
+    }
+   ],
+   "renglones_total": 1,
+   "claves": [
+    "comprasmx:LA-50-GYR-050GYR051-N-13-2027",
+    "PET/CT",
+    "oncologia"
+   ],
+   "anexos": [],
+   "fuente": {
+    "nombre": "Diario Oficial de la Federación (SIDOF) - resumen de convocatoria IMSS",
+    "url": "https://sidof.segob.gob.mx/notas/docFuente/5807710"
+   },
+   "trad": {
+    "en": {
+     "titulo": "IMSS tenders outsourced PET/CT imaging service for the Siglo XXI Oncology Hospital",
+     "resumen": "IMSS published tender LA-50-GYR-050GYR051-N-13-2027 on ComprasMX to outsource PET/CT imaging studies for patients of the UMAE Oncology Hospital, Siglo XXI National Medical Center, for fiscal year 2027 (approximately 744 services).",
+     "accion": "Bid submission and opening: December 29, 2026, 11:00 (Compras MX). Award expected December 31, 2026, 14:00."
     }
    }
   },
@@ -291,6 +335,66 @@
      "titulo": "Cath lab supplies: IMSS – LA-T-35-2027 ADQUISICIÓN BIENES DE CONSUMO PARA SMI HEMODINAMIA 2027",
      "resumen": "Tender LA-50-GYR-050GYR018-T-35-2027 on ComprasMX: \"LA-T-35-2027 ADQUISICIÓN BIENES DE CONSUMO PARA SMI HEMODINAMIA 2027\". Bid submission and opening: 4/1/2027 11:00 (local time). Detected automatically.",
      "accion": "Review the items and terms on ComprasMX and submit your bid before 4/1/2027 11:00."
+    }
+   }
+  },
+  {
+   "id": "mx-imss-bienestar-10-mil-mdp-equipo-medico-2027",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "imagenes",
+   "fecha": "2026-12-21",
+   "ambito": "Federal",
+   "organismo": "IMSS-Bienestar",
+   "titulo": "México invertirá 10.000 millones de pesos en equipo médico para IMSS-Bienestar en 2027",
+   "resumen": "La presidenta Claudia Sheinbaum lo anunció el 21/12/2026 al inaugurar el Hospital Regional Docente de Tepic. Nayarit recibirá 860 millones para rayos X, mastógrafos, arcos en C, ventiladores, incubadoras, monitores y mesas y lámparas quirúrgicas.",
+   "accion": "Fabricantes y distribuidores de imágenes, monitoreo y quirófano: preparar registros y ofertas para las compras de 2027.",
+   "fuente": {
+    "nombre": "La Razón",
+    "url": "https://www.razon.com.mx/mexico/2026/12/21/claudia-sheinbaum-anuncia-inversion-de-10-mmdp-para-equipar-imss-bienestar/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Mexico to invest 10 billion pesos in medical equipment for IMSS-Bienestar in 2027",
+     "resumen": "President Claudia Sheinbaum announced it on 21 December 2026 when opening the Regional Teaching Hospital in Tepic. Nayarit will receive 860 million for X-ray, mammography, C-arms, ventilators, incubators, monitors and operating tables and lights.",
+     "accion": "Imaging, monitoring and operating room manufacturers and distributors: prepare registrations and offers for 2027 purchases."
+    }
+   }
+  },
+  {
+   "id": "mx-imss-veracruz-hemodinamia-reposicion-t217-dic2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-12-18",
+   "ambito": "Federal (Veracruz)",
+   "organismo": "IMSS (OOAD Veracruz)",
+   "titulo": "IMSS Veracruz repone la licitación de hemodinamia: propuestas el 29/12",
+   "resumen": "El IMSS publicó el 18/12/2026 la licitación pública internacional LA-50-GYR-050GYR014-T-217-2026, que repone el procedimiento T-131-2026 por la inconformidad INC/156/2026. Propuestas el 29/12, fallo el 30/12 e inicio del contrato previsto para el 31/12. Es una sola partida: servicio médico integral de hemodinamia y radiología intervencionista, vigente desde el fallo hasta el 31 de diciembre.",
+   "accion": "Empresas de servicio integral de hemodinamia: presentar la propuesta electrónica en ComprasMX antes del 29/12/2026.",
+   "fuente": {
+    "nombre": "Postor (datos de ComprasMX)",
+    "url": "https://postor.com.mx/licitacion/la-50-gyr-050gyr014-t-217-2026"
+   },
+   "licitaciones": [
+    {
+     "numero": "LA-50-GYR-050GYR014-T-217-2026",
+     "objeto": "Servicio de hemodinamia (reposición de la T-131-2026)",
+     "apertura": "2026-12-29",
+     "lugar": "· apertura de propuestas",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Cath lab services (rerun of T-131-2026)"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "IMSS Veracruz reruns its cath lab services tender: bids due 29 December",
+     "resumen": "On 18 December 2026 IMSS published international public tender LA-50-GYR-050GYR014-T-217-2026, which reruns procedure T-131-2026 following challenge INC/156/2026. Bids are due 29 December, the award is expected on 30 December and the contract is planned to start on 31 December. It is a single item: integrated cath lab and interventional radiology service, valid from the award until 31 December.",
+     "accion": "Integrated cath lab service companies: submit the electronic bid on ComprasMX before 29 December 2026."
     }
    }
   },
@@ -3680,14 +3784,14 @@
    "ambito": "México",
    "organismo": "IMSS",
    "titulo": "Diagnóstico por imágenes: IMSS – LA-50-GYR050GYR036-N-57-2026 ARRENDAMIENTO DE EQUIPO MEDICO",
-   "resumen": "Licitación pública LA-50-GYR-050GYR036-N-57-2026 en ComprasMX: \"LA-50-GYR050GYR036-N-57-2026 ARRENDAMIENTO DE EQUIPO MEDICO\". 2 de sus 12 partidas son de diagnóstico por imágenes. Presentación y apertura de propuestas: 30/12/2026 a las 11:00 (hora local). Detectada automáticamente.",
-   "accion": "Revisar las partidas y las bases en ComprasMX y presentar la propuesta antes del 30/12/2026 a las 11:00.",
+   "resumen": "Licitación pública LA-50-GYR-050GYR036-N-57-2026 en ComprasMX: \"LA-50-GYR050GYR036-N-57-2026 ARRENDAMIENTO DE EQUIPO MEDICO\". 2 de sus 12 partidas son de diagnóstico por imágenes. Presentación y apertura de propuestas: 5/1/2027 a las 11:00 (hora local). Detectada automáticamente.",
+   "accion": "Revisar las partidas y las bases en ComprasMX y presentar la propuesta antes del 5/1/2027 a las 11:00.",
    "licitaciones": [
     {
      "numero": "LA-50-GYR-050GYR036-N-57-2026 – Partida 1",
      "objeto": "ULTRASONOGRAFO (GINECO OBSTETRICO 3ER. NIVEL) (3)",
      "rubro": "imagenes",
-     "apertura": "2026-12-30",
+     "apertura": "2027-01-05",
      "hora": "11:00",
      "lugar": "ComprasMX",
      "trad": {
@@ -3700,7 +3804,7 @@
      "numero": "LA-50-GYR-050GYR036-N-57-2026 – Partida 2",
      "objeto": "ULTRASONOGRAFO AVANZADO (5)",
      "rubro": "imagenes",
-     "apertura": "2026-12-30",
+     "apertura": "2027-01-05",
      "hora": "11:00",
      "lugar": "ComprasMX",
      "trad": {
@@ -3723,8 +3827,8 @@
    "trad": {
     "en": {
      "titulo": "Diagnostic imaging: IMSS – LA-50-GYR050GYR036-N-57-2026 ARRENDAMIENTO DE EQUIPO MEDICO",
-     "resumen": "Tender LA-50-GYR-050GYR036-N-57-2026 on ComprasMX: \"LA-50-GYR050GYR036-N-57-2026 ARRENDAMIENTO DE EQUIPO MEDICO\". 2 of its 12 items are imaging. Bid submission and opening: 30/12/2026 11:00 (local time). Detected automatically.",
-     "accion": "Review the items and terms on ComprasMX and submit your bid before 30/12/2026 11:00."
+     "resumen": "Tender LA-50-GYR-050GYR036-N-57-2026 on ComprasMX: \"LA-50-GYR050GYR036-N-57-2026 ARRENDAMIENTO DE EQUIPO MEDICO\". 2 of its 12 items are imaging. Bid submission and opening: 5/1/2027 11:00 (local time). Detected automatically.",
+     "accion": "Review the items and terms on ComprasMX and submit your bid before 5/1/2027 11:00."
     }
    }
   },
@@ -3738,14 +3842,14 @@
    "ambito": "México",
    "organismo": "IMSS",
    "titulo": "Cirugía general: IMSS – LA-50-GYR050GYR036-N-57-2026 ARRENDAMIENTO DE EQUIPO MEDICO",
-   "resumen": "Licitación pública LA-50-GYR-050GYR036-N-57-2026 en ComprasMX: \"LA-50-GYR050GYR036-N-57-2026 ARRENDAMIENTO DE EQUIPO MEDICO\". 1 de sus 12 partidas es de cirugía general. Presentación y apertura de propuestas: 30/12/2026 a las 11:00 (hora local). Detectada automáticamente.",
-   "accion": "Revisar las partidas y las bases en ComprasMX y presentar la propuesta antes del 30/12/2026 a las 11:00.",
+   "resumen": "Licitación pública LA-50-GYR-050GYR036-N-57-2026 en ComprasMX: \"LA-50-GYR050GYR036-N-57-2026 ARRENDAMIENTO DE EQUIPO MEDICO\". 1 de sus 12 partidas es de cirugía general. Presentación y apertura de propuestas: 5/1/2027 a las 11:00 (hora local). Detectada automáticamente.",
+   "accion": "Revisar las partidas y las bases en ComprasMX y presentar la propuesta antes del 5/1/2027 a las 11:00.",
    "licitaciones": [
     {
      "numero": "LA-50-GYR-050GYR036-N-57-2026 – Partida 3",
      "objeto": "UNIDAD DE ELECTROCIRUGIA DE USO GENERAL (1)",
      "rubro": "cirugia",
-     "apertura": "2026-12-30",
+     "apertura": "2027-01-05",
      "hora": "11:00",
      "lugar": "ComprasMX",
      "trad": {
@@ -3768,8 +3872,8 @@
    "trad": {
     "en": {
      "titulo": "General surgery: IMSS – LA-50-GYR050GYR036-N-57-2026 ARRENDAMIENTO DE EQUIPO MEDICO",
-     "resumen": "Tender LA-50-GYR-050GYR036-N-57-2026 on ComprasMX: \"LA-50-GYR050GYR036-N-57-2026 ARRENDAMIENTO DE EQUIPO MEDICO\". 1 of its 12 items is general surgery. Bid submission and opening: 30/12/2026 11:00 (local time). Detected automatically.",
-     "accion": "Review the items and terms on ComprasMX and submit your bid before 30/12/2026 11:00."
+     "resumen": "Tender LA-50-GYR-050GYR036-N-57-2026 on ComprasMX: \"LA-50-GYR050GYR036-N-57-2026 ARRENDAMIENTO DE EQUIPO MEDICO\". 1 of its 12 items is general surgery. Bid submission and opening: 5/1/2027 11:00 (local time). Detected automatically.",
+     "accion": "Review the items and terms on ComprasMX and submit your bid before 5/1/2027 11:00."
     }
    }
   },
@@ -5929,52 +6033,6 @@
     }
    },
    "accion": "Proveedores de equipos de resonancia magnética: seguir nuevas compras directas a fabricantes bajo la reforma a la Ley de Adquisiciones del IMSS."
-  },
-  {
-   "id": "mx-imss-umae-oncologia-pet-ct-subrogado-2027",
-   "nivel": "verde",
-   "tipo": "licitacion",
-   "rubro": "imagenes",
-   "etapa": "nueva",
-   "fecha": "2026-12-25",
-   "ambito": "México",
-   "organismo": "IMSS - UMAE Hospital de Oncología, Centro Médico Nacional Siglo XXI",
-   "titulo": "IMSS licita el servicio subrogado de estudios PET/CT para el Hospital de Oncología del Siglo XXI",
-   "resumen": "El IMSS publicó en ComprasMX la licitación LA-50-GYR-050GYR051-N-13-2027 para contratar el servicio subrogado de estudios de tomografía por emisión de positrones (PET/CT) para pacientes de la UMAE Hospital de Oncología, Centro Médico Nacional Siglo XXI, durante el ejercicio 2027 (744 servicios estimados).",
-   "accion": "Presentación y apertura de proposiciones: 29 de diciembre de 2026, 11:00 h (Compras MX). Fallo previsto el 31 de diciembre de 2026, 14:00 h.",
-   "licitaciones": [
-    {
-     "numero": "LA-50-GYR-050GYR051-N-13-2027",
-     "objeto": "Servicio subrogado de estudios PET/CT para pacientes de la UMAE Hospital de Oncología, CMN Siglo XXI (ejercicio 2027, 744 servicios estimados)",
-     "rubro": "imagenes",
-     "apertura": "2026-12-29",
-     "hora": "11:00",
-     "lugar": "UMAE Hospital de Oncología, CMN Siglo XXI, Av. Cuauhtémoc 330, Col. Doctores, CDMX (Plataforma Compras MX)",
-     "trad": {
-      "en": {
-       "objeto": "Outsourced PET/CT imaging service for patients of the UMAE Oncology Hospital, Siglo XXI National Medical Center (fiscal year 2027, ~744 services)"
-      }
-     }
-    }
-   ],
-   "renglones_total": 1,
-   "claves": [
-    "comprasmx:LA-50-GYR-050GYR051-N-13-2027",
-    "PET/CT",
-    "oncologia"
-   ],
-   "anexos": [],
-   "fuente": {
-    "nombre": "Diario Oficial de la Federación (SIDOF) - resumen de convocatoria IMSS",
-    "url": "https://sidof.segob.gob.mx/notas/docFuente/5807710"
-   },
-   "trad": {
-    "en": {
-     "titulo": "IMSS tenders outsourced PET/CT imaging service for the Siglo XXI Oncology Hospital",
-     "resumen": "IMSS published tender LA-50-GYR-050GYR051-N-13-2027 on ComprasMX to outsource PET/CT imaging studies for patients of the UMAE Oncology Hospital, Siglo XXI National Medical Center, for fiscal year 2027 (approximately 744 services).",
-     "accion": "Bid submission and opening: December 29, 2026, 11:00 (Compras MX). Award expected December 31, 2026, 14:00."
-    }
-   }
   }
  ]
 }

@@ -1,6 +1,50 @@
 {
- "actualizado": "2026-12-28",
+ "actualizado": "2026-12-29",
  "noticias": [
+  {
+   "id": "ar-pami-hospital-espanol-cirugia",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cirugia",
+   "etapa": "nueva",
+   "fecha": "2026-12-29",
+   "ambito": "Hospital Español",
+   "organismo": "PAMI – Hospital Español",
+   "titulo": "Cirugía general: PAMI Hospital Español tiene una compra abierta",
+   "resumen": "PAMI (Hospital Español) tiene en curso una compra de cirugía general. Apertura: 30/12/2026 a las 09:00. Objeto: 119/26 (Adquisición de Suturas). Detectadas automáticamente en el buscador de compras de PAMI.",
+   "accion": "Buscar el número en el buscador de compras de PAMI, bajar el pliego y cotizar antes de la apertura.",
+   "licitaciones": [
+    {
+     "numero": "Compulsa Abreviada 119/26",
+     "objeto": "Adquisición de Suturas",
+     "rubro": "cirugia",
+     "apertura": "2026-12-30",
+     "hora": "09:00",
+     "lugar": "PAMI Hospital Español",
+     "trad": {
+      "en": {
+       "objeto": "Adquisición de Suturas"
+      }
+     }
+    }
+   ],
+   "renglones_total": 1,
+   "claves": [
+    "pami:EX-119-2026:119/26"
+   ],
+   "fuente": {
+    "nombre": "PAMI – Prestadores (buscador de compras)",
+    "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=3"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "General surgery: PAMI Hospital Español has one open purchase",
+     "resumen": "PAMI (Hospital Español) has one ongoing purchase for general surgery. Opening: 30/12/2026 09:00. Item: 119/26 (Adquisición de Suturas). Detected automatically in PAMI's purchasing search.",
+     "accion": "Look up the number in PAMI's purchasing search, download the documents and quote before the opening."
+    }
+   }
+  },
   {
    "id": "ar-pami-ugl-ix-rosario-diabetes",
    "nivel": "amarillo",
@@ -10,36 +54,10 @@
    "fecha": "2026-12-28",
    "ambito": "UGL IX Rosario",
    "organismo": "PAMI – UGL IX Rosario",
-   "titulo": "Diabetes: PAMI UGL IX Rosario tiene 6 compras abiertas",
-   "resumen": "PAMI (UGL IX Rosario) tiene en curso 6 compras de diabetes. Aperturas del 28/12/2026 a las 11:00 al 6/1/2027 a las 11:00. Entre ellas: 1547/26 (SENSOR FREESTYLE LIBRE / 2 PLUS. CANTIDAD: 6); 1548/26 (* MEDIDOR GLUCOSA FREESTYLE 2 PLUS. CANTIDAD: 1 ** SENSOR FREESTYLE LIBRE / 2 PLUS. CANTIDAD: 6); 1568/26 (RESERVORIOS MMT 332, SENSORES MMT 7040 SETS INFUSION MMT 397 ENTREGA EN CASILDA). Detectadas automáticamente en el buscador de compras de PAMI.",
+   "titulo": "Diabetes: PAMI UGL IX Rosario tiene 4 compras abiertas",
+   "resumen": "PAMI (UGL IX Rosario) tiene en curso 4 compras de diabetes. Aperturas del 29/12/2026 a las 11:30 al 6/1/2027 a las 11:00. Entre ellas: 1568/26 (RESERVORIOS MMT 332, SENSORES MMT 7040 SETS INFUSION MMT 397 ENTREGA EN CASILDA); 1579/26 (CAP TOTORAS - UGL IX Rosario - RESERVORIOS MMT 332; SETS INFUSION MMT 397; SENSORES MMT 7040); 1582/26 (SENSOR FREESTYLE LIBRE / 2 PLUS. CANTIDAD: 6). Detectadas automáticamente en el buscador de compras de PAMI.",
    "accion": "Buscar el número en el buscador de compras de PAMI, bajar el pliego y cotizar antes de la apertura.",
    "licitaciones": [
-    {
-     "numero": "Compulsa Abreviada 1547/26",
-     "objeto": "SENSOR FREESTYLE LIBRE / 2 PLUS. CANTIDAD: 6",
-     "rubro": "diabetes",
-     "apertura": "2026-12-28",
-     "hora": "11:00",
-     "lugar": "PAMI UGL IX Rosario",
-     "trad": {
-      "en": {
-       "objeto": "SENSOR FREESTYLE LIBRE / 2 PLUS. CANTIDAD: 6"
-      }
-     }
-    },
-    {
-     "numero": "Compulsa Abreviada 1548/26",
-     "objeto": "* MEDIDOR GLUCOSA FREESTYLE 2 PLUS. CANTIDAD: 1 ** SENSOR FREESTYLE LIBRE / 2 PLUS. CANTIDAD: 6",
-     "rubro": "diabetes",
-     "apertura": "2026-12-28",
-     "hora": "11:30",
-     "lugar": "PAMI UGL IX Rosario",
-     "trad": {
-      "en": {
-       "objeto": "* MEDIDOR GLUCOSA FREESTYLE 2 PLUS. CANTIDAD: 1 ** SENSOR FREESTYLE LIBRE / 2 PLUS. CANTIDAD: 6"
-      }
-     }
-    },
     {
      "numero": "Compulsa Abreviada 1568/26",
      "objeto": "RESERVORIOS MMT 332, SENSORES MMT 7040 SETS INFUSION MMT 397 ENTREGA EN CASILDA",
@@ -93,10 +111,8 @@
      }
     }
    ],
-   "renglones_total": 6,
+   "renglones_total": 4,
    "claves": [
-    "pami:EX-2026-117798556--INSSJP-UGLIX#INSSJP:1547/26",
-    "pami:EX-2026-114104718--INSSJP-UGLIX#INSSJP:1548/26",
     "pami:EX-2026-11505614:1568/26",
     "pami:EX-2026-108768285--INSSJP-UGLIX#INSSJP:1579/26",
     "pami:EX-2026-120724513--INSSJP-UGLIX#INSSJP:1582/26",
@@ -109,8 +125,8 @@
    "automatica": true,
    "trad": {
     "en": {
-     "titulo": "Diabetes: PAMI UGL IX Rosario has 6 open purchases",
-     "resumen": "PAMI (UGL IX Rosario) has 6 ongoing purchases for diabetes. Openings from 28/12/2026 11:00 to 6/1/2027 11:00. Including: 1547/26 (SENSOR FREESTYLE LIBRE / 2 PLUS. CANTIDAD: 6); 1548/26 (* MEDIDOR GLUCOSA FREESTYLE 2 PLUS. CANTIDAD: 1 ** SENSOR FREESTYLE LIBRE / 2 PLUS. CANTIDAD: 6); 1568/26 (RESERVORIOS MMT 332, SENSORES MMT 7040 SETS INFUSION MMT 397 ENTREGA EN CASILDA). Detected automatically in PAMI's purchasing search.",
+     "titulo": "Diabetes: PAMI UGL IX Rosario has 4 open purchases",
+     "resumen": "PAMI (UGL IX Rosario) has 4 ongoing purchases for diabetes. Openings from 29/12/2026 11:30 to 6/1/2027 11:00. Including: 1568/26 (RESERVORIOS MMT 332, SENSORES MMT 7040 SETS INFUSION MMT 397 ENTREGA EN CASILDA); 1579/26 (CAP TOTORAS - UGL IX Rosario - RESERVORIOS MMT 332; SETS INFUSION MMT 397; SENSORES MMT 7040); 1582/26 (SENSOR FREESTYLE LIBRE / 2 PLUS. CANTIDAD: 6). Detected automatically in PAMI's purchasing search.",
      "accion": "Look up the number in PAMI's purchasing search, download the documents and quote before the opening."
     }
    }
@@ -124,23 +140,10 @@
    "fecha": "2026-12-28",
    "ambito": "UGL X Lanús",
    "organismo": "PAMI – UGL X Lanús",
-   "titulo": "Cirugía general: PAMI UGL X Lanús tiene 3 compras abiertas",
-   "resumen": "PAMI (UGL X Lanús) tiene en curso 3 compras de cirugía general. Aperturas del 28/12/2026 a las 08:00 al 30/12/2026 a las 08:00. Entre ellas: 3097/26 (CIRUGIA GENERAL); 3126/26 (CIRUGIA GENERAL); 3133/26 (CIRUGIA GENERAL). Detectadas automáticamente en el buscador de compras de PAMI.",
+   "titulo": "Cirugía general: PAMI UGL X Lanús tiene 2 compras abiertas",
+   "resumen": "PAMI (UGL X Lanús) tiene en curso 2 compras de cirugía general. Aperturas del 29/12/2026 a las 10:00 al 30/12/2026 a las 08:00. Entre ellas: 3126/26 (CIRUGIA GENERAL); 3133/26 (CIRUGIA GENERAL). Detectadas automáticamente en el buscador de compras de PAMI.",
    "accion": "Buscar el número en el buscador de compras de PAMI, bajar el pliego y cotizar antes de la apertura.",
    "licitaciones": [
-    {
-     "numero": "Compulsa Abreviada 3097/26",
-     "objeto": "CIRUGIA GENERAL",
-     "rubro": "cirugia",
-     "apertura": "2026-12-28",
-     "hora": "08:00",
-     "lugar": "PAMI UGL X Lanús",
-     "trad": {
-      "en": {
-       "objeto": "CIRUGIA GENERAL"
-      }
-     }
-    },
     {
      "numero": "Compulsa Abreviada 3126/26",
      "objeto": "CIRUGIA GENERAL",
@@ -168,9 +171,8 @@
      }
     }
    ],
-   "renglones_total": 3,
+   "renglones_total": 2,
    "claves": [
-    "pami:EX-2024-26373961:3097/26",
     "pami:EX-2026-123221973:3126/26",
     "pami:EX-2026-113246409:3133/26"
    ],
@@ -181,8 +183,8 @@
    "automatica": true,
    "trad": {
     "en": {
-     "titulo": "General surgery: PAMI UGL X Lanús has 3 open purchases",
-     "resumen": "PAMI (UGL X Lanús) has 3 ongoing purchases for general surgery. Openings from 28/12/2026 08:00 to 30/12/2026 08:00. Including: 3097/26 (CIRUGIA GENERAL); 3126/26 (CIRUGIA GENERAL); 3133/26 (CIRUGIA GENERAL). Detected automatically in PAMI's purchasing search.",
+     "titulo": "General surgery: PAMI UGL X Lanús has 2 open purchases",
+     "resumen": "PAMI (UGL X Lanús) has 2 ongoing purchases for general surgery. Openings from 29/12/2026 10:00 to 30/12/2026 08:00. Including: 3126/26 (CIRUGIA GENERAL); 3133/26 (CIRUGIA GENERAL). Detected automatically in PAMI's purchasing search.",
      "accion": "Look up the number in PAMI's purchasing search, download the documents and quote before the opening."
     }
    }
@@ -196,49 +198,10 @@
    "fecha": "2026-12-28",
    "ambito": "UGL VI Capital Federal",
    "organismo": "PAMI – UGL VI Capital Federal",
-   "titulo": "Electrofisiología, desfibriladores / CRT-D, hemodinamia y más: PAMI UGL VI Capital Federal tiene 7 compras abiertas",
-   "resumen": "PAMI (UGL VI Capital Federal) tiene en curso 7 compras de electrofisiología, desfibriladores / CRT-D, hemodinamia y más. Aperturas del 28/12/2026 a las 10:00 al 30/12/2026 a las 10:00. Entre ellas: 3873/26 ((1) VAINA DEFLECTABLE CON AGUJA PARA PUNCION TRANSEPTAL); 3847/26 ((un) Cardiodesfibrilador subcutáneo tipo EMBLEM MRI (tunelizadores subcutáneos  catéter para EMBLEM MRI.-); 3861/26 (- Cateter de ablacion sobre guia 0.032 punta J extra stiff con diametro distal de 25 mm 9 electrodos e inclin…). Detectadas automáticamente en el buscador de compras de PAMI.",
+   "titulo": "Electrofisiología, hemodinamia, intervencionismo mitral: PAMI UGL VI Capital Federal tiene 4 compras abiertas",
+   "resumen": "PAMI (UGL VI Capital Federal) tiene en curso 4 compras de electrofisiología, hemodinamia, intervencionismo mitral. Aperturas del 29/12/2026 a las 10:00 al 30/12/2026 a las 10:00. Entre ellas: 3887/26 ( CATETER DE ABLACION CON FUERZA DE CONTACTO TIPO TRUE FORCE + CONECTOR + TUBULADURA  CANT 1 (UNO)  CATETER…); 3896/26 ((1) Catéter de ablación navegable irrigado con fuerza de contacto tipo true forcé// (1) Catéter de mapeo de a…); 3890/26 (CTO: SISTEMA PARA TRATAMIENTO DE OCLUSION TOTAL CRONICA COMPUESTO POR BALON DE ATRAPAMIENTO TIPO TRAPPER, EXT…). Detectadas automáticamente en el buscador de compras de PAMI.",
    "accion": "Buscar el número en el buscador de compras de PAMI, bajar el pliego y cotizar antes de la apertura.",
    "licitaciones": [
-    {
-     "numero": "Compulsa Abreviada 3873/26",
-     "objeto": "(1) VAINA DEFLECTABLE CON AGUJA PARA PUNCION TRANSEPTAL",
-     "rubro": "cardiovascular",
-     "apertura": "2026-12-28",
-     "hora": "10:00",
-     "lugar": "PAMI UGL VI Capital Federal",
-     "trad": {
-      "en": {
-       "objeto": "(1) VAINA DEFLECTABLE CON AGUJA PARA PUNCION TRANSEPTAL"
-      }
-     }
-    },
-    {
-     "numero": "Compulsa Abreviada 3847/26",
-     "objeto": "(un) Cardiodesfibrilador subcutáneo tipo EMBLEM MRI (tunelizadores subcutáneos  catéter para EMBLEM MRI.-",
-     "rubro": "cardiovascular",
-     "apertura": "2026-12-28",
-     "hora": "10:00",
-     "lugar": "PAMI UGL VI Capital Federal",
-     "trad": {
-      "en": {
-       "objeto": "(un) Cardiodesfibrilador subcutáneo tipo EMBLEM MRI (tunelizadores subcutáneos  catéter para EMBLEM MRI.-"
-      }
-     }
-    },
-    {
-     "numero": "Compulsa Abreviada 3861/26",
-     "objeto": "- Cateter de ablacion sobre guia 0.032 punta J extra stiff con diametro distal de 25 mm 9 electrodos e inclinacion de 20 - Conector compatible con campo pulsado - Introductor dirigible bidireccional 10 FR con longitud d…",
-     "rubro": "cardiovascular",
-     "apertura": "2026-12-28",
-     "hora": "10:00",
-     "lugar": "PAMI UGL VI Capital Federal",
-     "trad": {
-      "en": {
-       "objeto": "- Cateter de ablacion sobre guia 0.032 punta J extra stiff con diametro distal de 25 mm 9 electrodos e inclinacion de 20 - Conector compatible con campo pulsado - Introductor dirigible bidireccional 10 FR con longitud d…"
-      }
-     }
-    },
     {
      "numero": "Compulsa Abreviada 3887/26",
      "objeto": " CATETER DE ABLACION CON FUERZA DE CONTACTO TIPO TRUE FORCE + CONECTOR + TUBULADURA  CANT 1 (UNO)  CATETER DECAPOLAR + CONECTOR  CANT 1 (UNO)  CATETER DE MAPEO MULTIPOLAR TIPO EASY STAR + CONECTOR  CANT 1 (UNO) …",
@@ -292,11 +255,8 @@
      }
     }
    ],
-   "renglones_total": 7,
+   "renglones_total": 4,
    "claves": [
-    "pami:EX-2026-120258941--INSSJP-UGLVI#INSSJP:3873/26",
-    "pami:EX-2026-120762228--INSSJP-UGLVI#INSSJP:3847/26",
-    "pami:EX-2026-122712419--INSSJP-UGLVI#INSSJP:3861/26",
     "pami:EX-2026-123109880--INSSJP-UGLVI#INSSJP:3887/26",
     "pami:EX-2026-123669831--INSSJP-UGLVI#INSSJP:3896/26",
     "pami:EX-2026-123678597--INSSJP-UGLVI#INSSJP:3890/26",
@@ -309,8 +269,8 @@
    "automatica": true,
    "trad": {
     "en": {
-     "titulo": "Electrophysiology, defibrillators / CRT-D, cath lab supplies and more: PAMI UGL VI Capital Federal has 7 open purchases",
-     "resumen": "PAMI (UGL VI Capital Federal) has 7 ongoing purchases for electrophysiology, defibrillators / CRT-D, cath lab supplies and more. Openings from 28/12/2026 10:00 to 30/12/2026 10:00. Including: 3873/26 ((1) VAINA DEFLECTABLE CON AGUJA PARA PUNCION TRANSEPTAL); 3847/26 ((un) Cardiodesfibrilador subcutáneo tipo EMBLEM MRI (tunelizadores subcutáneos  catéter para EMBLEM MRI.-); 3861/26 (- Cateter de ablacion sobre guia 0.032 punta J extra stiff con diametro distal de 25 mm 9 electrodos e inclin…). Detected automatically in PAMI's purchasing search.",
+     "titulo": "Electrophysiology, cath lab supplies, mitral interventions: PAMI UGL VI Capital Federal has 4 open purchases",
+     "resumen": "PAMI (UGL VI Capital Federal) has 4 ongoing purchases for electrophysiology, cath lab supplies, mitral interventions. Openings from 29/12/2026 10:00 to 30/12/2026 10:00. Including: 3887/26 ( CATETER DE ABLACION CON FUERZA DE CONTACTO TIPO TRUE FORCE + CONECTOR + TUBULADURA  CANT 1 (UNO)  CATETER…); 3896/26 ((1) Catéter de ablación navegable irrigado con fuerza de contacto tipo true forcé// (1) Catéter de mapeo de a…); 3890/26 (CTO: SISTEMA PARA TRATAMIENTO DE OCLUSION TOTAL CRONICA COMPUESTO POR BALON DE ATRAPAMIENTO TIPO TRAPPER, EXT…). Detected automatically in PAMI's purchasing search.",
      "accion": "Look up the number in PAMI's purchasing search, download the documents and quote before the opening."
     }
    }
@@ -324,23 +284,10 @@
    "fecha": "2026-12-28",
    "ambito": "UGL XXXIV Concordia",
    "organismo": "PAMI – UGL XXXIV Concordia",
-   "titulo": "Electrofisiología, TAVI: PAMI UGL XXXIV Concordia tiene 2 compras abiertas",
-   "resumen": "PAMI (UGL XXXIV Concordia) tiene en curso 2 compras de electrofisiología, TAVI. Aperturas del 28/12/2026 a las 10:00 al 29/12/2026 a las 08:30. Entre ellas: 361/26 (Compulsa abreviada pro al compra de: a)SET DE PUNCION TRANSEPTAL- cantidad: 1 b)TUBULADURA PARA CATETER DE IR…); 385/26 (Compulsa abreviada por la compra de:VALVULA AORTICA TRANSFEMORAL TRANSCATETER EXPANDIBLE POR BALON n° 26 - ca…). Detectadas automáticamente en el buscador de compras de PAMI.",
+   "titulo": "TAVI: PAMI UGL XXXIV Concordia tiene una compra abierta",
+   "resumen": "PAMI (UGL XXXIV Concordia) tiene en curso una compra de TAVI. Apertura: 29/12/2026 a las 08:30. Objeto: 385/26 (Compulsa abreviada por la compra de:VALVULA AORTICA TRANSFEMORAL TRANSCATETER EXPANDIBLE POR BALON n° 26 - ca…). Detectadas automáticamente en el buscador de compras de PAMI.",
    "accion": "Buscar el número en el buscador de compras de PAMI, bajar el pliego y cotizar antes de la apertura.",
    "licitaciones": [
-    {
-     "numero": "Compulsa Abreviada 361/26",
-     "objeto": "Compulsa abreviada pro al compra de: a)SET DE PUNCION TRANSEPTAL- cantidad: 1 b)TUBULADURA PARA CATETER DE IRRIGACION- cantidad: 1 c)CATETER DECAPOLAR DEFLECTABLE- cantidad: 1 d)CATETER DE ABLACION IRRIGADO CON SENSOR P…",
-     "rubro": "cardiovascular",
-     "apertura": "2026-12-28",
-     "hora": "10:00",
-     "lugar": "PAMI UGL XXXIV Concordia",
-     "trad": {
-      "en": {
-       "objeto": "Compulsa abreviada pro al compra de: a)SET DE PUNCION TRANSEPTAL- cantidad: 1 b)TUBULADURA PARA CATETER DE IRRIGACION- cantidad: 1 c)CATETER DECAPOLAR DEFLECTABLE- cantidad: 1 d)CATETER DE ABLACION IRRIGADO CON SENSOR P…"
-      }
-     }
-    },
     {
      "numero": "Compulsa Abreviada 385/26",
      "objeto": "Compulsa abreviada por la compra de:VALVULA AORTICA TRANSFEMORAL TRANSCATETER EXPANDIBLE POR BALON n° 26 - cantidad: 1",
@@ -355,9 +302,8 @@
      }
     }
    ],
-   "renglones_total": 2,
+   "renglones_total": 1,
    "claves": [
-    "pami:EX-2026-117159648--INSSJP-UGLXXXIV#INSSJP:361/26",
     "pami:EX-2026-122294740--INSSJP-UGLXXXIV#INSSJP:385/26"
    ],
    "fuente": {
@@ -367,8 +313,8 @@
    "automatica": true,
    "trad": {
     "en": {
-     "titulo": "Electrophysiology, TAVI: PAMI UGL XXXIV Concordia has 2 open purchases",
-     "resumen": "PAMI (UGL XXXIV Concordia) has 2 ongoing purchases for electrophysiology, TAVI. Openings from 28/12/2026 10:00 to 29/12/2026 08:30. Including: 361/26 (Compulsa abreviada pro al compra de: a)SET DE PUNCION TRANSEPTAL- cantidad: 1 b)TUBULADURA PARA CATETER DE IR…); 385/26 (Compulsa abreviada por la compra de:VALVULA AORTICA TRANSFEMORAL TRANSCATETER EXPANDIBLE POR BALON n° 26 - ca…). Detected automatically in PAMI's purchasing search.",
+     "titulo": "TAVI: PAMI UGL XXXIV Concordia has one open purchase",
+     "resumen": "PAMI (UGL XXXIV Concordia) has one ongoing purchase for TAVI. Opening: 29/12/2026 08:30. Item: 385/26 (Compulsa abreviada por la compra de:VALVULA AORTICA TRANSFEMORAL TRANSCATETER EXPANDIBLE POR BALON n° 26 - ca…). Detected automatically in PAMI's purchasing search.",
      "accion": "Look up the number in PAMI's purchasing search, download the documents and quote before the opening."
     }
    }
@@ -382,23 +328,10 @@
    "fecha": "2026-12-28",
    "ambito": "UGL VI Capital Federal",
    "organismo": "PAMI – UGL VI Capital Federal",
-   "titulo": "Diabetes: PAMI UGL VI Capital Federal tiene 2 compras abiertas",
-   "resumen": "PAMI (UGL VI Capital Federal) tiene en curso 2 compras de diabetes. Aperturas del 28/12/2026 a las 10:00 al 30/12/2026 a las 10:00. Entre ellas: 3875/26 (- SENSOR: GUARDIAN SENSOR (4) MMT 7040 C8 (6 cajas de 5 unidades) + INFUSOR: MINIMED QUICK SET INFUSION SET M…); 3891/26 (Sensores freestyle libre plus 2. cant.total: 7). Detectadas automáticamente en el buscador de compras de PAMI.",
+   "titulo": "Diabetes: PAMI UGL VI Capital Federal tiene una compra abierta",
+   "resumen": "PAMI (UGL VI Capital Federal) tiene en curso una compra de diabetes. Apertura: 30/12/2026 a las 10:00. Objeto: 3891/26 (Sensores freestyle libre plus 2. cant.total: 7). Detectadas automáticamente en el buscador de compras de PAMI.",
    "accion": "Buscar el número en el buscador de compras de PAMI, bajar el pliego y cotizar antes de la apertura.",
    "licitaciones": [
-    {
-     "numero": "Compulsa Abreviada 3875/26",
-     "objeto": "- SENSOR: GUARDIAN SENSOR (4) MMT 7040 C8 (6 cajas de 5 unidades) + INFUSOR: MINIMED QUICK SET INFUSION SET MMT 397ª (6 cajas de 10 unidades) + RESERVORIO: MINIMED RESERVOIR CE0459 MMT 332ª (6 cajas de 10 unidades)",
-     "rubro": "diabetes",
-     "apertura": "2026-12-28",
-     "hora": "10:00",
-     "lugar": "PAMI UGL VI Capital Federal",
-     "trad": {
-      "en": {
-       "objeto": "- SENSOR: GUARDIAN SENSOR (4) MMT 7040 C8 (6 cajas de 5 unidades) + INFUSOR: MINIMED QUICK SET INFUSION SET MMT 397ª (6 cajas de 10 unidades) + RESERVORIO: MINIMED RESERVOIR CE0459 MMT 332ª (6 cajas de 10 unidades)"
-      }
-     }
-    },
     {
      "numero": "Compulsa Abreviada 3891/26",
      "objeto": "Sensores freestyle libre plus 2. cant.total: 7",
@@ -413,9 +346,8 @@
      }
     }
    ],
-   "renglones_total": 2,
+   "renglones_total": 1,
    "claves": [
-    "pami:EX-2026-91040763--INSSJP-UGLVI#INSSJP:3875/26",
     "pami:EX-2026-123662081--INSSJP-UGLVI#INSSJP:3891/26"
    ],
    "fuente": {
@@ -425,8 +357,8 @@
    "automatica": true,
    "trad": {
     "en": {
-     "titulo": "Diabetes: PAMI UGL VI Capital Federal has 2 open purchases",
-     "resumen": "PAMI (UGL VI Capital Federal) has 2 ongoing purchases for diabetes. Openings from 28/12/2026 10:00 to 30/12/2026 10:00. Including: 3875/26 (- SENSOR: GUARDIAN SENSOR (4) MMT 7040 C8 (6 cajas de 5 unidades) + INFUSOR: MINIMED QUICK SET INFUSION SET M…); 3891/26 (Sensores freestyle libre plus 2. cant.total: 7). Detected automatically in PAMI's purchasing search.",
+     "titulo": "Diabetes: PAMI UGL VI Capital Federal has one open purchase",
+     "resumen": "PAMI (UGL VI Capital Federal) has one ongoing purchase for diabetes. Opening: 30/12/2026 10:00. Item: 3891/26 (Sensores freestyle libre plus 2. cant.total: 7). Detected automatically in PAMI's purchasing search.",
      "accion": "Look up the number in PAMI's purchasing search, download the documents and quote before the opening."
     }
    }
@@ -1321,238 +1253,6 @@
    }
   },
   {
-   "id": "ar-pami-ugl-xvi-neuquen-cardiovascular",
-   "nivel": "amarillo",
-   "tipo": "licitacion",
-   "rubro": "cardiovascular",
-   "etapa": "nueva",
-   "fecha": "2026-12-23",
-   "ambito": "UGL XVI Neuquén",
-   "organismo": "PAMI – UGL XVI Neuquén",
-   "titulo": "Electrofisiología: PAMI UGL XVI Neuquén tiene una compra abierta",
-   "resumen": "PAMI (UGL XVI Neuquén) tiene en curso una compra de electrofisiología. Apertura: 28/12/2026 a las 10:00. Objeto: 2032/26 (1(UN) SET DE PUNCION TRANSEPTAL - ABLACION - SET DE PUNCION TRANSEPTAL, 1(UN) CATETER MAPEO MULTIPOLAR DE ALT…). Detectadas automáticamente en el buscador de compras de PAMI.",
-   "accion": "Buscar el número en el buscador de compras de PAMI, bajar el pliego y cotizar antes de la apertura.",
-   "licitaciones": [
-    {
-     "numero": "Compulsa Abreviada 2032/26",
-     "objeto": "1(UN) SET DE PUNCION TRANSEPTAL - ABLACION - SET DE PUNCION TRANSEPTAL, 1(UN) CATETER MAPEO MULTIPOLAR DE ALTA DENSIDAD CON CONECTOR - CATETER ABLACION - CATETER MAPEO MULTIPOLAR DE ALTA DENSIDAD CON CONECTOR, 1(UN)CATE…",
-     "rubro": "cardiovascular",
-     "apertura": "2026-12-28",
-     "hora": "10:00",
-     "lugar": "PAMI UGL XVI Neuquén",
-     "trad": {
-      "en": {
-       "objeto": "1(UN) SET DE PUNCION TRANSEPTAL - ABLACION - SET DE PUNCION TRANSEPTAL, 1(UN) CATETER MAPEO MULTIPOLAR DE ALTA DENSIDAD CON CONECTOR - CATETER ABLACION - CATETER MAPEO MULTIPOLAR DE ALTA DENSIDAD CON CONECTOR, 1(UN)CATE…"
-      }
-     }
-    }
-   ],
-   "renglones_total": 1,
-   "claves": [
-    "pami:EX-2026-120727414--INSSJP-UGLXVI#INSSJP:2032/26"
-   ],
-   "fuente": {
-    "nombre": "PAMI – Prestadores (buscador de compras)",
-    "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2"
-   },
-   "automatica": true,
-   "trad": {
-    "en": {
-     "titulo": "Electrophysiology: PAMI UGL XVI Neuquén has one open purchase",
-     "resumen": "PAMI (UGL XVI Neuquén) has one ongoing purchase for electrophysiology. Opening: 28/12/2026 10:00. Item: 2032/26 (1(UN) SET DE PUNCION TRANSEPTAL - ABLACION - SET DE PUNCION TRANSEPTAL, 1(UN) CATETER MAPEO MULTIPOLAR DE ALT…). Detected automatically in PAMI's purchasing search.",
-     "accion": "Look up the number in PAMI's purchasing search, download the documents and quote before the opening."
-    }
-   }
-  },
-  {
-   "id": "ar-pami-ugl-xxviii-santa-cruz-cardiovascular",
-   "nivel": "amarillo",
-   "tipo": "licitacion",
-   "rubro": "cardiovascular",
-   "etapa": "nueva",
-   "fecha": "2026-12-23",
-   "ambito": "UGL XXVIII Santa Cruz",
-   "organismo": "PAMI – UGL XXVIII Santa Cruz",
-   "titulo": "Balones: PAMI UGL XXVIII Santa Cruz tiene una compra abierta",
-   "resumen": "PAMI (UGL XXVIII Santa Cruz) tiene en curso una compra de balones. Apertura: 28/12/2026 a las 12:00. Objeto: 443/26 (BALON PARA ANGIOPLASTIA CORONARIA NO COMPLACIENTE). Detectadas automáticamente en el buscador de compras de PAMI.",
-   "accion": "Buscar el número en el buscador de compras de PAMI, bajar el pliego y cotizar antes de la apertura.",
-   "licitaciones": [
-    {
-     "numero": "Compulsa Abreviada 443/26",
-     "objeto": "BALON PARA ANGIOPLASTIA CORONARIA NO COMPLACIENTE",
-     "rubro": "cardiovascular",
-     "apertura": "2026-12-28",
-     "hora": "12:00",
-     "lugar": "PAMI UGL XXVIII Santa Cruz",
-     "trad": {
-      "en": {
-       "objeto": "BALON PARA ANGIOPLASTIA CORONARIA NO COMPLACIENTE"
-      }
-     }
-    }
-   ],
-   "renglones_total": 1,
-   "claves": [
-    "pami:EX-2026-122334445--INSSJP-UGLXXVIII#INSSJ:443/26"
-   ],
-   "fuente": {
-    "nombre": "PAMI – Prestadores (buscador de compras)",
-    "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2"
-   },
-   "automatica": true,
-   "trad": {
-    "en": {
-     "titulo": "Balloons: PAMI UGL XXVIII Santa Cruz has one open purchase",
-     "resumen": "PAMI (UGL XXVIII Santa Cruz) has one ongoing purchase for balloons. Opening: 28/12/2026 12:00. Item: 443/26 (BALON PARA ANGIOPLASTIA CORONARIA NO COMPLACIENTE). Detected automatically in PAMI's purchasing search.",
-     "accion": "Look up the number in PAMI's purchasing search, download the documents and quote before the opening."
-    }
-   }
-  },
-  {
-   "id": "ar-pami-ugl-xxx-azul-diabetes",
-   "nivel": "amarillo",
-   "tipo": "licitacion",
-   "rubro": "diabetes",
-   "etapa": "nueva",
-   "fecha": "2026-12-23",
-   "ambito": "UGL XXX Azul",
-   "organismo": "PAMI – UGL XXX Azul",
-   "titulo": "Diabetes: PAMI UGL XXX Azul tiene 5 compras abiertas",
-   "resumen": "PAMI (UGL XXX Azul) tiene en curso 5 compras de diabetes. Aperturas del 28/12/2026 a las 10:00 al 28/12/2026 a las 12:00. Entre ellas: 1026/26 (SENSOR DE GLUCOSA FREESTYLE LIBRE 2 PLUS); 1028/26 (SENSOR DE GLUCOSA FREESTYLE LIBRE 2 PLUS); 1028/26 (SENSOR DE GLUCOSA FREESTYLE LIBRE 2 PLUS). Detectadas automáticamente en el buscador de compras de PAMI.",
-   "accion": "Buscar el número en el buscador de compras de PAMI, bajar el pliego y cotizar antes de la apertura.",
-   "licitaciones": [
-    {
-     "numero": "Compulsa Abreviada 1026/26",
-     "objeto": "SENSOR DE GLUCOSA FREESTYLE LIBRE 2 PLUS",
-     "rubro": "diabetes",
-     "apertura": "2026-12-28",
-     "hora": "10:00",
-     "lugar": "PAMI UGL XXX Azul",
-     "trad": {
-      "en": {
-       "objeto": "SENSOR DE GLUCOSA FREESTYLE LIBRE 2 PLUS"
-      }
-     }
-    },
-    {
-     "numero": "Compulsa Abreviada 1028/26",
-     "objeto": "SENSOR DE GLUCOSA FREESTYLE LIBRE 2 PLUS",
-     "rubro": "diabetes",
-     "apertura": "2026-12-28",
-     "hora": "10:30",
-     "lugar": "PAMI UGL XXX Azul",
-     "trad": {
-      "en": {
-       "objeto": "SENSOR DE GLUCOSA FREESTYLE LIBRE 2 PLUS"
-      }
-     }
-    },
-    {
-     "numero": "Compulsa Abreviada 1028/26",
-     "objeto": "SENSOR DE GLUCOSA FREESTYLE LIBRE 2 PLUS",
-     "rubro": "diabetes",
-     "apertura": "2026-12-28",
-     "hora": "11:00",
-     "lugar": "PAMI UGL XXX Azul",
-     "trad": {
-      "en": {
-       "objeto": "SENSOR DE GLUCOSA FREESTYLE LIBRE 2 PLUS"
-      }
-     }
-    },
-    {
-     "numero": "Compulsa Abreviada 1029/26",
-     "objeto": "SENSOR DE GLUCOSA FREESTYLE LIBRE 2 PLUS",
-     "rubro": "diabetes",
-     "apertura": "2026-12-28",
-     "hora": "11:30",
-     "lugar": "PAMI UGL XXX Azul",
-     "trad": {
-      "en": {
-       "objeto": "SENSOR DE GLUCOSA FREESTYLE LIBRE 2 PLUS"
-      }
-     }
-    },
-    {
-     "numero": "Compulsa Abreviada 1030/26",
-     "objeto": "LECTOR + SENSOR DE GLUCOSA FREESTYLE LIBRE 2 PLUS",
-     "rubro": "diabetes",
-     "apertura": "2026-12-28",
-     "hora": "12:00",
-     "lugar": "PAMI UGL XXX Azul",
-     "trad": {
-      "en": {
-       "objeto": "LECTOR + SENSOR DE GLUCOSA FREESTYLE LIBRE 2 PLUS"
-      }
-     }
-    }
-   ],
-   "renglones_total": 5,
-   "claves": [
-    "pami:EX-2026-120025129--INSSJP-UGLXXX#INSSJP:1026/26",
-    "pami:EX-2026-112625099--INSSJP-UGLXXX#INSSJP:1028/26",
-    "pami:EX-2026-116568588--INSSJP-UGLXXX#INSSJP:1028/26",
-    "pami:EX-2026-120000939--INSSJP-UGLXXX#INSSJP:1029/26",
-    "pami:EX-2026-114503466--INSSJP-UGLXXX#INSSJP:1030/26"
-   ],
-   "fuente": {
-    "nombre": "PAMI – Prestadores (buscador de compras)",
-    "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2"
-   },
-   "automatica": true,
-   "trad": {
-    "en": {
-     "titulo": "Diabetes: PAMI UGL XXX Azul has 5 open purchases",
-     "resumen": "PAMI (UGL XXX Azul) has 5 ongoing purchases for diabetes. Openings from 28/12/2026 10:00 to 28/12/2026 12:00. Including: 1026/26 (SENSOR DE GLUCOSA FREESTYLE LIBRE 2 PLUS); 1028/26 (SENSOR DE GLUCOSA FREESTYLE LIBRE 2 PLUS); 1028/26 (SENSOR DE GLUCOSA FREESTYLE LIBRE 2 PLUS). Detected automatically in PAMI's purchasing search.",
-     "accion": "Look up the number in PAMI's purchasing search, download the documents and quote before the opening."
-    }
-   }
-  },
-  {
-   "id": "ar-pami-ugl-xiv-entre-rios-cardiovascular",
-   "nivel": "amarillo",
-   "tipo": "licitacion",
-   "rubro": "cardiovascular",
-   "etapa": "nueva",
-   "fecha": "2026-12-23",
-   "ambito": "UGL XIV Entre Ríos",
-   "organismo": "PAMI – UGL XIV Entre Ríos",
-   "titulo": "Stents: PAMI UGL XIV Entre Ríos tiene una compra abierta",
-   "resumen": "PAMI (UGL XIV Entre Ríos) tiene en curso una compra de stents. Apertura: 28/12/2026 a las 09:00. Objeto: 1389/26 (SET DE STENT, según pliego para afiliado de esta UGL XIV PARANA.). Detectadas automáticamente en el buscador de compras de PAMI.",
-   "accion": "Buscar el número en el buscador de compras de PAMI, bajar el pliego y cotizar antes de la apertura.",
-   "licitaciones": [
-    {
-     "numero": "Compulsa Abreviada 1389/26",
-     "objeto": "SET DE STENT, según pliego para afiliado de esta UGL XIV PARANA.",
-     "rubro": "cardiovascular",
-     "apertura": "2026-12-28",
-     "hora": "09:00",
-     "lugar": "PAMI UGL XIV Entre Ríos",
-     "trad": {
-      "en": {
-       "objeto": "SET DE STENT, según pliego para afiliado de esta UGL XIV PARANA."
-      }
-     }
-    }
-   ],
-   "renglones_total": 1,
-   "claves": [
-    "pami:EX-2026-117966317--INSSJP-UGLXIV#INSSJP:1389/26"
-   ],
-   "fuente": {
-    "nombre": "PAMI – Prestadores (buscador de compras)",
-    "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2"
-   },
-   "automatica": true,
-   "trad": {
-    "en": {
-     "titulo": "Stents: PAMI UGL XIV Entre Ríos has one open purchase",
-     "resumen": "PAMI (UGL XIV Entre Ríos) has one ongoing purchase for stents. Opening: 28/12/2026 09:00. Item: 1389/26 (SET DE STENT, según pliego para afiliado de esta UGL XIV PARANA.). Detected automatically in PAMI's purchasing search.",
-     "accion": "Look up the number in PAMI's purchasing search, download the documents and quote before the opening."
-    }
-   }
-  },
-  {
    "id": "ar-pami-ugl-xiii-chaco-cardiovascular",
    "nivel": "amarillo",
    "tipo": "licitacion",
@@ -1561,36 +1261,10 @@
    "fecha": "2026-12-23",
    "ambito": "UGL XIII Chaco",
    "organismo": "PAMI – UGL XIII Chaco",
-   "titulo": "Electrofisiología: PAMI UGL XIII Chaco tiene 3 compras abiertas",
-   "resumen": "PAMI (UGL XIII Chaco) tiene en curso 3 compras de electrofisiología. Aperturas del 28/12/2026 a las 10:00 al 29/12/2026 a las 09:00. Entre ellas: 652/26 (Catéter de Ablación Irrigado con Sensor para Fuerza de Contacto compatible con Sistema Abbot Catéter para Map…); 653/26 (Set de Parches para Mapeo 3D de Alta Densidad + Conector J&J; Tubuladura para Catéter de Irrigación J&J; Caté…); 655/26 (Catéter de Ablación Irrigado con Sensor para Fuerza de Contacto Compatible Con Sistema Abbot; Set de parches…). Detectadas automáticamente en el buscador de compras de PAMI.",
+   "titulo": "Electrofisiología: PAMI UGL XIII Chaco tiene una compra abierta",
+   "resumen": "PAMI (UGL XIII Chaco) tiene en curso una compra de electrofisiología. Apertura: 29/12/2026 a las 09:00. Objeto: 655/26 (Catéter de Ablación Irrigado con Sensor para Fuerza de Contacto Compatible Con Sistema Abbot; Set de parches…). Detectadas automáticamente en el buscador de compras de PAMI.",
    "accion": "Buscar el número en el buscador de compras de PAMI, bajar el pliego y cotizar antes de la apertura.",
    "licitaciones": [
-    {
-     "numero": "Compulsa Abreviada 652/26",
-     "objeto": "Catéter de Ablación Irrigado con Sensor para Fuerza de Contacto compatible con Sistema Abbot Catéter para Mapeo de Alta Densidad compatible con Sistema Abbot Set de Parches para Mapeo 3D de Alta Densidad + Conector comp…",
-     "rubro": "cardiovascular",
-     "apertura": "2026-12-28",
-     "hora": "10:00",
-     "lugar": "PAMI UGL XIII Chaco",
-     "trad": {
-      "en": {
-       "objeto": "Catéter de Ablación Irrigado con Sensor para Fuerza de Contacto compatible con Sistema Abbot Catéter para Mapeo de Alta Densidad compatible con Sistema Abbot Set de Parches para Mapeo 3D de Alta Densidad + Conector comp…"
-      }
-     }
-    },
-    {
-     "numero": "Compulsa Abreviada 653/26",
-     "objeto": "Set de Parches para Mapeo 3D de Alta Densidad + Conector J&J; Tubuladura para Catéter de Irrigación J&J; Catéter Mapeo Multipolar de Alta Densidad con Conector 1 Penta Ray /20 Electrodos 7 Fr Curva F 2-6-2 ( D128208) J&…",
-     "rubro": "cardiovascular",
-     "apertura": "2026-12-28",
-     "hora": "10:30",
-     "lugar": "PAMI UGL XIII Chaco",
-     "trad": {
-      "en": {
-       "objeto": "Set de Parches para Mapeo 3D de Alta Densidad + Conector J&J; Tubuladura para Catéter de Irrigación J&J; Catéter Mapeo Multipolar de Alta Densidad con Conector 1 Penta Ray /20 Electrodos 7 Fr Curva F 2-6-2 ( D128208) J&…"
-      }
-     }
-    },
     {
      "numero": "Compulsa Abreviada 655/26",
      "objeto": "Catéter de Ablación Irrigado con Sensor para Fuerza de Contacto Compatible Con Sistema Abbot; Set de parches para Mapeo 3D de Alta Densidad + Conector Compatible con Sistema Abbot; Set de Bomba para Irrigación Compatibl…",
@@ -1605,10 +1279,8 @@
      }
     }
    ],
-   "renglones_total": 3,
+   "renglones_total": 1,
    "claves": [
-    "pami:EX-2026-117146964--INSSJP-UGLXIII#INSSJP:652/26",
-    "pami:EX-2026-115661495--INSSJP-UGLXIII#INSSJP:653/26",
     "pami:EX-2026-118033725--INSSJP-UGLXIII#INSSJP:655/26"
    ],
    "fuente": {
@@ -1618,8 +1290,8 @@
    "automatica": true,
    "trad": {
     "en": {
-     "titulo": "Electrophysiology: PAMI UGL XIII Chaco has 3 open purchases",
-     "resumen": "PAMI (UGL XIII Chaco) has 3 ongoing purchases for electrophysiology. Openings from 28/12/2026 10:00 to 29/12/2026 09:00. Including: 652/26 (Catéter de Ablación Irrigado con Sensor para Fuerza de Contacto compatible con Sistema Abbot Catéter para Map…); 653/26 (Set de Parches para Mapeo 3D de Alta Densidad + Conector J&J; Tubuladura para Catéter de Irrigación J&J; Caté…); 655/26 (Catéter de Ablación Irrigado con Sensor para Fuerza de Contacto Compatible Con Sistema Abbot; Set de parches…). Detected automatically in PAMI's purchasing search.",
+     "titulo": "Electrophysiology: PAMI UGL XIII Chaco has one open purchase",
+     "resumen": "PAMI (UGL XIII Chaco) has one ongoing purchase for electrophysiology. Opening: 29/12/2026 09:00. Item: 655/26 (Catéter de Ablación Irrigado con Sensor para Fuerza de Contacto Compatible Con Sistema Abbot; Set de parches…). Detected automatically in PAMI's purchasing search.",
      "accion": "Look up the number in PAMI's purchasing search, download the documents and quote before the opening."
     }
    }
@@ -1943,94 +1615,6 @@
     "en": {
      "titulo": "Diabetes: PAMI UGL VII La Plata has one open purchase",
      "resumen": "PAMI (UGL VII La Plata) has one ongoing purchase for diabetes. Opening: 29/12/2026 08:00. Item: 2429/26 (15 (QUINCE) SENSORES MMT 7040. PROVISION PARA 3 MESES + 40 (CUARENTA) SETS INFUSION MMT 397. PROVISION PARA 3…). Detected automatically in PAMI's purchasing search.",
-     "accion": "Look up the number in PAMI's purchasing search, download the documents and quote before the opening."
-    }
-   }
-  },
-  {
-   "id": "ar-pami-ugl-iii-cordoba-cirugia",
-   "nivel": "amarillo",
-   "tipo": "licitacion",
-   "rubro": "cirugia",
-   "etapa": "nueva",
-   "fecha": "2026-12-23",
-   "ambito": "UGL III Córdoba",
-   "organismo": "PAMI – UGL III Córdoba",
-   "titulo": "Cirugía general: PAMI UGL III Córdoba tiene una compra abierta",
-   "resumen": "PAMI (UGL III Córdoba) tiene en curso una compra de cirugía general. Apertura: 28/12/2026 a las 09:00. Objeto: 1995/26 (COMPULSA ABREVIADA N° 1995/2026  SII 545390 RUBRO CIRUGIA GENERAL EX-2026-123200761- -INSSJP-UGLIII#INSSJP O…). Detectadas automáticamente en el buscador de compras de PAMI.",
-   "accion": "Buscar el número en el buscador de compras de PAMI, bajar el pliego y cotizar antes de la apertura.",
-   "licitaciones": [
-    {
-     "numero": "Compulsa Abreviada 1995/26",
-     "objeto": "COMPULSA ABREVIADA N° 1995/2026  SII 545390 RUBRO CIRUGIA GENERAL EX-2026-123200761- -INSSJP-UGLIII#INSSJP OBJETO: Adquisición de Insumos detallados en Anexo I",
-     "rubro": "cirugia",
-     "apertura": "2026-12-28",
-     "hora": "09:00",
-     "lugar": "PAMI UGL III Córdoba",
-     "trad": {
-      "en": {
-       "objeto": "COMPULSA ABREVIADA N° 1995/2026  SII 545390 RUBRO CIRUGIA GENERAL EX-2026-123200761- -INSSJP-UGLIII#INSSJP OBJETO: Adquisición de Insumos detallados en Anexo I"
-      }
-     }
-    }
-   ],
-   "renglones_total": 1,
-   "claves": [
-    "pami:EX-2026-123200761--INSSJP-UGLIII#INSSJP:1995/26"
-   ],
-   "fuente": {
-    "nombre": "PAMI – Prestadores (buscador de compras)",
-    "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2"
-   },
-   "automatica": true,
-   "trad": {
-    "en": {
-     "titulo": "General surgery: PAMI UGL III Córdoba has one open purchase",
-     "resumen": "PAMI (UGL III Córdoba) has one ongoing purchase for general surgery. Opening: 28/12/2026 09:00. Item: 1995/26 (COMPULSA ABREVIADA N° 1995/2026  SII 545390 RUBRO CIRUGIA GENERAL EX-2026-123200761- -INSSJP-UGLIII#INSSJP O…). Detected automatically in PAMI's purchasing search.",
-     "accion": "Look up the number in PAMI's purchasing search, download the documents and quote before the opening."
-    }
-   }
-  },
-  {
-   "id": "ar-pami-ugl-v-bahia-blanca-cardiovascular",
-   "nivel": "amarillo",
-   "tipo": "licitacion",
-   "rubro": "cardiovascular",
-   "etapa": "nueva",
-   "fecha": "2026-12-23",
-   "ambito": "UGL V Bahía Blanca",
-   "organismo": "PAMI – UGL V Bahía Blanca",
-   "titulo": "Hemodinamia: PAMI UGL V Bahía Blanca tiene una compra abierta",
-   "resumen": "PAMI (UGL V Bahía Blanca) tiene en curso una compra de hemodinamia. Apertura: 28/12/2026 a las 08:35. Objeto: 1781/26 (KIT DE ATERECTOMIA ROTACIONAL PERIFERICO (NO INCLUYE CATETER IVUS) - CON AGUJA BISELADA INTERNA ROTACIONAL, M…). Detectadas automáticamente en el buscador de compras de PAMI.",
-   "accion": "Buscar el número en el buscador de compras de PAMI, bajar el pliego y cotizar antes de la apertura.",
-   "licitaciones": [
-    {
-     "numero": "Compulsa Abreviada 1781/26",
-     "objeto": "KIT DE ATERECTOMIA ROTACIONAL PERIFERICO (NO INCLUYE CATETER IVUS) - CON AGUJA BISELADA INTERNA ROTACIONAL, MICROCATETER DOBLE MALLADO Y CUERDA",
-     "rubro": "cardiovascular",
-     "apertura": "2026-12-28",
-     "hora": "08:35",
-     "lugar": "PAMI UGL V Bahía Blanca",
-     "trad": {
-      "en": {
-       "objeto": "KIT DE ATERECTOMIA ROTACIONAL PERIFERICO (NO INCLUYE CATETER IVUS) - CON AGUJA BISELADA INTERNA ROTACIONAL, MICROCATETER DOBLE MALLADO Y CUERDA"
-      }
-     }
-    }
-   ],
-   "renglones_total": 1,
-   "claves": [
-    "pami:EX-2026-123106470-INSSJP-UGLV#INSSJP:1781/26"
-   ],
-   "fuente": {
-    "nombre": "PAMI – Prestadores (buscador de compras)",
-    "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2"
-   },
-   "automatica": true,
-   "trad": {
-    "en": {
-     "titulo": "Cath lab supplies: PAMI UGL V Bahía Blanca has one open purchase",
-     "resumen": "PAMI (UGL V Bahía Blanca) has one ongoing purchase for cath lab supplies. Opening: 28/12/2026 08:35. Item: 1781/26 (KIT DE ATERECTOMIA ROTACIONAL PERIFERICO (NO INCLUYE CATETER IVUS) - CON AGUJA BISELADA INTERNA ROTACIONAL, M…). Detected automatically in PAMI's purchasing search.",
      "accion": "Look up the number in PAMI's purchasing search, download the documents and quote before the opening."
     }
    }

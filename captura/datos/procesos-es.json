@@ -1,6 +1,76 @@
 {
- "actualizado": "2026-12-27",
+ "actualizado": "2026-12-29",
  "procesos": [
+  {
+   "id": "es-placsp-21179675",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP",
+    "TED"
+   ],
+   "claves": [
+    "placsp:21179675",
+    "exp:es:CS/99/1126080306/26/PSNP",
+    "ted:905710-2026",
+    "tedproc:444d6f7e-8b05-42d2-883c-debf70da4ab9"
+   ],
+   "titulo": "Suministro con instalación y puesta en funcionamiento de la actualización tecnológica de mamógrafos general electric pristina con biopsia guiada por contraste y del upgrade (actualización) a pristina via recon dl, con destino a diferentes centros sanitarios del servicio extremeño de salud",
+   "comprador": "Dirección General de Planificación Económica",
+   "lugar": "Mérida",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-22",
+   "fechaCierre": "2027-01-11T23:59",
+   "montoEstimado": 495000,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/es/notice/-/detail/905710-2026",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote ",
+     "descripcion": "Suministro con instalación y puesta en funcionamiento de la actualización tecnológica de mamógrafos general electric pristina con biopsia guiada por contraste y del upgrade (actualización) a pristina via recon dl, con destino a diferentes centros sanitarios del servicio extremeño de salud",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33100000",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 1",
+     "descripcion": "Suministro con instalación y puesta en funcionamiento de la actualización tecnológica de mamógrafos general electric pristina con biopsia guiada por contraste y del upgrade (actualización) a pristina via recon dl, con destino a diferentes centros sanitarios del servicio extremeño de salud",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33100000",
+     "valorTotalEstimado": 495000,
+     "cierre": "2027-01-11"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 905710-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/905710-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "GENERAL ELECTRIC HEALTHCARE S.A.U."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: GENERAL ELECTRIC HEALTHCARE S.A.U.",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-29",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en TED 905710-2026: GENERAL ELECTRIC HEALTHCARE S.A.U."
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-29"
+  },
   {
    "id": "es-placsp-20147329",
    "pais": "es",
@@ -24528,53 +24598,6 @@
     {
      "fecha": "2026-12-23",
      "etapa": "nueva",
-     "detalle": "Detectado"
-    }
-   ],
-   "detectado": "2026-12-23",
-   "actualizado": "2026-12-23"
-  },
-  {
-   "id": "es-placsp-21179675",
-   "pais": "es",
-   "fuentes": [
-    "PLACSP"
-   ],
-   "claves": [
-    "placsp:21179675",
-    "exp:es:CS/99/1126080306/26/PSNP"
-   ],
-   "titulo": "Suministro con instalación y puesta en funcionamiento de la actualización tecnológica de mamógrafos general electric pristina con biopsia guiada por contraste y del upgrade (actualización) a pristina via recon dl, con destino a diferentes centros sanitarios del servicio extremeño de salud",
-   "comprador": "Dirección General de Planificación Económica",
-   "lugar": "Mérida",
-   "modalidad": "ADJ",
-   "fechaPublicacion": "2026-12-22",
-   "fechaCierre": "2027-01-11T23:59",
-   "montoEstimado": 495000,
-   "moneda": "EUR",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qbg3omsHeD65HQrHoP3G5A%3D%3D",
-   "renglonesTotal": 1,
-   "renglones": [
-    {
-     "numero": "Lote 1",
-     "descripcion": "Suministro con instalación y puesta en funcionamiento de la actualización tecnológica de mamógrafos general electric pristina con biopsia guiada por contraste y del upgrade (actualización) a pristina via recon dl, con destino a diferentes centros sanitarios del servicio extremeño de salud",
-     "especialidad": "imagenes",
-     "rubro": "imagenes",
-     "cpv": "33100000",
-     "valorTotalEstimado": 495000,
-     "cierre": "2027-01-11"
-    }
-   ],
-   "anexos": [],
-   "ganadores": [
-    "GENERAL ELECTRIC HEALTHCARE S.A.U."
-   ],
-   "etapa": "adjudicacion",
-   "detalleCambio": "Adjudicación publicada en PLACSP: GENERAL ELECTRIC HEALTHCARE S.A.U.",
-   "historial": [
-    {
-     "fecha": "2026-12-23",
-     "etapa": "adjudicacion",
      "detalle": "Detectado"
     }
    ],

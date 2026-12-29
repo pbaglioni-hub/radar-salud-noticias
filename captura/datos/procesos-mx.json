@@ -1,6 +1,114 @@
 {
- "actualizado": "2026-12-28",
+ "actualizado": "2026-12-29",
  "procesos": [
+  {
+   "id": "mx-comprasmx-la-50-gyr-050gyr036-n-57-2026",
+   "pais": "mx",
+   "fuentes": [
+    "ComprasMX"
+   ],
+   "claves": [
+    "comprasmx:LA-50-GYR-050GYR036-N-57-2026"
+   ],
+   "titulo": "LA-50-GYR050GYR036-N-57-2026 ARRENDAMIENTO DE EQUIPO MEDICO",
+   "comprador": "IMSS",
+   "lugar": "México",
+   "modalidad": "LICITACIÓN PÚBLICA",
+   "situacion": "VIGENTE PAP",
+   "fechaPublicacion": "2026-12-08",
+   "fechaCierre": "2027-01-05T11:00",
+   "moneda": "MXN",
+   "url": "https://postor.com.mx/licitacion/la-50-gyr-050gyr036-n-57-2026",
+   "renglonesTotal": 12,
+   "renglones": [
+    {
+     "numero": "Partida 1",
+     "descripcion": "ULTRASONOGRAFO (GINECO OBSTETRICO 3ER. NIVEL) (3)",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cierre": "2027-01-05"
+    },
+    {
+     "numero": "Partida 2",
+     "descripcion": "ULTRASONOGRAFO AVANZADO (5)",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cierre": "2027-01-05"
+    },
+    {
+     "numero": "Partida 3",
+     "descripcion": "UNIDAD DE ELECTROCIRUGIA DE USO GENERAL (1)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cierre": "2027-01-05"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-29",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-29"
+  },
+  {
+   "id": "mx-comprasmx-ia-50-gyr-050gyr046-t-11-2027",
+   "pais": "mx",
+   "fuentes": [
+    "ComprasMX"
+   ],
+   "claves": [
+    "comprasmx:IA-50-GYR-050GYR046-T-11-2027"
+   ],
+   "titulo": "SMI HEMODINAMIA Y RADIOLOGIA INTERVENCIONISTA ENE-ABR 2027",
+   "comprador": "IMSS",
+   "lugar": "México",
+   "modalidad": "INVITACIÓN A CUANDO MENOS TRES PERSONAS",
+   "situacion": "VIGENTE PAP",
+   "fechaPublicacion": "2026-12-28",
+   "fechaCierre": "2027-01-04T10:15",
+   "moneda": "MXN",
+   "url": "https://postor.com.mx/invitacion/ia-50-gyr-050gyr046-t-11-2027",
+   "renglonesTotal": 2,
+   "renglones": [
+    {
+     "numero": "Partida 1",
+     "descripcion": "PROCEDIMIENTOS SMI HEMODINAMIA Y RADIOLOGIA INTERVENCIONISTA (447 a 1.121)",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cierre": "2027-01-04"
+    },
+    {
+     "numero": "Partida 2",
+     "descripcion": "COMPLEMENTOS SMI HEMODINAMIA Y RADIOLOGIA INTERVENCIONISTA (1.915 a 4.787)",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cierre": "2027-01-04"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-29",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-29",
+   "actualizado": "2026-12-29"
+  },
   {
    "id": "mx-comprasmx-la-50-gyr-050gyr013-n-40-2027",
    "pais": "mx",
@@ -1295,61 +1403,6 @@
    "actualizado": "2026-12-23"
   },
   {
-   "id": "mx-comprasmx-la-50-gyr-050gyr036-n-57-2026",
-   "pais": "mx",
-   "fuentes": [
-    "ComprasMX"
-   ],
-   "claves": [
-    "comprasmx:LA-50-GYR-050GYR036-N-57-2026"
-   ],
-   "titulo": "LA-50-GYR050GYR036-N-57-2026 ARRENDAMIENTO DE EQUIPO MEDICO",
-   "comprador": "IMSS",
-   "lugar": "México",
-   "modalidad": "LICITACIÓN PÚBLICA",
-   "situacion": "VIGENTE SIN ACTA",
-   "fechaPublicacion": "2026-12-08",
-   "fechaCierre": "2026-12-30T11:00",
-   "moneda": "MXN",
-   "url": "https://postor.com.mx/licitacion/la-50-gyr-050gyr036-n-57-2026",
-   "renglonesTotal": 12,
-   "renglones": [
-    {
-     "numero": "Partida 1",
-     "descripcion": "ULTRASONOGRAFO (GINECO OBSTETRICO 3ER. NIVEL) (3)",
-     "especialidad": "imagenes",
-     "rubro": "imagenes",
-     "cierre": "2026-12-30"
-    },
-    {
-     "numero": "Partida 2",
-     "descripcion": "ULTRASONOGRAFO AVANZADO (5)",
-     "especialidad": "imagenes",
-     "rubro": "imagenes",
-     "cierre": "2026-12-30"
-    },
-    {
-     "numero": "Partida 3",
-     "descripcion": "UNIDAD DE ELECTROCIRUGIA DE USO GENERAL (1)",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cierre": "2026-12-30"
-    }
-   ],
-   "anexos": [],
-   "ganadores": [],
-   "etapa": "nueva",
-   "historial": [
-    {
-     "fecha": "2026-12-23",
-     "etapa": "nueva",
-     "detalle": "Detectado"
-    }
-   ],
-   "detectado": "2026-12-23",
-   "actualizado": "2026-12-23"
-  },
-  {
    "id": "mx-comprasmx-la-50-gyr-050gyr018-t-35-2027",
    "pais": "mx",
    "fuentes": [
@@ -1362,7 +1415,7 @@
    "comprador": "IMSS",
    "lugar": "México",
    "modalidad": "LICITACIÓN PÚBLICA",
-   "situacion": "EN ACLARACIONES",
+   "situacion": "EN REPREGUNTAS",
    "fechaPublicacion": "2026-12-22",
    "fechaCierre": "2027-01-04T11:00",
    "moneda": "MXN",

@@ -1,6 +1,195 @@
 {
- "actualizado": "2026-12-27",
+ "actualizado": "2026-12-29",
  "procesos": [
+  {
+   "id": "it-ted-1dca0104-9fa3-449e-8f36-95d725bbb8fb",
+   "pais": "it",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:905360-2026",
+    "tedproc:1dca0104-9fa3-449e-8f36-95d725bbb8fb"
+   ],
+   "titulo": "ARCO A C",
+   "comprador": "A.S.L. NAPOLI 1 CENTRO",
+   "lugar": "Napoli",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-29",
+   "fechaCierre": null,
+   "montoEstimado": 384000,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/it/notice/-/detail/905360-2026",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "FORNITURA DI N. 01 PORTATILE PER RADIOSCOPIA \"ARCO A C\" COMPLETO DEI RELATIVI COMPONENTI/ACCESSORI OCCORRENTE ALLA U.O.C. CHIRURGIA VASCOLARE DEL P.O. OSPEDALE DEL MARE",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33162000",
+     "valorTotalEstimado": 384000,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 905360-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/905360-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "EUROCOLUMBUS S.R.L."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 905360-2026: EUROCOLUMBUS S.R.L.",
+   "historial": [
+    {
+     "fecha": "2026-12-29",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-29",
+   "actualizado": "2026-12-29"
+  },
+  {
+   "id": "it-ted-1cd6d206-93fe-4c2e-98ec-fe6ceb691830",
+   "pais": "it",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:906171-2026",
+    "tedproc:1cd6d206-93fe-4c2e-98ec-fe6ceb691830"
+   ],
+   "titulo": "Procedura Aperta per la fornitura di Pacemaker in fabbisogno alle Aziende Sanitarie della Regione del Veneto e all’Azienda Sanitaria Universitaria Integrata del Trentino (ASUIT) 2^ Edizione - Lotti deserti",
+   "comprador": "Azienda Zero",
+   "lugar": "PADOVA",
+   "modalidad": "cn-standard",
+   "fechaPublicacion": "2026-12-29",
+   "fechaCierre": "2027-02-19",
+   "montoEstimado": 11536020,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/it/notice/-/detail/906171-2026",
+   "renglonesTotal": 3,
+   "renglones": [
+    {
+     "numero": "Lote 2",
+     "descripcion": "DISPOSITIVI LEADLESS MONOCAMERALI VENTRICOLARI",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cpv": "33182210",
+     "valorTotalEstimado": 3474900,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 3",
+     "descripcion": "DISPOSITIVI LEADLESS PER LA STIMOLAZIONI VENTRICOLARE ATRIOGUIDATA",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cpv": "33182210",
+     "valorTotalEstimado": 4039200,
+     "cierre": "2027-02-19"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 906171-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/906171-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-29",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-29",
+   "actualizado": "2026-12-29"
+  },
+  {
+   "id": "it-ted-8288a62c-ac90-4e5a-90d5-b44dc96471a2",
+   "pais": "it",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:906285-2026",
+    "tedproc:8288a62c-ac90-4e5a-90d5-b44dc96471a2"
+   ],
+   "titulo": "PROCEDURA APERTA DI RILEVANZA EUROPEA, EX ART. 71 DEL D. LGS. N. 36/2023 PER LA FORNITURA TRIENNALE DI DISPOSITIVI MONOUSO PER CHIRURGIA MININVASIVA ED ELETTROCHIRURGIA, APPLICATORI MONOUSO, CLIP EMOS",
+   "comprador": "A.O.U. Policlinico BARI",
+   "lugar": "Bari",
+   "modalidad": "cn-standard",
+   "fechaPublicacion": "2026-12-29",
+   "fechaCierre": "2027-02-03",
+   "montoEstimado": 975873.6,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/it/notice/-/detail/906285-2026",
+   "renglonesTotal": 8,
+   "renglones": [
+    {
+     "numero": "Lote 4",
+     "descripcion": "Applicatori automatici sterili monouso da almeno 15 clip emostatiche in titanio per Chirurgia Laparoscopica, con stelo rotante, riposizionamento automatico della clip nella morsa, sistema segnalazione ultime clip, sistema di blocco automatico ad esaurimento delle clip, meccanismo anticaduta della clip, compatibili con RMN, avanzamento progressivo autostatico della clip",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 39312,
+     "cierre": "2027-02-03"
+    },
+    {
+     "numero": "Lote 5",
+     "descripcion": "Applicatori automatici sterili monouso da almeno 15 clip emostatiche in titanio per Chirurgia Laparoscopica, con stelo rotante, riposizionamento automatico della clip nella morsa, sistema segnalazione ultime clip, sistema di blocco automatico ad esaurimento delle clip, meccanismo anticaduta della clip, compatibili con RMN, avanzamento progressivo autostatico della clip",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 393120,
+     "cierre": "2027-02-03"
+    },
+    {
+     "numero": "Lote 6",
+     "descripcion": "Suturatrici cutanee monouso con punti metallici e relativi estrattori.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 63336,
+     "cierre": "2027-02-03"
+    },
+    {
+     "numero": "Lote 7",
+     "descripcion": "Trocar con accesso unico per tecnica SILS",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 81754.4,
+     "cierre": "2027-02-03"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 906285-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/906285-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-29",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-29",
+   "actualizado": "2026-12-29"
+  },
   {
    "id": "it-ted-811c1975-1c74-41b8-8989-67f8da534b43",
    "pais": "it",
