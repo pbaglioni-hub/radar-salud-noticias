@@ -1,6 +1,80 @@
 {
- "actualizado": "2026-12-28",
+ "actualizado": "2026-12-29",
  "adjudicaciones": [
+  {
+   "id": "br-pncp-00394502000144-1-018630-2026-imagenes-cerdil-centro-de-radiologia-e-diagnostic",
+   "fecha": "2026-12-28",
+   "ambito": "Ladário - MS",
+   "organismo": "HOSPITAL NAVAL DE LADARIO",
+   "procedimiento": "Inexigibilidade (PNCP 00394502000144-1-018630/2026)",
+   "objeto": "PRESTAÇÃO DE SERVIÇOS DE ASSISTÊNCIA MÉDICO-HOSPITALAR",
+   "rubro": "imagenes",
+   "proveedor": "CERDIL - CENTRO DE RADIOLOGIA E DIAGNOSTICO POR IMAGEM LTDA",
+   "monto": 600000,
+   "moneda": "BRL",
+   "detalle": "Item 1: 1 x R$ 600.000,00 = R$ 600.000,00 (Radiologia geral Radiologia geral)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Radiologia geral Radiologia geral",
+     "precio": 600000,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "Radiologia geral Radiologia geral"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/00394502000144/2026/18630"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "PRESTAÇÃO DE SERVIÇOS DE ASSISTÊNCIA MÉDICO-HOSPITALAR",
+     "detalle": "Item 1: 1 x R$ 600.000,00 = R$ 600.000,00 (Radiologia geral Radiologia geral)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-88084942000146-1-000675-2026-diabetes-eficaz-med-comercio-de-produtos-hospital",
+   "fecha": "2026-12-24",
+   "ambito": "Pinheiro Machado - RS",
+   "organismo": "PREFEITURA MUNICIPAL",
+   "procedimiento": "Dispensa (PNCP 88084942000146-1-000675/2026)",
+   "objeto": "Aquisicao de materiais e insumos hospitalares e odontologicos  por meio de Dispensa de Licitacao na forma eletronica  destinados ao abastecimento  a manutencao e ao adequado funcionamento das unidade…",
+   "rubro": "diabetes",
+   "proveedor": "EFICAZ MED COMERCIO DE PRODUTOS HOSPITALARES LTDA ",
+   "monto": 1258.4,
+   "moneda": "BRL",
+   "detalle": "Item 12: 80 x R$ 15,73 = R$ 1.258,40 (Lanceta automatica de seguranca 26G  esteril  descartavel e de uso unico  com a…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Lanceta automatica de seguranca 26G  esteril  descartavel e de uso unico  com agulha retratil  que realiza a retracao a…",
+     "precio": 15.73,
+     "cantidad": 80,
+     "trad": {
+      "en": {
+       "item": "Lanceta automatica de seguranca 26G  esteril  descartavel e de uso unico  com agulha retratil  que realiza a retracao a…"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/88084942000146/2026/675"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Aquisicao de materiais e insumos hospitalares e odontologicos  por meio de Dispensa de Licitacao na forma eletronica  destinados ao abastecimento  a manutencao e ao adequado funcionamento das unidade…",
+     "detalle": "Item 12: 80 x R$ 15,73 = R$ 1.258,40 (Lanceta automatica de seguranca 26G  esteril  descartavel e de uso unico  com a…)"
+    }
+   }
+  },
   {
    "id": "br-pncp-24672727000183-1-000041-2026-diabetes-domenech-lucena-e-cia-ltda",
    "fecha": "2026-12-23",
@@ -788,6 +862,53 @@
     "en": {
      "objeto": "Despesa com aquisicao de material para distribuicao gratuita da secretaria de saude. Conforme Processo Adm. n  705 2026.",
      "detalle": "Item 1: 10000 x R$ 0,88 = R$ 8.800,00 (Seringa descartavel para insulina com agulha fixa   seringa 1 ml   agulha 8 mm…)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-44544906000142-1-000536-2026-diabetes-bio-quimico-labor-centro-de-diagnosticos",
+   "fecha": "2026-12-23",
+   "ambito": "Borá - SP",
+   "organismo": "PREFEITURA MUNICIPAL DE BORÁ",
+   "procedimiento": "Dispensa (PNCP 44544906000142-1-000536/2026)",
+   "objeto": "Contratação de Empresa Especializada para Realização de Exames Laboratoriais para Atendimento da Rede Municipal de Saúde de Borá/SP",
+   "rubro": "diabetes",
+   "proveedor": "BIO QUIMICO LABOR CENTRO DE DIAGNOSTICOS LTDA",
+   "monto": 4060,
+   "moneda": "BRL",
+   "detalle": "Item 47: 270 x R$ 15,00 = R$ 4.050,00 (020201050-3 - Dosagem De Hemoglobina Glicosilada); Item 137: 1 x R$ 10,00 = R$ 10,00 (020206026-8 - Dosagem De Insulina)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "020201050-3 - Dosagem De Hemoglobina Glicosilada",
+     "precio": 15,
+     "cantidad": 270,
+     "trad": {
+      "en": {
+       "item": "020201050-3 - Dosagem De Hemoglobina Glicosilada"
+      }
+     }
+    },
+    {
+     "item": "020206026-8 - Dosagem De Insulina",
+     "precio": 10,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "020206026-8 - Dosagem De Insulina"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/44544906000142/2026/536"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Contratação de Empresa Especializada para Realização de Exames Laboratoriais para Atendimento da Rede Municipal de Saúde de Borá/SP",
+     "detalle": "Item 47: 270 x R$ 15,00 = R$ 4.050,00 (020201050-3 - Dosagem De Hemoglobina Glicosilada); Item 137: 1 x R$ 10,00 = R$ 10,00 (020206026-8 - Dosagem De Insulina)"
     }
    }
   },

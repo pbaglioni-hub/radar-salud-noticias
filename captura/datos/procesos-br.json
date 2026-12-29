@@ -1,6 +1,1208 @@
 {
- "actualizado": "2026-12-28",
+ "actualizado": "2026-12-29",
  "procesos": [
+  {
+   "id": "br-pncp-88084942000146-1-000675-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:88084942000146-1-000675/2026",
+    "proc:88084942000146:532"
+   ],
+   "titulo": "Aquisicao de materiais e insumos hospitalares e odontologicos  por meio de Dispensa de Licitacao na forma eletronica  destinados ao abastecimento  a manutencao e ao adequado funcionamento das unidades de saude  consultorios odontologicos  Estrategias de Saude da Familia   ESFs  Unidades Basicas de Saude   UBSs e demais pontos de atendimento vinculados a rede municipal de saude  com julgamento pelo criterio de menor preco por item",
+   "comprador": "PREFEITURA MUNICIPAL",
+   "organismo": "MUNICIPIO DE PINHEIRO MACHADO",
+   "lugar": "Pinheiro Machado - RS",
+   "modalidad": "Dispensa",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-23",
+   "fechaApertura": "2026-12-15T15:00",
+   "fechaCierre": "2026-12-18T07:59",
+   "montoEstimado": 28610.23,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/88084942000146/2026/675",
+   "renglonesTotal": 14,
+   "renglones": [
+    {
+     "numero": "Item 12",
+     "descripcion": "Lanceta automatica de seguranca 26G  esteril  descartavel e de uso unico  com agulha retratil  que realiza a retracao automatica da agulha apos a puncao  impedindo sua exposicao e reutilizacao e reduzindo o risco de acidentes com perfurocortantes. Indicada para puncao digital ou no pe para obtencao de amostras de sangue capilar. Embalagem contendo 100 unidades.",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 80,
+     "unidad": "Caixa",
+     "valorUnitarioEstimado": 50.82,
+     "valorTotalEstimado": 4065.6,
+     "estado": "Homologado",
+     "adjudicado": {
+      "proveedor": "EFICAZ MED COMERCIO DE PRODUTOS HOSPITALARES LTDA ",
+      "valorUnitario": 15.73,
+      "valorTotal": 1258.4,
+      "fecha": "2026-12-24"
+     }
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso Dispensa Eletronica 532",
+     "tipo": "Aviso de Contratação Direta",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/88084942000146/compras/2026/675/arquivos/1",
+     "fecha": "2026-12-23"
+    },
+    {
+     "titulo": "ETP 660  Materiais hospitalares",
+     "tipo": "Estudo Técnico Preliminar",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/88084942000146/compras/2026/675/arquivos/2",
+     "fecha": "2026-12-23"
+    },
+    {
+     "titulo": "Edital  Anexo I  TR",
+     "tipo": "Termo de Referência",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/88084942000146/compras/2026/675/arquivos/3",
+     "fecha": "2026-12-23"
+    }
+   ],
+   "ganadores": [
+    "EFICAZ MED COMERCIO DE PRODUTOS HOSPITALARES LTDA "
+   ],
+   "etapa": "adjudicacion",
+   "actualizacionFuente": "2026-12-23T16:20:33",
+   "historial": [
+    {
+     "fecha": "2026-12-24",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-29",
+     "etapa": "adjudicacion",
+     "detalle": "Pasa a adjudicacion"
+    }
+   ],
+   "detectado": "2026-12-24",
+   "actualizado": "2026-12-29"
+  },
+  {
+   "id": "br-pncp-60448040000122-1-000807-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:60448040000122-1-000807/2026",
+    "proc:60448040000122:145.00032793/2026-47"
+   ],
+   "titulo": "FIO DE NYLON 10/0C/2AG 7,1 MM1/2C ESPAT, FIO DE NYLON  5/0C/1AG 2,5CM 1/2C TR45CM, FIO DE NYLON  2/0C/1AG 2,0CM 3/8C TR45CM, FIO DE NYLON  3/0C/1AG 3,0CM 3/8C TR45CM, FIO DE NYLON  4/0C/2AG 2,5CM 1/2C CL75CM, FIO DE NYLON INCOLOR 5/0 C/1AG  1,5CM 1/2C TRI. 45CM, FIO DE NYLON  4/0C/1AG 2,0CM 3/8C TR45CM, FIO DE NYLON 0 ( ZERO), 1 AG 3,7 CM 3/8 CIR TR 75CM, FIO POLIE S/RV5/0C/2AG 0,9CM 1/4C ESPAT., FIO POLIE/ALG.2/0C/1AG 3,0 A 3,5CM 1/2CTRI45CM",
+   "comprador": "ESP-HOSPITAL DAS CLINICAS DE SAO PAULO",
+   "organismo": "HOSPITAL DAS CLINICAS DA FACULDADE DE MEDICINA DA U S P",
+   "lugar": "São Paulo - SP",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-28",
+   "fechaApertura": "2026-12-28T15:00",
+   "fechaCierre": "2027-01-14T09:00",
+   "montoEstimado": 0,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/60448040000122/2026/807",
+   "renglonesTotal": 10,
+   "renglones": [
+    {
+     "numero": "Item 1",
+     "descripcion": "Fio De Sutura Agulhado material fio: nylon / poliamida preto, modelo fio: monofilamentar, diâmetro fio: 10-0, comprimento fio: cerca de 30, tipo agulha: 2 agulhas 1/2 círculo nas extremidades, modelo agulha: espatulada, comprimento agulha: cerca de 7, esterilidade: estéril, apresentação: embalagem individual",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 4500,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 2",
+     "descripcion": "Fio De Sutura Agulhado material fio: nylon / poliamida preto, modelo fio: monofilamentar, diâmetro fio: 5-0, comprimento fio: cerca de 45, tipo agulha: agulha 3/8 círculo, modelo agulha: cortante reversa / invertida, comprimento agulha: cerca de 24, esterilidade: estéril, apresentação: embalagem individual",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 11072,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 3",
+     "descripcion": "Fio De Sutura Agulhado material fio: nylon / poliamida preto, modelo fio: monofilamentar, diâmetro fio: 2-0, comprimento fio: cerca de 45, tipo agulha: agulha 3/8 círculo, modelo agulha: cortante reversa / invertida, comprimento agulha: cerca de 20, esterilidade: estéril, apresentação: embalagem individual",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 6600,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 4",
+     "descripcion": "Fio De Sutura Agulhado material fio: nylon / poliamida preto, modelo fio: monofilamentar, diâmetro fio: 3-0, comprimento fio: cerca de 45, tipo agulha: agulha 3/8 círculo, modelo agulha: cortante reversa / invertida, comprimento agulha: cerca de 30, esterilidade: estéril, apresentação: embalagem individual",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 31200,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 5",
+     "descripcion": "Fio De Sutura Agulhado material fio: nylon / poliamida preto, modelo fio: monofilamentar, diâmetro fio: 4-0, comprimento fio: cerca de 70, tipo agulha: 2 agulhas 1/2 círculo nas extremidades, modelo agulha: cilíndrica, comprimento agulha: cerca de 26, esterilidade: estéril, apresentação: embalagem individual",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 660,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 6",
+     "descripcion": "Fio De Sutura Agulhado material fio: nylon / poliamida incolor, modelo fio: monofilamentar, diâmetro fio: 5-0, comprimento fio: cerca de 45, tipo agulha: agulha 1/2 círculo, modelo agulha: cortante reversa / invertida, comprimento agulha: cerca de 16, esterilidade: estéril, apresentação: embalagem individual",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 830,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 7",
+     "descripcion": "Fio De Sutura Agulhado material fio: nylon / poliamida preto, modelo fio: monofilamentar, diâmetro fio: 4-0, comprimento fio: cerca de 45, tipo agulha: agulha 3/8 círculo, modelo agulha: cortante reversa / invertida, comprimento agulha: cerca de 20, esterilidade: estéril, apresentação: embalagem individual",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 15330,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 8",
+     "descripcion": "Fio De Sutura Agulhado material fio: nylon / poliamida preto, modelo fio: monofilamentar, diâmetro fio: 0 / 1-0, comprimento fio: cerca de 70, tipo agulha: agulha 3/8 círculo, modelo agulha: cortante reversa / invertida, comprimento agulha: cerca de 30, esterilidade: estéril, apresentação: embalagem individual",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 5220,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 9",
+     "descripcion": "Fio De Sutura Agulhado material fio: poliéster branco, modelo fio: multifilamentar, diâmetro fio: 5-0, comprimento fio: cerca de 45, tipo agulha: 2 agulhas 1/4 círculo nas extremidades, modelo agulha: espatulada, comprimento agulha: cerca de 8, esterilidade: estéril, apresentação: embalagem individual",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 1100,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 10",
+     "descripcion": "Fio De Sutura Agulhado material fio: poliéster c/ algodão azul, modelo fio: multifilamentar, diâmetro fio: 2-0, comprimento fio: 3 x cerca de 45, tipo agulha: agulha 3/8 círculo, modelo agulha: cortante reversa / invertida, comprimento agulha: cerca de 30, esterilidade: estéril, apresentação: embalagem individual",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 1840,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Edital PE 561-2026-Item.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/60448040000122/compras/2026/807/arquivos/3",
+     "fecha": "2026-12-28"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-28T12:54:16",
+   "historial": [
+    {
+     "fecha": "2026-12-29",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-29",
+   "actualizado": "2026-12-29"
+  },
+  {
+   "id": "br-pncp-75741330000137-1-000430-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:75741330000137-1-000430/2026",
+    "proc:75741330000137:6951"
+   ],
+   "titulo": "AQUISIÇÃO DE MATERIAIS MÉDICO-HOSPITALARES PARA SUPRIR AS NECESSIDADES DA SECRETARIA MUNICIPAL DE SAÚDE",
+   "comprador": "Unidade administrativa",
+   "organismo": "MUNICIPIO DE IVAIPORA",
+   "lugar": "Ivaiporã - PR",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-28",
+   "fechaApertura": "2026-12-04T09:00",
+   "fechaCierre": "2026-12-21T08:30",
+   "montoEstimado": 1069115.28,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/75741330000137/2026/430",
+   "renglonesTotal": 100,
+   "renglones": [
+    {
+     "numero": "Item 50",
+     "descripcion": "\"Fio de sutura nylon 2-0",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 50,
+     "unidad": "cx",
+     "valorUnitarioEstimado": 34.89,
+     "valorTotalEstimado": 1744.5,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 79",
+     "descripcion": "\"Seringa de insulina 0,3ml",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 5000,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 10.43,
+     "valorTotalEstimado": 52150,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 80",
+     "descripcion": "\"Seringa de insulina 1ml",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 100,
+     "unidad": "UNIDADE",
+     "valorUnitarioEstimado": 8.56,
+     "valorTotalEstimado": 856,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "AVISO PE 161-2026 - Materiais Medico Hospitalar - Saude_Suspenso.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/75741330000137/compras/2026/430/arquivos/1",
+     "fecha": "2026-12-28"
+    },
+    {
+     "titulo": "PE 161-2026 - Materiais Medico Hospitalar.zip",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/75741330000137/compras/2026/430/arquivos/2",
+     "fecha": "2026-12-28"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-28T10:44:32",
+   "historial": [
+    {
+     "fecha": "2026-12-29",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-29",
+   "actualizado": "2026-12-29"
+  },
+  {
+   "id": "br-pncp-56024581000156-1-000570-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:56024581000156-1-000570/2026",
+    "proc:56024581000156:264042/2026"
+   ],
+   "titulo": "Registro de Preços para aquisição de medicamentos para atendimento de determinações judiciais, conforme edital e seus anexos.",
+   "comprador": "PREFEITURA MUNICIPAL DE RIBEIRAO PRETO - SP",
+   "organismo": "MUNICIPIO DE RIBEIRAO PRETO",
+   "lugar": "Ribeirão Preto - SP",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-28",
+   "fechaApertura": "2026-12-29T08:00",
+   "fechaCierre": "2027-01-12T09:00",
+   "montoEstimado": 1330005.92,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/56024581000156/2026/570",
+   "renglonesTotal": 47,
+   "renglones": [
+    {
+     "numero": "Item 8",
+     "descripcion": "Alogliptina concentração: 25",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 1440,
+     "unidad": "Comprimido",
+     "valorUnitarioEstimado": 4.3766,
+     "valorTotalEstimado": 6302.304,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 14",
+     "descripcion": "Empagliflozina concentração: 25",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 4320,
+     "unidad": "Comprimido",
+     "valorUnitarioEstimado": 6.28,
+     "valorTotalEstimado": 27129.6,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 28",
+     "descripcion": "Pioglitazona Cloridrato concentração: 30",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 3600,
+     "unidad": "Comprimido",
+     "valorUnitarioEstimado": 3.12,
+     "valorTotalEstimado": 11232,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "pregao_eletr_259_2026_reg_medicamentos_judiciais_gov_br.zip",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/56024581000156/compras/2026/570/arquivos/1",
+     "fecha": "2026-12-28"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-28T10:59:33",
+   "historial": [
+    {
+     "fecha": "2026-12-29",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-29",
+   "actualizado": "2026-12-29"
+  },
+  {
+   "id": "br-pncp-01612771000100-1-000089-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:01612771000100-1-000089/2026",
+    "proc:01612771000100:261214PE00029"
+   ],
+   "titulo": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA AQUISIÇÃO PARCELADA DE DIETAS, FRALDAS GERIÁTRICAS E INFANTIS, POMADAS, CREMES E LOÇÕES PARA O FORNECIMENTO À POPULAÇÃO DE SERTÃOZINHO QUE COMPROVE A NECESSIDADE ATRAVÈS DE LAUDOS MÉDICOS, NUTRICIONAIS, OU DEMANDA",
+   "comprador": "PREFEITURA MUNICIPAL DE SERTÃOZINHO",
+   "organismo": "MUNICIPIO DE SERTAOZINHO",
+   "lugar": "Sertãozinho - PB",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-28",
+   "fechaApertura": "2026-12-29T00:00",
+   "fechaCierre": "2027-01-15T08:59",
+   "montoEstimado": 236498.7,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/01612771000100/2026/89",
+   "renglonesTotal": 11,
+   "renglones": [
+    {
+     "numero": "Item 7",
+     "descripcion": "Dispositivo descartável para monitoramento contínuo da glicose intersticial por até 14 dias, com leitura via leitor digital ou aplicativo compatível. Indicado para pessoas com diabetes tipo 1 ou 2, de uso individual. Medição em tempo real, resistente à água, com calibração automática e validade mínima de 12 meses.",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 60,
+     "unidad": "Und",
+     "valorUnitarioEstimado": 339.83,
+     "valorTotalEstimado": 20389.8,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Edital_29_",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/01612771000100/compras/2026/89/arquivos/1",
+     "fecha": "2026-12-28"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-28T11:09:37",
+   "historial": [
+    {
+     "fecha": "2026-12-29",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-29",
+   "actualizado": "2026-12-29"
+  },
+  {
+   "id": "br-pncp-15309267000132-1-000021-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:15309267000132-1-000021/2026",
+    "proc:15309267000132:103"
+   ],
+   "titulo": "Registro de Preços para futura e eventual aquisição de tiras reagentes destinadas à medição de glicemia capilar, para atendimento das necessidades da Secretaria Municipal de Saúde de Douradina/MS, especialmente dos pacientes insulinodependentes acompanhados pelo Programa Hiperdia, conforme especificações, quantitativos e condições estabelecidos neste instrumento",
+   "comprador": "Fundo Municipal de Saúde de Douradina - MS",
+   "organismo": "FUNDO MUNICIPAL DE SAUDE",
+   "lugar": "Douradina - MS",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-28",
+   "fechaApertura": "2027-01-08T09:00",
+   "fechaCierre": "2027-01-08T09:00",
+   "montoEstimado": 29437.98,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/15309267000132/2026/21",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Item 36580",
+     "descripcion": "TIRA REAGENTE G-TECH. VITA ULTRA PARA MEDIÇÃO DE GLICOSE NO SANGUE, COMPATÍVEL EXCLUSIVAMENTE COM O MEDIDOR G-TECH VITA ULTRA",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 31317,
+     "unidad": "un",
+     "valorUnitarioEstimado": 0.94,
+     "valorTotalEstimado": 29437.98,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "AVISO DE ABERTURA DE LICITACAO",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/15309267000132/compras/2026/21/arquivos/2",
+     "fecha": "2026-12-28"
+    },
+    {
+     "titulo": "EDITAL DE LICITACAO",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/15309267000132/compras/2026/21/arquivos/3",
+     "fecha": "2026-12-28"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-28T11:26:28",
+   "historial": [
+    {
+     "fecha": "2026-12-29",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-29",
+   "actualizado": "2026-12-29"
+  },
+  {
+   "id": "br-pncp-60448040000122-1-000808-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:60448040000122-1-000808/2026",
+    "proc:60448040000122:145.00030671/2026-16"
+   ],
+   "titulo": "PRÓTESE P/ INCONTINÊNCIA URINÁRIA FEMININA, PINÇA, ELETRODO, PROCESSADOR PROTESE AUDITIVA ANCORADA NO OSSO, SONDA, PONTEIRA PARA PECA DE MAO MICRO LONGA E CÂNULA",
+   "comprador": "ESP-HOSPITAL DAS CLINICAS DE SAO PAULO",
+   "organismo": "HOSPITAL DAS CLINICAS DA FACULDADE DE MEDICINA DA U S P",
+   "lugar": "São Paulo - SP",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-28",
+   "fechaApertura": "2026-12-29T08:00",
+   "fechaCierre": "2027-01-14T09:00",
+   "montoEstimado": 0,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/60448040000122/2026/808",
+   "renglonesTotal": 13,
+   "renglones": [
+    {
+     "numero": "Item 12",
+     "descripcion": "Agulha Uso Médico material: aço inoxidável, aplicação: transeptal, dimensões: cerca de 19 g x 55, tipo uso: descartável, estéril, embalagem individual",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cantidad": 270,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "SEI_0132557956_Edital.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/60448040000122/compras/2026/808/arquivos/1",
+     "fecha": "2026-12-28"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-28T11:30:37",
+   "historial": [
+    {
+     "fecha": "2026-12-29",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-29",
+   "actualizado": "2026-12-29"
+  },
+  {
+   "id": "br-pncp-16443632000160-1-000034-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:16443632000160-1-000034/2026",
+    "proc:16443632000160:PA 394/2026"
+   ],
+   "titulo": "[LICITANET] - REGISTRO DE PREÇOS PARA EVENTUAL AQUISIÇÃO DE FORMA PARCELADA DE MATERIAL ODONTOLÓGICO, PARA ATENDER A DEMANDA DOS SERVIÇOS DE SAÚDE BUCAL DA SECRETARIA MUNICIPAL DE SAÚDE DE SÃO JOSÉ DO JACUÍPE/BA",
+   "comprador": "MUNICÍPIO DE SÃO JOSÉ DO JACUÍPE/BA",
+   "organismo": "MUNICIPIO DE SAO JOSE DO JACUIPE",
+   "lugar": "São José do Jacuípe - BA",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-28",
+   "fechaApertura": "2026-12-28T11:47",
+   "fechaCierre": "2027-01-11T10:00",
+   "montoEstimado": 604485.65,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/16443632000160/2026/34",
+   "renglonesTotal": 166,
+   "renglones": [
+    {
+     "numero": "Item 8346615",
+     "descripcion": "SOLUÇÃO HEMOSTÁTICO TÓPICO A BASE DE CLORETO DE ALUMÍNIO EM EMBALAGEM COM 10ML",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 25,
+     "unidad": "FR",
+     "valorUnitarioEstimado": 31.26,
+     "valorTotalEstimado": 781.5,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 8346620",
+     "descripcion": "CABO P/BISTURI",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 50,
+     "unidad": "UND",
+     "valorUnitarioEstimado": 14.13,
+     "valorTotalEstimado": 706.5,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 8346641",
+     "descripcion": "FIO DE SUTURA AGULHADO DE NYLON 5-0 COM AGULHA DE 20MM, EMBALAGEM COM 24 PACOTES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 100,
+     "unidad": "CX",
+     "valorUnitarioEstimado": 68.78,
+     "valorTotalEstimado": 6878,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 8346642",
+     "descripcion": "FIO DE SUTURA AGULHADO DE SEDA 5-0 COM AGULHA DE 20MM, EMBALAGEM COM 24 PACOTES",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 50,
+     "unidad": "CX",
+     "valorUnitarioEstimado": 96.79,
+     "valorTotalEstimado": 4839.5,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 8346659",
+     "descripcion": "LÂMINA DE BISTURI Nº15 CAIXA COM 100 UND",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 50,
+     "unidad": "CX",
+     "valorUnitarioEstimado": 59.36,
+     "valorTotalEstimado": 2968,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 8346695",
+     "descripcion": "PELÍCULA PARA RADIOGRAFIA OCLUSAL",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cantidad": 30,
+     "unidad": "UND",
+     "valorUnitarioEstimado": 911.81,
+     "valorTotalEstimado": 27354.3,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "212207_editais_1798466251.zip",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/16443632000160/compras/2026/34/arquivos/1",
+     "fecha": "2026-12-28"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-28T11:47:36",
+   "historial": [
+    {
+     "fecha": "2026-12-29",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-29",
+   "actualizado": "2026-12-29"
+  },
+  {
+   "id": "br-pncp-29138344000143-1-000364-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:29138344000143-1-000364/2026",
+    "proc:29138344000143:25124"
+   ],
+   "titulo": "COMPRA DE BIOMBO RADIOLOGICO",
+   "comprador": "FUNDO MUNICIPAL DE SAUDE",
+   "organismo": "MUNICIPIO DE PETROPOLIS",
+   "lugar": "Petrópolis - RJ",
+   "modalidad": "Dispensa",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-28",
+   "fechaApertura": null,
+   "fechaCierre": null,
+   "montoEstimado": 23100,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/29138344000143/2026/364",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Item 10946",
+     "descripcion": "BIOMBO RADIOLOGICO PARA SALA DE RAIO X",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cantidad": 1,
+     "unidad": "UN",
+     "valorUnitarioEstimado": 23100,
+     "valorTotalEstimado": 23100,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso-TR-Capa%20Proc%2025124-26.pdf",
+     "tipo": "Ato que autoriza a Contratação Direta",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/29138344000143/compras/2026/364/arquivos/1",
+     "fecha": "2026-12-28"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-28T11:20:40",
+   "historial": [
+    {
+     "fecha": "2026-12-29",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-29",
+   "actualizado": "2026-12-29"
+  },
+  {
+   "id": "br-pncp-25141524000123-1-000027-2027",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:25141524000123-1-000027/2027",
+    "proc:25141524000123:26.29.000032595-3"
+   ],
+   "titulo": "Contratação de empresa especializada, em caráter emergencial e temporário para fornecimento dos insumos necessários à utilização de Sistema Híbrido de Alça Fechada – AID, com disponibilização da respectiva bomba de insulina em regime de comodato, associada ao fornecimento contínuo de insumos compatíveis e à execução de jornada estruturada de educação, implementação e suporte técnico, destinados aos pacientes acompanhados pelo Ambulatório de Terapia com Bomba de Insulina da SMS.",
+   "comprador": "SECRETARIA MUNICIPAL DE SAÚDE DE GOIANIA",
+   "organismo": "SECRETARIA MUNICIPAL DE SAUDE",
+   "lugar": "Goiânia - GO",
+   "modalidad": "Dispensa",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-28",
+   "fechaApertura": "2026-12-29T11:30",
+   "fechaCierre": "2027-01-05T08:30",
+   "montoEstimado": 13559552.5,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/25141524000123/2027/27",
+   "renglonesTotal": 5,
+   "renglones": [
+    {
+     "numero": "Item 1",
+     "descripcion": "Acessório Bomba Insulina característica adicional: c/ dispositivo de segurança, tipo acessório: aplicador p/ cânula Aplicador/dispositivo necessário à instalação do conjunto de infusão, quando aplicável à solução",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 250,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 138.33,
+     "valorTotalEstimado": 34582.5,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 2",
+     "descripcion": "Acessório Bomba Insulina tipo acessório: reservatório, material: polímero, capacidade: cerca de 3, compatibilidade específica: c/ bomba e reservatório integrados Reservatório compatível com o sistema de infusão",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 3000,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 250.83,
+     "valorTotalEstimado": 752490,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 3",
+     "descripcion": "Acessório Bomba Insulina tipo acessório: cânula infusão cerca 9 mm, material: polímero, componente: c/ agulha introdutora Conjunto de infusão/cateter compatível com o sistema",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 3000,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 1496.66,
+     "valorTotalEstimado": 4489980,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 4",
+     "descripcion": "Acessório Bomba Insulina tipo acessório: transmissor, característica adicional: monitorização contínua de glicose, compatibilidade específica: c/ bomba e reservatório integrados Transmissor ou dispositivo equivalente necessário à comunicação do sistema, quando aplicável",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 250,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 3850,
+     "valorTotalEstimado": 962500,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 5",
+     "descripcion": "Acessório Bomba Insulina tipo acessório: sensor, característica adicional: monitorização contínua de glicose, compatibilidade específica: c/ bomba e reservatório integrados Sensor para monitorização contínua de glicose compatível com o Sistema Híbrido de Alça Fechada – AID",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 3000,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 2440,
+     "valorTotalEstimado": 7320000,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "SEI_12514913_Aviso_49.pdf",
+     "tipo": "Aviso de Contratação Direta",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/25141524000123/compras/2027/27/arquivos/1",
+     "fecha": "2026-12-28"
+    },
+    {
+     "titulo": "SEI_12363963_Autorizacao_53.pdf",
+     "tipo": "Ato que autoriza a Contratação Direta",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/25141524000123/compras/2027/27/arquivos/2",
+     "fecha": "2026-12-28"
+    },
+    {
+     "titulo": "SEI_11484728_Documento_de_Formalizacao_de_Demanda___DFD_102.pdf",
+     "tipo": "Documento de Formalização da Demanda - DFD",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/25141524000123/compras/2027/27/arquivos/3",
+     "fecha": "2026-12-28"
+    },
+    {
+     "titulo": "SEI_11485668_Estudo_Tecnico_Preliminar___ETP.pdf",
+     "tipo": "Estudo Técnico Preliminar",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/25141524000123/compras/2027/27/arquivos/4",
+     "fecha": "2026-12-28"
+    },
+    {
+     "titulo": "SEI_11360300_Analise_de_Riscos (1).pdf",
+     "tipo": "Mapa de Riscos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/25141524000123/compras/2027/27/arquivos/5",
+     "fecha": "2026-12-28"
+    },
+    {
+     "titulo": "SEI_11485134_Termo_de_Referencia.pdf",
+     "tipo": "Termo de Referência",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/25141524000123/compras/2027/27/arquivos/6",
+     "fecha": "2026-12-28"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-28T11:51:59",
+   "historial": [
+    {
+     "fecha": "2026-12-29",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-29",
+   "actualizado": "2026-12-29"
+  },
+  {
+   "id": "br-pncp-00733062000102-1-000588-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:00733062000102-1-000588/2026",
+    "proc:00733062000102:0036.054508/2026-68"
+   ],
+   "titulo": "Contratação de Empresa especializada na realização de exames de imagem, em prol de pacientes específicos de demanda judicial, por Dispensa de Licitação, com fulcro no artigo 75, inciso VIII, da Lei nº 14.133, de 01 de abril de 2021.",
+   "comprador": "FUNDO ESTADUAL DE SAÚDE DE RONDONIA",
+   "organismo": "FUNDO ESTADUAL DE SAUDE",
+   "lugar": "Porto Velho - RO",
+   "modalidad": "Dispensa",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-28",
+   "fechaApertura": "2026-12-24T08:00",
+   "fechaCierre": "2026-12-30T08:00",
+   "montoEstimado": 54000,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/00733062000102/2026/588",
+   "renglonesTotal": 3,
+   "renglones": [
+    {
+     "numero": "Item 1",
+     "descripcion": "Tomografia Computadorizada Por Emissao De Positrons E Tomografia Computadorizada Pet/Tc abertura do gantry: mínimo 70, campo de visão transaxial e axial do pet: fov pet mínimo de 69 e 15, campo visão tomógrafo: fov mínimo 70, cristal detector a base de: lyso; lso; bgls; bgo; dbgo; gso, espessura do detector: a partir de 40, estação de trabalho: estação de trabalho compatível, nº de cortes e canais",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cantidad": 1,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 18000,
+     "valorTotalEstimado": 18000,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 2",
+     "descripcion": "ANGIOTOMOGRAFIA ANGIOTOMOGRAFIA  CORONARIANA ANGIOTOMOGRAFIA CORONARIANA",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cantidad": 1,
+     "unidad": "UNIDADE",
+     "valorUnitarioEstimado": 18000,
+     "valorTotalEstimado": 18000,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 3",
+     "descripcion": "Tomografia Computadorizada Por Emissao De Positrons E Tomografia Computadorizada Pet/Tc abertura do gantry: mínimo 70, campo de visão transaxial e axial do pet: fov pet mínimo de 69 e 15, campo visão tomógrafo: fov mínimo 70, cristal detector a base de: lyso; lso; bgls; bgo; dbgo; gso, espessura do detector: a partir de 40, estação de trabalho: estação de trabalho compatível, nº de cortes e canais",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cantidad": 1,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 18000,
+     "valorTotalEstimado": 18000,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "AVISO-ARTEFATO-TERMO DE REFERENCIA-SAMS-PESQUISA DE PRECOS.pdf",
+     "tipo": "Termo de Referência",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00733062000102/compras/2026/588/arquivos/1",
+     "fecha": "2026-12-28"
+    },
+    {
+     "titulo": "ARTEFATO.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00733062000102/compras/2026/588/arquivos/2",
+     "fecha": "2026-12-28"
+    },
+    {
+     "titulo": "473/2026.pdf",
+     "tipo": "Aviso de Contratação Direta",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00733062000102/compras/2026/588/arquivos/3",
+     "fecha": "2026-12-28"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-28T12:05:14",
+   "historial": [
+    {
+     "fecha": "2026-12-29",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-29",
+   "actualizado": "2026-12-29"
+  },
+  {
+   "id": "br-pncp-44544906000142-1-000536-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:44544906000142-1-000536/2026",
+    "proc:44544906000142:525"
+   ],
+   "titulo": "Contratação de Empresa Especializada para Realização de Exames Laboratoriais para Atendimento da Rede Municipal de Saúde de Borá/SP",
+   "comprador": "PREFEITURA MUNICIPAL DE BORÁ",
+   "organismo": "MUNICIPIO DE BORA",
+   "lugar": "Borá - SP",
+   "modalidad": "Dispensa",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-28",
+   "fechaApertura": null,
+   "fechaCierre": null,
+   "montoEstimado": 64945,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/44544906000142/2026/536",
+   "renglonesTotal": 171,
+   "renglones": [
+    {
+     "numero": "Item 47",
+     "descripcion": "020201050-3 - Dosagem De Hemoglobina Glicosilada",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 270,
+     "unidad": "UNIDADE",
+     "valorUnitarioEstimado": 15,
+     "valorTotalEstimado": 4050,
+     "estado": "Homologado",
+     "adjudicado": {
+      "proveedor": "BIO QUIMICO LABOR CENTRO DE DIAGNOSTICOS LTDA",
+      "valorUnitario": 15,
+      "valorTotal": 4050,
+      "fecha": "2026-12-23"
+     }
+    },
+    {
+     "numero": "Item 137",
+     "descripcion": "020206026-8 - Dosagem De Insulina",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 1,
+     "unidad": "UNIDADE",
+     "valorUnitarioEstimado": 10,
+     "valorTotalEstimado": 10,
+     "estado": "Homologado",
+     "adjudicado": {
+      "proveedor": "BIO QUIMICO LABOR CENTRO DE DIAGNOSTICOS LTDA",
+      "valorUnitario": 10,
+      "valorTotal": 10,
+      "fecha": "2026-12-23"
+     }
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "LICITACAO_122350.pdf.pdf",
+     "tipo": "Aviso de Contratação Direta",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/44544906000142/compras/2026/536/arquivos/1",
+     "fecha": "2026-12-28"
+    }
+   ],
+   "ganadores": [
+    "BIO QUIMICO LABOR CENTRO DE DIAGNOSTICOS LTDA"
+   ],
+   "etapa": "adjudicacion",
+   "actualizacionFuente": "2026-12-28T12:19:19",
+   "historial": [
+    {
+     "fecha": "2026-12-29",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-29",
+   "actualizado": "2026-12-29"
+  },
+  {
+   "id": "br-pncp-16886871000194-1-000282-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:16886871000194-1-000282/2026",
+    "proc:16886871000194:0286/2026"
+   ],
+   "titulo": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM ENGENHARIA ELÉTRICA PARA\nREALIZAÇÃO DE LEVANTAMENTOS TÉCNICOS, MEDIÇÕES, MONITORAMENTO E\nESTUDOS DA INFRAESTRUTURA ELÉTRICA DA FUNDAÇÃO HOSPITALAR DR. AFONSO\nPAVIE – FHAP, INCLUINDO A ELABORAÇÃO DE PROJETOS TÉCNICOS E EXECUTIVOS\nDE ADEQUAÇÃO DA INSTALAÇÃO ELÉTRICA, COM FOCO NA IMPLANTAÇÃO E\nALIMENTAÇÃO DO TOMÓGRAFO DE 64 CANAIS, CONTEMPLANDO AS INTERFACES\nCOM A REDE DE DISTRIBUIÇÃO, QUADROS ELÉTRICOS, SISTEMA DE ATERRAMENTO\nE INFRAESTRUTURA DE GERAÇÃO DE E",
+   "comprador": "Unidade Única",
+   "organismo": "MUNICIPIO DE ITAMARANDIBA",
+   "lugar": "Itamarandiba - MG",
+   "modalidad": "Concorrência - Eletrônica",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-28",
+   "fechaApertura": "2026-12-28T10:00",
+   "fechaCierre": "2027-01-13T09:00",
+   "montoEstimado": 116400,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/16886871000194/2026/282",
+   "renglonesTotal": 10,
+   "renglones": [
+    {
+     "numero": "Item 3",
+     "descripcion": "Execução\tdo\tponto\nelétrico\tdestinado\t\tà instalação\tdo tomógrafo – mão de\nobra.",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cantidad": 1,
+     "unidad": "SERVIÇO",
+     "valorUnitarioEstimado": 38000,
+     "valorTotalEstimado": 38000,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 6",
+     "descripcion": "Projeto\telétrico\tpara instalação\t\t do tomógrafo, acompanhado\t\tda relação de materiais e\nequipamentos.",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cantidad": 1,
+     "unidad": "SERVIÇO",
+     "valorUnitarioEstimado": 14000,
+     "valorTotalEstimado": 14000,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 9",
+     "descripcion": "Execução do sistema de\taterramento dedicado ao tomógrafo\n– mão de obra.",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cantidad": 1,
+     "unidad": "SERVIÇO",
+     "valorUnitarioEstimado": 1800,
+     "valorTotalEstimado": 1800,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "CONCORRENCIA_0019_SERVICOS_ELETRICOS_FHAP.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/16886871000194/compras/2026/282/arquivos/1",
+     "fecha": "2026-12-28"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-28T10:06:27",
+   "historial": [
+    {
+     "fecha": "2026-12-29",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-29",
+   "actualizado": "2026-12-29"
+  },
+  {
+   "id": "br-pncp-00394502000144-1-018630-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:00394502000144-1-018630/2026",
+    "proc:00394502000144:630630552054202501"
+   ],
+   "titulo": "PRESTAÇÃO DE SERVIÇOS DE ASSISTÊNCIA MÉDICO-HOSPITALAR",
+   "comprador": "HOSPITAL NAVAL DE LADARIO",
+   "organismo": "COMANDO DA MARINHA",
+   "lugar": "Ladário - MS",
+   "modalidad": "Inexigibilidade",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-28",
+   "fechaApertura": null,
+   "fechaCierre": null,
+   "montoEstimado": 600000,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/00394502000144/2026/18630",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Item 1",
+     "descripcion": "Radiologia geral Radiologia geral",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cantidad": 1,
+     "unidad": "UNIDADE",
+     "valorUnitarioEstimado": 600000,
+     "valorTotalEstimado": 600000,
+     "estado": "Homologado",
+     "adjudicado": {
+      "proveedor": "CERDIL - CENTRO DE RADIOLOGIA E DIAGNOSTICO POR IMAGEM LTDA",
+      "valorUnitario": 600000,
+      "valorTotal": 600000,
+      "fecha": "2026-12-28"
+     }
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "document-9.pdf",
+     "tipo": "Ato que autoriza a Contratação Direta",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394502000144/compras/2026/18630/arquivos/1",
+     "fecha": "2026-12-28"
+    },
+    {
+     "titulo": "document-8.pdf",
+     "tipo": "Minuta do Contrato",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394502000144/compras/2026/18630/arquivos/2",
+     "fecha": "2026-12-28"
+    }
+   ],
+   "ganadores": [
+    "CERDIL - CENTRO DE RADIOLOGIA E DIAGNOSTICO POR IMAGEM LTDA"
+   ],
+   "etapa": "adjudicacion",
+   "actualizacionFuente": "2026-12-28T11:01:59",
+   "historial": [
+    {
+     "fecha": "2026-12-29",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-29",
+   "actualizado": "2026-12-29"
+  },
   {
    "id": "br-pncp-35050756000120-1-000131-2026",
    "pais": "br",
@@ -15843,75 +17045,6 @@
    "ganadores": [],
    "etapa": "nueva",
    "actualizacionFuente": "2026-12-23T16:22:08",
-   "historial": [
-    {
-     "fecha": "2026-12-24",
-     "etapa": "nueva",
-     "detalle": "Detectado"
-    }
-   ],
-   "detectado": "2026-12-24",
-   "actualizado": "2026-12-24"
-  },
-  {
-   "id": "br-pncp-88084942000146-1-000675-2026",
-   "pais": "br",
-   "fuentes": [
-    "PNCP"
-   ],
-   "claves": [
-    "pncp:88084942000146-1-000675/2026",
-    "proc:88084942000146:532"
-   ],
-   "titulo": "Aquisicao de materiais e insumos hospitalares e odontologicos  por meio de Dispensa de Licitacao na forma eletronica  destinados ao abastecimento  a manutencao e ao adequado funcionamento das unidades de saude  consultorios odontologicos  Estrategias de Saude da Familia   ESFs  Unidades Basicas de Saude   UBSs e demais pontos de atendimento vinculados a rede municipal de saude  com julgamento pelo criterio de menor preco por item",
-   "comprador": "PREFEITURA MUNICIPAL",
-   "organismo": "MUNICIPIO DE PINHEIRO MACHADO",
-   "lugar": "Pinheiro Machado - RS",
-   "modalidad": "Dispensa",
-   "situacion": "Divulgada no PNCP",
-   "fechaPublicacion": "2026-12-23",
-   "fechaApertura": "2026-12-15T15:00",
-   "fechaCierre": "2026-12-18T07:59",
-   "montoEstimado": 28610.23,
-   "moneda": "BRL",
-   "url": "https://pncp.gov.br/app/editais/88084942000146/2026/675",
-   "renglonesTotal": 14,
-   "renglones": [
-    {
-     "numero": "Item 12",
-     "descripcion": "Lanceta automatica de seguranca 26G  esteril  descartavel e de uso unico  com agulha retratil  que realiza a retracao automatica da agulha apos a puncao  impedindo sua exposicao e reutilizacao e reduzindo o risco de acidentes com perfurocortantes. Indicada para puncao digital ou no pe para obtencao de amostras de sangue capilar. Embalagem contendo 100 unidades.",
-     "especialidad": "diabetes",
-     "rubro": "diabetes",
-     "cantidad": 80,
-     "unidad": "Caixa",
-     "valorUnitarioEstimado": 50.82,
-     "valorTotalEstimado": 4065.6,
-     "estado": "Em andamento"
-    }
-   ],
-   "anexos": [
-    {
-     "titulo": "Aviso Dispensa Eletronica 532",
-     "tipo": "Aviso de Contratação Direta",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/88084942000146/compras/2026/675/arquivos/1",
-     "fecha": "2026-12-23"
-    },
-    {
-     "titulo": "ETP 660  Materiais hospitalares",
-     "tipo": "Estudo Técnico Preliminar",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/88084942000146/compras/2026/675/arquivos/2",
-     "fecha": "2026-12-23"
-    },
-    {
-     "titulo": "Edital  Anexo I  TR",
-     "tipo": "Termo de Referência",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/88084942000146/compras/2026/675/arquivos/3",
-     "fecha": "2026-12-23"
-    }
-   ],
-   "ganadores": [],
-   "etapa": "nueva",
-   "actualizacionFuente": "2026-12-23T16:20:33",
    "historial": [
     {
      "fecha": "2026-12-24",
