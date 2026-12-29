@@ -37,7 +37,7 @@ if (!solo || solo.includes('placsp')) {
 }
 if (!solo || solo.includes('pncp')) {
   await paso('PNCP captura', () => pncp.capturar(store, { dias, log }));
-  if (!args.includes('--sin-seguimiento')) await paso('PNCP seguimiento', () => pncp.seguir(store, { log }));
+  if (!args.includes('--sin-seguimiento')) await paso('PNCP seguimiento', () => pncp.seguir(store, { log, hasta: inicio + 90 * 60000 }));
 }
 
 const previa = args.includes('--sumar') ? store.estado.ultimaCorrida : null;

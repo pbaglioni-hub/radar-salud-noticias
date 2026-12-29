@@ -139,11 +139,18 @@ export async function capturar(store, { dias = 2, log = console.log, maxPorModal
 }
 
 // Proceso 3: seguimiento de lo que ya tenemos (resultados, atas, cambios) hasta 180 días.
-export async function seguir(store, { log = console.log } = {}) {
+export async function seguir(store, { log = console.log, hasta = Infinity } = {}) {
   const limite = new Date(Date.now() - 180 * 86400000).toISOString().slice(0, 10);
-  const abiertos = store.abiertos('br', 'PNCP').filter((p) => (p.fechaPublicacion || p.detectado) >= limite);
+  const abiertos = store.abiertos('br', 'PNCP').filter((p) => (p.fechaPublicacion || p.detectado) >= limite)
+    // Primero los que hace más que no se revisan, así un corte por tiempo no deja siempre afuera a los mismos.
+    .sort((a, b) => (a.seguido || '').localeCompare(b.seguido || ''));
   let cambios = 0, seguidas = 0, revisados = 0;
   for (const p of abiertos) {
+    // Con el portal lento se corta a tiempo para guardar lo hecho; el resto queda para la próxima corrida.
+    if (Date.now() > hasta) {
+      log(`PNCP seguimiento: corte por tiempo, quedan ${abiertos.length - revisados} para la próxima corrida`);
+      break;
+    }
     const ctrl = p.claves.find((k) => k.startsWith('pncp:'))?.slice(5);
     const m = ctrl?.match(/^(\d{14})-\d+-(\d+)\/(\d{4})$/);
     if (!m) continue;
@@ -153,10 +160,11 @@ export async function seguir(store, { log = console.log } = {}) {
     if (seguidas >= 5) throw new Error(`PNCP dejó de responder en el seguimiento (${revisados} de ${abiertos.length} revisados)`);
     revisados++;
     if (!c) continue;
+    p.seguido = new Date().toISOString();
     const proc = await procesarCompra(c, store, log, { forzar: true }).catch(() => null);
     if (!proc) continue;
     if (p.actualizacionFuente && proc.actualizacionFuente !== p.actualizacionFuente && proc.etapa === p.etapa) proc.detalleCambio = 'Modificación publicada en PNCP';
     if (store.guardar(proc)) cambios++;
   }
-  log(`PNCP seguimiento: ${abiertos.length} procesos revisados, ${cambios} con cambios`);
+  log(`PNCP seguimiento: ${revisados} de ${abiertos.length} procesos revisados, ${cambios} con cambios`);
 }
