@@ -1,6 +1,166 @@
 {
  "corridas": [
   {
+   "fecha": "2026-12-29T16:00:23.080Z",
+   "cambios": [
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-119955275-inssjp-gad-inssjp-1716-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-122603135-inssjp-gad-inssjp-1718-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-119969562-inssjp-gad-inssjp-1719-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-120955923-inssjp-gad-inssjp-1720-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-123200761-inssjp-ugliii-inssjp-1997-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "actualizado",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-123678597-inssjp-uglvi-inssjp-3890-26",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "tipo": "actualizado",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-123678597-inssjp-uglvi-inssjp-3890-26",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "tipo": "actualizado",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-122294740-inssjp-uglxxxiv-inssjp-385-26",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-116685754-inssjp-uglxv-inssjp-1510-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2025-124107830-1856-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-124189252-inssjp-uglvi-inssjp-3905-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-121001660-1525-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-124223360-inssjp-uglvi-inssjp-3930-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-109079714-inssjp-uglxvi-inssjp-2037-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2025-20607966-1854-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-123265436-inssjp-uglxi-inssjp-2050-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-12823972-inssjp-ugli-inssjp-1352-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2025-135107436-1857-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-122599614-inssjp-ugli-inssjp-1359-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-114718091-inssjp-ugli-inssjp-1360-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-115249732-inssjp-ugli-inssjp-1361-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-108785262-inssjp-ugli-inssjp-1362-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "actualizado",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-123678597-inssjp-uglvi-inssjp-3890-26",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "tipo": "actualizado",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-123678597-inssjp-uglvi-inssjp-3890-26",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "mx",
+     "id": "mx-comprasmx-la-50-gyr-050gyr008-n-32-2027",
+     "etapa": "nueva"
+    }
+   ]
+  },
+  {
    "fecha": "2026-12-29T05:26:49.739Z",
    "cambios": [
     {
@@ -656,17 +816,6 @@
      "id": "it-ted-811c1975-1c74-41b8-8989-67f8da534b43",
      "etapa": "adjudicacion",
      "detalle": "Datos actualizados"
-    }
-   ]
-  },
-  {
-   "fecha": "2026-12-27T04:44:27.737Z",
-   "cambios": [
-    {
-     "tipo": "nuevo",
-     "pais": "br",
-     "id": "br-pncp-45781184000102-1-000668-2026",
-     "etapa": "nueva"
     }
    ]
   }
