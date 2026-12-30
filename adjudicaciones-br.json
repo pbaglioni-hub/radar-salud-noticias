@@ -1,6 +1,435 @@
 {
- "actualizado": "2026-12-29",
+ "actualizado": "2026-12-30",
  "adjudicaciones": [
+  {
+   "id": "br-pncp-08778268000160-1-001268-2025-imagenes-aps-solucoes-e-equipamentos-de-protecao-",
+   "fecha": "2026-12-29",
+   "ambito": "João Pessoa - PB",
+   "organismo": "HOSPITAL DE TRAUMA DE CAMPINA GRANDE",
+   "procedimiento": "Dispensa (PNCP 08778268000160-1-001268/2025)",
+   "objeto": "AQUISIÇÃO DE BIOMBO PLUMBÍFERO MÓVEL EM CARATER EMERGÊNCIAL",
+   "rubro": "imagenes",
+   "proveedor": "APS SOLUCOES E EQUIPAMENTOS DE PROTECAO INDIVIDUAL LTDA",
+   "monto": 60000,
+   "moneda": "BRL",
+   "detalle": "Item 1: 5 x R$ 12.000,00 = R$ 60.000,00 (BIOMBO RADIOLÓGICO em inox, com 0,5 mm de Pb e medindo (180 × 180)cm, com visor…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "BIOMBO RADIOLÓGICO em inox, com 0,5 mm de Pb e medindo (180 × 180)cm, com visor pumblífero medindo (30 x 40) cm com 2 m…",
+     "precio": 12000,
+     "cantidad": 5,
+     "trad": {
+      "en": {
+       "item": "BIOMBO RADIOLÓGICO em inox, com 0,5 mm de Pb e medindo (180 × 180)cm, com visor pumblífero medindo (30 x 40) cm com 2 m…"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/08778268000160/2025/1268"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "AQUISIÇÃO DE BIOMBO PLUMBÍFERO MÓVEL EM CARATER EMERGÊNCIAL",
+     "detalle": "Item 1: 5 x R$ 12.000,00 = R$ 60.000,00 (BIOMBO RADIOLÓGICO em inox, com 0,5 mm de Pb e medindo (180 × 180)cm, com visor…)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-11366503000100-1-000056-2026-g-da-silva-moura-inova-comercial",
+   "fecha": "2026-12-29",
+   "ambito": "Palminópolis - GO",
+   "organismo": "FUNDO MUNICIPAL DE SAUDE - FMS",
+   "procedimiento": "Dispensa (PNCP 11366503000100-1-000056/2026)",
+   "objeto": "Aquisição de toners, cartuchos, tintas e demais suprimentos para impressoras, visando atender às necessidades da Secretaria Municipal de Saúde de Palminópolis-GO, pelo período de 90 (noventa) dias, e…",
+   "rubro": "cardiovascular",
+   "proveedor": "G DA SILVA MOURA INOVA COMERCIAL",
+   "monto": 2161.5,
+   "moneda": "BRL",
+   "detalle": "Item 7: 15 x R$ 144,10 = R$ 2.161,50 (KIT CILINDRO BROTHER DR1060 10K EVOLUT)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "KIT CILINDRO BROTHER DR1060 10K EVOLUT",
+     "precio": 144.1,
+     "cantidad": 15,
+     "trad": {
+      "en": {
+       "item": "KIT CILINDRO BROTHER DR1060 10K EVOLUT"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/11366503000100/2026/56"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Aquisição de toners, cartuchos, tintas e demais suprimentos para impressoras, visando atender às necessidades da Secretaria Municipal de Saúde de Palminópolis-GO, pelo período de 90 (noventa) dias, e…",
+     "detalle": "Item 7: 15 x R$ 144,10 = R$ 2.161,50 (KIT CILINDRO BROTHER DR1060 10K EVOLUT)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-00697295006057-1-000073-2026-cirugia-d-l-comercio-e-servicos-ltda",
+   "fecha": "2026-12-29",
+   "ambito": "Manaus - AM",
+   "organismo": "CENTRO PSIQUIÃTRICO EDUARDO RIBEIRO",
+   "procedimiento": "Dispensa (PNCP 00697295006057-1-000073/2026)",
+   "objeto": "Aquisição de material de exped. - CESMAM",
+   "rubro": "cirugia",
+   "proveedor": "D L COMERCIO E SERVICOS LTDA",
+   "monto": 5610,
+   "moneda": "BRL",
+   "detalle": "Item 21: 300 x R$ 18,70 = R$ 5.610,00 ((ID-143728) GRAMPO GRAMPEADOR, Material: metal; Tratamento Superficial: galvani…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "(ID-143728) GRAMPO GRAMPEADOR, Material: metal; Tratamento Superficial: galvanizado; Tamanho: 23/15; Unidade de Forneci…",
+     "precio": 18.7,
+     "cantidad": 300,
+     "trad": {
+      "en": {
+       "item": "(ID-143728) GRAMPO GRAMPEADOR, Material: metal; Tratamento Superficial: galvanizado; Tamanho: 23/15; Unidade de Forneci…"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/00697295006057/2026/73"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Aquisição de material de exped. - CESMAM",
+     "detalle": "Item 21: 300 x R$ 18,70 = R$ 5.610,00 ((ID-143728) GRAMPO GRAMPEADOR, Material: metal; Tratamento Superficial: galvani…)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-03277610000125-1-000685-2026-cirugia-vertical-df-solucoes-para-saude-ltda",
+   "fecha": "2026-12-29",
+   "ambito": "Brasília - DF",
+   "organismo": "HOSPITAL DAS FORCAS ARMADAS",
+   "procedimiento": "Dispensa (PNCP 03277610000125-1-000685/2026)",
+   "objeto": "Aquisição  de Órteses, Próteses e Materiais Especiais - OPME, para atender da demanda de cirurgias Colorretais pela Seção de Coloproctologia do Hospital das Forças Armadas - HFA",
+   "rubro": "cirugia",
+   "proveedor": "VERTICAL DF SOLUCOES PARA SAUDE LTDA",
+   "monto": 39203.25,
+   "moneda": "BRL",
+   "detalle": "Item 1: 5 x R$ 1.068,66 = R$ 5.343,30 (Grampeador Cirúrgico Circular Intraluminal formato corpo: curvo, material gramp…); Item 2: 5 x R$ 1.068,66 = R$ 5.343,30 (Grampeador Cirúrgico Circular Intraluminal formato corpo: curvo, material gramp…); Item 3: 5 x R$ 1.520,17 = R$ 7.600,85 (Grampeador Cirúrgico formato: curvo, tipo: cortante, comprimento: cerca de 40,…); Item 4: 5 x R$ 1.751,51 = R$ 8.757,55 (Grampeador Cirúrgico Linear Endoscópico formato: articulado, cortante, tamanho*…); Item 5: 15 x R$ 810,55 = R$ 12.158,25 (Grampo - Carga Para Grampeador Cirúrgico compatibilidade: linear endoscópico, m…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Grampeador Cirúrgico Circular Intraluminal formato corpo: curvo, material grampo: titânio, diâmetro grampo: cerca de 28…",
+     "precio": 1068.66,
+     "cantidad": 5,
+     "trad": {
+      "en": {
+       "item": "Grampeador Cirúrgico Circular Intraluminal formato corpo: curvo, material grampo: titânio, diâmetro grampo: cerca de 28…"
+      }
+     }
+    },
+    {
+     "item": "Grampeador Cirúrgico Circular Intraluminal formato corpo: curvo, material grampo: titânio, diâmetro grampo: cerca de 32…",
+     "precio": 1068.66,
+     "cantidad": 5,
+     "trad": {
+      "en": {
+       "item": "Grampeador Cirúrgico Circular Intraluminal formato corpo: curvo, material grampo: titânio, diâmetro grampo: cerca de 32…"
+      }
+     }
+    },
+    {
+     "item": "Grampeador Cirúrgico formato: curvo, tipo: cortante, comprimento: cerca de 40, modelo: recarregável, carregado c/ gramp…",
+     "precio": 1520.17,
+     "cantidad": 5,
+     "trad": {
+      "en": {
+       "item": "Grampeador Cirúrgico formato: curvo, tipo: cortante, comprimento: cerca de 40, modelo: recarregável, carregado c/ gramp…"
+      }
+     }
+    },
+    {
+     "item": "Grampeador Cirúrgico Linear Endoscópico formato: articulado, cortante, tamanho*: cerca de 60, modelo 01: haste longa, c…",
+     "precio": 1751.51,
+     "cantidad": 5,
+     "trad": {
+      "en": {
+       "item": "Grampeador Cirúrgico Linear Endoscópico formato: articulado, cortante, tamanho*: cerca de 60, modelo 01: haste longa, c…"
+      }
+     }
+    },
+    {
+     "item": "Grampo - Carga Para Grampeador Cirúrgico compatibilidade: linear endoscópico, material grampo: titânio, aplicação*: p/…",
+     "precio": 810.55,
+     "cantidad": 15,
+     "trad": {
+      "en": {
+       "item": "Grampo - Carga Para Grampeador Cirúrgico compatibilidade: linear endoscópico, material grampo: titânio, aplicação*: p/…"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/03277610000125/2026/685"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Aquisição  de Órteses, Próteses e Materiais Especiais - OPME, para atender da demanda de cirurgias Colorretais pela Seção de Coloproctologia do Hospital das Forças Armadas - HFA",
+     "detalle": "Item 1: 5 x R$ 1.068,66 = R$ 5.343,30 (Grampeador Cirúrgico Circular Intraluminal formato corpo: curvo, material gramp…); Item 2: 5 x R$ 1.068,66 = R$ 5.343,30 (Grampeador Cirúrgico Circular Intraluminal formato corpo: curvo, material gramp…); Item 3: 5 x R$ 1.520,17 = R$ 7.600,85 (Grampeador Cirúrgico formato: curvo, tipo: cortante, comprimento: cerca de 40,…); Item 4: 5 x R$ 1.751,51 = R$ 8.757,55 (Grampeador Cirúrgico Linear Endoscópico formato: articulado, cortante, tamanho*…); Item 5: 15 x R$ 810,55 = R$ 12.158,25 (Grampo - Carga Para Grampeador Cirúrgico compatibilidade: linear endoscópico, m…)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-00394452000103-1-026681-2026-cirugia-strattner-b-v-vortx-distribuidora-de-tit",
+   "fecha": "2026-12-29",
+   "ambito": "São Paulo - SP",
+   "organismo": "HOSPITAL MILITAR DE ÁREA DE SÃO PAULO",
+   "procedimiento": "Inexigibilidade (PNCP 00394452000103-1-026681/2026)",
+   "objeto": "Aquisição internacional, por inexigibilidade de licitação, de instrumentais, acessórios e materiais de consumo de arquitetura fechada para o Sistema Cirúrgico Robótico Da Vinci Xi do Hospital Militar…",
+   "rubro": "cirugia",
+   "proveedor": "STRATTNER B.V. - VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+   "monto": 2036711.37,
+   "moneda": "BRL",
+   "detalle": "Item 1: 1 x R$ 9.005,88 = R$ 9.005,88 (Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidáve…); Item 2: 21 x R$ 19.266,01 = R$ 404.586,21 (Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidáve…); Item 3: 19 x R$ 21.150,87 = R$ 401.866,53 (Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidáve…); Item 4: 23 x R$ 24.172,47 = R$ 555.966,81 (Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidáve…); Item 5: 6 x R$ 21.717,42 = R$ 130.304,52 (Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidáve…); Item 6: 1 x R$ 16.618,58 = R$ 16.618,58 (Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidáve…); Item 7: 10 x R$ 2.719,40 = R$ 27.194,00 (Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidáve…); Item 8: 40 x R$ 7.856,04 = R$ 314.241,60 (Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidáve…); Item 9: 20 x R$ 1.510,80 = R$ 30.216,00 (Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidáve…); Item 10: 80 x R$ 1.438,84 = R$ 115.107,20 (Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidáve…); Item 11: 15 x R$ 1.359,70 = R$ 20.395,50 (Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidáve…); Item 12: 1 x R$ 1.136,69 = R$ 1.136,69 (Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidáve…); Item 13: 1 x R$ 10.071,85 = R$ 10.071,85 (Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidáve…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidável, tipo ponta: curva, serrilhada c/ fene…",
+     "precio": 9005.88,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidável, tipo ponta: curva, serrilhada c/ fene…"
+      }
+     }
+    },
+    {
+     "item": "Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidável, tipo ponta: curva, serrilhada c/ fene…",
+     "precio": 19266.01,
+     "cantidad": 21,
+     "trad": {
+      "en": {
+       "item": "Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidável, tipo ponta: curva, serrilhada c/ fene…"
+      }
+     }
+    },
+    {
+     "item": "Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidável, tipo ponta: curva, serrilhada c/ fene…",
+     "precio": 21150.87,
+     "cantidad": 19,
+     "trad": {
+      "en": {
+       "item": "Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidável, tipo ponta: curva, serrilhada c/ fene…"
+      }
+     }
+    },
+    {
+     "item": "Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidável, tipo ponta: curva, serrilhada c/ fene…",
+     "precio": 24172.47,
+     "cantidad": 23,
+     "trad": {
+      "en": {
+       "item": "Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidável, tipo ponta: curva, serrilhada c/ fene…"
+      }
+     }
+    },
+    {
+     "item": "Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidável, tipo ponta: curva, serrilhada c/ fene…",
+     "precio": 21717.42,
+     "cantidad": 6,
+     "trad": {
+      "en": {
+       "item": "Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidável, tipo ponta: curva, serrilhada c/ fene…"
+      }
+     }
+    },
+    {
+     "item": "Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidável, tipo ponta: curva, serrilhada c/ fene…",
+     "precio": 16618.58,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidável, tipo ponta: curva, serrilhada c/ fene…"
+      }
+     }
+    },
+    {
+     "item": "Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidável, tipo ponta: curva, serrilhada c/ fene…",
+     "precio": 2719.4,
+     "cantidad": 10,
+     "trad": {
+      "en": {
+       "item": "Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidável, tipo ponta: curva, serrilhada c/ fene…"
+      }
+     }
+    },
+    {
+     "item": "Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidável, tipo ponta: curva, serrilhada c/ fene…",
+     "precio": 7856.04,
+     "cantidad": 40,
+     "trad": {
+      "en": {
+       "item": "Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidável, tipo ponta: curva, serrilhada c/ fene…"
+      }
+     }
+    },
+    {
+     "item": "Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidável, tipo ponta: curva, serrilhada c/ fene…",
+     "precio": 1510.8,
+     "cantidad": 20,
+     "trad": {
+      "en": {
+       "item": "Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidável, tipo ponta: curva, serrilhada c/ fene…"
+      }
+     }
+    },
+    {
+     "item": "Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidável, tipo ponta: curva, serrilhada c/ fene…",
+     "precio": 1438.84,
+     "cantidad": 80,
+     "trad": {
+      "en": {
+       "item": "Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidável, tipo ponta: curva, serrilhada c/ fene…"
+      }
+     }
+    },
+    {
+     "item": "Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidável, tipo ponta: curva, serrilhada c/ fene…",
+     "precio": 1359.7,
+     "cantidad": 15,
+     "trad": {
+      "en": {
+       "item": "Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidável, tipo ponta: curva, serrilhada c/ fene…"
+      }
+     }
+    },
+    {
+     "item": "Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidável, tipo ponta: curva, serrilhada c/ fene…",
+     "precio": 1136.69,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidável, tipo ponta: curva, serrilhada c/ fene…"
+      }
+     }
+    },
+    {
+     "item": "Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidável, tipo ponta: curva, serrilhada c/ fene…",
+     "precio": 10071.85,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidável, tipo ponta: curva, serrilhada c/ fene…"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/00394452000103/2026/26681"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Aquisição internacional, por inexigibilidade de licitação, de instrumentais, acessórios e materiais de consumo de arquitetura fechada para o Sistema Cirúrgico Robótico Da Vinci Xi do Hospital Militar…",
+     "detalle": "Item 1: 1 x R$ 9.005,88 = R$ 9.005,88 (Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidáve…); Item 2: 21 x R$ 19.266,01 = R$ 404.586,21 (Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidáve…); Item 3: 19 x R$ 21.150,87 = R$ 401.866,53 (Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidáve…); Item 4: 23 x R$ 24.172,47 = R$ 555.966,81 (Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidáve…); Item 5: 6 x R$ 21.717,42 = R$ 130.304,52 (Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidáve…); Item 6: 1 x R$ 16.618,58 = R$ 16.618,58 (Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidáve…); Item 7: 10 x R$ 2.719,40 = R$ 27.194,00 (Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidáve…); Item 8: 40 x R$ 7.856,04 = R$ 314.241,60 (Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidáve…); Item 9: 20 x R$ 1.510,80 = R$ 30.216,00 (Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidáve…); Item 10: 80 x R$ 1.438,84 = R$ 115.107,20 (Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidáve…); Item 11: 15 x R$ 1.359,70 = R$ 20.395,50 (Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidáve…); Item 12: 1 x R$ 1.136,69 = R$ 1.136,69 (Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidáve…); Item 13: 1 x R$ 10.071,85 = R$ 10.071,85 (Instrumentais P/ Cirurgia Robótica tipo: pinça bipolar, material: aço inoxidáve…)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-46854998000192-1-000813-2026-cirugia-drager-do-brasil-ltda",
+   "fecha": "2026-12-29",
+   "ambito": "São Paulo - SP",
+   "organismo": "PMSP - HOSPITAL DO SERVIDOR PÚBLICO MUNICIPAL",
+   "procedimiento": "Inexigibilidade (PNCP 46854998000192-1-000813/2026)",
+   "objeto": "Aquisição de 02 rodízios duplos de 125 mm e 02 rodízios eletroestáticos para manutenção corretiva da mesa cirúrgica DIAMOND, modelo 60BLK, patrimônio HSPM 52207, pertencente ao Centro Cirúrgico do Ho…",
+   "rubro": "cirugia",
+   "proveedor": "DRAGER DO BRASIL LTDA",
+   "monto": 9144.98,
+   "moneda": "BRL",
+   "detalle": "Item 1: 2 x R$ 3.137,89 = R$ 6.275,78 (Rodízio Giratório aplicação: maca hospitalar, material banda rodagem: polipropi…); Item 2: 2 x R$ 1.434,60 = R$ 2.869,20 (Rodízio Giratório aplicação: maca hospitalar, material banda rodagem: polipropi…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Rodízio Giratório aplicação: maca hospitalar, material banda rodagem: polipropileno, material estrutura: aço, capacidad…",
+     "precio": 3137.89,
+     "cantidad": 2,
+     "trad": {
+      "en": {
+       "item": "Rodízio Giratório aplicação: maca hospitalar, material banda rodagem: polipropileno, material estrutura: aço, capacidad…"
+      }
+     }
+    },
+    {
+     "item": "Rodízio Giratório aplicação: maca hospitalar, material banda rodagem: polipropileno, material estrutura: aço, capacidad…",
+     "precio": 1434.6,
+     "cantidad": 2,
+     "trad": {
+      "en": {
+       "item": "Rodízio Giratório aplicação: maca hospitalar, material banda rodagem: polipropileno, material estrutura: aço, capacidad…"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/46854998000192/2026/813"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Aquisição de 02 rodízios duplos de 125 mm e 02 rodízios eletroestáticos para manutenção corretiva da mesa cirúrgica DIAMOND, modelo 60BLK, patrimônio HSPM 52207, pertencente ao Centro Cirúrgico do Ho…",
+     "detalle": "Item 1: 2 x R$ 3.137,89 = R$ 6.275,78 (Rodízio Giratório aplicação: maca hospitalar, material banda rodagem: polipropi…); Item 2: 2 x R$ 1.434,60 = R$ 2.869,20 (Rodízio Giratório aplicação: maca hospitalar, material banda rodagem: polipropi…)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-17899717000110-1-000195-2026-cirugia-plamed-plantoes-medicos-ltda",
+   "fecha": "2026-12-29",
+   "ambito": "Arceburgo - MG",
+   "organismo": "PREFEITURA MUNICIPAL DE ARCEBURGO",
+   "procedimiento": "Inexigibilidade (PNCP 17899717000110-1-000195/2026)",
+   "objeto": "CONTRATAÇÃO DA EMPRESA PLAMED PLANTOES MEDICOS LTDA PARA PRESTAÇÃO DE SERVIÇOS MÉDICOS ESPECIALIZADOS, DIVIDIDOS POR ATUAÇÃO, VISANDO ATENDER À DEMANDA ASSISTENCIAL DO HOSPITAL DONA ADMA MAFFUD PERUC…",
+   "rubro": "cirugia",
+   "proveedor": "PLAMED PLANTOES MEDICOS LTDA",
+   "monto": 12000,
+   "moneda": "BRL",
+   "detalle": "Item 5: 30 x R$ 400,00 = R$ 12.000,00 (TROCAR PASTILHA SAPATA)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "TROCAR PASTILHA SAPATA",
+     "precio": 400,
+     "cantidad": 30,
+     "trad": {
+      "en": {
+       "item": "TROCAR PASTILHA SAPATA"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/17899717000110/2026/195"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "CONTRATAÇÃO DA EMPRESA PLAMED PLANTOES MEDICOS LTDA PARA PRESTAÇÃO DE SERVIÇOS MÉDICOS ESPECIALIZADOS, DIVIDIDOS POR ATUAÇÃO, VISANDO ATENDER À DEMANDA ASSISTENCIAL DO HOSPITAL DONA ADMA MAFFUD PERUC…",
+     "detalle": "Item 5: 30 x R$ 400,00 = R$ 12.000,00 (TROCAR PASTILHA SAPATA)"
+    }
+   }
+  },
   {
    "id": "br-pncp-00394502000144-1-018630-2026-imagenes-cerdil-centro-de-radiologia-e-diagnostic",
    "fecha": "2026-12-28",
@@ -909,6 +1338,210 @@
     "en": {
      "objeto": "Contratação de Empresa Especializada para Realização de Exames Laboratoriais para Atendimento da Rede Municipal de Saúde de Borá/SP",
      "detalle": "Item 47: 270 x R$ 15,00 = R$ 4.050,00 (020201050-3 - Dosagem De Hemoglobina Glicosilada); Item 137: 1 x R$ 10,00 = R$ 10,00 (020206026-8 - Dosagem De Insulina)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-94068418000184-1-000054-2026-imagenes-src-servico-de-radiologia-clinica-ltda",
+   "fecha": "2026-12-23",
+   "ambito": "Mariana Pimentel - RS",
+   "organismo": "Departamento de Licitações",
+   "procedimiento": "Inexigibilidade (PNCP 94068418000184-1-000054/2026)",
+   "objeto": "Contratação  por inexigibilidade de licitação as empresas SRC – Serviço de Radiologia Clínica LTDA, inscrito no CNPJ n.º 88.974.753/0001-49, e a empresa Ebert Diagnóstico por imagem Ltda, ambas crede…",
+   "rubro": "imagenes",
+   "proveedor": "SRC - SERVICO DE RADIOLOGIA CLINICA LTDA",
+   "monto": 68620,
+   "moneda": "BRL",
+   "detalle": "Item 1: 47 x R$ 170,00 = R$ 7.990,00 (TOMOGRAFIA COMPUTADORIZADA DE ARTICULAÇÃO, SEM CONTRASTE); Item 2: 47 x R$ 500,00 = R$ 23.500,00 (TOMOGRAFIA COMPUTADORIZADA DE ABDÔMEN TOTAL, SEM CONTRASTE(SUPERIOR E PELVÊ)); Item 3: 47 x R$ 200,00 = R$ 9.400,00 (TOMOGRAFIA COMPUTADORIZADA DE COLUNA LOMBO-SACRA, SEM CONTRASTE); Item 4: 47 x R$ 170,00 = R$ 7.990,00 (TOMOGRAFIA COMPUTADORIZADA DE COLUNA CERVICAL, SEM CONTRASTE); Item 5: 47 x R$ 250,00 = R$ 11.750,00 (TOMOGRAFIA COMPUTADORIZADA DE TÓRAX, SEM CONTRASTE); Item 6: 47 x R$ 170,00 = R$ 7.990,00 (TOMOGRAFIA COMPUTADORIZADA DE FACE/SEIOS DA FACE, SEM CONTRASTE)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "TOMOGRAFIA COMPUTADORIZADA DE ARTICULAÇÃO, SEM CONTRASTE",
+     "precio": 170,
+     "cantidad": 47,
+     "trad": {
+      "en": {
+       "item": "TOMOGRAFIA COMPUTADORIZADA DE ARTICULAÇÃO, SEM CONTRASTE"
+      }
+     }
+    },
+    {
+     "item": "TOMOGRAFIA COMPUTADORIZADA DE ABDÔMEN TOTAL, SEM CONTRASTE(SUPERIOR E PELVÊ)",
+     "precio": 500,
+     "cantidad": 47,
+     "trad": {
+      "en": {
+       "item": "TOMOGRAFIA COMPUTADORIZADA DE ABDÔMEN TOTAL, SEM CONTRASTE(SUPERIOR E PELVÊ)"
+      }
+     }
+    },
+    {
+     "item": "TOMOGRAFIA COMPUTADORIZADA DE COLUNA LOMBO-SACRA, SEM CONTRASTE",
+     "precio": 200,
+     "cantidad": 47,
+     "trad": {
+      "en": {
+       "item": "TOMOGRAFIA COMPUTADORIZADA DE COLUNA LOMBO-SACRA, SEM CONTRASTE"
+      }
+     }
+    },
+    {
+     "item": "TOMOGRAFIA COMPUTADORIZADA DE COLUNA CERVICAL, SEM CONTRASTE",
+     "precio": 170,
+     "cantidad": 47,
+     "trad": {
+      "en": {
+       "item": "TOMOGRAFIA COMPUTADORIZADA DE COLUNA CERVICAL, SEM CONTRASTE"
+      }
+     }
+    },
+    {
+     "item": "TOMOGRAFIA COMPUTADORIZADA DE TÓRAX, SEM CONTRASTE",
+     "precio": 250,
+     "cantidad": 47,
+     "trad": {
+      "en": {
+       "item": "TOMOGRAFIA COMPUTADORIZADA DE TÓRAX, SEM CONTRASTE"
+      }
+     }
+    },
+    {
+     "item": "TOMOGRAFIA COMPUTADORIZADA DE FACE/SEIOS DA FACE, SEM CONTRASTE",
+     "precio": 170,
+     "cantidad": 47,
+     "trad": {
+      "en": {
+       "item": "TOMOGRAFIA COMPUTADORIZADA DE FACE/SEIOS DA FACE, SEM CONTRASTE"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/94068418000184/2026/54"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Contratação  por inexigibilidade de licitação as empresas SRC – Serviço de Radiologia Clínica LTDA, inscrito no CNPJ n.º 88.974.753/0001-49, e a empresa Ebert Diagnóstico por imagem Ltda, ambas crede…",
+     "detalle": "Item 1: 47 x R$ 170,00 = R$ 7.990,00 (TOMOGRAFIA COMPUTADORIZADA DE ARTICULAÇÃO, SEM CONTRASTE); Item 2: 47 x R$ 500,00 = R$ 23.500,00 (TOMOGRAFIA COMPUTADORIZADA DE ABDÔMEN TOTAL, SEM CONTRASTE(SUPERIOR E PELVÊ)); Item 3: 47 x R$ 200,00 = R$ 9.400,00 (TOMOGRAFIA COMPUTADORIZADA DE COLUNA LOMBO-SACRA, SEM CONTRASTE); Item 4: 47 x R$ 170,00 = R$ 7.990,00 (TOMOGRAFIA COMPUTADORIZADA DE COLUNA CERVICAL, SEM CONTRASTE); Item 5: 47 x R$ 250,00 = R$ 11.750,00 (TOMOGRAFIA COMPUTADORIZADA DE TÓRAX, SEM CONTRASTE); Item 6: 47 x R$ 170,00 = R$ 7.990,00 (TOMOGRAFIA COMPUTADORIZADA DE FACE/SEIOS DA FACE, SEM CONTRASTE)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-94068418000184-1-000054-2026-imagenes-ebert-diagnostico-por-imagem-ltda",
+   "fecha": "2026-12-23",
+   "ambito": "Mariana Pimentel - RS",
+   "organismo": "Departamento de Licitações",
+   "procedimiento": "Inexigibilidade (PNCP 94068418000184-1-000054/2026)",
+   "objeto": "Contratação  por inexigibilidade de licitação as empresas SRC – Serviço de Radiologia Clínica LTDA, inscrito no CNPJ n.º 88.974.753/0001-49, e a empresa Ebert Diagnóstico por imagem Ltda, ambas crede…",
+   "rubro": "imagenes",
+   "proveedor": "EBERT DIAGNOSTICO POR IMAGEM LTDA",
+   "monto": 47116.95,
+   "moneda": "BRL",
+   "detalle": "Item 14: 48 x R$ 113,85 = R$ 5.464,80 (Ecografia abdome total); Item 15: 49 x R$ 72,60 = R$ 3.557,40 (ECOGRAFIA DE ARTICULAÇÃO); Item 16: 19 x R$ 113,85 = R$ 2.163,15 (ECOGRAFIA DE PAREDE ABDOMINAL (REGIÃO INGUINAL)); Item 17: 48 x R$ 72,60 = R$ 3.484,80 (ECOGRAFIA DO APARELHO URINÁRIO); Item 18: 48 x R$ 72,60 = R$ 3.484,80 (Ecografia transvaginal); Item 19: 48 x R$ 72,60 = R$ 3.484,80 (Exame ecografia obstétrica); Item 20: 24 x R$ 72,60 = R$ 1.742,40 (ECOGRAFIA DE TIREOIDE); Item 21: 48 x R$ 72,60 = R$ 3.484,80 (Ecografia mamária bilateral); Item 22: 150 x R$ 135,00 = R$ 20.250,00 (MAMOGRAFIA DIGITAL BILATERAL)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Ecografia abdome total",
+     "precio": 113.85,
+     "cantidad": 48,
+     "trad": {
+      "en": {
+       "item": "Ecografia abdome total"
+      }
+     }
+    },
+    {
+     "item": "ECOGRAFIA DE ARTICULAÇÃO",
+     "precio": 72.6,
+     "cantidad": 49,
+     "trad": {
+      "en": {
+       "item": "ECOGRAFIA DE ARTICULAÇÃO"
+      }
+     }
+    },
+    {
+     "item": "ECOGRAFIA DE PAREDE ABDOMINAL (REGIÃO INGUINAL)",
+     "precio": 113.85,
+     "cantidad": 19,
+     "trad": {
+      "en": {
+       "item": "ECOGRAFIA DE PAREDE ABDOMINAL (REGIÃO INGUINAL)"
+      }
+     }
+    },
+    {
+     "item": "ECOGRAFIA DO APARELHO URINÁRIO",
+     "precio": 72.6,
+     "cantidad": 48,
+     "trad": {
+      "en": {
+       "item": "ECOGRAFIA DO APARELHO URINÁRIO"
+      }
+     }
+    },
+    {
+     "item": "Ecografia transvaginal",
+     "precio": 72.6,
+     "cantidad": 48,
+     "trad": {
+      "en": {
+       "item": "Ecografia transvaginal"
+      }
+     }
+    },
+    {
+     "item": "Exame ecografia obstétrica",
+     "precio": 72.6,
+     "cantidad": 48,
+     "trad": {
+      "en": {
+       "item": "Exame ecografia obstétrica"
+      }
+     }
+    },
+    {
+     "item": "ECOGRAFIA DE TIREOIDE",
+     "precio": 72.6,
+     "cantidad": 24,
+     "trad": {
+      "en": {
+       "item": "ECOGRAFIA DE TIREOIDE"
+      }
+     }
+    },
+    {
+     "item": "Ecografia mamária bilateral",
+     "precio": 72.6,
+     "cantidad": 48,
+     "trad": {
+      "en": {
+       "item": "Ecografia mamária bilateral"
+      }
+     }
+    },
+    {
+     "item": "MAMOGRAFIA DIGITAL BILATERAL",
+     "precio": 135,
+     "cantidad": 150,
+     "trad": {
+      "en": {
+       "item": "MAMOGRAFIA DIGITAL BILATERAL"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/94068418000184/2026/54"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Contratação  por inexigibilidade de licitação as empresas SRC – Serviço de Radiologia Clínica LTDA, inscrito no CNPJ n.º 88.974.753/0001-49, e a empresa Ebert Diagnóstico por imagem Ltda, ambas crede…",
+     "detalle": "Item 14: 48 x R$ 113,85 = R$ 5.464,80 (Ecografia abdome total); Item 15: 49 x R$ 72,60 = R$ 3.557,40 (ECOGRAFIA DE ARTICULAÇÃO); Item 16: 19 x R$ 113,85 = R$ 2.163,15 (ECOGRAFIA DE PAREDE ABDOMINAL (REGIÃO INGUINAL)); Item 17: 48 x R$ 72,60 = R$ 3.484,80 (ECOGRAFIA DO APARELHO URINÁRIO); Item 18: 48 x R$ 72,60 = R$ 3.484,80 (Ecografia transvaginal); Item 19: 48 x R$ 72,60 = R$ 3.484,80 (Exame ecografia obstétrica); Item 20: 24 x R$ 72,60 = R$ 1.742,40 (ECOGRAFIA DE TIREOIDE); Item 21: 48 x R$ 72,60 = R$ 3.484,80 (Ecografia mamária bilateral); Item 22: 150 x R$ 135,00 = R$ 20.250,00 (MAMOGRAFIA DIGITAL BILATERAL)"
     }
    }
   },
@@ -8870,6 +9503,53 @@
    }
   },
   {
+   "id": "br-pncp-10459591000113-1-000122-2026-imagenes-diagnose-centro-de-diagnostico-em-medici",
+   "fecha": "2026-10-20",
+   "ambito": "Rialma - GO",
+   "organismo": "FUMSAUDE",
+   "procedimiento": "Dispensa (PNCP 10459591000113-1-000122/2026)",
+   "objeto": "Contratação de pessoa jurídica especializada para a prestação de serviços médicos de realização de exames de mamografia bilateral e ultrassonografia das mamas, destinados ao atendimento das pacientes…",
+   "rubro": "imagenes",
+   "proveedor": "DIAGNOSE CENTRO DE DIAGNOSTICO EM MEDICINA LTDA",
+   "monto": 5770,
+   "moneda": "BRL",
+   "detalle": "Item 1: 57 x R$ 100,00 = R$ 5.700,00 (MAMOGRAFIA BILATERAL: Realização de exame de mamografia bilateral, contemplando…); Item 2: 1 x R$ 70,00 = R$ 70,00 (ULTRASSONOGRAFIA DAS MAMAS: Realização de exame ultrassonográfico das mamas, po…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "MAMOGRAFIA BILATERAL: Realização de exame de mamografia bilateral, contemplando as duas mamas, mediante utilização de e…",
+     "precio": 100,
+     "cantidad": 57,
+     "trad": {
+      "en": {
+       "item": "MAMOGRAFIA BILATERAL: Realização de exame de mamografia bilateral, contemplando as duas mamas, mediante utilização de e…"
+      }
+     }
+    },
+    {
+     "item": "ULTRASSONOGRAFIA DAS MAMAS: Realização de exame ultrassonográfico das mamas, por profissional habilitado, incluindo ava…",
+     "precio": 70,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "ULTRASSONOGRAFIA DAS MAMAS: Realização de exame ultrassonográfico das mamas, por profissional habilitado, incluindo ava…"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/10459591000113/2026/122"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Contratação de pessoa jurídica especializada para a prestação de serviços médicos de realização de exames de mamografia bilateral e ultrassonografia das mamas, destinados ao atendimento das pacientes…",
+     "detalle": "Item 1: 57 x R$ 100,00 = R$ 5.700,00 (MAMOGRAFIA BILATERAL: Realização de exame de mamografia bilateral, contemplando…); Item 2: 1 x R$ 70,00 = R$ 70,00 (ULTRASSONOGRAFIA DAS MAMAS: Realização de exame ultrassonográfico das mamas, po…)"
+    }
+   }
+  },
+  {
    "id": "br-pncp-45709896000110-1-000065-2026-diabetes-brasil-farmaon-medicamentos-farmaceutico",
    "fecha": "2026-10-09",
    "ambito": "Terra Roxa - SP",
@@ -13962,6 +14642,53 @@
     "en": {
      "objeto": "ADESÃO A ATA DE REGISTRO DE PREÇOS Nº 04.017/2025 – PMLC, REFERENTE AO PREGÃO ELETRÔNICO SRP Nº 017/2025 DO MUNICÍPIO DE LUIS CORREIA, QUE TEM COM OBJETO A CONTRATAÇÃO DE EMPRESA PARA AQUISIÇÃO DE ME…",
      "detalle": "Item 238: 10 x R$ 502,74 = R$ 5.027,40 (FILME RAIO X 35 X 35CM C/100 UND)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-90223249000159-1-000031-2026-cirugia-joarez-da-silva-martins-me",
+   "fecha": "2026-02-03",
+   "ambito": "Palmeira das Missões - RS",
+   "organismo": "CÂMARA MUNICIPAL DE VEREADORES",
+   "procedimiento": "Dispensa (PNCP 90223249000159-1-000031/2026)",
+   "objeto": "A presente demanda tem por objeto a aquisição de materiais de expediente destinados à Câmara de Vereadores de Palmeira das Missões, visando atender às necessidades administrativas rotineiras dos seto…",
+   "rubro": "cirugia",
+   "proveedor": "JOAREZ DA SILVA MARTINS - ME",
+   "monto": 208.75,
+   "moneda": "BRL",
+   "detalle": "Item 10: 5 x R$ 10,95 = R$ 54,75 (GRAMPEADOR 26/6); Item 11: 2 x R$ 77,00 = R$ 154,00 (GRAMPEADOR 23/13 P/ 100 FOLHAS)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "GRAMPEADOR 26/6",
+     "precio": 10.95,
+     "cantidad": 5,
+     "trad": {
+      "en": {
+       "item": "GRAMPEADOR 26/6"
+      }
+     }
+    },
+    {
+     "item": "GRAMPEADOR 23/13 P/ 100 FOLHAS",
+     "precio": 77,
+     "cantidad": 2,
+     "trad": {
+      "en": {
+       "item": "GRAMPEADOR 23/13 P/ 100 FOLHAS"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/90223249000159/2026/31"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "A presente demanda tem por objeto a aquisição de materiais de expediente destinados à Câmara de Vereadores de Palmeira das Missões, visando atender às necessidades administrativas rotineiras dos seto…",
+     "detalle": "Item 10: 5 x R$ 10,95 = R$ 54,75 (GRAMPEADOR 26/6); Item 11: 2 x R$ 77,00 = R$ 154,00 (GRAMPEADOR 23/13 P/ 100 FOLHAS)"
     }
    }
   },
