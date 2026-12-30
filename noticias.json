@@ -10,8 +10,8 @@
    "fecha": "2026-12-30",
    "ambito": "UGL IX Rosario",
    "organismo": "PAMI – UGL IX Rosario",
-   "titulo": "Diabetes: PAMI UGL IX Rosario tiene 4 compras abiertas",
-   "resumen": "PAMI (UGL IX Rosario) tiene en curso 4 compras de diabetes. Aperturas del 5/1/2027 a las 10:30 al 7/1/2027 a las 12:00. Entre ellas: 1579/26 (CAP TOTORAS - UGL IX Rosario - RESERVORIOS MMT 332; SETS INFUSION MMT 397; SENSORES MMT 7040); 1582/26 (SENSOR FREESTYLE LIBRE / 2 PLUS. CANTIDAD: 6); 1587/26 (SENSOR FREESTYLE LIBRE / 2 PLUS. CANTIDAD: 6). Detectadas automáticamente en el buscador de compras de PAMI.",
+   "titulo": "Diabetes: PAMI UGL IX Rosario tiene 5 compras abiertas",
+   "resumen": "PAMI (UGL IX Rosario) tiene en curso 5 compras de diabetes. Aperturas del 5/1/2027 a las 10:30 al 12/1/2027 a las 10:30. Entre ellas: 1579/26 (CAP TOTORAS - UGL IX Rosario - RESERVORIOS MMT 332; SETS INFUSION MMT 397; SENSORES MMT 7040); 1582/26 (SENSOR FREESTYLE LIBRE / 2 PLUS. CANTIDAD: 6); 1587/26 (SENSOR FREESTYLE LIBRE / 2 PLUS. CANTIDAD: 6). Detectadas automáticamente en el buscador de compras de PAMI.",
    "accion": "Buscar el número en el buscador de compras de PAMI, bajar el pliego y cotizar antes de la apertura.",
    "licitaciones": [
     {
@@ -65,14 +65,28 @@
        "objeto": "* SENSORES MMT 7020. CANTIDAD: 15 ** RESERVORIOS MMT 332. CANTIDAD: 30 *** SETS INFUSION MMT 397. CANTIDAD: 30"
       }
      }
+    },
+    {
+     "numero": "Compulsa Abreviada 1626/26",
+     "objeto": "SENSOR FREESTYLE LIBRE / 2 PLUS. CANTIDAD: 6",
+     "rubro": "diabetes",
+     "apertura": "2027-01-12",
+     "hora": "10:30",
+     "lugar": "PAMI UGL IX Rosario",
+     "trad": {
+      "en": {
+       "objeto": "SENSOR FREESTYLE LIBRE / 2 PLUS. CANTIDAD: 6"
+      }
+     }
     }
    ],
-   "renglones_total": 4,
+   "renglones_total": 5,
    "claves": [
     "pami:EX-2026-108768285--INSSJP-UGLIX#INSSJP:1579/26",
     "pami:EX-2026-120724513--INSSJP-UGLIX#INSSJP:1582/26",
     "pami:EX-2026-119417140--INSSJP-UGLIX#INSSJP:1587/26",
-    "pami:EX-2026-117798674--INSSJP-UGLIX#INSSJP:1618/26"
+    "pami:EX-2026-117798674--INSSJP-UGLIX#INSSJP:1618/26",
+    "pami:EX-2026-119421664--INSSJP-UGLIX#INSSJP:1626/26"
    ],
    "fuente": {
     "nombre": "PAMI – Prestadores (buscador de compras)",
@@ -81,8 +95,525 @@
    "automatica": true,
    "trad": {
     "en": {
-     "titulo": "Diabetes: PAMI UGL IX Rosario has 4 open purchases",
-     "resumen": "PAMI (UGL IX Rosario) has 4 ongoing purchases for diabetes. Openings from 5/1/2027 10:30 to 7/1/2027 12:00. Including: 1579/26 (CAP TOTORAS - UGL IX Rosario - RESERVORIOS MMT 332; SETS INFUSION MMT 397; SENSORES MMT 7040); 1582/26 (SENSOR FREESTYLE LIBRE / 2 PLUS. CANTIDAD: 6); 1587/26 (SENSOR FREESTYLE LIBRE / 2 PLUS. CANTIDAD: 6). Detected automatically in PAMI's purchasing search.",
+     "titulo": "Diabetes: PAMI UGL IX Rosario has 5 open purchases",
+     "resumen": "PAMI (UGL IX Rosario) has 5 ongoing purchases for diabetes. Openings from 5/1/2027 10:30 to 12/1/2027 10:30. Including: 1579/26 (CAP TOTORAS - UGL IX Rosario - RESERVORIOS MMT 332; SETS INFUSION MMT 397; SENSORES MMT 7040); 1582/26 (SENSOR FREESTYLE LIBRE / 2 PLUS. CANTIDAD: 6); 1587/26 (SENSOR FREESTYLE LIBRE / 2 PLUS. CANTIDAD: 6). Detected automatically in PAMI's purchasing search.",
+     "accion": "Look up the number in PAMI's purchasing search, download the documents and quote before the opening."
+    }
+   }
+  },
+  {
+   "id": "ar-pami-ugl-vi-capital-federal-diabetes",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "diabetes",
+   "etapa": "nueva",
+   "fecha": "2026-12-30",
+   "ambito": "UGL VI Capital Federal",
+   "organismo": "PAMI – UGL VI Capital Federal",
+   "titulo": "Diabetes: PAMI UGL VI Capital Federal tiene 4 compras abiertas",
+   "resumen": "PAMI (UGL VI Capital Federal) tiene en curso 4 compras de diabetes. Aperturas del 30/12/2026 a las 10:00 al 5/1/2027 a las 10:00. Entre ellas: 3891/26 (Sensores freestyle libre plus 2. cant.total: 7); 3905/26 (-SENSOR de glucosa int.continuo FREESTYLE LIBRE PLUS 2 (CANTIDAD 9)); 3940/26 ((1) Monitor freestyle libre 2plus x 1 (6) Sensor freestyle libre 2plus 2x mes, 6 TRIMESTRALES). Detectadas automáticamente en el buscador de compras de PAMI.",
+   "accion": "Buscar el número en el buscador de compras de PAMI, bajar el pliego y cotizar antes de la apertura.",
+   "licitaciones": [
+    {
+     "numero": "Compulsa Abreviada 3891/26",
+     "objeto": "Sensores freestyle libre plus 2. cant.total: 7",
+     "rubro": "diabetes",
+     "apertura": "2026-12-30",
+     "hora": "10:00",
+     "lugar": "PAMI UGL VI Capital Federal",
+     "trad": {
+      "en": {
+       "objeto": "Sensores freestyle libre plus 2. cant.total: 7"
+      }
+     }
+    },
+    {
+     "numero": "Compulsa Abreviada 3905/26",
+     "objeto": "-SENSOR de glucosa int.continuo FREESTYLE LIBRE PLUS 2 (CANTIDAD 9)",
+     "rubro": "diabetes",
+     "apertura": "2027-01-04",
+     "hora": "10:00",
+     "lugar": "PAMI UGL VI Capital Federal",
+     "trad": {
+      "en": {
+       "objeto": "-SENSOR de glucosa int.continuo FREESTYLE LIBRE PLUS 2 (CANTIDAD 9)"
+      }
+     }
+    },
+    {
+     "numero": "Compulsa Abreviada 3940/26",
+     "objeto": "(1) Monitor freestyle libre 2plus x 1 (6) Sensor freestyle libre 2plus 2x mes, 6 TRIMESTRALES",
+     "rubro": "diabetes",
+     "apertura": "2027-01-05",
+     "hora": "08:00",
+     "lugar": "PAMI UGL VI Capital Federal",
+     "trad": {
+      "en": {
+       "objeto": "(1) Monitor freestyle libre 2plus x 1 (6) Sensor freestyle libre 2plus 2x mes, 6 TRIMESTRALES"
+      }
+     }
+    },
+    {
+     "numero": "Compulsa Abreviada 3952/26",
+     "objeto": "Sensores freestyle libre plus 2. cant.total: 7.",
+     "rubro": "diabetes",
+     "apertura": "2027-01-05",
+     "hora": "10:00",
+     "lugar": "PAMI UGL VI Capital Federal",
+     "trad": {
+      "en": {
+       "objeto": "Sensores freestyle libre plus 2. cant.total: 7."
+      }
+     }
+    }
+   ],
+   "renglones_total": 4,
+   "claves": [
+    "pami:EX-2026-123662081--INSSJP-UGLVI#INSSJP:3891/26",
+    "pami:EX-2026-124189252--INSSJP-UGLVI#INSSJP:3905/26",
+    "pami:EX-2026-124648223--INSSJP-UGLVI#INSSJP:3940/26",
+    "pami:EX-2026-123662081--INSSJP-UGLVI#INSSJP:3952/26"
+   ],
+   "fuente": {
+    "nombre": "PAMI – Prestadores (buscador de compras)",
+    "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Diabetes: PAMI UGL VI Capital Federal has 4 open purchases",
+     "resumen": "PAMI (UGL VI Capital Federal) has 4 ongoing purchases for diabetes. Openings from 30/12/2026 10:00 to 5/1/2027 10:00. Including: 3891/26 (Sensores freestyle libre plus 2. cant.total: 7); 3905/26 (-SENSOR de glucosa int.continuo FREESTYLE LIBRE PLUS 2 (CANTIDAD 9)); 3940/26 ((1) Monitor freestyle libre 2plus x 1 (6) Sensor freestyle libre 2plus 2x mes, 6 TRIMESTRALES). Detected automatically in PAMI's purchasing search.",
+     "accion": "Look up the number in PAMI's purchasing search, download the documents and quote before the opening."
+    }
+   }
+  },
+  {
+   "id": "ar-pami-ugl-xxvii-rio-negro-diabetes",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "diabetes",
+   "etapa": "nueva",
+   "fecha": "2026-12-30",
+   "ambito": "UGL XXVII Río Negro",
+   "organismo": "PAMI – UGL XXVII Río Negro",
+   "titulo": "Diabetes: PAMI UGL XXVII Río Negro tiene 9 compras abiertas",
+   "resumen": "PAMI (UGL XXVII Río Negro) tiene en curso 9 compras de diabetes. Aperturas del 30/12/2026 a las 10:00 al 6/1/2027 a las 11:30. Entre ellas: 1834/26 ( UN (1) MEDIDOR DE GLUCOSA FREESTYLE 2 PLUS  SEIS (6) SENSOR FREESTYLE LIBRE 2 PLUS); 1835/26 ( UN (1) MEDIDOR DE GLUCOSA FREESTYLE 2 PLUS  SEIS (6) SENSOR FREESTYLE LIBRE 2 PLUS); 1839/26 ( UN (1) MEDIDOR DE GLUCOSA FREESTYLE 2 PLUS  SEIS (6) SENSOR FREESTYLE LIBRE 2 PLUS). Detectadas automáticamente en el buscador de compras de PAMI.",
+   "accion": "Buscar el número en el buscador de compras de PAMI, bajar el pliego y cotizar antes de la apertura.",
+   "licitaciones": [
+    {
+     "numero": "Compulsa Abreviada 1834/26",
+     "objeto": " UN (1) MEDIDOR DE GLUCOSA FREESTYLE 2 PLUS  SEIS (6) SENSOR FREESTYLE LIBRE 2 PLUS",
+     "rubro": "diabetes",
+     "apertura": "2026-12-30",
+     "hora": "10:00",
+     "lugar": "PAMI UGL XXVII Río Negro",
+     "trad": {
+      "en": {
+       "objeto": " UN (1) MEDIDOR DE GLUCOSA FREESTYLE 2 PLUS  SEIS (6) SENSOR FREESTYLE LIBRE 2 PLUS"
+      }
+     }
+    },
+    {
+     "numero": "Compulsa Abreviada 1835/26",
+     "objeto": " UN (1) MEDIDOR DE GLUCOSA FREESTYLE 2 PLUS  SEIS (6) SENSOR FREESTYLE LIBRE 2 PLUS",
+     "rubro": "diabetes",
+     "apertura": "2026-12-30",
+     "hora": "10:30",
+     "lugar": "PAMI UGL XXVII Río Negro",
+     "trad": {
+      "en": {
+       "objeto": " UN (1) MEDIDOR DE GLUCOSA FREESTYLE 2 PLUS  SEIS (6) SENSOR FREESTYLE LIBRE 2 PLUS"
+      }
+     }
+    },
+    {
+     "numero": "Compulsa Abreviada 1839/26",
+     "objeto": " UN (1) MEDIDOR DE GLUCOSA FREESTYLE 2 PLUS  SEIS (6) SENSOR FREESTYLE LIBRE 2 PLUS",
+     "rubro": "diabetes",
+     "apertura": "2026-12-30",
+     "hora": "11:00",
+     "lugar": "PAMI UGL XXVII Río Negro",
+     "trad": {
+      "en": {
+       "objeto": " UN (1) MEDIDOR DE GLUCOSA FREESTYLE 2 PLUS  SEIS (6) SENSOR FREESTYLE LIBRE 2 PLUS"
+      }
+     }
+    },
+    {
+     "numero": "Compulsa Abreviada 1845/26",
+     "objeto": "SEIS (6) SENSOR FREESTYLE LIBRE 2 PLUS",
+     "rubro": "diabetes",
+     "apertura": "2026-12-30",
+     "hora": "12:30",
+     "lugar": "PAMI UGL XXVII Río Negro",
+     "trad": {
+      "en": {
+       "objeto": "SEIS (6) SENSOR FREESTYLE LIBRE 2 PLUS"
+      }
+     }
+    },
+    {
+     "numero": "Compulsa Abreviada 1856/26",
+     "objeto": " SEIS (6) SENSOR FREESTYLE LIBRE 2 PLUS",
+     "rubro": "diabetes",
+     "apertura": "2027-01-04",
+     "hora": "10:30",
+     "lugar": "PAMI UGL XXVII Río Negro",
+     "trad": {
+      "en": {
+       "objeto": " SEIS (6) SENSOR FREESTYLE LIBRE 2 PLUS"
+      }
+     }
+    },
+    {
+     "numero": "Compulsa Abreviada 1854/26",
+     "objeto": "DOCE (12) SENSOR FREESTYLE LIBRE / 2 PLUS",
+     "rubro": "diabetes",
+     "apertura": "2027-01-05",
+     "hora": "10:30",
+     "lugar": "PAMI UGL XXVII Río Negro",
+     "trad": {
+      "en": {
+       "objeto": "DOCE (12) SENSOR FREESTYLE LIBRE / 2 PLUS"
+      }
+     }
+    },
+    {
+     "numero": "Compulsa Abreviada 1857/26",
+     "objeto": "SEIS (6) SENSOR FREESTYLE LIBRE / 2 PLUS UN (1) LECTOR FREESTYLE 2 PLUS",
+     "rubro": "diabetes",
+     "apertura": "2027-01-06",
+     "hora": "10:00",
+     "lugar": "PAMI UGL XXVII Río Negro",
+     "trad": {
+      "en": {
+       "objeto": "SEIS (6) SENSOR FREESTYLE LIBRE / 2 PLUS UN (1) LECTOR FREESTYLE 2 PLUS"
+      }
+     }
+    },
+    {
+     "numero": "Compulsa Abreviada 1858/26",
+     "objeto": "SEIS (6) SENSOR FREESTYLE LIBRE / 2 PLUS",
+     "rubro": "diabetes",
+     "apertura": "2027-01-06",
+     "hora": "11:00",
+     "lugar": "PAMI UGL XXVII Río Negro",
+     "trad": {
+      "en": {
+       "objeto": "SEIS (6) SENSOR FREESTYLE LIBRE / 2 PLUS"
+      }
+     }
+    },
+    {
+     "numero": "Compulsa Abreviada 1859/26",
+     "objeto": "SEIS (6) SENSOR FREESTYLE LIBRE / 2 PLUS",
+     "rubro": "diabetes",
+     "apertura": "2027-01-06",
+     "hora": "11:30",
+     "lugar": "PAMI UGL XXVII Río Negro",
+     "trad": {
+      "en": {
+       "objeto": "SEIS (6) SENSOR FREESTYLE LIBRE / 2 PLUS"
+      }
+     }
+    }
+   ],
+   "renglones_total": 9,
+   "claves": [
+    "pami:EX-2026-121621098:1834/26",
+    "pami:ex-2026-121273892:1835/26",
+    "pami:EX-2026-121274790:1839/26",
+    "pami:EX-2025-12742596:1845/26",
+    "pami:ex-2025-124107830:1856/26",
+    "pami:EX-2025-20607966:1854/26",
+    "pami:EX-2025-135107436:1857/26",
+    "pami:EX-2026-123245954:1858/26",
+    "pami:ex-2026-123653085:1859/26"
+   ],
+   "fuente": {
+    "nombre": "PAMI – Prestadores (buscador de compras)",
+    "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Diabetes: PAMI UGL XXVII Río Negro has 9 open purchases",
+     "resumen": "PAMI (UGL XXVII Río Negro) has 9 ongoing purchases for diabetes. Openings from 30/12/2026 10:00 to 6/1/2027 11:30. Including: 1834/26 ( UN (1) MEDIDOR DE GLUCOSA FREESTYLE 2 PLUS  SEIS (6) SENSOR FREESTYLE LIBRE 2 PLUS); 1835/26 ( UN (1) MEDIDOR DE GLUCOSA FREESTYLE 2 PLUS  SEIS (6) SENSOR FREESTYLE LIBRE 2 PLUS); 1839/26 ( UN (1) MEDIDOR DE GLUCOSA FREESTYLE 2 PLUS  SEIS (6) SENSOR FREESTYLE LIBRE 2 PLUS). Detected automatically in PAMI's purchasing search.",
+     "accion": "Look up the number in PAMI's purchasing search, download the documents and quote before the opening."
+    }
+   }
+  },
+  {
+   "id": "ar-pami-ugl-iii-cordoba-diabetes",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "diabetes",
+   "etapa": "nueva",
+   "fecha": "2026-12-30",
+   "ambito": "UGL III Córdoba",
+   "organismo": "PAMI – UGL III Córdoba",
+   "titulo": "Diabetes: PAMI UGL III Córdoba tiene 3 compras abiertas",
+   "resumen": "PAMI (UGL III Córdoba) tiene en curso 3 compras de diabetes. Aperturas del 30/12/2026 a las 09:40 al 6/1/2027 a las 09:40. Entre ellas: 1987/26 (COMPULSA ABREVIADA N° 1987/2026  SII 543643- 544474 RUBRO DIABETOLOGIA EX-2026-123022113- -INSSJP-UGLIII#INS…); 6/27 (COMPULSA ABREVIADA N° 06/2027  SII 546063  545730 - 545543 RUBRO DIABETOLOGIA EX-2026-124650913- -INSSJP-UG…); 7/27 (COMPULSA ABREVIADA N° 07/2027  SII 545509  545292 - 543391 RUBRO DIABETOLOGIA EX-2026-124651227- -INSSJP-UG…). Detectadas automáticamente en el buscador de compras de PAMI.",
+   "accion": "Buscar el número en el buscador de compras de PAMI, bajar el pliego y cotizar antes de la apertura.",
+   "licitaciones": [
+    {
+     "numero": "Compulsa Abreviada 1987/26",
+     "objeto": "COMPULSA ABREVIADA N° 1987/2026  SII 543643- 544474 RUBRO DIABETOLOGIA EX-2026-123022113- -INSSJP-UGLIII#INSSJP OBJETO: Adquisición de Insumos detallados en Anexo I",
+     "rubro": "diabetes",
+     "apertura": "2026-12-30",
+     "hora": "09:40",
+     "lugar": "PAMI UGL III Córdoba",
+     "trad": {
+      "en": {
+       "objeto": "COMPULSA ABREVIADA N° 1987/2026  SII 543643- 544474 RUBRO DIABETOLOGIA EX-2026-123022113- -INSSJP-UGLIII#INSSJP OBJETO: Adquisición de Insumos detallados en Anexo I"
+      }
+     }
+    },
+    {
+     "numero": "Compulsa Abreviada 6/27",
+     "objeto": "COMPULSA ABREVIADA N° 06/2027  SII 546063  545730 - 545543 RUBRO DIABETOLOGIA EX-2026-124650913- -INSSJP-UGLIII#INSSJP OBJETO: Adquisición de Insumos detallados en Anexo I",
+     "rubro": "diabetes",
+     "apertura": "2027-01-06",
+     "hora": "09:30",
+     "lugar": "PAMI UGL III Córdoba",
+     "trad": {
+      "en": {
+       "objeto": "COMPULSA ABREVIADA N° 06/2027  SII 546063  545730 - 545543 RUBRO DIABETOLOGIA EX-2026-124650913- -INSSJP-UGLIII#INSSJP OBJETO: Adquisición de Insumos detallados en Anexo I"
+      }
+     }
+    },
+    {
+     "numero": "Compulsa Abreviada 7/27",
+     "objeto": "COMPULSA ABREVIADA N° 07/2027  SII 545509  545292 - 543391 RUBRO DIABETOLOGIA EX-2026-124651227- -INSSJP-UGLIII#INSSJP OBJETO: Adquisición de Insumos detallados en Anexo I",
+     "rubro": "diabetes",
+     "apertura": "2027-01-06",
+     "hora": "09:40",
+     "lugar": "PAMI UGL III Córdoba",
+     "trad": {
+      "en": {
+       "objeto": "COMPULSA ABREVIADA N° 07/2027  SII 545509  545292 - 543391 RUBRO DIABETOLOGIA EX-2026-124651227- -INSSJP-UGLIII#INSSJP OBJETO: Adquisición de Insumos detallados en Anexo I"
+      }
+     }
+    }
+   ],
+   "renglones_total": 3,
+   "claves": [
+    "pami:EX-2026-123022113--INSSJP-UGLIII#INSSJP:1987/26",
+    "pami:EX-2026-124650913--INSSJP-UGLIII#INSSJP:6/27",
+    "pami:EX-2026-124651227--INSSJP-UGLIII#INSSJP:7/27"
+   ],
+   "fuente": {
+    "nombre": "PAMI – Prestadores (buscador de compras)",
+    "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Diabetes: PAMI UGL III Córdoba has 3 open purchases",
+     "resumen": "PAMI (UGL III Córdoba) has 3 ongoing purchases for diabetes. Openings from 30/12/2026 09:40 to 6/1/2027 09:40. Including: 1987/26 (COMPULSA ABREVIADA N° 1987/2026  SII 543643- 544474 RUBRO DIABETOLOGIA EX-2026-123022113- -INSSJP-UGLIII#INS…); 6/27 (COMPULSA ABREVIADA N° 06/2027  SII 546063  545730 - 545543 RUBRO DIABETOLOGIA EX-2026-124650913- -INSSJP-UG…); 7/27 (COMPULSA ABREVIADA N° 07/2027  SII 545509  545292 - 543391 RUBRO DIABETOLOGIA EX-2026-124651227- -INSSJP-UG…). Detected automatically in PAMI's purchasing search.",
+     "accion": "Look up the number in PAMI's purchasing search, download the documents and quote before the opening."
+    }
+   }
+  },
+  {
+   "id": "ar-garrahan-pca-113-ecmo-cirugia-cardiovascular-dic2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-12-30",
+   "ambito": "Ciudad Autónoma de Buenos Aires",
+   "organismo": "Hospital Garrahan",
+   "titulo": "El Hospital Garrahan licita cánulas para ECMO y cirugía cardiovascular; apertura el 8 de enero",
+   "resumen": "El Hospital Garrahan tramita el llamado PCA-113 para la adquisición de cánulas para ECMO (oxigenación por membrana extracorpórea) y cirugía cardiovascular. La apertura de ofertas está fijada para el 8 de enero de 2027 a las 10:00 horas.",
+   "accion": "Proveedores de cánulas de ECMO e insumos de cirugía cardiovascular: presentar oferta en el portal de compras del Garrahan antes de la apertura.",
+   "fuente": {
+    "nombre": "Hospital Garrahan - Portal de Compras",
+    "url": "https://compras.garrahan.gov.ar/Licitaciones/Llamado"
+   },
+   "etapa": "nueva",
+   "claves": [
+    "PCA-113"
+   ],
+   "renglones_total": 1,
+   "licitaciones": [
+    {
+     "numero": "PCA-113",
+     "objeto": "Cánulas para ECMO y cirugía cardiovascular",
+     "apertura": "2027-01-08",
+     "hora": "10:00",
+     "lugar": "Hospital Garrahan - Oficina de Compras",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "ECMO cannulas and cardiovascular surgery supplies"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "Hospital Garrahan tenders ECMO and cardiovascular surgery cannulas; opening on January 8",
+     "resumen": "Hospital Garrahan is running process PCA-113 to procure cannulas for ECMO (extracorporeal membrane oxygenation) and cardiovascular surgery. Bid opening is set for January 8, 2027 at 10:00.",
+     "accion": "Suppliers of ECMO cannulas and cardiovascular surgery supplies should submit bids on the Garrahan procurement portal before the opening."
+    }
+   }
+  },
+  {
+   "id": "ar-pami-ugl-ii-corrientes-cardiovascular",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-30",
+   "ambito": "UGL II Corrientes",
+   "organismo": "PAMI – UGL II Corrientes",
+   "titulo": "Electrofisiología: PAMI UGL II Corrientes tiene 3 compras abiertas",
+   "resumen": "PAMI (UGL II Corrientes) tiene en curso 3 compras de electrofisiología. Apertura: 4/1/2027 a las 10:30. Entre ellas: 636/26 (-CATETER DE CARTO III IRRIGADO SMART  TOUCH ST TERMOCOOL SF. -PARCHE SISTEMA DE REFERENCIA EXTERNA 3. -OCTAR…); 637/26 (-CATETER DE CARTO III IRRIGADO SMART  TOUCH ST TERMOCOOL SF. -PARCHE SISTEMA DE REFERENCIA EXTERNA 3. -OCTAR…); 638/26 (-CATETER DE CARTO III IRRIGADO SMART  TOUCH ST TERMOCOOL SF. -PARCHE SISTEMA DE REFERENCIA EXTERNA 3. -OCTAR…). Detectadas automáticamente en el buscador de compras de PAMI.",
+   "accion": "Buscar el número en el buscador de compras de PAMI, bajar el pliego y cotizar antes de la apertura.",
+   "licitaciones": [
+    {
+     "numero": "Compulsa Abreviada 636/26",
+     "objeto": "-CATETER DE CARTO III IRRIGADO SMART  TOUCH ST TERMOCOOL SF. -PARCHE SISTEMA DE REFERENCIA EXTERNA 3. -OCTARAY (HIGH DENSITY MAPPING). -TUBULADURAS IRRIGACIÓN.- URGENCIA MEDICA",
+     "rubro": "cardiovascular",
+     "apertura": "2027-01-04",
+     "hora": "10:30",
+     "lugar": "PAMI UGL II Corrientes",
+     "trad": {
+      "en": {
+       "objeto": "-CATETER DE CARTO III IRRIGADO SMART  TOUCH ST TERMOCOOL SF. -PARCHE SISTEMA DE REFERENCIA EXTERNA 3. -OCTARAY (HIGH DENSITY MAPPING). -TUBULADURAS IRRIGACIÓN.- URGENCIA MEDICA"
+      }
+     }
+    },
+    {
+     "numero": "Compulsa Abreviada 637/26",
+     "objeto": "-CATETER DE CARTO III IRRIGADO SMART  TOUCH ST TERMOCOOL SF. -PARCHE SISTEMA DE REFERENCIA EXTERNA 3. -OCTARAY (HIGH DENSITY MAPPING). -TUBULADURAS IRRIGACIÓN.- URGENCIA MEDICA",
+     "rubro": "cardiovascular",
+     "apertura": "2027-01-04",
+     "hora": "10:30",
+     "lugar": "PAMI UGL II Corrientes",
+     "trad": {
+      "en": {
+       "objeto": "-CATETER DE CARTO III IRRIGADO SMART  TOUCH ST TERMOCOOL SF. -PARCHE SISTEMA DE REFERENCIA EXTERNA 3. -OCTARAY (HIGH DENSITY MAPPING). -TUBULADURAS IRRIGACIÓN.- URGENCIA MEDICA"
+      }
+     }
+    },
+    {
+     "numero": "Compulsa Abreviada 638/26",
+     "objeto": "-CATETER DE CARTO III IRRIGADO SMART  TOUCH ST TERMOCOOL SF. -PARCHE SISTEMA DE REFERENCIA EXTERNA 3. -OCTARAY (HIGH DENSITY MAPPING). -TUBULADURAS IRRIGACIÓN.- URGENCIA MEDICA",
+     "rubro": "cardiovascular",
+     "apertura": "2027-01-04",
+     "hora": "10:30",
+     "lugar": "PAMI UGL II Corrientes",
+     "trad": {
+      "en": {
+       "objeto": "-CATETER DE CARTO III IRRIGADO SMART  TOUCH ST TERMOCOOL SF. -PARCHE SISTEMA DE REFERENCIA EXTERNA 3. -OCTARAY (HIGH DENSITY MAPPING). -TUBULADURAS IRRIGACIÓN.- URGENCIA MEDICA"
+      }
+     }
+    }
+   ],
+   "renglones_total": 3,
+   "claves": [
+    "pami:EX-2026-118514865--INSSJP-UGLII#INSSJP:636/26",
+    "pami:EX-2026-120751125--INSSJP-UGLII#INSSJP:637/26",
+    "pami:EX-2026-120963472--INSSJP-UGLII#INSSJP:638/26"
+   ],
+   "fuente": {
+    "nombre": "PAMI – Prestadores (buscador de compras)",
+    "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Electrophysiology: PAMI UGL II Corrientes has 3 open purchases",
+     "resumen": "PAMI (UGL II Corrientes) has 3 ongoing purchases for electrophysiology. Opening: 4/1/2027 10:30. Including: 636/26 (-CATETER DE CARTO III IRRIGADO SMART  TOUCH ST TERMOCOOL SF. -PARCHE SISTEMA DE REFERENCIA EXTERNA 3. -OCTAR…); 637/26 (-CATETER DE CARTO III IRRIGADO SMART  TOUCH ST TERMOCOOL SF. -PARCHE SISTEMA DE REFERENCIA EXTERNA 3. -OCTAR…); 638/26 (-CATETER DE CARTO III IRRIGADO SMART  TOUCH ST TERMOCOOL SF. -PARCHE SISTEMA DE REFERENCIA EXTERNA 3. -OCTAR…). Detected automatically in PAMI's purchasing search.",
+     "accion": "Look up the number in PAMI's purchasing search, download the documents and quote before the opening."
+    }
+   }
+  },
+  {
+   "id": "ar-pami-ugl-xxi-san-juan-cardiovascular",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-30",
+   "ambito": "UGL XXI San Juan",
+   "organismo": "PAMI – UGL XXI San Juan",
+   "titulo": "Stents: PAMI UGL XXI San Juan tiene una compra abierta",
+   "resumen": "PAMI (UGL XXI San Juan) tiene en curso una compra de stents. Apertura: 5/1/2027 a las 10:00. Objeto: 632/26 (Se adjunta COMPULSA ABREVIADA N.º 632 / 26, para la provision de: STENT FORRADO VASCULAR - de la U.G.L. XXI S…). Detectadas automáticamente en el buscador de compras de PAMI.",
+   "accion": "Buscar el número en el buscador de compras de PAMI, bajar el pliego y cotizar antes de la apertura.",
+   "licitaciones": [
+    {
+     "numero": "Compulsa Abreviada 632/26",
+     "objeto": "Se adjunta COMPULSA ABREVIADA N.º 632 / 26, para la provision de: STENT FORRADO VASCULAR - de la U.G.L. XXI SAN JUAN PRESENTACION DE PRESUPUESTOS: Las firmas interesadas deberan completar y enviar la presente solicitud…",
+     "rubro": "cardiovascular",
+     "apertura": "2027-01-05",
+     "hora": "10:00",
+     "lugar": "PAMI UGL XXI San Juan",
+     "trad": {
+      "en": {
+       "objeto": "Se adjunta COMPULSA ABREVIADA N.º 632 / 26, para la provision de: STENT FORRADO VASCULAR - de la U.G.L. XXI SAN JUAN PRESENTACION DE PRESUPUESTOS: Las firmas interesadas deberan completar y enviar la presente solicitud…"
+      }
+     }
+    }
+   ],
+   "renglones_total": 1,
+   "claves": [
+    "pami:EX-2026-118322160--INSSJP-UGLXXI#INSSJP:632/26"
+   ],
+   "fuente": {
+    "nombre": "PAMI – Prestadores (buscador de compras)",
+    "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Stents: PAMI UGL XXI San Juan has one open purchase",
+     "resumen": "PAMI (UGL XXI San Juan) has one ongoing purchase for stents. Opening: 5/1/2027 10:00. Item: 632/26 (Se adjunta COMPULSA ABREVIADA N.º 632 / 26, para la provision de: STENT FORRADO VASCULAR - de la U.G.L. XXI S…). Detected automatically in PAMI's purchasing search.",
+     "accion": "Look up the number in PAMI's purchasing search, download the documents and quote before the opening."
+    }
+   }
+  },
+  {
+   "id": "ar-pami-ugl-vii-la-plata-cardiovascular",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-30",
+   "ambito": "UGL VII La Plata",
+   "organismo": "PAMI – UGL VII La Plata",
+   "titulo": "Electrofisiología: PAMI UGL VII La Plata tiene una compra abierta",
+   "resumen": "PAMI (UGL VII La Plata) tiene en curso una compra de electrofisiología. Apertura: 5/1/2027 a las 09:00. Objeto: 2442/26 (ADQUISICION DE 1(UN) SET DE BOMBA PARA IRRIGACION -1(UN) SET DE PUNCION TRANSEPTAL CON VAINA DEFLECTABLE -1(U…). Detectadas automáticamente en el buscador de compras de PAMI.",
+   "accion": "Buscar el número en el buscador de compras de PAMI, bajar el pliego y cotizar antes de la apertura.",
+   "licitaciones": [
+    {
+     "numero": "Compulsa Abreviada 2442/26",
+     "objeto": "ADQUISICION DE 1(UN) SET DE BOMBA PARA IRRIGACION -1(UN) SET DE PUNCION TRANSEPTAL CON VAINA DEFLECTABLE -1(UN) CATETER PARA MAPEO DE ALTA DENSIDAD -1(UN) CATETER DECAPOLAR DEFLECTABLE -1(UN) CATETER DE ABLACION IRRIGAD…",
+     "rubro": "cardiovascular",
+     "apertura": "2027-01-05",
+     "hora": "09:00",
+     "lugar": "PAMI UGL VII La Plata",
+     "trad": {
+      "en": {
+       "objeto": "ADQUISICION DE 1(UN) SET DE BOMBA PARA IRRIGACION -1(UN) SET DE PUNCION TRANSEPTAL CON VAINA DEFLECTABLE -1(UN) CATETER PARA MAPEO DE ALTA DENSIDAD -1(UN) CATETER DECAPOLAR DEFLECTABLE -1(UN) CATETER DE ABLACION IRRIGAD…"
+      }
+     }
+    }
+   ],
+   "renglones_total": 1,
+   "claves": [
+    "pami:EX-2026-116713360--INSSJP-UGLVII#INSSJP:2442/26"
+   ],
+   "fuente": {
+    "nombre": "PAMI – Prestadores (buscador de compras)",
+    "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Electrophysiology: PAMI UGL VII La Plata has one open purchase",
+     "resumen": "PAMI (UGL VII La Plata) has one ongoing purchase for electrophysiology. Opening: 5/1/2027 09:00. Item: 2442/26 (ADQUISICION DE 1(UN) SET DE BOMBA PARA IRRIGACION -1(UN) SET DE PUNCION TRANSEPTAL CON VAINA DEFLECTABLE -1(U…). Detected automatically in PAMI's purchasing search.",
      "accion": "Look up the number in PAMI's purchasing search, download the documents and quote before the opening."
     }
    }
@@ -218,64 +749,6 @@
    }
   },
   {
-   "id": "ar-pami-ugl-vi-capital-federal-diabetes",
-   "nivel": "amarillo",
-   "tipo": "licitacion",
-   "rubro": "diabetes",
-   "etapa": "nueva",
-   "fecha": "2026-12-29",
-   "ambito": "UGL VI Capital Federal",
-   "organismo": "PAMI – UGL VI Capital Federal",
-   "titulo": "Diabetes: PAMI UGL VI Capital Federal tiene 2 compras abiertas",
-   "resumen": "PAMI (UGL VI Capital Federal) tiene en curso 2 compras de diabetes. Aperturas del 30/12/2026 a las 10:00 al 4/1/2027 a las 10:00. Entre ellas: 3891/26 (Sensores freestyle libre plus 2. cant.total: 7); 3905/26 (-SENSOR de glucosa int.continuo FREESTYLE LIBRE PLUS 2 (CANTIDAD 9)). Detectadas automáticamente en el buscador de compras de PAMI.",
-   "accion": "Buscar el número en el buscador de compras de PAMI, bajar el pliego y cotizar antes de la apertura.",
-   "licitaciones": [
-    {
-     "numero": "Compulsa Abreviada 3891/26",
-     "objeto": "Sensores freestyle libre plus 2. cant.total: 7",
-     "rubro": "diabetes",
-     "apertura": "2026-12-30",
-     "hora": "10:00",
-     "lugar": "PAMI UGL VI Capital Federal",
-     "trad": {
-      "en": {
-       "objeto": "Sensores freestyle libre plus 2. cant.total: 7"
-      }
-     }
-    },
-    {
-     "numero": "Compulsa Abreviada 3905/26",
-     "objeto": "-SENSOR de glucosa int.continuo FREESTYLE LIBRE PLUS 2 (CANTIDAD 9)",
-     "rubro": "diabetes",
-     "apertura": "2027-01-04",
-     "hora": "10:00",
-     "lugar": "PAMI UGL VI Capital Federal",
-     "trad": {
-      "en": {
-       "objeto": "-SENSOR de glucosa int.continuo FREESTYLE LIBRE PLUS 2 (CANTIDAD 9)"
-      }
-     }
-    }
-   ],
-   "renglones_total": 2,
-   "claves": [
-    "pami:EX-2026-123662081--INSSJP-UGLVI#INSSJP:3891/26",
-    "pami:EX-2026-124189252--INSSJP-UGLVI#INSSJP:3905/26"
-   ],
-   "fuente": {
-    "nombre": "PAMI – Prestadores (buscador de compras)",
-    "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2"
-   },
-   "automatica": true,
-   "trad": {
-    "en": {
-     "titulo": "Diabetes: PAMI UGL VI Capital Federal has 2 open purchases",
-     "resumen": "PAMI (UGL VI Capital Federal) has 2 ongoing purchases for diabetes. Openings from 30/12/2026 10:00 to 4/1/2027 10:00. Including: 3891/26 (Sensores freestyle libre plus 2. cant.total: 7); 3905/26 (-SENSOR de glucosa int.continuo FREESTYLE LIBRE PLUS 2 (CANTIDAD 9)). Detected automatically in PAMI's purchasing search.",
-     "accion": "Look up the number in PAMI's purchasing search, download the documents and quote before the opening."
-    }
-   }
-  },
-  {
    "id": "ar-pami-ugl-xi-mar-del-plata-diabetes",
    "nivel": "amarillo",
    "tipo": "licitacion",
@@ -329,134 +802,6 @@
     "en": {
      "titulo": "Diabetes: PAMI UGL XI Mar del Plata has 2 open purchases",
      "resumen": "PAMI (UGL XI Mar del Plata) has 2 ongoing purchases for diabetes. Openings from 30/12/2026 11:00 to 5/1/2027 09:00. Including: 2040/26 (SENSORES FREESTYLE); 2050/26 (INSUMOS BOMBA INSULINA). Detected automatically in PAMI's purchasing search.",
-     "accion": "Look up the number in PAMI's purchasing search, download the documents and quote before the opening."
-    }
-   }
-  },
-  {
-   "id": "ar-pami-ugl-xxvii-rio-negro-diabetes",
-   "nivel": "amarillo",
-   "tipo": "licitacion",
-   "rubro": "diabetes",
-   "etapa": "nueva",
-   "fecha": "2026-12-29",
-   "ambito": "UGL XXVII Río Negro",
-   "organismo": "PAMI – UGL XXVII Río Negro",
-   "titulo": "Diabetes: PAMI UGL XXVII Río Negro tiene 7 compras abiertas",
-   "resumen": "PAMI (UGL XXVII Río Negro) tiene en curso 7 compras de diabetes. Aperturas del 30/12/2026 a las 10:00 al 6/1/2027 a las 10:00. Entre ellas: 1834/26 ( UN (1) MEDIDOR DE GLUCOSA FREESTYLE 2 PLUS  SEIS (6) SENSOR FREESTYLE LIBRE 2 PLUS); 1835/26 ( UN (1) MEDIDOR DE GLUCOSA FREESTYLE 2 PLUS  SEIS (6) SENSOR FREESTYLE LIBRE 2 PLUS); 1839/26 ( UN (1) MEDIDOR DE GLUCOSA FREESTYLE 2 PLUS  SEIS (6) SENSOR FREESTYLE LIBRE 2 PLUS). Detectadas automáticamente en el buscador de compras de PAMI.",
-   "accion": "Buscar el número en el buscador de compras de PAMI, bajar el pliego y cotizar antes de la apertura.",
-   "licitaciones": [
-    {
-     "numero": "Compulsa Abreviada 1834/26",
-     "objeto": " UN (1) MEDIDOR DE GLUCOSA FREESTYLE 2 PLUS  SEIS (6) SENSOR FREESTYLE LIBRE 2 PLUS",
-     "rubro": "diabetes",
-     "apertura": "2026-12-30",
-     "hora": "10:00",
-     "lugar": "PAMI UGL XXVII Río Negro",
-     "trad": {
-      "en": {
-       "objeto": " UN (1) MEDIDOR DE GLUCOSA FREESTYLE 2 PLUS  SEIS (6) SENSOR FREESTYLE LIBRE 2 PLUS"
-      }
-     }
-    },
-    {
-     "numero": "Compulsa Abreviada 1835/26",
-     "objeto": " UN (1) MEDIDOR DE GLUCOSA FREESTYLE 2 PLUS  SEIS (6) SENSOR FREESTYLE LIBRE 2 PLUS",
-     "rubro": "diabetes",
-     "apertura": "2026-12-30",
-     "hora": "10:30",
-     "lugar": "PAMI UGL XXVII Río Negro",
-     "trad": {
-      "en": {
-       "objeto": " UN (1) MEDIDOR DE GLUCOSA FREESTYLE 2 PLUS  SEIS (6) SENSOR FREESTYLE LIBRE 2 PLUS"
-      }
-     }
-    },
-    {
-     "numero": "Compulsa Abreviada 1839/26",
-     "objeto": " UN (1) MEDIDOR DE GLUCOSA FREESTYLE 2 PLUS  SEIS (6) SENSOR FREESTYLE LIBRE 2 PLUS",
-     "rubro": "diabetes",
-     "apertura": "2026-12-30",
-     "hora": "11:00",
-     "lugar": "PAMI UGL XXVII Río Negro",
-     "trad": {
-      "en": {
-       "objeto": " UN (1) MEDIDOR DE GLUCOSA FREESTYLE 2 PLUS  SEIS (6) SENSOR FREESTYLE LIBRE 2 PLUS"
-      }
-     }
-    },
-    {
-     "numero": "Compulsa Abreviada 1845/26",
-     "objeto": "SEIS (6) SENSOR FREESTYLE LIBRE 2 PLUS",
-     "rubro": "diabetes",
-     "apertura": "2026-12-30",
-     "hora": "12:30",
-     "lugar": "PAMI UGL XXVII Río Negro",
-     "trad": {
-      "en": {
-       "objeto": "SEIS (6) SENSOR FREESTYLE LIBRE 2 PLUS"
-      }
-     }
-    },
-    {
-     "numero": "Compulsa Abreviada 1856/26",
-     "objeto": " SEIS (6) SENSOR FREESTYLE LIBRE 2 PLUS",
-     "rubro": "diabetes",
-     "apertura": "2027-01-04",
-     "hora": "10:30",
-     "lugar": "PAMI UGL XXVII Río Negro",
-     "trad": {
-      "en": {
-       "objeto": " SEIS (6) SENSOR FREESTYLE LIBRE 2 PLUS"
-      }
-     }
-    },
-    {
-     "numero": "Compulsa Abreviada 1854/26",
-     "objeto": "DOCE (12) SENSOR FREESTYLE LIBRE / 2 PLUS",
-     "rubro": "diabetes",
-     "apertura": "2027-01-05",
-     "hora": "10:30",
-     "lugar": "PAMI UGL XXVII Río Negro",
-     "trad": {
-      "en": {
-       "objeto": "DOCE (12) SENSOR FREESTYLE LIBRE / 2 PLUS"
-      }
-     }
-    },
-    {
-     "numero": "Compulsa Abreviada 1857/26",
-     "objeto": "SEIS (6) SENSOR FREESTYLE LIBRE / 2 PLUS UN (1) LECTOR FREESTYLE 2 PLUS",
-     "rubro": "diabetes",
-     "apertura": "2027-01-06",
-     "hora": "10:00",
-     "lugar": "PAMI UGL XXVII Río Negro",
-     "trad": {
-      "en": {
-       "objeto": "SEIS (6) SENSOR FREESTYLE LIBRE / 2 PLUS UN (1) LECTOR FREESTYLE 2 PLUS"
-      }
-     }
-    }
-   ],
-   "renglones_total": 7,
-   "claves": [
-    "pami:EX-2026-121621098:1834/26",
-    "pami:ex-2026-121273892:1835/26",
-    "pami:EX-2026-121274790:1839/26",
-    "pami:EX-2025-12742596:1845/26",
-    "pami:ex-2025-124107830:1856/26",
-    "pami:EX-2025-20607966:1854/26",
-    "pami:EX-2025-135107436:1857/26"
-   ],
-   "fuente": {
-    "nombre": "PAMI – Prestadores (buscador de compras)",
-    "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2"
-   },
-   "automatica": true,
-   "trad": {
-    "en": {
-     "titulo": "Diabetes: PAMI UGL XXVII Río Negro has 7 open purchases",
-     "resumen": "PAMI (UGL XXVII Río Negro) has 7 ongoing purchases for diabetes. Openings from 30/12/2026 10:00 to 6/1/2027 10:00. Including: 1834/26 ( UN (1) MEDIDOR DE GLUCOSA FREESTYLE 2 PLUS  SEIS (6) SENSOR FREESTYLE LIBRE 2 PLUS); 1835/26 ( UN (1) MEDIDOR DE GLUCOSA FREESTYLE 2 PLUS  SEIS (6) SENSOR FREESTYLE LIBRE 2 PLUS); 1839/26 ( UN (1) MEDIDOR DE GLUCOSA FREESTYLE 2 PLUS  SEIS (6) SENSOR FREESTYLE LIBRE 2 PLUS). Detected automatically in PAMI's purchasing search.",
      "accion": "Look up the number in PAMI's purchasing search, download the documents and quote before the opening."
     }
    }
@@ -1377,50 +1722,6 @@
      "titulo": "Imaging: Buenos Aires City tenders mammography units, C-arms and mobile X-ray equipment for the Fernández, Durand and Pirovano hospitals",
      "resumen": "The city's health ministry is running international tender AR-L1408-P00020 (IDB Loan 5943/OC-AR) in three lots: Lot 1 digital mammography unit (Fernández, Durand, Pirovano), Lot 2 operating-room C-arm, Lot 3 mobile X-ray unit (nine hospitals). Per Query 34 of Clarification Circular No.2 (PLIEG-2026-55273827, 12/10/2026), bid opening was scheduled for December 21, 2026.",
      "accion": "Imaging equipment suppliers: confirm on buenosaires.gob.ar whether the Dec 21 opening took place and follow the resulting record."
-    }
-   }
-  },
-  {
-   "id": "ar-pami-ugl-iii-cordoba-diabetes",
-   "nivel": "amarillo",
-   "tipo": "licitacion",
-   "rubro": "diabetes",
-   "etapa": "nueva",
-   "fecha": "2026-12-23",
-   "ambito": "UGL III Córdoba",
-   "organismo": "PAMI – UGL III Córdoba",
-   "titulo": "Diabetes: PAMI UGL III Córdoba tiene una compra abierta",
-   "resumen": "PAMI (UGL III Córdoba) tiene en curso una compra de diabetes. Apertura: 30/12/2026 a las 09:40. Objeto: 1987/26 (COMPULSA ABREVIADA N° 1987/2026  SII 543643- 544474 RUBRO DIABETOLOGIA EX-2026-123022113- -INSSJP-UGLIII#INS…). Detectadas automáticamente en el buscador de compras de PAMI.",
-   "accion": "Buscar el número en el buscador de compras de PAMI, bajar el pliego y cotizar antes de la apertura.",
-   "licitaciones": [
-    {
-     "numero": "Compulsa Abreviada 1987/26",
-     "objeto": "COMPULSA ABREVIADA N° 1987/2026  SII 543643- 544474 RUBRO DIABETOLOGIA EX-2026-123022113- -INSSJP-UGLIII#INSSJP OBJETO: Adquisición de Insumos detallados en Anexo I",
-     "rubro": "diabetes",
-     "apertura": "2026-12-30",
-     "hora": "09:40",
-     "lugar": "PAMI UGL III Córdoba",
-     "trad": {
-      "en": {
-       "objeto": "COMPULSA ABREVIADA N° 1987/2026  SII 543643- 544474 RUBRO DIABETOLOGIA EX-2026-123022113- -INSSJP-UGLIII#INSSJP OBJETO: Adquisición de Insumos detallados en Anexo I"
-      }
-     }
-    }
-   ],
-   "renglones_total": 1,
-   "claves": [
-    "pami:EX-2026-123022113--INSSJP-UGLIII#INSSJP:1987/26"
-   ],
-   "fuente": {
-    "nombre": "PAMI – Prestadores (buscador de compras)",
-    "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2"
-   },
-   "automatica": true,
-   "trad": {
-    "en": {
-     "titulo": "Diabetes: PAMI UGL III Córdoba has one open purchase",
-     "resumen": "PAMI (UGL III Córdoba) has one ongoing purchase for diabetes. Opening: 30/12/2026 09:40. Item: 1987/26 (COMPULSA ABREVIADA N° 1987/2026  SII 543643- 544474 RUBRO DIABETOLOGIA EX-2026-123022113- -INSSJP-UGLIII#INS…). Detected automatically in PAMI's purchasing search.",
-     "accion": "Look up the number in PAMI's purchasing search, download the documents and quote before the opening."
     }
    }
   },
@@ -6843,49 +7144,6 @@
     }
    },
    "accion": "Proveedores de mesas quirúrgicas y equipamiento bariátrico: seguir concursos de precios similares en hospitales municipales bonaerenses."
-  },
-  {
-   "id": "ar-garrahan-pca-113-ecmo-cirugia-cardiovascular-dic2026",
-   "nivel": "amarillo",
-   "tipo": "licitacion",
-   "rubro": "cardiovascular",
-   "fecha": "2026-12-30",
-   "ambito": "Ciudad Autónoma de Buenos Aires",
-   "organismo": "Hospital Garrahan",
-   "titulo": "El Hospital Garrahan licita cánulas para ECMO y cirugía cardiovascular; apertura el 8 de enero",
-   "resumen": "El Hospital Garrahan tramita el llamado PCA-113 para la adquisición de cánulas para ECMO (oxigenación por membrana extracorpórea) y cirugía cardiovascular. La apertura de ofertas está fijada para el 8 de enero de 2027 a las 10:00 horas.",
-   "accion": "Proveedores de cánulas de ECMO e insumos de cirugía cardiovascular: presentar oferta en el portal de compras del Garrahan antes de la apertura.",
-   "fuente": {
-    "nombre": "Hospital Garrahan - Portal de Compras",
-    "url": "https://compras.garrahan.gov.ar/Licitaciones/Llamado"
-   },
-   "etapa": "nueva",
-   "claves": [
-    "PCA-113"
-   ],
-   "renglones_total": 1,
-   "licitaciones": [
-    {
-     "numero": "PCA-113",
-     "objeto": "Cánulas para ECMO y cirugía cardiovascular",
-     "apertura": "2027-01-08",
-     "hora": "10:00",
-     "lugar": "Hospital Garrahan - Oficina de Compras",
-     "rubro": "cardiovascular",
-     "trad": {
-      "en": {
-       "objeto": "ECMO cannulas and cardiovascular surgery supplies"
-      }
-     }
-    }
-   ],
-   "trad": {
-    "en": {
-     "titulo": "Hospital Garrahan tenders ECMO and cardiovascular surgery cannulas; opening on January 8",
-     "resumen": "Hospital Garrahan is running process PCA-113 to procure cannulas for ECMO (extracorporeal membrane oxygenation) and cardiovascular surgery. Bid opening is set for January 8, 2027 at 10:00.",
-     "accion": "Suppliers of ECMO cannulas and cardiovascular surgery supplies should submit bids on the Garrahan procurement portal before the opening."
-    }
-   }
   }
  ]
 }
