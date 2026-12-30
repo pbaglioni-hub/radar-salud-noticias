@@ -6843,6 +6843,49 @@
     }
    },
    "accion": "Proveedores de mesas quirúrgicas y equipamiento bariátrico: seguir concursos de precios similares en hospitales municipales bonaerenses."
+  },
+  {
+   "id": "ar-garrahan-pca-113-ecmo-cirugia-cardiovascular-dic2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-12-30",
+   "ambito": "Ciudad Autónoma de Buenos Aires",
+   "organismo": "Hospital Garrahan",
+   "titulo": "El Hospital Garrahan licita cánulas para ECMO y cirugía cardiovascular; apertura el 8 de enero",
+   "resumen": "El Hospital Garrahan tramita el llamado PCA-113 para la adquisición de cánulas para ECMO (oxigenación por membrana extracorpórea) y cirugía cardiovascular. La apertura de ofertas está fijada para el 8 de enero de 2027 a las 10:00 horas.",
+   "accion": "Proveedores de cánulas de ECMO e insumos de cirugía cardiovascular: presentar oferta en el portal de compras del Garrahan antes de la apertura.",
+   "fuente": {
+    "nombre": "Hospital Garrahan - Portal de Compras",
+    "url": "https://compras.garrahan.gov.ar/Licitaciones/Llamado"
+   },
+   "etapa": "nueva",
+   "claves": [
+    "PCA-113"
+   ],
+   "renglones_total": 1,
+   "licitaciones": [
+    {
+     "numero": "PCA-113",
+     "objeto": "Cánulas para ECMO y cirugía cardiovascular",
+     "apertura": "2027-01-08",
+     "hora": "10:00",
+     "lugar": "Hospital Garrahan - Oficina de Compras",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "ECMO cannulas and cardiovascular surgery supplies"
+      }
+     }
+    }
+   ],
+   "trad": {
+    "en": {
+     "titulo": "Hospital Garrahan tenders ECMO and cardiovascular surgery cannulas; opening on January 8",
+     "resumen": "Hospital Garrahan is running process PCA-113 to procure cannulas for ECMO (extracorporeal membrane oxygenation) and cardiovascular surgery. Bid opening is set for January 8, 2027 at 10:00.",
+     "accion": "Suppliers of ECMO cannulas and cardiovascular surgery supplies should submit bids on the Garrahan procurement portal before the opening."
+    }
+   }
   }
  ]
 }
