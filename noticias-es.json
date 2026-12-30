@@ -223,6 +223,51 @@
    }
   },
   {
+   "id": "es-placsp-21226768",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-29",
+   "ambito": "España",
+   "organismo": "Consellería de Sanidade- SERGAS",
+   "titulo": "Soporte circulatorio: Consellería de Sanidade- SERGAS licita 1 renglón cardiovascular por 4.138.200 €",
+   "resumen": "Consellería de Sanidade- SERGAS publicó \"SER-2027-0002: Suministro sucesivo, mediante acuerdo marco con un único empresario, de bombas de circulación extracorpórea con destino a hospitales del Servicio Gallego de Salud.\" (1 renglón). Productos: soporte circulatorio. Valor estimado de los renglones cardiovasculares: 4.138.200 €. Cierre de ofertas: 28/1/2027 14:00. Detectado automáticamente en PLACSP.",
+   "accion": "Proveedores de soporte circulatorio: revisar los renglones y los anexos y ofertar antes del 28/1/2027.",
+   "licitaciones": [
+    {
+     "numero": "Lote 0 (PLACSP 21226768)",
+     "objeto": "L0 - SER-2027-0002: Suministro sucesivo, mediante acuerdo marco con un único empresario, de bombas de cir ...",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "L0 - SER-2027-0002: Suministro sucesivo, mediante acuerdo marco con un único empresario, de bombas de cir ..."
+      }
+     },
+     "apertura": "2027-01-28",
+     "lugar": "PLACSP · cierre de ofertas"
+    }
+   ],
+   "renglones_total": 1,
+   "claves": [
+    "placsp:21226768",
+    "exp:es:PcPG/2026/829962"
+   ],
+   "anexos": [],
+   "fuente": {
+    "nombre": "Plataforma de Contratación del Sector Público – expediente PcPG/2026/829962",
+    "url": "https://www.contratosdegalicia.gal/licitacion?N=829962"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Circulatory support: Consellería de Sanidade- SERGAS tenders 1 cardiovascular item worth 4.138.200 €",
+     "resumen": "Consellería de Sanidade- SERGAS published \"SER-2027-0002: Suministro sucesivo, mediante acuerdo marco con un único empresario, de bombas de circulación extracorpórea con destino a hospitales del Servicio Gallego de Salud.\" (1 item). Products: circulatory support. Estimated value of the cardiovascular items: 4.138.200 €. Bid deadline: 28/1/2027 14:00. Detected automatically on PLACSP.",
+     "accion": "Suppliers of circulatory support: review the items and attachments and bid before 28/1/2027."
+    }
+   }
+  },
+  {
    "id": "es-ted-201f56c0-2797-49ff-ba92-83dfd5a48132-imagenes",
    "nivel": "amarillo",
    "tipo": "licitacion",
@@ -230,9 +275,9 @@
    "etapa": "nueva",
    "fecha": "2026-12-23",
    "ambito": "Vitoria-Gasteiz",
-   "organismo": "OSAKIDETZA - Servicio Vasco de Salud - Organización Central",
-   "titulo": "Diagnóstico por imágenes: OSAKIDETZA - Servicio Vasco de Salud - Organización Central licita 2 renglones de diagnóstico por imágenes por 8.435.000 €",
-   "resumen": "OSAKIDETZA - Servicio Vasco de Salud - Organización Central publicó \"Suministro equipamiento alta tecnología para el edificio Protonterapia_Euskadi\" (2 renglones). Productos: diagnóstico por imágenes. Valor estimado de los renglones de diagnóstico por imágenes: 8.435.000 €. Cierre de ofertas: 21/1/2027. Detectado automáticamente en TED y PLACSP.",
+   "organismo": "OSAKIDETZA - Servicio Vasco de Salud -Director General",
+   "titulo": "Diagnóstico por imágenes: OSAKIDETZA - Servicio Vasco de Salud -Director General licita 3 renglones de diagnóstico por imágenes por 8.435.000 €",
+   "resumen": "OSAKIDETZA - Servicio Vasco de Salud -Director General publicó \"Suministro equipamiento alta tecnología para el edificio Protonterapia_Euskadi\" (3 renglones). Productos: diagnóstico por imágenes. Valor estimado de los renglones de diagnóstico por imágenes: 8.435.000 €. Cierre de ofertas: 21/1/2027 12:00. Detectado automáticamente en TED y PLACSP.",
    "accion": "Proveedores de diagnóstico por imágenes: revisar los renglones y los anexos y ofertar antes del 21/1/2027.",
    "licitaciones": [
     {
@@ -249,6 +294,18 @@
     },
     {
      "numero": "Lote 675867 (TED 896389-2026)",
+     "objeto": "Resonancia Magnética para el edificio Protonterapia Euskadi",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "Resonancia Magnética para el edificio Protonterapia Euskadi"
+      }
+     },
+     "apertura": "2027-01-21",
+     "lugar": "TED · cierre de ofertas"
+    },
+    {
+     "numero": "Lote 676701 (TED 896389-2026)",
      "objeto": "Resonancia Magnética para el edificio Protonterapia Euskadi",
      "rubro": "imagenes",
      "trad": {
@@ -276,13 +333,13 @@
    ],
    "fuente": {
     "nombre": "TED (Diario Oficial de la UE) – 896389-2026",
-    "url": "https://ted.europa.eu/es/notice/-/detail/896389-2026"
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/exposakisap2026001742/es_doc/index.html"
    },
    "automatica": true,
    "trad": {
     "en": {
-     "titulo": "Diagnostic imaging: OSAKIDETZA - Servicio Vasco de Salud - Organización Central tenders 2 imaging items worth 8.435.000 €",
-     "resumen": "OSAKIDETZA - Servicio Vasco de Salud - Organización Central published \"Suministro equipamiento alta tecnología para el edificio Protonterapia_Euskadi\" (2 items). Products: diagnostic imaging. Estimated value of the imaging items: 8.435.000 €. Bid deadline: 21/1/2027. Detected automatically on TED and PLACSP.",
+     "titulo": "Diagnostic imaging: OSAKIDETZA - Servicio Vasco de Salud -Director General tenders 3 imaging items worth 8.435.000 €",
+     "resumen": "OSAKIDETZA - Servicio Vasco de Salud -Director General published \"Suministro equipamiento alta tecnología para el edificio Protonterapia_Euskadi\" (3 items). Products: diagnostic imaging. Estimated value of the imaging items: 8.435.000 €. Bid deadline: 21/1/2027 12:00. Detected automatically on TED and PLACSP.",
      "accion": "Suppliers of diagnostic imaging: review the items and attachments and bid before 21/1/2027."
     }
    }
@@ -1775,7 +1832,7 @@
    ],
    "fuente": {
     "nombre": "TED (Diario Oficial de la UE) – 905710-2026",
-    "url": "https://ted.europa.eu/es/notice/-/detail/905710-2026"
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qbg3omsHeD65HQrHoP3G5A%3D%3D"
    },
    "automatica": true,
    "trad": {
