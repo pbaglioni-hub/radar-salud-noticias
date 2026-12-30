@@ -1,6 +1,823 @@
 {
- "actualizado": "2026-12-29",
+ "actualizado": "2026-12-30",
  "noticias": [
+  {
+   "id": "it-ted-29149d8c-2d3a-46a8-8ae8-d750a3cbd1a1-imagenes",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "imagenes",
+   "etapa": "nueva",
+   "fecha": "2026-12-30",
+   "ambito": "Firenze",
+   "organismo": "ESTAR - Ente di Supporto Tecnico Amministrativo Regionale",
+   "titulo": "Diagnóstico por imágenes: ESTAR - Ente di Supporto Tecnico Amministrativo Regionale licita 1 renglón de diagnóstico por imágenes por 27.308.738 €",
+   "resumen": "ESTAR - Ente di Supporto Tecnico Amministrativo Regionale publicó \"PROCEDURA APERTA PER LA STIPULA DI UN ACCORDO QUADRO QUADRIENNALE AVENTE AD OGGETTO LA FORNITURA DI TOMOGRAFI A RISONANZA MAGNETICA 1,5 TESLA, IN ACQUISTO E NOLEGGIO OPERATIVO, DA DESTINARE ALLE AA.SS\" (1 renglón). Productos: diagnóstico por imágenes. Valor estimado de los renglones de diagnóstico por imágenes: 27.308.738 €. Cierre de ofertas: 16/2/2027. Detectado automáticamente en TED.",
+   "accion": "Proveedores de diagnóstico por imágenes: revisar los renglones y los anexos y ofertar antes del 16/2/2027.",
+   "licitaciones": [
+    {
+     "numero": "Lote 1 (TED 908027-2026)",
+     "objeto": "Tomografo a risonanza magnetica 1.5 Tesla in acquisto/noleggio",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "Tomografo a risonanza magnetica 1.5 Tesla in acquisto/noleggio"
+      }
+     },
+     "apertura": "2027-02-16",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "27.308.738 €"
+    }
+   ],
+   "renglones_total": 1,
+   "claves": [
+    "ted:908027-2026",
+    "tedproc:29149d8c-2d3a-46a8-8ae8-d750a3cbd1a1"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 908027-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/908027-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 908027-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/908027-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Diagnostic imaging: ESTAR - Ente di Supporto Tecnico Amministrativo Regionale tenders 1 imaging item worth 27.308.738 €",
+     "resumen": "ESTAR - Ente di Supporto Tecnico Amministrativo Regionale published \"PROCEDURA APERTA PER LA STIPULA DI UN ACCORDO QUADRO QUADRIENNALE AVENTE AD OGGETTO LA FORNITURA DI TOMOGRAFI A RISONANZA MAGNETICA 1,5 TESLA, IN ACQUISTO E NOLEGGIO OPERATIVO, DA DESTINARE ALLE AA.SS\" (1 item). Products: diagnostic imaging. Estimated value of the imaging items: 27.308.738 €. Bid deadline: 16/2/2027. Detected automatically on TED.",
+     "accion": "Suppliers of diagnostic imaging: review the items and attachments and bid before 16/2/2027."
+    }
+   }
+  },
+  {
+   "id": "it-ted-3d7a2024-e4f4-4bf1-a669-b8d2607737f7-cirugia",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cirugia",
+   "etapa": "nueva",
+   "fecha": "2026-12-30",
+   "ambito": "Catanzaro",
+   "organismo": "Centro interdipartimentale Di Servizi - CIS",
+   "titulo": "Cirugía general: Centro interdipartimentale Di Servizi - CIS licita 1 renglón de cirugía general por 4.207.500 €",
+   "resumen": "Centro interdipartimentale Di Servizi - CIS publicó \"Procedura aperta per la fornitura di un sistema robotico chirurgico multiporta di ultima generazione destinato ad attività didattiche, formative e di ricerca e ad attività clinico-assistenziali e relativa installazione,…\" (1 renglón). Productos: cirugía general. Valor estimado de los renglones de cirugía general: 4.207.500 €. Cierre de ofertas: 18/2/2027. Detectado automáticamente en TED.",
+   "accion": "Proveedores de cirugía general: revisar los renglones y los anexos y ofertar antes del 18/2/2027.",
+   "licitaciones": [
+    {
+     "numero": "Lote 1 (TED 910352-2026)",
+     "objeto": "Procedura aperta per la fornitura di un sistema robotico chirurgico multiporta di ultima generazione destinato ad attività didattiche, formative e di ricerca e ad attività clinico-assistenziali e relativa installazione,…",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Procedura aperta per la fornitura di un sistema robotico chirurgico multiporta di ultima generazione destinato ad attività didattiche, formative e di ricerca e ad attività clinico-assistenziali e relativa installazione,…"
+      }
+     },
+     "apertura": "2027-02-18",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "4.207.500 €"
+    }
+   ],
+   "renglones_total": 1,
+   "claves": [
+    "ted:910352-2026",
+    "tedproc:3d7a2024-e4f4-4bf1-a669-b8d2607737f7"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 910352-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/910352-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 910352-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/910352-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "General surgery: Centro interdipartimentale Di Servizi - CIS tenders 1 general surgery item worth 4.207.500 €",
+     "resumen": "Centro interdipartimentale Di Servizi - CIS published \"Procedura aperta per la fornitura di un sistema robotico chirurgico multiporta di ultima generazione destinato ad attività didattiche, formative e di ricerca e ad attività clinico-assistenziali e relativa installazione,…\" (1 item). Products: general surgery. Estimated value of the general surgery items: 4.207.500 €. Bid deadline: 18/2/2027. Detected automatically on TED.",
+     "accion": "Suppliers of general surgery: review the items and attachments and bid before 18/2/2027."
+    }
+   }
+  },
+  {
+   "id": "it-ted-7d110d7f-ea87-419a-997a-6179d378a2c1",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-30",
+   "ambito": "Albano Laziale",
+   "organismo": "ASL Roma 6",
+   "titulo": "Hemodinamia, electrofisiología, endoprótesis / aorta y más: ASL Roma 6 licita 36 renglones cardiovasculares por 5.232.283 €",
+   "resumen": "ASL Roma 6 publicó \"Gara radiologia interventistica\" (36 de 127 renglones son cardiovasculares). Productos: hemodinamia, electrofisiología, endoprótesis / aorta y más. Valor estimado de los renglones cardiovasculares: 5.232.283 €. Cierre de ofertas: 6/2/2027. Detectado automáticamente en TED.",
+   "accion": "Proveedores de hemodinamia, electrofisiología, endoprótesis / aorta y más: revisar los renglones y los anexos y ofertar antes del 6/2/2027.",
+   "licitaciones": [
+    {
+     "numero": "Lote 1 (TED 908026-2026)",
+     "objeto": "KIT ANGIOGRAFIA FEMORALE/RADIALE",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "KIT ANGIOGRAFIA FEMORALE/RADIALE"
+      }
+     },
+     "apertura": "2027-02-06",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "80.360 €"
+    },
+    {
+     "numero": "Lote 4 (TED 908026-2026)",
+     "objeto": "KIT COPERTURA TAVOLO ANGIOGRAFICO NON STERILE",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "KIT COPERTURA TAVOLO ANGIOGRAFICO NON STERILE"
+      }
+     },
+     "apertura": "2027-02-06",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "3143 €"
+    },
+    {
+     "numero": "Lote 8 (TED 908026-2026)",
+     "objeto": "SISTEMA PER TERMOABLAZIONE A RADIOFREQUENZA",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "SISTEMA PER TERMOABLAZIONE A RADIOFREQUENZA"
+      }
+     },
+     "apertura": "2027-02-06",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "150.333 €"
+    },
+    {
+     "numero": "Lote 9 (TED 908026-2026)",
+     "objeto": "SISTEMA PER CRIOABLAZIONE",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "SISTEMA PER CRIOABLAZIONE"
+      }
+     },
+     "apertura": "2027-02-06",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "49.200 €"
+    },
+    {
+     "numero": "Lote 33 (TED 908026-2026)",
+     "objeto": "STENT GRAFT PER TIPS RICOPERTO",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "STENT GRAFT PER TIPS RICOPERTO"
+      }
+     },
+     "apertura": "2027-02-06",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "54.667 €"
+    },
+    {
+     "numero": "Lote 37 (TED 908026-2026)",
+     "objeto": "GUIDE ANGIOGRAFICHE IDROFILE",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "GUIDE ANGIOGRAFICHE IDROFILE"
+      }
+     },
+     "apertura": "2027-02-06",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "990.013 €"
+    },
+    {
+     "numero": "Lote 40 (TED 908026-2026)",
+     "objeto": "INTRODUTTORI VASCOLARI FEMORALI",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "INTRODUTTORI VASCOLARI FEMORALI"
+      }
+     },
+     "apertura": "2027-02-06",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "188.600 €"
+    },
+    {
+     "numero": "Lote 41 (TED 908026-2026)",
+     "objeto": "INTRODUTTORI VASCOLARI RADIALI",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "INTRODUTTORI VASCOLARI RADIALI"
+      }
+     },
+     "apertura": "2027-02-06",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "21.320 €"
+    },
+    {
+     "numero": "Lote 45 (TED 908026-2026)",
+     "objeto": "CATETERI ANGIOGRAFICI DIAGNOSTICI IDROFILICI",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "CATETERI ANGIOGRAFICI DIAGNOSTICI IDROFILICI"
+      }
+     },
+     "apertura": "2027-02-06",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "60.133 €"
+    },
+    {
+     "numero": "Lote 47 (TED 908026-2026)",
+     "objeto": "MICROCATETERE COMPLETO DI GUIDA PER EMBOLIZZAZIONI SUPERSELETTIVE",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "MICROCATETERE COMPLETO DI GUIDA PER EMBOLIZZAZIONI SUPERSELETTIVE"
+      }
+     },
+     "apertura": "2027-02-06",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "720.233 €"
+    },
+    {
+     "numero": "Lote 48 (TED 908026-2026)",
+     "objeto": "MICROCATETERE PER EMBOLIZZAZIONI DISTALI",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "MICROCATETERE PER EMBOLIZZAZIONI DISTALI"
+      }
+     },
+     "apertura": "2027-02-06",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "278.800 €"
+    },
+    {
+     "numero": "Lote 54 (TED 908026-2026)",
+     "objeto": "CATETERE A PALLONCINO RAPID EXCHANGE ARTI INFERIORI",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "CATETERE A PALLONCINO RAPID EXCHANGE ARTI INFERIORI"
+      }
+     },
+     "apertura": "2027-02-06",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "30.067 €"
+    },
+    {
+     "numero": "Lote 55 (TED 908026-2026)",
+     "objeto": "CATETERE A PALLONCINO RAPID EXCHANGE PER CAROTIDE",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "CATETERE A PALLONCINO RAPID EXCHANGE PER CAROTIDE"
+      }
+     },
+     "apertura": "2027-02-06",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "103.867 €"
+    },
+    {
+     "numero": "Lote 56 (TED 908026-2026)",
+     "objeto": "CATETERE A PALLONCINO PER LITOTRISSIA",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "CATETERE A PALLONCINO PER LITOTRISSIA"
+      }
+     },
+     "apertura": "2027-02-06",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "410.000 €"
+    },
+    {
+     "numero": "Lote 57 (TED 908026-2026)",
+     "objeto": "SCORING BALLOON",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "SCORING BALLOON"
+      }
+     },
+     "apertura": "2027-02-06",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "54.667 €"
+    },
+    {
+     "numero": "Lote 58 (TED 908026-2026)",
+     "objeto": "CUTTING BALLOON",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "CUTTING BALLOON"
+      }
+     },
+     "apertura": "2027-02-06",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "19.133 €"
+    },
+    {
+     "numero": "Lote 59 (TED 908026-2026)",
+     "objeto": "CATETERE A PALLONCINO A RILASCIO DI FARMACO RIVESTIMENTO PACLITAXEL",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "CATETERE A PALLONCINO A RILASCIO DI FARMACO RIVESTIMENTO PACLITAXEL"
+      }
+     },
+     "apertura": "2027-02-06",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "153.067 €"
+    },
+    {
+     "numero": "Lote 60 (TED 908026-2026)",
+     "objeto": "CATETERE A PALLONCINO A RILASCIO DI FARMACO RIVESTIMENTO SIROLIMUS",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "CATETERE A PALLONCINO A RILASCIO DI FARMACO RIVESTIMENTO SIROLIMUS"
+      }
+     },
+     "apertura": "2027-02-06",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "153.067 €"
+    },
+    {
+     "numero": "Lote 69 (TED 908026-2026)",
+     "objeto": "KIT ANGIOGRAFICO PER SISTEMA INIEZIONE MEZZO DI CONTRASTO AUTOMATICO PER INIETTORE",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "KIT ANGIOGRAFICO PER SISTEMA INIEZIONE MEZZO DI CONTRASTO AUTOMATICO PER INIETTORE"
+      }
+     },
+     "apertura": "2027-02-06",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "23.916 €"
+    },
+    {
+     "numero": "Lote 70 (TED 908026-2026)",
+     "objeto": "LINEA MONOUSO SET ANGIOGRAFIA PER INIEZIONE DI ANIDRIDE CARBONICA IN ANGIOGRAFIA",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "LINEA MONOUSO SET ANGIOGRAFIA PER INIEZIONE DI ANIDRIDE CARBONICA IN ANGIOGRAFIA"
+      }
+     },
+     "apertura": "2027-02-06",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "53.573 €"
+    },
+    {
+     "numero": "Lote 81 (TED 908026-2026)",
+     "objeto": "SISTEMA ATERECTOMIA MANUALE",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "SISTEMA ATERECTOMIA MANUALE"
+      }
+     },
+     "apertura": "2027-02-06",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "102.500 €"
+    },
+    {
+     "numero": "Lote 84 (TED 908026-2026)",
+     "objeto": "SISTEMA DI RILEVAZIONE IMMAGINI IVUS",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "SISTEMA DI RILEVAZIONE IMMAGINI IVUS"
+      }
+     },
+     "apertura": "2027-02-06",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "43.733 €"
+    },
+    {
+     "numero": "Lote 85 (TED 908026-2026)",
+     "objeto": "SISTEMA DI RIENTRO IVUS GUIDATO",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "SISTEMA DI RIENTRO IVUS GUIDATO"
+      }
+     },
+     "apertura": "2027-02-06",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "54.667 €"
+    },
+    {
+     "numero": "Lote 87 (TED 908026-2026)",
+     "objeto": "MICROCATETERE DI SUPPORTO PER RIVASCOLARIZZAZIONE",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "MICROCATETERE DI SUPPORTO PER RIVASCOLARIZZAZIONE"
+      }
+     },
+     "apertura": "2027-02-06",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "91.840 €"
+    },
+    {
+     "numero": "Lote 97 (TED 908026-2026)",
+     "objeto": "AGENTE EMBOLIZZANTE PER ABLAZIONE VENOSA",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "AGENTE EMBOLIZZANTE PER ABLAZIONE VENOSA"
+      }
+     },
+     "apertura": "2027-02-06",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "6833 €"
+    },
+    {
+     "numero": "Lote 98 (TED 908026-2026)",
+     "objeto": "SISTEMA PER TERMOABLAZIONE VENOSA A LASER",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "SISTEMA PER TERMOABLAZIONE VENOSA A LASER"
+      }
+     },
+     "apertura": "2027-02-06",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "82.000 €"
+    },
+    {
+     "numero": "Lote 99 (TED 908026-2026)",
+     "objeto": "SISTEMA PER TERMOABLAZIONE VENOSA A RADIOFREQUENZA",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "SISTEMA PER TERMOABLAZIONE VENOSA A RADIOFREQUENZA"
+      }
+     },
+     "apertura": "2027-02-06",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "205.000 €"
+    },
+    {
+     "numero": "Lote 111 (TED 908026-2026)",
+     "objeto": "MICROCATETERE DA SUPPORTO PER TROMBECTOMIA",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "MICROCATETERE DA SUPPORTO PER TROMBECTOMIA"
+      }
+     },
+     "apertura": "2027-02-06",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "61.500 €"
+    },
+    {
+     "numero": "Lote 113 (TED 908026-2026)",
+     "objeto": "STENTRIEVER",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "STENTRIEVER"
+      }
+     },
+     "apertura": "2027-02-06",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "353.967 €"
+    },
+    {
+     "numero": "Lote 114 (TED 908026-2026)",
+     "objeto": "STENTRIEVER PER COAGULI DURI",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "STENTRIEVER PER COAGULI DURI"
+      }
+     },
+     "apertura": "2027-02-06",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "151.700 €"
+    },
+    {
+     "numero": "Lote 115 (TED 908026-2026)",
+     "objeto": "TROMBECTOMIA MECCANICA MICROCATETERE A SINGOLO LUME PER STENTRIEVER",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "TROMBECTOMIA MECCANICA MICROCATETERE A SINGOLO LUME PER STENTRIEVER"
+      }
+     },
+     "apertura": "2027-02-06",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "21.867 €"
+    },
+    {
+     "numero": "Lote 121 (TED 908026-2026)",
+     "objeto": "STENT A DIVERSIONE DI FLUSSO",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "STENT A DIVERSIONE DI FLUSSO"
+      }
+     },
+     "apertura": "2027-02-06",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "136.667 €"
+    },
+    {
+     "numero": "Lote 122 (TED 908026-2026)",
+     "objeto": "STENT CAROTIDEO A MAGLIE STRETTE",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "STENT CAROTIDEO A MAGLIE STRETTE"
+      }
+     },
+     "apertura": "2027-02-06",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "131.200 €"
+    },
+    {
+     "numero": "Lote 124 (TED 908026-2026)",
+     "objeto": "STENT VENOSO RICOPERTO",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "STENT VENOSO RICOPERTO"
+      }
+     },
+     "apertura": "2027-02-06",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "82.000 €"
+    },
+    {
+     "numero": "Lote 125 (TED 908026-2026)",
+     "objeto": "STENT VENOSO NON RICOPERTO",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "STENT VENOSO NON RICOPERTO"
+      }
+     },
+     "apertura": "2027-02-06",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "82.000 €"
+    },
+    {
+     "numero": "Lote 127 (TED 908026-2026)",
+     "objeto": "STENT PREMONATO PER STENOSI ARTERIE RENALI",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "STENT PREMONATO PER STENOSI ARTERIE RENALI"
+      }
+     },
+     "apertura": "2027-02-06",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "26.650 €"
+    }
+   ],
+   "renglones_total": 127,
+   "claves": [
+    "ted:908026-2026",
+    "tedproc:7d110d7f-ea87-419a-997a-6179d378a2c1"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 908026-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/908026-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 908026-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/908026-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Cath lab supplies, electrophysiology, endografts / aorta and more: ASL Roma 6 tenders 36 cardiovascular items worth 5.232.283 €",
+     "resumen": "ASL Roma 6 published \"Gara radiologia interventistica\" (36 of 127 items are cardiovascular). Products: cath lab supplies, electrophysiology, endografts / aorta and more. Estimated value of the cardiovascular items: 5.232.283 €. Bid deadline: 6/2/2027. Detected automatically on TED.",
+     "accion": "Suppliers of cath lab supplies, electrophysiology, endografts / aorta and more: review the items and attachments and bid before 6/2/2027."
+    }
+   }
+  },
+  {
+   "id": "it-ted-7d110d7f-ea87-419a-997a-6179d378a2c1-imagenes",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "imagenes",
+   "etapa": "nueva",
+   "fecha": "2026-12-30",
+   "ambito": "Albano Laziale",
+   "organismo": "ASL Roma 6",
+   "titulo": "Diagnóstico por imágenes: ASL Roma 6 licita 1 renglón de diagnóstico por imágenes por 10.250 €",
+   "resumen": "ASL Roma 6 publicó \"Gara radiologia interventistica\" (1 de 127 renglones son de diagnóstico por imágenes). Productos: diagnóstico por imágenes. Valor estimado de los renglones de diagnóstico por imágenes: 10.250 €. Cierre de ofertas: 6/2/2027. Detectado automáticamente en TED.",
+   "accion": "Proveedores de diagnóstico por imágenes: revisar los renglones y los anexos y ofertar antes del 6/2/2027.",
+   "licitaciones": [
+    {
+     "numero": "Lote 29 (TED 908026-2026)",
+     "objeto": "KIT GASTROSTOMIA PERCUTANEA A INTRODUZIONE RADIOLOGICA (RIG).",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "KIT GASTROSTOMIA PERCUTANEA A INTRODUZIONE RADIOLOGICA (RIG)."
+      }
+     },
+     "apertura": "2027-02-06",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "10.250 €"
+    }
+   ],
+   "renglones_total": 127,
+   "claves": [
+    "ted:908026-2026",
+    "tedproc:7d110d7f-ea87-419a-997a-6179d378a2c1"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 908026-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/908026-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 908026-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/908026-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Diagnostic imaging: ASL Roma 6 tenders 1 imaging item worth 10.250 €",
+     "resumen": "ASL Roma 6 published \"Gara radiologia interventistica\" (1 of 127 items are imaging). Products: diagnostic imaging. Estimated value of the imaging items: 10.250 €. Bid deadline: 6/2/2027. Detected automatically on TED.",
+     "accion": "Suppliers of diagnostic imaging: review the items and attachments and bid before 6/2/2027."
+    }
+   }
+  },
+  {
+   "id": "it-ted-7d110d7f-ea87-419a-997a-6179d378a2c1-cirugia",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cirugia",
+   "etapa": "nueva",
+   "fecha": "2026-12-30",
+   "ambito": "Albano Laziale",
+   "organismo": "ASL Roma 6",
+   "titulo": "Cirugía general: ASL Roma 6 licita 1 renglón de cirugía general por 307.500 €",
+   "resumen": "ASL Roma 6 publicó \"Gara radiologia interventistica\" (1 de 127 renglones son de cirugía general). Productos: cirugía general. Valor estimado de los renglones de cirugía general: 307.500 €. Cierre de ofertas: 6/2/2027. Detectado automáticamente en TED.",
+   "accion": "Proveedores de cirugía general: revisar los renglones y los anexos y ofertar antes del 6/2/2027.",
+   "licitaciones": [
+    {
+     "numero": "Lote 79 (TED 908026-2026)",
+     "objeto": "SISTEMI DI CHIUSURA PERCUTANEA CON FILO DI SUTURA",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "SISTEMI DI CHIUSURA PERCUTANEA CON FILO DI SUTURA"
+      }
+     },
+     "apertura": "2027-02-06",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "307.500 €"
+    }
+   ],
+   "renglones_total": 127,
+   "claves": [
+    "ted:908026-2026",
+    "tedproc:7d110d7f-ea87-419a-997a-6179d378a2c1"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 908026-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/908026-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 908026-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/908026-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "General surgery: ASL Roma 6 tenders 1 general surgery item worth 307.500 €",
+     "resumen": "ASL Roma 6 published \"Gara radiologia interventistica\" (1 of 127 items are general surgery). Products: general surgery. Estimated value of the general surgery items: 307.500 €. Bid deadline: 6/2/2027. Detected automatically on TED.",
+     "accion": "Suppliers of general surgery: review the items and attachments and bid before 6/2/2027."
+    }
+   }
+  },
+  {
+   "id": "it-ted-8f4fde92-2879-4eb4-862f-562e83ddff3f",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "adjudicacion",
+   "fecha": "2026-12-30",
+   "ambito": "Torino",
+   "organismo": "A.O.U. Città della Salute e della Scienza di Torino",
+   "titulo": "Soporte circulatorio: A.O.U. Città della Salute e della Scienza di Torino adjudica 1 renglón cardiovascular por 2.232.500 €",
+   "resumen": "A.O.U. Città della Salute e della Scienza di Torino publicó \"FORNITURA IN SERVICE DI N. 2 SISTEMI PER OSSIGENAZIONE EXTRACORPOREA A MEMBRANA (ECMO) PORTATILI E RELATIVO MATERIALE DEDICATO, ACCESSORI E QUANT’ALTRO, PER 48 MESI, EVENTUALMENTE RINNOVABILE DI 24 MESI, OCCORRENTE AL B…\" (1 renglón). Productos: soporte circulatorio. Valor estimado de los renglones cardiovasculares: 2.232.500 €. Adjudicatarios: EUROSETS SRL. Detectado automáticamente en TED.",
+   "accion": "Revisar los renglones y los anexos del proceso.",
+   "licitaciones": [
+    {
+     "numero": "Lote 1 (TED 909480-2026)",
+     "objeto": "FORNITURA IN SERVICE DI N. 2 SISTEMI PER OSSIGENAZIONE EXTRACORPOREA A MEMBRANA (ECMO) PORTATILI E RELATIVO MATERIALE DEDICATO, ACCESSORI E QUANT’ALTRO, PER 48 MESI, EVENTUALMENTE RINNOVABILE DI 24 MESI, OCCORRENTE AL B…",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "FORNITURA IN SERVICE DI N. 2 SISTEMI PER OSSIGENAZIONE EXTRACORPOREA A MEMBRANA (ECMO) PORTATILI E RELATIVO MATERIALE DEDICATO, ACCESSORI E QUANT’ALTRO, PER 48 MESI, EVENTUALMENTE RINNOVABILE DI 24 MESI, OCCORRENTE AL B…"
+      }
+     },
+     "monto": "2.232.500 €"
+    }
+   ],
+   "renglones_total": 1,
+   "claves": [
+    "ted:909480-2026",
+    "tedproc:8f4fde92-2879-4eb4-862f-562e83ddff3f"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 909480-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/909480-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 909480-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/909480-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Circulatory support: A.O.U. Città della Salute e della Scienza di Torino awards 1 cardiovascular item worth 2.232.500 €",
+     "resumen": "A.O.U. Città della Salute e della Scienza di Torino published \"FORNITURA IN SERVICE DI N. 2 SISTEMI PER OSSIGENAZIONE EXTRACORPOREA A MEMBRANA (ECMO) PORTATILI E RELATIVO MATERIALE DEDICATO, ACCESSORI E QUANT’ALTRO, PER 48 MESI, EVENTUALMENTE RINNOVABILE DI 24 MESI, OCCORRENTE AL B…\" (1 item). Products: circulatory support. Estimated value of the cardiovascular items: 2.232.500 €. Awarded to: EUROSETS SRL. Detected automatically on TED.",
+     "accion": "Review the items and attachments of the procedure."
+    }
+   }
+  },
+  {
+   "id": "it-ted-65d59f6c-e88d-45a2-a9be-6f4187f3269d-cirugia",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cirugia",
+   "etapa": "nueva",
+   "fecha": "2026-12-30",
+   "ambito": "salerno",
+   "organismo": "A.O. SAN GIOVANNI DI DIO",
+   "titulo": "Cirugía general: A.O. SAN GIOVANNI DI DIO licita 1 renglón de cirugía general por 2600 €",
+   "resumen": "A.O. SAN GIOVANNI DI DIO publicó \"mezzi di osteosintesi n. 43 lotti\" (1 de 43 renglones son de cirugía general). Productos: cirugía general. Valor estimado de los renglones de cirugía general: 2600 €. Cierre de ofertas: 2/2/2027. Detectado automáticamente en TED.",
+   "accion": "Proveedores de cirugía general: revisar los renglones y los anexos y ofertar antes del 2/2/2027.",
+   "licitaciones": [
+    {
+     "numero": "Lote 42 (TED 908119-2026)",
+     "objeto": "Ancorette per la riparazione del labbroacetabolare in peek tutta sutura knotless",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Ancorette per la riparazione del labbroacetabolare in peek tutta sutura knotless"
+      }
+     },
+     "apertura": "2027-02-02",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "2600 €"
+    }
+   ],
+   "renglones_total": 43,
+   "claves": [
+    "ted:908119-2026",
+    "tedproc:65d59f6c-e88d-45a2-a9be-6f4187f3269d"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 908119-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/908119-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 908119-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/908119-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "General surgery: A.O. SAN GIOVANNI DI DIO tenders 1 general surgery item worth 2600 €",
+     "resumen": "A.O. SAN GIOVANNI DI DIO published \"mezzi di osteosintesi n. 43 lotti\" (1 of 43 items are general surgery). Products: general surgery. Estimated value of the general surgery items: 2600 €. Bid deadline: 2/2/2027. Detected automatically on TED.",
+     "accion": "Suppliers of general surgery: review the items and attachments and bid before 2/2/2027."
+    }
+   }
+  },
   {
    "id": "it-ted-1cd6d206-93fe-4c2e-98ec-fe6ceb691830",
    "nivel": "amarillo",

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29",
+ "actualizado": "2026-12-30",
  "procesos": [
   {
    "id": "ar-pami-ex-2026-123678597-inssjp-uglvi-inssjp-3890-26",
@@ -91,10 +91,70 @@
      "fecha": "2026-12-29",
      "etapa": "nueva",
      "detalle": "Datos actualizados"
+    },
+    {
+     "fecha": "2026-12-30",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "fecha": "2026-12-30",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "fecha": "2026-12-30",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "fecha": "2026-12-30",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
     }
    ],
    "detectado": "2026-12-28",
-   "actualizado": "2026-12-29"
+   "actualizado": "2026-12-30"
+  },
+  {
+   "id": "ar-pami-ex-2026-117798674-inssjp-uglix-inssjp-1618-26",
+   "pais": "ar",
+   "fuentes": [
+    "PAMI"
+   ],
+   "claves": [
+    "pami:EX-2026-117798674--INSSJP-UGLIX#INSSJP:1618/26"
+   ],
+   "titulo": "* SENSORES MMT 7020. CANTIDAD: 15 ** RESERVORIOS MMT 332. CANTIDAD: 30 *** SETS INFUSION MMT 397. CANTIDAD: 30",
+   "comprador": "PAMI – UGL IX Rosario",
+   "destino": "UGL IX Rosario",
+   "lugar": "UGL IX Rosario",
+   "modalidad": "Compulsa Abreviada",
+   "fechaCierre": "2027-01-07T12:00",
+   "moneda": "ARS",
+   "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "1618/26",
+     "descripcion": "* SENSORES MMT 7020. CANTIDAD: 15 ** RESERVORIOS MMT 332. CANTIDAD: 30 *** SETS INFUSION MMT 397. CANTIDAD: 30",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cierre": "2027-01-07"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-30",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-30",
+   "actualizado": "2026-12-30"
   },
   {
    "id": "ar-pami-ex-119-2026-119-26",

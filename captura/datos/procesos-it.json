@@ -1,195 +1,6 @@
 {
- "actualizado": "2026-12-29",
+ "actualizado": "2026-12-30",
  "procesos": [
-  {
-   "id": "it-ted-1dca0104-9fa3-449e-8f36-95d725bbb8fb",
-   "pais": "it",
-   "fuentes": [
-    "TED"
-   ],
-   "claves": [
-    "ted:905360-2026",
-    "tedproc:1dca0104-9fa3-449e-8f36-95d725bbb8fb"
-   ],
-   "titulo": "ARCO A C",
-   "comprador": "A.S.L. NAPOLI 1 CENTRO",
-   "lugar": "Napoli",
-   "modalidad": "can-standard",
-   "fechaPublicacion": "2026-12-29",
-   "fechaCierre": null,
-   "montoEstimado": 384000,
-   "moneda": "EUR",
-   "url": "https://ted.europa.eu/it/notice/-/detail/905360-2026",
-   "renglonesTotal": 1,
-   "renglones": [
-    {
-     "numero": "Lote 1",
-     "descripcion": "FORNITURA DI N. 01 PORTATILE PER RADIOSCOPIA \"ARCO A C\" COMPLETO DEI RELATIVI COMPONENTI/ACCESSORI OCCORRENTE ALLA U.O.C. CHIRURGIA VASCOLARE DEL P.O. OSPEDALE DEL MARE",
-     "especialidad": "imagenes",
-     "rubro": "imagenes",
-     "cpv": "33162000",
-     "valorTotalEstimado": 384000,
-     "cierre": null
-    }
-   ],
-   "anexos": [
-    {
-     "titulo": "Aviso TED 905360-2026 (PDF)",
-     "tipo": "aviso",
-     "url": "https://ted.europa.eu/it/notice/905360-2026/pdf"
-    }
-   ],
-   "ganadores": [
-    "EUROCOLUMBUS S.R.L."
-   ],
-   "etapa": "adjudicacion",
-   "detalleCambio": "Adjudicación publicada en TED 905360-2026: EUROCOLUMBUS S.R.L.",
-   "historial": [
-    {
-     "fecha": "2026-12-29",
-     "etapa": "adjudicacion",
-     "detalle": "Detectado"
-    }
-   ],
-   "detectado": "2026-12-29",
-   "actualizado": "2026-12-29"
-  },
-  {
-   "id": "it-ted-1cd6d206-93fe-4c2e-98ec-fe6ceb691830",
-   "pais": "it",
-   "fuentes": [
-    "TED"
-   ],
-   "claves": [
-    "ted:906171-2026",
-    "tedproc:1cd6d206-93fe-4c2e-98ec-fe6ceb691830"
-   ],
-   "titulo": "Procedura Aperta per la fornitura di Pacemaker in fabbisogno alle Aziende Sanitarie della Regione del Veneto e all’Azienda Sanitaria Universitaria Integrata del Trentino (ASUIT) 2^ Edizione - Lotti deserti",
-   "comprador": "Azienda Zero",
-   "lugar": "PADOVA",
-   "modalidad": "cn-standard",
-   "fechaPublicacion": "2026-12-29",
-   "fechaCierre": "2027-02-19",
-   "montoEstimado": 11536020,
-   "moneda": "EUR",
-   "url": "https://ted.europa.eu/it/notice/-/detail/906171-2026",
-   "renglonesTotal": 3,
-   "renglones": [
-    {
-     "numero": "Lote 2",
-     "descripcion": "DISPOSITIVI LEADLESS MONOCAMERALI VENTRICOLARI",
-     "especialidad": "marcapasos",
-     "rubro": "cardiovascular",
-     "cpv": "33182210",
-     "valorTotalEstimado": 3474900,
-     "cierre": "2027-02-19"
-    },
-    {
-     "numero": "Lote 3",
-     "descripcion": "DISPOSITIVI LEADLESS PER LA STIMOLAZIONI VENTRICOLARE ATRIOGUIDATA",
-     "especialidad": "marcapasos",
-     "rubro": "cardiovascular",
-     "cpv": "33182210",
-     "valorTotalEstimado": 4039200,
-     "cierre": "2027-02-19"
-    }
-   ],
-   "anexos": [
-    {
-     "titulo": "Aviso TED 906171-2026 (PDF)",
-     "tipo": "aviso",
-     "url": "https://ted.europa.eu/it/notice/906171-2026/pdf"
-    }
-   ],
-   "ganadores": [],
-   "etapa": "nueva",
-   "historial": [
-    {
-     "fecha": "2026-12-29",
-     "etapa": "nueva",
-     "detalle": "Detectado"
-    }
-   ],
-   "detectado": "2026-12-29",
-   "actualizado": "2026-12-29"
-  },
-  {
-   "id": "it-ted-8288a62c-ac90-4e5a-90d5-b44dc96471a2",
-   "pais": "it",
-   "fuentes": [
-    "TED"
-   ],
-   "claves": [
-    "ted:906285-2026",
-    "tedproc:8288a62c-ac90-4e5a-90d5-b44dc96471a2"
-   ],
-   "titulo": "PROCEDURA APERTA DI RILEVANZA EUROPEA, EX ART. 71 DEL D. LGS. N. 36/2023 PER LA FORNITURA TRIENNALE DI DISPOSITIVI MONOUSO PER CHIRURGIA MININVASIVA ED ELETTROCHIRURGIA, APPLICATORI MONOUSO, CLIP EMOS",
-   "comprador": "A.O.U. Policlinico BARI",
-   "lugar": "Bari",
-   "modalidad": "cn-standard",
-   "fechaPublicacion": "2026-12-29",
-   "fechaCierre": "2027-02-03",
-   "montoEstimado": 975873.6,
-   "moneda": "EUR",
-   "url": "https://ted.europa.eu/it/notice/-/detail/906285-2026",
-   "renglonesTotal": 8,
-   "renglones": [
-    {
-     "numero": "Lote 4",
-     "descripcion": "Applicatori automatici sterili monouso da almeno 15 clip emostatiche in titanio per Chirurgia Laparoscopica, con stelo rotante, riposizionamento automatico della clip nella morsa, sistema segnalazione ultime clip, sistema di blocco automatico ad esaurimento delle clip, meccanismo anticaduta della clip, compatibili con RMN, avanzamento progressivo autostatico della clip",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cpv": "33190000",
-     "valorTotalEstimado": 39312,
-     "cierre": "2027-02-03"
-    },
-    {
-     "numero": "Lote 5",
-     "descripcion": "Applicatori automatici sterili monouso da almeno 15 clip emostatiche in titanio per Chirurgia Laparoscopica, con stelo rotante, riposizionamento automatico della clip nella morsa, sistema segnalazione ultime clip, sistema di blocco automatico ad esaurimento delle clip, meccanismo anticaduta della clip, compatibili con RMN, avanzamento progressivo autostatico della clip",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cpv": "33190000",
-     "valorTotalEstimado": 393120,
-     "cierre": "2027-02-03"
-    },
-    {
-     "numero": "Lote 6",
-     "descripcion": "Suturatrici cutanee monouso con punti metallici e relativi estrattori.",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cpv": "33190000",
-     "valorTotalEstimado": 63336,
-     "cierre": "2027-02-03"
-    },
-    {
-     "numero": "Lote 7",
-     "descripcion": "Trocar con accesso unico per tecnica SILS",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cpv": "33190000",
-     "valorTotalEstimado": 81754.4,
-     "cierre": "2027-02-03"
-    }
-   ],
-   "anexos": [
-    {
-     "titulo": "Aviso TED 906285-2026 (PDF)",
-     "tipo": "aviso",
-     "url": "https://ted.europa.eu/it/notice/906285-2026/pdf"
-    }
-   ],
-   "ganadores": [],
-   "etapa": "nueva",
-   "historial": [
-    {
-     "fecha": "2026-12-29",
-     "etapa": "nueva",
-     "detalle": "Detectado"
-    }
-   ],
-   "detectado": "2026-12-29",
-   "actualizado": "2026-12-29"
-  },
   {
    "id": "it-ted-811c1975-1c74-41b8-8989-67f8da534b43",
    "pais": "it",
@@ -208,17 +19,19 @@
     "ted:900596-2026",
     "tedproc:a6f2d619-bf21-4f3c-ab35-abb108ad7029",
     "ted:900225-2026",
-    "tedproc:f19b40a1-3c07-4200-a498-22c9ebc4672e"
+    "tedproc:f19b40a1-3c07-4200-a498-22c9ebc4672e",
+    "ted:907774-2026",
+    "tedproc:f1ccddd1-ccd6-4f37-ae7c-494222587ae9"
    ],
-   "titulo": "Aghi e Siringhe ed. 4",
-   "comprador": "Regione Autonoma della Sardegna",
-   "lugar": "Cagliari",
+   "titulo": "GARA PER LA FORNITURA DI MEDICAZIONI GENERALI",
+   "comprador": "InnovaPuglia S.p.A.",
+   "lugar": "Valenzano",
    "modalidad": "cn-standard",
    "fechaPublicacion": "2026-12-03",
-   "fechaCierre": "2027-02-23",
-   "montoEstimado": 61624267.80000001,
+   "fechaCierre": "2027-02-08",
+   "montoEstimado": 74644651.15000005,
    "moneda": "EUR",
-   "url": "https://ted.europa.eu/it/notice/-/detail/900225-2026",
+   "url": "https://ted.europa.eu/it/notice/-/detail/907774-2026",
    "renglonesTotal": 138,
    "renglones": [
     {
@@ -609,6 +422,15 @@
      "rubro": "cardiovascular"
     },
     {
+     "numero": "Lote 67",
+     "descripcion": "CEROTTI PER SUTURA",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33140000",
+     "valorTotalEstimado": 187625.48,
+     "cierre": "2027-02-08"
+    },
+    {
      "numero": "Lote 68",
      "descripcion": "Aghi ipodermici per penna da insulina con sistema di sicurezza – misure standard",
      "especialidad": "diabetes",
@@ -765,6 +587,11 @@
      "titulo": "Aviso TED 900225-2026 (PDF)",
      "tipo": "aviso",
      "url": "https://ted.europa.eu/it/notice/900225-2026/pdf"
+    },
+    {
+     "titulo": "Aviso TED 907774-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/907774-2026/pdf"
     }
    ],
    "ganadores": [
@@ -1066,10 +893,939 @@
      "fecha": "2026-12-27",
      "etapa": "adjudicacion",
      "detalle": "Datos actualizados"
+    },
+    {
+     "fecha": "2026-12-30",
+     "etapa": "adjudicacion",
+     "detalle": "Datos actualizados"
     }
    ],
    "detectado": "2026-12-16",
-   "actualizado": "2026-12-27"
+   "actualizado": "2026-12-30"
+  },
+  {
+   "id": "it-ted-29149d8c-2d3a-46a8-8ae8-d750a3cbd1a1",
+   "pais": "it",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:908027-2026",
+    "tedproc:29149d8c-2d3a-46a8-8ae8-d750a3cbd1a1"
+   ],
+   "titulo": "PROCEDURA APERTA PER LA STIPULA DI UN ACCORDO QUADRO QUADRIENNALE AVENTE AD OGGETTO LA FORNITURA DI TOMOGRAFI A RISONANZA MAGNETICA 1,5 TESLA, IN ACQUISTO E NOLEGGIO OPERATIVO, DA DESTINARE ALLE AA.SS",
+   "comprador": "ESTAR - Ente di Supporto Tecnico Amministrativo Regionale",
+   "lugar": "Firenze",
+   "modalidad": "cn-standard",
+   "fechaPublicacion": "2026-12-30",
+   "fechaCierre": "2027-02-16",
+   "montoEstimado": 27308737.5,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/it/notice/-/detail/908027-2026",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Tomografo a risonanza magnetica 1.5 Tesla in acquisto/noleggio",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33113000",
+     "valorTotalEstimado": 27308737.5,
+     "cierre": "2027-02-16"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 908027-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/908027-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-30",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-30",
+   "actualizado": "2026-12-30"
+  },
+  {
+   "id": "it-ted-3d7a2024-e4f4-4bf1-a669-b8d2607737f7",
+   "pais": "it",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:910352-2026",
+    "tedproc:3d7a2024-e4f4-4bf1-a669-b8d2607737f7"
+   ],
+   "titulo": "Procedura aperta per la fornitura di un sistema robotico chirurgico multiporta di ultima generazione destinato ad attività didattiche, formative e di ricerca e ad attività clinico-assistenziali e relativa installazione, messa in servizio, formazione e manutenzione full risk di importo superiore alle soglie europee con il criterio dellofferta economicamente più vantaggiosa sulla base del miglior ra",
+   "comprador": "Centro interdipartimentale Di Servizi - CIS",
+   "lugar": "Catanzaro",
+   "modalidad": "cn-standard",
+   "fechaPublicacion": "2026-12-30",
+   "fechaCierre": "2027-02-18",
+   "montoEstimado": 4207500,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/it/notice/-/detail/910352-2026",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Procedura aperta per la fornitura di un sistema robotico chirurgico multiporta di ultima generazione destinato ad attività didattiche, formative e di ricerca e ad attività clinico-assistenziali e relativa installazione, messa in servizio, formazione e manutenzione full risk di importo superiore alle soglie europee con il criterio dellofferta economicamente più vantaggiosa sulla base del miglior ra",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33162000",
+     "valorTotalEstimado": 4207500,
+     "cierre": "2027-02-18"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 910352-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/910352-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-30",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-30",
+   "actualizado": "2026-12-30"
+  },
+  {
+   "id": "it-ted-b1c3f1de-b9f3-4183-b4b8-034aed8f5039",
+   "pais": "it",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:910393-2026",
+    "tedproc:b1c3f1de-b9f3-4183-b4b8-034aed8f5039"
+   ],
+   "titulo": "Procedura aperta per la fornitura di apparecchiature varie occorrenti all’U.O.C. Oculistica e di un microscopio per le camere operatorie del centro storico dell’A.O.U. “L. VANVITELLI” distinta in n° 1",
+   "comprador": "A.O.U. \"LUIGI VANVITELLI\"",
+   "lugar": "Napoli",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-30",
+   "fechaCierre": null,
+   "montoEstimado": 912000,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/it/notice/-/detail/910393-2026",
+   "renglonesTotal": 12,
+   "renglones": [
+    {
+     "numero": "Lote 10",
+     "descripcion": "fornitura di n°01 dispositivo per tomografia corneale oct per il segmento anteriore",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33162100",
+     "valorTotalEstimado": 130000,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 910393-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/910393-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "ELLEGI MEDICAL OPTICS S.R.L.",
+    "ALFA INTES",
+    "BIDCARE",
+    "Leica microsystems srl",
+    "BIOTEK",
+    "Nikon Europe B.V.",
+    "ALFA INTES",
+    "BIOPTIKA S.R.L.",
+    "MEDINOVA SRL",
+    "MEDINOVA SRL",
+    "ELLEGI MEDICAL OPTICS S.R.L.",
+    "PHARMA - J srl"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 910393-2026: ELLEGI MEDICAL OPTICS S.R.L., ALFA INTES, BIDCARE, Leica microsystems srl, BIOTEK, Nikon Europe B.V.",
+   "historial": [
+    {
+     "fecha": "2026-12-30",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-30",
+   "actualizado": "2026-12-30"
+  },
+  {
+   "id": "it-ted-7d110d7f-ea87-419a-997a-6179d378a2c1",
+   "pais": "it",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:908026-2026",
+    "tedproc:7d110d7f-ea87-419a-997a-6179d378a2c1"
+   ],
+   "titulo": "Gara radiologia interventistica",
+   "comprador": "ASL Roma 6",
+   "lugar": "Albano Laziale",
+   "modalidad": "cn-standard",
+   "fechaPublicacion": "2026-12-30",
+   "fechaCierre": "2027-02-06",
+   "montoEstimado": 13296450.329999989,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/it/notice/-/detail/908026-2026",
+   "renglonesTotal": 127,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "KIT ANGIOGRAFIA FEMORALE/RADIALE",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 80360,
+     "cierre": "2027-02-06"
+    },
+    {
+     "numero": "Lote 4",
+     "descripcion": "KIT COPERTURA TAVOLO ANGIOGRAFICO NON STERILE",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 3143.36,
+     "cierre": "2027-02-06"
+    },
+    {
+     "numero": "Lote 8",
+     "descripcion": "SISTEMA PER TERMOABLAZIONE A RADIOFREQUENZA",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 150333.36,
+     "cierre": "2027-02-06"
+    },
+    {
+     "numero": "Lote 9",
+     "descripcion": "SISTEMA PER CRIOABLAZIONE",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 49200,
+     "cierre": "2027-02-06"
+    },
+    {
+     "numero": "Lote 29",
+     "descripcion": "KIT GASTROSTOMIA PERCUTANEA A INTRODUZIONE RADIOLOGICA (RIG).",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33190000",
+     "valorTotalEstimado": 10250,
+     "cierre": "2027-02-06"
+    },
+    {
+     "numero": "Lote 33",
+     "descripcion": "STENT GRAFT PER TIPS RICOPERTO",
+     "especialidad": "endoprotesis",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 54666.69,
+     "cierre": "2027-02-06"
+    },
+    {
+     "numero": "Lote 37",
+     "descripcion": "GUIDE ANGIOGRAFICHE IDROFILE",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 990013.37,
+     "cierre": "2027-02-06"
+    },
+    {
+     "numero": "Lote 40",
+     "descripcion": "INTRODUTTORI VASCOLARI FEMORALI",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 188600,
+     "cierre": "2027-02-06"
+    },
+    {
+     "numero": "Lote 41",
+     "descripcion": "INTRODUTTORI VASCOLARI RADIALI",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 21320,
+     "cierre": "2027-02-06"
+    },
+    {
+     "numero": "Lote 45",
+     "descripcion": "CATETERI ANGIOGRAFICI DIAGNOSTICI IDROFILICI",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 60133,
+     "cierre": "2027-02-06"
+    },
+    {
+     "numero": "Lote 47",
+     "descripcion": "MICROCATETERE COMPLETO DI GUIDA PER EMBOLIZZAZIONI SUPERSELETTIVE",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 720233.37,
+     "cierre": "2027-02-06"
+    },
+    {
+     "numero": "Lote 48",
+     "descripcion": "MICROCATETERE PER EMBOLIZZAZIONI DISTALI",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 278800,
+     "cierre": "2027-02-06"
+    },
+    {
+     "numero": "Lote 54",
+     "descripcion": "CATETERE A PALLONCINO RAPID EXCHANGE ARTI INFERIORI",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 30066.68,
+     "cierre": "2027-02-06"
+    },
+    {
+     "numero": "Lote 55",
+     "descripcion": "CATETERE A PALLONCINO RAPID EXCHANGE PER CAROTIDE",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 103866.68,
+     "cierre": "2027-02-06"
+    },
+    {
+     "numero": "Lote 56",
+     "descripcion": "CATETERE A PALLONCINO PER LITOTRISSIA",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 410000,
+     "cierre": "2027-02-06"
+    },
+    {
+     "numero": "Lote 57",
+     "descripcion": "SCORING BALLOON",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 54666.68,
+     "cierre": "2027-02-06"
+    },
+    {
+     "numero": "Lote 58",
+     "descripcion": "CUTTING BALLOON",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 19133.37,
+     "cierre": "2027-02-06"
+    },
+    {
+     "numero": "Lote 59",
+     "descripcion": "CATETERE A PALLONCINO A RILASCIO DI FARMACO RIVESTIMENTO PACLITAXEL",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 153066.68,
+     "cierre": "2027-02-06"
+    },
+    {
+     "numero": "Lote 60",
+     "descripcion": "CATETERE A PALLONCINO A RILASCIO DI FARMACO RIVESTIMENTO SIROLIMUS",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 153066.68,
+     "cierre": "2027-02-06"
+    },
+    {
+     "numero": "Lote 69",
+     "descripcion": "KIT ANGIOGRAFICO PER SISTEMA INIEZIONE MEZZO DI CONTRASTO AUTOMATICO PER INIETTORE",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 23916,
+     "cierre": "2027-02-06"
+    },
+    {
+     "numero": "Lote 70",
+     "descripcion": "LINEA MONOUSO SET ANGIOGRAFIA PER INIEZIONE DI ANIDRIDE CARBONICA IN ANGIOGRAFIA",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 53573.35,
+     "cierre": "2027-02-06"
+    },
+    {
+     "numero": "Lote 79",
+     "descripcion": "SISTEMI DI CHIUSURA PERCUTANEA CON FILO DI SUTURA",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 307500,
+     "cierre": "2027-02-06"
+    },
+    {
+     "numero": "Lote 81",
+     "descripcion": "SISTEMA ATERECTOMIA MANUALE",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 102500,
+     "cierre": "2027-02-06"
+    },
+    {
+     "numero": "Lote 84",
+     "descripcion": "SISTEMA DI RILEVAZIONE IMMAGINI IVUS",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 43733.35,
+     "cierre": "2027-02-06"
+    },
+    {
+     "numero": "Lote 85",
+     "descripcion": "SISTEMA DI RIENTRO IVUS GUIDATO",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 54666.68,
+     "cierre": "2027-02-06"
+    },
+    {
+     "numero": "Lote 87",
+     "descripcion": "MICROCATETERE DI SUPPORTO PER RIVASCOLARIZZAZIONE",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 91840,
+     "cierre": "2027-02-06"
+    },
+    {
+     "numero": "Lote 97",
+     "descripcion": "AGENTE EMBOLIZZANTE PER ABLAZIONE VENOSA",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 6833.35,
+     "cierre": "2027-02-06"
+    },
+    {
+     "numero": "Lote 98",
+     "descripcion": "SISTEMA PER TERMOABLAZIONE VENOSA A LASER",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 82000,
+     "cierre": "2027-02-06"
+    },
+    {
+     "numero": "Lote 99",
+     "descripcion": "SISTEMA PER TERMOABLAZIONE VENOSA A RADIOFREQUENZA",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 205000,
+     "cierre": "2027-02-06"
+    },
+    {
+     "numero": "Lote 111",
+     "descripcion": "MICROCATETERE DA SUPPORTO PER TROMBECTOMIA",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 61500,
+     "cierre": "2027-02-06"
+    },
+    {
+     "numero": "Lote 113",
+     "descripcion": "STENTRIEVER",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 353966.67,
+     "cierre": "2027-02-06"
+    },
+    {
+     "numero": "Lote 114",
+     "descripcion": "STENTRIEVER PER COAGULI DURI",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 151700,
+     "cierre": "2027-02-06"
+    },
+    {
+     "numero": "Lote 115",
+     "descripcion": "TROMBECTOMIA MECCANICA MICROCATETERE A SINGOLO LUME PER STENTRIEVER",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 21866.69,
+     "cierre": "2027-02-06"
+    },
+    {
+     "numero": "Lote 121",
+     "descripcion": "STENT A DIVERSIONE DI FLUSSO",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 136666.69,
+     "cierre": "2027-02-06"
+    },
+    {
+     "numero": "Lote 122",
+     "descripcion": "STENT CAROTIDEO A MAGLIE STRETTE",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 131200,
+     "cierre": "2027-02-06"
+    },
+    {
+     "numero": "Lote 124",
+     "descripcion": "STENT VENOSO RICOPERTO",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 82000,
+     "cierre": "2027-02-06"
+    },
+    {
+     "numero": "Lote 125",
+     "descripcion": "STENT VENOSO NON RICOPERTO",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 82000,
+     "cierre": "2027-02-06"
+    },
+    {
+     "numero": "Lote 127",
+     "descripcion": "STENT PREMONATO PER STENOSI ARTERIE RENALI",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 26650,
+     "cierre": "2027-02-06"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 908026-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/908026-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-30",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-30",
+   "actualizado": "2026-12-30"
+  },
+  {
+   "id": "it-ted-8f4fde92-2879-4eb4-862f-562e83ddff3f",
+   "pais": "it",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:909480-2026",
+    "tedproc:8f4fde92-2879-4eb4-862f-562e83ddff3f"
+   ],
+   "titulo": "FORNITURA IN SERVICE DI N. 2 SISTEMI PER OSSIGENAZIONE EXTRACORPOREA A MEMBRANA (ECMO) PORTATILI E RELATIVO MATERIALE DEDICATO, ACCESSORI E QUANT’ALTRO, PER 48 MESI, EVENTUALMENTE RINNOVABILE DI 24 MESI, OCCORRENTE AL B.O. DELLA S.C. CARDIOCHIRURGIA PEDIATRICA E DELLE CARDIOPATIE CONGENITE",
+   "comprador": "A.O.U. Città della Salute e della Scienza di Torino",
+   "lugar": "Torino",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-30",
+   "fechaCierre": null,
+   "montoEstimado": 2232500,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/it/notice/-/detail/909480-2026",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "FORNITURA IN SERVICE DI N. 2 SISTEMI PER OSSIGENAZIONE EXTRACORPOREA A MEMBRANA (ECMO) PORTATILI E RELATIVO MATERIALE DEDICATO, ACCESSORI E QUANT’ALTRO, PER 48 MESI, EVENTUALMENTE RINNOVABILE DI 24 MESI, OCCORRENTE AL B.O. DELLA S.C. CARDIOCHIRURGIA PEDIATRICA E DELLE CARDIOPATIE CONGENITE",
+     "especialidad": "soporte",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 2232500,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 909480-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/909480-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "EUROSETS SRL"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 909480-2026: EUROSETS SRL",
+   "historial": [
+    {
+     "fecha": "2026-12-30",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-30",
+   "actualizado": "2026-12-30"
+  },
+  {
+   "id": "it-ted-8c60c843-0692-4202-898c-01acb109ca48",
+   "pais": "it",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:910310-2026",
+    "tedproc:8c60c843-0692-4202-898c-01acb109ca48"
+   ],
+   "titulo": "Procedura di gara aperta per la fornitura quinquennale di reagenti e materiale di consumo con strumentazione dedicata in noleggio per le esigenze dei laboratori dell’A.O.U. Luigi Vanvitelli",
+   "comprador": "A.O.U. \"LUIGI VANVITELLI\"",
+   "lugar": "Napoli",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-30",
+   "fechaCierre": null,
+   "montoEstimado": 24596000,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/it/notice/-/detail/910310-2026",
+   "renglonesTotal": 33,
+   "renglones": [
+    {
+     "numero": "Lote 9",
+     "descripcion": "sistema analitico completo di biologia molecolare pcr real time per la tipizzazione della celiachia hla-relata, della ipolactasia, del diabete mellito di tipo 1, del rischio cardiovascolare ed altri polimorfismi",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cpv": "33696000",
+     "valorTotalEstimado": 1755000,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 910310-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/910310-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "PANTEC S.R.L.",
+    "ALIFAX S.R.L.",
+    "BIO-RAD LABORATORIES",
+    "PANTEC S.R.L.",
+    "INSTRUMENTATION LABORATORY SPA",
+    "BIO-RAD LABORATORIES",
+    "ARROW DIAGNOSTICS SRL",
+    "EUROIMMUN ITALIA S.R.L.",
+    "VA.NI.CA",
+    "Thermo Fisher Diagnostics S.p.A.",
+    "A.D.A. S.R.L.",
+    "BioMérieux S.p.A.",
+    "Relab srl",
+    "ALIFAX S.R.L.",
+    "ROCHE DIAGNOSTICS S.p.A.",
+    "ELITECHGROUP S.P.A.",
+    "DIESSE Diagnostica Senese S.p.A.",
+    "ALIFAX S.R.L.",
+    "Thermo Fisher Diagnostics S.p.A.",
+    "BECTON DICKINSON ITALIA SPA",
+    "BECTON DICKINSON ITALIA SPA",
+    "DiaSorin Italia S.P.A.",
+    "BIO-RAD LABORATORIES",
+    "ARROW DIAGNOSTICS SRL",
+    "altona Diagnostics Italia Srl",
+    "DiaSorin Italia S.P.A.",
+    "Sysmex Italia S.r.l.",
+    "Thermo Fisher Diagnostics S.p.A.",
+    "FUJIREBIO ITALIA SRL",
+    "ALIFAX S.R.L.",
+    "BECTON DICKINSON ITALIA SPA",
+    "EUROSPITAL S.p.A.",
+    "EUROSPITAL S.p.A."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 910310-2026: PANTEC S.R.L., ALIFAX S.R.L., BIO-RAD LABORATORIES, PANTEC S.R.L., INSTRUMENTATION LABORATORY SPA, BIO-RAD LABORATORIES",
+   "historial": [
+    {
+     "fecha": "2026-12-30",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-30",
+   "actualizado": "2026-12-30"
+  },
+  {
+   "id": "it-ted-65d59f6c-e88d-45a2-a9be-6f4187f3269d",
+   "pais": "it",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:908119-2026",
+    "tedproc:65d59f6c-e88d-45a2-a9be-6f4187f3269d"
+   ],
+   "titulo": "mezzi di osteosintesi n. 43 lotti",
+   "comprador": "A.O. SAN GIOVANNI DI DIO",
+   "lugar": "salerno",
+   "modalidad": "cn-standard",
+   "fechaPublicacion": "2026-12-30",
+   "fechaCierre": "2027-02-02",
+   "montoEstimado": 3691800,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/it/notice/-/detail/908119-2026",
+   "renglonesTotal": 43,
+   "renglones": [
+    {
+     "numero": "Lote 42",
+     "descripcion": "Ancorette per la riparazione del labbroacetabolare in peek tutta sutura knotless",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33183300",
+     "valorTotalEstimado": 2600,
+     "cierre": "2027-02-02"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 908119-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/908119-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-30",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-30",
+   "actualizado": "2026-12-30"
+  },
+  {
+   "id": "it-ted-1dca0104-9fa3-449e-8f36-95d725bbb8fb",
+   "pais": "it",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:905360-2026",
+    "tedproc:1dca0104-9fa3-449e-8f36-95d725bbb8fb"
+   ],
+   "titulo": "ARCO A C",
+   "comprador": "A.S.L. NAPOLI 1 CENTRO",
+   "lugar": "Napoli",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-29",
+   "fechaCierre": null,
+   "montoEstimado": 384000,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/it/notice/-/detail/905360-2026",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "FORNITURA DI N. 01 PORTATILE PER RADIOSCOPIA \"ARCO A C\" COMPLETO DEI RELATIVI COMPONENTI/ACCESSORI OCCORRENTE ALLA U.O.C. CHIRURGIA VASCOLARE DEL P.O. OSPEDALE DEL MARE",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33162000",
+     "valorTotalEstimado": 384000,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 905360-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/905360-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "EUROCOLUMBUS S.R.L."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 905360-2026: EUROCOLUMBUS S.R.L.",
+   "historial": [
+    {
+     "fecha": "2026-12-29",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-29",
+   "actualizado": "2026-12-29"
+  },
+  {
+   "id": "it-ted-1cd6d206-93fe-4c2e-98ec-fe6ceb691830",
+   "pais": "it",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:906171-2026",
+    "tedproc:1cd6d206-93fe-4c2e-98ec-fe6ceb691830"
+   ],
+   "titulo": "Procedura Aperta per la fornitura di Pacemaker in fabbisogno alle Aziende Sanitarie della Regione del Veneto e all’Azienda Sanitaria Universitaria Integrata del Trentino (ASUIT) 2^ Edizione - Lotti deserti",
+   "comprador": "Azienda Zero",
+   "lugar": "PADOVA",
+   "modalidad": "cn-standard",
+   "fechaPublicacion": "2026-12-29",
+   "fechaCierre": "2027-02-19",
+   "montoEstimado": 11536020,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/it/notice/-/detail/906171-2026",
+   "renglonesTotal": 3,
+   "renglones": [
+    {
+     "numero": "Lote 2",
+     "descripcion": "DISPOSITIVI LEADLESS MONOCAMERALI VENTRICOLARI",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cpv": "33182210",
+     "valorTotalEstimado": 3474900,
+     "cierre": "2027-02-19"
+    },
+    {
+     "numero": "Lote 3",
+     "descripcion": "DISPOSITIVI LEADLESS PER LA STIMOLAZIONI VENTRICOLARE ATRIOGUIDATA",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cpv": "33182210",
+     "valorTotalEstimado": 4039200,
+     "cierre": "2027-02-19"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 906171-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/906171-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-29",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-29",
+   "actualizado": "2026-12-29"
+  },
+  {
+   "id": "it-ted-8288a62c-ac90-4e5a-90d5-b44dc96471a2",
+   "pais": "it",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:906285-2026",
+    "tedproc:8288a62c-ac90-4e5a-90d5-b44dc96471a2"
+   ],
+   "titulo": "PROCEDURA APERTA DI RILEVANZA EUROPEA, EX ART. 71 DEL D. LGS. N. 36/2023 PER LA FORNITURA TRIENNALE DI DISPOSITIVI MONOUSO PER CHIRURGIA MININVASIVA ED ELETTROCHIRURGIA, APPLICATORI MONOUSO, CLIP EMOS",
+   "comprador": "A.O.U. Policlinico BARI",
+   "lugar": "Bari",
+   "modalidad": "cn-standard",
+   "fechaPublicacion": "2026-12-29",
+   "fechaCierre": "2027-02-03",
+   "montoEstimado": 975873.6,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/it/notice/-/detail/906285-2026",
+   "renglonesTotal": 8,
+   "renglones": [
+    {
+     "numero": "Lote 4",
+     "descripcion": "Applicatori automatici sterili monouso da almeno 15 clip emostatiche in titanio per Chirurgia Laparoscopica, con stelo rotante, riposizionamento automatico della clip nella morsa, sistema segnalazione ultime clip, sistema di blocco automatico ad esaurimento delle clip, meccanismo anticaduta della clip, compatibili con RMN, avanzamento progressivo autostatico della clip",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 39312,
+     "cierre": "2027-02-03"
+    },
+    {
+     "numero": "Lote 5",
+     "descripcion": "Applicatori automatici sterili monouso da almeno 15 clip emostatiche in titanio per Chirurgia Laparoscopica, con stelo rotante, riposizionamento automatico della clip nella morsa, sistema segnalazione ultime clip, sistema di blocco automatico ad esaurimento delle clip, meccanismo anticaduta della clip, compatibili con RMN, avanzamento progressivo autostatico della clip",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 393120,
+     "cierre": "2027-02-03"
+    },
+    {
+     "numero": "Lote 6",
+     "descripcion": "Suturatrici cutanee monouso con punti metallici e relativi estrattori.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 63336,
+     "cierre": "2027-02-03"
+    },
+    {
+     "numero": "Lote 7",
+     "descripcion": "Trocar con accesso unico per tecnica SILS",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33190000",
+     "valorTotalEstimado": 81754.4,
+     "cierre": "2027-02-03"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 906285-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/906285-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-29",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-29",
+   "actualizado": "2026-12-29"
   },
   {
    "id": "it-ted-68c4e19a-db5f-41ef-95f0-625301d19470",

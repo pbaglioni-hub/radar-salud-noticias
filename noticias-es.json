@@ -1,6 +1,227 @@
 {
- "actualizado": "2026-12-29",
+ "actualizado": "2026-12-30",
  "noticias": [
+  {
+   "id": "es-ted-d0853f42-dbc7-4b0a-8faf-eb5d39f4a1bf",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "adjudicacion",
+   "fecha": "2026-12-30",
+   "ambito": "Madrid",
+   "organismo": "Servicio Madrileño de Salud - Hospital Universitario La Paz",
+   "titulo": "Electrofisiología: Servicio Madrileño de Salud - Hospital Universitario La Paz adjudica 2 renglones cardiovasculares por 2.083.954 €",
+   "resumen": "Servicio Madrileño de Salud - Hospital Universitario La Paz publicó \"Suministro de equipos de ablación con PFA o energía dual para fibrilación auricular y la cesión del equipamiento necesario para el Hospital Universitario La Paz\" (2 renglones). Productos: electrofisiología. Valor estimado de los renglones cardiovasculares: 2.083.954 €. Detectado automáticamente en TED.",
+   "accion": "Revisar los renglones y los anexos del proceso.",
+   "licitaciones": [
+    {
+     "numero": "Lote 1 (TED 909817-2026)",
+     "objeto": "equipo de ablación mediante campos eléctricos pulsados compuesto por catéter de ablación y cartografía, con al menos 8 electrodos, cable de conexión del catéter y vaina deflectable",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "equipo de ablación mediante campos eléctricos pulsados compuesto por catéter de ablación y cartografía, con al menos 8 electrodos, cable de conexión del catéter y vaina deflectable"
+      }
+     },
+     "monto": "1.041.977 €"
+    },
+    {
+     "numero": "Lote 2 (TED 909817-2026)",
+     "objeto": "catéter deflectable irrigado que integre la capacidad de ablación cardiaca mediante radiofrecuencia y mediante electroporación (pfa) con el mismo catéter así como cartografía, con sensores magnéticos que permitan la vis…",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "catéter deflectable irrigado que integre la capacidad de ablación cardiaca mediante radiofrecuencia y mediante electroporación (pfa) con el mismo catéter así como cartografía, con sensores magnéticos que permitan la vis…"
+      }
+     },
+     "monto": "1.041.977 €"
+    }
+   ],
+   "renglones_total": 2,
+   "claves": [
+    "ted:909817-2026",
+    "tedproc:d0853f42-dbc7-4b0a-8faf-eb5d39f4a1bf",
+    "exp:es:P.A. 2026-0-15 (A.M.)"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 909817-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/909817-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 909817-2026",
+    "url": "https://ted.europa.eu/es/notice/-/detail/909817-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Electrophysiology: Servicio Madrileño de Salud - Hospital Universitario La Paz awards 2 cardiovascular items worth 2.083.954 €",
+     "resumen": "Servicio Madrileño de Salud - Hospital Universitario La Paz published \"Suministro de equipos de ablación con PFA o energía dual para fibrilación auricular y la cesión del equipamiento necesario para el Hospital Universitario La Paz\" (2 items). Products: electrophysiology. Estimated value of the cardiovascular items: 2.083.954 €. Detected automatically on TED.",
+     "accion": "Review the items and attachments of the procedure."
+    }
+   }
+  },
+  {
+   "id": "es-ted-bf74d582-667c-4c72-a54c-f9a1a22657b3-diabetes",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "diabetes",
+   "etapa": "nueva",
+   "fecha": "2026-12-30",
+   "ambito": "Madrid",
+   "organismo": "Hospital Universitario Infanta Leonor",
+   "titulo": "Diabetes: Hospital Universitario Infanta Leonor licita 1 renglón de diabetes por 5430 €",
+   "resumen": "Hospital Universitario Infanta Leonor publicó \"Adquisición de materiales de otorrinolaringología, cateterización de vías y otros productos sanitarios para el Hospital Universitario Infanta Leonor (27 lotes)\" (1 de 27 renglones son de diabetes). Productos: diabetes. Valor estimado de los renglones de diabetes: 5430 €. Cierre de ofertas: 29/1/2027. Detectado automáticamente en TED.",
+   "accion": "Proveedores de diabetes: revisar los renglones y los anexos y ofertar antes del 29/1/2027.",
+   "licitaciones": [
+    {
+     "numero": "Lote 14 (TED 910291-2026)",
+     "objeto": "Agujas para bolígrafo insulina sin sistema seguridad",
+     "rubro": "diabetes",
+     "trad": {
+      "en": {
+       "objeto": "Agujas para bolígrafo insulina sin sistema seguridad"
+      }
+     },
+     "apertura": "2027-01-29",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "5430 €"
+    }
+   ],
+   "renglones_total": 27,
+   "claves": [
+    "ted:910291-2026",
+    "tedproc:bf74d582-667c-4c72-a54c-f9a1a22657b3",
+    "exp:es:2027-0-004 (A/SUM-051917/2026)"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 910291-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/910291-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 910291-2026",
+    "url": "https://ted.europa.eu/es/notice/-/detail/910291-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Diabetes: Hospital Universitario Infanta Leonor tenders 1 diabetes item worth 5430 €",
+     "resumen": "Hospital Universitario Infanta Leonor published \"Adquisición de materiales de otorrinolaringología, cateterización de vías y otros productos sanitarios para el Hospital Universitario Infanta Leonor (27 lotes)\" (1 of 27 items are diabetes). Products: diabetes. Estimated value of the diabetes items: 5430 €. Bid deadline: 29/1/2027. Detected automatically on TED.",
+     "accion": "Suppliers of diabetes: review the items and attachments and bid before 29/1/2027."
+    }
+   }
+  },
+  {
+   "id": "es-ted-bf74d582-667c-4c72-a54c-f9a1a22657b3-cirugia",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cirugia",
+   "etapa": "nueva",
+   "fecha": "2026-12-30",
+   "ambito": "Madrid",
+   "organismo": "Hospital Universitario Infanta Leonor",
+   "titulo": "Cirugía general: Hospital Universitario Infanta Leonor licita 1 renglón de cirugía general por 628 €",
+   "resumen": "Hospital Universitario Infanta Leonor publicó \"Adquisición de materiales de otorrinolaringología, cateterización de vías y otros productos sanitarios para el Hospital Universitario Infanta Leonor (27 lotes)\" (1 de 27 renglones son de cirugía general). Productos: cirugía general. Valor estimado de los renglones de cirugía general: 628 €. Cierre de ofertas: 29/1/2027. Detectado automáticamente en TED.",
+   "accion": "Proveedores de cirugía general: revisar los renglones y los anexos y ofertar antes del 29/1/2027.",
+   "licitaciones": [
+    {
+     "numero": "Lote 26 (TED 910291-2026)",
+     "objeto": "Trocar laparoscopia óptico 12x150mm s/cuchilla cánula estriada",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "Trocar laparoscopia óptico 12x150mm s/cuchilla cánula estriada"
+      }
+     },
+     "apertura": "2027-01-29",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "628 €"
+    }
+   ],
+   "renglones_total": 27,
+   "claves": [
+    "ted:910291-2026",
+    "tedproc:bf74d582-667c-4c72-a54c-f9a1a22657b3",
+    "exp:es:2027-0-004 (A/SUM-051917/2026)"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 910291-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/910291-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 910291-2026",
+    "url": "https://ted.europa.eu/es/notice/-/detail/910291-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "General surgery: Hospital Universitario Infanta Leonor tenders 1 general surgery item worth 628 €",
+     "resumen": "Hospital Universitario Infanta Leonor published \"Adquisición de materiales de otorrinolaringología, cateterización de vías y otros productos sanitarios para el Hospital Universitario Infanta Leonor (27 lotes)\" (1 of 27 items are general surgery). Products: general surgery. Estimated value of the general surgery items: 628 €. Bid deadline: 29/1/2027. Detected automatically on TED.",
+     "accion": "Suppliers of general surgery: review the items and attachments and bid before 29/1/2027."
+    }
+   }
+  },
+  {
+   "id": "es-ted-bf74d582-667c-4c72-a54c-f9a1a22657b3",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-30",
+   "ambito": "Madrid",
+   "organismo": "Hospital Universitario Infanta Leonor",
+   "titulo": "Marcapasos / CRT-P: Hospital Universitario Infanta Leonor licita 1 renglón cardiovascular por 4343 €",
+   "resumen": "Hospital Universitario Infanta Leonor publicó \"Adquisición de materiales de otorrinolaringología, cateterización de vías y otros productos sanitarios para el Hospital Universitario Infanta Leonor (27 lotes)\" (1 de 27 renglones son cardiovasculares). Productos: marcapasos / CRT-P. Valor estimado de los renglones cardiovasculares: 4343 €. Cierre de ofertas: 29/1/2027. Detectado automáticamente en TED.",
+   "accion": "Proveedores de marcapasos / CRT-P: revisar los renglones y los anexos y ofertar antes del 29/1/2027.",
+   "licitaciones": [
+    {
+     "numero": "Lote 27 (TED 910291-2026)",
+     "objeto": "Catéter electrodo bipolar 6FR p/estimulación temporal",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Catéter electrodo bipolar 6FR p/estimulación temporal"
+      }
+     },
+     "apertura": "2027-01-29",
+     "lugar": "TED · cierre de ofertas",
+     "monto": "4343 €"
+    }
+   ],
+   "renglones_total": 27,
+   "claves": [
+    "ted:910291-2026",
+    "tedproc:bf74d582-667c-4c72-a54c-f9a1a22657b3",
+    "exp:es:2027-0-004 (A/SUM-051917/2026)"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 910291-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/910291-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 910291-2026",
+    "url": "https://ted.europa.eu/es/notice/-/detail/910291-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Pacemakers / CRT-P: Hospital Universitario Infanta Leonor tenders 1 cardiovascular item worth 4343 €",
+     "resumen": "Hospital Universitario Infanta Leonor published \"Adquisición de materiales de otorrinolaringología, cateterización de vías y otros productos sanitarios para el Hospital Universitario Infanta Leonor (27 lotes)\" (1 of 27 items are cardiovascular). Products: pacemakers / CRT-P. Estimated value of the cardiovascular items: 4343 €. Bid deadline: 29/1/2027. Detected automatically on TED.",
+     "accion": "Suppliers of pacemakers / CRT-P: review the items and attachments and bid before 29/1/2027."
+    }
+   }
+  },
   {
    "id": "es-ted-201f56c0-2797-49ff-ba92-83dfd5a48132-imagenes",
    "nivel": "amarillo",
@@ -6444,8 +6665,8 @@
    "ambito": "España",
    "organismo": "Consorci Corporació Sanitària Parc Taulí de Sabadell",
    "titulo": "Diagnóstico por imágenes: Consorci Corporació Sanitària Parc Taulí de Sabadell licita 1 renglón de diagnóstico por imágenes",
-   "resumen": "Consorci Corporació Sanitària Parc Taulí de Sabadell publicó \"material neuroradiología intervencionista\" (1 de 5 renglones son de diagnóstico por imágenes). Productos: diagnóstico por imágenes. Cierre de ofertas: 29/12/2026 13:00. Detectado automáticamente en PLACSP.",
-   "accion": "Proveedores de diagnóstico por imágenes: revisar los renglones y los anexos y ofertar antes del 29/12/2026.",
+   "resumen": "Consorci Corporació Sanitària Parc Taulí de Sabadell publicó \"material neuroradiología intervencionista\" (1 de 5 renglones son de diagnóstico por imágenes). Productos: diagnóstico por imágenes. Detectado automáticamente en PLACSP.",
+   "accion": "Revisar los renglones y los anexos del proceso.",
    "licitaciones": [
     {
      "numero": "Lote 2 (PLACSP 21038579)",
@@ -6455,9 +6676,7 @@
       "en": {
        "objeto": "Ne22-catéter diagnóstico para neuroradiologia"
       }
-     },
-     "apertura": "2026-12-29",
-     "lugar": "PLACSP · cierre de ofertas"
+     }
     }
    ],
    "renglones_total": 5,
@@ -6474,8 +6693,8 @@
    "trad": {
     "en": {
      "titulo": "Diagnostic imaging: Consorci Corporació Sanitària Parc Taulí de Sabadell tenders 1 imaging item",
-     "resumen": "Consorci Corporació Sanitària Parc Taulí de Sabadell published \"material neuroradiología intervencionista\" (1 of 5 items are imaging). Products: diagnostic imaging. Bid deadline: 29/12/2026 13:00. Detected automatically on PLACSP.",
-     "accion": "Suppliers of diagnostic imaging: review the items and attachments and bid before 29/12/2026."
+     "resumen": "Consorci Corporació Sanitària Parc Taulí de Sabadell published \"material neuroradiología intervencionista\" (1 of 5 items are imaging). Products: diagnostic imaging. Detected automatically on PLACSP.",
+     "accion": "Review the items and attachments of the procedure."
     }
    }
   },

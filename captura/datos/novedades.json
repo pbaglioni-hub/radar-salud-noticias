@@ -1,6 +1,131 @@
 {
  "corridas": [
   {
+   "fecha": "2026-12-30T04:43:21.392Z",
+   "cambios": [
+    {
+     "tipo": "actualizado",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-123678597-inssjp-uglvi-inssjp-3890-26",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "tipo": "actualizado",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-123678597-inssjp-uglvi-inssjp-3890-26",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-117798674-inssjp-uglix-inssjp-1618-26",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "actualizado",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-123678597-inssjp-uglvi-inssjp-3890-26",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "tipo": "actualizado",
+     "pais": "ar",
+     "id": "ar-pami-ex-2026-123678597-inssjp-uglvi-inssjp-3890-26",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "mx",
+     "id": "mx-comprasmx-la-07-110-007000999-t-94-2027",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "mx",
+     "id": "mx-comprasmx-la-50-gyr-050gyr031-n-44-2027",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "it",
+     "id": "it-ted-29149d8c-2d3a-46a8-8ae8-d750a3cbd1a1",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "it",
+     "id": "it-ted-3d7a2024-e4f4-4bf1-a669-b8d2607737f7",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "it",
+     "id": "it-ted-b1c3f1de-b9f3-4183-b4b8-034aed8f5039",
+     "etapa": "adjudicacion"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "it",
+     "id": "it-ted-7d110d7f-ea87-419a-997a-6179d378a2c1",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "it",
+     "id": "it-ted-8f4fde92-2879-4eb4-862f-562e83ddff3f",
+     "etapa": "adjudicacion"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "it",
+     "id": "it-ted-8c60c843-0692-4202-898c-01acb109ca48",
+     "etapa": "adjudicacion"
+    },
+    {
+     "tipo": "actualizado",
+     "pais": "it",
+     "id": "it-ted-811c1975-1c74-41b8-8989-67f8da534b43",
+     "etapa": "adjudicacion",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "it",
+     "id": "it-ted-65d59f6c-e88d-45a2-a9be-6f4187f3269d",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "actualizado",
+     "pais": "es",
+     "id": "es-placsp-20751296",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en TED 909955-2026: INSANEX, S.L., PALEX MEDICAL, S.A., PALEX MEDICAL, S.A., PALEX MEDICAL, S.A., GENERAL ELECTRIC HEALTHCARE ESPAÑA S.A., PRIM, S.A.."
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "es",
+     "id": "es-ted-d0853f42-dbc7-4b0a-8faf-eb5d39f4a1bf",
+     "etapa": "adjudicacion"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "es",
+     "id": "es-ted-bf74d582-667c-4c72-a54c-f9a1a22657b3",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "es",
+     "id": "es-ted-f8dd7436-bddb-4029-b4cc-20aaf65758f1",
+     "etapa": "adjudicacion"
+    }
+   ]
+  },
+  {
    "fecha": "2026-12-29T16:00:28.000Z",
    "cambios": []
   },
@@ -798,10 +923,6 @@
   },
   {
    "fecha": "2026-12-27T14:51:41.262Z",
-   "cambios": []
-  },
-  {
-   "fecha": "2026-12-27T14:50:17.239Z",
    "cambios": []
   }
  ]

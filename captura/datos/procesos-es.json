@@ -1,6 +1,290 @@
 {
- "actualizado": "2026-12-29",
+ "actualizado": "2026-12-30",
  "procesos": [
+  {
+   "id": "es-placsp-20751296",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP",
+    "TED"
+   ],
+   "claves": [
+    "placsp:20751296",
+    "exp:es:PA 2026-7-003 (A/SUM-014922/2026)",
+    "ted:909955-2026",
+    "tedproc:6e789236-a6fe-4007-9e28-df1d5b0eab0d"
+   ],
+   "titulo": "SUMINISTRO, INSTALACIÓN Y PUESTA EN FUNCIONAMIENTO DEL EQUIPAMIENTO ASISTENCIAL VITAL Y EQUIPAMIENTO QUIRÚRGICO PARA LA FASE III DEL PLAN DIRECTOR DEL HOSPITAL CLÍNICO SAN CARLOS",
+   "comprador": "HOSPITAL CLINICO SAN CARLOS",
+   "lugar": "Madrid",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-10-21",
+   "fechaCierre": "2026-11-20T23:59",
+   "montoEstimado": 1466000,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/es/notice/-/detail/909955-2026",
+   "renglonesTotal": 13,
+   "renglones": [
+    {
+     "numero": "Lote 5",
+     "descripcion": "Respirador de anestesia compatible con Resonancia Magnética",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33100000",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 6",
+     "descripcion": "Ecógrafo fusión Urología",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33100000",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 7",
+     "descripcion": "Ecógrafo coloproctología CGD",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33100000",
+     "valorTotalEstimado": null,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 909955-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/909955-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "INSANEX, S.L.",
+    "MEDICAL INN SPAIN S.L..",
+    "PALEX MEDICAL, S.A.",
+    "DORNIER MEDTECH ESPAÑA.SL.",
+    "STRYKER IBERIA, S.L..",
+    "GENERAL ELECTRIC HEALTHCARE ESPAÑA S.A.",
+    "PRIM, S.A..",
+    "DRAGER HISPANIA SAU",
+    "MEDICINA ANALITICA CONSUMIBLES MAC, S.A",
+    "MEDICINA ANALITICA CONSUMIBLES MAC, S.A."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: INSANEX, S.L., MEDICAL INN SPAIN S.L.., PALEX MEDICAL, S.A., DORNIER MEDTECH ESPAÑA.SL., STRYKER IBERIA, S.L.., GENERAL ELECTRIC HEALTHCARE ESPAÑA S.A.",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-30",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en TED 909955-2026: INSANEX, S.L., PALEX MEDICAL, S.A., PALEX MEDICAL, S.A., PALEX MEDICAL, S.A., GENERAL ELECTRIC HEALTHCARE ESPAÑA S.A., PRIM, S.A.."
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-30"
+  },
+  {
+   "id": "es-ted-d0853f42-dbc7-4b0a-8faf-eb5d39f4a1bf",
+   "pais": "es",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:909817-2026",
+    "tedproc:d0853f42-dbc7-4b0a-8faf-eb5d39f4a1bf",
+    "exp:es:P.A. 2026-0-15 (A.M.)"
+   ],
+   "titulo": "Suministro de equipos de ablación con PFA o energía dual para fibrilación auricular y la cesión del equipamiento necesario para el Hospital Universitario La Paz",
+   "comprador": "Servicio Madrileño de Salud - Hospital Universitario La Paz",
+   "lugar": "Madrid",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-30",
+   "fechaCierre": null,
+   "montoEstimado": 2083954,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/es/notice/-/detail/909817-2026",
+   "renglonesTotal": 2,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "equipo de ablación mediante campos eléctricos pulsados compuesto por catéter de ablación y cartografía, con al menos 8 electrodos, cable de conexión del catéter y vaina deflectable",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cpv": "33140000",
+     "valorTotalEstimado": 1041977,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 2",
+     "descripcion": "catéter deflectable irrigado que integre la capacidad de ablación cardiaca mediante radiofrecuencia y mediante electroporación (pfa) con el mismo catéter así como cartografía, con sensores magnéticos que permitan la visualización de la punta en un sistema de navegación 3d por campo magnético + kit de parches magnéticos para sistema de navegación",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cpv": "33140000",
+     "valorTotalEstimado": 1041977,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 909817-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/909817-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 909817-2026",
+   "historial": [
+    {
+     "fecha": "2026-12-30",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-30",
+   "actualizado": "2026-12-30"
+  },
+  {
+   "id": "es-ted-bf74d582-667c-4c72-a54c-f9a1a22657b3",
+   "pais": "es",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:910291-2026",
+    "tedproc:bf74d582-667c-4c72-a54c-f9a1a22657b3",
+    "exp:es:2027-0-004 (A/SUM-051917/2026)"
+   ],
+   "titulo": "Adquisición de materiales de otorrinolaringología, cateterización de vías y otros productos sanitarios para el Hospital Universitario Infanta Leonor (27 lotes)",
+   "comprador": "Hospital Universitario Infanta Leonor",
+   "lugar": "Madrid",
+   "modalidad": "cn-standard",
+   "fechaPublicacion": "2026-12-30",
+   "fechaCierre": "2027-01-29",
+   "montoEstimado": 1951189.44,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/es/notice/-/detail/910291-2026",
+   "renglonesTotal": 27,
+   "renglones": [
+    {
+     "numero": "Lote 14",
+     "descripcion": "Agujas para bolígrafo insulina sin sistema seguridad",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cpv": "33140000",
+     "valorTotalEstimado": 5429.76,
+     "cierre": "2027-01-29"
+    },
+    {
+     "numero": "Lote 26",
+     "descripcion": "Trocar laparoscopia óptico 12x150mm s/cuchilla cánula estriada",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33140000",
+     "valorTotalEstimado": 627.84,
+     "cierre": "2027-01-29"
+    },
+    {
+     "numero": "Lote 27",
+     "descripcion": "Catéter electrodo bipolar 6FR p/estimulación temporal",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cpv": "33140000",
+     "valorTotalEstimado": 4343,
+     "cierre": "2027-01-29"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 910291-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/910291-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-30",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-30",
+   "actualizado": "2026-12-30"
+  },
+  {
+   "id": "es-ted-f8dd7436-bddb-4029-b4cc-20aaf65758f1",
+   "pais": "es",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:909047-2026",
+    "tedproc:f8dd7436-bddb-4029-b4cc-20aaf65758f1",
+    "exp:es:2026/01726"
+   ],
+   "titulo": "Renovación del equipamiento, junto con mantenimiento, de las Salas de Endoscopia del Hospital Universitario Araba y del Hospital Bidasoa",
+   "comprador": "OSAKIDETZA - Servicio Vasco de Salud - Organización Central",
+   "lugar": "Vitoria-Gasteiz",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-30",
+   "fechaCierre": null,
+   "montoEstimado": null,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/es/notice/-/detail/909047-2026",
+   "renglonesTotal": 7,
+   "renglones": [
+    {
+     "numero": "Lote 2",
+     "descripcion": "2 - Ecógrafo abdominal",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33168000",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 3",
+     "descripcion": "3 - Sistemas de electrocirugía y coagulación por plasma de argón",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33168000",
+     "valorTotalEstimado": null,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 909047-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/909047-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "FUJIFILM HEALTHCARE ESPAÑA S L",
+    "CANON MEDICAL SYSTEMS, S.A.",
+    "MEDTRONIC IBÉRICA, S.A.",
+    "PENTAX MEDICAL IBERIA, S.A."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 909047-2026: FUJIFILM HEALTHCARE ESPAÑA S L, CANON MEDICAL SYSTEMS, S.A., MEDTRONIC IBÉRICA, S.A., PENTAX MEDICAL IBERIA, S.A.",
+   "historial": [
+    {
+     "fecha": "2026-12-30",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-30",
+   "actualizado": "2026-12-30"
+  },
   {
    "id": "es-placsp-21179675",
    "pais": "es",
@@ -17873,79 +18157,6 @@
    ],
    "etapa": "adjudicacion",
    "detalleCambio": "Adjudicación publicada en PLACSP: MBA INCORPORADO SL, STRYKER IBERIA S.L., JOHNSON & JOHNSON SA, EXACTECH IBERICA SL, PRIM, S.A.",
-   "historial": [
-    {
-     "fecha": "2026-12-23",
-     "etapa": "adjudicacion",
-     "detalle": "Detectado"
-    }
-   ],
-   "detectado": "2026-12-23",
-   "actualizado": "2026-12-23"
-  },
-  {
-   "id": "es-placsp-20751296",
-   "pais": "es",
-   "fuentes": [
-    "PLACSP"
-   ],
-   "claves": [
-    "placsp:20751296",
-    "exp:es:PA 2026-7-003 (A/SUM-014922/2026)"
-   ],
-   "titulo": "Suministro, instalación y puesta en funcionamiento del equipamiento asistenciaL vital y equipamiento quirúrgico para la Fase III del Plan Director del Hospital Clinico San Carlos",
-   "comprador": "Hospital Universitario Clínico San Carlos",
-   "lugar": null,
-   "modalidad": "ADJ",
-   "fechaPublicacion": "2026-10-21",
-   "fechaCierre": "2026-11-20T23:59",
-   "montoEstimado": 1466000,
-   "moneda": "EUR",
-   "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-instalacion-puesta-funcionamiento-equipamiento-asistencial-vital",
-   "renglonesTotal": 13,
-   "renglones": [
-    {
-     "numero": "Lote 5",
-     "descripcion": "Respirador de anestesia compatible con Resonancia Magnética Respirador de anestesia compatible con Resonancia Magnética",
-     "especialidad": "imagenes",
-     "rubro": "imagenes",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2026-11-20"
-    },
-    {
-     "numero": "Lote 6",
-     "descripcion": "Ecógrafo fusión Urología",
-     "especialidad": "imagenes",
-     "rubro": "imagenes",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2026-11-20"
-    },
-    {
-     "numero": "Lote 7",
-     "descripcion": "Ecógrafo coloproctología CGD",
-     "especialidad": "imagenes",
-     "rubro": "imagenes",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2026-11-20"
-    }
-   ],
-   "anexos": [],
-   "ganadores": [
-    "INSANEX, S.L.",
-    "MEDICAL INN SPAIN S.L..",
-    "PALEX MEDICAL, S.A.",
-    "DORNIER MEDTECH ESPAÑA.SL.",
-    "STRYKER IBERIA, S.L..",
-    "GENERAL ELECTRIC HEALTHCARE ESPAÑA S.A.",
-    "PRIM, S.A..",
-    "DRAGER HISPANIA SAU",
-    "MEDICINA ANALITICA CONSUMIBLES MAC, S.A"
-   ],
-   "etapa": "adjudicacion",
-   "detalleCambio": "Adjudicación publicada en PLACSP: INSANEX, S.L., MEDICAL INN SPAIN S.L.., PALEX MEDICAL, S.A., DORNIER MEDTECH ESPAÑA.SL., STRYKER IBERIA, S.L.., GENERAL ELECTRIC HEALTHCARE ESPAÑA S.A.",
    "historial": [
     {
      "fecha": "2026-12-23",
