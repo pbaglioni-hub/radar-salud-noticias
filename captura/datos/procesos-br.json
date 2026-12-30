@@ -201,7 +201,8 @@
     }
    ],
    "detectado": "2026-12-30",
-   "actualizado": "2026-12-30"
+   "actualizado": "2026-12-30",
+   "seguido": "2026-12-30T15:40:55.520Z"
   },
   {
    "id": "br-pncp-00394452000103-1-001365-2027",
@@ -513,7 +514,8 @@
     }
    ],
    "detectado": "2026-12-30",
-   "actualizado": "2026-12-30"
+   "actualizado": "2026-12-30",
+   "seguido": "2026-12-30T15:40:57.143Z"
   },
   {
    "id": "br-pncp-15126437000305-1-000064-2027",
@@ -642,7 +644,8 @@
     }
    ],
    "detectado": "2026-12-30",
-   "actualizado": "2026-12-30"
+   "actualizado": "2026-12-30",
+   "seguido": "2026-12-30T15:40:58.901Z"
   },
   {
    "id": "br-pncp-00394544000185-1-000123-2027",
@@ -723,7 +726,8 @@
     }
    ],
    "detectado": "2026-12-30",
-   "actualizado": "2026-12-30"
+   "actualizado": "2026-12-30",
+   "seguido": "2026-12-30T15:41:03.915Z"
   },
   {
    "id": "br-pncp-15126437000305-1-000067-2027",
@@ -10968,6 +10972,3695 @@
     {
      "fecha": "2026-12-30",
      "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-30",
+   "actualizado": "2026-12-30"
+  },
+  {
+   "id": "br-pncp-15126437000305-1-005240-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:15126437000305-1-005240/2026",
+    "proc:15126437000305:23541.000280/2026-81"
+   ],
+   "titulo": "Aquisição eventual e parcelada de dispositivos médicos - Órteses, Próteses e Materiais Especiais (OPME), especificamente Marcapasso Cardíaco (Geradores de Pulsos Elétricos, Eletrodos e Acessórios) em regime de consignação, destinado ao atendimento das demandas do Hospital Universitário de Santa Maria - RS (HUSM-HU BRASIL).",
+   "comprador": "HOSPITAL UNIVERSITÁRIO DE SANTA MARIA",
+   "organismo": "EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH",
+   "lugar": "Santa Maria - RS",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-30",
+   "fechaApertura": "2026-12-30T08:00",
+   "fechaCierre": "2027-01-13T09:00",
+   "montoEstimado": 0,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/15126437000305/2026/5240",
+   "renglonesTotal": 9,
+   "renglones": [
+    {
+     "numero": "Item 1",
+     "descripcion": "Marca-Passo Cardíaco Implantável Marca-Passo Cardíaco Implantável, Configuração Do Sistema:Unicameral Epicárdico Is-1, Material Carcaça:Liga Metálica, Sensor P/ Adaptação Frequência Cardíaca:Sensores Acelerômetro E Fisiológico, Automaticidade De Estimulação E Detecção:Autocaptura, Monitoramento Remoto Do Paciente:Telemedicina, Longevidade:Vida Útil Projetada Mínimo 5 Anos, Compatível:Condicionado ",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cantidad": 40,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 2",
+     "descripcion": "Marca-Passo Cardíaco Implantável Marca-Passo Cardíaco Implantável, Configuração Do Sistema:Bicameral Epicárdico Is-1, Material Carcaça:Liga Metálica, Sensor P/ Adaptação Frequência Cardíaca:Sensores Acelerômetro E Fisiológico, Automaticidade De Estimulação E Detecção:Autocaptura, Monitoramento Remoto Do Paciente:Telemedicina, Longevidade:Vida Útil Projetada Mínimo 5 Anos, Compatível:Condicionado M",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cantidad": 140,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 5",
+     "descripcion": "Sistema Implantável P/ Estimulação Cardíaca Sistema Implantável P/ Estimulação Cardíaca, Componente:Eletrodo, Modelo:Definitivo, Aplicação:Epicárdico, Tipo:Bipolar, Fixação:Fixação Ativa, Conexão:Conector Tipo Is-1, Tipo Uso:Estéril, Uso Único G1 - Eletrodo EPICÁRDICO para estimulação BIPOLAR sem sutura de fixação ativa com parafuso extensível e retrátil, profundidade de penetração de 3,5 mm, com ",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cantidad": 10,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 7",
+     "descripcion": "Sistema Implantável P/ Estimulação Cardíaca Sistema Implantável P/ Estimulação Cardíaca, Componente:Eletrodo, Modelo:P/ Marcapasso Temporário Externo, Aplicação:Endocárdico, Tipo:Bipolar, Dimensões:Cerca De 110 CM, Conexão:Conector Para Gerador, Componente Ii:C/ Sistema De Entrega Cerca De 5 Fr, Tipo Uso:Estéril, Uso Único Cateter de Estimulação Bipolar, TEMPORÁRIA (eletrodo transvenoso) com diâme",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cantidad": 20,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 8",
+     "descripcion": "Sistema Implantável P/ Estimulação Cardíaca Sistema Implantável P/ Estimulação Cardíaca, Componente:Eletrodo, Modelo:P/ Marcapasso Temporário Externo, Aplicação:Endocárdico, Tipo:Bipolar, Dimensões:Cerca De 110 CM, Conexão:Conector Para Gerador, Componente Ii:C/ Sistema De Entrega Cerca De 6 Fr, Tipo Uso:Estéril, Uso Único Cateter de Estimulação Bipolar, TEMPORÁRIA (eletrodo transvenoso) com diâme",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cantidad": 30,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 9",
+     "descripcion": "Sistema Implantável P/ Estimulação Cardíaca Sistema Implantável P/ Estimulação Cardíaca, Componente:Eletrodo, Modelo:P/ Marcapasso Temporário Externo, Aplicação:Endocárdico, Tipo:Bipolar, Dimensões:Cerca De 110 CM, Conexão:Conector Para Gerador, Componente Ii:C/ Sistema De Entrega Cerca De 7 Fr, Tipo Uso:Estéril, Uso Único Cateter de Estimulação Bipolar, TEMPORÁRIA (eletrodo transvenoso) com diâme",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cantidad": 20,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "PE 105-2026 - Edital 182 - Marca passo.zip",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/15126437000305/compras/2026/5240/arquivos/1",
+     "fecha": "2026-12-30"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-30T04:01:15",
+   "historial": [
+    {
+     "fecha": "2026-12-30",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-30",
+   "actualizado": "2026-12-30"
+  },
+  {
+   "id": "br-pncp-00394544000185-1-000126-2027",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:00394544000185-1-000126/2027",
+    "proc:00394544000185:33409.002338/2026-18"
+   ],
+   "titulo": "Aquisição de Próteses para Cirurgia Cardíaca.",
+   "comprador": "INSTITUTO NACIONAL DE CARDIOLOGIA",
+   "organismo": "MINISTERIO DA SAUDE",
+   "lugar": "Rio de Janeiro - RJ",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-30",
+   "fechaApertura": "2026-12-30T08:00",
+   "fechaCierre": "2027-01-12T11:00",
+   "montoEstimado": 4182148.66,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/00394544000185/2027/126",
+   "renglonesTotal": 19,
+   "renglones": [
+    {
+     "numero": "Item 1",
+     "descripcion": "Prótese Cardíaca tipo: anel aberto de suporte, aplicação: anuloplastia tricúspide, revestimento: revestido em poliéster, modelo: semirígida, diâmetro: 30, esterilidade: estéril, uso único",
+     "especialidad": "valvula_quirurgica",
+     "rubro": "cardiovascular",
+     "cantidad": 60,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 3950,
+     "valorTotalEstimado": 237000,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 2",
+     "descripcion": "Prótese Cardíaca tipo: anel de suporte, aplicação: anuloplastia mitral, revestimento: revestido em poliéster, modelo: semirígida, diâmetro: 27, esterilidade: estéril, uso único",
+     "especialidad": "valvula_quirurgica",
+     "rubro": "cardiovascular",
+     "cantidad": 25,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 4250,
+     "valorTotalEstimado": 106250,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 3",
+     "descripcion": "Prótese Vascular tipo: enxerto, origem: orgânico, matéria prima: pericárdio bovino, modelo: corrugado, valvado, diâmetro: diâmetro 16, tipo uso: uso único, estéril",
+     "especialidad": "valvula_quirurgica",
+     "rubro": "cardiovascular",
+     "cantidad": 10,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 13500,
+     "valorTotalEstimado": 135000,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 4",
+     "descripcion": "Prótese Vascular tipo: enxerto composto, origem: inorgânico, matéria prima: dacron, poliéster, composição: impregnado c/ gelatina, modelo: arco ascendente c/ 1 ramo, porosidade: porosidade zero, diâmetro: diâmetro 32, comprimento: 40, tipo uso: uso único, estéril",
+     "especialidad": "valvula_quirurgica",
+     "rubro": "cardiovascular",
+     "cantidad": 5,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 12306.6767,
+     "valorTotalEstimado": 61533.3835,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 5",
+     "descripcion": "Prótese Vascular tipo: enxerto, origem: inorgânico, matéria prima: ptfe, composição: impregnado c/ carbono, modelo: reto, diâmetro: diâmetro 7, tipo uso: uso único, estéril",
+     "especialidad": "valvula_quirurgica",
+     "rubro": "cardiovascular",
+     "cantidad": 10,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 3502.4675,
+     "valorTotalEstimado": 35024.675,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 6",
+     "descripcion": "Prótese Vascular tipo: enxerto, origem: inorgânico, matéria prima: ptfe, modelo: reto, diâmetro: diâmetro 20, tipo uso: uso único, estéril",
+     "especialidad": "valvula_quirurgica",
+     "rubro": "cardiovascular",
+     "cantidad": 10,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 7806.13,
+     "valorTotalEstimado": 78061.3,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 7",
+     "descripcion": "Prótese Vascular tipo: enxerto composto, origem: inorgânico, matéria prima: ptfe, composição: impregnado c/ colágeno bovino, modelo: reto, diâmetro: diâmetro 4, tipo uso: uso único, estéril",
+     "especialidad": "valvula_quirurgica",
+     "rubro": "cardiovascular",
+     "cantidad": 25,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 8508.375,
+     "valorTotalEstimado": 212709.375,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 8",
+     "descripcion": "Prótese Vascular tipo: enxerto composto, origem: inorgânico, matéria prima: dacron, poliéster, composição: impregnado c/ colágeno bovino, modelo: reto, valvado, porosidade: baixa porosidade, diâmetro: diâmetro 19, tipo uso: uso único, estéril",
+     "especialidad": "valvula_quirurgica",
+     "rubro": "cardiovascular",
+     "cantidad": 20,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 12476.8,
+     "valorTotalEstimado": 249536,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 9",
+     "descripcion": "Prótese Vascular tipo: enxerto composto, origem: inorgânico, matéria prima: dacron, poliéster, modelo: reto, porosidade: alta porosidade, diâmetro: diâmetro 30, comprimento: 20, tipo uso: uso único, estéril",
+     "especialidad": "valvula_quirurgica",
+     "rubro": "cardiovascular",
+     "cantidad": 110,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 3800,
+     "valorTotalEstimado": 418000,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 12",
+     "descripcion": "Prótese Valvular Cardíaca Biológica tipo de válvula: aórtica, procedimento para implante: cirurgia mis - miniesternotomia / minitoracotomia, modelo: com anel, material estrutura: polímero, quantidade de folhetos: 3 folhetos, material dos folhetos: tecido bovino / porcino, radiopacidade: radiopaco, tratamento anticalcificação: sim, tipo de armazenamento: em solução aldeídica, compatibilidade c/ res",
+     "especialidad": "valvula_quirurgica",
+     "rubro": "cardiovascular",
+     "cantidad": 8,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 36704.025,
+     "valorTotalEstimado": 293632.2,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 13",
+     "descripcion": "Prótese Vascular tipo: enxerto composto, origem: inorgânico, matéria prima: dacron, poliéster, composição: impregnado c/ gelatina, modelo: arco aórtico e aorta descendente c/ 4 ramos, porosidade: porosidade zero, diâmetro: diâmetro 22, comprimento: 30, tipo uso: uso único, estéril",
+     "especialidad": "valvula_quirurgica",
+     "rubro": "cardiovascular",
+     "cantidad": 10,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 16290,
+     "valorTotalEstimado": 162900,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 14",
+     "descripcion": "Prótese Vascular tipo: enxerto composto, origem: inorgânico, matéria prima: dacron, poliéster, composição: impregnado c/ gelatina, modelo: p/ seio de valsalva, porosidade: baixa porosidade, diâmetro: diâmetro 30, comprimento: 15, tipo uso: uso único, estéril",
+     "especialidad": "valvula_quirurgica",
+     "rubro": "cardiovascular",
+     "cantidad": 5,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 15925.805,
+     "valorTotalEstimado": 79629.025,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 15",
+     "descripcion": "Prótese Valvular Cardíaca Biológica tipo de válvula: aórtica, procedimento para implante: cirurgia convencional, modelo: com anel, material estrutura: polímero, quantidade de folhetos: 3 folhetos, material dos folhetos: tecido bovino / porcino, radiopacidade: radiopaco, tratamento anticalcificação: não, tipo de armazenamento: em solução aldeídica, compatibilidade c/ ressonância magnética: sim, até",
+     "especialidad": "valvula_quirurgica",
+     "rubro": "cardiovascular",
+     "cantidad": 130,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 3132.5,
+     "valorTotalEstimado": 407225,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 16",
+     "descripcion": "Prótese Valvular Cardíaca Mecânica tipo de válvula: aórtica, procedimento para implante: cirurgia convencional, material: liga metálica / carbono pirolítico, quantidade de folhetos: 2 folhetos, radiopacidade: radiopaco, tipo de armazenamento: a seco, compatibilidade c/ ressonância magnética: sim, até 3,0 t, com limite de tempo de exposição, perfil da prótese: baixo, característica dos guarda-pivôs",
+     "especialidad": "valvula_quirurgica",
+     "rubro": "cardiovascular",
+     "cantidad": 100,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 4477.45,
+     "valorTotalEstimado": 447745,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 17",
+     "descripcion": "Prótese Valvular Cardíaca Biológica tipo de válvula: mitral, procedimento para implante: cirurgia convencional, modelo: com anel, material estrutura: polímero, quantidade de folhetos: 3 folhetos, material dos folhetos: tecido bovino / porcino, radiopacidade: radiopaco, tratamento anticalcificação: não, tipo de armazenamento: em solução aldeídica, compatibilidade c/ ressonância magnética: sim, até ",
+     "especialidad": "valvula_quirurgica",
+     "rubro": "cardiovascular",
+     "cantidad": 100,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 3140,
+     "valorTotalEstimado": 314000,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 18",
+     "descripcion": "Prótese Valvular Cardíaca Mecânica tipo de válvula: aórtica, procedimento para implante: cirurgia convencional, material: liga metálica / carbono pirolítico, quantidade de folhetos: 2 folhetos, radiopacidade: radiopaco, tipo de armazenamento: a seco, compatibilidade c/ ressonância magnética: sim, até 3,0 t, com limite de tempo de exposição, perfil da prótese: baixo, característica dos guarda-pivôs",
+     "especialidad": "valvula_quirurgica",
+     "rubro": "cardiovascular",
+     "cantidad": 10,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 6207.475,
+     "valorTotalEstimado": 62074.75,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 19",
+     "descripcion": "Prótese Valvular Cardíaca Mecânica tipo de válvula: mitral, procedimento para implante: cirurgia convencional, material: liga metálica / carbono pirolítico, quantidade de folhetos: 2 folhetos, radiopacidade: radiopaco, tipo de armazenamento: a seco, compatibilidade c/ ressonância magnética: sim, até 3,0 t, com limite de tempo de exposição, perfil da prótese: baixo, característica dos guarda-pivôs:",
+     "especialidad": "valvula_quirurgica",
+     "rubro": "cardiovascular",
+     "cantidad": 70,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 4488.725,
+     "valorTotalEstimado": 314210.75,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Edital Marcado.rar",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394544000185/compras/2027/126/arquivos/1",
+     "fecha": "2026-12-30"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-30T04:01:17",
+   "historial": [
+    {
+     "fecha": "2026-12-30",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-30",
+   "actualizado": "2026-12-30"
+  },
+  {
+   "id": "br-pncp-15180714000104-1-000339-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:15180714000104-1-000339/2026",
+    "proc:15180714000104:23066.079537/2026-81"
+   ],
+   "titulo": "Aquisição materiais médico-hospitalares destinados à realização de procedimentos cardiovasculares, endovasculares, vasculares, nefrológicos e intervencionistas.",
+   "comprador": "COMPLEXO HOSPITALAR E DE SAUDE DA UFBA",
+   "organismo": "UNIVERSIDADE FEDERAL DA BAHIA",
+   "lugar": "Salvador - BA",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-30",
+   "fechaApertura": "2026-12-30T08:00",
+   "fechaCierre": "2027-01-14T09:00",
+   "montoEstimado": 2910497.68,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/15180714000104/2026/339",
+   "renglonesTotal": 24,
+   "renglones": [
+    {
+     "numero": "Item 1",
+     "descripcion": "Prótese Cardíaca tipo: anel aberto de suporte, aplicação: anuloplastia mitral, revestimento: revestido em poliéster, modelo: rígida, diâmetro: 26, esterilidade: estéril, uso único",
+     "especialidad": "valvula_quirurgica",
+     "rubro": "cardiovascular",
+     "cantidad": 20,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 2767.66,
+     "valorTotalEstimado": 55353.2,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 2",
+     "descripcion": "Endoprótese Vascular Periférica modelo: renal, tipo: stent não farmacológico, material plataforma: liga metálica, diâmetro: cerca de 10 x 10 a 60, sistema entrega: expansível por balão, esterilidade: estéril",
+     "especialidad": "endoprotesis",
+     "rubro": "cardiovascular",
+     "cantidad": 30,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 2034.5,
+     "valorTotalEstimado": 61035,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 3",
+     "descripcion": "Prótese Cardíaca tipo: fechamento, aplicação: defeitos do septo, oclusão percutânea, material: malha nitinol, revestimento: preenchido c/ fibra de poliéster, modelo: duplo disco c/ cintura curta expansível, componente: liberação tipo rosca, componente i: cinta central, diâmetro: cintura de 12 a 14, características adicionais: p/ cateter de 7 a 8fr, esterilidade: estéril, uso único",
+     "especialidad": "valvula_quirurgica",
+     "rubro": "cardiovascular",
+     "cantidad": 8,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 11314.6,
+     "valorTotalEstimado": 90516.8,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 5",
+     "descripcion": "Endoprótese Vascular Periférica tipo: stent recoberto, material plataforma: liga metálica, diâmetro: cerca de 10 x 20 a 80, sistema entrega: expansível por balão, esterilidade: estéril",
+     "especialidad": "endoprotesis",
+     "rubro": "cardiovascular",
+     "cantidad": 40,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 11488.4,
+     "valorTotalEstimado": 459536,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 6",
+     "descripcion": "Endoprótese De Aorta aplicação: torácica, corpo principal, formato: reta, tipo: stent recoberto, material plataforma: liga metálica, sistema entrega: auto expansível, esterilidade: estéril",
+     "especialidad": "endoprotesis",
+     "rubro": "cardiovascular",
+     "cantidad": 12,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 15000,
+     "valorTotalEstimado": 180000,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 7",
+     "descripcion": "Endoprótese Vascular Periférica modelo: renal, tipo: stent não farmacológico, material plataforma: liga metálica, diâmetro: cerca de 10 x 10 a 60, sistema entrega: expansível por balão, esterilidade: estéril",
+     "especialidad": "endoprotesis",
+     "rubro": "cardiovascular",
+     "cantidad": 40,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 2078.35,
+     "valorTotalEstimado": 83134,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 8",
+     "descripcion": "Endoprótese Vascular Periférica tipo: stent não farmacológico, material plataforma: liga metálica, diâmetro: cerca de 6 x 20 a 80, sistema entrega: expansível por balão, esterilidade: estéril",
+     "especialidad": "endoprotesis",
+     "rubro": "cardiovascular",
+     "cantidad": 30,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 2034.5,
+     "valorTotalEstimado": 61035,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 9",
+     "descripcion": "Cateter Balão P/ Angioplastia Periférica material: semi complacente, diâmetro balão: cerca de 1,5 até 3, comprimento balão: até 25, marcador: radiopaco, comprimento cateter: acima de 101, compatibilidade: p/ fio guia cerca de 0,014??, esterilidade: estéril, uso único",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cantidad": 40,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 359.4,
+     "valorTotalEstimado": 14376,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 10",
+     "descripcion": "Endoprótese Vascular Periférica tipo: stent não farmacológico, material plataforma: liga metálica, diâmetro: cerca de 7 x 20 a 120, sistema entrega: auto expansível, esterilidade: estéril",
+     "especialidad": "endoprotesis",
+     "rubro": "cardiovascular",
+     "cantidad": 30,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 2402.12,
+     "valorTotalEstimado": 72063.6,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 11",
+     "descripcion": "Endoprótese Vascular Periférica tipo: stent não farmacológico, material plataforma: liga metálica, diâmetro: cerca de 12 x 20 a 100, sistema entrega: auto expansível, esterilidade: estéril",
+     "especialidad": "endoprotesis",
+     "rubro": "cardiovascular",
+     "cantidad": 30,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 1984.36,
+     "valorTotalEstimado": 59530.8,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 12",
+     "descripcion": "Cateter Balão P/ Angioplastia Periférica material: semi complacente, diâmetro balão: cerca de 1,5 até 3, comprimento balão: cerca de 151 a 200, marcador: radiopaco, comprimento cateter: acima de 101, compatibilidade: p/ fio guia cerca de 0,018??, esterilidade: estéril, uso único",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cantidad": 300,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 360,
+     "valorTotalEstimado": 108000,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 13",
+     "descripcion": "Endoprótese Vascular Periférica tipo: stent não farmacológico, material plataforma: liga metálica, diâmetro: cerca de 6 x 20 a 80, sistema entrega: expansível por balão, esterilidade: estéril",
+     "especialidad": "endoprotesis",
+     "rubro": "cardiovascular",
+     "cantidad": 40,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 2034.5,
+     "valorTotalEstimado": 81380,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 15",
+     "descripcion": "Endoprótese Vascular Periférica tipo: stent não farmacológico, material plataforma: liga metálica, diâmetro: cerca de 7 x 20 a 120, sistema entrega: auto expansível, esterilidade: estéril",
+     "especialidad": "endoprotesis",
+     "rubro": "cardiovascular",
+     "cantidad": 50,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 2349.03,
+     "valorTotalEstimado": 117451.5,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 17",
+     "descripcion": "Prótese Vascular tipo: enxerto composto, origem: inorgânico, matéria prima: dacron, poliéster, composição: impregnado c/ colágeno bovino, modelo: bifurcado, porosidade: alta porosidade, diâmetro: diâmetro 14 x 7, comprimento: 40, tipo uso: uso único, estéril",
+     "especialidad": "valvula_quirurgica",
+     "rubro": "cardiovascular",
+     "cantidad": 24,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 2200,
+     "valorTotalEstimado": 52800,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 19",
+     "descripcion": "Material Especial Cardiovascular aplicação*: uso em angioplastia, para cateter balão, componente 1: seringa insufladora c/ manômetro, componente 2: conector em \"y\", rotor, tubo inserção, esterilidade: estéril, descartável",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cantidad": 4800,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 110,
+     "valorTotalEstimado": 528000,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 20",
+     "descripcion": "Cateter P/ Terapia Renal tipo uso: hemodiálise, durabilidade: temporário, modelo: duplo lúmen, matéria prima: poliuretano radiopaco, diâmetro: 7, comprimento: 10, tamanho: pediátrico, tipo fixação: aba p/ sutura e fixação, componente i: kit c/ dilatador e fio guia de 0,032\", componente iii: clamps c/ cores distintas, esterilidade: estéril, uso único",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 50,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 245,
+     "valorTotalEstimado": 12250,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 21",
+     "descripcion": "Agulha Uso Médico material: aço inoxidável, aplicação: transeptal, dimensões: cerca de 18 g x 70, tipo uso: descartável, estéril, embalagem individual",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cantidad": 6,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 3318.97,
+     "valorTotalEstimado": 19913.82,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 22",
+     "descripcion": "Agulha Uso Médico material: aço inoxidável, aplicação: transeptal, dimensões: cerca de 19 g x 55, tipo uso: descartável, estéril, embalagem individual",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cantidad": 6,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 3300,
+     "valorTotalEstimado": 19800,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "EDITAL.docx",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/15180714000104/compras/2026/339/arquivos/1",
+     "fecha": "2026-12-30"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-30T04:01:27",
+   "historial": [
+    {
+     "fecha": "2026-12-30",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-30",
+   "actualizado": "2026-12-30"
+  },
+  {
+   "id": "br-pncp-00394452000103-1-001378-2027",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:00394452000103-1-001378/2027",
+    "proc:00394452000103:64583.024009/2026-22"
+   ],
+   "titulo": "Aquisição de Órteses, Próteses e Materiais Especiais (OPME), incluindo comodato de equipamentos, para atender a especiliadade de Urologia.",
+   "comprador": "HOSPITAL MILITAR DE ÁREA DE RECIFE",
+   "organismo": "COMANDO DO EXERCITO",
+   "lugar": "Recife - PE",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-30",
+   "fechaApertura": "2026-12-30T08:00",
+   "fechaCierre": "2027-01-12T08:59",
+   "montoEstimado": 1080768.06,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/00394452000103/2027/1378",
+   "renglonesTotal": 46,
+   "renglones": [
+    {
+     "numero": "Item 24",
+     "descripcion": "Instrumental Cirúrgico modelo: morcelador rotativo - lâmina, dimensões: cerca de 5 mm x 35 cm, material: aço inoxidável, esterilidade: esterilizável",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 12,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 4494.32,
+     "valorTotalEstimado": 53931.84,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 26",
+     "descripcion": "Eletrodo Bisturi Elétrico aplicação: p/ elemento de trabalho, tamanho: 24 ch, tipo uso: bipolar, tipo: ponta alça, material ponteira: fio de tungstênio e aço inoxidável, haste: haste reta, esterilidade: esterilizável",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 12,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 1633.21,
+     "valorTotalEstimado": 19598.52,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 28",
+     "descripcion": "Instrumental Cirúrgico modelo: morcelador rotativo - lâmina, dimensões: cerca de 5 mm x 35 cm, material: aço inoxidável, esterilidade: esterilizável",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 2,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 4494.32,
+     "valorTotalEstimado": 8988.64,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 30",
+     "descripcion": "Eletrodo Bisturi Elétrico aplicação: p/ elemento de trabalho, tamanho: 24 ch, tipo uso: bipolar, tipo: ponta alça, material ponteira: fio de tungstênio e aço inoxidável, haste: haste reta, esterilidade: esterilizável",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 2,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 1633.21,
+     "valorTotalEstimado": 3266.42,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 31",
+     "descripcion": "Eletrodo Bisturi Elétrico aplicação: p/ elemento de trabalho, tamanho: 24 ch, tipo uso: monopolar, tipo: ponta alça, material ponteira: fio de tungstênio e aço inoxidável, haste: haste reta, esterilidade: estéril, uso único",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 15,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 409.45,
+     "valorTotalEstimado": 6141.75,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 32",
+     "descripcion": "Eletrodo Bisturi Elétrico aplicação: p/ elemento de trabalho, tamanho: 24 ch, tipo uso: bipolar, tipo: ponta alça, material ponteira: fio de tungstênio e aço inoxidável, haste: haste reta, esterilidade: esterilizável",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 15,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 1633.21,
+     "valorTotalEstimado": 24498.15,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 36",
+     "descripcion": "Implante Testicular materia prima: elastômero de silicone grau médico, tipo preenchimento: preenchido c/ silicone gel, volume: 10 a 15, componente adicional: c/ alça de fixação e sutura, esterilidade: estéril, uso único",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 10,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 1490.62,
+     "valorTotalEstimado": 14906.2,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 44",
+     "descripcion": "Instrumento P/ Corte E Coagulação De Vaso / Tecido modelo: até 5 mm, aplicação: p/ videocirurgia, tipo ponta: ponta curva, dimensão: cerca de 5 mm x 35 cm, haste: haste reta, c/ manopla, compatibilidade: compatível c/ bisturi ultrassônico, esterilidade: estéril, uso único",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 10,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 2185.98,
+     "valorTotalEstimado": 21859.8,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "EDITAL_160199-81-2026 PR 27 2027 UROLOGIA.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2027/1378/arquivos/1",
+     "fecha": "2026-12-30"
+    },
+    {
+     "titulo": "Termo de Referencia 182_2026 assinado e limpo.pdf",
+     "tipo": "Termo de Referência",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2027/1378/arquivos/2",
+     "fecha": "2026-12-30"
+    },
+    {
+     "titulo": "Estudo Tecnico Preliminar 147_2026.pdf",
+     "tipo": "Estudo Técnico Preliminar",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2027/1378/arquivos/3",
+     "fecha": "2026-12-30"
+    },
+    {
+     "titulo": "Contratacao 160199 - 27-2027 PR 90047  2026 ANEXO II - ATA-de-registro-de-precos-lei-ndeg-14-133-nov-25 - UROLOGIA.pdf",
+     "tipo": "Minuta de Ata de Registro de Preços",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2027/1378/arquivos/4",
+     "fecha": "2026-12-30"
+    },
+    {
+     "titulo": "Contratacao 160199 - 27-2027 PR 90047  2026 - ANEXO III - PARECER TECNICO DE MATERIAIS E INSUMOS - UROLOGIA.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2027/1378/arquivos/5",
+     "fecha": "2026-12-30"
+    },
+    {
+     "titulo": "Contratacao 160199 - 27-2027 - ANEXO IV - MINUTA DO TERMO DE COMODATO - UROLOGIA.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2027/1378/arquivos/6",
+     "fecha": "2026-12-30"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-30T04:01:37",
+   "historial": [
+    {
+     "fecha": "2026-12-30",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-30",
+   "actualizado": "2026-12-30"
+  },
+  {
+   "id": "br-pncp-00394452000103-1-001380-2027",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:00394452000103-1-001380/2027",
+    "proc:00394452000103:64408.005329/2026-12"
+   ],
+   "titulo": "Aquisição de medicamentos, materiais odontológicos, materiais de consumo e equipamentos permanentes, destinados a suprir as necessidades da Seção de Saúde da 10ª Cia E Cmb, visando garantir a continuidade e a qualidade dos atendimentos médicos e odontológicos prestados aos militares, bem como proporcionar melhores condições de trabalho aos profissionais de saúde e assegurar o adequado funcionamento das atividades de assistência à saúde no âmbito da Organização Militar.",
+   "comprador": "10A. COMPANHIA DE ENGENHARIA DE COMBATE",
+   "organismo": "COMANDO DO EXERCITO",
+   "lugar": "São Bento do Una - PE",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-30",
+   "fechaApertura": "2026-12-30T09:30",
+   "fechaCierre": "2027-01-14T09:30",
+   "montoEstimado": 196528.36,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/00394452000103/2027/1380",
+   "renglonesTotal": 209,
+   "renglones": [
+    {
+     "numero": "Item 12",
+     "descripcion": "Fixador Radiológico Fixador Radiológico, Aplicação:Para Processamento Manual, Aspecto Físico:Solução Aquosa Pronta Para Uso",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cantidad": 10,
+     "unidad": "Litro",
+     "valorUnitarioEstimado": 13.98,
+     "valorTotalEstimado": 139.8,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 107",
+     "descripcion": "Hemostático Tópico Hemostático Tópico, Princípio Ativo:Cloreto De Alumínio, Aspecto Físico:Líquido",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 20,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 12.58,
+     "valorTotalEstimado": 251.6,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "APENDICE A  - Tabela de Descricao e Quantitativos.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2027/1380/arquivos/1",
+     "fecha": "2026-12-30"
+    },
+    {
+     "titulo": "ANEXO I - TERMO DE REFERENCIA.pdf",
+     "tipo": "Termo de Referência",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2027/1380/arquivos/2",
+     "fecha": "2026-12-30"
+    },
+    {
+     "titulo": "EDITAL.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2027/1380/arquivos/3",
+     "fecha": "2026-12-30"
+    },
+    {
+     "titulo": "APENDICE B - ESTUDO TECNICO PRELIMINAR.pdf",
+     "tipo": "Estudo Técnico Preliminar",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2027/1380/arquivos/4",
+     "fecha": "2026-12-30"
+    },
+    {
+     "titulo": "ANEXO II - MINUTA DE ATA DE REGISTRO DE PRECOS.pdf",
+     "tipo": "Minuta de Ata de Registro de Preços",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2027/1380/arquivos/5",
+     "fecha": "2026-12-30"
+    },
+    {
+     "titulo": "ANEXO III - SUBSTITUTO CONTRATUAL.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2027/1380/arquivos/6",
+     "fecha": "2026-12-30"
+    },
+    {
+     "titulo": "ANEXO IV - TERMO DE CIENCIA E CONCORDANCIA.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2027/1380/arquivos/7",
+     "fecha": "2026-12-30"
+    },
+    {
+     "titulo": "ANEXO V - DECLARACAO DE CUMPRIMENTO DE PRATICAS SUSTENTAVEIS.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2027/1380/arquivos/8",
+     "fecha": "2026-12-30"
+    },
+    {
+     "titulo": "ANEXO VI - MODELO DE PROPOSTA COMERCIAL.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2027/1380/arquivos/9",
+     "fecha": "2026-12-30"
+    },
+    {
+     "titulo": "ANEXO VII - MINUTA DA NOTA DE EMPENHO.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2027/1380/arquivos/10",
+     "fecha": "2026-12-30"
+    },
+    {
+     "titulo": "DECLARACAO AUTORIZACAO PREGAO.pdf",
+     "tipo": "Ato que autoriza a Contratação Direta",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2027/1380/arquivos/11",
+     "fecha": "2026-12-30"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-30T04:03:00",
+   "historial": [
+    {
+     "fecha": "2026-12-30",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-30",
+   "actualizado": "2026-12-30"
+  },
+  {
+   "id": "br-pncp-15126437000305-1-000076-2027",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:15126437000305-1-000076/2027",
+    "proc:15126437000305:23523.010710/2026-91"
+   ],
+   "titulo": "Aquisição de Órteses, Próteses e Materiais Especiais (OPME), consistentes em conjuntos e materiais destinados à realização de procedimentos de cirurgia cardíaca, compreendendo conjunto para máquina de circulação extracorpórea (CEC) adulto, conjunto para CEC pediátrico, infantil e neonatal, enxertos, próteses valvulares, shunts intracoronarianos, kits para cânulas, fleboextratores e lâminas sagitais, visando atender às necessidades assistenciais do HU-UFMA, integrante da rede HU Brasil.",
+   "comprador": "EMPRESA BRASILEIRA DE SERVIÇOS HOSPITALARES",
+   "organismo": "EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH",
+   "lugar": "São Luís - MA",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-30",
+   "fechaApertura": "2026-12-30T08:00",
+   "fechaCierre": "2027-01-15T09:30",
+   "montoEstimado": 0,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/15126437000305/2027/76",
+   "renglonesTotal": 30,
+   "renglones": [
+    {
+     "numero": "Item 1",
+     "descripcion": "Conjunto Circulação Extracorpórea tipo uso: tamanho adulto, componentes: oxigenador de membrana (2,02m²)p/troca gasosa, aplicação: reservatório cardiotomia e cardioplegia sanguineos, outros componentes: filtro de linha arterial, características adicionais: descartável e estéril As propostas deverão atender as especificações contidas na Requisição de Materiais-anexo do Edital",
+     "especialidad": "soporte",
+     "rubro": "cardiovascular",
+     "cantidad": 250,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 2",
+     "descripcion": "Conjunto Circulação Extracorpórea tipo uso: tamanho infantil(2 a 5 anos), componentes: oxigenador de membrana (0,7m²) p/troca gasosa, aplicação: reservatório cardiotomia e cardioplegia sanguineos, outros componentes: filtro de linha arterial, características adicionais: descartável e estéril As propostas deverão atender as especificações contidas na Requisição de Materiais-anexo do Edital",
+     "especialidad": "soporte",
+     "rubro": "cardiovascular",
+     "cantidad": 15,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 3",
+     "descripcion": "Conjunto Circulação Extracorpórea material: com shunt veno-arterial, tipo uso: tamanho neonatal, esterilidade: estéril, uso único, componentes: oxigenador de membrana c/tbs cec e filtro arterial, outros componentes: reservatório c/filtros cardioplegia e cardiotomia As propostas deverão atender as especificações contidas na Requisição de Materiais-anexo do Edital",
+     "especialidad": "soporte",
+     "rubro": "cardiovascular",
+     "cantidad": 30,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 4",
+     "descripcion": "Conjunto Circulação Extracorpórea tipo uso: tamanho pediátrico(6 a 12 anos), componentes: oxigenador de membrana (1,4m²) p/troca gasosa, aplicação: reservatório cardiotomia e cardioplegia sanguineos, outros componentes: filtro de linha arterial, características adicionais: descartável e estéril As propostas deverão atender as especificações contidas na Requisição de Materiais-anexo do Edital",
+     "especialidad": "soporte",
+     "rubro": "cardiovascular",
+     "cantidad": 30,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 5",
+     "descripcion": "Prótese Vascular tipo: enxerto composto, origem: inorgânico, matéria prima: dacron, poliéster, composição: impregnado c/ colágeno bovino, modelo: reto, valvado, porosidade: baixa porosidade, diâmetro: diâmetro 23, comprimento: 12, tipo uso: uso único, estéril As propostas deverão atender as especificações contidas na Requisição de Materiais-anexo do Edital",
+     "especialidad": "valvula_quirurgica",
+     "rubro": "cardiovascular",
+     "cantidad": 15,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 6",
+     "descripcion": "Prótese Valvular Cardíaca Biológica tipo de válvula: mitral, procedimento para implante: cirurgia convencional, modelo: com anel, material estrutura: polímero, quantidade de folhetos: 3 folhetos, material dos folhetos: tecido bovino / porcino, radiopacidade: radiopaco, tratamento anticalcificação: sim, tipo de armazenamento: em solução aldeídica, compatibilidade c/ ressonância magnética: sim, até ",
+     "especialidad": "valvula_quirurgica",
+     "rubro": "cardiovascular",
+     "cantidad": 12,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 7",
+     "descripcion": "Prótese Valvular Cardíaca Biológica tipo de válvula: mitral, procedimento para implante: cirurgia convencional, modelo: com anel, material estrutura: polímero, quantidade de folhetos: 3 folhetos, material dos folhetos: tecido bovino / porcino, radiopacidade: radiopaco, tratamento anticalcificação: não, tipo de armazenamento: em solução aldeídica, compatibilidade c/ ressonância magnética: sim, até ",
+     "especialidad": "valvula_quirurgica",
+     "rubro": "cardiovascular",
+     "cantidad": 15,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 8",
+     "descripcion": "Prótese Valvular Cardíaca Mecânica tipo de válvula: aórtica, procedimento para implante: cirurgia convencional, material: liga metálica / carbono pirolítico, quantidade de folhetos: 2 folhetos, radiopacidade: radiopaco, tipo de armazenamento: a seco, compatibilidade c/ ressonância magnética: sim, até 3,0 t, com limite de tempo de exposição, perfil da prótese: baixo, característica dos guarda-pivôs",
+     "especialidad": "valvula_quirurgica",
+     "rubro": "cardiovascular",
+     "cantidad": 15,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 9",
+     "descripcion": "Prótese Valvular Cardíaca Mecânica tipo de válvula: mitral, procedimento para implante: cirurgia convencional, material: liga metálica / carbono pirolítico, quantidade de folhetos: 2 folhetos, radiopacidade: radiopaco, tipo de armazenamento: a seco, compatibilidade c/ ressonância magnética: sim, até 3,0 t, com limite de tempo de exposição, perfil da prótese: baixo, característica dos guarda-pivôs:",
+     "especialidad": "valvula_quirurgica",
+     "rubro": "cardiovascular",
+     "cantidad": 20,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 10",
+     "descripcion": "Prótese Valvular Cardíaca Mecânica tipo de válvula: aórtica, procedimento para implante: cirurgia convencional, material: liga metálica / carbono pirolítico, quantidade de folhetos: 2 folhetos, radiopacidade: radiopaco, tipo de armazenamento: a seco, compatibilidade c/ ressonância magnética: sim, até 3,0 t, com limite de tempo de exposição, perfil da prótese: baixo, característica dos guarda-pivôs",
+     "especialidad": "valvula_quirurgica",
+     "rubro": "cardiovascular",
+     "cantidad": 15,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 11",
+     "descripcion": "Prótese Valvular Cardíaca Mecânica tipo de válvula: aórtica, procedimento para implante: cirurgia convencional, material: liga metálica / carbono pirolítico, quantidade de folhetos: 2 folhetos, radiopacidade: radiopaco, tipo de armazenamento: a seco, compatibilidade c/ ressonância magnética: sim, até 3,0 t, com limite de tempo de exposição, perfil da prótese: baixo, característica dos guarda-pivôs",
+     "especialidad": "valvula_quirurgica",
+     "rubro": "cardiovascular",
+     "cantidad": 20,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 12",
+     "descripcion": "Prótese Valvular Cardíaca Mecânica tipo de válvula: aórtica, procedimento para implante: cirurgia convencional, material: liga metálica / carbono pirolítico, quantidade de folhetos: 2 folhetos, radiopacidade: radiopaco, tipo de armazenamento: a seco, compatibilidade c/ ressonância magnética: sim, até 3,0 t, com limite de tempo de exposição, perfil da prótese: baixo, característica dos guarda-pivôs",
+     "especialidad": "valvula_quirurgica",
+     "rubro": "cardiovascular",
+     "cantidad": 15,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 13",
+     "descripcion": "Prótese Valvular Cardíaca Mecânica tipo de válvula: aórtica, procedimento para implante: cirurgia convencional, material: liga metálica / carbono pirolítico, quantidade de folhetos: 2 folhetos, radiopacidade: radiopaco, tipo de armazenamento: a seco, compatibilidade c/ ressonância magnética: sim, até 3,0 t, com limite de tempo de exposição, perfil da prótese: baixo, característica dos guarda-pivôs",
+     "especialidad": "valvula_quirurgica",
+     "rubro": "cardiovascular",
+     "cantidad": 15,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 14",
+     "descripcion": "Prótese Valvular Cardíaca Mecânica tipo de válvula: aórtica, procedimento para implante: cirurgia convencional, material: liga metálica / carbono pirolítico, quantidade de folhetos: 2 folhetos, radiopacidade: radiopaco, tipo de armazenamento: a seco, compatibilidade c/ ressonância magnética: sim, até 3,0 t, com limite de tempo de exposição, perfil da prótese: baixo, característica dos guarda-pivôs",
+     "especialidad": "valvula_quirurgica",
+     "rubro": "cardiovascular",
+     "cantidad": 15,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 15",
+     "descripcion": "Prótese Valvular Cardíaca Mecânica tipo de válvula: aórtica, procedimento para implante: cirurgia convencional, material: liga metálica / carbono pirolítico, quantidade de folhetos: 2 folhetos, radiopacidade: radiopaco, tipo de armazenamento: a seco, compatibilidade c/ ressonância magnética: sim, até 3,0 t, com limite de tempo de exposição, perfil da prótese: baixo, característica dos guarda-pivôs",
+     "especialidad": "valvula_quirurgica",
+     "rubro": "cardiovascular",
+     "cantidad": 15,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 16",
+     "descripcion": "Prótese Valvular Cardíaca Mecânica tipo de válvula: aórtica, procedimento para implante: cirurgia convencional, material: liga metálica / carbono pirolítico, quantidade de folhetos: 2 folhetos, radiopacidade: radiopaco, tipo de armazenamento: a seco, compatibilidade c/ ressonância magnética: sim, até 3,0 t, com limite de tempo de exposição, perfil da prótese: baixo, característica dos guarda-pivôs",
+     "especialidad": "valvula_quirurgica",
+     "rubro": "cardiovascular",
+     "cantidad": 15,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 17",
+     "descripcion": "Prótese Valvular Cardíaca Mecânica tipo de válvula: mitral, procedimento para implante: cirurgia convencional, material: liga metálica / carbono pirolítico, quantidade de folhetos: 2 folhetos, radiopacidade: radiopaco, tipo de armazenamento: a seco, compatibilidade c/ ressonância magnética: sim, até 3,0 t, com limite de tempo de exposição, perfil da prótese: baixo, característica dos guarda-pivôs:",
+     "especialidad": "valvula_quirurgica",
+     "rubro": "cardiovascular",
+     "cantidad": 15,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 18",
+     "descripcion": "Prótese Valvular Cardíaca Mecânica tipo de válvula: mitral, procedimento para implante: cirurgia convencional, material: liga metálica / carbono pirolítico, quantidade de folhetos: 2 folhetos, radiopacidade: radiopaco, tipo de armazenamento: a seco, compatibilidade c/ ressonância magnética: sim, até 3,0 t, com limite de tempo de exposição, perfil da prótese: baixo, característica dos guarda-pivôs:",
+     "especialidad": "valvula_quirurgica",
+     "rubro": "cardiovascular",
+     "cantidad": 15,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 19",
+     "descripcion": "Prótese Valvular Cardíaca Mecânica tipo de válvula: mitral, procedimento para implante: cirurgia convencional, material: liga metálica / carbono pirolítico, quantidade de folhetos: 2 folhetos, radiopacidade: radiopaco, tipo de armazenamento: a seco, compatibilidade c/ ressonância magnética: sim, até 3,0 t, com limite de tempo de exposição, perfil da prótese: baixo, característica dos guarda-pivôs:",
+     "especialidad": "valvula_quirurgica",
+     "rubro": "cardiovascular",
+     "cantidad": 15,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 20",
+     "descripcion": "Prótese Valvular Cardíaca Mecânica tipo de válvula: mitral, procedimento para implante: cirurgia convencional, material: liga metálica / carbono pirolítico, quantidade de folhetos: 2 folhetos, radiopacidade: radiopaco, tipo de armazenamento: a seco, compatibilidade c/ ressonância magnética: sim, até 3,0 t, com limite de tempo de exposição, perfil da prótese: baixo, característica dos guarda-pivôs:",
+     "especialidad": "valvula_quirurgica",
+     "rubro": "cardiovascular",
+     "cantidad": 15,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 21",
+     "descripcion": "Prótese Valvular Cardíaca Mecânica tipo de válvula: mitral, procedimento para implante: cirurgia convencional, material: liga metálica / carbono pirolítico, quantidade de folhetos: 2 folhetos, radiopacidade: radiopaco, tipo de armazenamento: a seco, compatibilidade c/ ressonância magnética: sim, até 3,0 t, com limite de tempo de exposição, perfil da prótese: baixo, característica dos guarda-pivôs:",
+     "especialidad": "valvula_quirurgica",
+     "rubro": "cardiovascular",
+     "cantidad": 12,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 25",
+     "descripcion": "Prótese Vascular tipo: enxerto composto, origem: inorgânico, matéria prima: dacron, poliéster, modelo: reto, porosidade: alta porosidade, diâmetro: diâmetro 18, comprimento: 30, tipo uso: uso único, estéril As propostas deverão atender as especificações contidas na Requisição de Materiais-anexo do Edital",
+     "especialidad": "valvula_quirurgica",
+     "rubro": "cardiovascular",
+     "cantidad": 12,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 26",
+     "descripcion": "Prótese Vascular tipo: enxerto composto, origem: inorgânico, matéria prima: dacron, poliéster, composição: impregnado c/ colágeno bovino, modelo: reto, porosidade: alta porosidade, diâmetro: diâmetro 20, comprimento: 30, tipo uso: uso único, estéril As propostas deverão atender as especificações contidas na Requisição de Materiais-anexo do Edital",
+     "especialidad": "valvula_quirurgica",
+     "rubro": "cardiovascular",
+     "cantidad": 12,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 27",
+     "descripcion": "Prótese Vascular tipo: enxerto composto, origem: inorgânico, matéria prima: dacron, poliéster, composição: impregnado c/ colágeno bovino, modelo: reto, porosidade: alta porosidade, diâmetro: diâmetro 22, comprimento: 30, tipo uso: uso único, estéril As propostas deverão atender as especificações contidas na Requisição de Materiais-anexo do Edital",
+     "especialidad": "valvula_quirurgica",
+     "rubro": "cardiovascular",
+     "cantidad": 12,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "EDITAL E ANEXOS 7 2027.zip",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/15126437000305/compras/2027/76/arquivos/1",
+     "fecha": "2026-12-30"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-30T04:01:31",
+   "historial": [
+    {
+     "fecha": "2026-12-30",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-30",
+   "actualizado": "2026-12-30"
+  },
+  {
+   "id": "br-pncp-00394452000103-1-026702-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:00394452000103-1-026702/2026",
+    "proc:00394452000103:64589.005350/2026-29"
+   ],
+   "titulo": "Medicamentos - Constitui objeto da presente demanda o Registro de Preços para aquisição de medicamentos.",
+   "comprador": "HOSPITAL DA GUARNICAO DE FLORIANOPOLIS",
+   "organismo": "COMANDO DO EXERCITO",
+   "lugar": "Florianópolis - SC",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-30",
+   "fechaApertura": "2026-12-30T08:00",
+   "fechaCierre": "2027-01-25T08:00",
+   "montoEstimado": 7377515.95,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/00394452000103/2026/26702",
+   "renglonesTotal": 201,
+   "renglones": [
+    {
+     "numero": "Item 49",
+     "descripcion": "Contraste Radiológico tipo: não iônico, composição: à base de iohexol, concentração: 300mg de iodo/ml, forma farmacêutica: solução injetável",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cantidad": 300,
+     "unidad": "Frasco ML",
+     "valorUnitarioEstimado": 84.99,
+     "valorTotalEstimado": 25497,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 50",
+     "descripcion": "Contraste Radiológico tipo: não iônico, composição: à base de iohexol, concentração: 300mg de iodo/ml, forma farmacêutica: solução injetável",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cantidad": 500,
+     "unidad": "Frasco ML",
+     "valorUnitarioEstimado": 141.86,
+     "valorTotalEstimado": 70930,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 91",
+     "descripcion": "Insulina origem: glargina, dosagem: 100ui/ml, aplicação: injetável",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 50,
+     "unidad": "Frasco ML",
+     "valorUnitarioEstimado": 163.51,
+     "valorTotalEstimado": 8175.5,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 92",
+     "descripcion": "Insulina origem: lispro, dosagem: 100u/ml, aplicação: injetável",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 30,
+     "unidad": "Frasco ML",
+     "valorUnitarioEstimado": 100.75,
+     "valorTotalEstimado": 3022.5,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Anexo_IV_Termo_de_Ciencia_e_Concordancia_PE_30-2026.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2026/26702/arquivos/1",
+     "fecha": "2026-12-30"
+    },
+    {
+     "titulo": "Anexo_III_Regras_Nota_de_Empenho_PE_30-2026.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2026/26702/arquivos/2",
+     "fecha": "2026-12-30"
+    },
+    {
+     "titulo": "Orientacoes aos participantes da IRP.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2026/26702/arquivos/3",
+     "fecha": "2026-12-30"
+    },
+    {
+     "titulo": "Modelo - Termo de Participacao UGP - IRP Nr 30 2026.odt",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2026/26702/arquivos/4",
+     "fecha": "2026-12-30"
+    },
+    {
+     "titulo": "Memoria de Calculo - 2026 - Medicamentos Gerais, Oncologicos orais Alto Custo 2.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2026/26702/arquivos/5",
+     "fecha": "2026-12-30"
+    },
+    {
+     "titulo": "31/2026.pdf",
+     "tipo": "Estudo Técnico Preliminar",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2026/26702/arquivos/6",
+     "fecha": "2026-12-30"
+    },
+    {
+     "titulo": "40/2026.pdf",
+     "tipo": "Mapa de Riscos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2026/26702/arquivos/7",
+     "fecha": "2026-12-30"
+    },
+    {
+     "titulo": "106/2026.pdf",
+     "tipo": "Termo de Referência",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2026/26702/arquivos/8",
+     "fecha": "2026-12-30"
+    },
+    {
+     "titulo": "24/2026.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2026/26702/arquivos/9",
+     "fecha": "2026-12-30"
+    },
+    {
+     "titulo": "49/2026.pdf",
+     "tipo": "Mapa de Riscos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2026/26702/arquivos/10",
+     "fecha": "2026-12-30"
+    },
+    {
+     "titulo": "21/2026.pdf",
+     "tipo": "Minuta de Ata de Registro de Preços",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2026/26702/arquivos/11",
+     "fecha": "2026-12-30"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-30T04:36:04",
+   "historial": [
+    {
+     "fecha": "2026-12-30",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-30",
+   "actualizado": "2026-12-30"
+  },
+  {
+   "id": "br-pncp-15126437000305-1-000078-2027",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:15126437000305-1-000078/2027",
+    "proc:15126437000305:23817.018289/2026-61"
+   ],
+   "titulo": "Registro de Preços para Aquisição de Dispositivos Médicos - DIAGNÓSTICO DE IMAGEM, ENDOSCOPIA E SANEANTES, MATERIAIS MÉDICOS HOSPITALARES E DIVERSOS - FRACASSADOS, a fim de atender às necessidades do Hospital Universitário de Lagarto (Hospital Universitário Mons. João Batista de Carvalho Daltro) - HUL/UFS/HUBRASIL, Unidade Gestora (UG) 155910, pertencente à Rede da Empresa Brasileira de Serviços Hospitalares (Rede Ebserh), por um período de 12 (doze) meses, conforme especificações e demais condi",
+   "comprador": "HOSPITAL UNIV. MONS. JOÃO B. DE CARVALHO D.",
+   "organismo": "EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH",
+   "lugar": "Lagarto - SE",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-30",
+   "fechaApertura": "2026-12-30T08:00",
+   "fechaCierre": "2027-01-19T09:00",
+   "montoEstimado": 0,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/15126437000305/2027/78",
+   "renglonesTotal": 62,
+   "renglones": [
+    {
+     "numero": "Item 3",
+     "descripcion": "Sistema Implantável P/ Estimulação Cardíaca componente: eletrodo, modelo: p/ marcapasso temporário externo, aplicação: endocárdico, tipo: bipolar, dimensões: cerca de 110, conexão: conector para gerador, componente ii: c/ sistema de entrega cerca de 5 fr, tipo uso: estéril, uso único",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cantidad": 18,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 4",
+     "descripcion": "Sistema Implantável P/ Estimulação Cardíaca componente: eletrodo, modelo: p/ marcapasso temporário externo, aplicação: endocárdico, tipo: bipolar, dimensões: cerca de 110, conexão: conector para gerador, componente ii: c/ sistema de entrega cerca de 6 fr, tipo uso: estéril, uso único",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cantidad": 36,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Edital e seus anexos PE SRP_08_2027.zip",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/15126437000305/compras/2027/78/arquivos/1",
+     "fecha": "2026-12-30"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-30T04:01:44",
+   "historial": [
+    {
+     "fecha": "2026-12-30",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-30",
+   "actualizado": "2026-12-30"
+  },
+  {
+   "id": "br-pncp-00394452000103-1-001384-2027",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:00394452000103-1-001384/2027",
+    "proc:00394452000103:64584.028366/2026-50"
+   ],
+   "titulo": "Aquisição de fios de sutura e materiais cirúrgicos correlatos, destinados ao atendimento das necessidades do Hospital Militar de Área de São Paulo (HMASP).",
+   "comprador": "HOSPITAL MILITAR DE ÁREA DE SÃO PAULO",
+   "organismo": "COMANDO DO EXERCITO",
+   "lugar": "São Paulo - SP",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-30",
+   "fechaApertura": "2026-12-30T09:00",
+   "fechaCierre": "2027-01-12T09:00",
+   "montoEstimado": 9467852.38,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/00394452000103/2027/1384",
+   "renglonesTotal": 196,
+   "renglones": [
+    {
+     "numero": "Item 1",
+     "descripcion": "Fio De Sutura Agulhado material fio: polidioxanona violeta, modelo fio: monofilamentar, farpado, diâmetro fio: 2-0, comprimento fio: cerca de 45, tipo agulha: agulha 1/2 círculo, modelo agulha: cilíndrica, comprimento agulha: cerca de 36, esterilidade: estéril, apresentação: embalagem individual O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 120,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 8.0767,
+     "valorTotalEstimado": 969.204,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 2",
+     "descripcion": "Fio De Sutura Agulhado material fio: polidioxanona violeta, modelo fio: monofilamentar, farpado, diâmetro fio: 2-0, comprimento fio: cerca de 45, tipo agulha: agulha 1/2 círculo, modelo agulha: cilíndrica, comprimento agulha: cerca de 36, esterilidade: estéril, apresentação: embalagem individual O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 120,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 8.0033,
+     "valorTotalEstimado": 960.396,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 3",
+     "descripcion": "Fio De Sutura Agulhado material fio: polidioxanona violeta, modelo fio: monofilamentar, farpado, diâmetro fio: 2-0, comprimento fio: cerca de 45, tipo agulha: agulha 1/2 círculo, modelo agulha: cilíndrica, comprimento agulha: cerca de 36, esterilidade: estéril, apresentação: embalagem individual O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 432,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 7.9867,
+     "valorTotalEstimado": 3450.2544,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 4",
+     "descripcion": "Fio De Sutura Agulhado material fio: polidioxanona violeta, modelo fio: monofilamentar, farpado, diâmetro fio: 2-0, comprimento fio: cerca de 45, tipo agulha: agulha 1/2 círculo, modelo agulha: cilíndrica, comprimento agulha: cerca de 36, esterilidade: estéril, apresentação: embalagem individual O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 240,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 6.4033,
+     "valorTotalEstimado": 1536.792,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 5",
+     "descripcion": "Fio De Sutura Agulhado material fio: polidioxanona violeta, modelo fio: monofilamentar, farpado, diâmetro fio: 2-0, comprimento fio: cerca de 45, tipo agulha: agulha 1/2 círculo, modelo agulha: cilíndrica, comprimento agulha: cerca de 36, esterilidade: estéril, apresentação: embalagem individual O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 240,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 7.9933,
+     "valorTotalEstimado": 1918.392,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 6",
+     "descripcion": "Fio De Sutura Agulhado material fio: polidioxanona violeta, modelo fio: monofilamentar, farpado, diâmetro fio: 2-0, comprimento fio: cerca de 45, tipo agulha: agulha 1/2 círculo, modelo agulha: cilíndrica, comprimento agulha: cerca de 36, esterilidade: estéril, apresentação: embalagem individual O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 504,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 7.86,
+     "valorTotalEstimado": 3961.44,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 7",
+     "descripcion": "Fio De Sutura Agulhado material fio: polidioxanona violeta, modelo fio: monofilamentar, farpado, diâmetro fio: 2-0, comprimento fio: cerca de 45, tipo agulha: agulha 1/2 círculo, modelo agulha: cilíndrica, comprimento agulha: cerca de 36, esterilidade: estéril, apresentação: embalagem individual O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 2592,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 7.8467,
+     "valorTotalEstimado": 20338.6464,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 8",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 2-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 432,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 19.16,
+     "valorTotalEstimado": 8277.12,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 9",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 4-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 360,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 20.1567,
+     "valorTotalEstimado": 7256.412,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 10",
+     "descripcion": "Fio De Sutura Agulhado material fio: polidioxanona violeta, modelo fio: monofilamentar, farpado, diâmetro fio: 2-0, comprimento fio: cerca de 45, tipo agulha: agulha 1/2 círculo, modelo agulha: cilíndrica, comprimento agulha: cerca de 36, esterilidade: estéril, apresentação: embalagem individual O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 2592,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 8.93,
+     "valorTotalEstimado": 23146.56,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 11",
+     "descripcion": "Fio De Sutura Agulhado material fio: polidioxanona violeta, modelo fio: monofilamentar, farpado, diâmetro fio: 2-0, comprimento fio: cerca de 45, tipo agulha: agulha 1/2 círculo, modelo agulha: cilíndrica, comprimento agulha: cerca de 36, esterilidade: estéril, apresentação: embalagem individual O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 4608,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 7.9633,
+     "valorTotalEstimado": 36694.8864,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 12",
+     "descripcion": "Fio De Sutura Agulhado material fio: polidioxanona violeta, modelo fio: monofilamentar, farpado, diâmetro fio: 2-0, comprimento fio: cerca de 45, tipo agulha: agulha 1/2 círculo, modelo agulha: cilíndrica, comprimento agulha: cerca de 36, esterilidade: estéril, apresentação: embalagem individual O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 4464,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 7.84,
+     "valorTotalEstimado": 34997.76,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 13",
+     "descripcion": "Fio De Sutura Agulhado material fio: polidioxanona violeta, modelo fio: monofilamentar, farpado, diâmetro fio: 2-0, comprimento fio: cerca de 45, tipo agulha: agulha 1/2 círculo, modelo agulha: cilíndrica, comprimento agulha: cerca de 36, esterilidade: estéril, apresentação: embalagem individual O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 504,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 30,
+     "valorTotalEstimado": 15120,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 14",
+     "descripcion": "Fio De Sutura Agulhado material fio: polidioxanona violeta, modelo fio: monofilamentar, farpado, diâmetro fio: 2-0, comprimento fio: cerca de 45, tipo agulha: agulha 1/2 círculo, modelo agulha: cilíndrica, comprimento agulha: cerca de 36, esterilidade: estéril, apresentação: embalagem individual O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 288,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 30,
+     "valorTotalEstimado": 8640,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 15",
+     "descripcion": "Fio De Sutura Agulhado material fio: polidioxanona violeta, modelo fio: monofilamentar, farpado, diâmetro fio: 2-0, comprimento fio: cerca de 45, tipo agulha: agulha 1/2 círculo, modelo agulha: cilíndrica, comprimento agulha: cerca de 36, esterilidade: estéril, apresentação: embalagem individual O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 2448,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 18.25,
+     "valorTotalEstimado": 44676,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 16",
+     "descripcion": "Fio De Sutura Agulhado material fio: polidioxanona violeta, modelo fio: monofilamentar, farpado, diâmetro fio: 2-0, comprimento fio: cerca de 45, tipo agulha: agulha 1/2 círculo, modelo agulha: cilíndrica, comprimento agulha: cerca de 36, esterilidade: estéril, apresentação: embalagem individual O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 2736,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 10.26,
+     "valorTotalEstimado": 28071.36,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 17",
+     "descripcion": "Fio De Sutura Agulhado material fio: polidioxanona violeta, modelo fio: monofilamentar, farpado, diâmetro fio: 2-0, comprimento fio: cerca de 45, tipo agulha: agulha 1/2 círculo, modelo agulha: cilíndrica, comprimento agulha: cerca de 36, esterilidade: estéril, apresentação: embalagem individual O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 2664,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 7.9933,
+     "valorTotalEstimado": 21294.1512,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 18",
+     "descripcion": "Fio De Sutura Agulhado material fio: nylon / poliamida preto, modelo fio: monofilamentar, diâmetro fio: 4-0, comprimento fio: cerca de 45, tipo agulha: agulha 3/8 círculo, modelo agulha: cortante, comprimento agulha: cerca de 40, esterilidade: estéril, apresentação: embalagem individual O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 4536,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 7.7367,
+     "valorTotalEstimado": 35093.6712,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 19",
+     "descripcion": "Fio De Sutura Agulhado material fio: nylon / poliamida preto, modelo fio: monofilamentar, diâmetro fio: 4-0, comprimento fio: cerca de 45, tipo agulha: agulha 3/8 círculo, modelo agulha: cortante, comprimento agulha: cerca de 40, esterilidade: estéril, apresentação: embalagem individual O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 4320,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 7.8533,
+     "valorTotalEstimado": 33926.256,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 20",
+     "descripcion": "Fio De Sutura Agulhado material fio: nylon / poliamida preto, modelo fio: monofilamentar, diâmetro fio: 4-0, comprimento fio: cerca de 45, tipo agulha: agulha 3/8 círculo, modelo agulha: cortante, comprimento agulha: cerca de 40, esterilidade: estéril, apresentação: embalagem individual O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 2592,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 8.3067,
+     "valorTotalEstimado": 21530.9664,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 21",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 26, comprimento fio: cerca de 70, diâmetro fio: 2-0, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 2736,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 11.5,
+     "valorTotalEstimado": 31464,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 22",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 3-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante reversa / invertida, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 360,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 17.8867,
+     "valorTotalEstimado": 6439.212,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 23",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 26, comprimento fio: cerca de 70, diâmetro fio: 2-0, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 1944,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 20.03,
+     "valorTotalEstimado": 38938.32,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 24",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 36, comprimento fio: cerca de 45, diâmetro fio: 2-0, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 1944,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 8.1567,
+     "valorTotalEstimado": 15856.6248,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 25",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 75, comprimento fio: cerca de 150, diâmetro fio: nº 6, esterilidade: estéril, material fio: ác. poliglicólico violeta, modelo agulha: cortante reversa / invertida, modelo fio: multifilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 1800,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 8.2967,
+     "valorTotalEstimado": 14934.06,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 26",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 3-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante reversa / invertida, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 1944,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 9.61,
+     "valorTotalEstimado": 18681.84,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 27",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 26, comprimento fio: cerca de 70, diâmetro fio: 2-0, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 144,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 12.01,
+     "valorTotalEstimado": 1729.44,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 28",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 36, comprimento fio: cerca de 45, diâmetro fio: 2-0, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 120,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 30,
+     "valorTotalEstimado": 3600,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 29",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 70, diâmetro fio: 2-0, esterilidade: estéril, material fio: poliéster c/ algodão azul, modelo agulha: cilíndrica, modelo fio: multifilamentar, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 120,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 30,
+     "valorTotalEstimado": 3600,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 30",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 75, comprimento fio: cerca de 150, diâmetro fio: nº 6, esterilidade: estéril, material fio: ác. poliglicólico violeta, modelo agulha: cortante reversa / invertida, modelo fio: multifilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 72,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 721.1867,
+     "valorTotalEstimado": 51925.4424,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 31",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 75, comprimento fio: cerca de 150, diâmetro fio: nº 6, esterilidade: estéril, material fio: ác. poliglicólico violeta, modelo agulha: cortante reversa / invertida, modelo fio: multifilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 120,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 108.0133,
+     "valorTotalEstimado": 12961.596,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 32",
+     "descripcion": "Fio De Sutura Agulhado material fio: nylon / poliamida preto, modelo fio: monofilamentar, diâmetro fio: 3-0, comprimento fio: cerca de 45, tipo agulha: agulha 3/8 círculo, modelo agulha: cortante reversa / invertida, comprimento agulha: cerca de 40, esterilidade: estéril, apresentação: embalagem individual O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 120,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 220,
+     "valorTotalEstimado": 26400,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 33",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 26, comprimento fio: cerca de 70, diâmetro fio: 2-0, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 144,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 460.84,
+     "valorTotalEstimado": 66360.96,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 34",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 36, comprimento fio: cerca de 45, diâmetro fio: 2-0, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 114,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 721.1867,
+     "valorTotalEstimado": 82215.2838,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 35",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 36, comprimento fio: cerca de 45, diâmetro fio: 2-0, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 72,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 88,
+     "valorTotalEstimado": 6336,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 36",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 26, comprimento fio: cerca de 70, diâmetro fio: 2-0, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 144,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 107.47,
+     "valorTotalEstimado": 15475.68,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 37",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 3-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante reversa / invertida, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 120,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 112.63,
+     "valorTotalEstimado": 13515.6,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 38",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 75, comprimento fio: cerca de 150, diâmetro fio: nº 6, esterilidade: estéril, material fio: ác. poliglicólico violeta, modelo agulha: cortante reversa / invertida, modelo fio: multifilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 120,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 148.9633,
+     "valorTotalEstimado": 17875.596,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 39",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 3-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante reversa / invertida, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 144,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 467.2133,
+     "valorTotalEstimado": 67278.7152,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 40",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 26, comprimento fio: cerca de 70, diâmetro fio: 2-0, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 120,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 450.9433,
+     "valorTotalEstimado": 54113.196,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 41",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 36, comprimento fio: cerca de 45, diâmetro fio: 2-0, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 120,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 60.5,
+     "valorTotalEstimado": 7260,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 42",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 36, comprimento fio: cerca de 45, diâmetro fio: 2-0, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 2808,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 12.8633,
+     "valorTotalEstimado": 36120.1464,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 43",
+     "descripcion": "Fio De Sutura Agulhado material fio: polidioxanona violeta, modelo fio: monofilamentar, farpado, diâmetro fio: 2-0, comprimento fio: cerca de 70, tipo agulha: agulha 1/2 círculo, modelo agulha: cilíndrica, comprimento agulha: cerca de 26, esterilidade: estéril, apresentação: embalagem individual O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 2808,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 12.7233,
+     "valorTotalEstimado": 35727.0264,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 44",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 3-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante reversa / invertida, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 2088,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 20.2267,
+     "valorTotalEstimado": 42233.3496,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 45",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 75, comprimento fio: cerca de 150, diâmetro fio: nº 6, esterilidade: estéril, material fio: ác. poliglicólico violeta, modelo agulha: cortante reversa / invertida, modelo fio: multifilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 2808,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 10.47,
+     "valorTotalEstimado": 29399.76,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 46",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 70, diâmetro fio: 2-0, esterilidade: estéril, material fio: poliéster c/ algodão azul, modelo agulha: cilíndrica, modelo fio: multifilamentar, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 2736,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 30,
+     "valorTotalEstimado": 82080,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 47",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 2-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 537,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 151.9067,
+     "valorTotalEstimado": 81573.8979,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 48",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 36, comprimento fio: cerca de 45, diâmetro fio: 2-0, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 2664,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 13.1367,
+     "valorTotalEstimado": 34996.1688,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 49",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 26, comprimento fio: cerca de 70, diâmetro fio: 2-0, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 1944,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 20.6733,
+     "valorTotalEstimado": 40188.8952,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 50",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 3-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante reversa / invertida, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 2376,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 20.9467,
+     "valorTotalEstimado": 49769.3592,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 51",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 75, comprimento fio: cerca de 150, diâmetro fio: nº 6, esterilidade: estéril, material fio: ác. poliglicólico violeta, modelo agulha: cortante reversa / invertida, modelo fio: multifilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 2736,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 20.76,
+     "valorTotalEstimado": 56799.36,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 52",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 70, diâmetro fio: 2-0, esterilidade: estéril, material fio: poliéster c/ algodão azul, modelo agulha: cilíndrica, modelo fio: multifilamentar, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 2592,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 20.8867,
+     "valorTotalEstimado": 54138.3264,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 53",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 2-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 2952,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 24.16,
+     "valorTotalEstimado": 71320.32,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 54",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 4-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 2592,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 22.38,
+     "valorTotalEstimado": 58008.96,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 55",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 30, comprimento fio: cerca de 70, diâmetro fio: 3-0, esterilidade: estéril, material fio: poliéster verde, modelo agulha: cilíndrica, modelo fio: multifilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 288,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 104.0567,
+     "valorTotalEstimado": 29968.3296,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 56",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 36, comprimento fio: cerca de 45, diâmetro fio: 2-0, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 72,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 101.17,
+     "valorTotalEstimado": 7284.24,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 57",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 26, comprimento fio: cerca de 70, diâmetro fio: 2-0, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 240,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 104.5,
+     "valorTotalEstimado": 25080,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 58",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 3-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante reversa / invertida, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 216,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 36.04,
+     "valorTotalEstimado": 7784.64,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 59",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 75, comprimento fio: cerca de 150, diâmetro fio: nº 6, esterilidade: estéril, material fio: ác. poliglicólico violeta, modelo agulha: cortante reversa / invertida, modelo fio: multifilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 144,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 98,
+     "valorTotalEstimado": 14112,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 60",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 36, comprimento fio: cerca de 45, diâmetro fio: 2-0, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 240,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 88.43,
+     "valorTotalEstimado": 21223.2,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 61",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 36, comprimento fio: cerca de 45, diâmetro fio: 2-0, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 432,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 51.1733,
+     "valorTotalEstimado": 22106.8656,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 62",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 26, comprimento fio: cerca de 70, diâmetro fio: 2-0, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 1998,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 85.42,
+     "valorTotalEstimado": 170669.16,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 63",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 3-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante reversa / invertida, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 144,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 190.1467,
+     "valorTotalEstimado": 27381.1248,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 64",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 75, comprimento fio: cerca de 150, diâmetro fio: nº 6, esterilidade: estéril, material fio: ác. poliglicólico violeta, modelo agulha: cortante reversa / invertida, modelo fio: multifilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 2160,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 16.5,
+     "valorTotalEstimado": 35640,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 65",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 70, diâmetro fio: 2-0, esterilidade: estéril, material fio: poliéster c/ algodão azul, modelo agulha: cilíndrica, modelo fio: multifilamentar, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 2160,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 16.5,
+     "valorTotalEstimado": 35640,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 66",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 2-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 2808,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 22.5,
+     "valorTotalEstimado": 63180,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 67",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 4-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 504,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 25.6433,
+     "valorTotalEstimado": 12924.2232,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 68",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 36, comprimento fio: cerca de 45, diâmetro fio: 2-0, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 360,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 30.75,
+     "valorTotalEstimado": 11070,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 69",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 26, comprimento fio: cerca de 70, diâmetro fio: 2-0, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 216,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 30.6167,
+     "valorTotalEstimado": 6613.2072,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 70",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 3-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante reversa / invertida, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 216,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 43.4667,
+     "valorTotalEstimado": 9388.8072,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 71",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 75, comprimento fio: cerca de 150, diâmetro fio: nº 6, esterilidade: estéril, material fio: ác. poliglicólico violeta, modelo agulha: cortante reversa / invertida, modelo fio: multifilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 216,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 50.3033,
+     "valorTotalEstimado": 10865.5128,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 72",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 70, diâmetro fio: 2-0, esterilidade: estéril, material fio: poliéster c/ algodão azul, modelo agulha: cilíndrica, modelo fio: multifilamentar, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 240,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 30,
+     "valorTotalEstimado": 7200,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 73",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 2-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 216,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 26.81,
+     "valorTotalEstimado": 5790.96,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 74",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 4-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 144,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 115.4833,
+     "valorTotalEstimado": 16629.5952,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 75",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 36, comprimento fio: cerca de 45, diâmetro fio: 2-0, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 216,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 30,
+     "valorTotalEstimado": 6480,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 76",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 26, comprimento fio: cerca de 70, diâmetro fio: 2-0, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 144,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 24.1633,
+     "valorTotalEstimado": 3479.5152,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 77",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 3-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante reversa / invertida, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 216,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 30.1733,
+     "valorTotalEstimado": 6517.4328,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 78",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 75, comprimento fio: cerca de 150, diâmetro fio: nº 6, esterilidade: estéril, material fio: ác. poliglicólico violeta, modelo agulha: cortante reversa / invertida, modelo fio: multifilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 60,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 460.4767,
+     "valorTotalEstimado": 27628.602,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 79",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 70, diâmetro fio: 2-0, esterilidade: estéril, material fio: poliéster c/ algodão azul, modelo agulha: cilíndrica, modelo fio: multifilamentar, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 2160,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 8.9333,
+     "valorTotalEstimado": 19295.928,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 80",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 2-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 2016,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 8.9333,
+     "valorTotalEstimado": 18009.5328,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 81",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 36, comprimento fio: cerca de 45, diâmetro fio: 2-0, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 1613,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 49.8,
+     "valorTotalEstimado": 80327.4,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 82",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 26, comprimento fio: cerca de 70, diâmetro fio: 2-0, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 20,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 95,
+     "valorTotalEstimado": 1900,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 83",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 3-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante reversa / invertida, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 20,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 95,
+     "valorTotalEstimado": 1900,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 84",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 75, comprimento fio: cerca de 150, diâmetro fio: nº 6, esterilidade: estéril, material fio: ác. poliglicólico violeta, modelo agulha: cortante reversa / invertida, modelo fio: multifilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 20,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 122.1733,
+     "valorTotalEstimado": 2443.466,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 85",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 70, diâmetro fio: 2-0, esterilidade: estéril, material fio: poliéster c/ algodão azul, modelo agulha: cilíndrica, modelo fio: multifilamentar, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 20,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 100,
+     "valorTotalEstimado": 2000,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 86",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 2-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 20,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 220,
+     "valorTotalEstimado": 4400,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 87",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 4-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 20,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 100.0667,
+     "valorTotalEstimado": 2001.334,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 88",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 30, comprimento fio: cerca de 70, diâmetro fio: 3-0, esterilidade: estéril, material fio: poliéster verde, modelo agulha: cilíndrica, modelo fio: multifilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 20,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 78.67,
+     "valorTotalEstimado": 1573.4,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 89",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 36, comprimento fio: cerca de 45, diâmetro fio: 2-0, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 80,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 16.5,
+     "valorTotalEstimado": 1320,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 90",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 26, comprimento fio: cerca de 70, diâmetro fio: 2-0, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 80,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 16.5,
+     "valorTotalEstimado": 1320,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 91",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 3-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante reversa / invertida, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 80,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 105.5167,
+     "valorTotalEstimado": 8441.336,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 92",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 75, comprimento fio: cerca de 150, diâmetro fio: nº 6, esterilidade: estéril, material fio: ác. poliglicólico violeta, modelo agulha: cortante reversa / invertida, modelo fio: multifilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 40,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 111.3567,
+     "valorTotalEstimado": 4454.268,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 93",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 70, diâmetro fio: 2-0, esterilidade: estéril, material fio: poliéster c/ algodão azul, modelo agulha: cilíndrica, modelo fio: multifilamentar, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 2160,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 27.89,
+     "valorTotalEstimado": 60242.4,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 94",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 2-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 648,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 30,
+     "valorTotalEstimado": 19440,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 95",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 4-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 1285,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 344.94,
+     "valorTotalEstimado": 443247.9,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 96",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 30, comprimento fio: cerca de 70, diâmetro fio: 3-0, esterilidade: estéril, material fio: poliéster verde, modelo agulha: cilíndrica, modelo fio: multifilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 1584,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 346.3533,
+     "valorTotalEstimado": 548623.6272,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 97",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 50, comprimento fio: cerca de 70, diâmetro fio: nº 4, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cortante, modelo fio: monofilamentar, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 2016,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 16.5,
+     "valorTotalEstimado": 33264,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 98",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 36, comprimento fio: cerca de 45, diâmetro fio: 2-0, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 2016,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 16.5,
+     "valorTotalEstimado": 33264,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 99",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 26, comprimento fio: cerca de 70, diâmetro fio: 2-0, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 1728,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 16.5,
+     "valorTotalEstimado": 28512,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 100",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 3-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante reversa / invertida, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 216,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 16.5,
+     "valorTotalEstimado": 3564,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 101",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 36, comprimento fio: cerca de 45, diâmetro fio: 2-0, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 240,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 16.5,
+     "valorTotalEstimado": 3960,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 102",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 26, comprimento fio: cerca de 70, diâmetro fio: 2-0, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 72,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 16.5,
+     "valorTotalEstimado": 1188,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 103",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 3-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante reversa / invertida, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 240,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 16.5,
+     "valorTotalEstimado": 3960,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 104",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 75, comprimento fio: cerca de 150, diâmetro fio: nº 6, esterilidade: estéril, material fio: ác. poliglicólico violeta, modelo agulha: cortante reversa / invertida, modelo fio: multifilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 240,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 16.5,
+     "valorTotalEstimado": 3960,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 105",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 70, diâmetro fio: 2-0, esterilidade: estéril, material fio: poliéster c/ algodão azul, modelo agulha: cilíndrica, modelo fio: multifilamentar, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 432,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 16.5,
+     "valorTotalEstimado": 7128,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 106",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 2-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 72,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 16.5,
+     "valorTotalEstimado": 1188,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 107",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 4-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 240,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 16.5,
+     "valorTotalEstimado": 3960,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 108",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 30, comprimento fio: cerca de 70, diâmetro fio: 3-0, esterilidade: estéril, material fio: poliéster verde, modelo agulha: cilíndrica, modelo fio: multifilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 288,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 5.5,
+     "valorTotalEstimado": 1584,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 109",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 50, comprimento fio: cerca de 70, diâmetro fio: nº 4, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cortante, modelo fio: monofilamentar, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 288,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 5.1867,
+     "valorTotalEstimado": 1493.7696,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 110",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 26, comprimento fio: cerca de 45, diâmetro fio: 3-0, esterilidade: estéril, material fio: poliéster violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 432,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 16.5,
+     "valorTotalEstimado": 7128,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 111",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 36, comprimento fio: cerca de 45, diâmetro fio: 2-0, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 240,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 16.5,
+     "valorTotalEstimado": 3960,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 112",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 26, comprimento fio: cerca de 70, diâmetro fio: 2-0, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 240,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 16.5,
+     "valorTotalEstimado": 3960,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 113",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 3-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante reversa / invertida, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 240,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 16.5,
+     "valorTotalEstimado": 3960,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 114",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 75, comprimento fio: cerca de 150, diâmetro fio: nº 6, esterilidade: estéril, material fio: ác. poliglicólico violeta, modelo agulha: cortante reversa / invertida, modelo fio: multifilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 1998,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 58.62,
+     "valorTotalEstimado": 117122.76,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 115",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 70, diâmetro fio: 2-0, esterilidade: estéril, material fio: poliéster c/ algodão azul, modelo agulha: cilíndrica, modelo fio: multifilamentar, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 1998,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 57,
+     "valorTotalEstimado": 113886,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 116",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 2-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 1944,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 64,
+     "valorTotalEstimado": 124416,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 117",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 4-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 1944,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 64,
+     "valorTotalEstimado": 124416,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 118",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 30, comprimento fio: cerca de 70, diâmetro fio: 3-0, esterilidade: estéril, material fio: poliéster verde, modelo agulha: cilíndrica, modelo fio: multifilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 1944,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 56.71,
+     "valorTotalEstimado": 110244.24,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 119",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 50, comprimento fio: cerca de 70, diâmetro fio: nº 4, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cortante, modelo fio: monofilamentar, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 1944,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 49.94,
+     "valorTotalEstimado": 97083.36,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 120",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 26, comprimento fio: cerca de 45, diâmetro fio: 3-0, esterilidade: estéril, material fio: poliéster violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 2808,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 21.1667,
+     "valorTotalEstimado": 59436.0936,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 121",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 36, comprimento fio: cerca de 45, diâmetro fio: 2-0, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 2664,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 30,
+     "valorTotalEstimado": 79920,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 122",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 26, comprimento fio: cerca de 70, diâmetro fio: 2-0, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 2952,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 26,
+     "valorTotalEstimado": 76752,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 123",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 3-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante reversa / invertida, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 3180,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 25.38,
+     "valorTotalEstimado": 80708.4,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 124",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 75, comprimento fio: cerca de 150, diâmetro fio: nº 6, esterilidade: estéril, material fio: ác. poliglicólico violeta, modelo agulha: cortante reversa / invertida, modelo fio: multifilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 2707,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 30,
+     "valorTotalEstimado": 81210,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 125",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 70, diâmetro fio: 2-0, esterilidade: estéril, material fio: poliéster c/ algodão azul, modelo agulha: cilíndrica, modelo fio: multifilamentar, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 3024,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 23.2,
+     "valorTotalEstimado": 70156.8,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 126",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 2-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 2808,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 26,
+     "valorTotalEstimado": 73008,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 127",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 4-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 240,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 111.24,
+     "valorTotalEstimado": 26697.6,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 128",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 30, comprimento fio: cerca de 70, diâmetro fio: 3-0, esterilidade: estéril, material fio: poliéster verde, modelo agulha: cilíndrica, modelo fio: multifilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 576,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 64.5,
+     "valorTotalEstimado": 37152,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 129",
+     "descripcion": "Fio De Sutura Agulhado material fio: polidioxanona violeta, modelo fio: monofilamentar, diâmetro fio: nº 4, comprimento fio: cerca de 70, tipo agulha: agulha 1/2 círculo, modelo agulha: cortante, comprimento agulha: cerca de 50, esterilidade: estéril, apresentação: embalagem individual O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 140,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 64.5,
+     "valorTotalEstimado": 9030,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 130",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 26, comprimento fio: cerca de 45, diâmetro fio: 3-0, esterilidade: estéril, material fio: poliéster violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 140,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 64.5,
+     "valorTotalEstimado": 9030,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 131",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 36, comprimento fio: cerca de 45, diâmetro fio: 2-0, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 140,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 64.5,
+     "valorTotalEstimado": 9030,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 132",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 26, comprimento fio: cerca de 70, diâmetro fio: 2-0, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 2074,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 40.5433,
+     "valorTotalEstimado": 84086.8042,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 133",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 3-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante reversa / invertida, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 2592,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 40.5433,
+     "valorTotalEstimado": 105088.2336,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 134",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 75, comprimento fio: cerca de 150, diâmetro fio: nº 6, esterilidade: estéril, material fio: ác. poliglicólico violeta, modelo agulha: cortante reversa / invertida, modelo fio: multifilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 2376,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 46,
+     "valorTotalEstimado": 109296,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 135",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 70, diâmetro fio: 2-0, esterilidade: estéril, material fio: poliéster c/ algodão azul, modelo agulha: cilíndrica, modelo fio: multifilamentar, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 1944,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 46,
+     "valorTotalEstimado": 89424,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 136",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 2-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 1836,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 46,
+     "valorTotalEstimado": 84456,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 137",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 4-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 1836,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 46,
+     "valorTotalEstimado": 84456,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 138",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 30, comprimento fio: cerca de 70, diâmetro fio: 3-0, esterilidade: estéril, material fio: poliéster verde, modelo agulha: cilíndrica, modelo fio: multifilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 648,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 46,
+     "valorTotalEstimado": 29808,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 139",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 36, comprimento fio: cerca de 45, diâmetro fio: 2-0, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 1440,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 46,
+     "valorTotalEstimado": 66240,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 140",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 26, comprimento fio: cerca de 70, diâmetro fio: 2-0, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 1050,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 87.6667,
+     "valorTotalEstimado": 92050.035,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 141",
+     "descripcion": "Fio De Sutura Agulhado material fio: polidioxanona violeta, modelo fio: monofilamentar, diâmetro fio: 3-0, comprimento fio: cerca de 70, tipo agulha: agulha 1/2 círculo, modelo agulha: cilíndrica, comprimento agulha: cerca de 22, esterilidade: estéril, apresentação: embalagem individual O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 1512,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 46,
+     "valorTotalEstimado": 69552,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 142",
+     "descripcion": "Fio De Sutura Agulhado material fio: polidioxanona violeta, modelo fio: monofilamentar, diâmetro fio: 4-0, comprimento fio: cerca de 70, tipo agulha: agulha 1/2 círculo, modelo agulha: cilíndrica, comprimento agulha: cerca de 22, esterilidade: estéril, apresentação: embalagem individual O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 1080,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 46,
+     "valorTotalEstimado": 49680,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 143",
+     "descripcion": "Fio De Sutura Agulhado material fio: polidioxanona violeta, modelo fio: monofilamentar, diâmetro fio: 5-0, comprimento fio: cerca de 70, tipo agulha: agulha 1/2 círculo, modelo agulha: cilíndrica, comprimento agulha: cerca de 18, esterilidade: estéril, apresentação: embalagem individual O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 144,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 78,
+     "valorTotalEstimado": 11232,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 144",
+     "descripcion": "Fio De Sutura Agulhado material fio: polidioxanona violeta, modelo fio: monofilamentar, diâmetro fio: 6-0, comprimento fio: cerca de 70, tipo agulha: 2 agulhas 3/8 círculo nas extremidades, modelo agulha: cilíndrica, comprimento agulha: cerca de 14, esterilidade: estéril, apresentação: embalagem individual O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 144,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 78,
+     "valorTotalEstimado": 11232,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 145",
+     "descripcion": "Fio De Sutura Agulhado material fio: poligliconato verde, modelo fio: monofilamentar, farpado, diâmetro fio: 3-0, comprimento fio: cerca de 15, tipo agulha: agulha 1/2 círculo, modelo agulha: cilíndrica, comprimento agulha: cerca de 26, esterilidade: estéril, apresentação: embalagem individual O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 432,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 280.0667,
+     "valorTotalEstimado": 120988.8144,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 146",
+     "descripcion": "Fio De Sutura Agulhado material fio: polidioxanona violeta, modelo fio: monofilamentar, componente fio: c/ bacteriostático / bactericida, diâmetro fio: 3-0, comprimento fio: cerca de 70, tipo agulha: agulha 1/2 círculo, modelo agulha: cilíndrica, comprimento agulha: cerca de 26, esterilidade: estéril, apresentação: embalagem individual O material deve ser fornecido de acordo com as especificações ",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 1591,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 280.0667,
+     "valorTotalEstimado": 445586.1197,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 147",
+     "descripcion": "Fio De Sutura Agulhado material fio: polidioxanona violeta, modelo fio: monofilamentar, componente fio: c/ bacteriostático / bactericida, diâmetro fio: 3-0, comprimento fio: cerca de 70, tipo agulha: agulha 1/2 círculo, modelo agulha: cilíndrica, comprimento agulha: cerca de 26, esterilidade: estéril, apresentação: embalagem individual O material deve ser fornecido de acordo com as especificações ",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 1814,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 280.0667,
+     "valorTotalEstimado": 508040.9938,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 148",
+     "descripcion": "Fio De Sutura Agulhado material fio: polidioxanona violeta, modelo fio: monofilamentar, componente fio: c/ bacteriostático / bactericida, diâmetro fio: 3-0, comprimento fio: cerca de 70, tipo agulha: agulha 1/2 círculo, modelo agulha: cilíndrica, comprimento agulha: cerca de 26, esterilidade: estéril, apresentação: embalagem individual O material deve ser fornecido de acordo com as especificações ",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 1224,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 280.0667,
+     "valorTotalEstimado": 342801.6408,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 149",
+     "descripcion": "Fio De Sutura Agulhado material fio: polidioxanona violeta, modelo fio: monofilamentar, componente fio: c/ bacteriostático / bactericida, diâmetro fio: 3-0, comprimento fio: cerca de 70, tipo agulha: agulha 1/2 círculo, modelo agulha: cilíndrica, comprimento agulha: cerca de 26, esterilidade: estéril, apresentação: embalagem individual O material deve ser fornecido de acordo com as especificações ",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 756,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 280.0667,
+     "valorTotalEstimado": 211730.4252,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 150",
+     "descripcion": "Fio De Sutura Agulhado material fio: polidioxanona violeta, modelo fio: monofilamentar, farpado, diâmetro fio: 2-0, comprimento fio: cerca de 45, tipo agulha: agulha 1/2 círculo, modelo agulha: cilíndrica, comprimento agulha: cerca de 36, esterilidade: estéril, apresentação: embalagem individual O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 287,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 280.0667,
+     "valorTotalEstimado": 80379.1429,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 152",
+     "descripcion": "Fio De Sutura Agulhado material fio: poliglactina incolor, modelo fio: multifilamentar, diâmetro fio: 6-0, comprimento fio: cerca de 70, tipo agulha: agulha 3/8 círculo, modelo agulha: cortante, comprimento agulha: cerca de 20, esterilidade: estéril, apresentação: embalagem individual O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 461,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 46,
+     "valorTotalEstimado": 21206,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 153",
+     "descripcion": "Fio De Sutura Agulhado material fio: poliglecaprone incolor, modelo fio: monofilamentar, diâmetro fio: 3-0, comprimento fio: cerca de 70, tipo agulha: agulha 1/2 círculo, modelo agulha: cilíndrica, comprimento agulha: cerca de 24, esterilidade: estéril, apresentação: embalagem individual O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 461,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 46,
+     "valorTotalEstimado": 21206,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 154",
+     "descripcion": "Fio De Sutura Agulhado material fio: poliglecaprone incolor, modelo fio: monofilamentar, diâmetro fio: 3-0, comprimento fio: cerca de 70, tipo agulha: agulha 1/2 círculo, modelo agulha: cilíndrica, comprimento agulha: cerca de 24, esterilidade: estéril, apresentação: embalagem individual O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 288,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 46,
+     "valorTotalEstimado": 13248,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 165",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 36, comprimento fio: cerca de 45, diâmetro fio: 2-0, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 6,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 721.1867,
+     "valorTotalEstimado": 4327.1202,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 166",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 70, diâmetro fio: 2-0, esterilidade: estéril, material fio: poliéster c/ algodão azul, modelo agulha: cilíndrica, modelo fio: multifilamentar, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 144,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 30,
+     "valorTotalEstimado": 4320,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 167",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 2-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 53,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 151.9067,
+     "valorTotalEstimado": 8051.0551,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 168",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 26, comprimento fio: cerca de 70, diâmetro fio: 2-0, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 666,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 85.42,
+     "valorTotalEstimado": 56889.72,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 169",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 36, comprimento fio: cerca de 45, diâmetro fio: 2-0, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 403,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 49.8,
+     "valorTotalEstimado": 20069.4,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 170",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 4-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 227,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 344.94,
+     "valorTotalEstimado": 78301.38,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 171",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 30, comprimento fio: cerca de 70, diâmetro fio: 3-0, esterilidade: estéril, material fio: poliéster verde, modelo agulha: cilíndrica, modelo fio: multifilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 216,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 346.3533,
+     "valorTotalEstimado": 74812.3128,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 172",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 75, comprimento fio: cerca de 150, diâmetro fio: nº 6, esterilidade: estéril, material fio: ác. poliglicólico violeta, modelo agulha: cortante reversa / invertida, modelo fio: multifilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 666,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 58.62,
+     "valorTotalEstimado": 39040.92,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 173",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 70, diâmetro fio: 2-0, esterilidade: estéril, material fio: poliéster c/ algodão azul, modelo agulha: cilíndrica, modelo fio: multifilamentar, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 666,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 57,
+     "valorTotalEstimado": 37962,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 174",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 2-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 648,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 64,
+     "valorTotalEstimado": 41472,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 175",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 4-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 648,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 64,
+     "valorTotalEstimado": 41472,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 176",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 30, comprimento fio: cerca de 70, diâmetro fio: 3-0, esterilidade: estéril, material fio: poliéster verde, modelo agulha: cilíndrica, modelo fio: multifilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 648,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 56.71,
+     "valorTotalEstimado": 36748.08,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 177",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 50, comprimento fio: cerca de 70, diâmetro fio: nº 4, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cortante, modelo fio: monofilamentar, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 648,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 49.94,
+     "valorTotalEstimado": 32361.12,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 178",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 3-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante reversa / invertida, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 132,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 25.38,
+     "valorTotalEstimado": 3350.16,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 179",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 75, comprimento fio: cerca de 150, diâmetro fio: nº 6, esterilidade: estéril, material fio: ác. poliglicólico violeta, modelo agulha: cortante reversa / invertida, modelo fio: multifilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 677,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 30,
+     "valorTotalEstimado": 20310,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 180",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 26, comprimento fio: cerca de 70, diâmetro fio: 2-0, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 230,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 40.5433,
+     "valorTotalEstimado": 9324.959,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 181",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 3-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante reversa / invertida, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 864,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 40.5433,
+     "valorTotalEstimado": 35029.4112,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 182",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 75, comprimento fio: cerca de 150, diâmetro fio: nº 6, esterilidade: estéril, material fio: ác. poliglicólico violeta, modelo agulha: cortante reversa / invertida, modelo fio: multifilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 792,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 46,
+     "valorTotalEstimado": 36432,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 183",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 70, diâmetro fio: 2-0, esterilidade: estéril, material fio: poliéster c/ algodão azul, modelo agulha: cilíndrica, modelo fio: multifilamentar, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 648,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 46,
+     "valorTotalEstimado": 29808,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 184",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 2-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 324,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 46,
+     "valorTotalEstimado": 14904,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 185",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 40, comprimento fio: cerca de 45, diâmetro fio: 4-0, esterilidade: estéril, material fio: nylon / poliamida preto, modelo agulha: cortante, modelo fio: monofilamentar, tipo agulha: agulha 3/8 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 324,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 46,
+     "valorTotalEstimado": 14904,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 186",
+     "descripcion": "Fio De Sutura Agulhado apresentação: embalagem individual, comprimento agulha: cerca de 26, comprimento fio: cerca de 70, diâmetro fio: 2-0, esterilidade: estéril, material fio: polidioxanona violeta, modelo agulha: cilíndrica, modelo fio: monofilamentar, farpado, tipo agulha: agulha 1/2 círculo O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 350,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 87.6667,
+     "valorTotalEstimado": 30683.345,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 187",
+     "descripcion": "Fio De Sutura Agulhado material fio: poligliconato verde, modelo fio: monofilamentar, farpado, diâmetro fio: 3-0, comprimento fio: cerca de 15, tipo agulha: agulha 1/2 círculo, modelo agulha: cilíndrica, comprimento agulha: cerca de 26, esterilidade: estéril, apresentação: embalagem individual O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 144,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 280.0667,
+     "valorTotalEstimado": 40329.6048,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 188",
+     "descripcion": "Fio De Sutura Agulhado material fio: polidioxanona violeta, modelo fio: monofilamentar, componente fio: c/ bacteriostático / bactericida, diâmetro fio: 3-0, comprimento fio: cerca de 70, tipo agulha: agulha 1/2 círculo, modelo agulha: cilíndrica, comprimento agulha: cerca de 26, esterilidade: estéril, apresentação: embalagem individual O material deve ser fornecido de acordo com as especificações ",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 281,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 280.0667,
+     "valorTotalEstimado": 78698.7427,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 189",
+     "descripcion": "Fio De Sutura Agulhado material fio: polidioxanona violeta, modelo fio: monofilamentar, componente fio: c/ bacteriostático / bactericida, diâmetro fio: 3-0, comprimento fio: cerca de 70, tipo agulha: agulha 1/2 círculo, modelo agulha: cilíndrica, comprimento agulha: cerca de 26, esterilidade: estéril, apresentação: embalagem individual O material deve ser fornecido de acordo com as especificações ",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 202,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 280.0667,
+     "valorTotalEstimado": 56573.4734,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 190",
+     "descripcion": "Fio De Sutura Agulhado material fio: polidioxanona violeta, modelo fio: monofilamentar, componente fio: c/ bacteriostático / bactericida, diâmetro fio: 3-0, comprimento fio: cerca de 70, tipo agulha: agulha 1/2 círculo, modelo agulha: cilíndrica, comprimento agulha: cerca de 26, esterilidade: estéril, apresentação: embalagem individual O material deve ser fornecido de acordo com as especificações ",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 216,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 280.0667,
+     "valorTotalEstimado": 60494.4072,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 191",
+     "descripcion": "Fio De Sutura Agulhado material fio: polidioxanona violeta, modelo fio: monofilamentar, componente fio: c/ bacteriostático / bactericida, diâmetro fio: 3-0, comprimento fio: cerca de 70, tipo agulha: agulha 1/2 círculo, modelo agulha: cilíndrica, comprimento agulha: cerca de 26, esterilidade: estéril, apresentação: embalagem individual O material deve ser fornecido de acordo com as especificações ",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 252,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 280.0667,
+     "valorTotalEstimado": 70576.8084,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 192",
+     "descripcion": "Fio De Sutura Agulhado material fio: polidioxanona violeta, modelo fio: monofilamentar, farpado, diâmetro fio: 2-0, comprimento fio: cerca de 45, tipo agulha: agulha 1/2 círculo, modelo agulha: cilíndrica, comprimento agulha: cerca de 36, esterilidade: estéril, apresentação: embalagem individual O material deve ser fornecido de acordo com as especificações do termo de referência.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 1,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 280.0667,
+     "valorTotalEstimado": 280.0667,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Edital e anexos.zip",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2027/1384/arquivos/1",
+     "fecha": "2026-12-30"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-30T04:02:43",
+   "historial": [
+    {
+     "fecha": "2026-12-30",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-30",
+   "actualizado": "2026-12-30"
+  },
+  {
+   "id": "br-pncp-15126437000305-1-000080-2027",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:15126437000305-1-000080/2027",
+    "proc:15126437000305:23759.047084/2026-25"
+   ],
+   "titulo": "Aquisição parcelada de dispositivos médicos, sendo insumos fracassados e diversos, para o CHC/UFPR",
+   "comprador": "COMPLEXO HOSPITALAR UNIVERSITÁRIO DA UFPR",
+   "organismo": "EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH",
+   "lugar": "Curitiba - PR",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-30",
+   "fechaApertura": "2026-12-30T08:00",
+   "fechaCierre": "2027-01-26T09:00",
+   "montoEstimado": 0,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/15126437000305/2027/80",
+   "renglonesTotal": 21,
+   "renglones": [
+    {
+     "numero": "Item 14",
+     "descripcion": "Eletrodo Bisturi Elétrico aplicação: p/ elemento de trabalho, tamanho: 26 ch, tipo uso: bipolar, tipo: ponta alça, material ponteira: fio de tungstênio e aço inoxidável, haste: haste reta, esterilidade: esterilizável ELETRODO BAINHA LAPIS",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 10,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Anexos do Edital.zip",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/15126437000305/compras/2027/80/arquivos/1",
+     "fecha": "2026-12-30"
+    },
+    {
+     "titulo": "Edital.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/15126437000305/compras/2027/80/arquivos/2",
+     "fecha": "2026-12-30"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-30T04:01:16",
+   "historial": [
+    {
+     "fecha": "2026-12-30",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-30",
+   "actualizado": "2026-12-30"
+  },
+  {
+   "id": "br-pncp-00394452000103-1-001387-2027",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:00394452000103-1-001387/2027",
+    "proc:00394452000103:64583.013713/2026-50"
+   ],
+   "titulo": "Registro de preços para aquisição de material de consumo odontológico, para as especialidades de Dentística, Odontopediatria e Endodontia (GCALC),  visando atender às necessidades do Hospital Militar de Área de Recife – HMAR e órgãos participantes.",
+   "comprador": "HOSPITAL MILITAR DE ÁREA DE RECIFE",
+   "organismo": "COMANDO DO EXERCITO",
+   "lugar": "Recife - PE",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-30",
+   "fechaApertura": "2026-12-30T08:00",
+   "fechaCierre": "2027-01-13T09:00",
+   "montoEstimado": 5619215.39,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/00394452000103/2027/1387",
+   "renglonesTotal": 220,
+   "renglones": [
+    {
+     "numero": "Item 15",
+     "descripcion": "Acessório Para Aparelho De Radiografia Raio X tipo: colgadura, material: aço inoxidável, características adicionais: individual",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cantidad": 105,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 6.49,
+     "valorTotalEstimado": 681.45,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 16",
+     "descripcion": "Filme Radiológico tipo: raio-x, dimensões: 31 x 41",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cantidad": 120,
+     "unidad": "Caixa UN",
+     "valorUnitarioEstimado": 273.02,
+     "valorTotalEstimado": 32762.4,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 17",
+     "descripcion": "Fixador Radiológico aplicação: para processamento manual, aspecto físico: solução aquosa pronta para uso",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cantidad": 326,
+     "unidad": "Mililitro",
+     "valorUnitarioEstimado": 35.77,
+     "valorTotalEstimado": 11661.02,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 18",
+     "descripcion": "Revelador Radiológico tipo: solução aquosa pronta p/ uso, aplicação: para processamento manual",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cantidad": 287,
+     "unidad": "Mililitro",
+     "valorUnitarioEstimado": 35.99,
+     "valorTotalEstimado": 10329.13,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 57",
+     "descripcion": "Hemostático Tópico princípio ativo: cloreto de alumínio, aspecto físico: líquido",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 63,
+     "unidad": "Frasco ML",
+     "valorUnitarioEstimado": 26.34,
+     "valorTotalEstimado": 1659.42,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 58",
+     "descripcion": "Hemostático Tópico princípio ativo: sulfato férrico 20%, aspecto físico: gel tixotrópico, apresentação: seringa, característica adicional: ponteiras descartáveis",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 139,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 236.36,
+     "valorTotalEstimado": 32854.04,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 132",
+     "descripcion": "Filme Radiológico tipo: raio-x, dimensões: 22 x 35",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cantidad": 32,
+     "unidad": "Caixa UN",
+     "valorUnitarioEstimado": 370.35,
+     "valorTotalEstimado": 11851.2,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 133",
+     "descripcion": "Acessório Para Aparelho De Radiografia Raio X tipo: posicionador filme, componentes: conjunto completo, características adicionais: até 4 unidades, esterilidade: autoclavável, tamanho: adulto",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cantidad": 34,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 89.45,
+     "valorTotalEstimado": 3041.3,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 146",
+     "descripcion": "Acessório Para Aparelho De Radiografia Raio X tipo: posicionador filme, componentes: conjunto completo, características adicionais: até 4 unidades, esterilidade: autoclavável, tamanho: adulto",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cantidad": 27,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 88.37,
+     "valorTotalEstimado": 2385.99,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 197",
+     "descripcion": "Lâmina Bisturi material: aço carbono, tamanho: nº 15, tipo: descartável, esterilidade: estéril, características adicionais: embalada individualmente",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 108,
+     "unidad": "Caixa UN",
+     "valorUnitarioEstimado": 379.36,
+     "valorTotalEstimado": 40970.88,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "PR 19-2027 - EDITAL - AQUISICAO DE MATERIAL ODONTOLOGICO - GCALC.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2027/1387/arquivos/1",
+     "fecha": "2026-12-30"
+    },
+    {
+     "titulo": "PR 19-2027 - ANEXO I - TERMO DE REFERENCIA.pdf",
+     "tipo": "Termo de Referência",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2027/1387/arquivos/2",
+     "fecha": "2026-12-30"
+    },
+    {
+     "titulo": "PR 19-2027 - APENDICE DO ANEXO I - ETP.pdf",
+     "tipo": "Estudo Técnico Preliminar",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2027/1387/arquivos/3",
+     "fecha": "2026-12-30"
+    },
+    {
+     "titulo": "PR 19-2027 - ANEXO III - PARECER TECNICO DE MATERIAIS E INSUMOS.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2027/1387/arquivos/4",
+     "fecha": "2026-12-30"
+    },
+    {
+     "titulo": "PR 19-2027 - ANEXO II - ATA - ATUALIZACAO NOV25.pdf",
+     "tipo": "Minuta de Ata de Registro de Preços",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2027/1387/arquivos/5",
+     "fecha": "2026-12-30"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-30T04:05:01",
+   "historial": [
+    {
+     "fecha": "2026-12-30",
+     "etapa": "nueva",
      "detalle": "Detectado"
     }
    ],
