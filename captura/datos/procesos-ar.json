@@ -1,6 +1,246 @@
 {
- "actualizado": "2026-12-30",
+ "actualizado": "2026-12-31",
  "procesos": [
+  {
+   "id": "ar-pami-ex-2026-120667823-inssjp-uglxxv-1-27",
+   "pais": "ar",
+   "fuentes": [
+    "PAMI"
+   ],
+   "claves": [
+    "pami:EX-2026-120667823--INSSJP-UGLXXV:1/27"
+   ],
+   "titulo": "BALON DE DILATACION MULTIETAPA 30 MM",
+   "comprador": "PAMI – UGL XXV La Rioja",
+   "destino": "UGL XXV La Rioja",
+   "lugar": "UGL XXV La Rioja",
+   "modalidad": "Compulsa Abreviada",
+   "fechaCierre": "2027-01-04T09:00",
+   "moneda": "ARS",
+   "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "1/27",
+     "descripcion": "BALON DE DILATACION MULTIETAPA 30 MM",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cierre": "2027-01-04"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-31",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-31",
+   "actualizado": "2026-12-31"
+  },
+  {
+   "id": "ar-pami-ex-2026-113751574-inssjp-uglxv-inssjp-1524-26",
+   "pais": "ar",
+   "fuentes": [
+    "PAMI"
+   ],
+   "claves": [
+    "pami:EX-2026-113751574--INSSJP-UGLXV#INSSJP:1524/26"
+   ],
+   "titulo": "SUTURA MECANICA CURVA CORTANTE PARA CIRUGIA A CIELO ABIERTO",
+   "comprador": "PAMI – UGL XV Santa Fé",
+   "destino": "UGL XV Santa Fé",
+   "lugar": "UGL XV Santa Fé",
+   "modalidad": "Compulsa Abreviada",
+   "fechaCierre": "2027-01-04T10:00",
+   "moneda": "ARS",
+   "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "1524/26",
+     "descripcion": "SUTURA MECANICA CURVA CORTANTE PARA CIRUGIA A CIELO ABIERTO",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cierre": "2027-01-04"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-31",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-31",
+   "actualizado": "2026-12-31"
+  },
+  {
+   "id": "ar-pami-ex-2026-117785749-inssjp-uglxv-inssjp-1525-26",
+   "pais": "ar",
+   "fuentes": [
+    "PAMI"
+   ],
+   "claves": [
+    "pami:EX-2026-117785749--INSSJP-UGLXV#INSSJP:1525/26"
+   ],
+   "titulo": "SUTURA MECANICA CURVA CORTANTE PARA CIRUGIA A CIELO ABIERTO",
+   "comprador": "PAMI – UGL XV Santa Fé",
+   "destino": "UGL XV Santa Fé",
+   "lugar": "UGL XV Santa Fé",
+   "modalidad": "Compulsa Abreviada",
+   "fechaCierre": "2027-01-04T10:00",
+   "moneda": "ARS",
+   "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "1525/26",
+     "descripcion": "SUTURA MECANICA CURVA CORTANTE PARA CIRUGIA A CIELO ABIERTO",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cierre": "2027-01-04"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-31",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-31",
+   "actualizado": "2026-12-31"
+  },
+  {
+   "id": "ar-pami-ex-2026-122029995-inssjp-uglxv-inssjp-1520-26",
+   "pais": "ar",
+   "fuentes": [
+    "PAMI"
+   ],
+   "claves": [
+    "pami:EX-2026-122029995--INSSJP-UGLXV#INSSJP:1520/26"
+   ],
+   "titulo": "SET DE PUNCION TRANSEPTAL CON AGUJA Y VAINA CATETER DE CARTOGRAFIA PARA MAPEO DE VENAS PULMONARES CATETER DE ABLACION IRRIGADO CURVA LARGA",
+   "comprador": "PAMI – UGL XV Santa Fé",
+   "destino": "UGL XV Santa Fé",
+   "lugar": "UGL XV Santa Fé",
+   "modalidad": "Compulsa Abreviada",
+   "fechaCierre": "2027-01-04T11:30",
+   "moneda": "ARS",
+   "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "1520/26",
+     "descripcion": "SET DE PUNCION TRANSEPTAL CON AGUJA Y VAINA CATETER DE CARTOGRAFIA PARA MAPEO DE VENAS PULMONARES CATETER DE ABLACION IRRIGADO CURVA LARGA",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cierre": "2027-01-04"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-31",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-31",
+   "actualizado": "2026-12-31"
+  },
+  {
+   "id": "ar-pami-ex-2026-122046585-inssjp-uglxi-inssjp-2066-26",
+   "pais": "ar",
+   "fuentes": [
+    "PAMI"
+   ],
+   "claves": [
+    "pami:EX-2026-122046585--INSSJP-UGLXI#INSSJP:2066/26"
+   ],
+   "titulo": "PARCHE FREESTYLE LIBRE",
+   "comprador": "PAMI – UGL XI Mar del Plata",
+   "destino": "UGL XI Mar del Plata",
+   "lugar": "UGL XI Mar del Plata",
+   "modalidad": "Compulsa Abreviada",
+   "fechaCierre": "2027-01-05T09:00",
+   "moneda": "ARS",
+   "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "2066/26",
+     "descripcion": "PARCHE FREESTYLE LIBRE",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cierre": "2027-01-05"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-31",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-31",
+   "actualizado": "2026-12-31"
+  },
+  {
+   "id": "ar-pami-ex-2026-118860019-inssjp-uglix-inssjp-1627-26",
+   "pais": "ar",
+   "fuentes": [
+    "PAMI"
+   ],
+   "claves": [
+    "pami:EX-2026-118860019--INSSJP-UGLIX#INSSJP:1627/26"
+   ],
+   "titulo": "RESERVORIOS MMT 332. CANTIDAD: 3 SETS INFUSION MMT 397. CANTIDAD: 3 SENSORES MMT 7040. CANTIDAD: 3",
+   "comprador": "PAMI – UGL IX Rosario",
+   "destino": "UGL IX Rosario",
+   "lugar": "UGL IX Rosario",
+   "modalidad": "Compulsa Abreviada",
+   "fechaCierre": "2027-01-08T12:00",
+   "moneda": "ARS",
+   "url": "https://prestadores.pami.org.ar/result.php?c=7-5&par=2",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "1627/26",
+     "descripcion": "RESERVORIOS MMT 332. CANTIDAD: 3 SETS INFUSION MMT 397. CANTIDAD: 3 SENSORES MMT 7040. CANTIDAD: 3",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cierre": "2027-01-08"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-31",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-31",
+   "actualizado": "2026-12-31"
+  },
   {
    "id": "ar-pami-ex-2026-123678597-inssjp-uglvi-inssjp-3890-26",
    "pais": "ar",

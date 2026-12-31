@@ -1,6 +1,60 @@
 {
- "actualizado": "2026-12-30",
+ "actualizado": "2026-12-31",
  "procesos": [
+  {
+   "id": "es-ted-7e8e5561-706b-45ec-af4a-c9e075c21d29",
+   "pais": "es",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:912723-2026",
+    "tedproc:7e8e5561-706b-45ec-af4a-c9e075c21d29",
+    "exp:es:A/SUM-036894/2026"
+   ],
+   "titulo": "Kits de bombas de insulina y monitorización continua de glucosa para el tratamiento de pacientes con diabetes para el Hospital Universitario Infanta Sofia",
+   "comprador": "Hospital Universitario Infanta Sofia",
+   "lugar": "San Sebastián de los Reyes",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-31",
+   "fechaCierre": null,
+   "montoEstimado": 363000,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/es/notice/-/detail/912723-2026",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Kits de bombas de insulina y monitorización continua de glucosa para el tratamiento de pacientes con diabetes para el Hospital Universitario Infanta Sofia",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cpv": "33140000",
+     "valorTotalEstimado": 363000,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 912723-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/912723-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "MYLIFE DIABETES CARE, S.L.U"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 912723-2026: MYLIFE DIABETES CARE, S.L.U",
+   "historial": [
+    {
+     "fecha": "2026-12-31",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-31",
+   "actualizado": "2026-12-31"
+  },
   {
    "id": "es-placsp-20751296",
    "pais": "es",

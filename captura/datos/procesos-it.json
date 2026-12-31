@@ -1,6 +1,515 @@
 {
- "actualizado": "2026-12-30",
+ "actualizado": "2026-12-31",
  "procesos": [
+  {
+   "id": "it-ted-a6f61e71-ee24-493f-b0ce-d123aa60ca9d",
+   "pais": "it",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:911406-2026",
+    "tedproc:a6f61e71-ee24-493f-b0ce-d123aa60ca9d"
+   ],
+   "titulo": "FORNITURA BIENNALE DISPOSITIVI EMOSTATICI E COLLE CHIRURGICHE",
+   "comprador": "ASL Roma 2",
+   "lugar": "Roma",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-31",
+   "fechaCierre": null,
+   "montoEstimado": 985176.8,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/it/notice/-/detail/911406-2026",
+   "renglonesTotal": 14,
+   "renglones": [
+    {
+     "numero": "Lote 13",
+     "descripcion": "POLVERE EMOSTATICA RIASSORBIBILE",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33141127",
+     "valorTotalEstimado": 116550,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 14",
+     "descripcion": "CEROTTI PER SUTURA CUTANEA IN TNT PER FERITE DA TAGLIO",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33141127",
+     "valorTotalEstimado": 32375,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 911406-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/911406-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "EFFEBI HOSPITAL S.R.L.",
+    "BAXTER",
+    "MEDTRONIC ITALIA SPA",
+    "ESSEDUE GROUP S.R.L.",
+    "EFFEBI HOSPITAL S.R.L.",
+    "EUROFARM SPA A SOCIO UNICO",
+    "EFFEBI HOSPITAL S.R.L.",
+    "EFFEBI HOSPITAL S.R.L.",
+    "EFFEBI HOSPITAL S.R.L.",
+    "MEDICAL S.r.l.",
+    "EFFEBI HOSPITAL S.R.L.",
+    "Nanutech Srl",
+    "BAXTER",
+    "JOHNSON & JOHNSON MEDICAL SPA"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 911406-2026: EFFEBI HOSPITAL S.R.L., BAXTER, MEDTRONIC ITALIA SPA, ESSEDUE GROUP S.R.L., EFFEBI HOSPITAL S.R.L., EUROFARM SPA A SOCIO UNICO",
+   "historial": [
+    {
+     "fecha": "2026-12-31",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-31",
+   "actualizado": "2026-12-31"
+  },
+  {
+   "id": "it-ted-3fa1d7b3-d949-4123-ab22-45a9b4ce8ff3",
+   "pais": "it",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:911067-2026",
+    "tedproc:3fa1d7b3-d949-4123-ab22-45a9b4ce8ff3",
+    "ted:911078-2026",
+    "ted:912014-2026",
+    "ted:912030-2026",
+    "ted:912957-2026"
+   ],
+   "titulo": "Procedura aperta per la fornitura di durata biennale di Dispositivi medici per le attività di Elettrofisiologia dei Presidi Ospedalieri della ASL Roma 2",
+   "comprador": "ASL Roma 2",
+   "lugar": "Roma",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-31",
+   "fechaCierre": null,
+   "montoEstimado": 18101533,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/it/notice/-/detail/912957-2026",
+   "renglonesTotal": 38,
+   "renglones": [
+    {
+     "numero": "Lote 2",
+     "descripcion": "Introduttori valvolati per puntura trans-settale",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 113740,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 5",
+     "descripcion": "Introduttori vascolari steerable",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 95645,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 8",
+     "descripcion": "Introduttori vascolari valvolati",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 46530,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 9",
+     "descripcion": "Introduttori vascolari armati",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 16450,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 10",
+     "descripcion": "Guide vascolari",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 4935,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 11",
+     "descripcion": "Ago di Tuohy graduato",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 2820,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 16",
+     "descripcion": "Elettrocateteri quadripolare, esapolare, octapolare decapolari monodirezionale per studi elettrofisiologici orientabili",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 109040,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 17",
+     "descripcion": "Elettrocateteri per seno coronarico orientabili bidirezionali per studi elettrofisiologici",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 315840,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 18",
+     "descripcion": "Elettrocatetere multipolare per mappaggio ad alta densità.",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 1038700,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 19",
+     "descripcion": "Elettrocatetere multipolare per mappaggio ad alta densità",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 535800,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 21",
+     "descripcion": "Kit composto da Elettrocatetere e patch di riferimento per ablazione endocardiaca a radiofrequenza punta 4/8 mm compatibile con sistema di mappaggio 3D",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 733200,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 22",
+     "descripcion": "Elettrocateteri per ablazione endocardiaca bidirezionale a radiofrequenza",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 84600,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 23",
+     "descripcion": "Kit composto da Elettrocatetere e patch di riferimento per ablazione endocardiaca a radiofrequenza con sensore magnetico bidirezionale",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 282000,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 24",
+     "descripcion": "Kit composto da Elettrocateteri e patch di riferimento per ablazione endocardiaca mono/bi- direzionale a radiofrequenza irrigati compatibile con sistema di mappaggio",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 1128000,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 25",
+     "descripcion": "Kit composto da Elettrocateteri e patch di riferimento per ablazione endocardiaca mono/bi- direzionale a radiofrequenza irrigati compatibile con sistema di mappaggio",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 1240800,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 26",
+     "descripcion": "Kit composto da Elettrocateteri irrigati e patch di riferimento per ablazioni complesse",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 676800,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 27",
+     "descripcion": "Kit composto da Elettrocatetere monodirezionale/ bidirezionale a radiofrequenza con controllo temperatura e patch per sistema di mappaggio",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 493500,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 28",
+     "descripcion": "Elettrocatetere irrigato per ablazione endocardica mono e bidirezionali a radiofrequenza con sensore di contatto",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 488800,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 29",
+     "descripcion": "Sonda ad ultrasuoni sterile per ecografia intracardiaca compatibile ed integrabile con sistema di mappaggio cardiaco 3D",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33190000",
+     "valorTotalEstimado": 2115000,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 30",
+     "descripcion": "Elettrocatetere endocavitario per ablazione a radiofrequenza irrigato con sensore di forza",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 394800,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 31",
+     "descripcion": "Kit per ablazione delle vene polmonari mediante approccio single-shot",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 2632000,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 32",
+     "descripcion": "Elettrocatetere per ablazione per sedi anatomiche complesse",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 300800,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 33",
+     "descripcion": "Coperture per sonde ecografiche per uso generico",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33190000",
+     "valorTotalEstimado": 14288,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 37",
+     "descripcion": "Microcatetere per mappaggio sistema venoso cardiaco",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 122200,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 42",
+     "descripcion": "Kit composto da elettrocatetere 8F bidirezionale e patch di riferimento per mappaggio ad alta densità ed ablazione sia a radiofrequenza che a campo pulsato",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cpv": "33190000",
+     "valorTotalEstimado": 916500,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 911067-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/911067-2026/pdf"
+    },
+    {
+     "titulo": "Aviso TED 911078-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/911078-2026/pdf"
+    },
+    {
+     "titulo": "Aviso TED 912014-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/912014-2026/pdf"
+    },
+    {
+     "titulo": "Aviso TED 912030-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/912030-2026/pdf"
+    },
+    {
+     "titulo": "Aviso TED 912957-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/912957-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "Abbott Medical Italia S.r.l.",
+    "BOSTON SCIENTIFIC S.P.A.",
+    "JOHNSON & JOHNSON MEDICAL SPA",
+    "MEDTRONIC ITALIA SPA",
+    "BETATEX S.P.A.",
+    "ab medica spa",
+    "M.V.S. S.r.l.",
+    "SINTEC SRL",
+    "TRX ITALY S.R.L.",
+    "MERIT MEDICAL ITALY S.R.L.",
+    "EUROMED PHARMA SRL",
+    "Cordis Italy srl"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 911067-2026",
+   "historial": [
+    {
+     "fecha": "2026-12-31",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-31",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en TED 911078-2026"
+    },
+    {
+     "fecha": "2026-12-31",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en TED 912014-2026"
+    },
+    {
+     "fecha": "2026-12-31",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en TED 912030-2026"
+    },
+    {
+     "fecha": "2026-12-31",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en TED 912957-2026: Abbott Medical Italia S.r.l., BOSTON SCIENTIFIC S.P.A., Abbott Medical Italia S.r.l., JOHNSON & JOHNSON MEDICAL SPA, JOHNSON & JOHNSON MEDICAL SPA, JOHNSON & JOHNSON MEDICAL SPA"
+    }
+   ],
+   "detectado": "2026-12-31",
+   "actualizado": "2026-12-31"
+  },
+  {
+   "id": "it-ted-0c545149-0c96-4f5a-ad49-686d2cf4ad19",
+   "pais": "it",
+   "fuentes": [
+    "TED"
+   ],
+   "claves": [
+    "ted:911625-2026",
+    "tedproc:0c545149-0c96-4f5a-ad49-686d2cf4ad19"
+   ],
+   "titulo": "GARA DI DISPOSITIVI MEDICI IMPIANTABILI PER CHIRURGIA GENERALE",
+   "comprador": "ASL Roma 2",
+   "lugar": "Roma",
+   "modalidad": "can-standard",
+   "fechaPublicacion": "2026-12-31",
+   "fechaCierre": null,
+   "montoEstimado": 2033303.66,
+   "moneda": "EUR",
+   "url": "https://ted.europa.eu/it/notice/-/detail/911625-2026",
+   "renglonesTotal": 13,
+   "renglones": [
+    {
+     "numero": "Lote 2",
+     "descripcion": "RETE IN POLIPROPILENE MONOFILAMENTO NON ASSORBIBILE.(come da capitolato tecnico)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33184100",
+     "valorTotalEstimado": 11750,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 4",
+     "descripcion": "RETE PER ERNIA AUTO-ANCORANTE IN POLIPROPILENE MONOFILAMENTO SEMIASSORBIBILE ELLITTICA PRESAGOMATA E RETTANGOLARE DOPPIA CONFIGURAZIONE, CON GANCETTI ASSORBIBILI AUTOFISSANTI",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33184100",
+     "valorTotalEstimado": 78004.96,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 5",
+     "descripcion": "RETE SINTETICA IN POLIPROPILENE \"LIGHTWEIGHT\" (O EQUIVALENZA D'USO) PRESAGOMATA CONFORMAZIONE TRIDIMENSIONALE CON EVENTUALE BORDO SEMIRIGIDO PER RIPARAZIONE MINIINVASIVA DI ERNIA INGUINOCRURALE",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33184100",
+     "valorTotalEstimado": 191760,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 6",
+     "descripcion": "RETE IN MATERIALE SEMI-RIASSORBIBILE AUTO-ANCORANTE, RETE IN POLIESTERE MONOFILAMENTO NON ASSORBIBILE ED ANCORETTE RIASSORBIBILI PER FISSARE LA RETE SENZA PUNTI DI SUTURA (come da capitolato tecnico)",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33184100",
+     "valorTotalEstimado": 84897.98,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 7",
+     "descripcion": "RETE PER ERNIA OMBELICALE IN POLIESTERE O POLIPROPILENE MONOFILAMENTO CON FILM ANTIADERENZIALE ASSORBIBILE ED ANELLO DI MEMORIA ASSORBIBILE, ALETTE DI FISSAGGIO, MANIGLIE PER TRAZIONE",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33184100",
+     "valorTotalEstimado": 126841.25,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 15",
+     "descripcion": "MATRICE BIOLOGICA DI DERMA PORCINO COMPLETAMENTE DEANTIGENATA, NON CROSS-LINKED. INDICAZIONI: RIPARAZIONE DELLA PARETE ADDOMINALE, CHIRURGIA RICOSTRUTTIVA, RINFORZO DELLE FASCE MUSCOLARI. CARATTERISTICHE: SPESSORE FINO A 2 MM, POROSITA' CIRCA 50%, RESISTENZA ALLA TRAZIONE CIRCA 25 N.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33184100",
+     "valorTotalEstimado": 197400,
+     "cierre": null
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 911625-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/911625-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "VE.DI.SE. Hospital",
+    "SUNMEDICAL SRL",
+    "SUNMEDICAL SRL",
+    "DECO med s.r.l.",
+    "EFFEBI HOSPITAL S.R.L.",
+    "EFFEBI HOSPITAL S.R.L.",
+    "MEDTRONIC ITALIA SPA",
+    "MEDTRONIC ITALIA SPA",
+    "MEDTRONIC ITALIA SPA",
+    "MEDTRONIC ITALIA SPA",
+    "MEDTRONIC ITALIA SPA",
+    "MEDTRONIC ITALIA SPA",
+    "ASSUT EUROPE SPA"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 911625-2026: VE.DI.SE. Hospital, SUNMEDICAL SRL, SUNMEDICAL SRL, DECO med s.r.l., EFFEBI HOSPITAL S.R.L., EFFEBI HOSPITAL S.R.L.",
+   "historial": [
+    {
+     "fecha": "2026-12-31",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-31",
+   "actualizado": "2026-12-31"
+  },
   {
    "id": "it-ted-811c1975-1c74-41b8-8989-67f8da534b43",
    "pais": "it",

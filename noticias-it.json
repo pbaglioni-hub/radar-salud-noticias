@@ -2,6 +2,322 @@
  "actualizado": "2026-12-31",
  "noticias": [
   {
+   "id": "it-ted-3fa1d7b3-d949-4123-ab22-45a9b4ce8ff3",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "adjudicacion",
+   "fecha": "2026-12-31",
+   "ambito": "Roma",
+   "organismo": "ASL Roma 2",
+   "titulo": "Hemodinamia, electrofisiología, marcapasos / CRT-P: ASL Roma 2 adjudica 23 renglones cardiovasculares por 11.773.500 €",
+   "resumen": "ASL Roma 2 publicó \"Procedura aperta per la fornitura di durata biennale di Dispositivi medici per le attività di Elettrofisiologia dei Presidi Ospedalieri della ASL Roma 2\" (23 de 38 renglones son cardiovasculares). Productos: hemodinamia, electrofisiología, marcapasos / CRT-P. Valor estimado de los renglones cardiovasculares: 11.773.500 €. Detectado automáticamente en TED.",
+   "accion": "Revisar los renglones y los anexos del proceso.",
+   "licitaciones": [
+    {
+     "numero": "Lote 2 (TED 911067-2026)",
+     "objeto": "Introduttori valvolati per puntura trans-settale",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Introduttori valvolati per puntura trans-settale"
+      }
+     },
+     "monto": "113.740 €"
+    },
+    {
+     "numero": "Lote 5 (TED 911067-2026)",
+     "objeto": "Introduttori vascolari steerable",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Introduttori vascolari steerable"
+      }
+     },
+     "monto": "95.645 €"
+    },
+    {
+     "numero": "Lote 8 (TED 911067-2026)",
+     "objeto": "Introduttori vascolari valvolati",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Introduttori vascolari valvolati"
+      }
+     },
+     "monto": "46.530 €"
+    },
+    {
+     "numero": "Lote 9 (TED 911067-2026)",
+     "objeto": "Introduttori vascolari armati",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Introduttori vascolari armati"
+      }
+     },
+     "monto": "16.450 €"
+    },
+    {
+     "numero": "Lote 10 (TED 911067-2026)",
+     "objeto": "Guide vascolari",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Guide vascolari"
+      }
+     },
+     "monto": "4935 €"
+    },
+    {
+     "numero": "Lote 11 (TED 911067-2026)",
+     "objeto": "Ago di Tuohy graduato",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Ago di Tuohy graduato"
+      }
+     },
+     "monto": "2820 €"
+    },
+    {
+     "numero": "Lote 16 (TED 911067-2026)",
+     "objeto": "Elettrocateteri quadripolare, esapolare, octapolare decapolari monodirezionale per studi elettrofisiologici orientabili",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Elettrocateteri quadripolare, esapolare, octapolare decapolari monodirezionale per studi elettrofisiologici orientabili"
+      }
+     },
+     "monto": "109.040 €"
+    },
+    {
+     "numero": "Lote 17 (TED 911067-2026)",
+     "objeto": "Elettrocateteri per seno coronarico orientabili bidirezionali per studi elettrofisiologici",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Elettrocateteri per seno coronarico orientabili bidirezionali per studi elettrofisiologici"
+      }
+     },
+     "monto": "315.840 €"
+    },
+    {
+     "numero": "Lote 18 (TED 911067-2026)",
+     "objeto": "Elettrocatetere multipolare per mappaggio ad alta densità.",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Elettrocatetere multipolare per mappaggio ad alta densità."
+      }
+     },
+     "monto": "1.038.700 €"
+    },
+    {
+     "numero": "Lote 19 (TED 911067-2026)",
+     "objeto": "Elettrocatetere multipolare per mappaggio ad alta densità",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Elettrocatetere multipolare per mappaggio ad alta densità"
+      }
+     },
+     "monto": "535.800 €"
+    },
+    {
+     "numero": "Lote 21 (TED 911067-2026)",
+     "objeto": "Kit composto da Elettrocatetere e patch di riferimento per ablazione endocardiaca a radiofrequenza punta 4/8 mm compatibile con sistema di mappaggio 3D",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Kit composto da Elettrocatetere e patch di riferimento per ablazione endocardiaca a radiofrequenza punta 4/8 mm compatibile con sistema di mappaggio 3D"
+      }
+     },
+     "monto": "733.200 €"
+    },
+    {
+     "numero": "Lote 22 (TED 911067-2026)",
+     "objeto": "Elettrocateteri per ablazione endocardiaca bidirezionale a radiofrequenza",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Elettrocateteri per ablazione endocardiaca bidirezionale a radiofrequenza"
+      }
+     },
+     "monto": "84.600 €"
+    },
+    {
+     "numero": "Lote 23 (TED 911067-2026)",
+     "objeto": "Kit composto da Elettrocatetere e patch di riferimento per ablazione endocardiaca a radiofrequenza con sensore magnetico bidirezionale",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Kit composto da Elettrocatetere e patch di riferimento per ablazione endocardiaca a radiofrequenza con sensore magnetico bidirezionale"
+      }
+     },
+     "monto": "282.000 €"
+    },
+    {
+     "numero": "Lote 24 (TED 911067-2026)",
+     "objeto": "Kit composto da Elettrocateteri e patch di riferimento per ablazione endocardiaca mono/bi- direzionale a radiofrequenza irrigati compatibile con sistema di mappaggio",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Kit composto da Elettrocateteri e patch di riferimento per ablazione endocardiaca mono/bi- direzionale a radiofrequenza irrigati compatibile con sistema di mappaggio"
+      }
+     },
+     "monto": "1.128.000 €"
+    },
+    {
+     "numero": "Lote 25 (TED 911067-2026)",
+     "objeto": "Kit composto da Elettrocateteri e patch di riferimento per ablazione endocardiaca mono/bi- direzionale a radiofrequenza irrigati compatibile con sistema di mappaggio",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Kit composto da Elettrocateteri e patch di riferimento per ablazione endocardiaca mono/bi- direzionale a radiofrequenza irrigati compatibile con sistema di mappaggio"
+      }
+     },
+     "monto": "1.240.800 €"
+    },
+    {
+     "numero": "Lote 26 (TED 911067-2026)",
+     "objeto": "Kit composto da Elettrocateteri irrigati e patch di riferimento per ablazioni complesse",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Kit composto da Elettrocateteri irrigati e patch di riferimento per ablazioni complesse"
+      }
+     },
+     "monto": "676.800 €"
+    },
+    {
+     "numero": "Lote 27 (TED 911067-2026)",
+     "objeto": "Kit composto da Elettrocatetere monodirezionale/ bidirezionale a radiofrequenza con controllo temperatura e patch per sistema di mappaggio",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Kit composto da Elettrocatetere monodirezionale/ bidirezionale a radiofrequenza con controllo temperatura e patch per sistema di mappaggio"
+      }
+     },
+     "monto": "493.500 €"
+    },
+    {
+     "numero": "Lote 28 (TED 911067-2026)",
+     "objeto": "Elettrocatetere irrigato per ablazione endocardica mono e bidirezionali a radiofrequenza con sensore di contatto",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Elettrocatetere irrigato per ablazione endocardica mono e bidirezionali a radiofrequenza con sensore di contatto"
+      }
+     },
+     "monto": "488.800 €"
+    },
+    {
+     "numero": "Lote 30 (TED 911067-2026)",
+     "objeto": "Elettrocatetere endocavitario per ablazione a radiofrequenza irrigato con sensore di forza",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Elettrocatetere endocavitario per ablazione a radiofrequenza irrigato con sensore di forza"
+      }
+     },
+     "monto": "394.800 €"
+    },
+    {
+     "numero": "Lote 31 (TED 911067-2026)",
+     "objeto": "Kit per ablazione delle vene polmonari mediante approccio single-shot",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Kit per ablazione delle vene polmonari mediante approccio single-shot"
+      }
+     },
+     "monto": "2.632.000 €"
+    },
+    {
+     "numero": "Lote 32 (TED 911067-2026)",
+     "objeto": "Elettrocatetere per ablazione per sedi anatomiche complesse",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Elettrocatetere per ablazione per sedi anatomiche complesse"
+      }
+     },
+     "monto": "300.800 €"
+    },
+    {
+     "numero": "Lote 37 (TED 911067-2026)",
+     "objeto": "Microcatetere per mappaggio sistema venoso cardiaco",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Microcatetere per mappaggio sistema venoso cardiaco"
+      }
+     },
+     "monto": "122.200 €"
+    },
+    {
+     "numero": "Lote 42 (TED 911067-2026)",
+     "objeto": "Kit composto da elettrocatetere 8F bidirezionale e patch di riferimento per mappaggio ad alta densità ed ablazione sia a radiofrequenza che a campo pulsato",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Kit composto da elettrocatetere 8F bidirezionale e patch di riferimento per mappaggio ad alta densità ed ablazione sia a radiofrequenza che a campo pulsato"
+      }
+     },
+     "monto": "916.500 €"
+    }
+   ],
+   "renglones_total": 38,
+   "claves": [
+    "ted:911067-2026",
+    "tedproc:3fa1d7b3-d949-4123-ab22-45a9b4ce8ff3",
+    "ted:911078-2026",
+    "ted:912014-2026",
+    "ted:912030-2026",
+    "ted:912957-2026"
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 911067-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/911067-2026/pdf"
+    },
+    {
+     "titulo": "Aviso TED 911078-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/911078-2026/pdf"
+    },
+    {
+     "titulo": "Aviso TED 912014-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/912014-2026/pdf"
+    },
+    {
+     "titulo": "Aviso TED 912030-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/912030-2026/pdf"
+    },
+    {
+     "titulo": "Aviso TED 912957-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/it/notice/912957-2026/pdf"
+    }
+   ],
+   "fuente": {
+    "nombre": "TED (Diario Oficial de la UE) – 911067-2026",
+    "url": "https://ted.europa.eu/it/notice/-/detail/912957-2026"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Cath lab supplies, electrophysiology, pacemakers / CRT-P: ASL Roma 2 awards 23 cardiovascular items worth 11.773.500 €",
+     "resumen": "ASL Roma 2 published \"Procedura aperta per la fornitura di durata biennale di Dispositivi medici per le attività di Elettrofisiologia dei Presidi Ospedalieri della ASL Roma 2\" (23 of 38 items are cardiovascular). Products: cath lab supplies, electrophysiology, pacemakers / CRT-P. Estimated value of the cardiovascular items: 11.773.500 €. Detected automatically on TED.",
+     "accion": "Review the items and attachments of the procedure."
+    }
+   }
+  },
+  {
    "id": "it-ted-29149d8c-2d3a-46a8-8ae8-d750a3cbd1a1-imagenes",
    "nivel": "amarillo",
    "tipo": "licitacion",
@@ -1635,8 +1951,8 @@
    "ambito": "REGGIO DI CALABRIA",
    "organismo": "AZIENDA SANITARIA PROVINCIALE DI REGGIO CALABRIA",
    "titulo": "Diagnóstico por imágenes: AZIENDA SANITARIA PROVINCIALE DI REGGIO CALABRIA licita 1 renglón de diagnóstico por imágenes por 799.077 €",
-   "resumen": "AZIENDA SANITARIA PROVINCIALE DI REGGIO CALABRIA publicó \"Fornitura di n. 2 Tomografi a Risonanza Magnetica\" (1 renglón). Productos: diagnóstico por imágenes. Valor estimado de los renglones de diagnóstico por imágenes: 799.077 €. Cierre de ofertas: 30/12/2026. Detectado automáticamente en TED.",
-   "accion": "Proveedores de diagnóstico por imágenes: revisar los renglones y los anexos y ofertar antes del 30/12/2026.",
+   "resumen": "AZIENDA SANITARIA PROVINCIALE DI REGGIO CALABRIA publicó \"Fornitura di n. 2 Tomografi a Risonanza Magnetica\" (1 renglón). Productos: diagnóstico por imágenes. Valor estimado de los renglones de diagnóstico por imágenes: 799.077 €. Detectado automáticamente en TED.",
+   "accion": "Revisar los renglones y los anexos del proceso.",
    "licitaciones": [
     {
      "numero": "Lote 1 (TED 896375-2026)",
@@ -1647,8 +1963,6 @@
        "objeto": "Tomografi a risonanza magnetica completo di accessori e servizi connessi"
       }
      },
-     "apertura": "2026-12-30",
-     "lugar": "TED · cierre de ofertas",
      "monto": "799.077 €"
     }
    ],
@@ -1673,8 +1987,8 @@
    "trad": {
     "en": {
      "titulo": "Diagnostic imaging: AZIENDA SANITARIA PROVINCIALE DI REGGIO CALABRIA tenders 1 imaging item worth 799.077 €",
-     "resumen": "AZIENDA SANITARIA PROVINCIALE DI REGGIO CALABRIA published \"Fornitura di n. 2 Tomografi a Risonanza Magnetica\" (1 item). Products: diagnostic imaging. Estimated value of the imaging items: 799.077 €. Bid deadline: 30/12/2026. Detected automatically on TED.",
-     "accion": "Suppliers of diagnostic imaging: review the items and attachments and bid before 30/12/2026."
+     "resumen": "AZIENDA SANITARIA PROVINCIALE DI REGGIO CALABRIA published \"Fornitura di n. 2 Tomografi a Risonanza Magnetica\" (1 item). Products: diagnostic imaging. Estimated value of the imaging items: 799.077 €. Detected automatically on TED.",
+     "accion": "Review the items and attachments of the procedure."
     }
    }
   },

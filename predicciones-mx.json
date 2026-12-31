@@ -1,6 +1,42 @@
 {
- "actualizado": "2026-12-30",
+ "actualizado": "2026-12-31",
  "predicciones": [
+  {
+   "id": "pred-auto-mx-imss-zacatecas-hemodinamia-n22-dic2026",
+   "pais": "mx",
+   "comprador": "IMSS (OOAD Zacatecas)",
+   "lugar": "Federal (Zacatecas)",
+   "productoId": "cardiovascular",
+   "producto": "Servicio de hemodinamia y radiología intervencionista, enero a abril de 2027",
+   "producto_en": "Cath lab and interventional radiology service, January to April 2027",
+   "rubro": "cardiovascular",
+   "base": "vencimiento",
+   "confianza": "alta",
+   "desde": "2026-12-31",
+   "hasta": "2027-05-30",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-12-16",
+    "proveedor": "Suministros Médicos de México S.A. de C.V.",
+    "monto": 6465517.24,
+    "moneda": "MXN",
+    "vence": "2027-04-30",
+    "objeto": "Servicio de hemodinamia y radiología intervencionista, enero a abril de 2027",
+    "ref": "Adjudicación directa AA-50-GYR-050GYR034-N-22-2027"
+   },
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "proveedor": "Suministros Médicos de México S.A. de C.V.",
+     "monto": 6465517.24
+    }
+   ],
+   "url": "https://postor.com.mx/adjudicacion/aa-50-gyr-050gyr034-n-22-2027",
+   "adjudicacionId": "mx-imss-zacatecas-hemodinamia-n22-dic2026",
+   "fuente": "Radar · adjudicaciones"
+  },
   {
    "id": "pred-auto-mx-imss-veracruz-osteosintesis-t108-dic2026",
    "pais": "mx",
@@ -12,7 +48,7 @@
    "rubro": "traumatologia",
    "base": "vencimiento",
    "confianza": "alta",
-   "desde": "2026-12-30",
+   "desde": "2026-12-31",
    "hasta": "2027-01-30",
    "años": [
     "2026"
@@ -48,7 +84,7 @@
    "rubro": "traumatologia",
    "base": "vencimiento",
    "confianza": "alta",
-   "desde": "2026-12-30",
+   "desde": "2026-12-31",
    "hasta": "2027-01-30",
    "años": [
     "2026"
@@ -84,7 +120,7 @@
    "rubro": "cardiovascular",
    "base": "vencimiento",
    "confianza": "alta",
-   "desde": "2026-12-30",
+   "desde": "2026-12-31",
    "hasta": "2027-01-29",
    "años": [
     "2026"
@@ -120,7 +156,7 @@
    "rubro": "cardiovascular",
    "base": "vencimiento",
    "confianza": "alta",
-   "desde": "2026-12-30",
+   "desde": "2026-12-31",
    "hasta": "2027-01-30",
    "años": [
     "2026"
@@ -156,7 +192,7 @@
    "rubro": "cardiovascular",
    "base": "vencimiento",
    "confianza": "alta",
-   "desde": "2026-12-30",
+   "desde": "2026-12-31",
    "hasta": "2027-01-30",
    "años": [
     "2025"
@@ -179,42 +215,6 @@
    ],
    "url": "https://reposipot.imss.gob.mx/OOAD/QUERETARO/1er%20Trimestre%202026/Licitaciones%20Publicas/LA-N-5-2026/acta_de_fallo-firmada%20(32).pdf",
    "adjudicacionId": "mx-imss-queretaro-angioplastia-subrogada-nov2025",
-   "fuente": "Radar · adjudicaciones"
-  },
-  {
-   "id": "pred-auto-mx-imss-zacatecas-hemodinamia-n22-dic2026",
-   "pais": "mx",
-   "comprador": "IMSS (OOAD Zacatecas)",
-   "lugar": "Federal (Zacatecas)",
-   "productoId": "cardiovascular",
-   "producto": "Servicio de hemodinamia y radiología intervencionista, enero a abril de 2027",
-   "producto_en": "Cath lab and interventional radiology service, January to April 2027",
-   "rubro": "cardiovascular",
-   "base": "vencimiento",
-   "confianza": "alta",
-   "desde": "2026-12-31",
-   "hasta": "2027-05-30",
-   "años": [
-    "2026"
-   ],
-   "ultima": {
-    "fecha": "2026-12-16",
-    "proveedor": "Suministros Médicos de México S.A. de C.V.",
-    "monto": 6465517.24,
-    "moneda": "MXN",
-    "vence": "2027-04-30",
-    "objeto": "Servicio de hemodinamia y radiología intervencionista, enero a abril de 2027",
-    "ref": "Adjudicación directa AA-50-GYR-050GYR034-N-22-2027"
-   },
-   "historial": [
-    {
-     "fecha": "2026-12-16",
-     "proveedor": "Suministros Médicos de México S.A. de C.V.",
-     "monto": 6465517.24
-    }
-   ],
-   "url": "https://postor.com.mx/adjudicacion/aa-50-gyr-050gyr034-n-22-2027",
-   "adjudicacionId": "mx-imss-zacatecas-hemodinamia-n22-dic2026",
    "fuente": "Radar · adjudicaciones"
   },
   {
