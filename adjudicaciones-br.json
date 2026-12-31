@@ -1,6 +1,241 @@
 {
- "actualizado": "2026-12-30",
+ "actualizado": "2026-12-31",
  "adjudicaciones": [
+  {
+   "id": "br-pncp-33781055000135-1-002264-2026-diabetes-medfutura-distribuidora-de-medicamentos-",
+   "fecha": "2026-12-30",
+   "ambito": "Rio de Janeiro - RJ",
+   "organismo": "MS-INSTITUTO FERNANDES FIGUEIRA/FIOCRUZ/RJ",
+   "procedimiento": "Dispensa (PNCP 33781055000135-1-002264/2026)",
+   "objeto": "Aquisição de FITA DE GLICEMIA",
+   "rubro": "diabetes",
+   "proveedor": "MEDFUTURA DISTRIBUIDORA DE MEDICAMENTOS E PRODUTOS DE SAUDE LTDA",
+   "monto": 13273.2,
+   "moneda": "BRL",
+   "detalle": "Item 1: 12000 x R$ 1,11 = R$ 13.273,20 (Reagente Para Diagnóstico Clínico 5 tipo de análise: quantitativo de glicose, c…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Reagente Para Diagnóstico Clínico 5 tipo de análise: quantitativo de glicose, características adicionais: capilar, apre…",
+     "precio": 1.1061,
+     "cantidad": 12000,
+     "trad": {
+      "en": {
+       "item": "Reagente Para Diagnóstico Clínico 5 tipo de análise: quantitativo de glicose, características adicionais: capilar, apre…"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/33781055000135/2026/2264"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Aquisição de FITA DE GLICEMIA",
+     "detalle": "Item 1: 12000 x R$ 1,11 = R$ 13.273,20 (Reagente Para Diagnóstico Clínico 5 tipo de análise: quantitativo de glicose, c…)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-10651417000178-1-000278-2026-cirugia-supermedica-distribuidora-hospitalar-ltd",
+   "fecha": "2026-12-30",
+   "ambito": "Goiânia - GO",
+   "organismo": "INST.FED.DE EDUC., CIENCIA E TEC. GOIANO",
+   "procedimiento": "Dispensa (PNCP 10651417000178-1-000278/2026)",
+   "objeto": "Aquisição de medicamentos, insumos hospitalares, reagentes e insumos para laboratório para atender as demandas do Programa Cão- Guia do IF Goiano Campus Urutaí, Hospital Veterinário e curso de Medici…",
+   "rubro": "cirugia",
+   "proveedor": "SUPERMEDICA DISTRIBUIDORA HOSPITALAR LTDA",
+   "monto": 81.85,
+   "moneda": "BRL",
+   "detalle": "Item 71: 24 x R$ 1,13 = R$ 27,12 (Fio De Sutura Agulhado Fio De Sutura Agulhado, Material Fio:Nylon / Poliamida P…); Item 72: 24 x R$ 1,13 = R$ 27,12 (Fio De Sutura Agulhado Fio De Sutura Agulhado, Material Fio:Nylon / Poliamida P…); Item 81: 1 x R$ 27,61 = R$ 27,61 (Lâmina Bisturi Lâmina Bisturi, Material:Aço Inoxidável, Tamanho:Nº 22, Tipo:Des…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Fio De Sutura Agulhado Fio De Sutura Agulhado, Material Fio:Nylon / Poliamida Preto, Modelo Fio:Monofilamentar, Diâmetr…",
+     "precio": 1.13,
+     "cantidad": 24,
+     "trad": {
+      "en": {
+       "item": "Fio De Sutura Agulhado Fio De Sutura Agulhado, Material Fio:Nylon / Poliamida Preto, Modelo Fio:Monofilamentar, Diâmetr…"
+      }
+     }
+    },
+    {
+     "item": "Fio De Sutura Agulhado Fio De Sutura Agulhado, Material Fio:Nylon / Poliamida Preto, Modelo Fio:Monofilamentar, Diâmetr…",
+     "precio": 1.13,
+     "cantidad": 24,
+     "trad": {
+      "en": {
+       "item": "Fio De Sutura Agulhado Fio De Sutura Agulhado, Material Fio:Nylon / Poliamida Preto, Modelo Fio:Monofilamentar, Diâmetr…"
+      }
+     }
+    },
+    {
+     "item": "Lâmina Bisturi Lâmina Bisturi, Material:Aço Inoxidável, Tamanho:Nº 22, Tipo:Descartável, Esterilidade:Estéril, Caracter…",
+     "precio": 27.61,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "Lâmina Bisturi Lâmina Bisturi, Material:Aço Inoxidável, Tamanho:Nº 22, Tipo:Descartável, Esterilidade:Estéril, Caracter…"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/10651417000178/2026/278"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Aquisição de medicamentos, insumos hospitalares, reagentes e insumos para laboratório para atender as demandas do Programa Cão- Guia do IF Goiano Campus Urutaí, Hospital Veterinário e curso de Medici…",
+     "detalle": "Item 71: 24 x R$ 1,13 = R$ 27,12 (Fio De Sutura Agulhado Fio De Sutura Agulhado, Material Fio:Nylon / Poliamida P…); Item 72: 24 x R$ 1,13 = R$ 27,12 (Fio De Sutura Agulhado Fio De Sutura Agulhado, Material Fio:Nylon / Poliamida P…); Item 81: 1 x R$ 27,61 = R$ 27,61 (Lâmina Bisturi Lâmina Bisturi, Material:Aço Inoxidável, Tamanho:Nº 22, Tipo:Des…)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-90256686000179-1-000238-2026-cirugia-mcw-produtos-medicos-e-hospitalares-ltda",
+   "fecha": "2026-12-30",
+   "ambito": "Cidreira - RS",
+   "organismo": "Município De Cidreira",
+   "procedimiento": "Dispensa (PNCP 90256686000179-1-000238/2026)",
+   "objeto": "AQUISIÇÃO DE MEDICAMENTOS E MATERIAL DE CONSUMO AMBULATORIAL",
+   "rubro": "cirugia",
+   "proveedor": "MCW PRODUTOS MEDICOS E HOSPITALARES LTDA",
+   "monto": 2477.78,
+   "moneda": "BRL",
+   "detalle": "Item 47: 20 x R$ 44,75 = R$ 895,10 (FIO DE SUTURA NYLON 2-0); Item 48: 30 x R$ 43,13 = R$ 1.293,98 (FIO DE SUTURA NYLON 3-0); Item 49: 10 x R$ 28,87 = R$ 288,70 (FIO DE SUTURA NYLON 5-0)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "FIO DE SUTURA NYLON 2-0",
+     "precio": 44.7548,
+     "cantidad": 20,
+     "trad": {
+      "en": {
+       "item": "FIO DE SUTURA NYLON 2-0"
+      }
+     }
+    },
+    {
+     "item": "FIO DE SUTURA NYLON 3-0",
+     "precio": 43.1328,
+     "cantidad": 30,
+     "trad": {
+      "en": {
+       "item": "FIO DE SUTURA NYLON 3-0"
+      }
+     }
+    },
+    {
+     "item": "FIO DE SUTURA NYLON 5-0",
+     "precio": 28.8695,
+     "cantidad": 10,
+     "trad": {
+      "en": {
+       "item": "FIO DE SUTURA NYLON 5-0"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/90256686000179/2026/238"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "AQUISIÇÃO DE MEDICAMENTOS E MATERIAL DE CONSUMO AMBULATORIAL",
+     "detalle": "Item 47: 20 x R$ 44,75 = R$ 895,10 (FIO DE SUTURA NYLON 2-0); Item 48: 30 x R$ 43,13 = R$ 1.293,98 (FIO DE SUTURA NYLON 3-0); Item 49: 10 x R$ 28,87 = R$ 288,70 (FIO DE SUTURA NYLON 5-0)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-90256686000179-1-000238-2026-diabetes-mcw-produtos-medicos-e-hospitalares-ltda",
+   "fecha": "2026-12-30",
+   "ambito": "Cidreira - RS",
+   "organismo": "Município De Cidreira",
+   "procedimiento": "Dispensa (PNCP 90256686000179-1-000238/2026)",
+   "objeto": "AQUISIÇÃO DE MEDICAMENTOS E MATERIAL DE CONSUMO AMBULATORIAL",
+   "rubro": "diabetes",
+   "proveedor": "MCW PRODUTOS MEDICOS E HOSPITALARES LTDA",
+   "monto": 528.53,
+   "moneda": "BRL",
+   "detalle": "Item 64: 50 x R$ 10,57 = R$ 528,53 (LANCETA DE SEGURANÇA RETRÁTIL)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "LANCETA DE SEGURANÇA RETRÁTIL",
+     "precio": 10.5706,
+     "cantidad": 50,
+     "trad": {
+      "en": {
+       "item": "LANCETA DE SEGURANÇA RETRÁTIL"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/90256686000179/2026/238"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "AQUISIÇÃO DE MEDICAMENTOS E MATERIAL DE CONSUMO AMBULATORIAL",
+     "detalle": "Item 64: 50 x R$ 10,57 = R$ 528,53 (LANCETA DE SEGURANÇA RETRÁTIL)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-42498600000171-1-005525-2026-diabetes-auto-suture-do-brasil-ltda-",
+   "fecha": "2026-12-30",
+   "ambito": "Rio de Janeiro - RJ",
+   "organismo": "FUNDO ESTADUAL DE SAÚDE",
+   "procedimiento": "Inexigibilidade (PNCP 42498600000171-1-005525/2026)",
+   "objeto": "AQUISIÇÃO DE SENSOR DE GLICOSE GUARDIAN SENSOR 4 MMT 7040C8 E SISTEMA TRANSMISSOR GUARDIAN LINK 4 BLE MMT 7840W8.",
+   "rubro": "diabetes",
+   "proveedor": "AUTO SUTURE DO BRASIL LTDA ",
+   "monto": 1975760,
+   "moneda": "BRL",
+   "detalle": "Item 1: 3670 x R$ 488,00 = R$ 1.790.960,00 (REVESTIMENTO SENSOR: REVESTIMENTO SENSOR: SENSOR DE GLICOSE GUARDIAN SENSOR 4 -…); Item 2: 48 x R$ 3.850,00 = R$ 184.800,00 (APLICACAO: MINIMED BOMBA INFUSAO INSULINA, FREQUENCIA: 2,4 GHZ, MODELO: GUARDIA…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "REVESTIMENTO SENSOR: REVESTIMENTO SENSOR: SENSOR DE GLICOSE GUARDIAN SENSOR 4 - MMT-7040C8 SENSOR SISTEMA MONITORIZACAO…",
+     "precio": 488,
+     "cantidad": 3670,
+     "trad": {
+      "en": {
+       "item": "REVESTIMENTO SENSOR: REVESTIMENTO SENSOR: SENSOR DE GLICOSE GUARDIAN SENSOR 4 - MMT-7040C8 SENSOR SISTEMA MONITORIZACAO…"
+      }
+     }
+    },
+    {
+     "item": "APLICACAO: MINIMED BOMBA INFUSAO INSULINA, FREQUENCIA: 2,4 GHZ, MODELO: GUARDIAN LINK 4 BLE, REFERENCIA: MMT-7840W8, FA…",
+     "precio": 3850,
+     "cantidad": 48,
+     "trad": {
+      "en": {
+       "item": "APLICACAO: MINIMED BOMBA INFUSAO INSULINA, FREQUENCIA: 2,4 GHZ, MODELO: GUARDIAN LINK 4 BLE, REFERENCIA: MMT-7840W8, FA…"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/42498600000171/2026/5525"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "AQUISIÇÃO DE SENSOR DE GLICOSE GUARDIAN SENSOR 4 MMT 7040C8 E SISTEMA TRANSMISSOR GUARDIAN LINK 4 BLE MMT 7840W8.",
+     "detalle": "Item 1: 3670 x R$ 488,00 = R$ 1.790.960,00 (REVESTIMENTO SENSOR: REVESTIMENTO SENSOR: SENSOR DE GLICOSE GUARDIAN SENSOR 4 -…); Item 2: 48 x R$ 3.850,00 = R$ 184.800,00 (APLICACAO: MINIMED BOMBA INFUSAO INSULINA, FREQUENCIA: 2,4 GHZ, MODELO: GUARDIA…)"
+    }
+   }
+  },
   {
    "id": "br-pncp-08778268000160-1-001268-2025-imagenes-aps-solucoes-e-equipamentos-de-protecao-",
    "fecha": "2026-12-29",
@@ -431,6 +666,80 @@
    }
   },
   {
+   "id": "br-pncp-49576416000141-1-000403-2026-diabetes-bansi-drogaria-ltda",
+   "fecha": "2026-12-29",
+   "ambito": "Penápolis - SP",
+   "organismo": "Prefeitura Municipal de Penápolis",
+   "procedimiento": "Dispensa (PNCP 49576416000141-1-000403/2026)",
+   "objeto": "Aquisição de medicamento Tresiba destinado ao cumprimento de mandados judiciais",
+   "rubro": "diabetes",
+   "proveedor": "BANSI DROGARIA LTDA",
+   "monto": 33400,
+   "moneda": "BRL",
+   "detalle": "Item 1: 200 x R$ 167,00 = R$ 33.400,00 (Tresiba 100 UI/mL Flex Touch (Insulina Degludeca) - cx com 1 caneta de 3 mL - V…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Tresiba 100 UI/mL Flex Touch (Insulina Degludeca) - cx com 1 caneta de 3 mL - Validade mínima de 1 ano",
+     "precio": 167,
+     "cantidad": 200,
+     "trad": {
+      "en": {
+       "item": "Tresiba 100 UI/mL Flex Touch (Insulina Degludeca) - cx com 1 caneta de 3 mL - Validade mínima de 1 ano"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/49576416000141/2026/403"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Aquisição de medicamento Tresiba destinado ao cumprimento de mandados judiciais",
+     "detalle": "Item 1: 200 x R$ 167,00 = R$ 33.400,00 (Tresiba 100 UI/mL Flex Touch (Insulina Degludeca) - cx com 1 caneta de 3 mL - V…)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-18244418000100-1-000143-2026-imagenes-rosa-cruz-servic-os-medicos-ltda",
+   "fecha": "2026-12-29",
+   "ambito": "Ibituruna - MG",
+   "organismo": "PREFEITURA MUNICIPAL DE IBITURUNA",
+   "procedimiento": "Dispensa (PNCP 18244418000100-1-000143/2026)",
+   "objeto": "Contratação de serviços médicos especializados para a realização de exames de ecocardiograma e de ultrassonografia com doppler de carótidas.",
+   "rubro": "imagenes",
+   "proveedor": "ROSA CRUZ SERVIÇOS MEDICOS LTDA",
+   "monto": 9000,
+   "moneda": "BRL",
+   "detalle": "Item 1: 60 x R$ 150,00 = R$ 9.000,00 (ULTRASSONOGRAFIA DE CARÓTIDASUltrassonografia de Carótidas)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "ULTRASSONOGRAFIA DE CARÓTIDASUltrassonografia de Carótidas",
+     "precio": 150,
+     "cantidad": 60,
+     "trad": {
+      "en": {
+       "item": "ULTRASSONOGRAFIA DE CARÓTIDASUltrassonografia de Carótidas"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/18244418000100/2026/143"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Contratação de serviços médicos especializados para a realização de exames de ecocardiograma e de ultrassonografia com doppler de carótidas.",
+     "detalle": "Item 1: 60 x R$ 150,00 = R$ 9.000,00 (ULTRASSONOGRAFIA DE CARÓTIDASUltrassonografia de Carótidas)"
+    }
+   }
+  },
+  {
    "id": "br-pncp-00394502000144-1-018630-2026-imagenes-cerdil-centro-de-radiologia-e-diagnostic",
    "fecha": "2026-12-28",
    "ambito": "Ladário - MS",
@@ -464,6 +773,53 @@
     "en": {
      "objeto": "PRESTAÇÃO DE SERVIÇOS DE ASSISTÊNCIA MÉDICO-HOSPITALAR",
      "detalle": "Item 1: 1 x R$ 600.000,00 = R$ 600.000,00 (Radiologia geral Radiologia geral)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-15126437000305-1-005242-2026-diabetes-ortho-clinical-diagnostics-do-brasil-pro",
+   "fecha": "2026-12-28",
+   "ambito": "Manaus - AM",
+   "organismo": "HOSPITAL UNIVERSITÁRIO GETÚLIO VARGAS",
+   "procedimiento": "Inexigibilidade (PNCP 15126437000305-1-005242/2026)",
+   "objeto": "Aquisição de reagentes e demais insumos laboratoriais destinados à realização de exames de Bioquímica e Imuno-hormônio na Unidade de Análises Clínicas e Anatomia Patológica (UACAP) do Hospital Univer…",
+   "rubro": "diabetes",
+   "proveedor": "ORTHO CLINICAL DIAGNOSTICS DO BRASIL PRODUTOS PARA SAUDE LTDA.",
+   "monto": 284508,
+   "moneda": "BRL",
+   "detalle": "Item 26: 2200 x R$ 13,14 = R$ 28.908,00 (Reagente Para Diagnóstico Clínico 5 tipo: conjunto completo para automação, tip…); Item 66: 18000 x R$ 14,20 = R$ 255.600,00 (Reagente Para Diagnóstico Clínico 5 tipo: calibrador, apresentação: liofilizado…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Reagente Para Diagnóstico Clínico 5 tipo: conjunto completo para automação, tipo de análise: quantitativo de insulina,…",
+     "precio": 13.14,
+     "cantidad": 2200,
+     "trad": {
+      "en": {
+       "item": "Reagente Para Diagnóstico Clínico 5 tipo: conjunto completo para automação, tipo de análise: quantitativo de insulina,…"
+      }
+     }
+    },
+    {
+     "item": "Reagente Para Diagnóstico Clínico 5 tipo: calibrador, apresentação: liofilizado, composição básica: hemoglobina glicada…",
+     "precio": 14.2,
+     "cantidad": 18000,
+     "trad": {
+      "en": {
+       "item": "Reagente Para Diagnóstico Clínico 5 tipo: calibrador, apresentação: liofilizado, composição básica: hemoglobina glicada…"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/15126437000305/2026/5242"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Aquisição de reagentes e demais insumos laboratoriais destinados à realização de exames de Bioquímica e Imuno-hormônio na Unidade de Análises Clínicas e Anatomia Patológica (UACAP) do Hospital Univer…",
+     "detalle": "Item 26: 2200 x R$ 13,14 = R$ 28.908,00 (Reagente Para Diagnóstico Clínico 5 tipo: conjunto completo para automação, tip…); Item 66: 18000 x R$ 14,20 = R$ 255.600,00 (Reagente Para Diagnóstico Clínico 5 tipo: calibrador, apresentação: liofilizado…)"
     }
    }
   },
@@ -3041,6 +3397,53 @@
     "en": {
      "objeto": "Biological heart valves (aortic and mitral) for the Hospital Municipal do Coração São José",
      "detalle": "Lot 4 of Tender 67/2026: biological aortic and mitral heart valves, up to 120 units, R$420,000. Of the tender's 57 lots, 46 failed and 10 were deserted; this was the only lot awarded."
+    }
+   }
+  },
+  {
+   "id": "br-pncp-11287726000173-1-000001-2026-diabetes-j-c-paulino-laboratorio-ltda",
+   "fecha": "2026-12-21",
+   "ambito": "Novo Progresso - PA",
+   "organismo": "FUNDO MUNICIPAL DE SAUDE",
+   "procedimiento": "Pregão - Eletrônico (PNCP 11287726000173-1-000001/2026)",
+   "objeto": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA PARA FUTURA E EVENTUAL REALIZAÇÃO DE EXAMES LABORATORIAIS COM O INTUITO DE SUPRIR AS NECESSIDADES DAS SECRETARIA DE SAÚDE DA PREFEITURA MUNICIPAL DE NOV…",
+   "rubro": "diabetes",
+   "proveedor": "J C PAULINO LABORATORIO LTDA",
+   "monto": 2134,
+   "moneda": "BRL",
+   "detalle": "Item 86: 100 x R$ 16,90 = R$ 1.690,00 (EXAME HEMOGLOBINA GLICADA); Item 98: 30 x R$ 14,80 = R$ 444,00 (EXAME INSULINA)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "EXAME HEMOGLOBINA GLICADA",
+     "precio": 16.9,
+     "cantidad": 100,
+     "trad": {
+      "en": {
+       "item": "EXAME HEMOGLOBINA GLICADA"
+      }
+     }
+    },
+    {
+     "item": "EXAME INSULINA",
+     "precio": 14.8,
+     "cantidad": 30,
+     "trad": {
+      "en": {
+       "item": "EXAME INSULINA"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/11287726000173/2026/1"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA PARA FUTURA E EVENTUAL REALIZAÇÃO DE EXAMES LABORATORIAIS COM O INTUITO DE SUPRIR AS NECESSIDADES DAS SECRETARIA DE SAÚDE DA PREFEITURA MUNICIPAL DE NOV…",
+     "detalle": "Item 86: 100 x R$ 16,90 = R$ 1.690,00 (EXAME HEMOGLOBINA GLICADA); Item 98: 30 x R$ 14,80 = R$ 444,00 (EXAME INSULINA)"
     }
    }
   },

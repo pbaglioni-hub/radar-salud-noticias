@@ -1,10 +1,12 @@
 {
  "ultimaCorrida": {
-  "fecha": "2026-12-31T10:28:33.300Z",
+  "fecha": "2026-12-31T10:36:40.092Z",
   "dias": 2,
-  "segundos": 255,
-  "cambios": 29,
-  "errores": []
+  "segundos": 740,
+  "cambios": 87,
+  "errores": [
+   "PNCP seguimiento: PNCP dejó de responder en el seguimiento (7 de 799 revisados)"
+  ]
  },
  "placsp": {
   "hasta": "2026-12-30T20:13:25.545+01:00",
@@ -19,6 +21,6 @@
   "completo": true
  },
  "pncp": {
-  "ok": "2026-12-30T15:35:27.815Z"
+  "ok": "2026-12-31T10:28:35.234Z"
  }
 }
