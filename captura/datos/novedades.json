@@ -1,6 +1,109 @@
 {
  "corridas": [
   {
+   "fecha": "2026-12-31T10:28:33.309Z",
+   "cambios": [
+    {
+     "tipo": "nuevo",
+     "pais": "es",
+     "id": "es-placsp-21232960",
+     "etapa": "adjudicacion"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "es",
+     "id": "es-placsp-18876888",
+     "etapa": "adjudicacion"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "es",
+     "id": "es-placsp-21232790",
+     "etapa": "adjudicacion"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "es",
+     "id": "es-placsp-21232777",
+     "etapa": "adjudicacion"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "es",
+     "id": "es-placsp-21232753",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "actualizado",
+     "pais": "es",
+     "id": "es-placsp-18376735",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en PLACSP: BIONET MEDICAL S.L., IBERHOSPITEX, S.A., INTERSURGICAL ESPAÑA, S.L., JARMED S.A., STRYKER IBERIA,SL, MEDICIMAD, S.L."
+    },
+    {
+     "tipo": "actualizado",
+     "pais": "es",
+     "id": "es-ted-bf74d582-667c-4c72-a54c-f9a1a22657b3",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "tipo": "actualizado",
+     "pais": "es",
+     "id": "es-placsp-20751296",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en PLACSP: INSANEX, S.L., MEDICAL INN SPAIN S.L.., PALEX MEDICAL, S.A., DORNIER MEDTECH ESPAÑA.SL., STRYKER IBERIA, S.L.., GENERAL ELECTRIC HEALTHCARE ESPAÑA S.A."
+    },
+    {
+     "tipo": "actualizado",
+     "pais": "es",
+     "id": "es-ted-7e8e5561-706b-45ec-af4a-c9e075c21d29",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en PLACSP: MYLIFE DIABETES CARE, S.L.U,"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "es",
+     "id": "es-placsp-12834295",
+     "etapa": "adjudicacion"
+    },
+    {
+     "tipo": "actualizado",
+     "pais": "es",
+     "id": "es-placsp-17046049",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "tipo": "actualizado",
+     "pais": "es",
+     "id": "es-ted-f8dd7436-bddb-4029-b4cc-20aaf65758f1",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en PLACSP: FUJIFILM HEALTHCARE ESPAÑA S L, CANON MEDICAL SYSTEMS, S.A., MEDTRONIC IBÉRICA, S.A., PENTAX MEDICAL IBERIA, S.A."
+    },
+    {
+     "tipo": "actualizado",
+     "pais": "es",
+     "id": "es-placsp-20147329",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "es",
+     "id": "es-placsp-18051773",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "actualizado",
+     "pais": "es",
+     "id": "es-placsp-20529301",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en PLACSP: Applied Medical España SL, SUMINISTROS MÉDICOS MEP S.L., MEDICAL CAÑADA, S.L.L., DISMEVAL S.L., Medtronic ibérica, S.A., Prim, SA"
+    }
+   ]
+  },
+  {
    "fecha": "2026-12-31T10:26:50.769Z",
    "cambios": [
     {
@@ -1614,10 +1717,6 @@
      "detalle": "Modificación publicada en PNCP"
     }
    ]
-  },
-  {
-   "fecha": "2026-12-28T18:12:12.303Z",
-   "cambios": []
   }
  ]
 }

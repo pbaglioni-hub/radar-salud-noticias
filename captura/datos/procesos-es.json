@@ -5,32 +5,34 @@
    "id": "es-ted-7e8e5561-706b-45ec-af4a-c9e075c21d29",
    "pais": "es",
    "fuentes": [
-    "TED"
+    "TED",
+    "PLACSP"
    ],
    "claves": [
     "ted:912723-2026",
     "tedproc:7e8e5561-706b-45ec-af4a-c9e075c21d29",
-    "exp:es:A/SUM-036894/2026"
+    "exp:es:A/SUM-036894/2026",
+    "placsp:20430333"
    ],
-   "titulo": "Kits de bombas de insulina y monitorización continua de glucosa para el tratamiento de pacientes con diabetes para el Hospital Universitario Infanta Sofia",
-   "comprador": "Hospital Universitario Infanta Sofia",
+   "titulo": "Kits de bombas de insulina y monitorización continua de glucosa para el tratamiento de pacientes con diabetes para Hospital Universitario Infanta Sofia",
+   "comprador": "Hospital Universitario Infanta Sofía",
    "lugar": "San Sebastián de los Reyes",
-   "modalidad": "can-standard",
+   "modalidad": "RES",
    "fechaPublicacion": "2026-12-31",
-   "fechaCierre": null,
+   "fechaCierre": "2026-10-26T23:59",
    "montoEstimado": 363000,
    "moneda": "EUR",
-   "url": "https://ted.europa.eu/es/notice/-/detail/912723-2026",
+   "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/kits-bombas-insulina-monitorizacion-continua-glucosa-tratamiento-pacientes",
    "renglonesTotal": 1,
    "renglones": [
     {
      "numero": "Lote 1",
-     "descripcion": "Kits de bombas de insulina y monitorización continua de glucosa para el tratamiento de pacientes con diabetes para el Hospital Universitario Infanta Sofia",
+     "descripcion": "Kits de bombas de insulina y monitorización continua de glucosa para el tratamiento de pacientes con diabetes",
      "especialidad": "diabetes",
      "rubro": "diabetes",
-     "cpv": "33140000",
-     "valorTotalEstimado": 363000,
-     "cierre": null
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-10-26"
     }
    ],
    "anexos": [
@@ -41,7 +43,8 @@
     }
    ],
    "ganadores": [
-    "MYLIFE DIABETES CARE, S.L.U"
+    "MYLIFE DIABETES CARE, S.L.U",
+    "MYLIFE DIABETES CARE, S.L.U,"
    ],
    "etapa": "adjudicacion",
    "detalleCambio": "Adjudicación publicada en TED 912723-2026: MYLIFE DIABETES CARE, S.L.U",
@@ -50,6 +53,11 @@
      "fecha": "2026-12-31",
      "etapa": "adjudicacion",
      "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-31",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en PLACSP: MYLIFE DIABETES CARE, S.L.U,"
     }
    ],
    "detectado": "2026-12-31",
@@ -68,43 +76,43 @@
     "ted:909955-2026",
     "tedproc:6e789236-a6fe-4007-9e28-df1d5b0eab0d"
    ],
-   "titulo": "SUMINISTRO, INSTALACIÓN Y PUESTA EN FUNCIONAMIENTO DEL EQUIPAMIENTO ASISTENCIAL VITAL Y EQUIPAMIENTO QUIRÚRGICO PARA LA FASE III DEL PLAN DIRECTOR DEL HOSPITAL CLÍNICO SAN CARLOS",
-   "comprador": "HOSPITAL CLINICO SAN CARLOS",
+   "titulo": "Suministro, instalación y puesta en funcionamiento del equipamiento asistenciaL vital y equipamiento quirúrgico para la Fase III del Plan Director del Hospital Clinico San Carlos",
+   "comprador": "Hospital Universitario Clínico San Carlos",
    "lugar": "Madrid",
-   "modalidad": "can-standard",
+   "modalidad": "RES",
    "fechaPublicacion": "2026-10-21",
    "fechaCierre": "2026-11-20T23:59",
    "montoEstimado": 1466000,
    "moneda": "EUR",
-   "url": "https://ted.europa.eu/es/notice/-/detail/909955-2026",
+   "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-instalacion-puesta-funcionamiento-equipamiento-asistencial-vital",
    "renglonesTotal": 13,
    "renglones": [
     {
      "numero": "Lote 5",
-     "descripcion": "Respirador de anestesia compatible con Resonancia Magnética",
+     "descripcion": "Respirador de anestesia compatible con Resonancia Magnética Respirador de anestesia compatible con Resonancia Magnética",
      "especialidad": "imagenes",
      "rubro": "imagenes",
-     "cpv": "33100000",
+     "cpv": null,
      "valorTotalEstimado": null,
-     "cierre": null
+     "cierre": "2026-11-20"
     },
     {
      "numero": "Lote 6",
      "descripcion": "Ecógrafo fusión Urología",
      "especialidad": "imagenes",
      "rubro": "imagenes",
-     "cpv": "33100000",
+     "cpv": null,
      "valorTotalEstimado": null,
-     "cierre": null
+     "cierre": "2026-11-20"
     },
     {
      "numero": "Lote 7",
      "descripcion": "Ecógrafo coloproctología CGD",
      "especialidad": "imagenes",
      "rubro": "imagenes",
-     "cpv": "33100000",
+     "cpv": null,
      "valorTotalEstimado": null,
-     "cierre": null
+     "cierre": "2026-11-20"
     }
    ],
    "anexos": [
@@ -138,10 +146,1298 @@
      "fecha": "2026-12-30",
      "etapa": "adjudicacion",
      "detalle": "Adjudicación publicada en TED 909955-2026: INSANEX, S.L., PALEX MEDICAL, S.A., PALEX MEDICAL, S.A., PALEX MEDICAL, S.A., GENERAL ELECTRIC HEALTHCARE ESPAÑA S.A., PRIM, S.A.."
+    },
+    {
+     "fecha": "2026-12-31",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en PLACSP: INSANEX, S.L., MEDICAL INN SPAIN S.L.., PALEX MEDICAL, S.A., DORNIER MEDTECH ESPAÑA.SL., STRYKER IBERIA, S.L.., GENERAL ELECTRIC HEALTHCARE ESPAÑA S.A."
     }
    ],
    "detectado": "2026-12-23",
-   "actualizado": "2026-12-30"
+   "actualizado": "2026-12-31"
+  },
+  {
+   "id": "es-ted-bf74d582-667c-4c72-a54c-f9a1a22657b3",
+   "pais": "es",
+   "fuentes": [
+    "TED",
+    "PLACSP"
+   ],
+   "claves": [
+    "ted:910291-2026",
+    "tedproc:bf74d582-667c-4c72-a54c-f9a1a22657b3",
+    "exp:es:2027-0-004 (A/SUM-051917/2026)",
+    "placsp:21236818"
+   ],
+   "titulo": "Adquisición de materiales de otorrinolaringología, cateterización de vías y otros productos sanitarios para el Hospital Universitario Infanta Leonor (27 lotes)",
+   "comprador": "Hospital Universitario Infanta Leonor",
+   "lugar": "Madrid",
+   "modalidad": "PUB",
+   "fechaPublicacion": "2026-12-30",
+   "fechaCierre": "2027-01-29T23:59",
+   "montoEstimado": 487797.36,
+   "moneda": "EUR",
+   "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/adquisicion-materiales-otorrinolaringologia-cateterizacion-vias-otros-productos",
+   "renglonesTotal": 27,
+   "renglones": [
+    {
+     "numero": "Lote 14",
+     "descripcion": "Agujas para bolígrafo insulina sin sistema seguridad",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2027-01-29"
+    },
+    {
+     "numero": "Lote 26",
+     "descripcion": "Trocar laparoscopia óptico 12x150mm s/cuchilla cánula estriada",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2027-01-29"
+    },
+    {
+     "numero": "Lote 27",
+     "descripcion": "Catéter electrodo bipolar 6FR p/estimulación temporal",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2027-01-29"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 910291-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/910291-2026/pdf"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-30",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-31",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    }
+   ],
+   "detectado": "2026-12-30",
+   "actualizado": "2026-12-31"
+  },
+  {
+   "id": "es-ted-f8dd7436-bddb-4029-b4cc-20aaf65758f1",
+   "pais": "es",
+   "fuentes": [
+    "TED",
+    "PLACSP"
+   ],
+   "claves": [
+    "ted:909047-2026",
+    "tedproc:f8dd7436-bddb-4029-b4cc-20aaf65758f1",
+    "exp:es:2026/01726",
+    "placsp:20438372"
+   ],
+   "titulo": "Renovación del equipamiento, junto con mantenimiento, de las Salas de Endoscopia del Hospital Universitario Araba y del Hospital Bidasoa",
+   "comprador": "OSAKIDETZA - Servicio Vasco de Salud -Director General",
+   "lugar": "Vitoria-Gasteiz",
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-12-30",
+   "fechaCierre": "2026-10-01T12:00",
+   "montoEstimado": 7993800,
+   "moneda": "EUR",
+   "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/exposakisap2026001726/es_doc/index.html",
+   "renglonesTotal": 7,
+   "renglones": [
+    {
+     "numero": "Lote 2",
+     "descripcion": "2 - Ecógrafo abdominal",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33168000",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 3",
+     "descripcion": "3 - Sistemas de electrocirugía y coagulación por plasma de argón",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33168000",
+     "valorTotalEstimado": null,
+     "cierre": null
+    },
+    {
+     "numero": "Lote 676576",
+     "descripcion": "Ecógrafo abdominal",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-10-01"
+    },
+    {
+     "numero": "Lote 676577",
+     "descripcion": "Sistemas de electrocirugía y coagulación por plasma de argón",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-10-01"
+    },
+    {
+     "numero": "Lote 676828",
+     "descripcion": "Ecógrafo abdominal",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-10-01"
+    },
+    {
+     "numero": "Lote 676829",
+     "descripcion": "Sistemas de electrocirugía y coagulación por plasma de argón",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-10-01"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Aviso TED 909047-2026 (PDF)",
+     "tipo": "aviso",
+     "url": "https://ted.europa.eu/es/notice/909047-2026/pdf"
+    }
+   ],
+   "ganadores": [
+    "FUJIFILM HEALTHCARE ESPAÑA S L",
+    "CANON MEDICAL SYSTEMS, S.A.",
+    "MEDTRONIC IBÉRICA, S.A.",
+    "PENTAX MEDICAL IBERIA, S.A."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en TED 909047-2026: FUJIFILM HEALTHCARE ESPAÑA S L, CANON MEDICAL SYSTEMS, S.A., MEDTRONIC IBÉRICA, S.A., PENTAX MEDICAL IBERIA, S.A.",
+   "historial": [
+    {
+     "fecha": "2026-12-30",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-30",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en PLACSP: FUJIFILM HEALTHCARE ESPAÑA S L, CANON MEDICAL SYSTEMS, S.A., MEDTRONIC IBÉRICA, S.A., PENTAX MEDICAL IBERIA, S.A."
+    },
+    {
+     "fecha": "2026-12-31",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en PLACSP: FUJIFILM HEALTHCARE ESPAÑA S L, CANON MEDICAL SYSTEMS, S.A., MEDTRONIC IBÉRICA, S.A., PENTAX MEDICAL IBERIA, S.A."
+    }
+   ],
+   "detectado": "2026-12-30",
+   "actualizado": "2026-12-31"
+  },
+  {
+   "id": "es-placsp-20147329",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:20147329",
+    "exp:es:2026/01477"
+   ],
+   "titulo": "Suministro de equipos de cobertura quirúrgica desechable, material auxiliar y elementos fungibles asociados para la Osi Bilbao Basurto, y puesta a disposición de un modelo de gestión logística automat",
+   "comprador": "OSAKIDETZA - Servicio Vasco de Salud -Director Gerente",
+   "lugar": null,
+   "modalidad": "EV",
+   "fechaPublicacion": "2026-07-27",
+   "fechaCierre": "2026-11-11T12:00",
+   "montoEstimado": 3089676.61,
+   "moneda": "EUR",
+   "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/exposakisap2026001477/es_doc/index.html",
+   "renglonesTotal": 14,
+   "renglones": [
+    {
+     "numero": "Lote 674389",
+     "descripcion": "Equipos de cobertura quirúrgica desechable para procedimientos de cirugía general y especializada",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-11-11"
+    },
+    {
+     "numero": "Lote 674394",
+     "descripcion": "Cobertores de mesa quirúrgica y sábanas desechables de reposicionamiento quirúrgico",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-11-11"
+    },
+    {
+     "numero": "Lote 676136",
+     "descripcion": "Equipos de cobertura quirúrgica desechable para procedimientos de cirugía general y especializada",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-11-11"
+    },
+    {
+     "numero": "Lote 676141",
+     "descripcion": "Cobertores de mesa quirúrgica y sábanas desechables de reposicionamiento quirúrgico",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-11-11"
+    },
+    {
+     "numero": "Lote 676309",
+     "descripcion": "Equipos de cobertura quirúrgica desechable para procedimientos de cirugía general y especializada",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-11-11"
+    },
+    {
+     "numero": "Lote 676314",
+     "descripcion": "Cobertores de mesa quirúrgica y sábanas desechables de reposicionamiento quirúrgico",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-11-11"
+    },
+    {
+     "numero": "Lote 676847",
+     "descripcion": "Equipos de cobertura quirúrgica desechable para procedimientos de cirugía general y especializada",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-11-11"
+    },
+    {
+     "numero": "Lote 676852",
+     "descripcion": "Cobertores de mesa quirúrgica y sábanas desechables de reposicionamiento quirúrgico",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-11-11"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-25",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "fecha": "2026-12-29",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "fecha": "2026-12-31",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-31"
+  },
+  {
+   "id": "es-placsp-20529301",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:20529301",
+    "exp:es:PA SUM 26-021"
+   ],
+   "titulo": "Suministro de diverso material para cirugía laparoscópica, con puesta a disposición de equipos, para el Hospital Universitario de Fuenlabrada",
+   "comprador": "Hospital Universitario de Fuenlabrada",
+   "lugar": null,
+   "modalidad": "ADJ",
+   "fechaPublicacion": "2026-09-07",
+   "fechaCierre": "2026-10-06T14:00",
+   "montoEstimado": 261123.9,
+   "moneda": "EUR",
+   "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-diverso-material-cirugia-laparoscopica-puesta-disposicion-equipos-0",
+   "renglonesTotal": 13,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "trocar de entrada 12 mm",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-10-06"
+    },
+    {
+     "numero": "Lote 2",
+     "descripcion": "trocar de 5 mm",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-10-06"
+    },
+    {
+     "numero": "Lote 3",
+     "descripcion": "trocar de 5 mm + cánula para trocar",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-10-06"
+    },
+    {
+     "numero": "Lote 11",
+     "descripcion": "aspirador laparoscopia",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-10-06"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "Applied Medical España SL",
+    "SUMINISTROS MÉDICOS MEP S.L.",
+    "MEDICAL CAÑADA, S.L.L.",
+    "DISMEVAL S.L.",
+    "Medtronic ibérica, S.A.",
+    "Prim, SA",
+    "MBA INCORPORADO S.L."
+   ],
+   "etapa": "adjudicacion",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-23",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "fecha": "2026-12-31",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en PLACSP: Applied Medical España SL, SUMINISTROS MÉDICOS MEP S.L., MEDICAL CAÑADA, S.L.L., DISMEVAL S.L., Medtronic ibérica, S.A., Prim, SA"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-31"
+  },
+  {
+   "id": "es-placsp-17046049",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:17046049",
+    "exp:es:CONTR 2025 0000268692"
+   ],
+   "titulo": "4002/2024 (siglo 823/2024) acuerdo marco con varias empresas por el que se fijan las condiciones para el suministro de material específico para quirófano (su.pc.sani.01.11.06) y material específico para videocirugía (su.pc.sani.01.13.01, 01.13.04, 01.13.07) con destino a los centros sanitarios del servicio andaluz de salud",
+   "comprador": "Servicio Andaluz de Salud",
+   "lugar": null,
+   "modalidad": "EV",
+   "fechaPublicacion": "2025-05-02",
+   "fechaCierre": "2025-05-09T15:00",
+   "montoEstimado": 50350811.07,
+   "moneda": "EUR",
+   "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=797163",
+   "renglonesTotal": 105,
+   "renglones": [
+    {
+     "numero": "Lote 12",
+     "descripcion": "terminal electrodo para coagulacion-sellado vasos-tipo de terminal:angulado;longitud vástago:(22-25];",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2025-05-09"
+    },
+    {
+     "numero": "Lote 66",
+     "descripcion": "equipo p/ fragmentador-aspirador ultrasónico-diámetro:[1.9-1.9];longitud:larga;tipo de punta:laparoscópica;angulación:recta;",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2025-05-09"
+    },
+    {
+     "numero": "Lote 71",
+     "descripcion": "fragmentador-aspirador ultrasónico: punta de aspiración-diámetro:[1.9-1.9];longitud:larga;tipo de punta:laparoscópica;angulación:recta;",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2025-05-09"
+    },
+    {
+     "numero": "Lote 72",
+     "descripcion": "bisturi ultrasonico: cuchilla gancho-tipo de terminal:angulado;longitud total:[0-30];",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2025-05-09"
+    },
+    {
+     "numero": "Lote 73",
+     "descripcion": "bisturi ultrasonico: equipo de tubos-longitud:[300-600];diámetro:10 mm;equipo compatible:cusa excel 23khz;",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2025-05-09"
+    },
+    {
+     "numero": "Lote 74",
+     "descripcion": "bisturi ultrasonico: equipo de tubos-longitud:[300-600];diámetro:5 mm;equipo compatible:cusa excel 36khz;",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2025-05-09"
+    },
+    {
+     "numero": "Lote 77",
+     "descripcion": "terminal electrodo radiofrecuencia-forma de la punta:trócar;",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2025-05-09"
+    },
+    {
+     "numero": "Lote 78",
+     "descripcion": "eq. ablación tumoral p/ radiofrecuencia-forma de la punta:trócar;",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2025-05-09"
+    },
+    {
+     "numero": "Lote 79",
+     "descripcion": "eq. ablación tumoral p/ radiofrecuencia-forma de la punta:paraguas;",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2025-05-09"
+    },
+    {
+     "numero": "Lote 88",
+     "descripcion": "aguja con mango para crioablación-longitud del vástago:(15-20];diámetro del vástago:[17-17];",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2025-05-09"
+    },
+    {
+     "numero": "Lote 89",
+     "descripcion": "aguja con mango para crioablación-longitud del vástago:(15-20];diámetro del vástago:[14-14];",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2025-05-09"
+    },
+    {
+     "numero": "Lote 90",
+     "descripcion": "aguja con mango para crioablación-longitud del vástago:(14-15];diámetro del vástago:[13-13];",
+     "especialidad": "electrofisiologia",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2025-05-09"
+    },
+    {
+     "numero": "Lote 102",
+     "descripcion": "placa aislante electrobisturí doble / universal-superficie activa:[0-200);longitud del cable:[0-500];",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2025-05-09"
+    },
+    {
+     "numero": "Lote 103",
+     "descripcion": "placa aislante electrobisturí doble con cable / universal-superficie activa:[0-200);longitud del cable:[0-500];",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2025-05-09"
+    },
+    {
+     "numero": "Lote 104",
+     "descripcion": "placa aislante electrobisturí doble / adultos-superficie activa:[0-200);longitud del cable:[0-500];",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2025-05-09"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-31",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2026-12-31"
+  },
+  {
+   "id": "es-placsp-18376735",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:18376735",
+    "exp:es:SAS_CGIPC-2026-50004"
+   ],
+   "titulo": "Suministro de apósitos quirúrgicos y hemostáticos, gasas y esparadrapos.",
+   "comprador": "Centro de Gestion Integrada y Proyectos Corporativos",
+   "lugar": "Zaragoza",
+   "modalidad": "ADJ",
+   "fechaPublicacion": "2025-11-12",
+   "fechaCierre": "2026-06-08T14:00",
+   "montoEstimado": 9865384.94,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=kjeMFbizP2nzAq95uGTrDQ%3D%3D",
+   "renglonesTotal": 36,
+   "renglones": [
+    {
+     "numero": "Lote 19",
+     "descripcion": "19. Lanceta absorbente quirúrgica",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cpv": "33141000",
+     "valorTotalEstimado": 36511.37,
+     "cierre": "2026-06-08"
+    },
+    {
+     "numero": "Lote 24",
+     "descripcion": "24. Tiras adhesivas para suturas",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33141000",
+     "valorTotalEstimado": 47436.7,
+     "cierre": "2026-06-08"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "BIONET MEDICAL S.L.",
+    "IBERHOSPITEX, S.A.",
+    "INTERSURGICAL ESPAÑA, S.L.",
+    "JARMED S.A.",
+    "STRYKER IBERIA,SL",
+    "MEDICIMAD, S.L.",
+    "Medtronic Iberica",
+    "PRIM, S.A.",
+    "Optomic España, S.A.",
+    "BESTMEDIC, S.L.",
+    "AMEVISA, S.A.",
+    "ASSUT EUROPE IBERICA, SLU",
+    "Baxter, S.L.",
+    "SUMINISTROS HOSPITALARIOS, S.A.",
+    "BIOMED, S.A.",
+    "CARDIOLINK SL",
+    "B.BRAUN SURGICAL, SA",
+    "PROVAQUIL, S.L.",
+    "TEXTIL PLANAS OLIVERAS, SA",
+    "Farmaban, S.A.",
+    "CALVO IZQUIERDO S.L.",
+    "Laboratorios HARTMANN SA",
+    "Albino Dias Andrade S.L.",
+    "GASPUNT, S.A.",
+    "TEGOSA MÉDICA, S.L.",
+    "BASTOS MEDICAL,S.L",
+    "ORTOPEDIA Y CIRUGÍA, S.L.",
+    "LAPHYSAN, S.A.U.",
+    "Medicina Analitica Consumibles MAC, S.A.",
+    "IBERIAN CARE 2016, S.L.",
+    "KCI CLINIC SPAIN SL",
+    "KRAPE SA",
+    "BARNA IMPORT MEDICA S.A."
+   ],
+   "etapa": "adjudicacion",
+   "historial": [
+    {
+     "fecha": "2026-12-22",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-31",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en PLACSP: BIONET MEDICAL S.L., IBERHOSPITEX, S.A., INTERSURGICAL ESPAÑA, S.L., JARMED S.A., STRYKER IBERIA,SL, MEDICIMAD, S.L."
+    }
+   ],
+   "detectado": "2026-12-22",
+   "actualizado": "2026-12-31"
+  },
+  {
+   "id": "es-placsp-21232960",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21232960",
+    "exp:es:HV/2025/5/0017 5º Basado AM SCS 2025/17"
+   ],
+   "titulo": "Acuerdo Marco de Suministro de Mallas Quirúrgicas con Destino a los Órganos Periféricos de Atención Especializada del Servicio Cántabro de Salud Mediante Procedimiento Abierto.",
+   "comprador": "Servicio Cántabro de Salud",
+   "lugar": "Santander",
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-12-30",
+   "fechaCierre": null,
+   "montoEstimado": 326475.15,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=RhqCpMxj4UpVq4S9zvaQpQ%3D%3D",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Acuerdo Marco de Suministro de Mallas Quirúrgicas con Destino a los Órganos Periféricos de Atención Especializada del Servicio Cántabro de Salud Mediante Procedimiento Abierto.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33140000",
+     "valorTotalEstimado": 326475.15,
+     "cierre": null
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "SUCLISA (SUMINISTROS CLINICOS SANITARIOS, S.L.)",
+    "CARDIOLINK, S.L.",
+    "B.BRAUN SURGICAL, S.A.",
+    "SUMISAN, S.A.",
+    "PROHOSA (PROTESIS HOSPITALARIA, S.A.)",
+    "MEDICAL CAÑADA,S.L.L.",
+    "ASSUT EUROPE IBERICA,S.L.",
+    "CIRCINORMED,S.L.",
+    "BECTON DICKINSON,S.A.",
+    "ZETAMED, S.L..",
+    "MEDTRONIC IBERICA, S.A."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: SUCLISA (SUMINISTROS CLINICOS SANITARIOS, S.L.), CARDIOLINK, S.L., B.BRAUN SURGICAL, S.A., SUMISAN, S.A., PROHOSA (PROTESIS HOSPITALARIA, S.A.), MEDICAL CAÑADA,S.L.L.",
+   "historial": [
+    {
+     "fecha": "2026-12-31",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-31",
+   "actualizado": "2026-12-31"
+  },
+  {
+   "id": "es-placsp-18876888",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:18876888",
+    "exp:es:D213/2026/1"
+   ],
+   "titulo": "Suministro e instalación de un mamógrafo en el Centro de Salud I de Onda",
+   "comprador": "Junta de Gobierno del Ayuntamiento de Onda",
+   "lugar": "Onda",
+   "modalidad": "ADJ",
+   "fechaPublicacion": "2026-01-20",
+   "fechaCierre": "2026-03-12T14:00",
+   "montoEstimado": 245521.8,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=c%2FnrP%2BHTgdB70UvEyYJSGw%3D%3D",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Suministro e instalación de un mamógrafo en el Centro de Salud I de Onda",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33111650",
+     "valorTotalEstimado": 245521.8,
+     "cierre": "2026-03-12"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "FUJIFILM Healthcare España S.L."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: FUJIFILM Healthcare España S.L.",
+   "historial": [
+    {
+     "fecha": "2026-12-31",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-31",
+   "actualizado": "2026-12-31"
+  },
+  {
+   "id": "es-placsp-21232790",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21232790",
+    "exp:es:2026/SP01460020/00002474E"
+   ],
+   "titulo": "exp 2474/2026 ta2027 - lote 8 suministro mallas quirurgicas - derivado del am 77/2026 hcd",
+   "comprador": "Inspección General de Sanidad de la Defensa",
+   "lugar": "Madrid",
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-12-03",
+   "fechaCierre": null,
+   "montoEstimado": 13636.36,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=4pi6kj%2Bdt2yS81gZFETWmA%3D%3D",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "exp 2474/2026 ta2027 - lote 8 suministro mallas quirurgicas - derivado del am 77/2026 hcd",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33000000",
+     "valorTotalEstimado": 13636.36,
+     "cierre": null
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "B. BRAUN SURGICAL SDAD ANNMA"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: B. BRAUN SURGICAL SDAD ANNMA",
+   "historial": [
+    {
+     "fecha": "2026-12-31",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-31",
+   "actualizado": "2026-12-31"
+  },
+  {
+   "id": "es-placsp-21232777",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21232777",
+    "exp:es:2026/SP01460020/00002478E"
+   ],
+   "titulo": "exp 2478/2026 ta2027 - lote 7 suministro mallas quirurgicas - derivado del am 77/2026 hcd",
+   "comprador": "Inspección General de Sanidad de la Defensa",
+   "lugar": "Madrid",
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-12-03",
+   "fechaCierre": null,
+   "montoEstimado": 13636.36,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=U9gIddK18ZgadbH3CysQuQ%3D%3D",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "exp 2478/2026 ta2027 - lote 7 suministro mallas quirurgicas - derivado del am 77/2026 hcd",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": "33000000",
+     "valorTotalEstimado": 13636.36,
+     "cierre": null
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "MEDTRONIC IBERICA, S.A."
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: MEDTRONIC IBERICA, S.A.",
+   "historial": [
+    {
+     "fecha": "2026-12-31",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-31",
+   "actualizado": "2026-12-31"
+  },
+  {
+   "id": "es-placsp-21232753",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21232753",
+    "exp:es:SAS_Z2_2027_PA_10"
+   ],
+   "titulo": "Suministro de Diverso Material para la Unidad de Neurorradiología del Hospital Universitario Miguel Servet de Zaragoza",
+   "comprador": "Gerencia Sector Sanitario de Zaragoza 2",
+   "lugar": "Zaragoza",
+   "modalidad": "PUB",
+   "fechaPublicacion": "2026-12-30",
+   "fechaCierre": "2027-02-01T14:00",
+   "montoEstimado": 2602773.43,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=xzD5zDGripx6nTs9LZ9RhQ%3D%3D",
+   "renglonesTotal": 22,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Lote 1: Cateter angiográfico de polimero",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33124210",
+     "valorTotalEstimado": 128242.11,
+     "cierre": "2027-02-01"
+    },
+    {
+     "numero": "Lote 10",
+     "descripcion": "Lote 10 : Microcateter Mallado",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33124210",
+     "valorTotalEstimado": 58710,
+     "cierre": "2027-02-01"
+    },
+    {
+     "numero": "Lote 11",
+     "descripcion": "Lote 11 : Microcateter Con Balon",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33124210",
+     "valorTotalEstimado": 78794.88,
+     "cierre": "2027-02-01"
+    },
+    {
+     "numero": "Lote 13",
+     "descripcion": "Lote 13 : Microcateter Neurovascular de Flexibilid",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33124210",
+     "valorTotalEstimado": 51619.64,
+     "cierre": "2027-02-01"
+    },
+    {
+     "numero": "Lote 14",
+     "descripcion": "Lote 14 : Cateter-Balon Dilatacion",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33124210",
+     "valorTotalEstimado": 92564.55,
+     "cierre": "2027-02-01"
+    },
+    {
+     "numero": "Lote 19",
+     "descripcion": "Lote 19 : Cateter Guia de una Luz",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33124210",
+     "valorTotalEstimado": 2739.78,
+     "cierre": "2027-02-01"
+    },
+    {
+     "numero": "Lote 7",
+     "descripcion": "Lote 7: Microcateter Vascular.Infusion-Flujo",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33124210",
+     "valorTotalEstimado": 9993.13,
+     "cierre": "2027-02-01"
+    },
+    {
+     "numero": "Lote 8",
+     "descripcion": "Lote 8 : Microcateter Armado Compatible Con Dmso",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cpv": "33124210",
+     "valorTotalEstimado": 91000.89,
+     "cierre": "2027-02-01"
+    },
+    {
+     "numero": "Lote 9",
+     "descripcion": "Lote 9 : Microcateter Balon",
+     "especialidad": "balon",
+     "rubro": "cardiovascular",
+     "cpv": "33124210",
+     "valorTotalEstimado": 79336.73,
+     "cierre": "2027-02-01"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-31",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-31",
+   "actualizado": "2026-12-31"
+  },
+  {
+   "id": "es-placsp-12834295",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:12834295",
+    "exp:es:+6.6L3UNWX"
+   ],
+   "titulo": "suministro mediante acuerdo marco de endoprótesis coronaria con destino a los centros sanitarios de la provincia de málaga, pertenecientes al servicio andaluz de salud. expte. 0000360/2023. contr 2023 0000508823",
+   "comprador": "Servicio Andaluz de Salud",
+   "lugar": null,
+   "modalidad": "RES",
+   "fechaPublicacion": "2023-05-30",
+   "fechaCierre": "2023-06-26T14:00",
+   "montoEstimado": 12492772.73,
+   "moneda": "EUR",
+   "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=551242",
+   "renglonesTotal": 20,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "endoprotesis coronaria liberadora de drogas",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2023-06-26"
+    },
+    {
+     "numero": "Lote 10",
+     "descripcion": "endoprotesis coronaria liberadora de drogas",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2023-06-26"
+    },
+    {
+     "numero": "Lote 11",
+     "descripcion": "endoprotesis coronaria liberadora de drogas",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2023-06-26"
+    },
+    {
+     "numero": "Lote 12",
+     "descripcion": "endoprotesis coronaria liberadora de drogas",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2023-06-26"
+    },
+    {
+     "numero": "Lote 13",
+     "descripcion": "endoprotesis coronaria liberadora de drogas",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2023-06-26"
+    },
+    {
+     "numero": "Lote 14",
+     "descripcion": "endoprotesis coronaria liberadora de drogas",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2023-06-26"
+    },
+    {
+     "numero": "Lote 15",
+     "descripcion": "endoprotesis coronaria reabsorbible liberadora de drogas",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2023-06-26"
+    },
+    {
+     "numero": "Lote 16",
+     "descripcion": "endoprotesis coronaria recubierta de ptfe con balon premontado",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2023-06-26"
+    },
+    {
+     "numero": "Lote 17",
+     "descripcion": "endoprotesis coronaria recubierta de ptfe con balon premontado",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2023-06-26"
+    },
+    {
+     "numero": "Lote 18",
+     "descripcion": "endoprotesis coronaria liberadora de drogas",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2023-06-26"
+    },
+    {
+     "numero": "Lote 19",
+     "descripcion": "endoprotesis coronaria liberadora de drogas",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2023-06-26"
+    },
+    {
+     "numero": "Lote 2",
+     "descripcion": "endoprotesis coronaria liberadora de drogas",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2023-06-26"
+    },
+    {
+     "numero": "Lote 20",
+     "descripcion": "endoprotesis coronaria para bifurcación liberadora de drogas",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2023-06-26"
+    },
+    {
+     "numero": "Lote 3",
+     "descripcion": "endoprotesis coronaria liberadora de drogas",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2023-06-26"
+    },
+    {
+     "numero": "Lote 4",
+     "descripcion": "endoprotesis coronaria liberadora de drogas",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2023-06-26"
+    },
+    {
+     "numero": "Lote 5",
+     "descripcion": "endoprotesis coronaria liberadora de drogas",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2023-06-26"
+    },
+    {
+     "numero": "Lote 6",
+     "descripcion": "endoprotesis coronaria liberadora de drogas",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2023-06-26"
+    },
+    {
+     "numero": "Lote 7",
+     "descripcion": "endoprotesis coronaria liberadora de drogas",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2023-06-26"
+    },
+    {
+     "numero": "Lote 8",
+     "descripcion": "endoprotesis coronaria conificada liberadora de drogas",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2023-06-26"
+    },
+    {
+     "numero": "Lote 9",
+     "descripcion": "endoprotesis coronaria liberadora de drogas",
+     "especialidad": "stent",
+     "rubro": "cardiovascular",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2023-06-26"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "MEDTRONIC IBERICA SA",
+    "TERUMO EUROPE ESPAÑA SL",
+    "IZASA HOSPITAL SLU",
+    "IBERHOSPITEX SA",
+    "CARDIVA 2 SL",
+    "SAHAJANAND MEDIAL TECHNOLOGIES IBERIA",
+    "BIOTRONIK SPAIN SA",
+    "WORLD MEDICA SL",
+    "LOGISTICA Y SUMINISTROS SANITARIOS SL",
+    "BOSTON SCIENTIFIC IBERICA SA",
+    "ABBOTT MEDICAL ESPAÑA SA",
+    "BIOSENSORS IBERIA SL",
+    "B BRAUN SURGICAL SA"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: MEDTRONIC IBERICA SA, TERUMO EUROPE ESPAÑA SL, IZASA HOSPITAL SLU, IBERHOSPITEX SA, CARDIVA 2 SL, SAHAJANAND MEDIAL TECHNOLOGIES IBERIA",
+   "historial": [
+    {
+     "fecha": "2026-12-31",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-31",
+   "actualizado": "2026-12-31"
+  },
+  {
+   "id": "es-placsp-18051773",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:18051773",
+    "exp:es:CONTR 2025 0000286036"
+   ],
+   "titulo": "0001092/2024 Suministro de tracto sucesivo y por precio unitario de reactivos, material fungible y cesión de equipamiento principal y auxiliar, así como su mantenimiento, para la realización de determinaciones analíticas, para los centros adscritos a la Central Provincial de Compras de Huelva",
+   "comprador": "Servicio Andaluz de Salud",
+   "lugar": null,
+   "modalidad": "EV",
+   "fechaPublicacion": "2025-11-19",
+   "fechaCierre": "2025-11-28T15:00",
+   "montoEstimado": 19194783.08,
+   "moneda": "EUR",
+   "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=840548",
+   "renglonesTotal": 493,
+   "renglones": [
+    {
+     "numero": "Lote 112",
+     "descripcion": "Hemoglobina glicosilada (A1c) (Tira Reactiva)-GC",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2025-11-28"
+    },
+    {
+     "numero": "Lote 186",
+     "descripcion": "Ac anti insulina-GC",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2025-11-28"
+    },
+    {
+     "numero": "Lote 187",
+     "descripcion": "Hemoglobina glicosilada (A1c)-GC",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2025-11-28"
+    },
+    {
+     "numero": "Lote 63",
+     "descripcion": "Insulina-GC",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2025-11-28"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-31",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2026-12-31",
+   "actualizado": "2026-12-31"
   },
   {
    "id": "es-ted-d0853f42-dbc7-4b0a-8faf-eb5d39f4a1bf",
@@ -199,166 +1495,6 @@
      "fecha": "2026-12-30",
      "etapa": "adjudicacion",
      "detalle": "Detectado"
-    }
-   ],
-   "detectado": "2026-12-30",
-   "actualizado": "2026-12-30"
-  },
-  {
-   "id": "es-ted-bf74d582-667c-4c72-a54c-f9a1a22657b3",
-   "pais": "es",
-   "fuentes": [
-    "TED"
-   ],
-   "claves": [
-    "ted:910291-2026",
-    "tedproc:bf74d582-667c-4c72-a54c-f9a1a22657b3",
-    "exp:es:2027-0-004 (A/SUM-051917/2026)"
-   ],
-   "titulo": "Adquisición de materiales de otorrinolaringología, cateterización de vías y otros productos sanitarios para el Hospital Universitario Infanta Leonor (27 lotes)",
-   "comprador": "Hospital Universitario Infanta Leonor",
-   "lugar": "Madrid",
-   "modalidad": "cn-standard",
-   "fechaPublicacion": "2026-12-30",
-   "fechaCierre": "2027-01-29",
-   "montoEstimado": 1951189.44,
-   "moneda": "EUR",
-   "url": "https://ted.europa.eu/es/notice/-/detail/910291-2026",
-   "renglonesTotal": 27,
-   "renglones": [
-    {
-     "numero": "Lote 14",
-     "descripcion": "Agujas para bolígrafo insulina sin sistema seguridad",
-     "especialidad": "diabetes",
-     "rubro": "diabetes",
-     "cpv": "33140000",
-     "valorTotalEstimado": 5429.76,
-     "cierre": "2027-01-29"
-    },
-    {
-     "numero": "Lote 26",
-     "descripcion": "Trocar laparoscopia óptico 12x150mm s/cuchilla cánula estriada",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cpv": "33140000",
-     "valorTotalEstimado": 627.84,
-     "cierre": "2027-01-29"
-    },
-    {
-     "numero": "Lote 27",
-     "descripcion": "Catéter electrodo bipolar 6FR p/estimulación temporal",
-     "especialidad": "marcapasos",
-     "rubro": "cardiovascular",
-     "cpv": "33140000",
-     "valorTotalEstimado": 4343,
-     "cierre": "2027-01-29"
-    }
-   ],
-   "anexos": [
-    {
-     "titulo": "Aviso TED 910291-2026 (PDF)",
-     "tipo": "aviso",
-     "url": "https://ted.europa.eu/es/notice/910291-2026/pdf"
-    }
-   ],
-   "ganadores": [],
-   "etapa": "nueva",
-   "historial": [
-    {
-     "fecha": "2026-12-30",
-     "etapa": "nueva",
-     "detalle": "Detectado"
-    }
-   ],
-   "detectado": "2026-12-30",
-   "actualizado": "2026-12-30"
-  },
-  {
-   "id": "es-ted-f8dd7436-bddb-4029-b4cc-20aaf65758f1",
-   "pais": "es",
-   "fuentes": [
-    "TED",
-    "PLACSP"
-   ],
-   "claves": [
-    "ted:909047-2026",
-    "tedproc:f8dd7436-bddb-4029-b4cc-20aaf65758f1",
-    "exp:es:2026/01726",
-    "placsp:20438372"
-   ],
-   "titulo": "Renovación del equipamiento, junto con mantenimiento, de las Salas de Endoscopia del Hospital Universitario Araba y del Hospital Bidasoa",
-   "comprador": "OSAKIDETZA - Servicio Vasco de Salud - Organización Central",
-   "lugar": "Vitoria-Gasteiz",
-   "modalidad": "can-standard",
-   "fechaPublicacion": "2026-12-30",
-   "fechaCierre": "2026-10-01T12:00",
-   "montoEstimado": 7993800,
-   "moneda": "EUR",
-   "url": "https://ted.europa.eu/es/notice/-/detail/909047-2026",
-   "renglonesTotal": 7,
-   "renglones": [
-    {
-     "numero": "Lote 2",
-     "descripcion": "2 - Ecógrafo abdominal",
-     "especialidad": "imagenes",
-     "rubro": "imagenes",
-     "cpv": "33168000",
-     "valorTotalEstimado": null,
-     "cierre": null
-    },
-    {
-     "numero": "Lote 3",
-     "descripcion": "3 - Sistemas de electrocirugía y coagulación por plasma de argón",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cpv": "33168000",
-     "valorTotalEstimado": null,
-     "cierre": null
-    },
-    {
-     "numero": "Lote 676576",
-     "descripcion": "Ecógrafo abdominal",
-     "especialidad": "imagenes",
-     "rubro": "imagenes",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2026-10-01"
-    },
-    {
-     "numero": "Lote 676577",
-     "descripcion": "Sistemas de electrocirugía y coagulación por plasma de argón",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2026-10-01"
-    }
-   ],
-   "anexos": [
-    {
-     "titulo": "Aviso TED 909047-2026 (PDF)",
-     "tipo": "aviso",
-     "url": "https://ted.europa.eu/es/notice/909047-2026/pdf"
-    }
-   ],
-   "ganadores": [
-    "FUJIFILM HEALTHCARE ESPAÑA S L",
-    "CANON MEDICAL SYSTEMS, S.A.",
-    "MEDTRONIC IBÉRICA, S.A.",
-    "PENTAX MEDICAL IBERIA, S.A."
-   ],
-   "etapa": "adjudicacion",
-   "detalleCambio": "Adjudicación publicada en TED 909047-2026: FUJIFILM HEALTHCARE ESPAÑA S L, CANON MEDICAL SYSTEMS, S.A., MEDTRONIC IBÉRICA, S.A., PENTAX MEDICAL IBERIA, S.A.",
-   "historial": [
-    {
-     "fecha": "2026-12-30",
-     "etapa": "adjudicacion",
-     "detalle": "Detectado"
-    },
-    {
-     "fecha": "2026-12-30",
-     "etapa": "adjudicacion",
-     "detalle": "Adjudicación publicada en PLACSP: FUJIFILM HEALTHCARE ESPAÑA S L, CANON MEDICAL SYSTEMS, S.A., MEDTRONIC IBÉRICA, S.A., PENTAX MEDICAL IBERIA, S.A."
     }
    ],
    "detectado": "2026-12-30",
@@ -800,7 +1936,7 @@
    "titulo": "Suministro, instalación y puesta en marcha de equipamiento quirúrgico mesa quirúrgica móvil con control y tablero de carbono para el servicio de cirugía vascular para el hospital clínico universitario Lozano Blesa",
    "comprador": "Gerencia Sector Sanitario de Zaragoza 3",
    "lugar": "Zaragoza",
-   "modalidad": "ADJ",
+   "modalidad": "RES",
    "fechaPublicacion": "2026-12-29",
    "fechaCierre": "2026-12-21T12:00",
    "montoEstimado": 119836,
@@ -1821,105 +2957,6 @@
      "fecha": "2026-12-29",
      "etapa": "adjudicacion",
      "detalle": "Adjudicación publicada en TED 905710-2026: GENERAL ELECTRIC HEALTHCARE S.A.U."
-    }
-   ],
-   "detectado": "2026-12-23",
-   "actualizado": "2026-12-29"
-  },
-  {
-   "id": "es-placsp-20147329",
-   "pais": "es",
-   "fuentes": [
-    "PLACSP"
-   ],
-   "claves": [
-    "placsp:20147329",
-    "exp:es:2026/01477"
-   ],
-   "titulo": "Suministro de equipos de cobertura quirúrgica desechable, material auxiliar y elementos fungibles asociados para la Osi Bilbao Basurto, y puesta a disposición de un modelo de gestión logística automat",
-   "comprador": "OSAKIDETZA - Servicio Vasco de Salud -Director Gerente",
-   "lugar": null,
-   "modalidad": "EV",
-   "fechaPublicacion": "2026-07-27",
-   "fechaCierre": "2026-11-11T12:00",
-   "montoEstimado": 3089676.61,
-   "moneda": "EUR",
-   "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/exposakisap2026001477/es_doc/index.html",
-   "renglonesTotal": 14,
-   "renglones": [
-    {
-     "numero": "Lote 674389",
-     "descripcion": "Equipos de cobertura quirúrgica desechable para procedimientos de cirugía general y especializada",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2026-11-11"
-    },
-    {
-     "numero": "Lote 674394",
-     "descripcion": "Cobertores de mesa quirúrgica y sábanas desechables de reposicionamiento quirúrgico",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2026-11-11"
-    },
-    {
-     "numero": "Lote 676136",
-     "descripcion": "Equipos de cobertura quirúrgica desechable para procedimientos de cirugía general y especializada",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2026-11-11"
-    },
-    {
-     "numero": "Lote 676141",
-     "descripcion": "Cobertores de mesa quirúrgica y sábanas desechables de reposicionamiento quirúrgico",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2026-11-11"
-    },
-    {
-     "numero": "Lote 676309",
-     "descripcion": "Equipos de cobertura quirúrgica desechable para procedimientos de cirugía general y especializada",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2026-11-11"
-    },
-    {
-     "numero": "Lote 676314",
-     "descripcion": "Cobertores de mesa quirúrgica y sábanas desechables de reposicionamiento quirúrgico",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2026-11-11"
-    }
-   ],
-   "anexos": [],
-   "ganadores": [],
-   "etapa": "nueva",
-   "historial": [
-    {
-     "fecha": "2026-12-23",
-     "etapa": "nueva",
-     "detalle": "Detectado"
-    },
-    {
-     "fecha": "2026-12-25",
-     "etapa": "nueva",
-     "detalle": "Datos actualizados"
-    },
-    {
-     "fecha": "2026-12-29",
-     "etapa": "nueva",
-     "detalle": "Datos actualizados"
     }
    ],
    "detectado": "2026-12-23",
@@ -14966,82 +16003,6 @@
    "actualizado": "2026-12-23"
   },
   {
-   "id": "es-placsp-20529301",
-   "pais": "es",
-   "fuentes": [
-    "PLACSP"
-   ],
-   "claves": [
-    "placsp:20529301",
-    "exp:es:PA SUM 26-021"
-   ],
-   "titulo": "Suministro de diverso material para cirugía laparoscópica, con puesta a disposición de equipos, para el Hospital Universitario de Fuenlabrada",
-   "comprador": "Hospital Universitario de Fuenlabrada",
-   "lugar": null,
-   "modalidad": "EV",
-   "fechaPublicacion": "2026-09-07",
-   "fechaCierre": "2026-10-06T14:00",
-   "montoEstimado": 261123.9,
-   "moneda": "EUR",
-   "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-diverso-material-cirugia-laparoscopica-puesta-disposicion-equipos-0",
-   "renglonesTotal": 13,
-   "renglones": [
-    {
-     "numero": "Lote 1",
-     "descripcion": "trocar de entrada 12 mm",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2026-10-06"
-    },
-    {
-     "numero": "Lote 2",
-     "descripcion": "trocar de 5 mm",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2026-10-06"
-    },
-    {
-     "numero": "Lote 3",
-     "descripcion": "trocar de 5 mm + cánula para trocar",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2026-10-06"
-    },
-    {
-     "numero": "Lote 11",
-     "descripcion": "aspirador laparoscopia",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2026-10-06"
-    }
-   ],
-   "anexos": [],
-   "ganadores": [],
-   "etapa": "nueva",
-   "historial": [
-    {
-     "fecha": "2026-12-23",
-     "etapa": "nueva",
-     "detalle": "Detectado"
-    },
-    {
-     "fecha": "2026-12-23",
-     "etapa": "nueva",
-     "detalle": "Datos actualizados"
-    }
-   ],
-   "detectado": "2026-12-23",
-   "actualizado": "2026-12-23"
-  },
-  {
    "id": "es-placsp-21021476",
    "pais": "es",
    "fuentes": [
@@ -25737,7 +26698,7 @@
    "titulo": "Suministro de consola de contrapulsación intraaórtica para el Servicio de Cardiología del H.U.B.",
    "comprador": "Gerencia del Área de Salud de Badajoz",
    "lugar": "Badajoz",
-   "modalidad": "ADJ",
+   "modalidad": "RES",
    "fechaPublicacion": "2026-12-16",
    "fechaCierre": "2026-12-04T23:59",
    "montoEstimado": 42000,
@@ -28449,7 +29410,7 @@
    "fechaCierre": "2027-01-08T14:00",
    "montoEstimado": 96000,
    "moneda": "EUR",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/5711b839-b8b9-4c6f-b51a-d5ecfd912fd8/300982868",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/5711b839-b8b9-4c6f-b51a-d5ecfd912fd8/300985281",
    "renglonesTotal": 1,
    "renglones": [
     {
@@ -31627,176 +32588,6 @@
    "actualizado": "2026-12-23"
   },
   {
-   "id": "es-placsp-17046049",
-   "pais": "es",
-   "fuentes": [
-    "PLACSP"
-   ],
-   "claves": [
-    "placsp:17046049",
-    "exp:es:CONTR 2025 0000268692"
-   ],
-   "titulo": "4002/2024 (siglo 823/2024) acuerdo marco con varias empresas por el que se fijan las condiciones para el suministro de material específico para quirófano (su.pc.sani.01.11.06) y material específico para videocirugía (su.pc.sani.01.13.01, 01.13.04, 01.13.07) con destino a los centros sanitarios del servicio andaluz de salud",
-   "comprador": "Servicio Andaluz de Salud",
-   "lugar": null,
-   "modalidad": "EV",
-   "fechaPublicacion": "2025-05-02",
-   "fechaCierre": "2025-05-09T15:00",
-   "montoEstimado": 50350811.07,
-   "moneda": "EUR",
-   "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=797163",
-   "renglonesTotal": 105,
-   "renglones": [
-    {
-     "numero": "Lote 102",
-     "descripcion": "placa aislante electrobisturí doble / universal-superficie activa:[0-200);longitud del cable:[0-500];",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2025-05-09"
-    },
-    {
-     "numero": "Lote 103",
-     "descripcion": "placa aislante electrobisturí doble con cable / universal-superficie activa:[0-200);longitud del cable:[0-500];",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2025-05-09"
-    },
-    {
-     "numero": "Lote 104",
-     "descripcion": "placa aislante electrobisturí doble / adultos-superficie activa:[0-200);longitud del cable:[0-500];",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2025-05-09"
-    },
-    {
-     "numero": "Lote 12",
-     "descripcion": "terminal electrodo para coagulacion-sellado vasos-tipo de terminal:angulado;longitud vástago:(22-25];",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2025-05-09"
-    },
-    {
-     "numero": "Lote 66",
-     "descripcion": "equipo p/ fragmentador-aspirador ultrasónico-diámetro:[1.9-1.9];longitud:larga;tipo de punta:laparoscópica;angulación:recta;",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2025-05-09"
-    },
-    {
-     "numero": "Lote 71",
-     "descripcion": "fragmentador-aspirador ultrasónico: punta de aspiración-diámetro:[1.9-1.9];longitud:larga;tipo de punta:laparoscópica;angulación:recta;",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2025-05-09"
-    },
-    {
-     "numero": "Lote 72",
-     "descripcion": "bisturi ultrasonico: cuchilla gancho-tipo de terminal:angulado;longitud total:[0-30];",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2025-05-09"
-    },
-    {
-     "numero": "Lote 73",
-     "descripcion": "bisturi ultrasonico: equipo de tubos-longitud:[300-600];diámetro:10 mm;equipo compatible:cusa excel 23khz;",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2025-05-09"
-    },
-    {
-     "numero": "Lote 74",
-     "descripcion": "bisturi ultrasonico: equipo de tubos-longitud:[300-600];diámetro:5 mm;equipo compatible:cusa excel 36khz;",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2025-05-09"
-    },
-    {
-     "numero": "Lote 77",
-     "descripcion": "terminal electrodo radiofrecuencia-forma de la punta:trócar;",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2025-05-09"
-    },
-    {
-     "numero": "Lote 78",
-     "descripcion": "eq. ablación tumoral p/ radiofrecuencia-forma de la punta:trócar;",
-     "especialidad": "electrofisiologia",
-     "rubro": "cardiovascular",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2025-05-09"
-    },
-    {
-     "numero": "Lote 79",
-     "descripcion": "eq. ablación tumoral p/ radiofrecuencia-forma de la punta:paraguas;",
-     "especialidad": "electrofisiologia",
-     "rubro": "cardiovascular",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2025-05-09"
-    },
-    {
-     "numero": "Lote 88",
-     "descripcion": "aguja con mango para crioablación-longitud del vástago:(15-20];diámetro del vástago:[17-17];",
-     "especialidad": "electrofisiologia",
-     "rubro": "cardiovascular",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2025-05-09"
-    },
-    {
-     "numero": "Lote 89",
-     "descripcion": "aguja con mango para crioablación-longitud del vástago:(15-20];diámetro del vástago:[14-14];",
-     "especialidad": "electrofisiologia",
-     "rubro": "cardiovascular",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2025-05-09"
-    },
-    {
-     "numero": "Lote 90",
-     "descripcion": "aguja con mango para crioablación-longitud del vástago:(14-15];diámetro del vástago:[13-13];",
-     "especialidad": "electrofisiologia",
-     "rubro": "cardiovascular",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2025-05-09"
-    }
-   ],
-   "anexos": [],
-   "ganadores": [],
-   "etapa": "nueva",
-   "historial": [
-    {
-     "fecha": "2026-12-23",
-     "etapa": "nueva",
-     "detalle": "Detectado"
-    }
-   ],
-   "detectado": "2026-12-23",
-   "actualizado": "2026-12-23"
-  },
-  {
    "id": "es-placsp-18977107",
    "pais": "es",
    "fuentes": [
@@ -33065,59 +33856,6 @@
     {
      "fecha": "2026-12-22",
      "etapa": "adjudicacion",
-     "detalle": "Detectado"
-    }
-   ],
-   "detectado": "2026-12-22",
-   "actualizado": "2026-12-22"
-  },
-  {
-   "id": "es-placsp-18376735",
-   "pais": "es",
-   "fuentes": [
-    "PLACSP"
-   ],
-   "claves": [
-    "placsp:18376735",
-    "exp:es:SAS_CGIPC-2026-50004"
-   ],
-   "titulo": "Suministro de apósitos quirúrgicos y hemostáticos, gasas y esparadrapos.",
-   "comprador": "Centro de Gestion Integrada y Proyectos Corporativos",
-   "lugar": "Zaragoza",
-   "modalidad": "EV",
-   "fechaPublicacion": "2025-11-12",
-   "fechaCierre": "2026-06-08T14:00",
-   "montoEstimado": 9865384.94,
-   "moneda": "EUR",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=kjeMFbizP2nzAq95uGTrDQ%3D%3D",
-   "renglonesTotal": 36,
-   "renglones": [
-    {
-     "numero": "Lote 19",
-     "descripcion": "19. Lanceta absorbente quirúrgica",
-     "especialidad": "diabetes",
-     "rubro": "diabetes",
-     "cpv": "33141000",
-     "valorTotalEstimado": 36511.37,
-     "cierre": "2026-06-08"
-    },
-    {
-     "numero": "Lote 24",
-     "descripcion": "24. Tiras adhesivas para suturas",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cpv": "33141000",
-     "valorTotalEstimado": 47436.7,
-     "cierre": "2026-06-08"
-    }
-   ],
-   "anexos": [],
-   "ganadores": [],
-   "etapa": "nueva",
-   "historial": [
-    {
-     "fecha": "2026-12-22",
-     "etapa": "nueva",
      "detalle": "Detectado"
     }
    ],
