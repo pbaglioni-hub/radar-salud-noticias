@@ -447,6 +447,52 @@
    }
   },
   {
+   "id": "es-aemps-grua-mobiclinic-fortuna-basic-dic2026",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "dispositivos",
+   "fecha": "2026-12-28",
+   "ambito": "Nacional",
+   "organismo": "AEMPS",
+   "titulo": "La AEMPS informa de la retirada de un lote de la grúa Mobiclinic Fortuna Basic por riesgo de vuelco",
+   "resumen": "La AEMPS informó el 28 de diciembre de la retirada del lote HPM202501 de la grúa eléctrica Mobiclinic Fortuna Basic, referencia QA-00561/04 (HY101-01B). Un defecto puede afectar la estabilidad del equipo y hacer que se desplace o vuelque al elevar o trasladar a un paciente. En España la distribuye Grupo R. Queraltó.",
+   "accion": "Hospitales, residencias y ortopedias: comprobar el lote en la etiqueta y dejar de usar las unidades afectadas.",
+   "fuente": {
+    "nombre": "Infosalus – La AEMPS informa de la retirada de un lote de la grúa Mobiclinic Fortuna Basic",
+    "url": "https://www.infosalus.com/farmacia/noticia-aemps-informa-retirada-mercado-lote-grua-mobiclinic-fortuna-basic-riesgo-vuelco-20261228150720.html"
+   },
+   "trad": {
+    "en": {
+     "titulo": "AEMPS reports the recall of a batch of the Mobiclinic Fortuna Basic patient hoist over tipping risk",
+     "resumen": "On 28 December AEMPS reported the recall of batch HPM202501 of the Mobiclinic Fortuna Basic electric patient hoist, reference QA-00561/04 (HY101-01B). A defect may affect its stability and cause it to move or tip over while lifting or moving a patient. Grupo R. Queraltó distributes it in Spain.",
+     "accion": "Hospitals, care homes and orthopaedic suppliers: check the batch on the label and stop using affected units."
+    }
+   }
+  },
+  {
+   "id": "es-aemps-viltalfer-dic2026",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "medicamentos",
+   "fecha": "2026-12-28",
+   "ambito": "Nacional",
+   "organismo": "AEMPS",
+   "titulo": "La AEMPS retira Viltalfer, un producto \"natural\" con tadalafilo y sildenafilo sin declarar",
+   "resumen": "La AEMPS ordenó el cese de la comercialización y la retirada de Viltalfer, que se vendía como natural. El Laboratorio Oficial de Control de Medicamentos confirmó que contiene tadalafilo y sildenafilo, que no figuran en la etiqueta. El caso llegó por un aviso de la Policía Judicial y la agencia lo considera un medicamento ilegal.",
+   "accion": "Farmacias, parafarmacias y distribuidores: retirar el producto de la venta y avisar a los clientes que lo compraron.",
+   "fuente": {
+    "nombre": "Redacción Médica – La Aemps retira un producto \"natural\" que ocultaba fármacos",
+    "url": "https://www.redaccionmedica.com/actualidad/20261228/la-aemps-retira-un-producto-natural-que-ocultaba-farmacos-para-la-disfuncion-erectil-alerta-del-riesgo-de-infarto/369298_0.html"
+   },
+   "trad": {
+    "en": {
+     "titulo": "AEMPS withdraws Viltalfer, a \"natural\" product with undeclared tadalafil and sildenafil",
+     "resumen": "AEMPS ordered Viltalfer, which was sold as natural, to stop being marketed and be withdrawn. The Official Medicines Control Laboratory confirmed that it contains tadalafil and sildenafil, which are not on the label. The case came from a Judicial Police notice, and the agency considers it an illegal medicine.",
+     "accion": "Pharmacies, parapharmacies and distributors: remove the product from sale and notify customers who bought it."
+    }
+   }
+  },
+  {
    "id": "es-ted-201f56c0-2797-49ff-ba92-83dfd5a48132-imagenes",
    "nivel": "amarillo",
    "tipo": "licitacion",

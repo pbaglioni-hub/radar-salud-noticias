@@ -1291,6 +1291,75 @@
    }
   },
   {
+   "id": "it-nas-balance-2026-webs-farmacos-dic2026",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "medicamentos",
+   "fecha": "2026-12-29",
+   "ambito": "Nacional",
+   "organismo": "Carabinieri NAS",
+   "titulo": "Italia bloqueó 84 sitios web de fármacos, cosméticos e integradores ilegales en 2026",
+   "resumen": "El Ministero della Salute oscureció 84 portales web durante 2026, a propuesta de los Carabinieri del NAS, por ofrecer fármacos, cosméticos e integradores fuera de la ley. El balance anual del NAS, presentado el 22 de diciembre, informa más de 453.000 envases de fármacos y artículos sanitarios incautados en el año.",
+   "accion": "Distribuidores con venta en línea: verificar que cada producto y cada sitio cuenten con autorización en Italia, y documentar el origen de la mercadería.",
+   "fuente": {
+    "nombre": "LaPresse – Farmaci, cosmetici e integratori fuori legge: il pericolo corre sul web",
+    "url": "https://lapresse.it/salute/farmaci/2026/12/29/farmaci-cosmetici-e-integratori-fuori-legge-il-pericolo-corre-sul-web"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Italy blocked 84 websites selling illegal medicines, cosmetics and supplements in 2026",
+     "resumen": "The Italian Ministry of Health took down 84 websites during 2026, at the request of the Carabinieri NAS, for offering illegal medicines, cosmetics and supplements. The annual NAS report, presented on 22 December, cites more than 453,000 packs of medicines and healthcare items seized during the year.",
+     "accion": "Distributors selling online: check that each product and website is authorised in Italy, and document the origin of the goods."
+    }
+   }
+  },
+  {
+   "id": "it-corte-constitucional-contribucion-075-dispositivos-dic2026",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "dispositivos",
+   "fecha": "2026-12-29",
+   "ambito": "Nacional",
+   "organismo": "Corte Costituzionale",
+   "titulo": "La Corte Constitucional italiana falla sobre la contribución del 0,75 % a los dispositivos médicos: sigue hasta fines de 2027",
+   "resumen": "La sentencia 232/2026, depositada el 29 de diciembre, cuestiona la contribución del 0,75 % que pagan las empresas de dispositivos médicos, pero la mantiene hasta fines de 2027 y deja al Parlamento la tarea de rehacer las reglas. El fallo no elimina el payback. El 16 de diciembre el Ministero della Salute había presentado un plan de gobierno del sector hasta 2029.",
+   "accion": "Proveedores de dispositivos en Italia: seguir previendo la contribución del 0,75 % y el payback en los precios de 2027.",
+   "fuente": {
+    "nombre": "Mondosanità – Dispositivi medici, la Consulta boccia il prelievo",
+    "url": "https://www.mondosanita.it/news/sanita/121686/dispositivi-medici-la-consulta-boccia-il-prelievo-resta-fino-a-fine-2027.html"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Italy's Constitutional Court rules on the 0.75% medical device levy: it stays until the end of 2027",
+     "resumen": "Ruling 232/2026, filed on 29 December, challenges the 0.75% levy paid by medical device companies but keeps it in place until the end of 2027 and leaves it to Parliament to rewrite the rules. The ruling does not remove the payback. On 16 December the Ministry of Health had presented a governance plan for the sector up to 2029.",
+     "accion": "Device suppliers in Italy: keep allowing for the 0.75% levy and the payback in 2027 pricing."
+    }
+   }
+  },
+  {
+   "id": "it-aifa-nota97-anticoagulantes-l01-dic2026",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "cardiovascular",
+   "fecha": "2026-12-28",
+   "ambito": "Nacional",
+   "organismo": "AIFA",
+   "titulo": "AIFA deroga la Nota 97: desde el 12 de enero los médicos de familia podrán recetar anticoagulantes con receta repetible",
+   "resumen": "La Determina 1868/2026, publicada en la Gazzetta Ufficiale 300 del 28 de diciembre, deroga la Nota 97 y crea la línea de prescripción L01 para warfarina, acenocumarol, apixabán, rivaroxabán, edoxabán y dabigatrán. Rige desde el 12 de enero de 2027. El rivaroxabán 2,5 mg con ácido acetilsalicílico, para enfermedad coronaria o arterial periférica sintomática, sigue limitado a centros hospitalarios y especialistas.",
+   "accion": "Laboratorios y distribuidores de anticoagulantes: prever un cambio en la demanda de farmacia. Los lotes producidos hasta el 28 de diciembre pueden venderse hasta su vencimiento.",
+   "fuente": {
+    "nombre": "Sbircia la Notizia – L’AIFA abroga la Nota 97 e lancia la Linea L01",
+    "url": "https://www.sbircialanotizia.it/articoli/2026/12/29/aifa-abroga-nota-97-anticoagulanti-l01-h4v8n/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "AIFA repeals Nota 97: from 12 January family doctors can prescribe anticoagulants on repeat prescription",
+     "resumen": "Determina 1868/2026, published in Gazzetta Ufficiale 300 of 28 December, repeals Nota 97 and creates prescribing line L01 for warfarin, acenocoumarol, apixaban, rivaroxaban, edoxaban and dabigatran. It applies from 12 January 2027. Rivaroxaban 2.5 mg with acetylsalicylic acid, for symptomatic coronary or peripheral artery disease, remains restricted to hospitals and specialists.",
+     "accion": "Anticoagulant manufacturers and distributors: expect a shift in pharmacy demand. Batches made up to 28 December can be sold until expiry."
+    }
+   }
+  },
+  {
    "id": "it-ted-68c4e19a-db5f-41ef-95f0-625301d19470-cirugia",
    "nivel": "amarillo",
    "tipo": "licitacion",
@@ -5476,6 +5545,29 @@
    }
   },
   {
+   "id": "it-nas-latina-recetas-falsas-dic2026",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "medicamentos",
+   "fecha": "2026-12-17",
+   "ambito": "Lacio",
+   "organismo": "Carabinieri NAS",
+   "titulo": "NAS de Latina: dos detenidos por fraude con recetas robadas y 546 envases de fármacos",
+   "resumen": "Los Carabinieri del NAS de Latina ejecutaron el 4 de diciembre una orden de prisión preventiva contra un hombre y una mujer, dictada por el Tribunal de Cassino. Están gravemente sospechados de organizar estafas al Servicio Sanitario Nacional mediante el robo, la falsificación y la receptación de recetas. La investigación reúne unas 300 recetas y 546 envases de fármacos.",
+   "accion": "Farmacias y distribuidores: reforzar el control de recetas y pedidos inusuales de fármacos con principios activos estupefacientes.",
+   "fuente": {
+    "nombre": "Penna e Spada – La truffa delle ricette false",
+    "url": "https://www.pennaespada.it/custodia-cautelare-in-carcere-nei-confronti-di-un-uomo-e-una-donna"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Latina NAS: two people jailed over fraud with stolen prescriptions and 546 medicine packs",
+     "resumen": "On 4 December the Carabinieri NAS of Latina carried out a pre-trial detention order against a man and a woman, issued by the Court of Cassino. They are strongly suspected of organising fraud against the National Health Service through the theft, forgery and receiving of prescriptions. The investigation covers about 300 prescriptions and 546 packs of medicines.",
+     "accion": "Pharmacies and distributors: tighten checks on prescriptions and unusual orders of medicines containing narcotic substances."
+    }
+   }
+  },
+  {
    "id": "it-ministero-piano-governance-dispositivi-medici-dic2026",
    "nivel": "amarillo",
    "tipo": "otro",
@@ -7714,6 +7806,29 @@
    }
   },
   {
+   "id": "it-aifa-paracetamolo-sella-086215-nov2026",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "medicamentos",
+   "fecha": "2026-11-19",
+   "ambito": "Nacional",
+   "organismo": "AIFA",
+   "titulo": "AIFA retira un lote de Paracetamolo Sella 500 mg por un defecto en el envase",
+   "resumen": "La AIFA comunicó el 19 de noviembre el retiro cautelar del lote 086215 (vencimiento 08/2031) de Paracetamolo Sella 500 mg, 30 comprimidos, AIC 029811039, del Laboratorio Chimico Farmaceutico A. Sella. El motivo es un defecto en el envase primario informado por la propia empresa. El NAS de Padua debe verificar el retiro.",
+   "accion": "Distribuidores y farmacias: revisar el stock, separar el lote 086215 y devolverlo al laboratorio.",
+   "fuente": {
+    "nombre": "Il Farmacista Online – Aifa. Ritiro paracetamolo Sella lotto n. 086215",
+    "url": "https://www.ilfarmacistaonline.it/federazione/articolo.php?articolo_id=135261"
+   },
+   "trad": {
+    "en": {
+     "titulo": "AIFA recalls a batch of Paracetamolo Sella 500 mg over a packaging defect",
+     "resumen": "On 19 November AIFA announced the precautionary recall of batch 086215 (expiry 08/2031) of Paracetamolo Sella 500 mg, 30 tablets, AIC 029811039, by Laboratorio Chimico Farmaceutico A. Sella. The reason is a primary packaging defect reported by the company itself. The Padua NAS is to verify the recall.",
+     "accion": "Distributors and pharmacies: check stock, set batch 086215 aside and return it to the manufacturer."
+    }
+   }
+  },
+  {
    "id": "it-areacom-abruzzo-emodinamica-2026",
    "nivel": "amarillo",
    "tipo": "licitacion",
@@ -8202,6 +8317,29 @@
    }
   },
   {
+   "id": "it-aifa-prednicarbato-caelo-nov2026",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "medicamentos",
+   "fecha": "2026-11-10",
+   "ambito": "Nacional",
+   "organismo": "AIFA",
+   "titulo": "AIFA retira un lote de la materia prima prednicarbato Caelo por una impureza desconocida",
+   "resumen": "Fue retirado el lote 23001025/003 de Prednicarbato Micronizzato Caelo, materia prima para preparados. La autoridad alemana notificó una alerta por una impureza desconocida fuera de especificación. En Italia el lote se vendió a Comifar Distribuzione SpA.",
+   "accion": "Farmacias con laboratorio y distribuidores de materias primas: identificar el lote, no usarlo en preparados y devolverlo.",
+   "fuente": {
+    "nombre": "Il Farmacista Online – Aifa. Ritiro Prednicarbato Micronizzato Caelo",
+    "url": "https://www.ilfarmacistaonline.it/federazione/articolo.php?articolo_id=135209"
+   },
+   "trad": {
+    "en": {
+     "titulo": "AIFA recalls a batch of prednicarbate raw material from Caelo over an unknown impurity",
+     "resumen": "Batch 23001025/003 of Prednicarbato Micronizzato Caelo, a raw material for compounding, has been recalled. The German authority issued an alert over an unknown, out-of-specification impurity. In Italy the batch was sold to Comifar Distribuzione SpA.",
+     "accion": "Compounding pharmacies and raw material distributors: identify the batch, do not use it in preparations and return it."
+    }
+   }
+  },
+  {
    "id": "it-ausl-bologna-ecotomografo-neurocirugia-2026",
    "nivel": "amarillo",
    "tipo": "licitacion",
@@ -8259,6 +8397,29 @@
      "titulo": "Recall of KLS Martin Recos radius reconstruction plates over non-removable drill sleeves",
      "resumen": "German manufacturer KLS Martin issued a Field Safety Notice (FSN/FSCA ref. 200081025) on November 9, 2026 for Recos radius reconstruction plates (catalog numbers 26-166-40-09, 26-166-41-09, 26-166-42-09 and 26-166-43-09, all batches), due to a defect preventing removal of the drill sleeves as intended. This can force surgery to be aborted or postponed, and in some cases require a second intervention. The recall reached Italy through the pharmaceutical distribution network (Farmadati Italia / So.Farma.Morra), which listed it as an all-lots recall on December 2, 2026 (published online December 7).",
      "accion": "Medical device managers at hospitals and trauma/hand surgery centers should identify and quarantine stock of the affected catalog numbers, return them to the manufacturer with the completed acknowledgement form, and review any scheduled surgeries relying on these plates to arrange replacements beforehand."
+    }
+   }
+  },
+  {
+   "id": "it-aifa-mynzepi-2461579-nov2026",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "medicamentos",
+   "fecha": "2026-11-09",
+   "ambito": "Nacional",
+   "organismo": "AIFA",
+   "titulo": "AIFA retira un lote de Mynzepi 40 mg/ml por un problema en la jeringa precargada",
+   "resumen": "La AIFA dispuso el 28 de octubre el retiro cautelar del lote 2461579 (vencimiento septiembre de 2027) de Mynzepi 40 mg/ml, solución inyectable en jeringa precargada, AIC 052483029, de Advanz Pharma Limited. Una leve variación en la medida del apoyo para los dedos podría dificultar la administración. La medida se difundió el 9 de noviembre.",
+   "accion": "Hospitales y distribuidores: bloquear el lote 2461579 y gestionar la devolución.",
+   "fuente": {
+    "nombre": "Il Farmacista Online – Ritiro Mynzepi lotto 2461579",
+    "url": "https://www.ilfarmacistaonline.it/federazione/articolo.php?articolo_id=135200"
+   },
+   "trad": {
+    "en": {
+     "titulo": "AIFA recalls a batch of Mynzepi 40 mg/ml over a prefilled syringe issue",
+     "resumen": "On 28 October AIFA ordered the precautionary recall of batch 2461579 (expiry September 2027) of Mynzepi 40 mg/ml, solution for injection in a prefilled syringe, AIC 052483029, by Advanz Pharma Limited. A slight variation in the size of the finger flange could hinder administration. The measure was circulated on 9 November.",
+     "accion": "Hospitals and distributors: block batch 2461579 and arrange its return."
     }
    }
   },
@@ -8651,6 +8812,29 @@
    }
   },
   {
+   "id": "it-aifa-flebogamma-g04l017571-oct2026",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "medicamentos",
+   "fecha": "2026-10-20",
+   "ambito": "Nacional",
+   "organismo": "AIFA",
+   "titulo": "AIFA retira un lote de la inmunoglobulina Flebogamma DIF 5 % por reacciones adversas",
+   "resumen": "La AIFA comunicó el retiro cautelar del lote G04L017571 (vencimiento 14/02/2028) de Flebogamma DIF 5 % 100 ml, AIC 040267039, de Grifols Italia SpA, tras recibir notificaciones de reacciones adversas. El NAS de Livorno debe verificar el retiro.",
+   "accion": "Farmacias hospitalarias: separar el lote G04L017571, devolverlo a Grifols y prever el reemplazo de la inmunoglobulina.",
+   "fuente": {
+    "nombre": "AIFA (publicado por Regione Lazio) – Ritiro Flebogamma DIF 5%",
+    "url": "https://www.regione.lazio.it/sites/default/files/documentazione-farmaci/r_lazio.AC8A585.REGISTRO_UFFICIALE_E_.1057218.21-10-2026.pdf"
+   },
+   "trad": {
+    "en": {
+     "titulo": "AIFA recalls a batch of Flebogamma DIF 5% immunoglobulin over adverse reactions",
+     "resumen": "AIFA announced the precautionary recall of batch G04L017571 (expiry 14/02/2028) of Flebogamma DIF 5% 100 ml, AIC 040267039, by Grifols Italia SpA, after reports of adverse reactions. The Livorno NAS is to verify the recall.",
+     "accion": "Hospital pharmacies: set batch G04L017571 aside, return it to Grifols and plan replacement immunoglobulin supply."
+    }
+   }
+  },
+  {
    "id": "it-areacom-abruzzo-pacemaker-defibrillatori-2026",
    "nivel": "amarillo",
    "tipo": "licitacion",
@@ -8687,6 +8871,29 @@
      "resumen": "AreaCom, the Abruzzo Region purchasing agency, published on 19/10/2026 on its G.I.A.D.A. platform a centralized EU open tender to supply pacemakers, implantable defibrillators and other devices to the region's health agencies. Bid deadline: 3/12/2026 at 12:00 (already closed). The notice does not publish the number of lots or the value.",
      "accion": "Rhythm-management manufacturers: follow the award on AreaCom's G.I.A.D.A. platform.",
      "comentario": "It is the same agency that has just awarded its TAVI framework to seven suppliers; the rhythm-management tender will shape the Abruzzo market for the coming years."
+    }
+   }
+  },
+  {
+   "id": "it-medtronic-smartsync-micra-oct2026",
+   "nivel": "rojo",
+   "tipo": "otro",
+   "rubro": "cardiovascular",
+   "fecha": "2026-10-16",
+   "ambito": "Nacional",
+   "organismo": "Medtronic Italia",
+   "titulo": "Medtronic avisa de fallas en el programador CareLink SmartSync y en la batería estimada del marcapasos Micra",
+   "resumen": "Medtronic Italia envió dos avisos de seguridad, fechados el 24 de septiembre y registrados el 16 de octubre en San Marino, e informó al Ministero della Salute. El primero indica que SmartSync puede calcular mal la duración restante de los marcapasos sin cables Micra VR2 y AV2 (19 notificaciones). El segundo describe cortes de Bluetooth que pueden dejar incompleta la programación del dispositivo (283 notificaciones). No se informaron daños permanentes ni muertes.",
+   "accion": "Servicios de electrofisiología: actualizar SmartSync a la versión 4.13.2 o superior y no pasar el iPad a iPadOS 27 hasta que Medtronic confirme la compatibilidad.",
+   "fuente": {
+    "nombre": "Medtronic Italia (publicado por la Autorità Sanitaria de San Marino)",
+    "url": "https://www.gov.sm/pub1/GovSM/dam/jcr:7e04fb67-86e6-43f4-9c4f-e7628cb6407b/100549_16_10_2026_Segnalazione%20dispositivi%20Medici%20MEDTRONIC.pdf"
+   },
+   "trad": {
+    "en": {
+     "titulo": "Medtronic warns of faults in the CareLink SmartSync programmer and in Micra pacemaker battery estimates",
+     "resumen": "Medtronic Italia sent two safety notices, dated 24 September and registered in San Marino on 16 October, and informed the Italian Ministry of Health. The first states that SmartSync may miscalculate the remaining longevity of Micra VR2 and AV2 leadless pacemakers (19 reports). The second describes Bluetooth drops that may leave device programming incomplete (283 reports). No permanent harm or deaths were reported.",
+     "accion": "Electrophysiology departments: update SmartSync to version 4.13.2 or later and do not move the iPad to iPadOS 27 until Medtronic confirms compatibility."
     }
    }
   },

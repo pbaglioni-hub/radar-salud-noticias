@@ -1499,6 +1499,29 @@
    }
   },
   {
+   "id": "br-anvisa-re5081-pro-performance-odontologia-dic2026",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "dispositivos",
+   "fecha": "2026-12-31",
+   "ambito": "Nacional",
+   "organismo": "ANVISA",
+   "titulo": "ANVISA retira todos los dispositivos odontológicos de la marca PRO por falta de registro",
+   "resumen": "La Resolución-RE 5.081, publicada el 31 de diciembre, ordena recoger todos los lotes de la marca PRO, de Pro Performance Products Ltda., y prohíbe su venta, distribución, importación, publicidad y uso. Alcanza un equipo portátil de rayos X odontológico, piezas de mano, micromotor, contraángulo, un kit académico y brackets metálicos. Una inspección del 25 de noviembre comprobó que se vendían sin registro ni notificación.",
+   "accion": "Distribuidores odontológicos: suspender la venta y separar el stock de la marca PRO.",
+   "fuente": {
+    "nombre": "Diário Oficial da União – Resolução-RE nº 5.081",
+    "url": "https://www.in.gov.br/web/dou/-/resolucao-re-n-n-5.081-de-30-de-dezembro-de-2026-753659343"
+   },
+   "trad": {
+    "en": {
+     "titulo": "ANVISA recalls all PRO brand dental devices for lack of registration",
+     "resumen": "Resolution-RE 5,081, published on 31 December, orders the recall of all batches of the PRO brand, by Pro Performance Products Ltda., and bans their sale, distribution, import, advertising and use. It covers a portable dental X-ray unit, handpieces, a micromotor, a contra-angle, an academic kit and metal brackets. An inspection on 25 November found they were sold without registration or notification.",
+     "accion": "Dental distributors: stop sales and set PRO brand stock aside."
+    }
+   }
+  },
+  {
    "id": "br-pncp-15126437000305-1-005240-2026",
    "nivel": "amarillo",
    "tipo": "licitacion",
@@ -24415,6 +24438,52 @@
      "titulo": "Diabetes: Unidade administrativa tenders 2 diabetes items worth R$ 53.006,00",
      "resumen": "Unidade administrativa published \"AQUISIÇÃO DE MATERIAIS MÉDICO-HOSPITALARES PARA SUPRIR AS NECESSIDADES DA SECRETARIA MUNICIPAL DE SAÚDE\" (2 of 100 items are diabetes). Products: diabetes. Estimated value of the diabetes items: R$ 53.006,00. Bid deadline: 19/1/2027 08:30. Detected automatically on PNCP.",
      "accion": "Suppliers of diabetes: review the items and attachments and bid before 19/1/2027."
+    }
+   }
+  },
+  {
+   "id": "br-anvisa-re5054-vr-medical-cateteres-dic2026",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "cardiovascular",
+   "fecha": "2026-12-28",
+   "ambito": "Nacional",
+   "organismo": "ANVISA",
+   "titulo": "ANVISA retira catéteres angiográficos y puertos implantables de VR Medical",
+   "resumen": "La Resolución-RE 5.054, publicada el 28 de diciembre, ordena recoger seis productos de VR Medical y suspende su venta, distribución, fabricación, importación, publicidad y uso: los catéteres UNI*FUSE, ACCU-VU y SOFT-VU, y los puertos SmartPort y SmartPort+ (plástico y titanio, con catéter Bioflo). Afecta los lotes a partir del 05/02/2026. Una inspección de febrero en la planta de Costa Rica (Precision Concepts) halló incumplimientos de buenas prácticas de fabricación.",
+   "accion": "Hospitales y distribuidores: identificar los lotes alcanzados, suspender su uso y buscar reemplazo para catéteres angiográficos y puertos.",
+   "fuente": {
+    "nombre": "Diário Oficial da União – Resolução-RE nº 5.054",
+    "url": "https://www.in.gov.br/web/dou/-/resolucao-re-n-5.054-de-24-de-dezembro-de-2026-752666889"
+   },
+   "trad": {
+    "en": {
+     "titulo": "ANVISA recalls angiographic catheters and implantable ports from VR Medical",
+     "resumen": "Resolution-RE 5,054, published on 28 December, orders the recall of six VR Medical products and suspends their sale, distribution, manufacture, import, advertising and use: UNI*FUSE, ACCU-VU and SOFT-VU catheters, and SmartPort and SmartPort+ ports (plastic and titanium, with Bioflo catheter). It affects batches from 05/02/2026 onwards. A February inspection at the Costa Rica plant (Precision Concepts) found breaches of good manufacturing practice.",
+     "accion": "Hospitals and distributors: identify the affected batches, stop using them and find replacements for angiographic catheters and ports."
+    }
+   }
+  },
+  {
+   "id": "br-anvisa-re5050-jeringas-insulina-abl-dic2026",
+   "nivel": "rojo",
+   "tipo": "prohibicion",
+   "rubro": "diabetes",
+   "fecha": "2026-12-28",
+   "ambito": "Nacional",
+   "organismo": "ANVISA",
+   "titulo": "ANVISA retira un lote de jeringas de insulina ABL por fallar el control del código de colores",
+   "resumen": "La Resolución-RE 5.050, publicada el 28 de diciembre, ordena recoger el lote NQ220915 de jeringas de insulina de 1 ml con aguja de 13 × 0,45 mm de la marca ABL, y suspende su venta, distribución, importación y uso. Un análisis de la Fundação Ezequiel Dias dio resultado insatisfactorio en la verificación del código de colores. El distribuidor citado es Excelmed.",
+   "accion": "Distribuidores y farmacias: separar el lote NQ220915 y avisar a los clientes que lo compraron.",
+   "fuente": {
+    "nombre": "Portal Rondon – Anvisa determina recolhimento de lote de seringas de insulina",
+    "url": "https://portalrondon.com.br/2026/12/pr-ce065d15-24aa-4cd0-b9fe-4d2413da28f5/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "ANVISA recalls a batch of ABL insulin syringes after a failed colour-code check",
+     "resumen": "Resolution-RE 5,050, published on 28 December, orders the recall of batch NQ220915 of ABL 1 ml insulin syringes with a 13 × 0.45 mm needle, and suspends their sale, distribution, import and use. A test by Fundação Ezequiel Dias gave an unsatisfactory result in the colour-code check. The distributor named is Excelmed.",
+     "accion": "Distributors and pharmacies: set batch NQ220915 aside and notify customers who bought it."
     }
    }
   },
