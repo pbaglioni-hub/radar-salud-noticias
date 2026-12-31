@@ -1,6 +1,10 @@
 {
  "corridas": [
   {
+   "fecha": "2026-12-31T15:45:44.166Z",
+   "cambios": []
+  },
+  {
    "fecha": "2026-12-31T15:45:40.683Z",
    "cambios": [
     {
@@ -1805,123 +1809,6 @@
      "id": "br-pncp-88084942000146-1-000675-2026",
      "etapa": "adjudicacion",
      "detalle": "Pasa a adjudicacion"
-    }
-   ]
-  },
-  {
-   "fecha": "2026-12-29T04:44:11.463Z",
-   "cambios": [
-    {
-     "tipo": "actualizado",
-     "pais": "es",
-     "id": "es-placsp-20586301",
-     "etapa": "adjudicacion",
-     "detalle": "Adjudicación publicada en PLACSP: QUERMED S.A., HANS E RÜTH S.A., PSYMTÉC, MATERIAL TÉCNICO S.L., AB MEDICA GROUP, S.A., CHICONMEDICAL, S.L., Grupo R Queraltó S.A."
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "es",
-     "id": "es-placsp-21212034",
-     "etapa": "adjudicacion"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "es",
-     "id": "es-placsp-21211937",
-     "etapa": "adjudicacion"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "es",
-     "id": "es-placsp-21211891",
-     "etapa": "adjudicacion"
-    },
-    {
-     "tipo": "actualizado",
-     "pais": "es",
-     "id": "es-placsp-20777855",
-     "etapa": "adjudicacion",
-     "detalle": "Adjudicación publicada en PLACSP: EPYCARDIO, S.L., PALEX MEDICAL, S.A."
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "es",
-     "id": "es-placsp-16976460",
-     "etapa": "adjudicacion"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "es",
-     "id": "es-placsp-21215339",
-     "etapa": "adjudicacion"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "es",
-     "id": "es-placsp-9585433",
-     "etapa": "adjudicacion"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "es",
-     "id": "es-placsp-21215321",
-     "etapa": "adjudicacion"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "es",
-     "id": "es-placsp-21215311",
-     "etapa": "adjudicacion"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "es",
-     "id": "es-placsp-21215278",
-     "etapa": "adjudicacion"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "es",
-     "id": "es-placsp-13409947",
-     "etapa": "adjudicacion"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "es",
-     "id": "es-placsp-21215257",
-     "etapa": "adjudicacion"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "es",
-     "id": "es-placsp-20384666",
-     "etapa": "adjudicacion"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "es",
-     "id": "es-placsp-20542799",
-     "etapa": "adjudicacion"
-    },
-    {
-     "tipo": "actualizado",
-     "pais": "es",
-     "id": "es-placsp-20820096",
-     "etapa": "adjudicacion",
-     "detalle": "Adjudicación publicada en PLACSP: CARYOSA HYGIENIC SOLUTIONS, S.L., VIMBIO CORP, S.L.U., PRIM, S.A., AB MEDICA GROUP, S.A., PÉREZ FERNÁNDEZ, MATERIAL MÉDICO, S.L., TECNOMED 2000, S.L."
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "es",
-     "id": "es-placsp-20450390",
-     "etapa": "adjudicacion"
-    },
-    {
-     "tipo": "actualizado",
-     "pais": "es",
-     "id": "es-placsp-20147329",
-     "etapa": "nueva",
-     "detalle": "Datos actualizados"
     }
    ]
   }
