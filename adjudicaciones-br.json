@@ -2,6 +2,43 @@
  "actualizado": "2026-12-31",
  "adjudicaciones": [
   {
+   "id": "br-pncp-19843929000100-1-001085-2026-diabetes-med-supply-produtos-medicos-ltda",
+   "fecha": "2026-12-31",
+   "ambito": "Belo Horizonte - MG",
+   "organismo": "SERVICO DE COMPRAS/HJK",
+   "procedimiento": "Inexigibilidade (PNCP 19843929000100-1-001085/2026)",
+   "objeto": "TIRAS REAGENTES",
+   "rubro": "diabetes",
+   "proveedor": "MED SUPPLY PRODUTOS MEDICOS LTDA",
+   "monto": 643250,
+   "moneda": "BRL",
+   "detalle": "Item 1: 155000 x R$ 4,15 = R$ 643.250,00 (TIRAS REAGENTES - TIPO: INDIVUALIZADAS, COM CODIGO DE BARRAS; FINALIDADE: PESQU…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "TIRAS REAGENTES - TIPO: INDIVUALIZADAS, COM CODIGO DE BARRAS; FINALIDADE: PESQUISA GLICEMIA, METODO: GLICOSE DESIDROGEN…",
+     "precio": 4.15,
+     "cantidad": 155000,
+     "trad": {
+      "en": {
+       "item": "TIRAS REAGENTES - TIPO: INDIVUALIZADAS, COM CODIGO DE BARRAS; FINALIDADE: PESQUISA GLICEMIA, METODO: GLICOSE DESIDROGEN…"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/19843929000100/2026/1085"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "TIRAS REAGENTES",
+     "detalle": "Item 1: 155000 x R$ 4,15 = R$ 643.250,00 (TIRAS REAGENTES - TIPO: INDIVUALIZADAS, COM CODIGO DE BARRAS; FINALIDADE: PESQU…)"
+    }
+   }
+  },
+  {
    "id": "br-pncp-33781055000135-1-002264-2026-diabetes-medfutura-distribuidora-de-medicamentos-",
    "fecha": "2026-12-30",
    "ambito": "Rio de Janeiro - RJ",
@@ -233,6 +270,43 @@
     "en": {
      "objeto": "AQUISIÇÃO DE SENSOR DE GLICOSE GUARDIAN SENSOR 4 MMT 7040C8 E SISTEMA TRANSMISSOR GUARDIAN LINK 4 BLE MMT 7840W8.",
      "detalle": "Item 1: 3670 x R$ 488,00 = R$ 1.790.960,00 (REVESTIMENTO SENSOR: REVESTIMENTO SENSOR: SENSOR DE GLICOSE GUARDIAN SENSOR 4 -…); Item 2: 48 x R$ 3.850,00 = R$ 184.800,00 (APLICACAO: MINIMED BOMBA INFUSAO INSULINA, FREQUENCIA: 2,4 GHZ, MODELO: GUARDIA…)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-08778268000160-1-000805-2026-diabetes-j-j-distribuidora-de-produtos-hospitalar",
+   "fecha": "2026-12-30",
+   "ambito": "Princesa Isabel - PB",
+   "organismo": "UNIDADE DE PRONTO ATENDIMENTO UPA 24 HORAS DO MUNICÍPIO DE PRINCESA ISABEL_UPA PRINCESAISABEL",
+   "procedimiento": "Dispensa (PNCP 08778268000160-1-000805/2026)",
+   "objeto": "AQUISIÇÃO DE MATERIAL MEDICO HOSPITALAR",
+   "rubro": "diabetes",
+   "proveedor": "J. J. DISTRIBUIDORA DE PRODUTOS HOSPITALARES LTDA EPP",
+   "monto": 460,
+   "moneda": "BRL",
+   "detalle": "Item 29: 400 x R$ 1,15 = R$ 460,00 (FITA de teste glicemia, através de aparelho (glicometro)(glicosimetro) on-call…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "FITA de teste glicemia, através de aparelho (glicometro)(glicosimetro) on-call plus.",
+     "precio": 1.15,
+     "cantidad": 400,
+     "trad": {
+      "en": {
+       "item": "FITA de teste glicemia, através de aparelho (glicometro)(glicosimetro) on-call plus."
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/08778268000160/2026/805"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "AQUISIÇÃO DE MATERIAL MEDICO HOSPITALAR",
+     "detalle": "Item 29: 400 x R$ 1,15 = R$ 460,00 (FITA de teste glicemia, através de aparelho (glicometro)(glicosimetro) on-call…)"
     }
    }
   },

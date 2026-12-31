@@ -7481,6 +7481,78 @@
    "url": "https://pncp.gov.br/app/editais/42498600000171/2026/5525",
    "adjudicacionId": "br-pncp-42498600000171-1-005525-2026-diabetes-auto-suture-do-brasil-ltda-",
    "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-br-pncp-08778268000160-1-000805-2026-diabetes-j-j-distribuidora-de-produtos-hospitalar",
+   "pais": "br",
+   "comprador": "UNIDADE DE PRONTO ATENDIMENTO UPA 24 HORAS DO MUNICÍPIO DE PRINCESA ISABEL_UPA PRINCESAISABEL",
+   "lugar": "Princesa Isabel - PB",
+   "productoId": "diabetes",
+   "producto": "AQUISIÇÃO DE MATERIAL MEDICO HOSPITALAR",
+   "producto_en": "AQUISIÇÃO DE MATERIAL MEDICO HOSPITALAR",
+   "rubro": "diabetes",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-10-31",
+   "hasta": "2028-02-28",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-12-30",
+    "proveedor": "J. J. DISTRIBUIDORA DE PRODUTOS HOSPITALARES LTDA EPP",
+    "monto": 460,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "AQUISIÇÃO DE MATERIAL MEDICO HOSPITALAR",
+    "ref": "Dispensa (PNCP 08778268000160-1-000805/2026)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-12-30",
+     "proveedor": "J. J. DISTRIBUIDORA DE PRODUTOS HOSPITALARES LTDA EPP",
+     "monto": 460
+    }
+   ],
+   "url": "https://pncp.gov.br/app/editais/08778268000160/2026/805",
+   "adjudicacionId": "br-pncp-08778268000160-1-000805-2026-diabetes-j-j-distribuidora-de-produtos-hospitalar",
+   "fuente": "Radar · adjudicaciones"
+  },
+  {
+   "id": "pred-auto-br-pncp-19843929000100-1-001085-2026-diabetes-med-supply-produtos-medicos-ltda",
+   "pais": "br",
+   "comprador": "SERVICO DE COMPRAS/HJK",
+   "lugar": "Belo Horizonte - MG",
+   "productoId": "diabetes",
+   "producto": "TIRAS REAGENTES",
+   "producto_en": "TIRAS REAGENTES",
+   "rubro": "diabetes",
+   "base": "patron",
+   "confianza": "baja",
+   "desde": "2027-11-01",
+   "hasta": "2028-02-29",
+   "años": [
+    "2026"
+   ],
+   "ultima": {
+    "fecha": "2026-12-31",
+    "proveedor": "MED SUPPLY PRODUTOS MEDICOS LTDA",
+    "monto": 643250,
+    "moneda": "BRL",
+    "vence": null,
+    "objeto": "TIRAS REAGENTES",
+    "ref": "Inexigibilidade (PNCP 19843929000100-1-001085/2026)"
+   },
+   "historial": [
+    {
+     "fecha": "2026-12-31",
+     "proveedor": "MED SUPPLY PRODUTOS MEDICOS LTDA",
+     "monto": 643250
+    }
+   ],
+   "url": "https://pncp.gov.br/app/editais/19843929000100/2026/1085",
+   "adjudicacionId": "br-pncp-19843929000100-1-001085-2026-diabetes-med-supply-produtos-medicos-ltda",
+   "fuente": "Radar · adjudicaciones"
   }
  ]
 }

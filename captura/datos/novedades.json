@@ -1,6 +1,74 @@
 {
  "corridas": [
   {
+   "fecha": "2026-12-31T15:51:18.326Z",
+   "cambios": [
+    {
+     "tipo": "nuevo",
+     "pais": "br",
+     "id": "br-pncp-07954480000179-1-028334-2026",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "br",
+     "id": "br-pncp-07954480000179-1-028338-2026",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "br",
+     "id": "br-pncp-07954480000179-1-028340-2026",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "br",
+     "id": "br-pncp-04628608000116-1-000048-2026",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "br",
+     "id": "br-pncp-04628608000116-1-000049-2026",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "br",
+     "id": "br-pncp-07954480000179-1-028343-2026",
+     "etapa": "nueva"
+    },
+    {
+     "tipo": "actualizado",
+     "pais": "br",
+     "id": "br-pncp-08778268000160-1-000805-2026",
+     "etapa": "adjudicacion",
+     "detalle": "Modificación publicada en PNCP"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "br",
+     "id": "br-pncp-19843929000100-1-001085-2026",
+     "etapa": "adjudicacion"
+    },
+    {
+     "tipo": "actualizado",
+     "pais": "br",
+     "id": "br-pncp-94444346000122-1-000006-2027",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "tipo": "actualizado",
+     "pais": "br",
+     "id": "br-pncp-06168092000108-1-000200-2026",
+     "etapa": "nueva",
+     "detalle": "Modificación publicada en PNCP"
+    }
+   ]
+  },
+  {
    "fecha": "2026-12-31T15:45:44.166Z",
    "cambios": []
   },
@@ -1719,96 +1787,6 @@
      "pais": "mx",
      "id": "mx-comprasmx-la-50-gyr-050gyr008-n-32-2027",
      "etapa": "nueva"
-    }
-   ]
-  },
-  {
-   "fecha": "2026-12-29T05:26:49.739Z",
-   "cambios": [
-    {
-     "tipo": "nuevo",
-     "pais": "br",
-     "id": "br-pncp-60448040000122-1-000807-2026",
-     "etapa": "nueva"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "br",
-     "id": "br-pncp-75741330000137-1-000430-2026",
-     "etapa": "nueva"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "br",
-     "id": "br-pncp-56024581000156-1-000570-2026",
-     "etapa": "nueva"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "br",
-     "id": "br-pncp-01612771000100-1-000089-2026",
-     "etapa": "nueva"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "br",
-     "id": "br-pncp-15309267000132-1-000021-2026",
-     "etapa": "nueva"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "br",
-     "id": "br-pncp-60448040000122-1-000808-2026",
-     "etapa": "nueva"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "br",
-     "id": "br-pncp-16443632000160-1-000034-2026",
-     "etapa": "nueva"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "br",
-     "id": "br-pncp-29138344000143-1-000364-2026",
-     "etapa": "nueva"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "br",
-     "id": "br-pncp-25141524000123-1-000027-2027",
-     "etapa": "nueva"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "br",
-     "id": "br-pncp-00733062000102-1-000588-2026",
-     "etapa": "nueva"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "br",
-     "id": "br-pncp-44544906000142-1-000536-2026",
-     "etapa": "adjudicacion"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "br",
-     "id": "br-pncp-16886871000194-1-000282-2026",
-     "etapa": "nueva"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "br",
-     "id": "br-pncp-00394502000144-1-018630-2026",
-     "etapa": "adjudicacion"
-    },
-    {
-     "tipo": "actualizado",
-     "pais": "br",
-     "id": "br-pncp-88084942000146-1-000675-2026",
-     "etapa": "adjudicacion",
-     "detalle": "Pasa a adjudicacion"
     }
    ]
   }
