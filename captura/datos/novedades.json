@@ -1,6 +1,46 @@
 {
  "corridas": [
   {
+   "fecha": "2026-12-31T15:45:40.683Z",
+   "cambios": [
+    {
+     "tipo": "actualizado",
+     "pais": "it",
+     "id": "it-ted-a6f61e71-ee24-493f-b0ce-d123aa60ca9d",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en TED 911406-2026: EFFEBI HOSPITAL S.R.L., BAXTER, MEDTRONIC ITALIA SPA, ESSEDUE GROUP S.R.L., EFFEBI HOSPITAL S.R.L., EUROFARM SPA A SOCIO UNICO"
+    },
+    {
+     "tipo": "actualizado",
+     "pais": "it",
+     "id": "it-ted-0c545149-0c96-4f5a-ad49-686d2cf4ad19",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en TED 911625-2026: VE.DI.SE. Hospital, SUNMEDICAL SRL, SUNMEDICAL SRL, DECO med s.r.l., EFFEBI HOSPITAL S.R.L., EFFEBI HOSPITAL S.R.L."
+    },
+    {
+     "tipo": "actualizado",
+     "pais": "es",
+     "id": "es-placsp-20751296",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en TED 909955-2026: INSANEX, S.L., PALEX MEDICAL, S.A., PALEX MEDICAL, S.A., PALEX MEDICAL, S.A., GENERAL ELECTRIC HEALTHCARE ESPAÑA S.A., PRIM, S.A.."
+    },
+    {
+     "tipo": "actualizado",
+     "pais": "es",
+     "id": "es-ted-bf74d582-667c-4c72-a54c-f9a1a22657b3",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "tipo": "actualizado",
+     "pais": "es",
+     "id": "es-ted-7e8e5561-706b-45ec-af4a-c9e075c21d29",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en TED 912723-2026: MYLIFE DIABETES CARE, S.L.U"
+    }
+   ]
+  },
+  {
    "fecha": "2026-12-31T10:36:40.157Z",
    "cambios": [
     {
@@ -1882,83 +1922,6 @@
      "id": "es-placsp-20147329",
      "etapa": "nueva",
      "detalle": "Datos actualizados"
-    }
-   ]
-  },
-  {
-   "fecha": "2026-12-29T04:43:36.786Z",
-   "cambios": [
-    {
-     "tipo": "actualizado",
-     "pais": "ar",
-     "id": "ar-pami-ex-2026-123678597-inssjp-uglvi-inssjp-3890-26",
-     "etapa": "nueva",
-     "detalle": "Datos actualizados"
-    },
-    {
-     "tipo": "actualizado",
-     "pais": "ar",
-     "id": "ar-pami-ex-2026-123678597-inssjp-uglvi-inssjp-3890-26",
-     "etapa": "nueva",
-     "detalle": "Datos actualizados"
-    },
-    {
-     "tipo": "actualizado",
-     "pais": "ar",
-     "id": "ar-pami-ex-2026-123678597-inssjp-uglvi-inssjp-3890-26",
-     "etapa": "nueva",
-     "detalle": "Datos actualizados"
-    },
-    {
-     "tipo": "actualizado",
-     "pais": "ar",
-     "id": "ar-pami-ex-2026-123678597-inssjp-uglvi-inssjp-3890-26",
-     "etapa": "nueva",
-     "detalle": "Datos actualizados"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "ar",
-     "id": "ar-pami-ex-119-2026-119-26",
-     "etapa": "nueva"
-    },
-    {
-     "tipo": "actualizado",
-     "pais": "mx",
-     "id": "mx-comprasmx-la-50-gyr-050gyr036-n-57-2026",
-     "etapa": "nueva",
-     "detalle": "Datos actualizados"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "mx",
-     "id": "mx-comprasmx-ia-50-gyr-050gyr046-t-11-2027",
-     "etapa": "nueva"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "it",
-     "id": "it-ted-1dca0104-9fa3-449e-8f36-95d725bbb8fb",
-     "etapa": "adjudicacion"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "it",
-     "id": "it-ted-1cd6d206-93fe-4c2e-98ec-fe6ceb691830",
-     "etapa": "nueva"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "it",
-     "id": "it-ted-8288a62c-ac90-4e5a-90d5-b44dc96471a2",
-     "etapa": "nueva"
-    },
-    {
-     "tipo": "actualizado",
-     "pais": "es",
-     "id": "es-placsp-21179675",
-     "etapa": "adjudicacion",
-     "detalle": "Adjudicación publicada en TED 905710-2026: GENERAL ELECTRIC HEALTHCARE S.A.U."
     }
    ]
   }

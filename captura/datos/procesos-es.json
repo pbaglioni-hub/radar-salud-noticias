@@ -14,25 +14,25 @@
     "exp:es:A/SUM-036894/2026",
     "placsp:20430333"
    ],
-   "titulo": "Kits de bombas de insulina y monitorización continua de glucosa para el tratamiento de pacientes con diabetes para Hospital Universitario Infanta Sofia",
-   "comprador": "Hospital Universitario Infanta Sofía",
+   "titulo": "Kits de bombas de insulina y monitorización continua de glucosa para el tratamiento de pacientes con diabetes para el Hospital Universitario Infanta Sofia",
+   "comprador": "Hospital Universitario Infanta Sofia",
    "lugar": "San Sebastián de los Reyes",
-   "modalidad": "RES",
+   "modalidad": "can-standard",
    "fechaPublicacion": "2026-12-31",
    "fechaCierre": "2026-10-26T23:59",
    "montoEstimado": 363000,
    "moneda": "EUR",
-   "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/kits-bombas-insulina-monitorizacion-continua-glucosa-tratamiento-pacientes",
+   "url": "https://ted.europa.eu/es/notice/-/detail/912723-2026",
    "renglonesTotal": 1,
    "renglones": [
     {
      "numero": "Lote 1",
-     "descripcion": "Kits de bombas de insulina y monitorización continua de glucosa para el tratamiento de pacientes con diabetes",
+     "descripcion": "Kits de bombas de insulina y monitorización continua de glucosa para el tratamiento de pacientes con diabetes para el Hospital Universitario Infanta Sofia",
      "especialidad": "diabetes",
      "rubro": "diabetes",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2026-10-26"
+     "cpv": "33140000",
+     "valorTotalEstimado": 363000,
+     "cierre": null
     }
    ],
    "anexos": [
@@ -58,6 +58,11 @@
      "fecha": "2026-12-31",
      "etapa": "adjudicacion",
      "detalle": "Adjudicación publicada en PLACSP: MYLIFE DIABETES CARE, S.L.U,"
+    },
+    {
+     "fecha": "2026-12-31",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en TED 912723-2026: MYLIFE DIABETES CARE, S.L.U"
     }
    ],
    "detectado": "2026-12-31",
@@ -76,43 +81,43 @@
     "ted:909955-2026",
     "tedproc:6e789236-a6fe-4007-9e28-df1d5b0eab0d"
    ],
-   "titulo": "Suministro, instalación y puesta en funcionamiento del equipamiento asistenciaL vital y equipamiento quirúrgico para la Fase III del Plan Director del Hospital Clinico San Carlos",
-   "comprador": "Hospital Universitario Clínico San Carlos",
+   "titulo": "SUMINISTRO, INSTALACIÓN Y PUESTA EN FUNCIONAMIENTO DEL EQUIPAMIENTO ASISTENCIAL VITAL Y EQUIPAMIENTO QUIRÚRGICO PARA LA FASE III DEL PLAN DIRECTOR DEL HOSPITAL CLÍNICO SAN CARLOS",
+   "comprador": "HOSPITAL CLINICO SAN CARLOS",
    "lugar": "Madrid",
-   "modalidad": "RES",
+   "modalidad": "can-standard",
    "fechaPublicacion": "2026-10-21",
    "fechaCierre": "2026-11-20T23:59",
    "montoEstimado": 1466000,
    "moneda": "EUR",
-   "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-instalacion-puesta-funcionamiento-equipamiento-asistencial-vital",
+   "url": "https://ted.europa.eu/es/notice/-/detail/909955-2026",
    "renglonesTotal": 13,
    "renglones": [
     {
      "numero": "Lote 5",
-     "descripcion": "Respirador de anestesia compatible con Resonancia Magnética Respirador de anestesia compatible con Resonancia Magnética",
+     "descripcion": "Respirador de anestesia compatible con Resonancia Magnética",
      "especialidad": "imagenes",
      "rubro": "imagenes",
-     "cpv": null,
+     "cpv": "33100000",
      "valorTotalEstimado": null,
-     "cierre": "2026-11-20"
+     "cierre": null
     },
     {
      "numero": "Lote 6",
      "descripcion": "Ecógrafo fusión Urología",
      "especialidad": "imagenes",
      "rubro": "imagenes",
-     "cpv": null,
+     "cpv": "33100000",
      "valorTotalEstimado": null,
-     "cierre": "2026-11-20"
+     "cierre": null
     },
     {
      "numero": "Lote 7",
      "descripcion": "Ecógrafo coloproctología CGD",
      "especialidad": "imagenes",
      "rubro": "imagenes",
-     "cpv": null,
+     "cpv": "33100000",
      "valorTotalEstimado": null,
-     "cierre": "2026-11-20"
+     "cierre": null
     }
    ],
    "anexos": [
@@ -151,6 +156,11 @@
      "fecha": "2026-12-31",
      "etapa": "adjudicacion",
      "detalle": "Adjudicación publicada en PLACSP: INSANEX, S.L., MEDICAL INN SPAIN S.L.., PALEX MEDICAL, S.A., DORNIER MEDTECH ESPAÑA.SL., STRYKER IBERIA, S.L.., GENERAL ELECTRIC HEALTHCARE ESPAÑA S.A."
+    },
+    {
+     "fecha": "2026-12-31",
+     "etapa": "adjudicacion",
+     "detalle": "Adjudicación publicada en TED 909955-2026: INSANEX, S.L., PALEX MEDICAL, S.A., PALEX MEDICAL, S.A., PALEX MEDICAL, S.A., GENERAL ELECTRIC HEALTHCARE ESPAÑA S.A., PRIM, S.A.."
     }
    ],
    "detectado": "2026-12-23",
@@ -172,12 +182,12 @@
    "titulo": "Adquisición de materiales de otorrinolaringología, cateterización de vías y otros productos sanitarios para el Hospital Universitario Infanta Leonor (27 lotes)",
    "comprador": "Hospital Universitario Infanta Leonor",
    "lugar": "Madrid",
-   "modalidad": "PUB",
+   "modalidad": "cn-standard",
    "fechaPublicacion": "2026-12-30",
-   "fechaCierre": "2027-01-29T23:59",
-   "montoEstimado": 487797.36,
+   "fechaCierre": "2027-01-29",
+   "montoEstimado": 1951189.44,
    "moneda": "EUR",
-   "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/adquisicion-materiales-otorrinolaringologia-cateterizacion-vias-otros-productos",
+   "url": "https://ted.europa.eu/es/notice/-/detail/910291-2026",
    "renglonesTotal": 27,
    "renglones": [
     {
@@ -185,8 +195,8 @@
      "descripcion": "Agujas para bolígrafo insulina sin sistema seguridad",
      "especialidad": "diabetes",
      "rubro": "diabetes",
-     "cpv": null,
-     "valorTotalEstimado": null,
+     "cpv": "33140000",
+     "valorTotalEstimado": 5429.76,
      "cierre": "2027-01-29"
     },
     {
@@ -194,8 +204,8 @@
      "descripcion": "Trocar laparoscopia óptico 12x150mm s/cuchilla cánula estriada",
      "especialidad": "cirugia",
      "rubro": "cirugia",
-     "cpv": null,
-     "valorTotalEstimado": null,
+     "cpv": "33140000",
+     "valorTotalEstimado": 627.84,
      "cierre": "2027-01-29"
     },
     {
@@ -203,8 +213,8 @@
      "descripcion": "Catéter electrodo bipolar 6FR p/estimulación temporal",
      "especialidad": "marcapasos",
      "rubro": "cardiovascular",
-     "cpv": null,
-     "valorTotalEstimado": null,
+     "cpv": "33140000",
+     "valorTotalEstimado": 4343,
      "cierre": "2027-01-29"
     }
    ],
@@ -222,6 +232,11 @@
      "fecha": "2026-12-30",
      "etapa": "nueva",
      "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-31",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
     },
     {
      "fecha": "2026-12-31",
@@ -246,14 +261,14 @@
     "placsp:20438372"
    ],
    "titulo": "Renovación del equipamiento, junto con mantenimiento, de las Salas de Endoscopia del Hospital Universitario Araba y del Hospital Bidasoa",
-   "comprador": "OSAKIDETZA - Servicio Vasco de Salud -Director General",
+   "comprador": "OSAKIDETZA - Servicio Vasco de Salud - Organización Central",
    "lugar": "Vitoria-Gasteiz",
-   "modalidad": "RES",
+   "modalidad": "can-standard",
    "fechaPublicacion": "2026-12-30",
    "fechaCierre": "2026-10-01T12:00",
    "montoEstimado": 7993800,
    "moneda": "EUR",
-   "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/exposakisap2026001726/es_doc/index.html",
+   "url": "https://ted.europa.eu/es/notice/-/detail/909047-2026",
    "renglonesTotal": 7,
    "renglones": [
     {
