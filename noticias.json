@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31",
+ "actualizado": "2027-01-01",
  "noticias": [
   {
    "id": "ar-pami-ugl-ix-rosario-diabetes",
@@ -6649,6 +6649,74 @@
     }
    },
    "accion": "Proveedores de mesas quirúrgicas y equipamiento bariátrico: seguir concursos de precios similares en hospitales municipales bonaerenses."
+  },
+  {
+   "id": "ar-zavalla-nuevo-hospital-dic2026",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "otros",
+   "fecha": "2026-12-04",
+   "ambito": "Zavalla (Santa Fe)",
+   "organismo": "Ministerio de Obras Públicas y Vivienda de Santa Fe (Dipai)",
+   "titulo": "Santa Fe licita la construcción de un nuevo hospital público en Zavalla",
+   "resumen": "Mediante la Resolución 982/2026 (25/11/2026) del Ministerio de Obras Públicas y Vivienda de Santa Fe, se aprobaron los pliegos y se llamó a licitación para construir un nuevo edificio hospitalario de 732 m² en Zavalla, de una planta en torno a un patio central, con seis consultorios, sala de rayos y área de urgencias (shock room y dos camas de observación). La apertura de ofertas está prevista para el 22 de enero de 2027 a las 12:00, en Ruta 33 y Dorrego, Zavalla; el plazo de ejecución es de 365 días. La obra, financiada por la provincia, incluye un sistema central de oxígeno/gases medicinales y mobiliario (camas eléctricas, camilla para el shock room). El actual SAMCO de Zavalla ya cuenta con un ecógrafo.",
+   "accion": "Empresas constructoras: presentar ofertas antes del 22/1/2027 a las 12:00 en Ruta 33 y Dorrego, Zavalla. Proveedores de equipamiento hospitalario: seguir la adjudicación para el mobiliario clínico y el sistema de gases medicinales.",
+   "fuente": {
+    "nombre": "La Capital (reproducido por Examedia)",
+    "url": "https://www.examedia.com.ar/portada/post/88364647"
+   },
+   "licitaciones": [
+    {
+     "numero": "Resolución 982/2026 (Dipai)",
+     "objeto": "Construcción de nuevo edificio hospitalario en Zavalla (732 m², seis consultorios, sala de rayos, área de urgencias)",
+     "apertura": "2027-01-22",
+     "hora": "12:00",
+     "monto": "$3.604.000.000",
+     "lugar": "Ruta 33 y Dorrego, Zavalla (Dipai)",
+     "rubro": "otros",
+     "trad": {
+      "en": {
+       "objeto": "Construction of a new 732 m² hospital building in Zavalla (six consulting rooms, X-ray room, emergency area)"
+      }
+     }
+    }
+   ],
+   "etapa": "nueva",
+   "renglones_total": 1,
+   "claves": [
+    "Resolución 982/2026",
+    "Dipai-Zavalla-hospital-2026"
+   ],
+   "trad": {
+    "en": {
+     "titulo": "Santa Fe tenders construction of a new public hospital in Zavalla",
+     "resumen": "Under Resolution 982/2026 (25 Nov 2026) of Santa Fe's Ministry of Public Works, the bidding documents were approved and a tender called to build a new 732 m² single-floor hospital building in Zavalla around a central courtyard, with six consulting rooms, an X-ray room and an emergency area (a shock room and two observation beds). Bid opening is set for 22 January 2027 at 12:00, at Ruta 33 y Dorrego, Zavalla; the execution period is 365 days. The province-funded project includes a central medical-gas/oxygen system and furniture (electric beds, a shock-room stretcher). Zavalla's existing SAMCO clinic already has an ultrasound machine.",
+     "accion": "Construction companies: submit bids before 22 Jan 2027 at 12:00 at Ruta 33 y Dorrego, Zavalla. Hospital-furniture suppliers: follow the award for clinical furniture and the medical-gas system."
+    }
+   }
+  },
+  {
+   "id": "ar-anmat-disposicion-8165-2026-distribuidoras",
+   "nivel": "amarillo",
+   "tipo": "otro",
+   "rubro": "otros",
+   "fecha": "2026-12-28",
+   "ambito": "Nacional",
+   "organismo": "ANMAT",
+   "titulo": "ANMAT unifica en un solo régimen las habilitaciones de droguerías, distribuidoras y operadores logísticos de medicamentos y productos médicos",
+   "resumen": "Mediante la Disposición 8165/2026, publicada en el Boletín Oficial el 28/12/2026 y vigente desde el 29/12/2026, ANMAT fusionó los regímenes antes separados de habilitación para droguerías, distribuidores, operadores logísticos y empresas de tecnología médica, incluyendo productos médicos y diagnósticos de uso in vitro. El nuevo régimen exige trazabilidad, condiciones de almacenamiento y transporte, cadena de frío, sistemas de calidad, documentación y gestión de retiros de mercado. La habilitación dura cinco años y se renueva por declaración jurada, sujeta a inspecciones. Las habilitaciones vigentes mantienen su validez; las renovaciones y modificaciones deben ajustarse al nuevo régimen. Los distribuidores exclusivos de dispositivos médicos pueden inscribirse por declaración jurada, y los distribuidores de medicamentos ya habilitados pueden sumar dispositivos sin una nueva inscripción. Quedan excluidos los fabricantes e importadores ya autorizados por ANMAT (para su propio stock) y la venta directa al público.",
+   "accion": "Droguerías, distribuidores, operadores logísticos y distribuidores de dispositivos médicos: revisar los nuevos requisitos de trazabilidad, cadena de frío y documentación antes de la próxima renovación de su habilitación.",
+   "fuente": {
+    "nombre": "Infobae",
+    "url": "https://www.infobae.com/sociedad/2026/12/28/la-anmat-cambio-el-esquema-de-habilitaciones-para-las-distribuidoras-de-medicamentos/"
+   },
+   "trad": {
+    "en": {
+     "titulo": "ANMAT merges drug, device and logistics distributor licensing into a single regime",
+     "resumen": "Under Disposición 8165/2026, published in the Boletín Oficial on 28 Dec 2026 and in force since 29 Dec 2026, ANMAT merged the previously separate licensing regimes for drug wholesalers, distributors, logistics operators and medical-technology companies, including medical devices and in-vitro diagnostics. The new regime requires traceability, storage and transport conditions, cold-chain management, quality systems, documentation and recall management. Licenses last five years and are renewed by sworn declaration, subject to inspections. Existing licenses keep their validity; renewals and changes must follow the new regime. Exclusive device distributors can register by sworn declaration, and already-licensed drug distributors can add devices without a new registration. Manufacturers and importers already authorized by ANMAT (for their own stock) and direct retail sales are excluded.",
+     "accion": "Drug wholesalers, distributors, logistics operators and medical-device distributors: review the new traceability, cold-chain and documentation requirements before their next license renewal."
+    }
+   }
   }
  ]
 }
