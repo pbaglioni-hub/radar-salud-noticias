@@ -266,3 +266,18 @@ Dónde buscar (además de los portales de compras de cada país):
 - México: ComprasMX/DOF (IMSS, ISSSTE, compra consolidada de insulinas y tiras); COFEPRIS.
 
 Nivel: rojo para alertas o retiros de productos de diabetes; amarillo para licitaciones abiertas, faltantes y cambios regulatorios en trámite; verde para programas, coberturas y adjudicaciones.
+
+## Alertas rojas: búsquedas y fuentes que funcionan (agregado 01/01/2027 a pedido de Pablo)
+Todos los días, los 6 países. Ventana: últimos 7 días (no 3: muchas se difunden con demora). Sumar siempre mes y año a la búsqueda.
+- Nivel rojo: retiro, prohibición, falsificación, robo, incautación o aviso de seguridad de un dispositivo o medicamento. Normas, fallos y cambios de cobertura van en amarillo.
+- Prioridad: dispositivos cardiovasculares, otros dispositivos, medicamentos hospitalarios, resto. No cargar alimentos ni cosméticos sueltos.
+- Cada alerta lleva producto, lote, empresa, motivo y número de norma. Lo que la fuente no diga se omite o se aclara. Preferir el documento oficial; si solo hay prensa, poner la nota como fuente.
+- Duplicados: grep por número de norma, lote y marca en TODOS los niveles (una alerta puede estar cargada en amarillo).
+
+Búsquedas por país:
+- Italia (2): "AIFA ritiro lotti farmaco <mes año>" y "Ministero della Salute avviso sicurezza dispositivo Data di ricezione <mes año>". El sitio salute.gov.it bloquea la lectura directa: usar lo que muestre el buscador. Directo: https://www.gov.sm/pub1/GovSM/Authority-Sanitaria/Avvisi-di-Sicurezza.html (San Marino reenvía avisos de las filiales italianas; cargar solo si la carta dice que aplica a Italia), https://www.ilfarmacistaonline.it/lavoro-e-professioni/ y https://www.omceoge.it/home9/item/category/notizie-dall-aifa/ (retiros AIFA). Regione Lazio publica los PDF de AIFA. Además, NAS: "NAS sequestro dispositivi medici farmaci <mes año>" (rotar con las otras dos).
+- Argentina (1): "ANMAT prohíbe disposición Boletín Oficial <día mes año>".
+- Brasil (1): "Anvisa proíbe recolhimento suspende lote <mes año>". La norma está en in.gov.br (Resolução-RE).
+- Chile (1): "ISP alerta retiro del mercado <mes año>". Alertas en ispch.cl/alerta.
+- España (1): "AEMPS retirada alerta productos sanitarios medicamentos <mes año>". Directo: https://www.aemps.gob.es/
+- México (1): "COFEPRIS alerta sanitaria <mes año>".

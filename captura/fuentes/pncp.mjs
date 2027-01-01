@@ -139,32 +139,50 @@ export async function capturar(store, { dias = 2, log = console.log, maxPorModal
 }
 
 // Proceso 3: seguimiento de lo que ya tenemos (resultados, atas, cambios) hasta 180 días.
-export async function seguir(store, { log = console.log, hasta = Infinity } = {}) {
+export async function seguir(store, { log = console.log, hasta = Infinity, pausaMs = 60000 } = {}) {
   const limite = new Date(Date.now() - 180 * 86400000).toISOString().slice(0, 10);
   const abiertos = store.abiertos('br', 'PNCP').filter((p) => (p.fechaPublicacion || p.detectado) >= limite)
     // Primero los que hace más que no se revisan, así un corte por tiempo no deja siempre afuera a los mismos.
     .sort((a, b) => (a.seguido || '').localeCompare(b.seguido || ''));
-  let cambios = 0, seguidas = 0, revisados = 0;
+  let cambios = 0, seguidas = 0, revisados = 0, pausas = 0, excluidas = 0;
   for (const p of abiertos) {
     // Con el portal lento se corta a tiempo para guardar lo hecho; el resto queda para la próxima corrida.
     if (Date.now() > hasta) {
       log(`PNCP seguimiento: corte por tiempo, quedan ${abiertos.length - revisados} para la próxima corrida`);
       break;
     }
-    const ctrl = p.claves.find((k) => k.startsWith('pncp:'))?.slice(5);
-    const m = ctrl?.match(/^(\d{14})-\d+-(\d+)\/(\d{4})$/);
-    if (!m) continue;
-    const [, cnpj, seq, ano] = m;
-    const c = await pedir(`${CONSULTA}/orgaos/${cnpj}/compras/${ano}/${Number(seq)}`).then((x) => ((seguidas = 0), x), () => (seguidas++, null));
-    // Si el portal no contesta, se corta acá en vez de esperar horas.
-    if (seguidas >= 5) throw new Error(`PNCP dejó de responder en el seguimiento (${revisados} de ${abiertos.length} revisados)`);
+    // Un proceso puede tener más de un número (lo borran y lo publican de nuevo): se prueba del último al primero.
+    const nums = p.claves.map((k) => k.match(/^pncp:(\d{14})-\d+-(\d+)\/(\d{4})$/)).filter(Boolean).reverse();
+    if (!nums.length) continue;
+    let c = null;
+    try {
+      for (const [, cnpj, seq, ano] of nums) {
+        c = await pedir(`${CONSULTA}/orgaos/${cnpj}/compras/${ano}/${Number(seq)}`);
+        if (c && !c.excluida) break;
+      }
+      seguidas = 0;
+    } catch (e) {
+      seguidas++;
+      log(`PNCP seguimiento ${p.id}: ${e.message}`);
+    }
     revisados++;
-    if (!c) continue;
     p.seguido = new Date().toISOString();
+    // Si el portal no contesta, se le da un minuto; a la quinta pausa se corta en vez de esperar horas.
+    if (seguidas >= 5) {
+      if (++pausas >= 5) throw new Error(`PNCP dejó de responder en el seguimiento (${revisados} de ${abiertos.length} revisados)`);
+      seguidas = 0;
+      await new Promise((r) => setTimeout(r, pausaMs));
+    }
+    if (!c) continue;
+    if (c.excluida) {
+      p.situacion = 'Excluida';
+      excluidas++;
+      continue;
+    }
     const proc = await procesarCompra(c, store, log, { forzar: true }).catch(() => null);
     if (!proc) continue;
     if (p.actualizacionFuente && proc.actualizacionFuente !== p.actualizacionFuente && proc.etapa === p.etapa) proc.detalleCambio = 'Modificación publicada en PNCP';
     if (store.guardar(proc)) cambios++;
   }
-  log(`PNCP seguimiento: ${revisados} de ${abiertos.length} procesos revisados, ${cambios} con cambios`);
+  log(`PNCP seguimiento: ${revisados} de ${abiertos.length} procesos revisados, ${cambios} con cambios, ${excluidas} borrados del portal`);
 }

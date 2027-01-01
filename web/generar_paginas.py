@@ -161,6 +161,25 @@ todas = [BASE + '/', BASE + '/privacidad/', BASE + '/privacy/'] + urls
 (SALIDA / 'urls.txt').write_text('\n'.join(todas) + '\n', encoding='utf-8')
 print(len(todas), 'urls;', indice)
 
+# llms.txt: resumen del sitio para asistentes de IA (https://llmstxt.org)
+en_sitio = set(urls)
+llms = ['# Radar Salud', '',
+        '> App y sitio web con licitaciones públicas de salud, adjudicaciones con precios y alertas sanitarias de Argentina, Brasil, Chile, España, Italia y México, para empresas que venden a hospitales.', '',
+        'Radar Salud (en App Store: "Radar Regulatorio de Salud") está hecho para distribuidores, importadores, fabricantes y laboratorios. Reúne datos de portales oficiales de compras y de reguladores (ANMAT, ANVISA, ISP, AEMPS, AIFA, Ministero della Salute y COFEPRIS). Especialidades: cardiovascular, diabetes, diagnóstico por imágenes, cirugía general y traumatología. Ofrece información, no asesoramiento legal: hay que verificar siempre el pliego y la norma oficial.', '',
+        'English: Radar Salud tracks public healthcare tenders, contract awards with prices, and regulatory alerts in six countries for medical device and pharmaceutical suppliers.', '',
+        '## Licitaciones y alertas por país', '']
+for slug, suf, nombre, frase, portales in PAISES:
+    llms.append(f'- [{nombre}]({BASE}/licitaciones/{slug}/): {frase}. Fuentes: {portales}')
+llms += ['', '## Por especialidad', '']
+for slug, suf, nombre, frase, portales in PAISES:
+    for r, txt in RUBROS.items():
+        u = f'{BASE}/licitaciones/{slug}/{r}/'
+        if u in en_sitio:
+            llms.append(f'- [{nombre}: licitaciones {txt}]({u})')
+llms += ['', '## La app', '', f'- [Inicio]({BASE}/): qué hace, planes y contacto', f'- [Descargar en App Store]({APP})',
+         '', '## Optional', '', f'- [Política de privacidad]({BASE}/privacidad/)', f'- [Mapa del sitio]({BASE}/sitemap.xml): todas las noticias y licitaciones', '']
+(SALIDA / 'llms.txt').write_text('\n'.join(llms), encoding='utf-8')
+
 # --- Ejemplos reales en la portada (pedido de Pablo 21/12/2026) ---
 def _cargar(suf):
     d = json.load(open(REPO / f'noticias{suf}.json', encoding='utf-8'))['noticias']

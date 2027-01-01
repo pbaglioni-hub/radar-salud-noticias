@@ -270,15 +270,17 @@ function adjudicacionesDe(p) {
 }
 
 const resumen = {};
+// Compras anuladas, revocadas o borradas del portal: no se muestran como licitaciones.
+const caida = (p) => /anulad|revogad|exclu/i.test(p.situacion || '');
 for (const [pais, [fNot, fAdj]] of Object.entries(ARCH)) {
   const fp = path.join(DATOS, `procesos-${pais}.json`);
   if (!fs.existsSync(fp)) continue;
-  const procs = leer(fp).procesos.filter((p) => (p.actualizado || '') >= desde && p.renglones?.length);
+  const procs = leer(fp).procesos.filter((p) => (p.actualizado || '') >= desde && p.renglones?.length && !caida(p));
   const not = leer(path.join(RAIZ, fNot));
   const adj = leer(path.join(RAIZ, fAdj));
   // Limpieza: noticias/adjudicaciones automáticas cuyo proceso ya no está en la captura (filtro más fino).
   const pami = pais === 'ar' ? dePami(leer(fp).procesos, JSON.stringify(not.noticias.filter((x) => !x.automatica && /PAMI/.test(x.organismo)))) : [];
-  const vigentes = new Set([...leer(fp).procesos.flatMap((p) => porRubro(p).map((g) => g.idNoticia)), ...pami.map((n) => n.id)]);
+  const vigentes = new Set([...leer(fp).procesos.filter((p) => !caida(p)).flatMap((p) => porRubro(p).map((g) => g.idNoticia)), ...pami.map((n) => n.id)]);
   const idsProceso = leer(fp).procesos.map((p) => p.id);
   const antesN = not.noticias.length, antesA = adj.adjudicaciones.length;
   not.noticias = not.noticias.filter((x) => !x.automatica || vigentes.has(x.id));

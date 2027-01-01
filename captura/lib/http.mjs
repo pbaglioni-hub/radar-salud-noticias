@@ -17,6 +17,8 @@ export async function pedir(url, { metodo = 'GET', cuerpo, intentos = 3, pausa =
       clearTimeout(t);
       if (r.status === 204) return null;
       if (r.status === 404) return null;
+      // 410: el portal borró ese dato a propósito; no es una caída y no sirve reintentar.
+      if (r.status === 410) return { excluida: true };
       if (!r.ok) throw new Error(`HTTP ${r.status}`);
       const txt = await r.text();
       return txt ? JSON.parse(txt) : null;
