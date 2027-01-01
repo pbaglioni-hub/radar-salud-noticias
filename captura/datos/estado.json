@@ -1,11 +1,12 @@
 {
  "ultimaCorrida": {
-  "fecha": "2027-01-01T04:43:56.148Z",
+  "fecha": "2027-01-01T04:45:23.444Z",
   "dias": 2,
-  "segundos": 155,
-  "cambios": 4,
+  "segundos": 240,
+  "cambios": 9,
   "errores": [
-   "COMPR.AR: COMPR.AR HTTP 503"
+   "COMPR.AR: COMPR.AR HTTP 503",
+   "PNCP seguimiento: PNCP dejó de responder en el seguimiento (11 de 810 revisados)"
   ]
  },
  "placsp": {
@@ -21,6 +22,6 @@
   "completo": true
  },
  "pncp": {
-  "ok": "2026-12-31T15:45:46.605Z"
+  "ok": "2027-01-01T04:43:58.261Z"
  }
 }

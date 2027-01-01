@@ -1,6 +1,398 @@
 {
- "actualizado": "2026-12-31",
+ "actualizado": "2027-01-01",
  "procesos": [
+  {
+   "id": "br-pncp-08778268000160-1-000805-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:08778268000160-1-000805/2026",
+    "proc:08778268000160:25.300.012326.2026"
+   ],
+   "titulo": "AQUISIÇÃO DE MATERIAL MEDICO HOSPITALAR",
+   "comprador": "UNIDADE DE PRONTO ATENDIMENTO UPA 24 HORAS DO MUNICÍPIO DE PRINCESA ISABEL_UPA PRINCESAISABEL",
+   "organismo": "SECRETARIA DE ESTADO DA SAUDE - SES",
+   "lugar": "Princesa Isabel - PB",
+   "modalidad": "Dispensa",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-31",
+   "fechaApertura": null,
+   "fechaCierre": null,
+   "montoEstimado": 14985.85,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/08778268000160/2026/805",
+   "renglonesTotal": 30,
+   "renglones": [
+    {
+     "numero": "Item 29",
+     "descripcion": "FITA de teste glicemia, através de aparelho (glicometro)(glicosimetro) on-call plus.",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 400,
+     "unidad": "Un",
+     "valorUnitarioEstimado": 1.18,
+     "valorTotalEstimado": 472,
+     "estado": "Homologado",
+     "adjudicado": {
+      "proveedor": "J. J. DISTRIBUIDORA DE PRODUTOS HOSPITALARES LTDA EPP",
+      "valorUnitario": 1.15,
+      "valorTotal": 460,
+      "fecha": "2026-12-31"
+     }
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Ato que autoriza a Contratação Direta",
+     "tipo": "Ato que autoriza a Contratação Direta",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08778268000160/compras/2026/805/arquivos/1",
+     "fecha": "2026-12-31"
+    }
+   ],
+   "ganadores": [
+    "J. J. DISTRIBUIDORA DE PRODUTOS HOSPITALARES LTDA EPP"
+   ],
+   "etapa": "adjudicacion",
+   "actualizacionFuente": "2026-12-31T02:00:08",
+   "historial": [
+    {
+     "fecha": "2026-12-31",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-31",
+     "etapa": "adjudicacion",
+     "detalle": "Modificación publicada en PNCP"
+    },
+    {
+     "fecha": "2027-01-01",
+     "etapa": "adjudicacion",
+     "detalle": "Modificación publicada en PNCP"
+    }
+   ],
+   "detectado": "2026-12-31",
+   "actualizado": "2027-01-01"
+  },
+  {
+   "id": "br-pncp-10907425000132-1-000028-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:10907425000132-1-000028/2026",
+    "proc:10907425000132:025/2026"
+   ],
+   "titulo": "REGISTRO DE PREÇOS PARA FUTURA(S) E EVENTUAL(IS) CONTRATAÇÃO(ÕES) DE EMPRESA(S) PARA FORNECIMENTO DE “MATERIAIS E INSUMOS ODONTOLÓGICOS DIVERSOS”, DESTINADOS AOS ATENDIMENTOS ODONTOLÓGICOS REALIZADOS NAS UNIDADES DE SAÚDE DO MUNICÍPIO, COM ENTREGAS PARCELADAS E CONFORME DEMANDA, DURANTE 12(DOZE) MESES, TUDO EM CONFORMIDADE COM SOLICITAÇÃO EXPRESSA DA SECRETARIA DE SAÚDE",
+   "comprador": "FUNDO MUNICIPAL DE SAUDE DE CABROBÓ",
+   "organismo": "FUNDO MUNICIPAL DE SAUDE",
+   "lugar": "Cabrobó - PE",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-31",
+   "fechaApertura": "2027-01-05T08:00",
+   "fechaCierre": "2027-01-18T08:00",
+   "montoEstimado": 874126.81,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/10907425000132/2026/28",
+   "renglonesTotal": 230,
+   "renglones": [
+    {
+     "numero": "Item 71",
+     "descripcion": "FIO  DE  SUTURA NYLON 5-0/2MM.    EMBALAGEM COM      24      UNIDADES. COM  AGULHA  1/2  CT   - 1,5CM.  5-0.  VALIDADE\nMINIMA 1 ANO.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 100,
+     "unidad": "CX",
+     "valorUnitarioEstimado": 57.22,
+     "valorTotalEstimado": 5722,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 72",
+     "descripcion": "FIO  DE  SUTURA NYLON 4-0/2MM.    EMBALAGEM COM      24      UNIDADES. COM  AGULHA  1/2  CT  - 1,5CM. 5-0. VALIDADE\nMINIMA 1 ANO.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 100,
+     "unidad": "CX",
+     "valorUnitarioEstimado": 59.69,
+     "valorTotalEstimado": 5969,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 81",
+     "descripcion": "LÂMINA  DE  BISTURI 12D  DE AÇO  INOX. VALIDADE  MÍNIMA DE 1 ANO.",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 10,
+     "unidad": "CX",
+     "valorUnitarioEstimado": 33.56,
+     "valorTotalEstimado": 335.6,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 109",
+     "descripcion": "CABO DE BISTURI N 3",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 100,
+     "unidad": "UND",
+     "valorUnitarioEstimado": 9.97,
+     "valorTotalEstimado": 997,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 159",
+     "descripcion": "FILME RADIOGRÁFICO ADULTO PERIAPICAL CX COM 150. VALIDADE\nMINIMA 1 ANO.",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cantidad": 80,
+     "unidad": "CX",
+     "valorUnitarioEstimado": 192.11,
+     "valorTotalEstimado": 15368.8,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 161",
+     "descripcion": "LAMINA BISTURI 15 C",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cantidad": 100,
+     "unidad": "CX",
+     "valorUnitarioEstimado": 36.89,
+     "valorTotalEstimado": 3689,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 230",
+     "descripcion": "POSICIONADOR RADIOGRAFICO     CONE\nENDO+  ESTERILIZACAO QUIMICA",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cantidad": 5,
+     "unidad": "KIT",
+     "valorUnitarioEstimado": 96.46,
+     "valorTotalEstimado": 482.3,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "EDITAL__PREGO_014SRP__ODONTOLGICO_FMS___PA_0252026FMS",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/10907425000132/compras/2026/28/arquivos/1",
+     "fecha": "2026-12-31"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-31T12:40:00",
+   "historial": [
+    {
+     "fecha": "2027-01-01",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2027-01-01",
+   "actualizado": "2027-01-01"
+  },
+  {
+   "id": "br-pncp-15126437000305-1-000092-2027",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:15126437000305-1-000092/2027",
+    "proc:15126437000305:23872.008553/2026-94"
+   ],
+   "titulo": "Registro de Preços para a aquisição de dispositivos médicos - Insumos para Reabilitação e Materiais Pedagógicos, a fim de atender às necessidades do Hospital Universitário da Universidade Federal do Amapá (HU-UNIFAP) UASG 156956, ao qual sua gestão é realizada pela HU Brasil, por um período de 12 (doze) meses, conforme especificações do Termo de referência.",
+   "comprador": "HOSPITAL UNIV DA UNIVERSIDADE FEDERAL AMAPA",
+   "organismo": "EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH",
+   "lugar": "Macapá - AP",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-31",
+   "fechaApertura": "2027-01-05T08:00",
+   "fechaCierre": "2027-01-15T09:00",
+   "montoEstimado": 0,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/15126437000305/2027/92",
+   "renglonesTotal": 81,
+   "renglones": [
+    {
+     "numero": "Item 31",
+     "descripcion": "Eletrodo Uso Médico aplicação 1: p/ eletroestimulação do assoalho pélvico, modelo: via anal, tipo: cilíndrico, material sensor: silicone, dimensões: cerca de 10 x 1,5, acessório: c/ cabo compatível c/ equipamento, esterilidade: reutilizável Eletrodo para ELETROESTIMULAÇÃO do assoalho pélvico, modelo via ANAL, DIMENSÕES: cerca de 10 cm de comprimento x 1,5 cm de diâmetro, tipo cilíndrico, sensor de",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cantidad": 10,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    },
+    {
+     "numero": "Item 32",
+     "descripcion": "Eletrodo Uso Médico aplicação 1: p/ eletroestimulação do assoalho pélvico, modelo: via vaginal, tipo: cilíndrico, material sensor: silicone, dimensões: cerca de 20 x 2, acessório: c/ cabo compatível c/ equipamento, esterilidade: reutilizável Eletrodo para ELETROESTIMULAÇÃO do assoalho pélvico, modelo via VAGINAL, DIMENSÕES: cerca de 20 cm de comprimento x 2 cm de diâmetro, tipo cilíndrico, sensor ",
+     "especialidad": "marcapasos",
+     "rubro": "cardiovascular",
+     "cantidad": 10,
+     "unidad": "Unidade",
+     "valorUnitarioEstimado": 0,
+     "valorTotalEstimado": 0,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "Edital e anexos.zip",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/15126437000305/compras/2027/92/arquivos/1",
+     "fecha": "2026-12-31"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-31T12:51:00",
+   "historial": [
+    {
+     "fecha": "2027-01-01",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2027-01-01",
+   "actualizado": "2027-01-01"
+  },
+  {
+   "id": "br-pncp-07954480000179-1-028344-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:07954480000179-1-028344/2026",
+    "proc:07954480000179:24001064962202692"
+   ],
+   "titulo": "REGISTRO DE PREÇO - MEDICAMENTO",
+   "comprador": "SECRETARIA DA SAUDE",
+   "organismo": "ESTADO DO CEARA",
+   "lugar": "Fortaleza - CE",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-31",
+   "fechaApertura": "2027-01-08T08:00",
+   "fechaCierre": "2027-01-21T09:00",
+   "montoEstimado": 28695234.55,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/07954480000179/2026/28344",
+   "renglonesTotal": 8,
+   "renglones": [
+    {
+     "numero": "Item 3",
+     "descripcion": "GLICLAZIDA, 60MG, COMPRIMIDO DE LIBERACAO PROLONGADA, UNIDADE 1.0 COMPRIMIDO",
+     "especialidad": "diabetes",
+     "rubro": "diabetes",
+     "cantidad": 30357348,
+     "unidad": "UNIDADE 1.0 COMPRIMIDO",
+     "valorUnitarioEstimado": 0.22,
+     "valorTotalEstimado": 6809153.16,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "PE20261566SESA.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/07954480000179/compras/2026/28344/arquivos/1",
+     "fecha": "2026-12-31"
+    },
+    {
+     "titulo": "ANEXO DE ITENS_PREGAO_20261566.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/07954480000179/compras/2026/28344/arquivos/2",
+     "fecha": "2026-12-31"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-31T13:01:14",
+   "historial": [
+    {
+     "fecha": "2027-01-01",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2027-01-01",
+   "actualizado": "2027-01-01"
+  },
+  {
+   "id": "br-pncp-07954480000179-1-028345-2026",
+   "pais": "br",
+   "fuentes": [
+    "PNCP"
+   ],
+   "claves": [
+    "pncp:07954480000179-1-028345/2026",
+    "proc:07954480000179:24001111508202557"
+   ],
+   "titulo": "Aquisição de material médico-hospitalar destinado à realização de procedimentos de hemodinâmica e neurorradiologia intervencionista no Hospital Geral de Fortaleza",
+   "comprador": "HOSPITAL GERAL DE FORTALEZA",
+   "organismo": "ESTADO DO CEARA",
+   "lugar": "Fortaleza - CE",
+   "modalidad": "Pregão - Eletrônico",
+   "situacion": "Divulgada no PNCP",
+   "fechaPublicacion": "2026-12-31",
+   "fechaApertura": "2027-01-07T08:00",
+   "fechaCierre": "2027-01-20T09:00",
+   "montoEstimado": 4941310.05,
+   "moneda": "BRL",
+   "url": "https://pncp.gov.br/app/editais/07954480000179/2026/28345",
+   "renglonesTotal": 2,
+   "renglones": [
+    {
+     "numero": "Item 2",
+     "descripcion": "MICROCATETER, PARA EMBOLIZACAO COM MARCACAO DISTAL, COM APLICACAO EM NEURORADIOLOGIA INTERVENCIONISTA, COMPATIVEL COM O CATETER DE ACESSO DISTAL/CATETER DE ASPIRACAO EM PROCEDIMENTO DE RETIRADA DE TROMBO, LUMEN UNICO, PONTA ARREDONDADA PARA DESEMPENHO SUAVE E ATRAUMATICO, CATETER COM LUMEN INTERNO SUPERIOR A 0,060, EMBALAGEM 1.0 UNIDADE",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cantidad": 500,
+     "unidad": "EMBALAGEM 1.0 UNIDADE",
+     "valorUnitarioEstimado": 4780,
+     "valorTotalEstimado": 2390000,
+     "estado": "Em andamento"
+    }
+   ],
+   "anexos": [
+    {
+     "titulo": "PE20261804SESA.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/07954480000179/compras/2026/28345/arquivos/1",
+     "fecha": "2026-12-31"
+    },
+    {
+     "titulo": "ANEXO DE ITENS_PREGAO_20261804.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/07954480000179/compras/2026/28345/arquivos/2",
+     "fecha": "2026-12-31"
+    }
+   ],
+   "ganadores": [],
+   "etapa": "nueva",
+   "actualizacionFuente": "2026-12-31T19:40:03",
+   "historial": [
+    {
+     "fecha": "2027-01-01",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2027-01-01",
+   "actualizado": "2027-01-01"
+  },
   {
    "id": "br-pncp-94444346000122-1-000006-2027",
    "pais": "br",
@@ -1279,7 +1671,8 @@
     }
    ],
    "detectado": "2026-12-31",
-   "actualizado": "2026-12-31"
+   "actualizado": "2026-12-31",
+   "seguido": "2027-01-01T04:44:53.890Z"
   },
   {
    "id": "br-pncp-04632212000142-1-000255-2026",
@@ -1600,7 +1993,8 @@
     }
    ],
    "detectado": "2026-12-31",
-   "actualizado": "2026-12-31"
+   "actualizado": "2026-12-31",
+   "seguido": "2027-01-01T04:44:55.715Z"
   },
   {
    "id": "br-pncp-08241754010965-1-000001-2027",
@@ -1675,7 +2069,8 @@
     }
    ],
    "detectado": "2026-12-31",
-   "actualizado": "2026-12-31"
+   "actualizado": "2026-12-31",
+   "seguido": "2027-01-01T04:44:58.494Z"
   },
   {
    "id": "br-pncp-08241754011503-1-000014-2026",
@@ -1738,7 +2133,8 @@
     }
    ],
    "detectado": "2026-12-31",
-   "actualizado": "2026-12-31"
+   "actualizado": "2026-12-31",
+   "seguido": "2027-01-01T04:45:00.332Z"
   },
   {
    "id": "br-pncp-01005727000124-1-000353-2026",
@@ -1795,7 +2191,8 @@
     }
    ],
    "detectado": "2026-12-31",
-   "actualizado": "2026-12-31"
+   "actualizado": "2026-12-31",
+   "seguido": "2027-01-01T04:45:02.190Z"
   },
   {
    "id": "br-pncp-46374500000194-1-000175-2027",
@@ -1852,7 +2249,8 @@
     }
    ],
    "detectado": "2026-12-31",
-   "actualizado": "2026-12-31"
+   "actualizado": "2026-12-31",
+   "seguido": "2027-01-01T04:45:04.018Z"
   },
   {
    "id": "br-pncp-12009169000191-1-000005-2026",
@@ -1959,7 +2357,8 @@
     }
    ],
    "detectado": "2026-12-31",
-   "actualizado": "2026-12-31"
+   "actualizado": "2026-12-31",
+   "seguido": "2027-01-01T04:45:05.867Z"
   },
   {
    "id": "br-pncp-42498600000171-1-005527-2026",
@@ -6105,76 +6504,6 @@
      "fecha": "2026-12-31",
      "etapa": "adjudicacion",
      "detalle": "Detectado"
-    }
-   ],
-   "detectado": "2026-12-31",
-   "actualizado": "2026-12-31"
-  },
-  {
-   "id": "br-pncp-08778268000160-1-000805-2026",
-   "pais": "br",
-   "fuentes": [
-    "PNCP"
-   ],
-   "claves": [
-    "pncp:08778268000160-1-000805/2026",
-    "proc:08778268000160:25.300.012326.2026"
-   ],
-   "titulo": "AQUISIÇÃO DE MATERIAL MEDICO HOSPITALAR",
-   "comprador": "UNIDADE DE PRONTO ATENDIMENTO UPA 24 HORAS DO MUNICÍPIO DE PRINCESA ISABEL_UPA PRINCESAISABEL",
-   "organismo": "SECRETARIA DE ESTADO DA SAUDE - SES",
-   "lugar": "Princesa Isabel - PB",
-   "modalidad": "Dispensa",
-   "situacion": "Divulgada no PNCP",
-   "fechaPublicacion": "2026-12-31",
-   "fechaApertura": null,
-   "fechaCierre": null,
-   "montoEstimado": 14985.85,
-   "moneda": "BRL",
-   "url": "https://pncp.gov.br/app/editais/08778268000160/2026/805",
-   "renglonesTotal": 30,
-   "renglones": [
-    {
-     "numero": "Item 29",
-     "descripcion": "FITA de teste glicemia, através de aparelho (glicometro)(glicosimetro) on-call plus.",
-     "especialidad": "diabetes",
-     "rubro": "diabetes",
-     "cantidad": 400,
-     "unidad": "Un",
-     "valorUnitarioEstimado": 1.18,
-     "valorTotalEstimado": 472,
-     "estado": "Homologado",
-     "adjudicado": {
-      "proveedor": "J. J. DISTRIBUIDORA DE PRODUTOS HOSPITALARES LTDA EPP",
-      "valorUnitario": 1.15,
-      "valorTotal": 460,
-      "fecha": "2026-12-30"
-     }
-    }
-   ],
-   "anexos": [
-    {
-     "titulo": "Ato que autoriza a Contratação Direta",
-     "tipo": "Ato que autoriza a Contratação Direta",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08778268000160/compras/2026/805/arquivos/1",
-     "fecha": "2026-12-31"
-    }
-   ],
-   "ganadores": [
-    "J. J. DISTRIBUIDORA DE PRODUTOS HOSPITALARES LTDA EPP"
-   ],
-   "etapa": "adjudicacion",
-   "actualizacionFuente": "2026-12-31T02:00:08",
-   "historial": [
-    {
-     "fecha": "2026-12-31",
-     "etapa": "nueva",
-     "detalle": "Detectado"
-    },
-    {
-     "fecha": "2026-12-31",
-     "etapa": "adjudicacion",
-     "detalle": "Modificación publicada en PNCP"
     }
    ],
    "detectado": "2026-12-31",

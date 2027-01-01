@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31",
+ "actualizado": "2027-01-01",
  "noticias": [
   {
    "id": "br-pncp-18641263000145-1-000065-2026-diabetes",
@@ -1518,6 +1518,370 @@
      "titulo": "ANVISA recalls all PRO brand dental devices for lack of registration",
      "resumen": "Resolution-RE 5,081, published on 31 December, orders the recall of all batches of the PRO brand, by Pro Performance Products Ltda., and bans their sale, distribution, import, advertising and use. It covers a portable dental X-ray unit, handpieces, a micromotor, a contra-angle, an academic kit and metal brackets. An inspection on 25 November found they were sold without registration or notification.",
      "accion": "Dental distributors: stop sales and set PRO brand stock aside."
+    }
+   }
+  },
+  {
+   "id": "br-pncp-10907425000132-1-000028-2026-cirugia",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cirugia",
+   "etapa": "nueva",
+   "fecha": "2026-12-31",
+   "ambito": "Cabrobó - PE",
+   "organismo": "FUNDO MUNICIPAL DE SAUDE DE CABROBÓ",
+   "titulo": "Cirugía general: FUNDO MUNICIPAL DE SAUDE DE CABROBÓ licita 5 renglones de cirugía general por R$ 16.712,60",
+   "resumen": "FUNDO MUNICIPAL DE SAUDE DE CABROBÓ publicó \"REGISTRO DE PREÇOS PARA FUTURA(S) E EVENTUAL(IS) CONTRATAÇÃO(ÕES) DE EMPRESA(S) PARA FORNECIMENTO DE “MATERIAIS E INSUMOS ODONTOLÓGICOS DIVERSOS”, DESTINADOS AOS ATENDIMENTOS ODONTOLÓGICOS REALIZADOS NAS UNIDADES DE SAÚ…\" (5 de 230 renglones son de cirugía general). Productos: cirugía general. Valor estimado de los renglones de cirugía general: R$ 16.712,60. Cierre de ofertas: 18/1/2027 08:00. Detectado automáticamente en PNCP.",
+   "accion": "Proveedores de cirugía general: revisar los renglones y los anexos y ofertar antes del 18/1/2027.",
+   "licitaciones": [
+    {
+     "numero": "Item 71 (PNCP 10907425000132-1-000028/2026)",
+     "objeto": "FIO  DE  SUTURA NYLON 5-0/2MM.    EMBALAGEM COM      24      UNIDADES. COM  AGULHA  1/2  CT   - 1,5CM.  5-0.  VALIDADE\nMINIMA 1 ANO.",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "FIO  DE  SUTURA NYLON 5-0/2MM.    EMBALAGEM COM      24      UNIDADES. COM  AGULHA  1/2  CT   - 1,5CM.  5-0.  VALIDADE\nMINIMA 1 ANO."
+      }
+     },
+     "apertura": "2027-01-18",
+     "hora": "08:00",
+     "lugar": "PNCP · encerramento das propostas",
+     "monto": "R$ 5.722,00"
+    },
+    {
+     "numero": "Item 72 (PNCP 10907425000132-1-000028/2026)",
+     "objeto": "FIO  DE  SUTURA NYLON 4-0/2MM.    EMBALAGEM COM      24      UNIDADES. COM  AGULHA  1/2  CT  - 1,5CM. 5-0. VALIDADE\nMINIMA 1 ANO.",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "FIO  DE  SUTURA NYLON 4-0/2MM.    EMBALAGEM COM      24      UNIDADES. COM  AGULHA  1/2  CT  - 1,5CM. 5-0. VALIDADE\nMINIMA 1 ANO."
+      }
+     },
+     "apertura": "2027-01-18",
+     "hora": "08:00",
+     "lugar": "PNCP · encerramento das propostas",
+     "monto": "R$ 5.969,00"
+    },
+    {
+     "numero": "Item 81 (PNCP 10907425000132-1-000028/2026)",
+     "objeto": "LÂMINA  DE  BISTURI 12D  DE AÇO  INOX. VALIDADE  MÍNIMA DE 1 ANO.",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "LÂMINA  DE  BISTURI 12D  DE AÇO  INOX. VALIDADE  MÍNIMA DE 1 ANO."
+      }
+     },
+     "apertura": "2027-01-18",
+     "hora": "08:00",
+     "lugar": "PNCP · encerramento das propostas",
+     "monto": "R$ 335,60"
+    },
+    {
+     "numero": "Item 109 (PNCP 10907425000132-1-000028/2026)",
+     "objeto": "CABO DE BISTURI N 3",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "CABO DE BISTURI N 3"
+      }
+     },
+     "apertura": "2027-01-18",
+     "hora": "08:00",
+     "lugar": "PNCP · encerramento das propostas",
+     "monto": "R$ 997,00"
+    },
+    {
+     "numero": "Item 161 (PNCP 10907425000132-1-000028/2026)",
+     "objeto": "LAMINA BISTURI 15 C",
+     "rubro": "cirugia",
+     "trad": {
+      "en": {
+       "objeto": "LAMINA BISTURI 15 C"
+      }
+     },
+     "apertura": "2027-01-18",
+     "hora": "08:00",
+     "lugar": "PNCP · encerramento das propostas",
+     "monto": "R$ 3.689,00"
+    }
+   ],
+   "renglones_total": 230,
+   "claves": [
+    "pncp:10907425000132-1-000028/2026",
+    "proc:10907425000132:025/2026"
+   ],
+   "anexos": [
+    {
+     "titulo": "EDITAL__PREGO_014SRP__ODONTOLGICO_FMS___PA_0252026FMS",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/10907425000132/compras/2026/28/arquivos/1",
+     "fecha": "2026-12-31"
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas) – 10907425000132-1-000028/2026",
+    "url": "https://pncp.gov.br/app/editais/10907425000132/2026/28"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "General surgery: FUNDO MUNICIPAL DE SAUDE DE CABROBÓ tenders 5 general surgery items worth R$ 16.712,60",
+     "resumen": "FUNDO MUNICIPAL DE SAUDE DE CABROBÓ published \"REGISTRO DE PREÇOS PARA FUTURA(S) E EVENTUAL(IS) CONTRATAÇÃO(ÕES) DE EMPRESA(S) PARA FORNECIMENTO DE “MATERIAIS E INSUMOS ODONTOLÓGICOS DIVERSOS”, DESTINADOS AOS ATENDIMENTOS ODONTOLÓGICOS REALIZADOS NAS UNIDADES DE SAÚ…\" (5 of 230 items are general surgery). Products: general surgery. Estimated value of the general surgery items: R$ 16.712,60. Bid deadline: 18/1/2027 08:00. Detected automatically on PNCP.",
+     "accion": "Suppliers of general surgery: review the items and attachments and bid before 18/1/2027."
+    }
+   }
+  },
+  {
+   "id": "br-pncp-10907425000132-1-000028-2026-imagenes",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "imagenes",
+   "etapa": "nueva",
+   "fecha": "2026-12-31",
+   "ambito": "Cabrobó - PE",
+   "organismo": "FUNDO MUNICIPAL DE SAUDE DE CABROBÓ",
+   "titulo": "Diagnóstico por imágenes: FUNDO MUNICIPAL DE SAUDE DE CABROBÓ licita 2 renglones de diagnóstico por imágenes por R$ 15.851,10",
+   "resumen": "FUNDO MUNICIPAL DE SAUDE DE CABROBÓ publicó \"REGISTRO DE PREÇOS PARA FUTURA(S) E EVENTUAL(IS) CONTRATAÇÃO(ÕES) DE EMPRESA(S) PARA FORNECIMENTO DE “MATERIAIS E INSUMOS ODONTOLÓGICOS DIVERSOS”, DESTINADOS AOS ATENDIMENTOS ODONTOLÓGICOS REALIZADOS NAS UNIDADES DE SAÚ…\" (2 de 230 renglones son de diagnóstico por imágenes). Productos: diagnóstico por imágenes. Valor estimado de los renglones de diagnóstico por imágenes: R$ 15.851,10. Cierre de ofertas: 18/1/2027 08:00. Detectado automáticamente en PNCP.",
+   "accion": "Proveedores de diagnóstico por imágenes: revisar los renglones y los anexos y ofertar antes del 18/1/2027.",
+   "licitaciones": [
+    {
+     "numero": "Item 159 (PNCP 10907425000132-1-000028/2026)",
+     "objeto": "FILME RADIOGRÁFICO ADULTO PERIAPICAL CX COM 150. VALIDADE\nMINIMA 1 ANO.",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "FILME RADIOGRÁFICO ADULTO PERIAPICAL CX COM 150. VALIDADE\nMINIMA 1 ANO."
+      }
+     },
+     "apertura": "2027-01-18",
+     "hora": "08:00",
+     "lugar": "PNCP · encerramento das propostas",
+     "monto": "R$ 15.368,80"
+    },
+    {
+     "numero": "Item 230 (PNCP 10907425000132-1-000028/2026)",
+     "objeto": "POSICIONADOR RADIOGRAFICO     CONE\nENDO+  ESTERILIZACAO QUIMICA",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "POSICIONADOR RADIOGRAFICO     CONE\nENDO+  ESTERILIZACAO QUIMICA"
+      }
+     },
+     "apertura": "2027-01-18",
+     "hora": "08:00",
+     "lugar": "PNCP · encerramento das propostas",
+     "monto": "R$ 482,30"
+    }
+   ],
+   "renglones_total": 230,
+   "claves": [
+    "pncp:10907425000132-1-000028/2026",
+    "proc:10907425000132:025/2026"
+   ],
+   "anexos": [
+    {
+     "titulo": "EDITAL__PREGO_014SRP__ODONTOLGICO_FMS___PA_0252026FMS",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/10907425000132/compras/2026/28/arquivos/1",
+     "fecha": "2026-12-31"
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas) – 10907425000132-1-000028/2026",
+    "url": "https://pncp.gov.br/app/editais/10907425000132/2026/28"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Diagnostic imaging: FUNDO MUNICIPAL DE SAUDE DE CABROBÓ tenders 2 imaging items worth R$ 15.851,10",
+     "resumen": "FUNDO MUNICIPAL DE SAUDE DE CABROBÓ published \"REGISTRO DE PREÇOS PARA FUTURA(S) E EVENTUAL(IS) CONTRATAÇÃO(ÕES) DE EMPRESA(S) PARA FORNECIMENTO DE “MATERIAIS E INSUMOS ODONTOLÓGICOS DIVERSOS”, DESTINADOS AOS ATENDIMENTOS ODONTOLÓGICOS REALIZADOS NAS UNIDADES DE SAÚ…\" (2 of 230 items are imaging). Products: diagnostic imaging. Estimated value of the imaging items: R$ 15.851,10. Bid deadline: 18/1/2027 08:00. Detected automatically on PNCP.",
+     "accion": "Suppliers of diagnostic imaging: review the items and attachments and bid before 18/1/2027."
+    }
+   }
+  },
+  {
+   "id": "br-pncp-15126437000305-1-000092-2027",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "cardiovascular",
+   "etapa": "nueva",
+   "fecha": "2026-12-31",
+   "ambito": "Macapá - AP",
+   "organismo": "HOSPITAL UNIV DA UNIVERSIDADE FEDERAL AMAPA",
+   "titulo": "Marcapasos / CRT-P: HOSPITAL UNIV DA UNIVERSIDADE FEDERAL AMAPA licita 2 renglones cardiovasculares",
+   "resumen": "HOSPITAL UNIV DA UNIVERSIDADE FEDERAL AMAPA publicó \"Registro de Preços para a aquisição de dispositivos médicos - Insumos para Reabilitação e Materiais Pedagógicos, a fim de atender às necessidades do Hospital Universitário da Universidade Federal do Amapá (HU-UNIFAP) UA…\" (2 de 81 renglones son cardiovasculares). Productos: marcapasos / CRT-P. Cierre de ofertas: 15/1/2027 09:00. Detectado automáticamente en PNCP.",
+   "accion": "Proveedores de marcapasos / CRT-P: revisar los renglones y los anexos y ofertar antes del 15/1/2027.",
+   "licitaciones": [
+    {
+     "numero": "Item 31 (PNCP 15126437000305-1-000092/2027)",
+     "objeto": "Eletrodo Uso Médico aplicação 1: p/ eletroestimulação do assoalho pélvico, modelo: via anal, tipo: cilíndrico, material sensor: silicone, dimensões: cerca de 10 x 1,5, acessório: c/ cabo compatível c/ equipamento, ester…",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Eletrodo Uso Médico aplicação 1: p/ eletroestimulação do assoalho pélvico, modelo: via anal, tipo: cilíndrico, material sensor: silicone, dimensões: cerca de 10 x 1,5, acessório: c/ cabo compatível c/ equipamento, ester…"
+      }
+     },
+     "apertura": "2027-01-15",
+     "hora": "09:00",
+     "lugar": "PNCP · encerramento das propostas"
+    },
+    {
+     "numero": "Item 32 (PNCP 15126437000305-1-000092/2027)",
+     "objeto": "Eletrodo Uso Médico aplicação 1: p/ eletroestimulação do assoalho pélvico, modelo: via vaginal, tipo: cilíndrico, material sensor: silicone, dimensões: cerca de 20 x 2, acessório: c/ cabo compatível c/ equipamento, este…",
+     "rubro": "cardiovascular",
+     "trad": {
+      "en": {
+       "objeto": "Eletrodo Uso Médico aplicação 1: p/ eletroestimulação do assoalho pélvico, modelo: via vaginal, tipo: cilíndrico, material sensor: silicone, dimensões: cerca de 20 x 2, acessório: c/ cabo compatível c/ equipamento, este…"
+      }
+     },
+     "apertura": "2027-01-15",
+     "hora": "09:00",
+     "lugar": "PNCP · encerramento das propostas"
+    }
+   ],
+   "renglones_total": 81,
+   "claves": [
+    "pncp:15126437000305-1-000092/2027",
+    "proc:15126437000305:23872.008553/2026-94"
+   ],
+   "anexos": [
+    {
+     "titulo": "Edital e anexos.zip",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/15126437000305/compras/2027/92/arquivos/1",
+     "fecha": "2026-12-31"
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas) – 15126437000305-1-000092/2027",
+    "url": "https://pncp.gov.br/app/editais/15126437000305/2027/92"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Pacemakers / CRT-P: HOSPITAL UNIV DA UNIVERSIDADE FEDERAL AMAPA tenders 2 cardiovascular items",
+     "resumen": "HOSPITAL UNIV DA UNIVERSIDADE FEDERAL AMAPA published \"Registro de Preços para a aquisição de dispositivos médicos - Insumos para Reabilitação e Materiais Pedagógicos, a fim de atender às necessidades do Hospital Universitário da Universidade Federal do Amapá (HU-UNIFAP) UA…\" (2 of 81 items are cardiovascular). Products: pacemakers / CRT-P. Bid deadline: 15/1/2027 09:00. Detected automatically on PNCP.",
+     "accion": "Suppliers of pacemakers / CRT-P: review the items and attachments and bid before 15/1/2027."
+    }
+   }
+  },
+  {
+   "id": "br-pncp-07954480000179-1-028344-2026-diabetes",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "diabetes",
+   "etapa": "nueva",
+   "fecha": "2026-12-31",
+   "ambito": "Fortaleza - CE",
+   "organismo": "SECRETARIA DA SAUDE",
+   "titulo": "Diabetes: SECRETARIA DA SAUDE licita 1 renglón de diabetes por R$ 6.809.153,16",
+   "resumen": "SECRETARIA DA SAUDE publicó \"REGISTRO DE PREÇO - MEDICAMENTO\" (1 de 8 renglones son de diabetes). Productos: diabetes. Valor estimado de los renglones de diabetes: R$ 6.809.153,16. Cierre de ofertas: 21/1/2027 09:00. Detectado automáticamente en PNCP.",
+   "accion": "Proveedores de diabetes: revisar los renglones y los anexos y ofertar antes del 21/1/2027.",
+   "licitaciones": [
+    {
+     "numero": "Item 3 (PNCP 07954480000179-1-028344/2026)",
+     "objeto": "GLICLAZIDA, 60MG, COMPRIMIDO DE LIBERACAO PROLONGADA, UNIDADE 1.0 COMPRIMIDO",
+     "rubro": "diabetes",
+     "trad": {
+      "en": {
+       "objeto": "GLICLAZIDA, 60MG, COMPRIMIDO DE LIBERACAO PROLONGADA, UNIDADE 1.0 COMPRIMIDO"
+      }
+     },
+     "apertura": "2027-01-21",
+     "hora": "09:00",
+     "lugar": "PNCP · encerramento das propostas",
+     "monto": "R$ 6.809.153,16"
+    }
+   ],
+   "renglones_total": 8,
+   "claves": [
+    "pncp:07954480000179-1-028344/2026",
+    "proc:07954480000179:24001064962202692"
+   ],
+   "anexos": [
+    {
+     "titulo": "PE20261566SESA.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/07954480000179/compras/2026/28344/arquivos/1",
+     "fecha": "2026-12-31"
+    },
+    {
+     "titulo": "ANEXO DE ITENS_PREGAO_20261566.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/07954480000179/compras/2026/28344/arquivos/2",
+     "fecha": "2026-12-31"
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas) – 07954480000179-1-028344/2026",
+    "url": "https://pncp.gov.br/app/editais/07954480000179/2026/28344"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Diabetes: SECRETARIA DA SAUDE tenders 1 diabetes item worth R$ 6.809.153,16",
+     "resumen": "SECRETARIA DA SAUDE published \"REGISTRO DE PREÇO - MEDICAMENTO\" (1 of 8 items are diabetes). Products: diabetes. Estimated value of the diabetes items: R$ 6.809.153,16. Bid deadline: 21/1/2027 09:00. Detected automatically on PNCP.",
+     "accion": "Suppliers of diabetes: review the items and attachments and bid before 21/1/2027."
+    }
+   }
+  },
+  {
+   "id": "br-pncp-07954480000179-1-028345-2026-imagenes",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "imagenes",
+   "etapa": "nueva",
+   "fecha": "2026-12-31",
+   "ambito": "Fortaleza - CE",
+   "organismo": "HOSPITAL GERAL DE FORTALEZA",
+   "titulo": "Diagnóstico por imágenes: HOSPITAL GERAL DE FORTALEZA licita 1 renglón de diagnóstico por imágenes por R$ 2.390.000,00",
+   "resumen": "HOSPITAL GERAL DE FORTALEZA publicó \"Aquisição de material médico-hospitalar destinado à realização de procedimentos de hemodinâmica e neurorradiologia intervencionista no Hospital Geral de Fortaleza\" (1 de 2 renglones son de diagnóstico por imágenes). Productos: diagnóstico por imágenes. Valor estimado de los renglones de diagnóstico por imágenes: R$ 2.390.000,00. Cierre de ofertas: 20/1/2027 09:00. Detectado automáticamente en PNCP.",
+   "accion": "Proveedores de diagnóstico por imágenes: revisar los renglones y los anexos y ofertar antes del 20/1/2027.",
+   "licitaciones": [
+    {
+     "numero": "Item 2 (PNCP 07954480000179-1-028345/2026)",
+     "objeto": "MICROCATETER, PARA EMBOLIZACAO COM MARCACAO DISTAL, COM APLICACAO EM NEURORADIOLOGIA INTERVENCIONISTA, COMPATIVEL COM O CATETER DE ACESSO DISTAL/CATETER DE ASPIRACAO EM PROCEDIMENTO DE RETIRADA DE TROMBO, LUMEN UNICO, P…",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "MICROCATETER, PARA EMBOLIZACAO COM MARCACAO DISTAL, COM APLICACAO EM NEURORADIOLOGIA INTERVENCIONISTA, COMPATIVEL COM O CATETER DE ACESSO DISTAL/CATETER DE ASPIRACAO EM PROCEDIMENTO DE RETIRADA DE TROMBO, LUMEN UNICO, P…"
+      }
+     },
+     "apertura": "2027-01-20",
+     "hora": "09:00",
+     "lugar": "PNCP · encerramento das propostas",
+     "monto": "R$ 2.390.000,00"
+    }
+   ],
+   "renglones_total": 2,
+   "claves": [
+    "pncp:07954480000179-1-028345/2026",
+    "proc:07954480000179:24001111508202557"
+   ],
+   "anexos": [
+    {
+     "titulo": "PE20261804SESA.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/07954480000179/compras/2026/28345/arquivos/1",
+     "fecha": "2026-12-31"
+    },
+    {
+     "titulo": "ANEXO DE ITENS_PREGAO_20261804.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/07954480000179/compras/2026/28345/arquivos/2",
+     "fecha": "2026-12-31"
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas) – 07954480000179-1-028345/2026",
+    "url": "https://pncp.gov.br/app/editais/07954480000179/2026/28345"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Diagnostic imaging: HOSPITAL GERAL DE FORTALEZA tenders 1 imaging item worth R$ 2.390.000,00",
+     "resumen": "HOSPITAL GERAL DE FORTALEZA published \"Aquisição de material médico-hospitalar destinado à realização de procedimentos de hemodinâmica e neurorradiologia intervencionista no Hospital Geral de Fortaleza\" (1 of 2 items are imaging). Products: diagnostic imaging. Estimated value of the imaging items: R$ 2.390.000,00. Bid deadline: 20/1/2027 09:00. Detected automatically on PNCP.",
+     "accion": "Suppliers of diagnostic imaging: review the items and attachments and bid before 20/1/2027."
     }
    }
   },
