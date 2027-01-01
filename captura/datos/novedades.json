@@ -1,6 +1,10 @@
 {
  "corridas": [
   {
+   "fecha": "2027-01-01T16:13:43.923Z",
+   "cambios": []
+  },
+  {
    "fecha": "2027-01-01T16:05:26.856Z",
    "cambios": []
   },
@@ -817,97 +821,6 @@
   {
    "fecha": "2026-12-30T15:35:24.805Z",
    "cambios": []
-  },
-  {
-   "fecha": "2026-12-30T15:35:19.936Z",
-   "cambios": [
-    {
-     "tipo": "nuevo",
-     "pais": "ar",
-     "id": "ar-pami-ex-2026-118514865-inssjp-uglii-inssjp-636-26",
-     "etapa": "nueva"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "ar",
-     "id": "ar-pami-ex-2026-120751125-inssjp-uglii-inssjp-637-26",
-     "etapa": "nueva"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "ar",
-     "id": "ar-pami-ex-2026-120963472-inssjp-uglii-inssjp-638-26",
-     "etapa": "nueva"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "ar",
-     "id": "ar-pami-ex-2026-124648223-inssjp-uglvi-inssjp-3940-26",
-     "etapa": "nueva"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "ar",
-     "id": "ar-pami-ex-2026-118322160-inssjp-uglxxi-inssjp-632-26",
-     "etapa": "nueva"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "ar",
-     "id": "ar-pami-ex-2026-116713360-inssjp-uglvii-inssjp-2442-26",
-     "etapa": "nueva"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "ar",
-     "id": "ar-pami-ex-2026-123662081-inssjp-uglvi-inssjp-3952-26",
-     "etapa": "nueva"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "ar",
-     "id": "ar-pami-ex-2026-124650913-inssjp-ugliii-inssjp-6-27",
-     "etapa": "nueva"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "ar",
-     "id": "ar-pami-ex-2026-124651227-inssjp-ugliii-inssjp-7-27",
-     "etapa": "nueva"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "ar",
-     "id": "ar-pami-ex-2026-123245954-1858-26",
-     "etapa": "nueva"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "ar",
-     "id": "ar-pami-ex-2026-123653085-1859-26",
-     "etapa": "nueva"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "ar",
-     "id": "ar-pami-ex-2026-119421664-inssjp-uglix-inssjp-1626-26",
-     "etapa": "nueva"
-    },
-    {
-     "tipo": "actualizado",
-     "pais": "it",
-     "id": "it-ted-b1c3f1de-b9f3-4183-b4b8-034aed8f5039",
-     "etapa": "adjudicacion",
-     "detalle": "Adjudicación publicada en TED 910393-2026: ELLEGI MEDICAL OPTICS S.R.L., ALFA INTES, BIDCARE, Leica microsystems srl, BIOTEK, Nikon Europe B.V."
-    },
-    {
-     "tipo": "actualizado",
-     "pais": "it",
-     "id": "it-ted-8c60c843-0692-4202-898c-01acb109ca48",
-     "etapa": "adjudicacion",
-     "detalle": "Adjudicación publicada en TED 910310-2026: PANTEC S.R.L., ALIFAX S.R.L., BIO-RAD LABORATORIES, PANTEC S.R.L., INSTRUMENTATION LABORATORY SPA, BIO-RAD LABORATORIES"
-    }
-   ]
   }
  ]
 }
