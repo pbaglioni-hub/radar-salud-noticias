@@ -1,6 +1,10 @@
 {
  "corridas": [
   {
+   "fecha": "2027-01-01T16:05:22.223Z",
+   "cambios": []
+  },
+  {
    "fecha": "2027-01-01T04:45:23.471Z",
    "cambios": [
     {
@@ -1420,156 +1424,6 @@
      "pais": "br",
      "id": "br-pncp-17899717000110-1-000195-2026",
      "etapa": "adjudicacion"
-    }
-   ]
-  },
-  {
-   "fecha": "2026-12-30T04:43:55.605Z",
-   "cambios": [
-    {
-     "tipo": "nuevo",
-     "pais": "es",
-     "id": "es-placsp-21223166",
-     "etapa": "adjudicacion"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "es",
-     "id": "es-placsp-21223012",
-     "etapa": "adjudicacion"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "es",
-     "id": "es-placsp-19607433",
-     "etapa": "adjudicacion"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "es",
-     "id": "es-placsp-21222733",
-     "etapa": "adjudicacion"
-    },
-    {
-     "tipo": "actualizado",
-     "pais": "es",
-     "id": "es-placsp-21035529",
-     "etapa": "adjudicacion",
-     "detalle": "Adjudicación publicada en PLACSP: Edwards Lifesciences SL"
-    },
-    {
-     "tipo": "actualizado",
-     "pais": "es",
-     "id": "es-placsp-20867224",
-     "etapa": "adjudicacion",
-     "detalle": "Adjudicación publicada en PLACSP: KYT IMPLANTES DENTALES SL, ACJ, S.A.U., Malidente S.L.U., Fermon Indis, S.L."
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "es",
-     "id": "es-placsp-16601663",
-     "etapa": "adjudicacion"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "es",
-     "id": "es-placsp-14252703",
-     "etapa": "adjudicacion"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "es",
-     "id": "es-placsp-19841464",
-     "etapa": "adjudicacion"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "es",
-     "id": "es-placsp-20430435",
-     "etapa": "adjudicacion"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "es",
-     "id": "es-placsp-19546325",
-     "etapa": "adjudicacion"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "es",
-     "id": "es-placsp-21226768",
-     "etapa": "nueva"
-    },
-    {
-     "tipo": "actualizado",
-     "pais": "es",
-     "id": "es-ted-f8dd7436-bddb-4029-b4cc-20aaf65758f1",
-     "etapa": "adjudicacion",
-     "detalle": "Adjudicación publicada en PLACSP: FUJIFILM HEALTHCARE ESPAÑA S L, CANON MEDICAL SYSTEMS, S.A., MEDTRONIC IBÉRICA, S.A., PENTAX MEDICAL IBERIA, S.A."
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "es",
-     "id": "es-placsp-17772843",
-     "etapa": "adjudicacion"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "es",
-     "id": "es-placsp-19562020",
-     "etapa": "adjudicacion"
-    },
-    {
-     "tipo": "actualizado",
-     "pais": "es",
-     "id": "es-placsp-20542799",
-     "etapa": "adjudicacion",
-     "detalle": "Adjudicación publicada en PLACSP: SUMINISTROS HOSPITALARIOS S.A, Erbe España Soluciones Medicas, SL"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "es",
-     "id": "es-placsp-20881466",
-     "etapa": "nueva"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "es",
-     "id": "es-placsp-21226671",
-     "etapa": "adjudicacion"
-    },
-    {
-     "tipo": "actualizado",
-     "pais": "es",
-     "id": "es-placsp-20486595",
-     "etapa": "nueva",
-     "detalle": "Datos actualizados"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "es",
-     "id": "es-placsp-21226663",
-     "etapa": "adjudicacion"
-    },
-    {
-     "tipo": "actualizado",
-     "pais": "es",
-     "id": "es-placsp-20693308",
-     "etapa": "nueva",
-     "detalle": "Datos actualizados"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "es",
-     "id": "es-placsp-19776797",
-     "etapa": "adjudicacion"
-    },
-    {
-     "tipo": "actualizado",
-     "pais": "es",
-     "id": "es-ted-201f56c0-2797-49ff-ba92-83dfd5a48132",
-     "etapa": "nueva",
-     "detalle": "Datos actualizados"
     }
    ]
   }
