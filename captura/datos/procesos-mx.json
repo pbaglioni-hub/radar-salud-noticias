@@ -1,6 +1,52 @@
 {
- "actualizado": "2026-12-31",
+ "actualizado": "2027-01-01",
  "procesos": [
+  {
+   "id": "mx-comprasmx-la-50-gyr-050gyr063-n-5-2027",
+   "pais": "mx",
+   "fuentes": [
+    "ComprasMX"
+   ],
+   "claves": [
+    "comprasmx:LA-50-GYR-050GYR063-N-5-2027"
+   ],
+   "titulo": "SERVICIO MÉDICO INTEGRAL DE HEMODINAMIA",
+   "comprador": "IMSS",
+   "lugar": "México",
+   "modalidad": "LICITACIÓN PÚBLICA",
+   "situacion": "EN ACLARACIONES",
+   "fechaPublicacion": "2026-12-15",
+   "fechaCierre": "2027-01-19T09:00",
+   "moneda": "MXN",
+   "url": "https://postor.com.mx/licitacion/la-50-gyr-050gyr063-n-5-2027",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Partida 1",
+     "descripcion": "SERVICIO MÉDICO INTEGRAL DE HEMODINAMIA CON RADIOLOGÍA INTERVENCIONISTA",
+     "especialidad": "hemodinamia",
+     "rubro": "cardiovascular",
+     "cierre": "2027-01-19"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2027-01-01",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2027-01-01"
+  },
   {
    "id": "mx-comprasmx-la-07-110-007000999-t-94-2027",
    "pais": "mx",
@@ -2471,47 +2517,6 @@
      "especialidad": "hemodinamia",
      "rubro": "cardiovascular",
      "cierre": "2026-12-29"
-    }
-   ],
-   "anexos": [],
-   "ganadores": [],
-   "etapa": "nueva",
-   "historial": [
-    {
-     "fecha": "2026-12-23",
-     "etapa": "nueva",
-     "detalle": "Detectado"
-    }
-   ],
-   "detectado": "2026-12-23",
-   "actualizado": "2026-12-23"
-  },
-  {
-   "id": "mx-comprasmx-la-50-gyr-050gyr063-n-5-2027",
-   "pais": "mx",
-   "fuentes": [
-    "ComprasMX"
-   ],
-   "claves": [
-    "comprasmx:LA-50-GYR-050GYR063-N-5-2027"
-   ],
-   "titulo": "SERVICIO MÉDICO INTEGRAL DE HEMODINAMIA",
-   "comprador": "IMSS",
-   "lugar": "México",
-   "modalidad": "LICITACIÓN PÚBLICA",
-   "situacion": "EN ACLARACIONES",
-   "fechaPublicacion": "2026-12-15",
-   "fechaCierre": "2027-01-06T09:00",
-   "moneda": "MXN",
-   "url": "https://postor.com.mx/licitacion/la-50-gyr-050gyr063-n-5-2027",
-   "renglonesTotal": 1,
-   "renglones": [
-    {
-     "numero": "Partida 1",
-     "descripcion": "SERVICIO MÉDICO INTEGRAL DE HEMODINAMIA CON RADIOLOGÍA INTERVENCIONISTA",
-     "especialidad": "hemodinamia",
-     "rubro": "cardiovascular",
-     "cierre": "2027-01-06"
     }
    ],
    "anexos": [],
