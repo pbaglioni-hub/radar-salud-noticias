@@ -1,6 +1,30 @@
 {
  "corridas": [
   {
+   "fecha": "2027-01-01T04:43:56.158Z",
+   "cambios": [
+    {
+     "tipo": "nuevo",
+     "pais": "es",
+     "id": "es-placsp-21241428",
+     "etapa": "adjudicacion"
+    },
+    {
+     "tipo": "nuevo",
+     "pais": "es",
+     "id": "es-placsp-21241425",
+     "etapa": "adjudicacion"
+    },
+    {
+     "tipo": "actualizado",
+     "pais": "es",
+     "id": "es-placsp-20147329",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    }
+   ]
+  },
+  {
    "fecha": "2027-01-01T04:43:22.939Z",
    "cambios": [
     {
@@ -1637,10 +1661,6 @@
      "etapa": "adjudicacion"
     }
    ]
-  },
-  {
-   "fecha": "2026-12-29T16:00:28.000Z",
-   "cambios": []
   }
  ]
 }

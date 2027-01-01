@@ -2,6 +2,245 @@
  "actualizado": "2027-01-01",
  "procesos": [
   {
+   "id": "es-placsp-20147329",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:20147329",
+    "exp:es:2026/01477"
+   ],
+   "titulo": "Suministro de equipos de cobertura quirúrgica desechable, material auxiliar y elementos fungibles asociados para la Osi Bilbao Basurto, y puesta a disposición de un modelo de gestión logística automat",
+   "comprador": "OSAKIDETZA - Servicio Vasco de Salud -Director Gerente",
+   "lugar": null,
+   "modalidad": "EV",
+   "fechaPublicacion": "2026-07-27",
+   "fechaCierre": "2026-11-11T12:00",
+   "montoEstimado": 3089676.61,
+   "moneda": "EUR",
+   "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/exposakisap2026001477/es_doc/index.html",
+   "renglonesTotal": 14,
+   "renglones": [
+    {
+     "numero": "Lote 674389",
+     "descripcion": "Equipos de cobertura quirúrgica desechable para procedimientos de cirugía general y especializada",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-11-11"
+    },
+    {
+     "numero": "Lote 674394",
+     "descripcion": "Cobertores de mesa quirúrgica y sábanas desechables de reposicionamiento quirúrgico",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-11-11"
+    },
+    {
+     "numero": "Lote 676136",
+     "descripcion": "Equipos de cobertura quirúrgica desechable para procedimientos de cirugía general y especializada",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-11-11"
+    },
+    {
+     "numero": "Lote 676141",
+     "descripcion": "Cobertores de mesa quirúrgica y sábanas desechables de reposicionamiento quirúrgico",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-11-11"
+    },
+    {
+     "numero": "Lote 676309",
+     "descripcion": "Equipos de cobertura quirúrgica desechable para procedimientos de cirugía general y especializada",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-11-11"
+    },
+    {
+     "numero": "Lote 676314",
+     "descripcion": "Cobertores de mesa quirúrgica y sábanas desechables de reposicionamiento quirúrgico",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-11-11"
+    },
+    {
+     "numero": "Lote 676847",
+     "descripcion": "Equipos de cobertura quirúrgica desechable para procedimientos de cirugía general y especializada",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-11-11"
+    },
+    {
+     "numero": "Lote 676852",
+     "descripcion": "Cobertores de mesa quirúrgica y sábanas desechables de reposicionamiento quirúrgico",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-11-11"
+    },
+    {
+     "numero": "Lote 677003",
+     "descripcion": "Equipos de cobertura quirúrgica desechable para procedimientos de cirugía general y especializada",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-11-11"
+    },
+    {
+     "numero": "Lote 677008",
+     "descripcion": "Cobertores de mesa quirúrgica y sábanas desechables de reposicionamiento quirúrgico",
+     "especialidad": "cirugia",
+     "rubro": "cirugia",
+     "cpv": null,
+     "valorTotalEstimado": null,
+     "cierre": "2026-11-11"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [],
+   "etapa": "nueva",
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "etapa": "nueva",
+     "detalle": "Detectado"
+    },
+    {
+     "fecha": "2026-12-25",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "fecha": "2026-12-29",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "fecha": "2026-12-31",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    },
+    {
+     "fecha": "2027-01-01",
+     "etapa": "nueva",
+     "detalle": "Datos actualizados"
+    }
+   ],
+   "detectado": "2026-12-23",
+   "actualizado": "2027-01-01"
+  },
+  {
+   "id": "es-placsp-21241428",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21241428",
+    "exp:es:P.D.A.M.2-2026-PRIAP- AMAT-I"
+   ],
+   "titulo": "Adquisición de un equipo de radiología digital para el CS de Vitigudino ( Salamanca). Fondos Priap26-27- Programa financiado por el Ministerio de Sanidad basado en el Acuerdo Marco 2023/136: Suministro respetuoso con el medio ambiente, de salas de radiología para varias comunidades autónomas, centros del Ingesa en Ceuta y Melilla y organismos de la administración del estado.Lote 7, Tipo 3A",
+   "comprador": "Gerencia de Atención Primaria de Salamanca",
+   "lugar": "Salamanca",
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-12-31",
+   "fechaCierre": "2027-01-12T09:40",
+   "montoEstimado": 150000,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=LfBXFs5WYz99PLkba5eRog%3D%3D",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "Adquisición de un equipo de radiología digital para el CS de Vitigudino ( Salamanca). Fondos Priap26-27- Programa financiado por el Ministerio de Sanidad basado en el Acuerdo Marco 2023/136: Suministro respetuoso con el medio ambiente, de salas de radiología para varias comunidades autónomas, centros del Ingesa en Ceuta y Melilla y organismos de la administración del estado.Lote 7, Tipo 3A",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33111000",
+     "valorTotalEstimado": 150000,
+     "cierre": "2027-01-12"
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "PHILIPS IBÉRICA SAU"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: PHILIPS IBÉRICA SAU",
+   "historial": [
+    {
+     "fecha": "2027-01-01",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2027-01-01",
+   "actualizado": "2027-01-01"
+  },
+  {
+   "id": "es-placsp-21241425",
+   "pais": "es",
+   "fuentes": [
+    "PLACSP"
+   ],
+   "claves": [
+    "placsp:21241425",
+    "exp:es:P.D.A.M.3-2026-PRIAP- AMAT-I"
+   ],
+   "titulo": "ADQUISICIÓN DE UN EQUIPO DE RADIOLOGÍA DIGITAL PARA EL CENTRO DE SALUD DE PEÑARANDA DE BRACAMONTE (SALAMANCA), basado en el Acuerdo Marco 2023/136: Suministro respetuoso con el medio ambiente, de salas de radiología para varias comunidades autónomas, centros del INGESA en Ceuta y Melilla y organismos de la administración del estado.Lote 7, Tipo 3A",
+   "comprador": "Gerencia de Atención Primaria de Salamanca",
+   "lugar": "Salamanca",
+   "modalidad": "RES",
+   "fechaPublicacion": "2026-12-31",
+   "fechaCierre": null,
+   "montoEstimado": 150000,
+   "moneda": "EUR",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=33kFaYy28YZLAIVZdUs8KA%3D%3D",
+   "renglonesTotal": 1,
+   "renglones": [
+    {
+     "numero": "Lote 1",
+     "descripcion": "ADQUISICIÓN DE UN EQUIPO DE RADIOLOGÍA DIGITAL PARA EL CENTRO DE SALUD DE PEÑARANDA DE BRACAMONTE (SALAMANCA), basado en el Acuerdo Marco 2023/136: Suministro respetuoso con el medio ambiente, de salas de radiología para varias comunidades autónomas, centros del INGESA en Ceuta y Melilla y organismos de la administración del estado.Lote 7, Tipo 3A",
+     "especialidad": "imagenes",
+     "rubro": "imagenes",
+     "cpv": "33111000",
+     "valorTotalEstimado": 150000,
+     "cierre": null
+    }
+   ],
+   "anexos": [],
+   "ganadores": [
+    "PHILIPS IBÉRICA SAU"
+   ],
+   "etapa": "adjudicacion",
+   "detalleCambio": "Adjudicación publicada en PLACSP: PHILIPS IBÉRICA SAU",
+   "historial": [
+    {
+     "fecha": "2027-01-01",
+     "etapa": "adjudicacion",
+     "detalle": "Detectado"
+    }
+   ],
+   "detectado": "2027-01-01",
+   "actualizado": "2027-01-01"
+  },
+  {
    "id": "es-ted-7e8e5561-706b-45ec-af4a-c9e075c21d29",
    "pais": "es",
    "fuentes": [
@@ -359,128 +598,6 @@
     }
    ],
    "detectado": "2026-12-30",
-   "actualizado": "2026-12-31"
-  },
-  {
-   "id": "es-placsp-20147329",
-   "pais": "es",
-   "fuentes": [
-    "PLACSP"
-   ],
-   "claves": [
-    "placsp:20147329",
-    "exp:es:2026/01477"
-   ],
-   "titulo": "Suministro de equipos de cobertura quirúrgica desechable, material auxiliar y elementos fungibles asociados para la Osi Bilbao Basurto, y puesta a disposición de un modelo de gestión logística automat",
-   "comprador": "OSAKIDETZA - Servicio Vasco de Salud -Director Gerente",
-   "lugar": null,
-   "modalidad": "EV",
-   "fechaPublicacion": "2026-07-27",
-   "fechaCierre": "2026-11-11T12:00",
-   "montoEstimado": 3089676.61,
-   "moneda": "EUR",
-   "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/exposakisap2026001477/es_doc/index.html",
-   "renglonesTotal": 14,
-   "renglones": [
-    {
-     "numero": "Lote 674389",
-     "descripcion": "Equipos de cobertura quirúrgica desechable para procedimientos de cirugía general y especializada",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2026-11-11"
-    },
-    {
-     "numero": "Lote 674394",
-     "descripcion": "Cobertores de mesa quirúrgica y sábanas desechables de reposicionamiento quirúrgico",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2026-11-11"
-    },
-    {
-     "numero": "Lote 676136",
-     "descripcion": "Equipos de cobertura quirúrgica desechable para procedimientos de cirugía general y especializada",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2026-11-11"
-    },
-    {
-     "numero": "Lote 676141",
-     "descripcion": "Cobertores de mesa quirúrgica y sábanas desechables de reposicionamiento quirúrgico",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2026-11-11"
-    },
-    {
-     "numero": "Lote 676309",
-     "descripcion": "Equipos de cobertura quirúrgica desechable para procedimientos de cirugía general y especializada",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2026-11-11"
-    },
-    {
-     "numero": "Lote 676314",
-     "descripcion": "Cobertores de mesa quirúrgica y sábanas desechables de reposicionamiento quirúrgico",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2026-11-11"
-    },
-    {
-     "numero": "Lote 676847",
-     "descripcion": "Equipos de cobertura quirúrgica desechable para procedimientos de cirugía general y especializada",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2026-11-11"
-    },
-    {
-     "numero": "Lote 676852",
-     "descripcion": "Cobertores de mesa quirúrgica y sábanas desechables de reposicionamiento quirúrgico",
-     "especialidad": "cirugia",
-     "rubro": "cirugia",
-     "cpv": null,
-     "valorTotalEstimado": null,
-     "cierre": "2026-11-11"
-    }
-   ],
-   "anexos": [],
-   "ganadores": [],
-   "etapa": "nueva",
-   "historial": [
-    {
-     "fecha": "2026-12-23",
-     "etapa": "nueva",
-     "detalle": "Detectado"
-    },
-    {
-     "fecha": "2026-12-25",
-     "etapa": "nueva",
-     "detalle": "Datos actualizados"
-    },
-    {
-     "fecha": "2026-12-29",
-     "etapa": "nueva",
-     "detalle": "Datos actualizados"
-    },
-    {
-     "fecha": "2026-12-31",
-     "etapa": "nueva",
-     "detalle": "Datos actualizados"
-    }
-   ],
-   "detectado": "2026-12-23",
    "actualizado": "2026-12-31"
   },
   {

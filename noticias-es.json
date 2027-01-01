@@ -1,6 +1,50 @@
 {
- "actualizado": "2026-12-31",
+ "actualizado": "2027-01-01",
  "noticias": [
+  {
+   "id": "es-placsp-21241428-imagenes",
+   "nivel": "amarillo",
+   "tipo": "licitacion",
+   "rubro": "imagenes",
+   "etapa": "adjudicacion",
+   "fecha": "2026-12-31",
+   "ambito": "Salamanca",
+   "organismo": "Gerencia de Atención Primaria de Salamanca",
+   "titulo": "Diagnóstico por imágenes: Gerencia de Atención Primaria de Salamanca adjudica 1 renglón de diagnóstico por imágenes por 150.000 €",
+   "resumen": "Gerencia de Atención Primaria de Salamanca publicó \"Adquisición de un equipo de radiología digital para el CS de Vitigudino ( Salamanca). Fondos Priap26-27- Programa financiado por el Ministerio de Sanidad basado en el Acuerdo Marco 2023/136: Suministro respetuoso con el…\" (1 renglón). Productos: diagnóstico por imágenes. Valor estimado de los renglones de diagnóstico por imágenes: 150.000 €. Cierre de ofertas: 12/1/2027 09:40. Adjudicatarios: PHILIPS IBÉRICA SAU. Detectado automáticamente en PLACSP.",
+   "accion": "Proveedores de diagnóstico por imágenes: revisar los renglones y los anexos y ofertar antes del 12/1/2027.",
+   "licitaciones": [
+    {
+     "numero": "Lote 1 (PLACSP 21241428)",
+     "objeto": "Adquisición de un equipo de radiología digital para el CS de Vitigudino ( Salamanca). Fondos Priap26-27- Programa financiado por el Ministerio de Sanidad basado en el Acuerdo Marco 2023/136: Suministro respetuoso con el…",
+     "rubro": "imagenes",
+     "trad": {
+      "en": {
+       "objeto": "Adquisición de un equipo de radiología digital para el CS de Vitigudino ( Salamanca). Fondos Priap26-27- Programa financiado por el Ministerio de Sanidad basado en el Acuerdo Marco 2023/136: Suministro respetuoso con el…"
+      }
+     },
+     "monto": "150.000 €"
+    }
+   ],
+   "renglones_total": 1,
+   "claves": [
+    "placsp:21241428",
+    "exp:es:P.D.A.M.2-2026-PRIAP- AMAT-I"
+   ],
+   "anexos": [],
+   "fuente": {
+    "nombre": "Plataforma de Contratación del Sector Público – expediente P.D.A.M.2-2026-PRIAP- AMAT-I",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=LfBXFs5WYz99PLkba5eRog%3D%3D"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "titulo": "Diagnostic imaging: Gerencia de Atención Primaria de Salamanca awards 1 imaging item worth 150.000 €",
+     "resumen": "Gerencia de Atención Primaria de Salamanca published \"Adquisición de un equipo de radiología digital para el CS de Vitigudino ( Salamanca). Fondos Priap26-27- Programa financiado por el Ministerio de Sanidad basado en el Acuerdo Marco 2023/136: Suministro respetuoso con el…\" (1 item). Products: diagnostic imaging. Estimated value of the imaging items: 150.000 €. Bid deadline: 12/1/2027 09:40. Awarded to: PHILIPS IBÉRICA SAU. Detected automatically on PLACSP.",
+     "accion": "Suppliers of diagnostic imaging: review the items and attachments and bid before 12/1/2027."
+    }
+   }
+  },
   {
    "id": "es-ted-d0853f42-dbc7-4b0a-8faf-eb5d39f4a1bf",
    "nivel": "amarillo",
