@@ -1,10 +1,13 @@
 {
  "ultimaCorrida": {
-  "fecha": "2027-01-02T04:43:22.877Z",
+  "fecha": "2027-01-02T05:03:21.339Z",
   "dias": 2,
-  "segundos": 130,
+  "segundos": 1327,
   "cambios": 0,
-  "errores": []
+  "errores": [
+   "PNCP captura: PNCP no respondió en 4 de 4 modalidades: puede faltar algo de Brasil",
+   "PNCP seguimiento: PNCP dejó de responder en el seguimiento (25 de 810 revisados)"
+  ]
  },
  "placsp": {
   "hasta": "2027-01-01T20:02:20.265+01:00",
