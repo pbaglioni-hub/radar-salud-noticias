@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31",
+ "actualizado": "2027-01-02",
  "adjudicaciones": [
   {
    "id": "br-pncp-19843929000100-1-001085-2026-diabetes-med-supply-produtos-medicos-ltda",
@@ -35,6 +35,43 @@
     "en": {
      "objeto": "TIRAS REAGENTES",
      "detalle": "Item 1: 155000 x R$ 4,15 = R$ 643.250,00 (TIRAS REAGENTES - TIPO: INDIVUALIZADAS, COM CODIGO DE BARRAS; FINALIDADE: PESQU…)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-29427465000105-1-000071-2026-diabetes-df-comercio-e-servicos-ltda",
+   "fecha": "2026-12-31",
+   "ambito": "Seropédica - RJ",
+   "organismo": "MEC-UFRRJ-UNIV.FED.RURAL DO R.DE JANEIRO/RJ",
+   "procedimiento": "Dispensa (PNCP 29427465000105-1-000071/2026)",
+   "objeto": "Aquisição de materiais médicos e correlatos destinados à curso de Cuidador de Idoso, no âmbito do Projeto Mulheres Mil.",
+   "rubro": "diabetes",
+   "proveedor": "DF COMERCIO E SERVICOS LTDA",
+   "monto": 255.96,
+   "moneda": "BRL",
+   "detalle": "Item 5: 4 x R$ 63,99 = R$ 255,96 (Monitor Portátil acessórios: lancetador, solução controle, componentes: com lan…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Monitor Portátil acessórios: lancetador, solução controle, componentes: com lancetas, tiras, faixa de operação: até 600…",
+     "precio": 63.99,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "Monitor Portátil acessórios: lancetador, solução controle, componentes: com lancetas, tiras, faixa de operação: até 600…"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/29427465000105/2026/71"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Aquisição de materiais médicos e correlatos destinados à curso de Cuidador de Idoso, no âmbito do Projeto Mulheres Mil.",
+     "detalle": "Item 5: 4 x R$ 63,99 = R$ 255,96 (Monitor Portátil acessórios: lancetador, solução controle, componentes: com lan…)"
     }
    }
   },
@@ -307,6 +344,53 @@
     "en": {
      "objeto": "AQUISIÇÃO DE MATERIAL MEDICO HOSPITALAR",
      "detalle": "Item 29: 400 x R$ 1,15 = R$ 460,00 (FITA de teste glicemia, através de aparelho (glicometro)(glicosimetro) on-call…)"
+    }
+   }
+  },
+  {
+   "id": "br-pncp-10784782000150-1-000597-2026-diabetes-leadership-produtos-para-saude-e-pesquis",
+   "fecha": "2026-12-30",
+   "ambito": "Sorriso - MT",
+   "organismo": "CAMPUS SORRISO__IFECT MT",
+   "procedimiento": "Dispensa (PNCP 10784782000150-1-000597/2026)",
+   "objeto": "Aquisição de medicamentos, materiais de enfermagem e equipamentos de uso em saúde, para atendimento ambulatorial, primeiros socorros e acompanhamento em saúde no IFMT Campus Sorriso",
+   "rubro": "diabetes",
+   "proveedor": "LEADERSHIP PRODUTOS PARA SAUDE E PESQUISAS LTDA",
+   "monto": 715.58,
+   "moneda": "BRL",
+   "detalle": "Item 25: 1 x R$ 164,78 = R$ 164,78 (Monitor Portátil operação: digital, tipo amostra: sangue capilar, tipo de análi…); Item 26: 4 x R$ 137,70 = R$ 550,80 (Reagente Para Diagnóstico Clínico 5 tipo de análise: quantitativo de glicose, c…)",
+   "vence": null,
+   "precios": [
+    {
+     "item": "Monitor Portátil operação: digital, tipo amostra: sangue capilar, tipo de análise: quantitativo de glicose, faixa de op…",
+     "precio": 164.78,
+     "cantidad": 1,
+     "trad": {
+      "en": {
+       "item": "Monitor Portátil operação: digital, tipo amostra: sangue capilar, tipo de análise: quantitativo de glicose, faixa de op…"
+      }
+     }
+    },
+    {
+     "item": "Reagente Para Diagnóstico Clínico 5 tipo de análise: quantitativo de glicose, características adicionais: capilar, apre…",
+     "precio": 137.7,
+     "cantidad": 4,
+     "trad": {
+      "en": {
+       "item": "Reagente Para Diagnóstico Clínico 5 tipo de análise: quantitativo de glicose, características adicionais: capilar, apre…"
+      }
+     }
+    }
+   ],
+   "fuente": {
+    "nombre": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br/app/editais/10784782000150/2026/597"
+   },
+   "automatica": true,
+   "trad": {
+    "en": {
+     "objeto": "Aquisição de medicamentos, materiais de enfermagem e equipamentos de uso em saúde, para atendimento ambulatorial, primeiros socorros e acompanhamento em saúde no IFMT Campus Sorriso",
+     "detalle": "Item 25: 1 x R$ 164,78 = R$ 164,78 (Monitor Portátil operação: digital, tipo amostra: sangue capilar, tipo de análi…); Item 26: 4 x R$ 137,70 = R$ 550,80 (Reagente Para Diagnóstico Clínico 5 tipo de análise: quantitativo de glicose, c…)"
     }
    }
   },
