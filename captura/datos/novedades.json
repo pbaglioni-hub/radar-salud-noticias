@@ -1,6 +1,10 @@
 {
  "corridas": [
   {
+   "fecha": "2027-01-02T04:43:22.880Z",
+   "cambios": []
+  },
+  {
    "fecha": "2027-01-02T04:43:12.481Z",
    "cambios": []
   },
@@ -748,77 +752,6 @@
      "pais": "es",
      "id": "es-ted-7e8e5561-706b-45ec-af4a-c9e075c21d29",
      "etapa": "adjudicacion"
-    }
-   ]
-  },
-  {
-   "fecha": "2026-12-30T15:41:21.673Z",
-   "cambios": [
-    {
-     "tipo": "nuevo",
-     "pais": "br",
-     "id": "br-pncp-15126437000305-1-005240-2026",
-     "etapa": "nueva"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "br",
-     "id": "br-pncp-00394544000185-1-000126-2027",
-     "etapa": "nueva"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "br",
-     "id": "br-pncp-15180714000104-1-000339-2026",
-     "etapa": "nueva"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "br",
-     "id": "br-pncp-00394452000103-1-001378-2027",
-     "etapa": "nueva"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "br",
-     "id": "br-pncp-00394452000103-1-001380-2027",
-     "etapa": "nueva"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "br",
-     "id": "br-pncp-15126437000305-1-000076-2027",
-     "etapa": "nueva"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "br",
-     "id": "br-pncp-00394452000103-1-026702-2026",
-     "etapa": "nueva"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "br",
-     "id": "br-pncp-15126437000305-1-000078-2027",
-     "etapa": "nueva"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "br",
-     "id": "br-pncp-00394452000103-1-001384-2027",
-     "etapa": "nueva"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "br",
-     "id": "br-pncp-15126437000305-1-000080-2027",
-     "etapa": "nueva"
-    },
-    {
-     "tipo": "nuevo",
-     "pais": "br",
-     "id": "br-pncp-00394452000103-1-001387-2027",
-     "etapa": "nueva"
     }
    ]
   }
